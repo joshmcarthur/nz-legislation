@@ -1,5 +1,5 @@
 ---
-title: "Housing Restructuring and Tenancy Matters Act 1992"
+title: "Public and Community Housing Management Act 1992"
 work: "act/public/1992/76"
 number: "1992 No 76"
 assent: "1992-08-18"
@@ -7,11 +7,13 @@ assent: "1992-08-18"
 
 <a id="DLM269427"></a>
 
-# Housing Restructuring and Tenancy Matters Act 1992
+# Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 October 2019
+
+**Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -27,27 +29,23 @@ This Act is administered by the Ministry of Housing and Urban Development and th
 
 <details><summary>Amendment history</summary>
 
-- Act name: substituted, on 1 July 2006, by [section 5(1)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Act name: replaced, on 1 October 2019, by [section 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
-An Act to—
-
-- (a) provide for the acquisition by the Crown of shares in the capital of a company incorporated under the Companies Act 1955; and
-- (b) provide for the vesting in that company of State housing land held by the Crown under the Housing Act 1955 and assets and liabilities of the Housing Corporation of New Zealand; and
-- (c) provide for related matters, income-related rents, information matching, and other tenancy matters
+Title
 
 <details><summary>Amendment history</summary>
 
-- Title paragraph (c): amended, on 1 July 2006, by [section 4](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374679) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Title: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM269433"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Housing Restructuring and Tenancy Matters Act 1992.
+(1) This Act is the Public and Community Housing Management Act 1992.
 
 (2) Except as provided in subsections (3) and (4), this Act shall come into force on the date on which it receives the Royal assent.
 
@@ -57,8 +55,9 @@ An Act to—
 
 <details><summary>Amendment history</summary>
 
+- Section 1 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 1(1): replaced, on 1 October 2019, by [section 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 1(4): section 41 brought into force, on 4 June 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286191) of the Housing Restructuring Act Commencement Order 1999 (SR 1999/161).
-- Section 1(1): amended, on 1 July 2006, by [section 5(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 </details>
 
@@ -92,8 +91,6 @@ An Act to—
 
 **authority** means the authority appointed under [section 159](#DLM5772911) to perform the functions and exercise the powers of the regulatory authority under [Part 10](#DLM5772897)
 
-**board** means the board of directors of the company
-
 **calculate** includes ascertain
 
 **calculation mechanism**,—
@@ -108,17 +105,10 @@ An Act to—
 
 **community housing** means any premises that are let or to be let by or on behalf of a registered community housing provider for occupation by any person as a place of residence (whether or not the premises are owned by the provider or any other person)
 
-**community housing provider** means a housing provider (other than HNZ or the Corporation) that has, as 1 of its objects, the provision of one or both of the following types of housing:
+**community housing provider** means a housing provider (other than Kāinga Ora–Homes and Communities) that has, as 1 of its objects, the provision of one or both of the following types of housing:
 
 - (a) social rental housing:
 - (b) affordable rental housing
-
-**company**,—
-
-- (a) before the day on which the order under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 relating to it comes into force, means the company the shares in which—
-  - (i) on 30 June 2001 were owned by the responsible Minister (as that term was then defined by this section) and the Minister of Finance, having been acquired under the former [section 9](#DLM269493); and
-  - (ii) on 1 July 2001 vested in the Corporation under [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974; but
-- (b) on and after that day, must be read as a reference to the Corporation as that company's successor
 
 **contributions**, in relation to an additional resident of any social housing, means all payments made by the resident, and the value of all goods or services provided or paid for by the resident,—
 
@@ -127,35 +117,22 @@ An Act to—
 - (c) in consideration of the resident being allowed to reside there; or
 - (d) for 2 or all of those reasons
 
-**Corporation** means the Housing New Zealand Corporation established under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974
-
-**Corporation assets** means any real or personal property of any kind belonging to the Corporation, whether or not subject to rights; and, without limiting the generality of the foregoing, includes—
-
-- (a) any estate or interest in any land belonging to the Corporation, including all rights of occupation of land or buildings:
-- (b) all buildings, vehicles, plant, equipment, and machinery belonging to the Corporation, and any rights therein:
-- (c) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) belonging to the Corporation:
-- (d) all rights of any kind belonging to the Corporation, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
-- (e) all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights whether enforceable by Act or rule of law belonging to the Corporation:
-- (f) goodwill and any business undertaking of the Corporation
-
-**Corporation liabilities** means liabilities of the Corporation
-
-**HNZ** means the company
-
-**HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
-
 **income-related purpose** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **income-related rent**,—
 
-- (a) in relation to a tenant of HNZ housing, means a rent that the agency has—
+- (a) in relation to a tenant of Kāinga Ora housing, means a rent that the agency has—
   - (i) calculated for the tenant under the calculation mechanism or [Schedule 3](#DLM270335); and
-  - (ii) notified to HNZ; or
+  - (ii) notified to Kāinga Ora–Homes and Communities; or
 - (b) in relation to a tenant of a registered community housing provider, means a rent that the agency has—
   - (i) calculated for the tenant under the calculation mechanism; and
   - (ii) notified to the provider
 
 **joint Ministers** means the Minister of Finance, the Minister of Housing, and the Minister for Social Development
+
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established under the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171), and includes any subsidiary of Kāinga Ora–Homes and Communities
+
+**Kāinga Ora housing** means premises (whether owned by the Crown, Kāinga Ora–Homes and Communities, or any other person) let or to be let by or on behalf of Kāinga Ora–Homes and Communities for occupation by any person as a place of residence
 
 **liabilities** includes—
 
@@ -165,7 +142,7 @@ An Act to—
 
 **market rent**,—
 
-- (a) in relation to HNZ housing, means the rent for the time being determined by HNZ or the Tenancy Tribunal (under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)) as the market rent for that housing; or
+- (a) in relation to Kāinga Ora housing, means the rent for the time being determined by Kāinga Ora–Homes and Communities or the Tenancy Tribunal (under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)) as the market rent for that housing; or
 - (b) in relation to housing provided by a registered community housing provider, means the rent for the time being determined by that provider or the Tenancy Tribunal (under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)) as the market rent for that housing
 
 **notification** means notification by the agency under [sections 103](#DLM6090025) or [106](#DLM6090028)
@@ -191,25 +168,11 @@ An Act to—
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
 
-**security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability, and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
+**social housing** means Kāinga Ora housing or community housing
 
-**sitting day** means a sitting day of the House of Representatives
+**social housing provider** means Kāinga Ora–Homes and Communities or a registered community housing provider
 
-**social housing** means HNZ housing or community housing
-
-**social housing provider** means HNZ or a registered community housing provider
-
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994
-
-**State housing assets** means State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955; and includes—
-
-- (a) all buildings, vehicles, plant, equipment, machinery, and chattels belonging to the Crown and relating to State housing land (as so defined) and any rights therein:
-- (b) all rights of the Crown of any kind relating to State housing land (as so defined) including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights; and
-- (c) all securities belonging to the Crown and relating to State housing land (as so defined)
-
-**State housing liabilities** means all liabilities of the Crown relating to State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955
-
-**statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to [section 15](#DLM269609)
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, table row 1 of the Tax Administration Act 1994
 
 **study grant** means a basic grant or independent circumstances grant under regulations under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
 
@@ -224,7 +187,7 @@ An Act to—
 
 (2) In this Act, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
-(3) References in this Act to State housing land within the meaning of subsection (1) of [section 2](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955 shall be construed as references to State housing land within the meaning of that subsection and nothing in subsection (2) of that section shall apply.
+(3) *\[Repealed\]*
 
 (4) References in this Act to **person** include an agency and any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court, in his or her official capacity).
 
@@ -238,24 +201,32 @@ An Act to—
 - Section 2(1) **assessable assets**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **assessable income**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **authority**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **board**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **calculate**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **calculation mechanism**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **code of conduct**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **community housing**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **community housing provider**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) **company**: substituted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **community housing provider**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **company**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **contributions**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2(1) **Corporation assets** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **Corporation**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **Corporation assets**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **Corporation liabilities**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 2(1) **HNZ**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) **HNZ housing**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **HNZ**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **HNZ housing**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **income-related purpose**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **income-related purpose**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **income-related rent**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **income-related rent** paragraph (a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **income-related rent** paragraph (a)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **joint Ministers**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **Kāinga Ora housing**: inserted, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **market rent**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **market rent** paragraph (a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **notification**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **partner**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **prospective tenant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -264,15 +235,23 @@ An Act to—
 - Section 2(1) **rent period**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **responsible Minister**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **rules**: repealed, on 28 November 2013, by [section 4(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **security**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **shareholding Ministers**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **sitting day**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **social housing**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **social housing**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **social housing provider**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **social housing provider**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **standard tax**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **standard tax**: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(1) **State housing assets**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **State housing liabilities**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) **statement of corporate intent**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **study grant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **subsidiary**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **tailored agreement**: inserted, on 28 May 2015, by [section 4](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481222) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) **tenant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(3): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(4): inserted, on 28 November 2013, by [section 4(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -339,7 +318,13 @@ This Act is subject to [Schedule 4](#DLM5772965), which provides for transitiona
 
 #### 7 Contracts for provision of services
 
-The Crown may, from time to time, require the company to enter into agreements for the provision by the company of housing and related services to any persons in return for the payment by the Crown of the whole or part of the price thereof and, in any such case, the company shall enter into such agreements with the Crown.
+<details><summary>Amendment history</summary>
+
+- Section 7: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269489"></a>
 
@@ -533,330 +518,251 @@ The Crown may, from time to time, require the company to enter into agreements f
 
 ## Part 4 Vesting of State housing assets and liabilities and Corporation assets and liabilities in company
 
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
 <a id="DLM269626"></a>
 
 #### 22 Agreements in relation to vesting of State housing assets and liabilities and Corporation assets and liabilities
 
-(1) Notwithstanding any Act, rule of law, or agreement, the shareholding Ministers may, from time to time, do any 1 or more of the following:
+<details><summary>Amendment history</summary>
 
-- (a) enter into an agreement with the company on such terms and conditions as the shareholding Ministers and the company think fit that identifies the State housing assets or liabilities or Corporation assets or liabilities that the shareholding Ministers and the company agree should be vested in the company and that states the consideration for such vesting:
-- (b) authorise the company to act on behalf of the Crown or the Corporation in providing housing services or in managing State housing assets or liabilities or Corporation assets or liabilities:
-- (c) grant to the company leases, licences, easements, permits, or rights of any kind in respect of State housing assets or liabilities or Corporation assets or liabilities.
+- Section 22: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-(2) Any agreement entered into under subsection (1) may apply to State housing assets or liabilities or Corporation assets or liabilities separately or as a group or class and, for the purposes of this subsection, a class of State housing assets or liabilities or Corporation assets or liabilities may comprise—
+</details>
 
-- (a) all or any State housing assets or liabilities or Corporation assets or liabilities:
-- (b) all or any State housing assets or liabilities or Corporation assets or liabilities other than State housing assets or liabilities or Corporation assets or liabilities identified separately or as a group or class.
-
-(3) The responsible Minister shall lay before the House of Representatives any contract or other document entered into pursuant to subsection (1) within 12 sitting days after the date of that contract or document.
+*\[Repealed\]*
 
 <a id="DLM269627"></a>
 
 #### 23 Assets relating to land and interests in land may be dealt with separately
 
-The shareholding Ministers and the company may agree pursuant to [section 22](#DLM269626) that any State housing assets or Corporation assets that are fixed to, or are under or over, any land may be vested in the company whether or not the land is also vested in the company and, in any such case, for the purposes of this Part, the assets and the land shall be regarded as separate assets each capable of separate ownership.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269628"></a>
 
 #### 24 Vesting of State housing assets and liabilities and Corporation assets and liabilities in company
 
-(1) The Governor-General may from time to time, by Order in Council, appoint a date on which, by virtue of this Act, State housing assets or liabilities and Corporation assets or liabilities referred to in any agreement entered into between the shareholding Ministers and the company, being an agreement specified in the order, shall vest in the company.
-
-(2) The vesting of State housing assets and liabilities and Corporation assets and liabilities pursuant to this Part shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any other enactment relating to land.
-
-(3) An Order in Council under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 24(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 24: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269629"></a>
 
 #### 25 Additional provisions relating to vesting
 
-(1) Nothing in this Part—
-
-- (a) shall be regarded as placing the Crown, the company, the Corporation, or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
-- (b) shall be regarded as giving rise to a right for any person to terminate or cancel any contract or arrangement or to accelerate the performance of any obligation; or
-- (c) shall be regarded as placing the Crown, the company, the Corporation, or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
-- (d) shall release any surety from any obligation; or
-- (e) shall invalidate or discharge any contract or security.
-
-(2) The Registrar-General of Land or any other person charged with the keeping of books or registers is hereby authorised to make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any State housing assets or liabilities and Corporation assets or liabilities in the company under this Part.
-
-(3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the company pursuant to this Part shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
-
-(4) Where State housing assets or liabilities or Corporation assets or liabilities vest in the company pursuant to this Part,—
-
-- (a) the publication under the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) or the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of any Order in Council made under [section 24](#DLM269628) of this Act relating to those State housing assets or liabilities or Corporation assets or liabilities shall be deemed to be notice of the vesting and any third party shall, after the date of such publication, deal with the company in place of the Crown or the Corporation, as the case may be:
-- (b) the Crown or the Corporation, as the case may be, shall remain liable to any third party as if the asset or liability had not been vested but shall be indemnified by the company in respect of any liability to any third party:
-- (c) any satisfaction or performance by the company in respect of the asset or liability shall be deemed to be also satisfaction or performance by the Crown or the Corporation, as the case may be:
-- (d) any satisfaction or performance in respect of the asset or liability by any third party to the benefit of the company shall be deemed to be also to the benefit of the Crown or the Corporation, as the case may be.
-
 <details><summary>Amendment history</summary>
 
-- Section 25(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 25(4)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 25: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269630"></a>
 
 #### 26 Vesting of assets where certain terms and conditions prescribed by statute
 
-(1) Where—
+<details><summary>Amendment history</summary>
 
-- (a) rights or obligations to provide goods or services to third parties are vested in the company pursuant to this Part; and
-- (b) those goods or services have previously been provided by the Crown or the Corporation, as the case may be, on terms and conditions wholly or partly prescribed by any Act; and
-- (c) the Governor-General has, by Order in Council, declared that this subsection shall apply in respect of those goods or services,—
+- Section 26: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-the goods or services shall, to the extent that those terms and conditions are not already contained in contracts between the Crown or the Corporation, as the case may be, and third parties, from the date of vesting be deemed to be provided pursuant to contracts between the company and the third parties (whether or not the Act is repealed).
+</details>
 
-(2) Each such contract shall be deemed to include such of the terms and conditions contained in that Act (with all necessary modifications) as are specified in the Order in Council.
-
-(3) Where any land that is subject to any lease, licence, permit, or right, created on terms and conditions wholly or partly set out in any Act has been vested in the company pursuant to this Part, the Governor-General may, by Order in Council, declare that such of the provisions of that Act as are specified in the order shall continue to apply in relation to the land and such lease, licence, permit, or right.
-
-(4) Where an Order in Council is made under subsection (3), the provisions of the Act referred to in the order shall, with all necessary modifications, continue to apply in relation to the land and the terms or conditions of the lease, licence, permit, or right subject to any agreement to—
-
-- (a) amend or revoke any such term or condition; or
-- (b) revoke any such term or condition and substitute another term or condition for it—
-
-made between the owner for the time being of the land and the holder for the time being of the lease, licence, permit, or right.
-
-1986 No 124 [s 23(7), (8), (8A)](../1986/124-state-owned-enterprises-act-1986.md#DLM98067); 1992 No 27 [s 4](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
+*\[Repealed\]*
 
 <a id="DLM269631"></a>
 
 #### 27 Provisions relating to vesting of land
 
-(1) Notwithstanding any other provision of this Act, no land that is subject to a lease or licence pursuant to [section 66](../1948/64-land-act-1948.md#DLM251765) or [section 66AA](../1948/64-land-act-1948.md#DLM251767) of the Land Act 1948 shall be vested in the company pursuant to this Part.
-
-(2) Notwithstanding any other provision of this Act, no land for the time being administered by the Department of Conservation under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or under any enactment specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to that Act shall be vested in the company pursuant to this Part.
-
-(3) All land that is subject to the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) and that is vested in the company pursuant to this Part shall cease to be subject to that Act from the date of that vesting unless otherwise expressly provided by this Act or any other Act.
-
-(4) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall apply to the vesting of land in the company pursuant to this Part.
-
-(4A) To avoid doubt, [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply (and have never applied) to the sale or disposal by the company of land vested in the company pursuant to this Part.
-
-(5) Nothing in this Part or in any vesting of land in the company pursuant to this Part shall derogate from the provisions of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
-
-1986 No 124 [s 24(2)–(5)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 117 s 7(1), (2); 1990 No 31 [s 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750); 1991 No 70 s 121
-
 <details><summary>Amendment history</summary>
 
-- Section 27(4A): inserted, on 25 February 2016, by [section 4](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016 (2016 No 5).
+- Section 27: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269632"></a>
 
 #### 28 Title to land vested in company
 
-(1) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of any prescribed fee,—
-
-- (a) register the company as the owner, in substitution for the Crown, of the estate or the interest of the Crown in land that is incorporated in the register or otherwise registered and that is vested in the company pursuant to this Part; and
-- (b) register the company as the owner, in substitution for the Corporation, of the estate or the interest of the Corporation in land that is incorporated in the register or otherwise registered and that is vested in the company pursuant to this Part.
-
-(2) The powers conferred by subsection (1) may be exercised in respect of any estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or been determined.
-
-(3) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee, issue a record of title for land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the company pursuant to this Part.
-
-(4) The Registrar-General of Land must, on written application by a person authorised by either of the shareholding Ministers and on payment of the prescribed fee, issue a record of title for land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but for which no record of title has been issued and that is vested in the company pursuant to this Part.
-
-(5) Every application under subsection (1) must—
-
-- (a) state that the land has been vested in the Corporation under this Act; and
-- (b) contain a description of the land that is sufficient to identify it; and
-- (c) in the case of land that has not previously been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be accompanied by a certificate from the Surveyor-General in the form required by [section 29(1)](#DLM269636).
-
-(6) Where land is vested in the company pursuant to this Part and at any time before 1 October 1991 (being the date of the coming into force of [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991), in relation to a proposed subdivision of the land, either the Crown or the Corporation held an approval under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (being an approval that expired before that date) or no approval under that Act or any other Act was required, as the case may be,—
-
-- (a) any person authorised by either of the shareholding Ministers may, notwithstanding the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), lodge for deposit by a District Land Registrar a survey plan in respect of the land and, in any such case, the District Land Registrar shall, notwithstanding that Act but subject to the provisions of any other applicable enactment,—
-  - (i) deposit any such plan; and
-  - (ii) on written application by any such person, issue a certificate of title for any land that is shown as a separate allotment on the plan as so deposited:
-- (b) a District Land Registrar shall, notwithstanding the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), on written application by a person authorised by either of the shareholding Ministers, issue a certificate of title for any land that is shown as a separate allotment on any survey plan in respect of the land that was deposited before 1 October 1991.
-
-(7) For the purposes of subsection (6), the expressions **allotment**, **subdivision**, and **survey plan** shall have the same meanings as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
-
-1990 No 105 [s 9](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222678)
-
 <details><summary>Amendment history</summary>
 
-- Section 28(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 28(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 28(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 28(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 28(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269636"></a>
 
 #### 29 Land certification
 
-(1) Before the Registrar-General of Land issues a record of title in respect of any land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the company pursuant to this Part, the Registrar-General of Land must either receive under the hand of, or request from, the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
-
-(2) A certificate referred to in subsection (1) must be recorded by the Registrar-General of Land in the register and is conclusive evidence to the Registrar-General of Land of the matters required to be stated in it.
-
-1990 No 105 [s 10](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222679)
-
 <details><summary>Amendment history</summary>
 
-- Section 29(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 29(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269638"></a>
 
 #### 30 Certification of easements
 
-(1) Where land is vested in the company pursuant to this Part subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General must include in the certificate given under [section 29(1)](#DLM269636) of this Act a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching to it.
-
-(2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
-
-(3) Where a memorial of an easement is entered upon the relevant record of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
-
-1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
-
 <details><summary>Amendment history</summary>
 
-- Section 30(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 30(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 30(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269640"></a>
 
 #### 31 Orders in Council relating to vesting of State housing assets and liabilities and Corporation assets and liabilities
 
-For the purpose of facilitating the vesting of State housing assets or liabilities and Corporation assets or liabilities in the company pursuant to this Part, the Governor-General may, from time to time, by Order in Council, do any one or more of the following:
+<details><summary>Amendment history</summary>
 
-- (a) declare that a reference to the Crown or a Minister, officer, employee, department, or instrument of the Crown or to the Corporation or an officer or employee of the Corporation, as the case may be, in any or all regulations, orders, notices, or documents shall be deemed to be or to include a reference to the company:
-- (b) declare that the company shall assume or continue to have the rights and obligations of the Crown or a Minister, officer, employee, department, or instrument of the Crown or of the Corporation or an officer or employee of the Corporation, as the case may be, in respect of applications for rights, objections, or proceedings before any court, authority, or other person, being rights and obligations that have been vested in the company pursuant to this Part:
-- (c) declare, in respect of any State housing assets or liabilities or Corporation assets or liabilities vested in the company pursuant to this Part, that the company shall be deemed to have specified rights or obligations in respect of those assets or liabilities, being rights or obligations that are required in respect of those assets or liabilities as a result of the change of ownership or responsibility from the Crown or the Corporation, as the case may be, to the company:
-- (d) declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
-- (e) direct any authority or other person to register or record any such vesting or declaration.
+- Section 31: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-1986 No 124 [s 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269641"></a>
 
 #### 32 Books and documents to remain evidence
 
-(1) Any document, matter, or thing, which if this Act had not been passed would have been admissible in evidence in respect of any matter relating to State housing assets or liabilities or Corporation assets or liabilities vested in the company pursuant to this Part for or against the Crown or the Corporation, as the case may be, shall, on and after the date on which those assets or liabilities vest in the company, be admissible in evidence in respect of the same matter for or against the company.
+<details><summary>Amendment history</summary>
 
-(2) In this section **document** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980.
+- Section 32: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269643"></a>
 
 #### 33 Application of Housing Act 1955 to company
 
-(1) The [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) shall have effect in respect of State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955 vested in the company pursuant to this Part where at the date of vesting there is a lease, licence, permit, agreement, or tenancy in respect of that land to which all or any of the following provisions of the Housing Act 1955 (or any corresponding provisions of any former Housing Act, as the case may be) apply, and those provisions shall continue to apply to that lease, licence, permit, agreement, or tenancy (and any renewal thereof pursuant to a right expressly conferred thereby or by any Act) as if the land were still State housing land subject to the Housing Act 1955 and every reference in those provisions to the Minister of Housing or the Corporation included a reference to the company:
+<details><summary>Amendment history</summary>
 
-- (a) [section 17](../1955/51-housing-act-1955.md#DLM291301) (which relates to the issue of licences to occupy):
-- (b) [section 18](../1955/51-housing-act-1955.md#DLM291302) (which relates to the registration of agreements for sale and licences to occupy):
-- (c) [section 22](../1955/51-housing-act-1955.md#DLM291314) (which relates to the acceptance of money after the rescission of an agreement for sale):
-- (d) [section 23](../1955/51-housing-act-1955.md#DLM291315) (which relates to the recovery of possession of land):
-- (e) [section 37](../1955/51-housing-act-1955.md#DLM291349) (which relates to the registration of dealings with agreements registered under [section 18](../1955/51-housing-act-1955.md#DLM291302) of the Housing Act 1955).
+- Section 33: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-(2) Without limiting subsection (1), [section 18](../1955/51-housing-act-1955.md#DLM291302) of the Housing Act 1955 shall apply in relation to every licence to occupy land that is issued by the company under [section 17](../1955/51-housing-act-1955.md#DLM291301) of that Act as applied by subsection (1) of this section.
+</details>
 
-(3) Without limiting the powers of the company, the provisions of [sections 25 to 30](../1955/51-housing-act-1955.md#DLM291318) of the Housing Act 1955 shall continue to apply in relation to State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955 that has been vested in the company pursuant to this Part, whether or not the land remains vested in the company, as if the land continued to be State housing land subject to that Act and as if the references to the Crown and to the Corporation included a reference to the company.
-
-(4) [Section 36(5)](../1955/51-housing-act-1955.md#DLM291344) of the Housing Act 1955 shall continue to apply in relation to State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955 vested in the company pursuant to this Part as if the land continued to be State housing land and as if the references to the Minister of Housing and the Corporation included a reference to the company.
-
-(5) Section 3 of the Housing Amendment Act 1956 shall have effect as if—
-
-- (a) the references to the Corporation and the Minister of Housing included references to the company; and
-- (b) the reference in subsection (2) to State housing land included a reference to land vested in the company pursuant to this Part.
+*\[Repealed\]*
 
 <a id="DLM269644"></a>
 
 #### 34 Acquisition of land under Public Works Act 1981
 
-Where, before the vesting of any land in the company pursuant to this Part, any negotiations or action had been commenced by the Crown or the Corporation in respect of the taking or acquisition or setting apart of the land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the taking or acquisition or setting apart may be continued and concluded as if the land were required for a public work.
+<details><summary>Amendment history</summary>
+
+- Section 34: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269645"></a>
 
 #### 35 Return of assets or liabilities by company to the Crown
 
-(1) The Governor-General may, from time to time, by Order in Council, vest in the Crown, on a date specified in the order, any assets or liabilities specified in the order, being assets or liabilities that were State housing assets or liabilities vested in the company pursuant to this Part and that the shareholding Ministers and the company agree should be vested in the Crown.
+<details><summary>Amendment history</summary>
 
-(2) Where, pursuant to an Order in Council under subsection (1), assets or liabilities vest in the Crown,—
+- Section 35: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-- (a) the provisions of [sections 24(2)](#DLM269628) and [25](#DLM269629) shall apply, with such modifications as may be necessary:
-- (b) the company shall remain liable to any third party in respect of any liability in relation to the assets or liabilities incurred on or after the vesting of the assets or liabilities in the company under this Part but shall be indemnified by the Crown in respect of that liability to that third party:
-- (c) any satisfaction or performance by the Crown in relation to the assets or liabilities shall be deemed to be also satisfaction or performance by the company:
-- (d) any satisfaction or performance in respect of the assets or liabilities by any third party to the benefit of the Crown shall be deemed to be also to the benefit of the company.
+</details>
 
-(3) Where land taken or acquired by the Crown under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) before it was vested in the company pursuant to this Part is vested in the Crown pursuant to an Order in Council under this section, the provisions of that Act shall apply to the land as if the land continued to be land taken or acquired under that Act.
+*\[Repealed\]*
 
 <a id="DLM269646"></a>
 
 #### 36 Title to land vested in the Crown
 
-(1) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee, register the Crown as the owner, in substitution for the company, of the estate or interest of the company in any land that is incorporated in the register or otherwise registered and that is vested in the Crown pursuant to an Order in Council made under [section 35](#DLM269645).
-
-(2) Every application under this section shall—
-
-- (a) state that the land has been vested in the Crown under [section 35](#DLM269645); and
-- (b) contain a description of the land that is sufficient to identify it.
-
 <details><summary>Amendment history</summary>
 
-- Section 36(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 36: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269647"></a>
 
 #### 37 Application of Housing Act 1955
 
-Where land is vested in the Crown pursuant to an Order in Council made under [section 35](#DLM269645), the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) shall apply in relation to the land in the same way as it applied before it was vested in the company.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269648"></a>
 
 #### 38 Amendment to section 34 of Housing Act 1955
 
-*Amendment(s) incorporated in the [Act(s)](../1955/51-housing-act-1955.md#DLM291339)*.
+<details><summary>Amendment history</summary>
+
+- Section 38: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269649"></a>
 
 #### 39 Amendment to Maori Housing Act 1935
 
-*Amendment(s) incorporated in the [Act(s)](../1935/34-native-housing-act-1935.md#DLM219026)*.
+<details><summary>Amendment history</summary>
+
+- Section 39: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM269651"></a>
 
 #### 40 Application of Government Superannuation Fund Act 1956
 
-(1) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), a person who, at any time within 9 months after the prescribed date, became or becomes an employee of a specified company and who, immediately before becoming such an employee, was an officer or employee of the Corporation and was a contributor to the Government Superannuation Fund under that Act shall, so long as that person was or continues to be employed by that company, be deemed to have been or to be employed in the government service and that Act shall be deemed to have applied or to apply, as the case may be, to that person as if service with the company were government service.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subsection (1) shall entitle any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+- Section 40: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-(3) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subsection (1), to a person who is in the service of the company and is a contributor to the Government Superannuation Fund the term **controlling authority**, in relation to that person, means the chief executive of the company.
+</details>
 
-(4) In this section—
-
-- (a) **prescribed date** means a date (whether or not it is a date that is earlier than the date on which this Act comes into force) declared by the responsible Minister by notice in the *Gazette* to be the prescribed date for the purposes of this section:
-- (b) **specified company** means a company declared by the responsible Minister by notice in the *Gazette* to be a specified company for the purposes of this section.
+*\[Repealed\]*
 
 <a id="DLM269655"></a>
 
 #### 41 Amendments to other Acts
 
-The enactments specified in [Schedule 1](#DLM269896) are hereby amended in the manner indicated in that schedule.
-
 <details><summary>Amendment history</summary>
 
-- Section 41: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 41: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269658"></a>
 
@@ -1097,6 +1003,8 @@ Section 56(2) — Part 7 is brought into force on 14 April 2014 by SR 2013/480. 
 - Section 56: repealed, on 14 April 2014, by [section 22](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200968) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269856"></a>
 
@@ -1613,22 +1521,21 @@ In this Part, unless the context otherwise requires,—
 - (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
 - (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**Corporation**, despite [section 2(1)](#DLM269435), includes the company
-
-**Corporation housing** means premises (whether owned by the Crown, the Corporation, or any other person) let or to be let by or on behalf of the Corporation for occupation by any person as a place of residence
-
 **department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to any person (**A**), a person—
 
 - (a) who is A's civil union partner or de facto partner; and
-- (b) who is not, in the Corporation's opinion, living apart from A.
+- (b) who is not, in the opinion of Kāinga Ora–Homes and Communities, living apart from A.
 
 <details><summary>Amendment history</summary>
 
 - Section 66: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 66 **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 66 **Corporation**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66 **Corporation housing**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 66 **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 66 **partner** paragraph (b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1636,7 +1543,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 67 Purpose of section 68
 
-The purpose of [section 68](#DLM269892) is to facilitate the disclosure of information by the Corporation to the department for the purpose of helping the department to—
+The purpose of [section 68](#DLM269892) is to facilitate the disclosure of information by Kāinga Ora–Homes and Communities to the department for the purpose of helping the department to—
 
 - (a) verify the entitlement or eligibility of any person to or for any benefit; and
 - (b) verify the amount of any benefit to which any person is or was entitled or to which any person is or was eligible; and
@@ -1645,6 +1552,7 @@ The purpose of [section 68](#DLM269892) is to facilitate the disclosure of infor
 <details><summary>Amendment history</summary>
 
 - Section 67: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 67: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1652,23 +1560,29 @@ The purpose of [section 68](#DLM269892) is to facilitate the disclosure of infor
 
 #### 68 Disclosure of tenancy information for benefit purposes
 
-(1) For the purpose stated in [section 67](#DLM269890), the chief executive of the department may from time to time request the Corporation to supply, in respect of persons who are tenants in relation to Corporation housing, or were tenants of that kind on or after the commencement of the [Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374671),—
+(1) For the purpose stated in [section 67](#DLM269890), the chief executive of the department may from time to time request Kāinga Ora–Homes and Communities to supply, in respect of persons who are tenants in relation to Kāinga Ora housing, or were tenants of Housing New Zealand Corporation or Housing New Zealand Limited on or after 1 July 2006,—
 
-- (a) the biographical information held by the Corporation that is sufficient to identify those persons, including their addresses; and
-- (b) the details of the tenancies of those persons held by the Corporation that are necessary for the purpose stated in [section 67](#DLM269890).
+- (a) the biographical information held by Kāinga Ora–Homes and Communities that is sufficient to identify those persons, including their addresses; and
+- (b) the details of the tenancies of those persons held by Kāinga Ora–Homes and Communities that are necessary for the purpose stated in [section 67](#DLM269890).
 
-(2) A request under subsection (1) must be made in accordance with arrangements made from time to time between the chief executive of the department and the Corporation.
+(2) A request under subsection (1) must be made in accordance with arrangements made from time to time between the chief executive of the department and Kāinga Ora–Homes and Communities.
 
-(3) On receipt of a request under subsection (1), the Corporation may supply the information requested to any person who is an officer or employee or agent—
+(3) On receipt of a request under subsection (1), Kāinga Ora–Homes and Communities may supply the information requested to any person who is an officer or employee or agent—
 
 - (a) of the chief executive of the department; and
 - (b) authorised for the purpose by that chief executive.
 
-(4) Information supplied under a request under subsection (1) may be supplied in a form determined by agreement between the Corporation and the chief executive of the department.
+(4) Information supplied under a request under subsection (1) may be supplied in a form determined by agreement between Kāinga Ora–Homes and Communities and the chief executive of the department.
 
 <details><summary>Amendment history</summary>
 
 - Section 68: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 68(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1680,24 +1594,28 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 
 - (a) his or her full name, any other names used by him or her, and his or her date of birth; and
 - (b) the full name, any other names used by, and the date of birth of, his or her spouse or partner (if any) and the full names, any other names used by, and the dates of birth of, any dependent children of the tenant or his or her spouse or partner (if any); and
-- (c) the physical address of the Corporation housing that is the subject of the tenancy; and
+- (c) the physical address of Kāinga Ora–Homes and Communities housing that is the subject of the tenancy; and
 - (d) the start date, end date (if any), and weekly rent of the tenancy; and
-- (e) his or her income, and the components of it, as advised by him or her on any form or forms, or in any other information, supplied to the Corporation for the purposes of enabling it to determine his or her rental, and the period or periods to which that income, or a component of it, relates; and
-- (f) any address or other details supplied to the Corporation for the purposes of enabling it to contact him or her after the tenancy has ended.
+- (e) his or her income, and the components of it, as advised by him or her on any form or forms, or in any other information, supplied to Kāinga Ora–Homes and Communities for the purposes of enabling it to determine his or her rental, and the period or periods to which that income, or a component of it, relates; and
+- (f) any address or other details supplied to Kāinga Ora–Homes and Communities for the purposes of enabling it to contact him or her after the tenancy has ended.
 
 <details><summary>Amendment history</summary>
 
 - Section 69: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 69(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 69(e): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 69(f): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM6089236"></a>
 
-## Part 7 HNZ housing
+## Part 7 Kāinga Ora housing
 
 <details><summary>Amendment history</summary>
 
 - Part 7: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Part 7 heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1710,7 +1628,7 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 (2) This Part and [Parts 8 to 10](#DLM6089275)—
 
 - (a) enable the assessment of need and eligibility for social housing, and eligibility for an income-related rent, and associated functions (such as providing advice, managing applications for social housing, carrying out investigations, and referring and allocating prospective tenants and tenants to social housing providers), to be performed by 1 or more government agencies that are independent of the agency that provides state housing:
-- (b) align Housing New Zealand Corporation's role to the provision of social housing in a multiple-provider environment:
+- (b) define the role of Kāinga Ora–Homes and Communities in the provision of social housing in a multiple-provider environment:
 - (c) facilitate the growth of the community housing sector by enabling the extension, on terms and conditions set by the joint Ministers, of an income-related rent subsidy to registered community housing providers and an income-related rent to their tenants:
 - (ca) provide flexibility for the social housing agency and social housing providers to enter into tailored agreements for the provision of social housing and any related services, subject to ministerial direction:
 - (d) enable the appointment of a government agency as a regulatory authority for registered community housing providers, with associated objectives, functions, and powers to monitor and enforce compliance with regulatory standards:
@@ -1722,6 +1640,7 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 <details><summary>Amendment history</summary>
 
 - Section 70: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 70(2)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 70(2)(ca): inserted, on 28 May 2015, by [section 5](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481227) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
@@ -1732,31 +1651,36 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 
 In this Part, unless the context otherwise requires,—
 
-**financial product** means a financial product administered by HNZ or the Corporation and—
-
-- (a) includes a loan or grant; but
-- (b) does not include income-related rent
-
-**prospective tenant for HNZ housing** means a person—
+**prospective tenant for Kāinga Ora housing** means a person—
 
 - (a) who—
   - (i) is eligible to be allocated social housing; and
-  - (ii) is not a person to whom any HNZ housing is let; and
-  - (iii) has been referred or allocated to HNZ to be allocated, assigned, or let HNZ housing; or
+  - (ii) is not a person to whom any Kāinga Ora housing is let; and
+  - (iii) has been referred or allocated to Kāinga Ora–Homes and Communities to be allocated, assigned, or let Kāinga Ora housing; or
 - (b) who—
-  - (i) is already a person to whom HNZ housing is let; but
-  - (ii) has applied to HNZ (alone or together with some other person or people) to become a tenant of some other HNZ housing and has not yet had the application accepted or declined, or withdrawn it
+  - (i) is already a person to whom Kāinga Ora housing is let; but
+  - (ii) has applied to Kāinga Ora–Homes and Communities (alone or together with some other person or people) to become a tenant of some other Kāinga Ora housing and has not yet had the application accepted or declined, or withdrawn it
 
 **tenant**,—
 
-- (a) in relation to HNZ housing in general,—
-  - (i) means any person or people to whom any HNZ housing is let or to be let; and
-  - (ii) includes a prospective tenant for HNZ housing; and
-- (b) in relation to any particular HNZ housing, means the person or people to whom it is let or to be let.
+- (a) in relation to Kāinga Ora housing in general,—
+  - (i) means any person or people to whom any Kāinga Ora housing is let or to be let; and
+  - (ii) includes a prospective tenant for Kāinga Ora housing; and
+- (b) in relation to any particular Kāinga Ora housing, means the person or people to whom it is let or to be let.
 
 <details><summary>Amendment history</summary>
 
 - Section 71: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 71 **financial product**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **prospective tenant for Kāinga Ora housing** (previously **prospective tenant for HNZ housing**): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **prospective tenant for Kāinga Ora housing** (previously **prospective tenant for HNZ housing**) paragraph (a)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **prospective tenant for Kāinga Ora housing** (previously **prospective tenant for HNZ housing**) paragraph (a)(iii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **prospective tenant for Kāinga Ora housing** (previously **prospective tenant for HNZ housing**) paragraph (b)(i): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **prospective tenant for Kāinga Ora housing** (previously **prospective tenant for HNZ housing**) paragraph (b)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **tenant** paragraph (a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **tenant** paragraph (a)(i): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **tenant** paragraph (a)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 71 **tenant** paragraph (b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1764,25 +1688,30 @@ In this Part, unless the context otherwise requires,—
 
 #### 72 Income-related rent
 
-(1) This subsection applies to HNZ housing and a tenant if—
+(1) This subsection applies to Kāinga Ora housing and a tenant if—
 
 - (a) an income-related rent has been calculated for the tenant under [Part 9](#DLM5770787), the calculation mechanism, or under [Schedule 3](#DLM270335); and
 - (b) the agency has notified under [section 106](#DLM6090028) the income-related rent calculated for the tenant; and
 - (c) that notification of the income-related rent has not been replaced by a notification from the agency to the effect that the tenant must pay market rent.
 
-(2) If subsection (1) applies to any HNZ housing and a tenant, the rent for the housing must be the income-related rent for the time being notified by the agency, subject to subsections (4) and (5).
+(2) If subsection (1) applies to any Kāinga Ora housing and a tenant, the rent for the housing must be the income-related rent for the time being notified by the agency, subject to subsections (4) and (5).
 
-(3) If subsection (1) does not apply to any HNZ housing and a tenant, the rent for the housing must be its market rent for the time being.
+(3) If subsection (1) does not apply to any Kāinga Ora housing and a tenant, the rent for the housing must be its market rent for the time being.
 
-(4) The income-related rent for any HNZ housing must not exceed its market rent for the time being.
+(4) The income-related rent for any Kāinga Ora housing must not exceed its market rent for the time being.
 
-(5) If satisfied that special circumstances justify its doing so, HNZ may, in its absolute discretion, set for and accept from a tenant of any HNZ housing a rent lower than the rent otherwise required by subsection (2) or (3) to be paid for the housing by the tenant.
+(5) If satisfied that special circumstances justify its doing so, Kāinga Ora–Homes and Communities may, in its absolute discretion, set for and accept from a tenant of any Kāinga Ora housing a rent lower than the rent otherwise required by subsection (2) or (3) to be paid for the housing by the tenant.
 
 (6) Subsections (2) to (5) are subject to [section 73](#DLM6089246).
 
 <details><summary>Amendment history</summary>
 
 - Section 72: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 72(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 72(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 72(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 72(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 72(5): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1790,12 +1719,12 @@ In this Part, unless the context otherwise requires,—
 
 #### 73 Changes in rent
 
-(1) This section applies to an existing tenant of HNZ housing if HNZ—
+(1) This section applies to an existing tenant of Kāinga Ora housing if Kāinga Ora–Homes and Communities—
 
 - (a) is required by [section 72](#DLM6089245) or [74](#DLM6089247) to change the rent for the housing; or
 - (b) is empowered by [section 72](#DLM6089245) to change the rent for the housing, and decides to do so.
 
-(2) HNZ must, in accordance with [section 136](../1986/120-residential-tenancies-act-1986.md#DLM96407) of the Residential Tenancies Act 1986, give a tenant to whom subsection (1) applies written notice of the change in rent stating—
+(2) Kāinga Ora–Homes and Communities must, in accordance with [section 136](../1986/120-residential-tenancies-act-1986.md#DLM96407) of the Residential Tenancies Act 1986, give a tenant to whom subsection (1) applies written notice of the change in rent stating—
 
 - (a) the date on which it takes effect; and
 - (b) the matters referred to in paragraphs (j) and (k) of [section 13A](../1986/120-residential-tenancies-act-1986.md#DLM95024) of that Act.
@@ -1807,6 +1736,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 73: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 73(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 73(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1814,20 +1745,20 @@ In this Part, unless the context otherwise requires,—
 
 #### 74 Increase in rent due to change in tenant's circumstances
 
-(1) If HNZ receives a notification from the agency under [section 106](#DLM6090028) of an increase in an income-related rent due to a change in the tenant’s circumstances or the circumstances of an applicable person in relation to the tenant,—
+(1) If Kāinga Ora–Homes and Communities receives a notification from the agency under [section 106](#DLM6090028) of an increase in an income-related rent due to a change in the tenant’s circumstances or the circumstances of an applicable person in relation to the tenant,—
 
-- (a) HNZ must, subject to subsection (4), give the tenant written notice, in accordance with [section 73(2)](#DLM6089246), stating the date on which the increased income-related rent takes effect (the **effective date**); and
+- (a) Kāinga Ora–Homes and Communities must, subject to subsection (4), give the tenant written notice, in accordance with [section 73(2)](#DLM6089246), stating the date on which the increased income-related rent takes effect (the **effective date**); and
 - (b) the effective date must be a date no earlier than 61 days after the date (as stated in the agency's notification) that the change in circumstances occurred; and
-- (c) HNZ must give the notice to the tenant at least 2 weeks before the effective date.
+- (c) Kāinga Ora–Homes and Communities must give the notice to the tenant at least 2 weeks before the effective date.
 
-(2) The income-related rent notified under subsection (1)(a) for any HNZ housing must not exceed the market rent for the time being for that housing.
+(2) The income-related rent notified under subsection (1)(a) for any Kāinga Ora housing must not exceed the market rent for the time being for that housing.
 
 (3) The agency may recover from the tenant as a debt due to the Crown, the difference (if any) between—
 
 - (a) the higher income-related rent calculated by the agency for the tenant for the housing in respect of the period commencing on the date that is 61 days after the change in circumstances occurred and ending on the day before the effective date (capped at the market rent); and
 - (b) the income-related rent applying to that period that the agency had calculated for the tenant for the housing and set out in its previous notification.
 
-(4) HNZ must change the rent charged following receipt of a notification from the agency unless, in HNZ’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
+(4) Kāinga Ora–Homes and Communities must change the rent charged following receipt of a notification from the agency unless, in the opinion of Kāinga Ora–Homes and Communities, it would not result in a material difference to the rent charged for the housing concerned.
 
 (5) [Section 24(1)(c) to (h) and 24(1A) and (2)](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
@@ -1837,11 +1768,11 @@ In this Part, unless the context otherwise requires,—
 
 **Example**
 
-Mary is a tenant of HNZ and is paying an income-related rent to HNZ. On 1 March, Mary returned to full-time employment but did not tell the agency of her change in circumstances.
+Mary is a tenant of Kāinga Ora–Homes and Communities and is paying an income-related rent to Kāinga Ora–Homes and Communities. On 1 March, Mary returned to full-time employment but did not tell the agency of her change in circumstances.
 
-Several months later, the agency becomes aware that Mary’s circumstances had changed on 1 March. The agency calculates an increased income-related rent for Mary, and notifies HNZ accordingly. The increased income-related rent does not exceed the market rent for the housing.
+Several months later, the agency becomes aware that Mary’s circumstances had changed on 1 March. The agency calculates an increased income-related rent for Mary, and notifies Kāinga Ora–Homes and Communities accordingly. The increased income-related rent does not exceed the market rent for the housing.
 
-On 1 October that same year, HNZ notifies Mary that she must pay an increased income-related rent (in accordance with the agency’s notification) from the rent period beginning on 21 October (the effective date).
+On 1 October that same year, Kāinga Ora–Homes and Communities notifies Mary that she must pay an increased income-related rent (in accordance with the agency’s notification) from the rent period beginning on 21 October (the effective date).
 
 The agency is entitled to recover from Mary, as a debt due to the Crown, the difference between—
 
@@ -1851,48 +1782,63 @@ The agency is entitled to recover from Mary, as a debt due to the Crown, the dif
 <details><summary>Amendment history</summary>
 
 - Section 74: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 74(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74 example: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM6089248"></a>
 
-#### 75 HNZ may review placement
+#### 75 Kāinga Ora–Homes and Communities may review placement
 
-(1) HNZ may—
+(1) Kāinga Ora–Homes and Communities may—
 
-- (a) allocate a prospective tenant for HNZ housing to particular HNZ housing:
-- (b) review the eligibility of a tenant to be or to continue to be allocated, assigned, or let particular HNZ housing:
-- (c) require a tenant to transfer to different HNZ housing (being housing that is appropriate for the tenant’s housing needs) if HNZ considers that the transfer is necessary or desirable for any reason.
+- (a) allocate a prospective tenant for Kāinga Ora housing to particular Kāinga Ora housing:
+- (b) review the eligibility of a tenant to be or to continue to be allocated, assigned, or let particular Kāinga Ora housing:
+- (c) require a tenant to transfer to different Kāinga Ora housing (being housing that is appropriate for the tenant’s housing needs) if Kāinga Ora–Homes and Communities considers that the transfer is necessary or desirable for any reason.
 
 (2) Nothing in this section limits or affects—
 
 - (a) a tenant’s rights under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
-- (b) HNZ’s rights as a landlord under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), including its rights to terminate a tenancy in accordance with that Act:
-- (c) HNZ’s functions and powers under this Act or any other Act.
+- (b) the rights of Kāinga Ora–Homes and Communities as a landlord under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), including its rights to terminate a tenancy in accordance with that Act:
+- (c) the functions and powers of Kāinga Ora–Homes and Communities under this Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 75: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 75 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(2)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 75(2)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM6089249"></a>
 
-#### 76 Limits on obligations of HNZ
+#### 76 Limits on obligations of Kāinga Ora–Homes and Communities
 
-Nothing in this Act requires HNZ to provide any housing or particular housing to a tenant referred or allocated to HNZ by the agency.
+Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any housing or particular housing to a tenant referred or allocated to Kāinga Ora–Homes and Communities by the agency.
 
 <details><summary>Amendment history</summary>
 
 - Section 76: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 76 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 76: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
-### Financial products
+### Information
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1900,56 +1846,35 @@ Nothing in this Act requires HNZ to provide any housing or particular housing to
 
 #### 77 HNZ may investigate circumstances of applicant for financial product
 
-HNZ may investigate the circumstances of—
-
-- (a) an applicant for, or a recipient of, a financial product; or
-- (b) any person who, at the time of application, is the spouse or partner of the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 77: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 77: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6089252"></a>
 
 #### 78 HNZ may ask questions, take actions, etc
 
-(1) For the purpose of any investigation conducted under [section 77](#DLM6089251), HNZ—
-
-- (a) may ask any person whose circumstances it may investigate any relevant questions it thinks fit; and
-- (b) may ask any person whose circumstances it may investigate to verify by statutory declaration—
-  - (i) any information he or she has given when answering questions asked under paragraph (a); or
-  - (ii) any other information that he or she has at any time given to HNZ; or
-  - (iii) any information within his or her personal knowledge that has at any time been given to HNZ by the spouse or partner of the person.
-
-(2) HNZ may take the actions stated in subsection (3) if—
-
-- (a) any person whose circumstances it may investigate—
-  - (i) fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under subsection (1)(a); or
-  - (ii) fails or refuses to verify any information by statutory declaration when asked to do so under subsection (1)(b); or
-- (b) it believes on reasonable grounds that any person whose circumstances it may investigate under [section 77](#DLM6089251) has deliberately given a false or misleading answer to any question asked under subsection (1)(a).
-
-(3) The actions are to—
-
-- (a) assess the eligibility of an applicant for, or recipient of, a financial product on the basis of HNZ's own understanding of the circumstances:
-- (b) treat the applicant or recipient as not or as no longer eligible for that financial product.
-
 <details><summary>Amendment history</summary>
 
-- Section 78: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 78: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM6089253"></a>
 
-#### 79 HNZ may seek information
+#### 79 Kāinga Ora–Homes and Communities may seek information
 
-(1) For the purposes of a review under [section 75](#DLM6089248) or an investigation under [section 77](#DLM6089251), HNZ may request any person to—
+(1) For the purposes of a review under [section 75](#DLM6089248) or an investigation under [section 16](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS196218) of the Kāinga Ora–Homes and Communities Act 2019, Kāinga Ora–Homes and Communities may request any person to—
 
 - (a) answer questions; or
-- (b) allow HNZ to inspect any document or other written information; or
-- (c) give HNZ—
+- (b) allow Kāinga Ora–Homes and Communities to inspect any document or other written information; or
+- (c) give Kāinga Ora–Homes and Communities—
   - (i) a copy of any document or other written information; or
   - (ii) a printout of any information stored digitally.
 
@@ -1958,28 +1883,32 @@ HNZ may investigate the circumstances of—
 <details><summary>Amendment history</summary>
 
 - Section 79: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 79 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 79(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 79(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 79(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM6089254"></a>
 
-#### 80 HNZ may require information for certain purposes
+#### 80 Kāinga Ora–Homes and Communities may require information for certain purposes
 
-(1) HNZ may by written notice require information from any person for any 1 or more of the following purposes:
+(1) Kāinga Ora–Homes and Communities may by written notice require information from any person for any 1 or more of the following purposes:
 
-- (a) for the purpose of any investigation under [section 77](#DLM6089251):
+- (a) for the purpose of any investigation under [section 16](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS196218) of the Kāinga Ora–Homes and Communities Act 2019:
 - (b) for the purpose of detecting whether a person has committed or is committing an offence under [section 82](#DLM6089262) or [83](#DLM6089263):
 - (c) for the purpose of determining and detecting the cost of fraud under [section 82](#DLM6089262) or [83](#DLM6089263):
-- (d) for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under [section 78(1)(a)](#DLM6089252).
+- (d) for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under [section 17(1)(a)](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS196219) of the Kāinga Ora–Homes and Communities Act 2019.
 
-(2) HNZ when requiring any information under subsection (1) must do so in accordance with the code of conduct.
+(2) Kāinga Ora–Homes and Communities when requiring any information under subsection (1) must do so in accordance with the code of conduct.
 
-(3) HNZ may in writing require any person to advise whether any information provided under subsection (1) is accurate.
+(3) Kāinga Ora–Homes and Communities may in writing require any person to advise whether any information provided under subsection (1) is accurate.
 
 (4) A person from whom information is required under subsection (1) or advice is required under subsection (3) must comply with the requirement—
 
 - (a) no later than 5 working days after the notice was given; and
-- (b) in the manner specified in the notice, without charge to HNZ.
+- (b) in the manner specified in the notice, without charge to Kāinga Ora–Homes and Communities.
 
 (5) This subsection authorises (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
 
@@ -1997,7 +1926,7 @@ HNZ may investigate the circumstances of—
 
 (8) If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
 
-- (a) HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
+- (a) Kāinga Ora–Homes and Communities or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 - (b) for the purposes of determining that application, the Judge may require the information or document to be produced to the court.
 
 (9) In this section,—
@@ -2009,22 +1938,31 @@ HNZ may investigate the circumstances of—
 <details><summary>Amendment history</summary>
 
 - Section 80: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 80 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1)(d): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(4)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(8)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
-### Placement in HNZ housing
+### Placement in Kāinga Ora housing
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM6089260"></a>
 
-#### 81 Placement in HNZ housing
+#### 81 Placement in Kāinga Ora housing
 
-(1) The matters to which HNZ may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned are treated differently on the basis of—
+(1) The matters to which Kāinga Ora–Homes and Communities may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned are treated differently on the basis of—
 
 - (a) their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in paragraphs (b), (h), (i), and (l) of [section 21(1)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993); or
 - (b) whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
@@ -2032,19 +1970,26 @@ HNZ may investigate the circumstances of—
 - (d) their property; or
 - (e) 2 or more of those factors.
 
-(2) The things are any thing that HNZ does in the course of allocating, assigning, and letting HNZ housing to tenants, and in administering and terminating tenancies, and include—
+(2) The things are any thing that Kāinga Ora–Homes and Communities does in the course of allocating, assigning, and letting Kāinga Ora housing to tenants, and in administering and terminating tenancies, and include—
 
-- (a) allocating, assigning, and letting, or continuing to let, HNZ housing to a tenant; and
-- (b) reviewing the eligibility of a tenant to be or to continue to be allocated, assigned, or let particular HNZ housing; and
+- (a) allocating, assigning, and letting, or continuing to let, Kāinga Ora housing to a tenant; and
+- (b) reviewing the eligibility of a tenant to be or to continue to be allocated, assigned, or let particular Kāinga Ora housing; and
 - (c) terminating a tenancy; and
-- (d) reallocating or reassigning HNZ housing to a tenant; and
-- (e) retaining the current allocation, assignment, or letting of particular HNZ housing to a tenant.
+- (d) reallocating or reassigning Kāinga Ora housing to a tenant; and
+- (e) retaining the current allocation, assignment, or letting of particular Kāinga Ora housing to a tenant.
 
 (3) Nothing in this section affects the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
 <details><summary>Amendment history</summary>
 
 - Section 81: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 81 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(2)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(2)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(2)(d): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 81(2)(e): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2080,30 +2025,39 @@ HNZ may investigate the circumstances of—
 
 <a id="DLM6089263"></a>
 
-#### 83 Offence to mislead HNZ for certain purposes or results
+#### 83 Offence to mislead Kāinga Ora–Homes and Communities for certain purposes or results
 
 (1) A person commits an offence who, for the purpose described in subsection (2) or with the result described in subsection (3),—
 
 - (a) makes any statement knowing it to be false in any material particular; or
-- (b) deliberately does or says anything for the purpose of misleading or attempting to mislead HNZ; or
-- (c) when required to provide information under [section 80](#DLM6089254), deliberately omits to do or say anything for the purpose of misleading or attempting to mislead HNZ.
+- (b) deliberately does or says anything for the purpose of misleading or attempting to mislead Kāinga Ora–Homes and Communities; or
+- (c) when required to provide information under [section 80](#DLM6089254), deliberately omits to do or say anything for the purpose of misleading or attempting to mislead Kāinga Ora–Homes and Communities.
 
 (2) The purpose is—
 
-- (a) for that person or another person to be or continue to be allocated, assigned, or let particular HNZ housing, or to be allocated, assigned, or let some other HNZ housing:
-- (b) for that person or another person to receive or continue to receive a financial product.
+- (a) for that person or another person to be or continue to be allocated, assigned, or let particular Kāinga Ora housing, or to be allocated, assigned, or let some other Kāinga Ora housing:
+- (b) for that person or another person to receive or continue to receive home-related financial assistance under the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171).
 
-(3) The result is that person, or another person, whether or not entitled to it under this Act,—
+(3) The result is that person, or another person, whether or not entitled to it,—
 
-- (a) is or continues to be allocated, assigned, or let particular HNZ housing:
-- (b) is allocated, assigned, or let some other HNZ housing:
-- (c) receives or continues to receive a financial product.
+- (a) is or continues to be allocated, assigned, or let particular Kāinga Ora housing:
+- (b) is allocated, assigned, or let some other Kāinga Ora housing:
+- (c) receives or continues to receive home-related financial assistance under the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171).
 
 (4) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 83: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 83 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(2)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(2)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(3)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(3)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 83(3)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2119,22 +2073,19 @@ HNZ may investigate the circumstances of—
 
 #### 84 Delegation of powers under this Part
 
-(1) HNZ—
+(1) Kāinga Ora–Homes and Communities may not delegate any power under this Part except to—
 
-- (a) may not delegate a power under [section 78(1)(b), (2), or (3)](#DLM6089252), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
-- (b) may not delegate any other power under this Part except to—
-  - (i) the Corporation; or
-  - (ii) an employee of HNZ or the Corporation; or
-  - (iii) a person engaged by HNZ or the Corporation under a contract for services providing for the person to exercise that power; or
-  - (iv) the agency or chief executive of the agency.
+- (a) an employee of Kāinga Ora–Homes and Communities; or
+- (b) a person engaged by Kāinga Ora–Homes and Communities under a contract for services providing for the person to exercise that power; or
+- (c) the agency or chief executive of the agency.
 
-(2) If a power has been delegated to the Corporation under subsection (1), the Corporation may, with the consent of HNZ, subdelegate that power to an employee of the Corporation or of HNZ.
+(2) *\[Repealed\]*
 
-(3) An employee to whom a power has been delegated by HNZ in accordance with subsection (1) may, with the consent of HNZ, subdelegate that power to another employee of the Corporation or of HNZ.
+(3) An employee to whom a power has been delegated by Kāinga Ora–Homes and Communities in accordance with subsection (1) may, with the consent of Kāinga Ora–Homes and Communities, subdelegate that power to another employee of Kāinga Ora–Homes and Communities.
 
-(4) The agency or the chief executive of the agency to whom a power has been delegated by HNZ in accordance with subsection (1), may with the consent of HNZ, subdelegate that power to an employee of the agency.
+(4) The agency or the chief executive of the agency to whom a power has been delegated by Kāinga Ora–Homes and Communities in accordance with subsection (1) may subdelegate that power to an employee of the agency.
 
-(5) If HNZ delegates a power under this Part (not being a power referred to in subsection (1)(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
+(5) If Kāinga Ora–Homes and Communities delegates a power under this Part to a body corporate engaged by Kāinga Ora–Homes and Communities under a contract for services,—
 
 - (a) the body corporate cannot subdelegate the power except to a person who is an employee of the body corporate; and
 - (b) an employee of the body corporate to whom the power is subdelegated cannot subdelegate it further.
@@ -2144,6 +2095,11 @@ HNZ may investigate the circumstances of—
 <details><summary>Amendment history</summary>
 
 - Section 84: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 84(1): replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(2): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(5): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2157,20 +2113,15 @@ HNZ may investigate the circumstances of—
 
 <a id="DLM6089267"></a>
 
-#### 85 Reimbursement agreements with HNZ
+#### 85 Reimbursement agreement with Kāinga Ora–Homes and Communities
 
-(1) [Section 7](#DLM269488) has effect as if—
+(1) Kāinga Ora–Homes and Communities must, if required by the Crown, enter into 1 or more agreements for the provision by Kāinga Ora–Homes and Communities of housing and related services to persons who pay income-related rents rather than market rents for the housing, in return for the payment by the Crown of the difference between the amounts of market rents for the housing and the income-related rents charged.
 
-- (a) this Part, the calculation mechanism, and [Schedule 3](#DLM270335) were a requirement by the Crown for HNZ to enter into agreements (as the circumstances from time to time require) for the provision by HNZ of housing and related services to persons who pay income-related rents rather than market rents for the housing, in return for the payment by the Crown of the price to HNZ of doing so; and
-- (b) that price were the difference between the amounts of market rents for the housing and the income-related rents charged.
-
-(2) However, subsection (1) does not apply to the extent (if any) that a tailored agreement covers the provision by HNZ of housing and related services to persons who pay income-related rents rather than market rents for the housing. (*See* [section 137A](#DLM6491326).)
+(2) However, subsection (1) does not apply to the extent (if any) that a tailored agreement covers the provision by Kāinga Ora–Homes and Communities of housing and related services to persons who pay income-related rents rather than market rents for the housing. (*See* [section 137A](#DLM6491326).)
 
 <details><summary>Amendment history</summary>
 
-- Section 85: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 85 heading: amended, on 28 May 2015, by [section 6(1)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481228) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
-- Section 85(2): inserted, on 28 May 2015, by [section 6(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481228) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 85: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2186,7 +2137,7 @@ HNZ may investigate the circumstances of—
 
 #### 86 Code of conduct applying to obtaining information required under section 80
 
-(1) HNZ, in consultation with the Privacy Commissioner, must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of any requirement for information under [section 80](#DLM6089254).
+(1) Kāinga Ora–Homes and Communities, in consultation with the Privacy Commissioner, must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of any requirement for information under [section 80](#DLM6089254).
 
 (2) The code of conduct—
 
@@ -2196,19 +2147,23 @@ HNZ may investigate the circumstances of—
   - (ii) information from specified classes of persons or from persons in specified relationships; and
 - (c) must specify procedures applying to the obtaining of information under [section 80](#DLM6089254).
 
-(3) HNZ may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
+(3) Kāinga Ora–Homes and Communities may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
 
-(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that applies to the information required under [section 80](#DLM6089254), and HNZ, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 88](#DLM6089271).
+(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that applies to the information required under [section 80](#DLM6089254), and Kāinga Ora–Homes and Communities, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 88](#DLM6089271).
 
-(5) As soon as practicable after issuing any code of conduct and any amendment to it under this section, HNZ must arrange for it to be published on an Internet site that is publicly available at all reasonable times or published in a form that is otherwise accessible to the public.
+(5) As soon as practicable after issuing any code of conduct and any amendment to it under this section, Kāinga Ora–Homes and Communities must arrange for it to be published on an Internet site that is publicly available at all reasonable times or published in a form that is otherwise accessible to the public.
 
-(6) The code of conduct that, before the commencement of this section, was issued under Part 5 is, on the commencement of this section, deemed to be issued under this section.
+(6) The code of conduct that, before the commencement of this section, was issued under [Part 5](#DLM269658) is, on the commencement of this section, deemed to be issued under this section.
 
 1964 No 136 [s 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 86: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 86(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 86(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 86(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 86(5): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2218,15 +2173,18 @@ HNZ may investigate the circumstances of—
 
 The following persons must comply with the code of conduct when requiring information under [section 80](#DLM6089254):
 
-- (a) HNZ and every employee of HNZ:
-- (b) the Corporation and every employee of the Corporation:
+- (a) Kāinga Ora–Homes and Communities and every employee of Kāinga Ora–Homes and Communities:
+- (b) *\[Repealed\]*
 - (c) the agency and every employee and the chief executive of the agency:
-- (d) every person or body corporate engaged by HNZ under a contract for services providing for the person to exercise the power to require such information:
+- (d) every person or body corporate engaged by Kāinga Ora–Homes and Communities under a contract for services providing for the person to exercise the power to require such information:
 - (e) every employee of a person or body corporate referred to in paragraph (d).
 
 <details><summary>Amendment history</summary>
 
 - Section 87: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 87(a): replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 87(b): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 87(d): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2234,7 +2192,7 @@ The following persons must comply with the code of conduct when requiring inform
 
 #### 88 Regulations authorising information to be obtained
 
-(1) The Governor-General may, on the advice of the joint Ministers given after consultation with the Privacy Commissioner, by Order in Council, make regulations authorising HNZ to obtain pursuant to a requirement under [section 80](#DLM6089254)—
+(1) The Governor-General may, on the advice of the joint Ministers given after consultation with the Privacy Commissioner, by Order in Council, make regulations authorising Kāinga Ora–Homes and Communities to obtain pursuant to a requirement under [section 80](#DLM6089254)—
 
 - (a) any specified class of information; or
 - (b) information from any specified class of persons; or
@@ -2245,6 +2203,7 @@ The following persons must comply with the code of conduct when requiring inform
 <details><summary>Amendment history</summary>
 
 - Section 88: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 88(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2268,8 +2227,8 @@ The following persons must comply with the code of conduct when requiring inform
 
 (1) The code of conduct issued under [section 86](#DLM6089269) must contain the following matters:
 
-- (a) provisions requiring the information to be first sought, as the case may require, except where compliance with such provision would prejudice the maintenance of the law, from the applicant for or recipient of a financial product or the spouse or partner of the applicant or recipient:
-- (b) provisions allowing a person referred to in paragraph (a) the time that is specified in the code to provide the information before HNZ requires that information or confirmation of that information from another person or agency, except where compliance with such provision would prejudice the maintenance of the law:
+- (a) provisions requiring the information to be first sought, as the case may require, except where compliance with such provision would prejudice the maintenance of the law, from the applicant for or recipient of home-related financial assistance under the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171) or the spouse or partner of the applicant or recipient:
+- (b) provisions allowing a person referred to in paragraph (a) the time that is specified in the code to provide the information before Kāinga Ora–Homes and Communities requires that information or confirmation of that information from another person or agency, except where compliance with such provision would prejudice the maintenance of the law:
 - (c) a provision prohibiting a requirement under [section 80](#DLM6089254) being made in respect of a person referred to in paragraph (a) to any other person (not being a financial institution, a lawyer, employer, or former employer of the person referred to in paragraph (a), and not being a department, departmental agency, Crown entity), unless there is reasonable cause to make a requirement under that section:
 - (d) a provision prohibiting a requirement under [section 80](#DLM6089254) being made to an employer in respect of any information that relates solely to the marital or relationship status of an employee or a former employee of that employer:
 - (e) provisions otherwise restricting requirements under [section 80](#DLM6089254) being made to an employer to information specified in the code relating to the employment and the address of an employee or a former employee of that employer.
@@ -2278,7 +2237,7 @@ The following persons must comply with the code of conduct when requiring inform
 
 - (a) cause to suspect that the person—
   - (i) has committed an offence under this Part; or
-  - (ii) has obtained by fraud any financial product:
+  - (ii) has obtained by fraud any home-related financial assistance under the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171):
 - (b) the fact that the person has failed, within the time specified in the code, or has refused, to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
 
 1964 No 136 [s 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -2286,6 +2245,9 @@ The following persons must comply with the code of conduct when requiring inform
 <details><summary>Amendment history</summary>
 
 - Section 90: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 90(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 90(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 90(2)(a)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2337,7 +2299,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the tenant is an eligible tenant who—
   - (i) has been allocated or referred to a registered community housing provider by the agency; or
   - (ii) immediately before becoming a tenant of a registered community housing provider—
-    - (A) was a tenant or prospective tenant of HNZ housing; and
+    - (A) was a tenant or prospective tenant of Kāinga Ora housing; and
     - (B) had not been assessed by the agency as being no longer eligible for social housing; and
 - (b) an income-related rent has been calculated for the tenant under [Part 9](#DLM5770787) and the calculation mechanism; and
 - (c) the agency has notified under [section 106](#DLM6090028) the income-related rent calculated for the tenant; and
@@ -2358,6 +2320,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 92: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 92(1)(a)(ii)(A): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2580,12 +2543,13 @@ The functions of the agency include the following:
   - (iii) reviewing the eligibility of tenants to continue to be allocated social housing and reviewing their housing needs:
   - (iv) operating a waiting list or waiting lists of prospective tenants who have been assessed as being eligible for social housing, but who have yet to be allocated, assigned, or let social housing:
   - (v) referring or allocating prospective tenants to social housing providers:
-  - (vi) providing the results of its assessments of eligibility and housing needs to HNZ or registered community housing providers; and
+  - (vi) providing the results of its assessments of eligibility and housing needs to Kāinga Ora–Homes and Communities or registered community housing providers; and
 - (c) any other functions of the agency set out in this Act and any other functions under [Part 7](#DLM6089236) that are delegated to the agency.
 
 <details><summary>Amendment history</summary>
 
 - Section 101: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 101(b)(vi): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -2593,7 +2557,7 @@ The functions of the agency include the following:
 
 #### 102 Ministerial directions to agency
 
-(1) The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the funding by way of payments under reimbursement agreements and tailored agreements must be made available to registered community housing providers and HNZ, including—
+(1) The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the funding by way of payments under reimbursement agreements and tailored agreements must be made available to registered community housing providers and Kāinga Ora–Homes and Communities, including—
 
 - (a) the type of housing units that may be funded during any specified period of time; or
 - (b) the number of housing units that may be funded during any specified period of time; or
@@ -2639,6 +2603,7 @@ The functions of the agency include the following:
 <details><summary>Amendment history</summary>
 
 - Section 102: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 102(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 102(1): amended, on 28 May 2015, by [section 8(1)(a)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(1)(a): amended, on 28 May 2015, by [section 8(1)(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(1)(b): amended, on 28 May 2015, by [section 8(1)(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
@@ -2838,7 +2803,7 @@ The assessable income of an applicable person is the agency's estimate of the pe
 (1) For the purposes of [section 108](#DLM6090031), a person's weekly income includes—
 
 - (a) the appropriate weekly proportion of any periodical payment, whether capital or not, made to the person on a regular basis by any other person for income-related purposes and used by the person for income-related purposes; and
-- (b) the appropriate weekly proportion of the value of any goods, service, transport, or accommodation (other than accommodation provided by HNZ or a registered community housing provider) supplied to the person on a regular basis by any other person.
+- (b) the appropriate weekly proportion of the value of any goods, service, transport, or accommodation (other than accommodation provided by Kāinga Ora–Homes and Communities or a registered community housing provider) supplied to the person on a regular basis by any other person.
 
 (2) A person's weekly income includes contributions from additional residents to the extent only required by the calculation mechanism.
 
@@ -2849,6 +2814,7 @@ The assessable income of an applicable person is the agency's estimate of the pe
 <details><summary>Amendment history</summary>
 
 - Section 109: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 109(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -3185,7 +3151,7 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
   - (ii) calculate the income-related rent for the tenant as being equal to the market rent from time to time for the social housing:
 - (b) to the extent that the tenant is a prospective tenant only,—
   - (i) suspend the process of determining whether the tenant is eligible to be allocated social housing; or
-  - (ii) suspend the process of determining whether the tenant is eligible to be referred or allocated to HNZ or any registered community housing provider; or
+  - (ii) suspend the process of determining whether the tenant is eligible to be referred or allocated to Kāinga Ora–Homes and Communities or any registered community housing provider; or
   - (iii) decline the tenant's application to become a tenant of social housing:
 - (c) to the extent that the tenant is an existing tenant only,—
   - (i) treat the tenant as having had a change in circumstances (and the date of change in circumstances) on the basis of its own understanding of the circumstances; or
@@ -3196,6 +3162,7 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
 <details><summary>Amendment history</summary>
 
 - Section 123: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 123(2)(b)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -3357,7 +3324,7 @@ For the purpose of [section 74(3)](#DLM6089247), [94(2)](#DLM6089284), or [127(2
 - (b) assessing the eligibility of prospective tenants to be allocated social housing:
 - (c) reviewing the eligibility of tenants to be or continue to be allocated social housing, or reviewing the eligibility of a tenant under [section 117](#DLM6091004) or the housing needs of a tenant under [section 118](#DLM6091005):
 - (d) operating a waiting list of tenants who have been assessed as being eligible for social housing, but who have yet to be allocated, assigned, or let social housing or particular social housing:
-- (e) providing the results of its assessments of eligibility and housing needs to HNZ or registered community housing providers:
+- (e) providing the results of its assessments of eligibility and housing needs to Kāinga Ora–Homes and Communities or registered community housing providers:
 - (f) referring or allocating prospective tenants to social housing providers.
 
 (3) Nothing in this section affects the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
@@ -3365,6 +3332,7 @@ For the purpose of [section 74(3)](#DLM6089247), [94(2)](#DLM6089284), or [127(2
 <details><summary>Amendment history</summary>
 
 - Section 129: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 129(2)(e): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -3572,13 +3540,13 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
   - (i) an employee of the agency; or
   - (ii) engaged by the agency under a contract for services providing for the person to exercise that power.
 
-(2) Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department, HNZ, or the Corporation, or to an employee of the department, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department or Kāinga Ora–Homes and Communities, or to an employee of the department, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
 (3) A power that has been delegated in accordance with subsection (2) may, with the consent of the agency, be delegated,—
 
 - (a) by the chief executive of a department, to a departmental agency or an employee of that department or departmental agency:
-- (b) by HNZ, to the Corporation, or an employee of HNZ or the Corporation:
-- (c) by the Corporation, to an employee of the Corporation:
+- (b) by Kāinga Ora–Homes and Communities, to an employee of Kāinga Ora–Homes and Communities:
+- (c) *\[Repealed\]*
 - (d) by an employee of the agency, to another employee of the agency.
 
 (4) If the agency delegates a power under this Part, the calculation mechanism, or [Schedule 3](#DLM270335) (not being a power referred to in subsection (1)(a)) to a body corporate engaged by the agency under a contract for services,—
@@ -3591,6 +3559,9 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 137: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 137(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 137(3)(b): replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 137(3)(c): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -4056,7 +4027,7 @@ In any case where a third party deducts, under a deduction notice, any money pay
 
 #### 156 Transitional arrangements for certain tenants
 
-(1) This section and [Schedule 3](#DLM270335) apply to a tenant of HNZ if, but for the provisions of that schedule,—
+(1) This section and [Schedule 3](#DLM270335) apply to a tenant of Kāinga Ora–Homes and Communities if, but for the provisions of that schedule,—
 
 - (a) the rent that the tenant would be required to pay for the first rent period commencing on or after the appointed day—
 
@@ -4069,6 +4040,7 @@ would be greater than—
 <details><summary>Amendment history</summary>
 
 - Section 156: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 156(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -4080,7 +4052,7 @@ For the purposes of [section 156](#DLM6091162) and [Schedule 3](#DLM270335),—
 
 - (a) the agency may, with the consent of the applicable persons concerned, give the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) details of—
   - (i) those persons' assessable incomes and the components of those incomes, and their cash assets, as supplied—
-    - (A) to the company under [section 43(1)](#DLM269805); or
+    - (A) *\[Repealed\]*
     - (B) to the agency for the purpose of [section 104(1)](#DLM6090026); and
   - (ii) the weekly market rent in relation to the housing; and
   - (iii) the dates of the beginning and end of the rent period in respect of the housing that commenced immediately prior to the appointed day; and
@@ -4093,6 +4065,7 @@ For the purposes of [section 156](#DLM6091162) and [Schedule 3](#DLM270335),—
 
 - Section 157: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 157(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 157(a)(i)(A): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -5236,13 +5209,14 @@ The period of 52 weeks is prescribed for the purposes of [section 113](#DLM60900
 
 <a id="DLM270335"></a>
 
-## Schedule 3 Transitional matters relating to certain HNZ tenants
+## Schedule 3 Transitional matters relating to certain Kāinga Ora–Homes and Communities tenants
 
-[s 54](#DLM269846)
+[s 156](#DLM6091162)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: added, on 9 August 2000, by [section 6](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57866) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Schedule 3 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 heading: amended, on 14 April 2014, by [section 24(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -5253,19 +5227,19 @@ The period of 52 weeks is prescribed for the purposes of [section 113](#DLM60900
 
 In this schedule, unless the context otherwise requires,—
 
-**55+ rent protection programme** means the programme for the protection of rents applied by the company on and after 1 July 1995 to any tenant of HNZ housing who on that day—
+**55+ rent protection programme** means the programme for the protection of rents applied by Kāinga Ora–Homes and Communities on and after 1 July 1995 to any tenant of Kāinga Ora housing who on that day—
 
 - (a) did not qualify for the tenure protection allowance; and
 - (b) had been a tenant of that housing continuously since at least 30 July 1991; and
 - (c) either was, or had a spouse or partner who was, aged 55 or more
 
-**accommodation assistance**, in relation to any HNZ housing, means accommodation benefit, accommodation supplement, tenure protection allowance, or special transfer allowance, payable in respect of that housing
+**accommodation assistance**, in relation to any Kāinga Ora housing, means accommodation benefit, accommodation supplement, tenure protection allowance, or special transfer allowance, payable in respect of that housing
 
 **accommodation benefit** means an accommodation benefit under [regulation 9](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260316) of the Student Allowances Regulations 1998
 
 **accommodation supplement** means an accommodation supplement under [section 65](../2018/32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018
 
-**affected tenant** means a tenant of HNZ housing to whom this schedule (by virtue of [section 156(1)](#DLM6091162)) applies
+**affected tenant** means a tenant of Kāinga Ora housing to whom this schedule (by virtue of [section 156(1)](#DLM6091162)) applies
 
 **special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that programme is saved by [section 11](../2018/32-social-security-act-2018.md#DLM6783131) and [clause 21 of Schedule 1](../2018/32-social-security-act-2018.md#DLM6784321) of the Social Security Act 2018)
 
@@ -5273,8 +5247,11 @@ In this schedule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 **55+ rent protection programme**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 1 **55+ rent protection programme** paragraph (c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 3 clause 1 **accommodation assistance**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 1 **accommodation supplement**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 3 clause 1 **affected tenant**: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 1 **affected tenant**: amended, on 14 April 2014, by [section 24(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 1 **special transfer allowance**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
@@ -5286,7 +5263,7 @@ In this schedule, unless the context otherwise requires,—
 
 (1) This clause applies to an affected tenant who, immediately before the appointed day, was receiving in respect of the housing a tenure protection allowance or special transfer allowance that the tenant was entitled to receive.
 
-(2) The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any) calculated under subclause (3).
+(2) The income-related rent for any Kāinga Ora housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any) calculated under subclause (3).
 
 (3) The rebate is the amount (if any) by which—
 
@@ -5300,6 +5277,7 @@ exceeds—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 2(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 2(2): amended, on 14 April 2014, by [section 24(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -5310,7 +5288,7 @@ exceeds—
 
 (1) This clause applies to an affected tenant who, immediately before the appointed day, was receiving, and was entitled to receive, the protection of the 55+ rent protection programme.
 
-(2) The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
+(2) The income-related rent for any Kāinga Ora housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
 
 - (a) calculated under subclause (3); and
 - (b) where appropriate, reduced under subclause (4).
@@ -5330,6 +5308,7 @@ exceeds—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 3(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 3(2): amended, on 14 April 2014, by [section 24(4)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 3(3)(a): amended, on 14 April 2014, by [section 24(4)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 3(4): amended, on 14 April 2014, by [section 24(5)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -5345,7 +5324,7 @@ exceeds—
 
 - (a) the income-related rent for the housing must be calculated by applying the calculation mechanism (capped at the market rent for the housing), if—
   - (i) not all the applicable persons have consented for the purposes of [section 157](#DLM6091163); or
-  - (ii) the company is satisfied that the tenant is an affected tenant because of receiving more than the amount of accommodation assistance to which the tenant was entitled:
+  - (ii) Kāinga Ora–Homes and Communities is satisfied that the tenant is an affected tenant because of receiving more than the amount of accommodation assistance to which the tenant was entitled:
 - (b) in any other case, the income-related rent for the housing must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
   - (i) calculated under subclause (2); and
   - (ii) where appropriate, reduced under subclause (3).
@@ -5367,6 +5346,7 @@ exceeds—
 
 - Schedule 3 clause 4(1)(a): amended, on 14 April 2014, by [section 24(7)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(1)(a)(i): amended, on 14 April 2014, by [section 24(8)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(1)(a)(ii): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 4(1)(b): amended, on 14 April 2014, by [section 24(7)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(2)(a): amended, on 14 April 2014, by [section 24(7)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(3): amended, on 14 April 2014, by [section 24(9)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -5380,36 +5360,46 @@ exceeds—
 
 (1) [Clauses 2 to 4](#DLM270353) cease to apply to a tenant who—
 
-- (a) ceases to occupy the HNZ housing in respect of which the rebate applied (otherwise than by beginning to occupy replacement social housing); or
+- (a) ceases to occupy the Kāinga Ora housing in respect of which the rebate applied (otherwise than by beginning to occupy replacement social housing); or
 - (b) in the case of a sole tenant, dies.
 
-(2) In subclause (1)(a), **replacement social housing**, in relation to any HNZ housing in respect of which a rebate applied, means any HNZ housing a tenancy of which replaced—
+(2) In subclause (1)(a), **replacement social housing**, in relation to any Kāinga Ora housing in respect of which a rebate applied, means any Kāinga Ora housing a tenancy of which replaced—
 
 - (a) a tenancy of that housing; or
-- (b) a tenancy of some other HNZ housing that was replacement HNZ housing in relation to that housing.
+- (b) a tenancy of some other Kāinga Ora housing that was replacement Kāinga Ora housing in relation to that housing.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 5(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 5(1)(a): amended, on 14 April 2014, by [section 24(11)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 5(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 5(2): amended, on 14 April 2014, by [section 24(12)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 5(2)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM5772965"></a>
 
-## Schedule 4 Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+## Schedule 4 Transitional, savings, and related provisions
 
 [s 3A](#DLM5770785)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4: inserted, on 28 November 2013, by [section 26](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646467) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 4 heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM5772966"></a>
 
-## Part 1 Transitional and savings provisions
+## Part 1 Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM5772967"></a>
 
@@ -5589,7 +5579,13 @@ may be commenced (after completion of the review process referred to in [clause 
 
 <a id="DLM5773101"></a>
 
-## Part 2 Transitional provisions relating to transfer of employees of Corporation to agency
+## Part 2 Transitional provisions relating to transfer of employees of Corporation to agency: Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM5773102"></a>
 
@@ -5658,7 +5654,13 @@ No claim for breach of contract lies against HNZ, the Corporation, the agency, o
 
 <a id="DLM5773111"></a>
 
-## Part 3 Transitional and savings regulations
+## Part 3 Transitional and savings regulations relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 3 heading: replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM5773112"></a>
 
@@ -5681,6 +5683,28 @@ No claim for breach of contract lies against HNZ, the Corporation, the agency, o
 - (c) provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
 
 (4) No regulations made under this clause may be made, or continue in force, after the close of 14 April 2017.
+
+<a id="LMS262660"></a>
+
+## Part 4 Transitional, savings, and related provision relating to Kāinga Ora–Homes and Communities Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 4: inserted, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+<a id="LMS262659"></a>
+
+#### 21 References to Housing Restructuring and Tenancy Matters Act 1992
+
+Every reference in any enactment and in any document to the Housing Restructuring and Tenancy Matters Act 1992 must, unless the context otherwise provides, be read as a reference to the [Public and Community Housing Management Act 1992](#DLM269427).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 21: inserted, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 **Housing New Zealand Limited Vesting Order 1993**
 
@@ -5716,7 +5740,7 @@ Date of notification in *Gazette*: 24 June 1993.
 
 ### 1 General
 
-This is a reprint of the Housing Restructuring and Tenancy Matters Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Public and Community Housing Management Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -5727,6 +5751,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134), [32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
@@ -5740,8 +5766,6 @@ Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contra
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-[Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016](../2016/5-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6737602) (2016 No 5)
-
 [Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481202) (2015 No 50)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
@@ -5751,8 +5775,6 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 [Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) (2013 No 97)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
@@ -5765,8 +5787,6 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
-
-Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 War Pensions Amendment Act 2003 (2003 No 18): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
