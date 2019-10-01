@@ -9,11 +9,19 @@ assent: "2008-06-27"
 
 # Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/46/en/2008-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/46/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 **Assent:** 27 June 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,6 +45,12 @@ This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Ac
 - (b) [section 33(1)](#DLM1107536) and the [Schedule](#DLM1107538), in so far as they relate to the amendments to [clause 25](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104816) of Schedule 1 of the principal Act.
 
 (4) The rest of this Act comes into force on 1 August 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 4(4) brought into force, on 1 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/196-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#LMS235306) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 Commencement Order 2019 (LI 2019/196).
+
+</details>
 
 <a id="DLM1106393"></a>
 
@@ -417,7 +431,7 @@ The following section is inserted after [section 324](../2001/49-injury-preventi
 
 (2) The amendments set out in the [Schedule](#DLM1107538) that relate to [clauses 33 to 36](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104832) and [clause 43](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104879) of Schedule 1 of the principal Act apply only in respect of claimants whose incapacity commenced on or after the commencement of this section.
 
-(3) The amendments set out in the [Schedule](#DLM1107538) that relate to [clauses 42(1)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104874) and (2), [47(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104891), [49](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104895), and [51](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105402) of Schedule 1 of the principal Act apply only in respect of—
+(3) The amendments set out in the [Schedule](#DLM1107538) that relate to [clauses 42(1)(c) and (2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104874), [47(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104891), [49](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104895), and [51](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105402) of Schedule 1 of the principal Act apply only in respect of—
 
 - (a) claimants who are entitled to the relevant weekly compensation on or after the commencement of this section; and
 - (b) weekly compensation payable for a period beginning on or after the commencement of this section.
@@ -751,22 +765,20 @@ Insert after clause 55:
 
 Omit “were” and substitute “is”.
 
-**Legislative history**
+**Reprints notes**
 
-2007-11-22 Introduction (Bill 170–1)
+### 1 General
 
-2007-12-11 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2008-05-27 Reported from Transport and Industrial Relations Committee (Bill 170–2)
+### 2 Legal status
 
-2008-06-17 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2008-06-24 Committee of the whole House
+### 3 Editorial and format changes
 
-2008-06-25 Reported from committee of the whole House (Bill 170–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2008-06-26 Third reading
+### 4 Amendments incorporated in this reprint
 
-2008-06-27 Royal assent
-
-This Act is administered by the Department of Labour.
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/196-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#LMS235302) (LI 2019/196)
