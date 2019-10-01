@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 12 November 2018
 
@@ -549,8 +549,8 @@ In this Part, unless the context otherwise requires,—
 - (c) Ministry of Education:
 - (d) Ministry of Health:
 - (e) any DHB (that is, an organisation established as a district health board by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000):
-- (f) Housing New Zealand Corporation:
-- (g) every registered community housing provider (as defined in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992):
+- (f) Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171):
+- (g) every registered community housing provider (as defined in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992):
 - (h) the part of the Ministry of Business, Innovation, and Employment referred to as Immigration New Zealand:
 - (i) Ministry of Justice:
 - (j) New Zealand Police:
@@ -562,6 +562,13 @@ In this Part, unless the context otherwise requires,—
 
 - (a) has experienced, is experiencing, or may experience family violence (even if no offence involving the violence was, is, or is to be admitted or prosecuted); or
 - (b) is, has been, or may be affected by family violence (even if no offence involving the violence was, is, or is to be admitted or prosecuted).
+
+<details><summary>Amendment history</summary>
+
+- Section 19 **specified government agency** paragraph (f): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 19 **specified government agency** paragraph (g): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 ### Information requests, use, and disclosure
 
@@ -5482,5 +5489,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
