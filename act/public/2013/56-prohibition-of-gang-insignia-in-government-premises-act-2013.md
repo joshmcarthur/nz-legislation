@@ -9,11 +9,19 @@ assent: "2013-08-12"
 
 # Prohibition of Gang Insignia in Government Premises Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2013-08-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 **Assent:** 12 August 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -88,7 +96,7 @@ In this Act, unless the context otherwise requires,—
   - (xxxii) Tribal Huk:
   - (xxxiii) Tribesmen MC:
   - (xxxiv) Tyrants MC; or
-- (b) identified in regulations made under section 5
+- (b) identified in regulations made under [section 5](#DLM4301619)
 
 **gang insignia**—
 
@@ -104,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (c) includes the grounds of—
   - (i) any public hospital or health facility that is owned by, or is under the control of, a district health board; and
   - (ii) any public swimming pool or aquatic centre that is owned by, or is under the control of, a local authority; but
-- (d) excludes any residential dwelling that is owned by, or is under the control of, Housing New Zealand Corporation or a local authority
+- (d) excludes any residential dwelling that is owned by, or is under the control of, Kāinga Ora–Homes and Communities or a local authority
 
 **integrated school** has the same meaning as in [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
@@ -125,6 +133,12 @@ In this Act, unless the context otherwise requires,—
 **State school** has the same meaning as in [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **structure** includes a temporary structure, a movable structure, a structure for the storage of machinery or chattels, and a structure for the containment of animals.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **Government premises** paragraph (d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM4301619"></a>
 
@@ -209,22 +223,20 @@ Only a constable may file a charging document for an offence against this Act.
 
 2009 No 1 (L) [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md)
 
-**Legislative history**
+**Reprints notes**
 
-2012-06-28 Introduction (Bill 33–1)
+### 1 General
 
-2012-08-29 First reading and referral to Law and Order Committee
+This is a reprint of the Prohibition of Gang Insignia in Government Premises Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-03-20 Reported from Law and Order Committee (Bill 33–2)
+### 2 Legal status
 
-2013-05-15 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-06-12 Committee of the whole House
+### 3 Editorial and format changes
 
-2013-07-10 Reported from Committee of the whole House (Bill 33–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-08-07 Third reading
+### 4 Amendments incorporated in this reprint
 
-2013-08-12 Royal assent
-
-This Act is administered by the Ministry of Justice.
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
