@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 16 November 2009
 
@@ -6425,7 +6425,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
   - (iv) New Zealand Police:
   - (v) Land Transport New Zealand:
   - (vi) Department of Building and Housing:
-  - (vii) Housing New Zealand Corporation:
+  - (vii) Kāinga Ora–Homes and Communities:
   - (viii) Department of Corrections:
   - (ix) any government agency established in substitution for, or set up to take over any relevant function of, the departments and agencies listed in subparagraphs (i) to (viii):
 - (b) education providers, in relation only to enrolled students not in compulsory education:
@@ -6441,6 +6441,12 @@ The persons and bodies who may be required by certificate under [section 274](#D
 - (l) in relation to a person whose location is being sought, the person’s employer or former employer.
 
 1987 No 74 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 275(a)(vii): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 ### Powers of entry, inspection, etc
 
@@ -13789,6 +13795,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 [Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206945) (2019 No 24)
 
