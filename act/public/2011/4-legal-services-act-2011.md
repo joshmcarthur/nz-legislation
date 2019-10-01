@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 11 April 2011
 
@@ -297,8 +297,8 @@ Legal aid may be granted in respect of the following criminal matters:
 - (f) proceedings before the Waitangi Tribunal:
 - (g) proceedings before the Social Security Appeal Authority:
 - (h) proceedings before the Tenancy Tribunal:
-- (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
-- (ia) proceedings before any body established under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under [sections 132 to 135](../1992/76-housing-restructuring-act-1992.md#DLM6091027) of that Act or proceedings before any body established under that Act to hear appeals under [sections 183 to 188](../1992/76-housing-restructuring-act-1992.md#DLM6091713) of that Act:
+- (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Public and Community Housing Management Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
+- (ia) proceedings before any body established under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under [sections 132 to 135](../1992/76-housing-restructuring-act-1992.md#DLM6091027) of that Act or proceedings before any body established under that Act to hear appeals under [sections 183 to 188](../1992/76-housing-restructuring-act-1992.md#DLM6091713) of that Act:
 - (j) proceedings before the Immigration and Protection Tribunal, as established by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in [sections 194(1)](../2009/51-immigration-act-2009.md#DLM1440904) and [195](../2009/51-immigration-act-2009.md#DLM1440906) of that Act, or against liability for deportation arising under [section 162](../2009/51-immigration-act-2009.md#DLM1440850) of that Act:
 - (k) the processing, under [Part 5](../2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009, of any claim for recognition as a refugee or a protected person:
 - (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
@@ -362,7 +362,9 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 7(1)(i): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 7(1)(ia): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -4035,6 +4037,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775)
 
