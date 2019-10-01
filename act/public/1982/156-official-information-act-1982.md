@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 17 December 1982
 
@@ -1559,8 +1559,6 @@ Government Communications Security Bureau
 
 Health Research Council of New Zealand
 
-Housing New Zealand Limited
-
 Kordia Group Limited
 
 Landcorp Farming Limited
@@ -1693,7 +1691,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Higher Salaries Commission: repealed, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Schedule 1 Hop Marketing Committee: repealed, on 15 August 1991, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/130-official-information-order-1991.md) of the Official Information Order 1991 (SR 1991/130).
 - Schedule 1 Hospital Boards: repealed, on 1 December 2006, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2006/321-official-information-act-schedule-1-order-2006.md#DLM413362) of the Official Information Act (Schedule 1) Order 2006 (SR 2006/321).
-- Schedule 1 Housing New Zealand Limited: inserted, on 4 June 1999, by [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655) of the Housing Restructuring Act 1992 (1992 No 76).
+- Schedule 1 Housing New Zealand Limited: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Human Rights Commission: repealed, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Industries Development Commission: repealed, on 13 June 1987, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) of the Temporary Safeguard Authorities Act 1987 (1987 No 88).
 - Schedule 1 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
@@ -1902,6 +1900,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
@@ -2057,8 +2057,6 @@ Human Rights Act 1993 (1993 No 82): [section 145](../1993/82-human-rights-act-19
 [Official Information Amendment Act 1993](../1993/36-official-information-amendment-act-1993.md#DLM299181) (1993 No 36)
 
 Electricity Act 1992 (1992 No 122): [section 56(1)](../1992/122-electricity-act-1992.md#DLM282825)
-
-Housing Restructuring Act 1992 (1992 No 76): [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655)
 
 Racing Amendment Act 1992 (1992 No 41): section 41
 
