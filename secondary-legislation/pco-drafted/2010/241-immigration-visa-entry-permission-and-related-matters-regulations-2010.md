@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 Anand Satyanand, Governor-General
 
@@ -74,7 +74,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **civilian component** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
-**crew ETA** means an electronic travel authority that is required to be held by a person under regulation 23C
+**crew ETA** means an electronic travel authority that is required to be held by a person under [regulation 23C](#LMS261797)
 
 **cruise ship** means a ship that is a commercial craft and that is carrying primarily passengers between any foreign port and New Zealand
 
@@ -122,9 +122,9 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **temporary entry class visa waiver** has the meaning given in [regulation 26AAD(3)](#LMS226706)
 
-**transit ETA** means an electronic travel authority that is required to be held by a transit passenger under regulation 23B
+**transit ETA** means an electronic travel authority that is required to be held by a transit passenger under [regulation 23B](#LMS261796)
 
-**traveller ETA** means an electronic travel authority that is required to be held by a person under regulation 23D
+**traveller ETA** means an electronic travel authority that is required to be held by a person under [regulation 23D](#LMS261798)
 
 **visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004.
 
@@ -666,53 +666,14 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 #### 16 People to whom waiver of requirement for transit visa applies
 
-The following people are not required to apply for or obtain a transit visa before travelling to and being in New Zealand as a transit passenger:
+The requirement to hold a transit visa before travelling to and being in New Zealand as a transit passenger is waived for a person described in [Schedule 1](#LMS261948) if—
 
-- (a) a person who holds a current visa of another class granted under the Act:
-- (b) a person whose immediate or ultimate destination after transiting through New Zealand is Australia and he or she holds a current visa issued by the Government of Australia to enter Australia:
-- (c) a person who is a citizen of any of the following countries:
-  - (i) Bahamas:
-  - (ii) Bermuda:
-  - (iii) Bolivia:
-  - (iv) Colombia:
-  - (v) Costa Rica:
-  - (vi) Ecuador:
-  - (vii) Federated States of Micronesia:
-  - (viii) Indonesia:
-  - (ix) Kiribati:
-  - (x) Nauru:
-  - (xi) Palau:
-  - (xii) Panama:
-  - (xiii) Papua New Guinea:
-  - (xiv) Paraguay:
-  - (xv) Peru:
-  - (xvi) Philippines:
-  - (xvii) Republic of the Marshall Islands:
-  - (xviii) Samoa:
-  - (xix) Solomon Islands:
-  - (xx) Thailand:
-  - (xxi) Tonga:
-  - (xxii) Tuvalu:
-  - (xxiii) Vanuatu:
-  - (xxiv) Venezuela:
-- (d) any of the following people:
-  - (i) citizens of Australia and people who hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
-  - (ii) British citizens and British passport holders who produce evidence of the right to reside permanently in the United Kingdom:
-  - (iii) members of, or any person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the Antarctica Act 1960) or any person to whom section 5 of that Act applies:
-  - (iv) members of a visiting force (including members of the civilian component of the visiting force) and crew members of any craft transporting a visiting force:
-  - (v) residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports:
-  - (va) residents of Macau travelling on Macau Special Administrative Region passports:
-  - (vi) permanent residents of Taiwan travelling on Taiwanese passports:
-  - (vii) people who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946 or the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947:
-  - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162).
-- (e) *\[Revoked\]*
+- (a) they meet the condition of holding a valid ETA in accordance with [Part 4A](#LMS261812); or
+- (b) that condition does not apply.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16: amended, on 7 May 2015, by [section 113(2)](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM6419119) of the Immigration Amendment Act 2015 (2015 No 48).
-- Regulation 16(d): substituted, at 2 am on 29 November 2010, by [regulation 17](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324704) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 16(d)(va): inserted, on 30 June 2014, by [regulation 4](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095707) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
-- Regulation 16(e): revoked, on 6 April 2015, by [regulation 12(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Regulation 16: replaced, on 1 October 2019, by [regulation 6](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210044) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -736,7 +697,10 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 #### 18 People to whom waiver of requirement for visa permitting travel to New Zealand applies
 
-(1) The requirement to hold a visa permitting travel to New Zealand is waived for the people described in [Schedule 2](#DLM3148162).
+(1) The requirement to hold a visa permitting travel to New Zealand is waived for a person described in [Schedule 2](#DLM3148162) if—
+
+- (a) they meet the condition of holding a valid ETA in accordance with [Part 4A](#LMS261812); or
+- (b) that condition does not apply.
 
 (1A) *\[Revoked\]*
 
@@ -752,6 +716,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(1): replaced, on 1 October 2019, by [regulation 7](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210045) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 18(1A): revoked, on 6 April 2015, by [regulation 12(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
@@ -1031,6 +996,293 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 </details>
 
+<a id="LMS261812"></a>
+
+## Part 4A Electronic travel authorities (ETAs)
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+### Requirements to hold ETA
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261796"></a>
+
+#### 23B Requirement for visa waiver transit passengers to hold transit ETA or traveller ETA
+
+It is a condition of a transit visa waiver under [regulation 16](#DLM3148138) that the person hold a transit ETA or traveller ETA before travelling to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23B: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261797"></a>
+
+#### 23C Requirement for certain visa waiver crew to hold crew ETA
+
+It is a condition of a visa waiver under [regulation 18](#DLM3148141) that the following persons hold a crew ETA before travelling to New Zealand:
+
+- (a) cruise ship crew travelling in the ordinary course of business of the ship:
+- (b) aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service:
+- (c) positioning crew.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23C: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261798"></a>
+
+#### 23D Requirement for other visa waiver travellers to hold traveller ETA
+
+Unless [regulation 23C](#LMS261797) applies, it is a condition of a visa waiver under [regulation 18](#DLM3148141) that the person hold a traveller ETA before travelling to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23D: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261799"></a>
+
+#### 23E Exceptions to requirement to hold ETA
+
+[Regulations 23B to 23D](#LMS261796) do not apply to—
+
+- (a) a citizen of Australia; or
+- (b) a person described in item 6 or 7 of [Schedule 1](#LMS261948); or
+- (c) a person described in item 3 or 4 of [Schedule 2](#DLM3148162).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23E: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261800"></a>
+
+#### 23F Same ETA valid for more than 1 trip
+
+A person may travel to New Zealand more than once under the same valid ETA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23F: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261801"></a>
+
+#### 23G More than 1 ETA may be held at a time
+
+To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more ETAs of different types, that are valid for different or overlapping periods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23G: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+### ETA requests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261803"></a>
+
+#### 23H ETA request must be made electronically
+
+(1) A request for an ETA must be made—
+
+- (a) by means of one of the following that is made available and maintained by or on behalf of the Department for that purpose:
+  - (i) an Internet site; or
+  - (ii) a software application that is designed to be used on a mobile device; and
+- (b) using an electronic form provided on the Internet site or the software application that allows a person to submit the information required under [regulation 23I](#LMS261804).
+
+(2) However, if a request for a crew ETA is made on behalf of a person by a carrier or a carrier’s representative, the request—
+
+- (a) is not required to be made on the Internet site or the software application; but
+- (b) must be made in accordance with the process described in the memorandum of understanding required under [regulation 23J](#LMS261805); and
+- (c) must meet the requirements of [regulation 23I](#LMS261804).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23H: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261804"></a>
+
+#### 23I Requirements for ETA request
+
+(1) A request for an ETA must—
+
+- (a) be completed in English; and
+- (b) contain the following information about the person who is required to hold the ETA, if the information is required by the electronic form:
+  - (i) their full name as shown in their passport or United Nations laissez-passer:
+  - (ii) any previous name and any other name that they may be, or may have been, known by:
+  - (iii) their date and place of birth:
+  - (iv) their gender:
+  - (v) their nationality:
+  - (vi) the details of their passport or United Nations laissez-passer, including the passport or laissez-passer number, the issuing country (if applicable), the issue date, and the expiry date:
+  - (vii) their national identity number (if applicable):
+  - (viii) whether they hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
+  - (ix) whether they have previously travelled to New Zealand:
+  - (x) whether they have previously applied for a New Zealand visa:
+  - (xi) their address, phone number, and email address (if any):
+  - (xii) any intended dates of arrival in and departure from New Zealand (if known):
+  - (xiii) whether they are planning to transit through New Zealand:
+  - (xiv) their mode of transport to New Zealand (if known):
+  - (xv) any booking references related to the intended travel (if applicable):
+  - (xvi) declarations about their criminal conviction history and any removals, exclusions, or deportations from any country:
+  - (xvii) a declaration about whether the purpose of the travel is to seek medical consultation or treatment:
+  - (xviii) a photograph of their head:
+  - (xix) if the request is made by the person’s agent (which may include a carrier or a carrier’s representative), the full name, date of birth (if applicable), passport or United Nations laissez-passer details (if applicable), industry identifiers (if applicable), and contact details of that agent:
+  - (xx) a declaration that the information provided in relation to the request is true and correct to the best of the person’s or their agent’s knowledge; and
+- (c) be accompanied by the prescribed fee (if applicable); and
+- (d) in the case of a request for a traveller ETA, be accompanied by the IVL (if applicable).
+
+(2) If the person to whom the ETA request relates holds more than 1 passport, or holds a passport as well as a United Nations laissez-passer, they may provide the details referred to in subclause (1)(vi) for—
+
+- (a) each additional passport; or
+- (b) the passport as well as the United Nations laissez-passer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23I: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261805"></a>
+
+#### 23J Crew ETA requests made by carrier or carrier’s representative
+
+(1) This regulation applies if a request for a crew ETA is made on a person’s behalf by—
+
+- (a) a carrier in respect of which the person is employed or engaged in working or providing a service in or on a craft; or
+- (b) that carrier’s representative.
+
+(2) The request may be made by the carrier or the representative only if—
+
+- (a) a memorandum of understanding in respect of ETA requests made on behalf of crew or positioning crew is in place between the carrier or the representative and the Department; and
+- (b) the request is made in accordance with the process described in that memorandum.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23J: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+### Issue or refusal of ETAs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261807"></a>
+
+#### 23K ETAs issued by immigration officer
+
+(1) After receiving an ETA request that complies with [regulation 23I](#LMS261804), an immigration officer may issue a traveller ETA, a transit ETA, or a crew ETA, in accordance with [regulations 23B to 23D](#LMS261796).
+
+(2) For the purposes of this regulation, the immigration officer may disregard—
+
+- (a) an immaterial mistake that is made with respect to the information provided for an ETA request; and
+- (b) a change in circumstances of the person who is required to hold the ETA that would result in an immaterial change to the information provided for their ETA request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23K: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261808"></a>
+
+#### 23L When immigration officer must refuse to issue ETA
+
+(1) An immigration officer must refuse to issue an ETA if—
+
+- (a) the person who is the subject of the ETA request—
+  - (i) is an excluded person; or
+  - (ii) declares that a purpose of their visit includes medical consultation or treatment; or
+  - (iii) in the case of a transit ETA, is not a person described in [Schedule 1](#LMS261948); or
+  - (iv) in the case of a traveller ETA or a crew ETA, is not a person described in [Schedule 2](#DLM3148162); or
+- (b) the passport of the person who is the subject of the ETA request is invalid; or
+- (c) in the case of a crew ETA request that is made on a person’s behalf by a carrier or a carrier’s representative, the request does not comply with the requirements of [regulation 23J](#LMS261805).
+
+(2) Subclause (1)(a)(ii) does not apply to a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23L: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+### Validity of ETA
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261810"></a>
+
+#### 23M Period of validity of ETA
+
+(1) An ETA is valid for the following period beginning on the day on which it is issued:
+
+- (a) in the case of a traveller ETA or a transit ETA, 2 years:
+- (b) in the case of a crew ETA, 5 years.
+
+(2) Subclause (1) is subject to [regulation 23N](#LMS261811).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23M: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261811"></a>
+
+#### 23N When ETA ceases to be valid
+
+(1) An ETA ceases to be valid—
+
+- (a) if the period of validity has expired; or
+- (b) for any period during which the person to whom the ETA was issued—
+  - (i) is an excluded person; or
+  - (ii) is a person a purpose of whose visit includes medical consultation or treatment; or
+  - (iii) in the case of a transit ETA, is not a person described in [Schedule 1](#LMS261948); or
+  - (iv) in the case of a traveller ETA, is not a person described in [Schedule 2](#DLM3148162); or
+  - (v) in the case of a crew ETA,—
+    - (A) is not crew or positioning crew; or
+    - (B) if the request for the crew ETA was made in accordance with [regulation 23J](#LMS261805), is not employed by, or engaged in working or providing a service in or on the craft of, the carrier or representative who made the request on the person’s behalf.
+
+(2) Subclause (1)(b)(ii) does not apply to a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23N: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
 <a id="DLM3148147"></a>
 
 ## Part 5 Entry permission
@@ -1082,7 +1334,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 The following people are exempt from the requirement to apply for entry permission and deemed to have been granted entry permission on their arrival in New Zealand:
 
-- (a) the people described in the first column of Schedule 3; and
+- (a) the people described in the first column of [Schedule 3](#DLM3148171); and
 - (b) a member of the Armed Forces (including Civil Staff) who holds a residence class visa and who, in the ordinary course of his or her duty or employment, is travelling to New Zealand on a military craft; and
 - (c) a crew member of a military craft who holds a residence class visa and who, in the ordinary course of his or her duty or employment, is transporting members of the Armed Forces to New Zealand.
 
@@ -1143,6 +1395,8 @@ A prescribed fee is imposed for the following matters:
 - (b) a person described in [Schedule 5](#DLM3463820); or
 - (c) a person applying under the Special Category for Victims of People Trafficking immigration instructions for a residence class visa or a temporary entry class visa.
 
+(1A) The exemption in subclause (1)(a) does not apply to the prescribed fees for ETA requests.
+
 (2) Despite anything to the contrary in these regulations, a prescribed fee is not payable by a Fijian citizen who applies for a transit visa.
 
 (3) Despite anything to the contrary in these regulations, a prescribed fee is not payable for—
@@ -1162,6 +1416,7 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AAB heading: amended, on 7 December 2015, by [regulation 18(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 26AAB(1A): inserted, on 1 October 2019, by [regulation 8](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210046) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 26AAB(3)(a): amended, on 25 July 2011, by [regulation 5](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812819) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
 - Regulation 26AAB(4): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 26AAB(5): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
@@ -1368,7 +1623,7 @@ The following people who arrive in New Zealand at an immigration control area ar
 
 (3) The following people are exempt from the requirements of this regulation:
 
-- (a) the people described in the first column of Schedule 3:
+- (a) the people described in the first column of [Schedule 3](#DLM3148171):
 - (b) members of the Armed Forces (including Civil Staff) acting in the ordinary course of their duty or employment who arrive on a military craft:
 - (c) crew members of a military craft carrying members of the Armed Forces (including Civil Staff):
 - (d) a person exempted by special direction.
@@ -1521,6 +1776,7 @@ The following people are exempt from the requirement to present themselves to an
 - (b) 1 or more of the requirements for applying for a second or subsequent resident visa:
 - (c) 1 or more of the requirements for varying conditions of travel for a resident visa:
 - (d) 1 or more of the requirements for notifying an expression of interest in applying for a residence class visa:
+- (da) 1 or more of the requirements for requesting or holding an ETA:
 - (e) 1 or more of the requirements for applying for entry permission:
 - (f) any matter relating to an endorsement of New Zealand citizenship in a New Zealand citizen's foreign passport.
 
@@ -1533,6 +1789,7 @@ The following people are exempt from the requirement to present themselves to an
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34(1)(da): inserted, on 1 October 2019, by [regulation 9](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210047) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 34(3): amended, at 2 am on 29 November 2010, by [regulation 32](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317350) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
@@ -1617,7 +1874,7 @@ In [clause 4](#LMS226777), **amendment regulations** means the [Immigration (Vis
 
 #### 4 Application of certain provisions respecting ETAs as of 1 July 2019
 
-A person who is required to hold an ETA on or after 1 October 2019 under regulations 23B to 23D, as inserted by [regulation 5](#DLM3148123) of the amendment regulations, may, beginning on 1 July 2019, request an ETA and, in that case,—
+A person who is required to hold an ETA on or after 1 October 2019 under [regulations 23B to 23D](#LMS261796), as inserted by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the amendment regulations, may, beginning on 1 July 2019, request an ETA and, in that case,—
 
 - (a) these regulations apply in relation to the request and the issued ETA; and
 - (b) the period of validity of the ETA begins on the date on which it is issued.
@@ -1627,6 +1884,119 @@ A person who is required to hold an ETA on or after 1 October 2019 under regulat
 - Schedule 1AA clause 4: inserted, on 1 July 2019, by [regulation 10](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210048) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
+
+<a id="LMS261948"></a>
+
+## Schedule 1 People to whom waiver of requirement for transit visa applies
+
+[r 16](#DLM3148138)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 October 2019, by [regulation 11](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210049) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS261936"></a>
+
+#### 1
+
+A person who holds a current visa of another class granted under the Act.
+
+<a id="LMS261937"></a>
+
+#### 2
+
+Citizens of Australia and people who hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia.
+
+<a id="LMS261938"></a>
+
+#### 3
+
+A person whose immediate or ultimate destination after transiting through New Zealand is Australia and who holds a current visa issued by the Government of Australia to enter Australia.
+
+<a id="LMS261939"></a>
+
+#### 4
+
+A person travelling from Australia (including a person who began their journey outside Australia).
+
+<a id="LMS261940"></a>
+
+#### 5
+
+British citizens and British passport holders who produce evidence of the right to reside permanently in the United Kingdom.
+
+<a id="LMS261941"></a>
+
+#### 6
+
+Members of, or any person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies.
+
+<a id="LMS261942"></a>
+
+#### 7
+
+Members of a visiting force (including members of the civilian component of the visiting force) and crew members of any craft transporting a visiting force.
+
+<a id="LMS261943"></a>
+
+#### 8
+
+Residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports.
+
+<a id="LMS261944"></a>
+
+#### 9
+
+Residents of Macau travelling on Macau Special Administrative Region passports.
+
+<a id="LMS261945"></a>
+
+#### 10
+
+Permanent residents of Taiwan travelling on Taiwanese passports.
+
+<a id="LMS261946"></a>
+
+#### 11
+
+People who are travelling on a United Nations laissez-passer that was issued by the Secretariat of the United Nations under the—
+
+- (a) United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
+- (b) United Nations Convention on the Privileges and Immunities of the Specialized Agencies of the United Nations, done at New York on 21 November 1947.
+
+<a id="LMS261947"></a>
+
+#### 12
+
+A citizen of any of the following countries:
+
+- (a) Bahamas:
+- (b) Bermuda:
+- (c) Bolivia:
+- (d) Colombia:
+- (e) Costa Rica:
+- (f) Ecuador:
+- (g) Federated States of Micronesia:
+- (h) Indonesia:
+- (i) Kiribati:
+- (j) Nauru:
+- (k) Palau:
+- (l) Panama:
+- (m) Papua New Guinea:
+- (n) Paraguay:
+- (o) Peru:
+- (p) Philippines:
+- (q) Republic of the Marshall Islands:
+- (r) Samoa:
+- (s) Solomon Islands:
+- (t) Thailand:
+- (u) Tonga:
+- (v) Tuvalu:
+- (w) Vanuatu:
+- (x) Venezuela:
+- (y) a country specified in item 8(1) to (54) of [Schedule 2](#DLM3148162).
 
 <a id="DLM3148160"></a>
 
@@ -1644,10 +2014,11 @@ A person who is required to hold an ETA on or after 1 October 2019 under regulat
 
 ## Schedule 2 People to whom waiver to travel to New Zealand applies
 
-[rr 16(d)(viii)](#DLM3148138), [18(1)](#DLM3148141)
+[r 18(1)](#DLM3148141), item 12(y) of [Schedule 1](#LMS261948)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 heading: amended, on 1 October 2019, by [regulation 12(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210050) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 2 heading: amended, at 2 am on 29 November 2010, by [regulation 33](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
@@ -1688,7 +2059,7 @@ Each member of a visiting force (including a member of the civilian component of
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 2 item 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
 
@@ -1712,7 +2083,7 @@ Residents of Macau travelling on Macau Special Administrative Region passports, 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5A: inserted, on 30 June 2014, by [regulation 5](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095708) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
+- Schedule 2 item 5A: inserted, on 30 June 2014, by [regulation 5](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095708) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
 
 </details>
 
@@ -1735,6 +2106,54 @@ People—
 - (b) who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the—
   - (i) United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
   - (ii) United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947.
+
+<a id="LMS262059"></a>
+
+#### 7A
+
+Cruise ship passengers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7A: inserted, on 1 October 2019, by [regulation 12(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210050) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS262063"></a>
+
+#### 7B
+
+Cruise ship crew travelling in the ordinary course of business of the ship.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7B: inserted, on 1 October 2019, by [regulation 12(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210050) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS262065"></a>
+
+#### 7C
+
+Aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7C: inserted, on 1 October 2019, by [regulation 12(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210050) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS262067"></a>
+
+#### 7D
+
+Positioning crew.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7D: inserted, on 1 October 2019, by [regulation 12(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210050) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
 
 <a id="DLM3148170"></a>
 
@@ -1802,10 +2221,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 8(10A): inserted, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
-- Schedule 2 clause 8(32A): inserted, on 21 November 2016, by [regulation 4(1)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
-- Schedule 2 clause 8(43A): inserted, on 21 November 2016, by [regulation 4(2)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
-- Schedule 2 clause 8(47): revoked, on 21 November 2016, by [regulation 4(3)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 2 item 8(10A): inserted, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
+- Schedule 2 item 8(32A): inserted, on 21 November 2016, by [regulation 4(1)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 2 item 8(43A): inserted, on 21 November 2016, by [regulation 4(2)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 2 item 8(47): revoked, on 21 November 2016, by [regulation 4(3)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
 
 </details>
 
@@ -1833,23 +2252,38 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 </details>
 
-| **Class of person** | **Type of temporary entry class visa person deemed to hold** | **Period of stay in New Zealand permitted while holding deemed visa** |
-| --- | --- | --- |
-| Crew on a ship carrying passengers, cargo, or both (in the ordinary course of business of the ship) between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; or<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| Passengers on a ship carrying passengers, cargo, or both (in the ordinary course of business of the ship) between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; or<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of subsection (6) of that section) | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
-| Aircraft crew of an aircraft on a flight between any other country and New Zealand in the course of a scheduled international service | Temporary visa | 7 days (the first day being the day on which the aircraft first arrives in New Zealand) |
-| Aircraft crew of a private or commercial aircraft on a flight between any other country and New Zealand that is not in the course of a scheduled international service | Temporary visa | 21 days (the first day being the day on which the aircraft first arrives in New Zealand) |
-| Members of a visiting force (including members of the civilian component of the visiting force) travelling to and arriving in New Zealand—<br>- (a) in the ordinary course of their duty or employment; and<br>- (b) on a military craft | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a member of the visiting force; or<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
-| Each crew member of a military craft who, in the ordinary course of his or her duty or employment, is transporting members of a visiting force (including members of the civilian component of the visiting force) to New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a crew member of a military craft transporting a visiting force; or<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
-| Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who have entered the Ross Dependency from a foreign country | Temporary visa | Duration of visit in Ross Dependency |
-| Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who—<br>- (a) have entered the Ross Dependency from a foreign country; and<br>- (b) subsequently travel to another area of New Zealand | Temporary visa | 3 months from the day of arrival in New Zealand territory other than the Ross Dependency |
-| Guests of the Government granted a visa waiver to travel to New Zealand by special direction | Temporary visa | 3 months (the first day being the day of the person's arrival in New Zealand) |
+|  | **Class of person** | **Type of temporary entry class visa person deemed to hold** | **Period of stay in New Zealand permitted while holding deemed visa** |
+| --- | --- | --- | --- |
+| 1 | Cruise ship passengers who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 2 | Cruise ship crew travelling in the ordinary course of business of the ship who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 3 | Cargo ship passengers travelling between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 4 | Cargo ship crew travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 5 | Passengers or crew on a ship that is carrying passengers, cargo, or both—other than passengers or crew on another ship or vessel described in this schedule—travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 6 | Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of subsection (6) of that section) | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
+| 7 | Aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | 7 days (the first day being the day on which the aircraft first arrives in New Zealand) |
+| 8 | Aircraft crew of a private or commercial aircraft on a flight between any other country or territory and New Zealand that is not in the course of a scheduled international service | Temporary visa | 21 days (the first day being the day on which the aircraft first arrives in New Zealand) |
+| 9 | Members of a visiting force (including members of the civilian component of the visiting force) travelling to and arriving in New Zealand—<br>- (a) in the ordinary course of their duty or employment; and<br>- (b) on a military craft | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a member of the visiting force; and<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
+| 10 | Each crew member of a military craft who, in the ordinary course of his or her duty or employment, is transporting members of a visiting force (including members of the civilian component of the visiting force) to New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a crew member of a military craft transporting a visiting force; and<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
+| 11 | Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who have entered the Ross Dependency from a foreign country | Temporary visa | Duration of visit in Ross Dependency |
+| 12 | Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who—<br>- (a) have entered the Ross Dependency from a foreign country; and<br>- (b) subsequently travel to another area of New Zealand | Temporary visa | 3 months from the day of arrival in New Zealand territory other than the Ross Dependency |
+| 13 | Guests of the Government granted a visa waiver to travel to New Zealand by special direction | Temporary visa | 3 months (the first day being the day of the person's arrival in New Zealand) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
-- Schedule 3: amended, at 2 am on 29 November 2010, by [regulation 34](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317353) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 3: amended, on 1 October 2019, by [regulation 13(5)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 1: replaced, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 2: replaced, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 3: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 4: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 5: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 7: replaced, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
+- Schedule 3 item 7: amended, on 1 October 2019, by [regulation 13(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 8: inserted, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
+- Schedule 3 item 8: amended, on 1 October 2019, by [regulation 13(3)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 9: replaced, at 2 am on 29 November 2010, by [regulation 34](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317353) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 3 item 9: amended, on 1 October 2019, by [regulation 13(4)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 10: inserted, at 2 am on 29 November 2010, by [regulation 34](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317353) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 3 item 10: amended, on 1 October 2019, by [regulation 13(4)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -1916,6 +2350,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 | *Transit visa* |  |  |  |  |
 | [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application | 160 | 160 | 160 |
 |  | Transit visa application—group Chinese nationals per person | 95 | - | 95 |
+| *Electronic travel authority (ETA)* |  |  |  |  |
+| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made on an Internet site | 12 | 12 | 12 |
+| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made using a software application on a mobile device | 9 | 9 | 9 |
+| [23I(1)(c)](#LMS261804) | Request for crew ETA | 9 | 9 | 9 |
 | *Other matters—applications or requests by employers and organisations* |  |  |  |  |
 | [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 440 | - | - |
 | [26AA(da)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 5,630 | - | - |
@@ -1941,6 +2379,12 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 130 | 130 | 130 |
 | [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 150 | 150 | 150 |
 | [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 95 | 95 | 95 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 1 October 2019, by [regulation 14](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210055) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
 
 <a id="DLM3463820"></a>
 
