@@ -1,5 +1,5 @@
 ---
-title: "Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2018"
+title: "Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018"
 work: "secondary-legislation/pco-drafted/2018/172"
 number: "LI 2018/172"
 made: "2018-09-24"
@@ -8,9 +8,13 @@ gazetted: "2018-09-27"
 
 <a id="LMS83973"></a>
 
-# Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2018
+# Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/172/en/2018-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/172/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
+
+**Former title:** Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +23,18 @@ Patsy Reddy, Governor-General
 At Wellington this 24th day of September 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Order name: replaced, on 1 October 2019, by [section 34(2)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 This order is made under [sections 100](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5770797) and [159](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772911) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)—
 
@@ -31,7 +47,13 @@ This order is made under [sections 100](../../../act/public/1992/76-housing-rest
 
 #### 1 Title
 
-This order is the Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2018.
+This order is the Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: replaced, on 1 October 2019, by [section 34(2)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS83977"></a>
 
@@ -43,7 +65,13 @@ This order comes into force on 1 October 2018.
 
 #### 3 Interpretation
 
-In this order, **Act** means the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427).
+In this order, **Act** means the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS83980"></a>
 
@@ -90,26 +118,24 @@ The [Housing Restructuring and Tenancy Matters (Appointment of Agency and Regula
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS83985"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 October 2018, is made under [sections 100](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5770797) and [159](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772911) of the Housing Restructuring and Tenancy Matters Act 1992 (the **Act**). This order provides for—
-
-- the appointment of the Ministry of Housing and Urban Development as the social housing agency in respect of—
-  - the functions described in [section 101(a)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090022) of the Act and any functions set out in the Act that relate to the functions set out in section 101(a); and
-  - any powers related to those functions:
-- the appointment of the Ministry of Social Development as the social housing agency in respect of—
-  - the functions described in [section 101(a) and (b)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090022) of the Act, any functions set out in the Act that relate to the functions set out in section 101(b) or to income-related rent (or to both), any other functions set out in the Act, and any other functions under [Part 7](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089236) of the Act that are delegated to the agency; and
-  - any powers related to those functions:
-- the appointment of the Ministry of Housing and Urban Development as the regulatory authority under [Part 10](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772897) of the Act.
-
-This order also revokes an earlier order (under which the Ministry of Social Development had been appointed as the social housing agency and the Ministry of Business, Innovation, and Employment had been appointed as the regulatory authority).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2018.
 
-This order is administered by the Ministry of Housing and Urban Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136), [34(2)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689)
