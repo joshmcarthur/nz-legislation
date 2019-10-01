@@ -10,9 +10,9 @@ gazetted: "2006-09-28"
 
 # Retirement Villages (General) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry of Housing and Urban Development.
 
 Pursuant to [sections 101](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220972) and [104](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220975) of the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,9 +52,19 @@ These regulations come into force on 1 May 2007.
 
 #### 3 Interpretation
 
-(1) In these regulations, unless the context otherwise requires, **Act** means the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364).
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364)
+
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 (2) Terms defined in the Act have the same meaning in these regulations as they have in the Act, unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): replaced, on 1 October 2019, by [regulation 4](../2019/166-retirement-villages-general-amendment-regulations-2019.md#LMS230272) of the Retirement Villages (General) Amendment Regulations 2019 (LI 2019/166).
+
+</details>
 
 <a id="DLM6079700"></a>
 
@@ -1078,6 +1088,8 @@ Name of operator: \[*insert name of each operator of the village*\].
 
 Company or other registration number (if any): \[*insert registration number for each operator of the village*\].
 
+New Zealand Business Number (if any): \[*insert New Zealand Business Number of each operator of the village*\].
+
 Nature of operator: \[*describe the nature of each operator of the village, eg, company, natural person*\].
 
 Address of registered office of operator: \[*for each operator of the village, insert address, which must be a physical address in New Zealand and must not be a post office box or private bag address*\].
@@ -1114,6 +1126,7 @@ This form must be accompanied by all the things described in [section 10(2)](../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1: amended, on 1 October 2019, by [regulation 5(1)](../2019/166-retirement-villages-general-amendment-regulations-2019.md#LMS230273) of the Retirement Villages (General) Amendment Regulations 2019 (LI 2019/166).
 - Schedule 1 form 1: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -1149,6 +1162,8 @@ Fax number for village (optional): \[*insert fax number, if desired*\].
 Name of operator: \[*insert name of each operator of the village*\].
 
 Company or other registration number (if any): \[*insert registration number for each operator of the village*\].
+
+New Zealand Business Number (if any): \[*insert New Zealand Business Number of each operator of the village*\].
 
 Nature of operator: \[*describe the nature of each operator of the village, eg, company, natural person*\].
 
@@ -1189,6 +1204,12 @@ Telephone number of person completing form: \[*insert telephone number*\].
 Fax number of person completing form (optional): \[*insert fax number, if desired*\].
 
 This form must be accompanied by all of the things required by [section 13(3)(b) to (d)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220841)of the Retirement Villages Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: amended, on 1 October 2019, by [regulation 5(2)](../2019/166-retirement-villages-general-amendment-regulations-2019.md#LMS230273) of the Retirement Villages (General) Amendment Regulations 2019 (LI 2019/166).
+
+</details>
 
 <a id="DLM410588"></a>
 
@@ -1537,6 +1558,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Retirement Villages (General) Amendment Regulations 2019](../2019/166-retirement-villages-general-amendment-regulations-2019.md#LMS230261) (LI 2019/166)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
