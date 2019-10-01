@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 1 November 2007
 
@@ -11131,7 +11131,7 @@ amount, associated person, business, charitable purpose, company, council-contro
 
 (2) In this section and [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift), **community housing entity** means a trustee or company (the **entity**) whose activities involve the provision of housing or housing assistance (the **activities**), and—
 
-- (aa) the entity is a registered community housing provider under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427); and
+- (aa) the entity is a registered community housing provider under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427); and
 - (a) the activities are not carried on for the private pecuniary profit of any individual; and
 - (b) all profit is retained by the entity, or distributed or applied to—
   - (i) community housing entities that meet the requirements to derive exempt income under this section:
@@ -11168,6 +11168,7 @@ amount, charitable purpose, community housing entity, exempt income, income, inc
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42B(2): amended (with effect on 14 April 2014), on 24 February 2016, by [section 85(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569713) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(2)(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39) (as amended by the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016).
+- Section CW 42B(2)(aa): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section CW 42B(2)(c): replaced (with effect on 14 April 2014), on 24 February 2016, by [section 85(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569713) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(3): amended (with effect on 14 April 2014), on 24 February 2016, by [section 85(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569713) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(3)(a): replaced (with effect on 14 April 2014), on 24 February 2016, by [section 85(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569713) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -133384,6 +133385,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019](../../../secondary-legislation/pco-drafted/2019/204-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS232007) (LI 2019/204)
 
