@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 29 June 1974
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Corporation Act 1974: repealed, on 1 October 2019, by [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 Title
 
@@ -82,7 +88,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means HNZ or Community Housing Limited (a company that on the commencement of the [Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) was duly incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)); and
 - (b) includes any subsidiary (within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) of an existing company
 
-**HNZ** means the company within the meaning of section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992
+**HNZ** means the company within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
 
 **land** includes interests in land, and houses and buildings
 
@@ -3043,6 +3049,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 59](../2018/27-statutes-amendment-act-2018.md#DLM7227137)
 
