@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 28 September 2018
 
@@ -1212,15 +1212,17 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
 
 (1) A person is ineligible for an accommodation supplement (on the ground of the **social housing exclusion**) if the person’s accommodation costs (as defined in [section 65](#DLM6783242)) include—
 
-- (a) rent paid in respect of premises let by or on behalf of Housing New Zealand Corporation; or
+- (a) rent paid in respect of premises let by or on behalf of Kāinga Ora–Homes and Communities; or
 - (b) rent paid in respect of premises let by or on behalf of a registered community housing provider (but only if that person has been allocated those premises as social housing); or
-- (c) payments, required to be made under a mortgage security to Housing New Zealand Corporation or the Crown in right of Te Puni Kōkiri, that MSD believes are required to be made at a concessionary rate.
+- (c) payments, required to be made under a mortgage security to Kāinga Ora–Homes and Communities or the Crown in right of Te Puni Kōkiri, that MSD believes are required to be made at a concessionary rate.
 
 (2) In this section,—
 
-**registered community housing provider** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
 
-**social housing** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
+**registered community housing provider** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**social housing** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
 
 (3) In this section and [section 68](#DLM6783259),—
 
@@ -1232,6 +1234,16 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
 **tenant**, in relation to rented premises, includes a person who pays rent, whether or not the person is a party to the tenancy agreement or lease of the premises.
 
 1964 No 136 [ss 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66(1)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66(2) **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66(2) **registered community housing provider**: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66(2) **social housing**: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM6783256"></a>
 
@@ -6947,8 +6959,14 @@ An applicant or beneficiary or other person may appeal to the appeal authority a
 
 This Act does not affect appeals under other enactments to the appeal authority (or appeals in respect of determinations by the appeal authority of those appeals), for example,—
 
-- (a) appeals under [section 133](../1992/76-housing-restructuring-act-1992.md#DLM6091028), and in accordance with regulations made under [section 136](../1992/76-housing-restructuring-act-1992.md#DLM5772851), of the Housing Restructuring and Tenancy Matters Act 1992; or
+- (a) appeals under [section 133](../1992/76-housing-restructuring-act-1992.md#DLM6091028), and in accordance with regulations made under [section 136](../1992/76-housing-restructuring-act-1992.md#DLM5772851), of the Public and Community Housing Management Act 1992; or
 - (b) appeals provided for by regulations made, or deemed to have been made, under [section 92(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 402(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 ### Procedure
 
@@ -10234,7 +10252,7 @@ A person’s income excludes the following payments:
 - (h) any money paid in respect of any military decoration and received by the person as a recipient of that decoration:
 - (i) any money received by the person by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001:
 - (j) any money received by the person under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under section 386AAG or 386B of that Act:
-- (k) any income-related rent (within the meaning of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)):
+- (k) any income-related rent (within the meaning of the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)):
 - (l) any tax credit or amount received by the person under—
   - (i) [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
   - (ii) [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
@@ -10246,6 +10264,12 @@ A person’s income excludes the following payments:
 - (p) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person.
 
 1964 No 136 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (f)(i) to (xi), (xiii), (xvi), (xviii)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8(k): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM6784824"></a>
 
@@ -14466,6 +14490,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [Part 1](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206318)
 
