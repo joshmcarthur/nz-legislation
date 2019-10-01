@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 20 December 1994
 
@@ -160,6 +160,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 - (a) public ruling made under [section 91D](#DLM353800):
 - (b) private ruling made under [section 91E](#DLM353834):
+- (bb) short-process ruling made under [section 91EK](#LMS262521):
 - (c) product ruling made under [section 91F](#DLM353898):
 - (d) status ruling made under [section 91GA](#DLM354159)
 
@@ -646,7 +647,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **proscribed question** means—
 
 - (a) whether a fact is correct or exists:
-- (b) what is a person’s purpose or intention, for the purpose of any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that expressly refers to a person's purpose or intention:
+- (b) what is a person’s purpose or intention, for the purpose of any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that expressly refers to a person’s purpose or intention, other than in relation to the test of principal purpose of making taxable supplies as described in [section 91CB(3)(c)](#LMS184056):
 - (c) what is the value of a thing:
 - (d) what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice:
 - (e) a question related to research and development tax credits under [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007
@@ -756,6 +757,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **serious threat** is defined in [section 18J(2)](#LMS181163) for the purposes of that section
 
 **sex offence** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
+**short-process ruling** means a short-process ruling under [sections 91EK to 91ET](#LMS262521)
 
 **shortfall penalty** means a penalty imposed under any of [sections 141AA to 141K](#DLM356425) for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
 
@@ -1016,6 +1019,7 @@ under the tax law
 - Section 3(1) **benefit**: amended, on 31 August 2017, by [section 299(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **bill of exchange**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(4)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **binding ruling**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) **binding ruling** paragraph (bb): inserted, on 1 October 2019, by [section 5(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **binding ruling** paragraph (d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **book and document** and **book or document**: repealed, on 29 August 2011, by [section 142(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **business**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(5)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1260,6 +1264,7 @@ under the tax law
 - Section 3(1) **property or documents**: inserted, on 18 March 2019, by [section 5(46)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **proposed adjustment**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **proscribed question**: inserted, on 7 September 2010, by [section 126(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) **proscribed question** paragraph (b): amended, on 1 October 2019, by [section 5(47)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **proscribed question** paragraph (e): inserted, on 1 April 2019, by [section 24(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110335) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 3(1) **provider of digital services**: inserted, on 18 March 2019, by [section 5(48)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **provisional tax associate**: inserted, on 1 April 2017, by [section 101(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1316,6 +1321,7 @@ under the tax law
 - Section 3(1) **separated person**: repealed, on 17 October 2002 (applying on 1 December 2002), by [section 73(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **settlement**: repealed, on 21 February 2017, by [section 9(9)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **settlor**: repealed, on 21 February 2017, by [section 9(10)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **short-process ruling**: inserted, on 1 October 2019, by [section 5(59)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **shortfall penalty**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(56)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **shortfall penalty**: amended (with effect on 1 April 2005), on 21 June 2005, by [section 120(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **social security agreement**: inserted, on 18 March 2019, by [section 5(60)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -12919,7 +12925,7 @@ In this Part—
 
 #### 91CB Binding rulings on certain matters
 
-(1) The Commissioner may make a private ruling on whether a person meets the requirements of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) that affect or define the status of a person for the purposes of either or both those Acts. Examples include—
+(1) The Commissioner may make a private ruling or a short-process ruling on whether a person meets the requirements of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) that affect or define the status of a person for the purposes of either or both those Acts. Examples include—
 
 - (a) whether a person carries on business through a permanent establishment or a fixed establishment:
 - (b) whether a person is resident or non-resident:
@@ -12944,6 +12950,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Section 91CB: inserted, on 18 March 2019, by [section 55](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55380) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91CB(1): amended, on 1 October 2019, by [section 56](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145063) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91CB(2)(a): amended (with effect on 18 March 2019), on 26 June 2019, by [section 100(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91CB(3)(a): amended (with effect on 18 March 2019), on 26 June 2019, by [section 100(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91CB(3)(c): repealed (with effect on 18 March 2019), on 26 June 2019, by [section 100(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -13238,6 +13245,8 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 (1A) Subsection (1) does not apply if a taxpayer has issued the Commissioner with a notice of proposed adjustment to change the effect of a ruling previously applied by the taxpayer.
 
+(1B) For the purposes of a ruling under [section 91CB](#LMS184056), the Commissioner must apply the taxation law in relation to the status of a person, item, or matter in accordance with the ruling.
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -13247,6 +13256,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91EA(1)(a): amended, on 7 September 2010, by [section 155(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546405) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EA(1)(b): amended, on 7 September 2010, by [section 155(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546405) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EA(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 83(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EA(1B): inserted, on 1 October 2019, by [section 58](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55382) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91EA(2): repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 83(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
@@ -13467,6 +13477,206 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91EJ: replaced, on 7 September 2010, by [section 159](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546409) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+### Short-process rulings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262521"></a>
+
+#### 91EK Commissioner may make short-process rulings
+
+(1) The Commissioner may make a short-process ruling on how a taxation law applies, or would apply, to a person in relation to their particular circumstances.
+
+(2) The Commissioner may decline to make a short-process ruling if it is considered that the question asked, because of its nature or in the circumstances set out in the application, make it inappropriate for a response under a shortened process, for example, when an application—
+
+- (a) raises an issue involving an apparent gap or deficiency in policy settings:
+- (b) is directly in opposition to an existing policy of the Commissioner or technical position taken by the Commissioner:
+- (c) raises an issue that has, or would have, significant implications or wide effect as a precedent:
+- (d) fails to provide sufficient information:
+- (e) raises a question that is better answered by the Commissioner through another process.
+
+(3) The Commissioner may also decline to make a short-process ruling for a reason set out in [section 91E(3), (3B), (4), and (4A)](#DLM353834).
+
+<details><summary>Amendment history</summary>
+
+- Section 91EK: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262522"></a>
+
+#### 91EL Applying for short-process ruling
+
+(1) A person who meets the requirements of subsection (3) may apply, in their own right or on behalf of a person who is yet to come into legal existence, to the Commissioner for a short-process ruling on how a taxation law applies, or would apply, to the person in relation to a particular set of circumstances and a tax type to which the circumstances relate.
+
+(2) Two or more persons may apply jointly for a short-process ruling under subsection (1).
+
+(3) The requirements are—
+
+- (a) the person’s annual gross income for the tax year before that in which the application is made is $20,000,000 or less; and
+- (b) the person is seeking the ruling on a matter concerning a tax (other than provisional tax), duty, or levy that is expected to amount to less than $1,000,000.
+
+(4) For the purposes of subsection (3)(a),—
+
+- (a) if the person applying is part of a group of companies, the group must meet the threshold requirement:
+- (b) if persons apply jointly for a short-process ruling, each person must meet the threshold requirement:
+- (c) if a person applies for a short-process ruling on behalf of another person, the other person must meet the threshold requirement:
+- (d) if the person applying is not yet in legal existence, the person must have a reasonable expectation of meeting the threshold requirement for the tax year to which the ruling relates.
+
+(5) For the purposes of subsection (3)(b), if the expected amount is unknown, the person must state this fact in the application, and the Commissioner may then consider under [section 91EK(2)](#LMS262521) whether a short-process ruling is appropriate in the circumstances.
+
+(6) The application must meet the requirements of [section 91EO](#LMS262525).
+
+(7) The person may withdraw the application at any time by notifying the Commissioner.
+
+(8) The amounts specified in subsection (3)(a) and (b) may be varied from time to time by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 91EL: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262523"></a>
+
+#### 91EM Effect of short-process ruling
+
+(1) This section applies, despite anything in another Act, when—
+
+- (a) a short-process ruling on a taxation law applies to a person in relation to a particular set of circumstances and a tax type to which the circumstances relate; and
+- (b) the person applies the taxation law for the tax type in the way stated in the ruling.
+
+(2) The Commissioner must apply the taxation law in relation to the person, the particular circumstances, and the tax type as provided in the ruling.
+
+(3) Subsection (2) does not apply if a person has issued the Commissioner with a notice of proposed adjustment to change the effect of a ruling that the person has previously applied.
+
+<details><summary>Amendment history</summary>
+
+- Section 91EM: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262524"></a>
+
+#### 91EN Application of short-process ruling
+
+(1) A short-process ruling on a taxation law applies to a person in relation to a particular set of circumstances and a tax type to which the circumstances relate only for—
+
+- (a) the taxation law expressly referred to in the ruling; and
+- (b) the period or the tax year for which the ruling applies.
+
+(2) A short-process ruling does not apply to a person in relation to the particular circumstances and the related tax type to the extent to which—
+
+- (a) the circumstances are materially different to the circumstances described in the ruling; or
+- (b) a material omission or misrepresentation was made in connection with the application for the ruling; or
+- (c) the ruling is based on an express understanding about a future event or other matter, and the understanding subsequently proves to be materially incorrect; or
+- (d) the Commissioner stipulates a condition that is not met.
+
+<details><summary>Amendment history</summary>
+
+- Section 91EN: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262525"></a>
+
+#### 91EO Disclosure requirements
+
+An application for a short-process ruling must—
+
+- (a) identify the person applying for the ruling; and
+- (b) describe the circumstances on which the ruling is sought; and
+- (c) disclose all relevant facts and documents relating to the circumstances described; and
+- (d) state the general tax outcome in relation to which the ruling is sought.
+
+<details><summary>Amendment history</summary>
+
+- Section 91EO: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262526"></a>
+
+#### 91EP Commissioner may request further information
+
+The Commissioner may at any time request further relevant information from a person applying for a short-process ruling.
+
+<details><summary>Amendment history</summary>
+
+- Section 91EP: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262527"></a>
+
+#### 91EQ Conditions on which short-process ruling based
+
+(1) If the Commissioner considers that the correctness of a short-process ruling would depend on conditions stipulated about a future event or other matter, the Commissioner may—
+
+- (a) state the conditions on which the Commissioner bases the ruling; or
+- (b) decline to make the ruling.
+
+(2) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
+
+<details><summary>Amendment history</summary>
+
+- Section 91EQ: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262528"></a>
+
+#### 91ER Right to consultation
+
+Before the Commissioner makes a short-process ruling, the Commissioner must give the person applying for the ruling a reasonable opportunity to be consulted if the content of the proposed ruling differs from that for which the application is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 91ER: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262529"></a>
+
+#### 91ES Content and notification of short-process ruling
+
+(1) A short-process ruling must state—
+
+- (a) that it is a short-process ruling made under [section 91EK](#LMS262521); and
+- (b) the identity of the person, the taxation law, and the particular set of circumstances to which the ruling applies; and
+- (c) how the taxation law applies to the person, the circumstances, and the related tax type; and
+- (d) the period or tax year for which the ruling applies; and
+- (e) any conditions stipulated by the Commissioner.
+
+(2) The Commissioner must notify the person who applied for the ruling of the content of the ruling by sending a copy of the ruling to the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 91ES: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS262530"></a>
+
+#### 91ET Treatment of information
+
+(1) Information supplied to the Commissioner by the applicant for a short-process ruling is the factual basis on which the Commissioner makes the ruling.
+
+(2) Despite subsection (1), the Commissioner—
+
+- (a) may, as part of the process of making the ruling, inquire into the correctness or existence of the facts contained in the information supplied before making the ruling:
+- (b) is not stopped by the process of making the ruling or by the use of the information as the basis of the ruling from denying, outside the process of making the ruling or after making the ruling, the correctness or existence of the facts contained in the information supplied.
+
+<details><summary>Amendment history</summary>
+
+- Section 91ET: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
