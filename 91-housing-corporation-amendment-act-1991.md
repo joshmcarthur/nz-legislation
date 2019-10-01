@@ -9,11 +9,21 @@ assent: "1991-08-08"
 
 # Housing Corporation Amendment Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/91/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/91-housing-corporation-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/91/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 **Assent:** 8 August 1991
 
-This Act is administered in the Housing Corporation of New Zealand.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Corporation Amendment Act 1991: repealed, on 1 October 2019, pursuant to [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 An Act to amend the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
 
@@ -96,8 +106,22 @@ This Act may be cited as the Housing Corporation Amendment Act 1991, and shall b
 
 (2) Neither the Director-General of the Housing Corporation of New Zealand as Chairman of the Corporation nor any member of the Corporation shall be entitled to compensation for loss of office as Chairman or as a member.
 
-(3) Nothing in this section prevents a person who vacates office under subsection [(1)(b)](#DLM248272) of this section from being appointed under section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (as amended by section [3](#DLM248261) of this Act) as Chairperson or as a member of the Housing Corporation of New Zealand.
+(3) Nothing in this section prevents a person who vacates office under subsection (1)(b) of this section from being appointed under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (as amended by [section 3](#DLM248261) of this Act) as Chairperson or as a member of the Housing Corporation of New Zealand.
 
-(4) The persons first appointed as members of the Housing Corporation of New Zealand under section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (as substituted by section [3](#DLM248261) of this Act) shall be deemed to have taken office on the commencement of this Act.
+(4) The persons first appointed as members of the Housing Corporation of New Zealand under [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (as substituted by [section 3](#DLM248261) of this Act) shall be deemed to have taken office on the commencement of this Act.
 
-(5) The member first appointed as Chairperson of the Housing Corporation of New Zealand under section [3(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the [Housing Corporation of New Zealand Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (as substituted by section [3](#DLM248261) of this Act) shall be deemed to have taken that office on the commencement of this Act.
+(5) The member first appointed as Chairperson of the Housing Corporation of New Zealand under [section 3(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation of New Zealand Act 1974 (as substituted by [section 3](#DLM248261) of this Act) shall be deemed to have taken that office on the commencement of this Act.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Housing Corporation Amendment Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133)
