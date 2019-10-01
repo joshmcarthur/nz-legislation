@@ -9,9 +9,9 @@ assent: "1950-11-22"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 23 November 1950
 
@@ -706,8 +706,8 @@ Subject to the provisions of this Act and any other Act, and to any rules made p
 - (i) *\[Repealed\]*
 - (j) affect any liability imposed on the Māori Trustee or on a Crown Bank Account by the [Māori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); or
 - (k) affect any liability imposed on the Government Insurance Commissioner, the Government Insurance Department, or on a Crown Bank Account by the Government Life Insurance Act 1908; or
-- (l) affect any liability imposed on the State Fire Insurance General Manager or the State Fire Insurance Department or on the public revenues of New Zealand by the State Fire Insurance Act 1908 or by the Government Life Insurance Act 1908; or
-- (m) affect any liability imposed on the Housing New Zealand Corporation or on a Crown Bank Account by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md).
+- (l) affect any liability imposed on the State Fire Insurance General Manager or the State Fire Insurance Department or on the public revenues of New Zealand by the State Fire Insurance Act 1908 or by the Government Life Insurance Act 1908.
+- (m) *\[Repealed\]*
 
 (3) A certificate of the Attorney-General—
 
@@ -732,9 +732,7 @@ shall, for the purposes of this Act, be conclusive as to the matter so certified
 - Section 35(2)(j): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 35(2)(j): amended, on 1 April 1954, pursuant to [section 53(1)](../1953/95-maori-trustee-act-1953.md#DLM282964) of the Māori Trustee Act 1953 (1953 No 95).
 - Section 35(2)(k): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Section 35(2)(m): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Section 35(2)(m): amended, on 1 July 2001, pursuant to [section 50(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
-- Section 35(2)(m): amended, on 14 October 1974, pursuant to [section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 35(2)(m): repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -977,6 +975,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 9](../2018/27-statutes-amendment-act-2018.md#DLM7227090)
@@ -1040,8 +1040,6 @@ Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/jos
 Nurses Act 1977 (1977 No 53): section 61(1)(b)
 
 Crown Proceedings Amendment Act 1974 (1974 No 81)
-
-Housing Corporation Act 1974 (1974 No 19): [section 50(2), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
 
 Judicature Amendment Act 1972 (1972 No 130): [sections 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
 
