@@ -10,9 +10,9 @@ gazetted: "2016-06-09"
 
 # Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry of Housing and Urban Development.
 
 These regulations are made under [sections 138A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866584) and [138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) on the advice and with the consent of the Executive Council.
 
@@ -73,8 +73,8 @@ These regulations are the Residential Tenancies (Smoke Alarms and Insulation) Re
 
 **income-related rent tenancy** means a tenancy, other than a boarding house tenancy,—
 
-- (a) that commences before 1 July 2016 and in relation to which [section 72(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at the beginning of 1 July 2016; or
-- (b) that commences on or after 1 July 2016 and in relation to which [section 72(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at its commencement
+- (a) that commences before 1 July 2016 and in relation to which [section 72(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Public and Community Housing Management Act 1992 applies at the beginning of 1 July 2016; or
+- (b) that commences on or after 1 July 2016 and in relation to which [section 72(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Public and Community Housing Management Act 1992 applies at its commencement
 
 **manufacturer’s instructions**, in relation to any item, includes any specification, instruction, recommendation, or other information relating to the item that is provided, or otherwise made available, in any way to buyers, installers, or users of the item by or on behalf of the manufacturer of the item
 
@@ -94,6 +94,8 @@ These regulations are the Residential Tenancies (Smoke Alarms and Insulation) Re
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **income-related rent tenancy** paragraph (a): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Regulation 3(1) **income-related rent tenancy** paragraph (b): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 3(1) **NZS 4246:2006**: revoked, on 1 October 2016, by [regulation 4](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965807) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
 - Regulation 3(1) **NZS 4246:2016**: inserted, on 1 October 2016, by [regulation 4](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965807) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
 
@@ -641,48 +643,13 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 #### 23 Insulation originally installed during tenancy to have minimum *R*-values
 
-(1) The requirements set out in subclauses (3) and (6) are imposed on landlords as follows:
-
-- (a) for the purposes of [section 45(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) of the Act, on the landlord in relation to an income-related rent tenancy that commences on or after 1 July 2016 but before 1 July 2019, until the 90th day after the date of commencement of the tenancy:
-- (b) *\[Revoked\]*
-
-(2) Subclause (3) applies where, during the tenancy, any ceiling insulation is originally installed in connection with any ceiling that is at the premises.
-
-(3) When the insulation is originally installed, the insulation must, as a product, have the following *R*-value (at least):
-
-- (a) 2.9, if the premises are located in zone 1 or zone 2:
-- (b) 3.3, if the premises are located in zone 3.
-
-(4) If, in any location, the insulation is originally installed on top of other ceiling insulation, compliance with subclause (3) in respect of that location is determined using the combined *R*-values, as products, of—
-
-- (a) the insulation when it is originally installed; and
-- (b) the other insulation when it was originally installed or, if different parts of the other insulation were originally installed at different times, each different part when it was originally installed.
-
-(5) Subclause (6) applies where, during the tenancy, any underfloor insulation is originally installed in connection with any suspended floor that is at the premises.
-
-(6) When the insulation is originally installed, the insulation must, as a product, have the *R*-value of 1.3 (at least).
-
-(7) If, in any location, the insulation is originally installed so that there is other underfloor insulation on top of it, compliance with subclause (6) in respect of that location is determined using the combined *R*-values, as products, of—
-
-- (a) the insulation when it is originally installed; and
-- (b) the other insulation when it was originally installed or, if different parts of the other insulation were originally installed at different times, each different part when it was originally installed.
-
-(8) Subclause (9) applies for the purposes of this regulation if—
-
-- (a) any insulation is or was originally installed as a new product; and
-- (b) the manufacturer’s instructions for the insulation certify, or otherwise state, the *R*-value of the insulation as a product.
-
-(9) The *R*-value of the insulation, as a product, when it is or was originally installed is taken to be the *R*-value as certified, or otherwise stated, in the manufacturer’s instructions.
-
-(10) The landlord is excepted from the requirement set out in subclause (3) or (6) if a code compliance certificate is issued under [section 95](../../../act/public/2004/72-building-act-2004.md#DLM306852) of the Building Act 2004 to the effect that the premises, with the ceiling insulation or underfloor insulation (as the case may be) installed, comply with all applicable requirements relating to thermal insulation.
-
-(11) In subclause (10), **premises** includes a building in which the premises are located, if the premises do not include the whole building.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 23(1)(b): revoked, on 1 July 2019, by [regulation 26](#DLM6856296).
+- Regulation 23: revoked, on 1 October 2019, by [regulation 27](#DLM6856297).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6856293"></a>
 
@@ -968,6 +935,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88): [Part 4](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168787)
 
