@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2017-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2017
+**Version as at:** 1 October 2019
 
 **Assent:** 14 September 2016
 
@@ -886,7 +886,7 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 - (a) the Police:
 - (b) the Department of Corrections:
 - (c) the Ministry of Social Development:
-- (d) Housing New Zealand Corporation:
+- (d) Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171):
 - (e) the Department of Internal Affairs:
 - (f) the New Zealand Customs Service:
 - (g) any public sector agency (as that term is defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) that the Minister, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
@@ -897,6 +897,12 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 - (b) the ability of an agency to disclose personal information about a child sex offender in accordance with [section 182A](../2004/50-corrections-act-2004.md#DLM296579) of the Corrections Act 2004.
 
 2004 No 50 [ss 182A(3)(b), 182C](../2004/50-corrections-act-2004.md#DLM296579); 2014 No 40 [s 5(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501627)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM6922405"></a>
 
@@ -1323,5 +1329,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146402) (2017 No 6)
