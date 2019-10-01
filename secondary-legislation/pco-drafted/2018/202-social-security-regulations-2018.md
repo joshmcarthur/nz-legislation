@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 Patsy Reddy, Governor-General
 
@@ -1547,7 +1547,7 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (b) include arrears except any that were incurred while the person or the person’s spouse or partner was in receipt of—
   - (i) an accommodation benefit under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350); or
   - (ii) an accommodation supplement, a rent rebate allowance, or a tenure protection allowance under the Act; or
-  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992).
+  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992).
 
 (6) **Agreed period payments**, in relation to an item referred to in any of subclauses (3)(b) and (h) and (9), means payments, during the agreed period, under a consumer credit contract or other arrangement that—
 
@@ -1590,6 +1590,7 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(3)(d): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(3)(h): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(3)(i): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 71(9): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(10): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 
@@ -4223,11 +4224,17 @@ The following sums are debts due to the Crown:
 
     An amount recoverable under regulation 226 (payer penalty for late deductions).
 
-- (g) a debt that, under [section 260(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783676), [266(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783690), or [384(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783917) of the Act, [section 128(a)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091020) of the Housing Restructuring and Tenancy Matters Act 1992, or any other enactment,—
+- (g) a debt that, under [section 260(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783676), [266(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783690), or [384(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783917) of the Act, [section 128(a)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091020) of the Public and Community Housing Management Act 1992, or any other enactment,—
   - (i) may be recovered by MSD under regulations made under [section 444](../../../act/public/2018/32-social-security-act-2018.md#DLM6784017) of the Act as if it were a debt due to the Crown; or
   - (ii) is a debt due to the Crown for the purposes of, or must be treated as if it were a debt due to the Crown under, such regulations.
 
 1964 No 136 [ss 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [85B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 206(g): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS96778"></a>
 
@@ -7209,6 +7216,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 [Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209282) (LI 2019/128)
 
