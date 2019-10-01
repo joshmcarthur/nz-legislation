@@ -10,7 +10,9 @@ gazetted: "2018-12-06"
 
 # Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Centre Agencies) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 3rd day of December 2018
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the New Zealand Police.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [section 81A](../../../act/public/1994/166-tax-administration-act-1994.md#DLM5047800) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)—
 
@@ -108,8 +116,8 @@ In this order, unless the context otherwise requires,—
 - (c) student loans payable under the student loan scheme as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011; and
 - (d) student allowances payable under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
 - (e) child support payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150); and
-- (f) income-related rent subsidies payable under the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427); and
-- (g) social housing available under the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
+- (f) income-related rent subsidies payable under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427); and
+- (g) social housing available under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 **tax obligations** means tax obligations arising under the Acts described in [section 81(1C)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994
 
@@ -119,6 +127,13 @@ In this order, unless the context otherwise requires,—
 
 - (a) means any person who has been harmed by, or as a result of, an activity undertaken by a gang or gang member; and
 - (b) includes any person who may be harmed by, or as a result of, an activity undertaken by a gang or gang member.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **subsidies** paragraph (f): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Clause 3 **subsidies** paragraph (g): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS131308"></a>
 
@@ -351,9 +366,9 @@ The public services that the agreement is intended to facilitate are—
 - (a) provide adverse advice to the Minister of Internal Affairs in relation to an application for the grant of citizenship:
 - (b) investigate any matter that may constitute an offence under any legislation it administers and report any suspected offences to the New Zealand Police.
 
-(7) Housing New Zealand Corporation can reasonably be expected to—
+(7) Kāinga Ora–Homes and Communities can reasonably be expected to—
 
-- (a) exercise any powers conferred on it by the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) or the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427):
+- (a) exercise any powers conferred on it by the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) or the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427):
 - (b) commence proceedings under the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) to obtain an order of the Tenancy Tribunal (for example, an order terminating a tenancy).
 
 (8) The Inland Revenue Department can reasonably be expected to—
@@ -411,6 +426,13 @@ The public services that the agreement is intended to facilitate are—
 - (f) prosecute offences.
 
 (15) Oranga Tamariki—Ministry for Children can reasonably be expected to intervene in the care of a child.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(7): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Clause 14(7)(a): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS131335"></a>
 
@@ -495,41 +517,24 @@ The public services that the agreement is intended to facilitate are—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS131346"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 4 January 2019, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**) between the New Zealand Gang Intelligence Centre Agencies (the **GIC Agencies**).
-
-Under the agreement, a GIC Agency can share with the New Zealand Gang Intelligence Centre (the **GIC**), and the GIC can share with any GIC Agency, personal information about—
-
-- gang members:
-- gang associates:
-- persons with whom a gang member or gang associate has, or has had, a family relationship:
-- victims:
-- persons with whom a victim has, or has had, a family relationship.
-
-The personal information that can be shared is set out in *[Schedule 1](#LMS131341)* of the order. The information listed in the second column of that schedule, and described in the third column of the schedule, may be shared with the GIC by the GIC Agencies listed in the fourth column of the schedule holding the information. The personal information that can be shared includes a person’s identifying information, contact details, family relationship information, social assistance information, financial information, tax information, and criminal investigation information. This information can then be shared by the GIC with any GIC Agency.
-
-Also under the agreement, the Inland Revenue Department can share with the GIC personal information about individuals who provide certain services to gangs, gang members, gang associates, persons with whom a gang member or gang associate has, or has had, a family relationship, and certain entities. The personal information about those individuals that can be shared is the individual’s name, date of birth, contact details, and services provided. This information can subsequently be shared by the GIC with any GIC agency.
-
-The sharing of this information across the GIC Agencies will enable a more collaborative approach to be taken toward preventing or reducing harm caused to individuals, families, communities, and society generally by gang activities. It will also enable the GIC and GIC Agencies to produce data on crime trends. This will facilitate improvements to public safety, crime prevention, law enforcement, and also the provision of social services to persons who are identified as vulnerable.
-
-This order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
-**Regulatory impact assessment**
-
-The New Zealand Police produced a regulatory impact assessment on 17 May 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- http://www.police.govt.nz/about-us/publication/regulatory-impact-statement-nz-gang-intelligence-centre-information-sharing
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 December 2018.
 
-This order is administered by the New Zealand Police.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Centre Agencies) Order 2018 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
