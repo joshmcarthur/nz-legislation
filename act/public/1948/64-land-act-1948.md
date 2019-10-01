@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 2 December 1948
 
@@ -3502,13 +3502,13 @@ In every case of the forfeiture of a lease or licence, the lessee or licensee sh
 
 (3) Where the Board is of opinion that the disposal of any land is being hindered by reason of the value of the improvements as provided in the last preceding subsection being excessive, the Board may in its discretion from time to time reduce the value of the improvements and again offer the land for acquisition. No claim shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction of valuation.
 
-(4) The provisions of subsections (1) and (3) shall be read subject to the provisions of subsection (5) of [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 in every case where the lease or licence forfeited is subject to a mortgage to which that section applies.
+(4) *\[Repealed\]*
 
 1924 No 31 ss 80(2), 81
 
 <details><summary>Amendment history</summary>
 
-- Section 149(4): amended, on 14 October 1972, pursuant to [section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 149(4): repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -4804,6 +4804,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -4905,8 +4907,6 @@ Land Valuation Proceedings Amendment Act 1977 (1977 No 15): [section 6(3), (7A)]
 Land Amendment Act 1975 (1975 No 82)
 
 Maori Affairs Amendment Act 1974 (1974 No 73): section 11(2)
-
-Housing Corporation Act 1974 (1974 No 19): [section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
 
 Coal Mines Amendment Act 1972 (1972 No 8): section 49(3)
 
