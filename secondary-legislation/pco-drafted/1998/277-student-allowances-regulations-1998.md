@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -603,7 +603,7 @@ SR 1991/295 r 20
 
 (2) The following classes of student are not eligible for an accommodation benefit:
 
-- (aa) students who are applicable persons in respect of social housing (as the terms applicable person and social housing are defined in [section 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992):
+- (aa) students who are applicable persons in respect of social housing (as the terms applicable person and social housing are defined in [section 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992):
 - (a) students who live in a parental home if neither the student nor his or her spouse or partner (if any) have any supported children:
 - (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#DLM260863) of Schedule 2.
 
@@ -637,6 +637,7 @@ SR 1991/295 rr 34, 36
 <details><summary>Amendment history</summary>
 
 - Regulation 9(2)(aa): replaced, on 14 April 2014, by [regulation 4](../2014/117-student-allowances-amendment-regulations-no-2-2014.md#DLM5994107) of the Student Allowances Amendment Regulations (No 2) 2014 (LI 2014/117).
+- Regulation 9(2)(aa): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 9(2)(a): substituted, on 1 September 2007, by [regulation 12(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418359) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 9(2)(b): amended, on 1 September 2005, by [regulation 8(1)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347852) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 9(2)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -2155,6 +2156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 [Student Allowances Amendment Regulations (No 2) 2019](../2019/117-student-allowances-amendment-regulations-no-2-2019.md#LMS200726) (LI 2019/117)
 
