@@ -1,5 +1,5 @@
 ---
-title: "Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018"
+title: "Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018"
 work: "secondary-legislation/pco-drafted/2018/173"
 number: "LI 2018/173"
 made: "2018-09-24"
@@ -8,11 +8,13 @@ gazetted: "2018-09-27"
 
 <a id="LMS84446"></a>
 
-# Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
+# Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 1 October 2019
+
+**Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
 Patsy Reddy, Governor-General
 
@@ -28,6 +30,12 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Social Development.
 
+<details><summary>Amendment history</summary>
+
+- Regulations name: replaced, on 1 October 2019, by [section 34(4)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
 These regulations are made under [section 114](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090043) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) on the advice and with the consent of the Executive Council.
 
 **Regulations**
@@ -36,7 +44,13 @@ These regulations are made under [section 114](../../../act/public/1992/76-housi
 
 #### 1 Title
 
-These regulations are the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018.
+These regulations are the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 1 October 2019, by [section 34(4)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="LMS84450"></a>
 
@@ -50,7 +64,7 @@ These regulations come into force on 1 October 2018.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
+**Act** means the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 **cash assets** has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018
 
@@ -63,7 +77,7 @@ These regulations come into force on 1 October 2018.
 
 **dependent child**,—
 
-- (a) in regulation 9, has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
+- (a) in [regulation 9](#LMS84476), has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
 - (b) in any other provision of these regulations, has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **DHB** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
@@ -80,6 +94,7 @@ These regulations come into force on 1 October 2018.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **Act**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 3(1) **cash assets**: amended, on 30 November 2018, by [regulation 4(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
 - Regulation 3(1) **dependent child** paragraph (b): amended, on 30 November 2018, by [regulation 4(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
 - Regulation 3(1) **income-tested benefit**: amended, on 30 November 2018, by [regulation 4(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
@@ -147,7 +162,7 @@ This regulation applies to social housing if, and only if, in the agency’s opi
 
 For the purpose of [section 109(2)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090032),—
 
-- (a) if regulation 11 applies to social housing, the weekly income of the applicable persons includes all contributions from additional residents:
+- (a) if [regulation 11](#LMS84479) applies to social housing, the weekly income of the applicable persons includes all contributions from additional residents:
 - (b) if [regulation 11](#LMS84479) does not apply to social housing and the applicable persons receive contributions from fewer than 3 additional residents, their weekly income does not include any contributions from additional residents:
 - (c) if [regulation 11](#LMS84479) does not apply to social housing and the applicable persons receive contributions from 3 or more additional residents, their weekly income—
   - (i) does not include any contributions from the 2 additional residents making the greatest contributions; and
@@ -235,7 +250,7 @@ Date of notification in *Gazette*: 27 September 2018.
 
 ### 1 General
 
-This is a reprint of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -246,5 +261,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136), [34(4)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689)
 
 [Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130113) (LI 2018/237)
