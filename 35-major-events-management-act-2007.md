@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 October 2019
 
 **Assent:** 28 August 2007
 
@@ -1630,10 +1630,17 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 |  |
 | --- |
-| <br>THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
-| (as depicted below, or in black, with or without the words “New Zealand” or “New Zealand Olympic Committee” or any abbreviation or combination of those words) |
+| <br>NEW ZEALAND OLYMPIC COMMITTEE OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
+| (as depicted below, or in black, with or without the words “New Zealand Olympic Committee” or any abbreviation or combination of those words) |
 
-![THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF](35-major-events-management-act-2007/majorschpart1g2v2.jpg)
+![NEW ZEALAND OLYMPIC COMMITTEE OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF](35-major-events-management-act-2007/majevmanschg1v3.jpg)
+
+|  |
+| --- |
+| <br>NZ TEAM OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
+| (as depicted below, or in black, with or without the words “NZ Team” or any abbreviation or combination of those words) |
+
+![NZ TEAM OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF](35-major-events-management-act-2007/majevmanschg2v3.jpg)
 
 |  |
 | --- |
@@ -1681,6 +1688,12 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 ![THE GAME ON! EMBLEM](35-major-events-management-act-2007/majorschpart1g10v2.jpg)
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: amended, on 1 October 2019, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
+
+</details>
+
 <a id="DLM1190438"></a>
 
 ## Part 2 Words that are names
@@ -1690,6 +1703,10 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 #### 1 Comité International Olympique
 
 Commonwealth Games
+
+Commonwealth Games Federation
+
+Commonwealth Youth Games
 
 Five Ring Olympic symbol
 
@@ -1711,6 +1728,8 @@ New Zealand Olympic Team
 
 New Zealand Youth Olympic Festival Team
 
+New Zealand Youth Olympic Summer Team
+
 New Zealand Youth Olympic Team
 
 New Zealand Youth Olympic Winter Team
@@ -1719,8 +1738,11 @@ Olympic Games
 
 Olympic Gold
 
+Youth Olympic Games
+
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 clause 1: amended, on 1 October 2019, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
 - Schedule Part 2 clause 1: amended, on 1 April 2016, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
 - Schedule Part 2 clause 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (SR 2012/80).
 
@@ -1740,44 +1762,47 @@ Olympic Gold
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: replaced, on 1 April 2016, by [clause 3(c)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
+- Schedule Part 3: replaced, on 1 October 2019, by [clause 3(c)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
 
 </details>
 
-- (1) The expressions “Rio de Janeiro 2016”, “Rio 2016”, “Buenos Aires 2018”, “Gold Coast 2018”, “PyeongChang 2018”, and “Tokyo 2020”.
+- (1) The expressions “Tokyo 2020”, “Lausanne 2020”, “Beijing 2022”, “Dakar 2022”, “Birmingham 2022”, “Paris 2024”, “Los Angeles 2028”, and “LA 2028”.
 - (2) Any word or words in column A when used in connection with any word or words in column B.
 
   | **Column A** | **Column B** |
   | --- | --- |
-  | Commonwealth | Rio de Janeiro |
-  | Games | Rio |
-  | Olympiad | Buenos Aires |
-  | Olympian | Gold Coast |
-  | Olympic | PyeongChang |
-  | Olympics | Tokyo |
-  | Winter Olympics | 2016 |
-  |  | 2018 |
+  | Commonwealth | Beijing |
+  | Games | Dakar |
+  | Olympiad | Lausanne |
+  | Olympian | Birmingham |
+  | Olympic | Paris |
+  | Olympics | Los Angeles |
+  | Winter Olympics | LA |
+  |  | Tokyo |
   |  | 2020 |
-  |  | II |
-  |  | 2nd |
-  |  | Second |
+  |  | 2022 |
+  |  | 2024 |
+  |  | 2028 |
   |  | III |
   |  | 3rd |
   |  | Third |
-  |  | XXI |
-  |  | 21st |
-  |  | Twenty-first |
-  |  | XXIII |
-  |  | 23rd |
-  |  | Twenty-third |
-  |  | XXXI |
-  |  | 31st |
-  |  | Thirty-first |
+  |  | IV |
+  |  | 4th |
+  |  | Fourth |
+  |  | XXIV |
+  |  | 24th |
+  |  | Twenty-fourth |
   |  | XXXII |
   |  | 32nd |
   |  | Thirty-second |
+  |  | XXXIII |
+  |  | 33rd |
+  |  | Thirty-third |
+  |  | XXXIV |
+  |  | 34th |
+  |  | Thirty-fourth |
 
-- (3) The expressions “Games City”, “Gold Games”, “Citius Altius Fortius”, and “Faster Higher Stronger”.
+- (3) The expressions “Games City”, “Gold Games”, “Citius Altius Fortius”, “Faster Higher Stronger”, and “Earn the Fern”.
 - (4) Any abbreviation, extension, or derivation of a word or words in clause 1, 2, or 3.
 - (5) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1, 2, or 3.
 
@@ -1796,6 +1821,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209199) (LI 2019/199)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
