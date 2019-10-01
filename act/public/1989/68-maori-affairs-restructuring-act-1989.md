@@ -9,9 +9,9 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 25 September 1989
 
@@ -1692,7 +1692,7 @@ the chief executive may from time to time authorise the making of advances out o
 (8) For the purposes of this section, the term **State Loan Department** means any of the following:
 
 - (a) Public Trust:
-- (b) Housing New Zealand Corporation:
+- (b) Kāinga Ora–Homes and Communities:
 - (c) the Māori Trustee.
 
 <details><summary>Amendment history</summary>
@@ -1706,7 +1706,7 @@ the chief executive may from time to time authorise the making of advances out o
 - Section 86A(6)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(8)(a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 86A(8)(b): substituted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 86A(8)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 86A(8)(c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -1930,6 +1930,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -1943,8 +1945,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Cadastral Survey Act 2002 (2002 No 12): [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): [clause 4](../2001/23-personal-property-securities-amendment-act-2001.md#DLM90762)
 
