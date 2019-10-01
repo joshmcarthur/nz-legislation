@@ -10,9 +10,9 @@ gazetted: "2014-04-10"
 
 # Social Housing Appeals Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/118/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/118/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Social Development and the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry of Social Development and the Ministry of Housing and Urban Development.
 
 Pursuant to [section 136](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772851) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -56,7 +56,7 @@ These regulations apply only while the agency is the Ministry of Social Developm
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
+**Act** means the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 **agency** means the social housing agency appointed under [section 100](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Act
 
@@ -66,6 +66,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 **Act**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 4 **benefits review committee** or **review committee**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 4 **Social Security Appeal Authority** or **Appeal Authority**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
@@ -183,5 +184,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
