@@ -10,9 +10,9 @@ gazetted: "2017-08-10"
 
 # Customs Export Prohibition Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/213/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/213/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 1 October 2019
 
 Patsy Reddy, Governor-General
 
@@ -81,13 +81,17 @@ This order comes into force on 1 October 2017.
 
 #### 4 Prohibited fisheries exports
 
-(1) The exportation of live New Zealand green-lipped mussels with a shell size of less than 50 mm in length is prohibited, except with the consent of, and subject to any conditions not inconsistent with this prohibition as are imposed by, the Minister for Primary Industries.
-
-(2) This clause is revoked at the close of 30 September 2019.
-
 2019-10-01
 
 [Customs Export Prohibition Order 2017](#DLM7378326)
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: revoked, on the close of 30 September 2019, by clause 4(2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7378309"></a>
 
@@ -167,27 +171,6 @@ The New Zealand Strategic Goods List, which lists the items, software, and techn
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7378335"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 October 2017, prohibits the exportation of various goods under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) without the relevant ministerial or official consent.
-
-The prohibited exports are—
-
-- certain New Zealand pounamu (greenstone):
-- certain green-lipped mussels:
-- dual-use goods that may have application in a nuclear weapons programme and related electronic publications:
-- certain chemical weapons precursors and related electronic publications:
-- biological agents and related electronic publications:
-- certain conventional weapons, and other dual-use goods that are intended for military use or may have military applications or may be used for the production of military goods or goods that may have military applications and related electronic publications.
-
-This order continues prohibitions that were formerly in place under the [Customs Export Prohibition Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md). That order expires on the close of 30 September 2017.
-
-This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 31 December 2018, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. If confirmed in that way, this order expires on the close of 30 September 2020 under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (except for [clause 4](#DLM7378324) concerning the prohibition on exportation of certain green-lipped mussels, which is revoked at the close of 30 September 2019).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 August 2017.
@@ -209,3 +192,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Subordinate Legislation Confirmation Act (No 2) 2018 (2018 No 56): [section 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md)
+
+Customs Export Prohibition Order 2017 (LI 2017/213): [clause 4(2)](#DLM7378324)
