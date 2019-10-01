@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -126,19 +126,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (b) includes ancillary or subservient functions relating to the activity, such as administration, management, marketing and distribution, technical support, maintenance, and product development; and
 - (c) in the case of a self-employed person, refers to the nature of his or her work rather than the context or business in which he or she is working
 
-**acupuncturist** means—
-
-- (a) a member of the New Zealand Register of Acupuncturists Incorporated; or
-- (b) a member of the New Zealand Acupuncture Standards Authority Incorporated who—
-  - (i) is a qualified health professional registered to practise in some other medical discipline in New Zealand who holds a recognised postgraduate qualification in acupuncture of a minimum of 120 credits (1 year full time) at Level 8 or above on the New Zealand Register of Quality Assured Qualifications; or
-  - (ii) holds a National Diploma in Acupuncture (Level 7) or equivalent according to the criteria for the New Zealand Register of Quality Assured Qualifications
-
 **acute treatment** has the meaning set out in [section 7](#DLM100602)
-
-**audiologist**—
-
-- (a) means a member of the New Zealand Audiological Society; but
-- (b) does not include a member when he or she is acting in the course of employment by a supplier of hearing aids or acting as a supplier of hearing aids
 
 **Board** means the Board of the Corporation
 
@@ -153,19 +141,9 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **child care** means personal care or supervisory care of a child in New Zealand
 
-**chiropractor** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Chiropractic Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of chiropractic; and
-- (b) holds a current practising certificate
-
 **claim** means a claim under [section 48](#DLM100973)
 
 **claimant**, in relation to a deceased claimant, includes the spouse or partner, any child, and any other dependants of the deceased claimant
-
-**clinical dental technician** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of clinical dental technology; and
-- (b) holds a current practising certificate
 
 **close company** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -197,16 +175,6 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (e) a decision about the level of any entitlements to be provided:
 - (f) a decision relating to the levy payable by a particular levy payer:
 - (g) a decision made under the Code about a claimant's complaint
-
-**dental technician** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dental technology; and
-- (b) holds a current practising certificate
-
-**dentist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry; and
-- (b) holds a current practising certificate
 
 **district health board or other provider** means a DHB or provider, as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -298,27 +266,12 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) means a plan under [section 75](#DLM101419) that provides for a claimant to receive rehabilitation that will assist in accordance with [section 70](#DLM101406) in restoring the claimant's health, independence, and participation to the maximum practicable extent; and
 - (b) includes an individual rehabilitation programme or individual rehabilitation plan entered into under a former Act
 
-**medical laboratory technologist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science; and
-- (b) holds a current practising certificate
-
 **medical practitioner** means a health practitioner who—
 
 - (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
 - (b) holds a current practising certificate
 
-**medical radiation technologist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical radiation technology; and
-- (b) holds a current practising certificate
-
 **mental injury** has the meaning set out in [section 27](#DLM100916)
-
-**midwife** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery; and
-- (b) holds a current practising certificate
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -347,32 +300,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **Non-Earners' Account** means the Account described in [section 227](#DLM102850)
 
-**nurse** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions; and
-- (b) holds a current practising certificate
-
-**nurse practitioner** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nurse practitioner functions; and
-- (b) holds a current practising certificate
-
-**occupational therapist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Occupational Therapy Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of occupational therapy; and
-- (b) holds a current practising certificate
-
-**optometrist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry; and
-- (b) holds a current practising certificate
+**nurse practitioner** has the meaning given to it in regulations made under this Act
 
 **ordinarily resident in New Zealand** has the meaning set out in [section 17](#DLM100661)
-
-**osteopath** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Osteopathic Council established by [section 114(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of osteopathy; and
-- (b) holds a current practising certificate
 
 **other dependant** means a person who has all the following characteristics immediately before a deceased claimant's death:
 
@@ -410,16 +340,6 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) a prescription medicine, a restricted medicine, or a pharmacy-only medicine, as listed in [Parts 1](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96136), [2](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96140), and [3](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96146) of Schedule 1 of the Medicines Regulations 1984; or
 - (b) a controlled drug as defined in the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
 
-**pharmacist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Pharmacy Council established by [section 114(5)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy; and
-- (b) holds a current practising certificate
-
-**physiotherapist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Physiotherapy Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of physiotherapy; and
-- (b) holds a current practising certificate
-
 **place of education**—
 
 - (a) means—
@@ -433,11 +353,6 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) occupied for the purposes of employment; or
 - (b) to which a person has access because of his or her employment; or
 - (c) attended by a person for a course of education or training for the purposes of his or her current employment, if he or she receives earnings from that employment for his or her attendance
-
-**podiatrist** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Podiatrists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of podiatry; and
-- (b) holds a current practising certificate
 
 **potential earner** means a claimant who either—
 
@@ -466,11 +381,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **public health acute services** means services (as defined in regulations made under [section 322(2)](#DLM103482)) that are purchased through the Minister of Health and provided by a publicly funded provider
 
-**registered health professional**—
-
-- (a) means a chiropractor, clinical dental technician, dental technician, dentist, medical laboratory technologist, medical practitioner, medical radiation technologist, midwife, nurse, nurse practitioner, occupational therapist, optometrist, pharmacist, physiotherapist, or podiatrist; and
-- (b) includes any person referred to in paragraph (a) who holds an interim practising certificate but only when acting in accordance with any conditions of such interim certificate; and
-- (c) includes a member of any occupational group included in the definition of registered health professional by regulations made under [section 322](#DLM103482)
+**registered health professional** means a registered health professional of a type defined in regulations made under this Act
 
 **Registrar**, in relation to an appeal to the District Court under [Part 5](#DLM101816), means a Registrar of a specified registry; and includes a Deputy Registrar of a specified registry
 
@@ -490,8 +401,6 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 **specified maximum**, in relation to earnings, means the relevant prescribed maximum amount of earnings on which a levy is payable by or in respect of any person
 
 **specified registry**, in relation to an appeal under [Part 5](#DLM101816), means a registry of the District Court that is for the time being specified in regulations made under this Act for the purposes of sending or filing notices of appeal
-
-**speech therapist** means a member of the New Zealand Speech Language Therapists Association (Incorporated)
 
 **spouse** has the meaning set out in [section 18(1) to (3)](#DLM100663); and, in relation to a deceased claimant, has the meaning set out in section 18(4) to (6)
 
@@ -515,10 +424,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **Treatment Injury Account** means the Account described in [section 228](#DLM102856)
 
-**treatment provider**—
-
-- (a) means an acupuncturist, audiologist, chiropractor, counsellor, dentist, medical laboratory technologist, nurse, nurse practitioner, occupational therapist, optometrist, osteopath, physiotherapist, podiatrist, medical practitioner, or speech therapist; and
-- (b) includes a member of any occupational group included in the definition of treatment provider by regulations made under [section 322](#DLM103482)
+**treatment provider** means a treatment provider of a type defined in regulations made under this Act
 
 **vocational independence**, in relation to a claimant, means the claimant's capacity, as determined under [section 107](#DLM101466), to engage in work—
 
@@ -544,16 +450,17 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1) **acupuncturist**: substituted, on 11 May 2005, by [section 3(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **acupuncturist**: repealed, on 1 October 2019, by [section 3(2)(a)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **audiologist**: repealed, on 1 October 2019, by [section 3(2)(b)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **child** paragraph (c)(i): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Section 6(1) **chiropractor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **chiropractor**: repealed, on 1 October 2019, by [section 3(2)(c)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **claimant**: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Section 6(1) **clinical dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **clinical dental technician**: repealed, on 1 October 2019, by [section 3(2)(d)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **close company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 6(1) **dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **dental technician**: repealed, on 1 October 2019, by [section 3(2)(e)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **dentist**: repealed, on 1 October 2019, by [section 3(2)(f)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **earner** paragraph (b): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -573,36 +480,34 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 6(1) **medical laboratory technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **medical laboratory technologist** paragraph (a): amended, on 1 August 2011, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825713) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 6(1) **medical laboratory technologist**: repealed, on 1 October 2019, by [section 3(2)(h)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **medical mishap**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **medical radiation technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **medical radiation technologist**: repealed, on 1 October 2019, by [section 3(2)(j)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **midwife**: repealed, on 1 October 2019, by [section 3(2)(k)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **moped**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **Motor Vehicle Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **motorcycle**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **Motorcycle Safety levy**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **New Zealand superannuation qualification age**: substituted, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 6(1) **New Zealand superannuation qualification age** paragraph (b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 6(1) **nurse**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **nurse practitioner**: inserted, on 1 August 2008, by [section 4(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Section 6(1) **occupational therapist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **optometrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **osteopath**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **nurse**: repealed, on 1 October 2019, by [section 3(2)(l)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **nurse practitioner**: replaced, on 1 October 2019, by [section 4(4)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 6(1) **occupational therapist**: repealed, on 1 October 2019, by [section 3(2)(m)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **optometrist**: repealed, on 1 October 2019, by [section 3(2)(n)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **osteopath**: repealed, on 1 October 2019, by [section 3(2)(o)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **other dependant** paragraph (c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 3](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335965) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **PAYE income payment**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **personal injury caused by medical misadventure**: repealed, on 1 July 2005, by [section 3(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 6(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **physiotherapist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **pharmacist**: repealed, on 1 October 2019, by [section 3(2)(p)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **physiotherapist**: repealed, on 1 October 2019, by [section 3(2)(q)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **place of education** paragraph (a)(i): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 6(1) **podiatrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **podiatrist**: repealed, on 1 October 2019, by [section 3(2)(r)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **practising certificate**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **registered health professional**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **registered health professional** paragraph (a): amended, on 1 August 2008, by [section 4(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 6(1) **registered health professional**: replaced, on 1 October 2019, by [section 3(5)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(1) **Residual Claims Account**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -611,14 +516,14 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **Self-Employed Work Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **source deduction payment**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **specified registry**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 6(1) **speech therapist**: repealed, on 1 October 2019, by [section 3(2)(t)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **suffers** paragraph (c): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **tax year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **trade plate**: substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) **treatment injury**: inserted, on 1 July 2005, by [section 3(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Treatment Injury Account**: inserted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 6(1) **treatment provider** paragraph (a): amended, on 1 August 2008, by [section 4(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Section 6(1) **treatment provider** paragraph (a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **treatment provider**: replaced, on 1 October 2019, by [section 3(7)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **vocational independence** paragraph (b): amended, on 1 July 2010, by [section 6(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **weekly compensation**: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **Work Account**: inserted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -8096,8 +8001,9 @@ A person who commits an offence against this Act or any regulations made under i
 - (b) defining counsellor for the purposes of this Act:
 - (c) defining impairment for the purposes of this Act:
 - (d) prescribing a place of education for the purposes of this Act:
-- (e) adding an occupational group, or part of an occupational group, to the definition of registered health professional in [section 6(1)](#DLM100103), and defining that group or part by reference to membership of or registration with a particular body or in some other way:
-- (f) adding an occupational group, or part of an occupational group, to the definition of treatment provider in section 6(1), and defining that group or part by reference to membership of or registration with a particular body or in some other way.
+- (e) defining a type or types of registered health professional for the purposes of this Act:
+- (f) defining a type or types of treatment provider for the purposes of this Act:
+- (fa) defining a health occupational group or part of a health occupational group for the purposes of this Act.
 - (g) *\[Repealed\]*
 
 (2) The Governor-General may, on the recommendation of the Minister and the Minister of Health, by Order in Council, make regulations defining public health acute services for the purposes of this Act.
@@ -8108,6 +8014,9 @@ A person who commits an offence against this Act or any regulations made under i
 
 <details><summary>Amendment history</summary>
 
+- Section 322(1)(e): replaced, on 1 October 2019, by [section 52(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 322(1)(f): replaced, on 1 October 2019, by [section 52(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 322(1)(fa): inserted, on 1 October 2019, by [section 52(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 322(1)(g): repealed, on 1 July 2005, by [section 52(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
@@ -13779,8 +13688,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289)
-
-Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 6(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825713)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
