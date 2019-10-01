@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 26 June 1975
 
@@ -1157,13 +1157,11 @@ Health Research Council of New Zealand
 
 Heritage New Zealand Pouhere Taonga
 
-Housing New Zealand Corporation
-
-Housing New Zealand Limited
-
 Human Rights Commission
 
 Institutions established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+Kāinga Ora–Homes and Communities
 
 KiwiRail Holdings Limited
 
@@ -1453,12 +1451,13 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Hillary Commission for Recreation and Sport: repealed, on 1 July 1992, pursuant to section 4(4) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
 - Schedule 1 Part 2 Hillary Commission for Sport, Fitness, and Leisure: repealed, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 1 Part 2 Hospital and health services: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part 2 Housing New Zealand Corporation: inserted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Schedule 1 Part 2 Housing New Zealand Limited: inserted, on 4 June 1999, by [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655) of the Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76).
+- Schedule 1 Part 2 Housing New Zealand Corporation: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Schedule 1 Part 2 Housing New Zealand Limited: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 - Schedule 1 Part 2 Land Corporation Limited: repealed, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
@@ -1949,6 +1948,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617)
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
@@ -2312,8 +2313,6 @@ Defamation Act 1992 (1992 No 105): [section 56(1)](../1992/105-defamation-act-19
 Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102): [section 12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654)
 
 Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): [section 20(2), (5)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697)
-
-Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76): [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655)
 
 Civil Aviation Amendment Act 1992 (1992 No 75): [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
