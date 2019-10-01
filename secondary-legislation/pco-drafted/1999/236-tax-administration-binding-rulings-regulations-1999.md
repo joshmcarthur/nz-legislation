@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Tax Administration (Binding Rulings) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 1 October 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -56,7 +56,15 @@ In these regulations, unless the context otherwise requires,—
 
 **product ruling** means a ruling of the Commissioner under [section 91F](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353898) of the Act
 
+**short-process ruling** means a ruling of the Commissioner under [section 91EK](../../../act/public/1994/166-tax-administration-act-1994.md#LMS262521) of the Act
+
 **status ruling** means a ruling of the Commissioner under [section 91GB](../../../act/public/1994/166-tax-administration-act-1994.md#DLM354162) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **short-process ruling**: inserted, on 1 October 2019, by [section 375](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55722) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM289921"></a>
 
@@ -77,6 +85,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) the apportionment of income or expenditure under [section YD 5](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007:
 - (b) the determination of an arm’s length amount of consideration under [sections GC 6 to GC 14](../../../act/public/2007/97-income-tax-act-2007.md#DLM1517090) of that Act.
 
+(1B) For a short-process ruling, an application fee and further fees are payable at rates that are lower than those set out in subclause (1)(a) and (b), as determined and published by the Commissioner.
+
 (2) If an application for a private ruling, a product ruling, or a status ruling is withdrawn, the applicant is liable to pay all fees incurred before the Commissioner received notice of the withdrawal.
 
 (3) The Commissioner must ensure as far as is reasonably practicable that every effort is made to minimise the fees to which an applicant is liable in respect of an application for a private ruling, a product ruling, or a status ruling.
@@ -90,6 +100,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3(1A): inserted, on 13 December 2001, by [regulation 3(2)](../2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md#DLM92638) of the Tax Administration (Binding Rulings) Amendment Regulations 2001 (SR 2001/342).
 - Regulation 3(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 3(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 3(1B): inserted, on 1 October 2019, by [section 376](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55723) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -105,9 +116,15 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Indication of time for issue of ruling in certain cases
 
-(1) If the Commissioner considers that it will take longer than 4 weeks to issue a private ruling, a product ruling, or a status ruling, the Commissioner must provide the applicant with the Commissioner’s estimate of the likely date by which a ruling is expected to be issued.
+(1) If the Commissioner considers that it will take longer than 4 weeks to issue a private ruling, a product ruling, a short-process ruling, or a status ruling, the Commissioner must provide the applicant with the Commissioner’s estimate of the likely date by which a ruling is expected to be issued.
 
 (2) If the Commissioner considers that an estimate provided to an applicant under this regulation is incorrect, the Commissioner must as soon as practicable revise that estimate and notify the applicant of the revised estimate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 1 October 2019, by [section 377](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55724) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM289927"></a>
 
