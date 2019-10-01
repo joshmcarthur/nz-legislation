@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 3 October 1981
 
@@ -2094,10 +2094,10 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [section 72](#DLM46393), [72A](#DLM7237216), or [72C](#DLM7237243) by doing any or all of the following:
 
-- (a) increasing the compensation limit in [section 72(1)](#DLM46393) and (1B):
+- (a) increasing the compensation limit in [section 72(1) and (1B)](#DLM46393):
 - (b) increasing the compensation limits in [section 72A(1)(a) to (c)](#DLM7237216):
 - (c) increasing or decreasing the percentages in [section 72C(2)(a) to (c)](#DLM7237243):
-- (d) increasing the compensation limits in [section 72C(2)(b)](#DLM7237243) and (c) and (3).
+- (d) increasing the compensation limits in [section 72C(2)(b) and (c) and (3)](#DLM7237243).
 
 (2) The Minister must not recommend the making of an Order in Council under this section unless the Minister is of the opinion that it is necessary or desirable to do so having regard to the following:
 
@@ -4577,7 +4577,7 @@ on such conditions as may be prescribed in the notice, and may make such other p
 - (a) in the case of works under the control of the Minister, be paid into the account to which the cost of the public work has been charged:
 - (b) in the case of works under the control of a local authority, be paid into the general revenues of the local authority.
 
-(2) All expenditure arising out of the granting of licences, permits, or privileges under [section 191](#DLM48120) or under regulations in force under [section 190](#DLM48113), and all refunds of fees, dues, and charges made and all compensation paid by virtue of sections 191 and [192](#DLM48126) or those regulations shall—
+(2) All expenditure arising out of the granting of licences, permits, or privileges under [section 191](#DLM48120) or under regulations in force under [section 190](#DLM48113), and all refunds of fees, dues, and charges made and all compensation paid by virtue of [sections 191](#DLM48120) and [192](#DLM48126) or those regulations shall—
 
 - (a) in the case of works under the control of the Minister, be paid out of money appropriated by Parliament for the purpose:
 - (b) in the case of works under the control of a local authority, be paid out of the general revenues of that local authority.
@@ -5278,7 +5278,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 (17) Agreements may be made under this section in respect of any undertaking that has been completed or partially completed as well as in respect of any undertaking not commenced.
 
-(18) Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Agency were a Minister of the Crown.
+(18) Kāinga Ora–Homes and Communities or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if Kāinga Ora–Homes and Communities or the Agency were a Minister of the Crown.
 
 (19) Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
@@ -5301,8 +5301,8 @@ the Minister may decide that, in substitution for any existing provisions or arr
 - Section 224(13): repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(16): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(18): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 224(18): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 224(18): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 224(20): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -6507,6 +6507,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
@@ -6562,8 +6564,6 @@ Local Government (Rating) Act 2002 (2002 No 6): [section 138(1)](../2002/6-local
 Telecommunications Act 2001 (2001 No 103): [section 158](../2001/103-telecommunications-act-2001.md#DLM127740)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
 
