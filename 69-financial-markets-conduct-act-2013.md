@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 13 September 2013
 
@@ -12002,11 +12002,17 @@ An offer of financial products does not require disclosure under [Part 3](#DLM40
 - (a) the Crown; or
 - (b) the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); or
 - (c) the Reserve Bank; or
-- (d) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md); or
+- (d) Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171); or
 - (e) the Māori Trustee, but in relation only to money constituted in the common fund of the Māori Trustee that is entitled to the protection against deficiency afforded by [section 27](../1953/95-maori-trustee-act-1953.md#DLM282746) of the Māori Trustee Act 1953; or
 - (f) Public Trust, but in relation only to money constituted in the common fund of Public Trust that is entitled to the protection against deficiency afforded by [section 52](../2001/100-public-trust-act-2001.md#DLM123766) of the Public Trust Act 2001.
 
 (2) An offer of an interest in the Government Superannuation Fund does not require disclosure under [Part 3](#DLM4090967) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22(1)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 ### Exclusion for retirement villages
 
@@ -14252,6 +14258,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [Part 1](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386316)
 
