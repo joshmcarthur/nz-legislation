@@ -10,7 +10,9 @@ gazetted: "2010-04-01"
 
 # Consumer Information Standards (Water Efficiency) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/81/en/2010-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/81/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 29th day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs given in accordance with section 27(3) of that Act, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Consumer Information Standards (Water Efficiency) Regulations 2010: revoked, on the close of 30 September 2019, by [regulation 14](../2017/212-consumer-information-standards-water-efficiency-regulations-2017.md#DLM7378747) of the Consumer Information Standards (Water Efficiency) Regulations 2017 (LI 2017/212).
+
+</details>
+
+Pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs given in accordance with section 27(3) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -202,7 +216,6 @@ Water-using equipment that is labelled in compliance with AS/NZS 6400 is to be t
 | *Model identifier* | Identify the model concerned, for example, by a model number or another identifier. |  |
 | *Star rating* | State the model's star rating, after calculating it in accordance with subclauses 2.3.3 and 2.3.5 of AS/NZS 6400, except that subclause 2.3.3 is varied as follows: |  |
 |  | Omit “4” and substitute “3”.<br>Add “The water extraction index requirements in clause 3.4 of AS/NZS 2040.2 are optional.” |  |
-|  |  |  |
 | *Water consumption* | State the model's water consumption, after calculating it in accordance with subclause 2.3.4 of AS/NZS 6400. |  |
 | *Rated load capacity* | State the model's rated load capacity before the expression “kg”. |  |
 | *Stated wash programme* | Identify the wash programme used to determine the water efficiency of the clothes washing machine at its rated load capacity. |  |
@@ -211,7 +224,6 @@ Water-using equipment that is labelled in compliance with AS/NZS 6400 is to be t
 | *Model identifier* | Identify the model concerned, for example, by a model number or another identifier. |  |
 | *Star rating* | State the model's star rating, after calculating it in accordance with subclauses 2.2.3 and 2.2.5 of AS/NZS 6400, except that subclause 2.2.3 is varied as follows: |  |
 |  | Add “The drying index requirements in clause 3.5 of AS/NZS 2007.2 are optional.” |  |
-|  |  |  |
 | *Water consumption* | State the model's water consumption, after calculating it in accordance with subclause 2.2.4 of AS/NZS 6400. |  |
 | *Rated capacity* | State the model's rated capacity before the expression “place settings”. |  |
 | *Stated wash programme* | Identify the wash programme used to determine the water efficiency of the dishwasher at its rated capacity. |  |
@@ -220,8 +232,6 @@ Water-using equipment that is labelled in compliance with AS/NZS 6400 is to be t
 | *Model identifier* | Identify the model concerned, for example, by a model number or another identifier. |  |
 | *Star rating* | State the model's star rating, after calculating it in accordance with subclauses 2.4.3 and 2.4.5 of AS/NZS 6400, except that subclause 2.4.3 is varied as follows: |  |
 |  | Omit “The water consumption of lavatory equipment shall not exceed 5.5 L, when determined in accordance with subclause 2.4.4”.<br>Replace “Not applicable” in Item 6, 0 Stars (warning) in Table 3.2 of AS/NZS 6400, with “For single flush cisterns with a discharge flush volume greater than 5.5 L” and “For dual-flush cisterns an average flush volume greater than 5.5 L”. |  |
-|  |  |  |
-|  |  |  |
 | *Water consumption* | State the model's water consumption, after calculating it in accordance with subclause 2.4.4 of AS/NZS 6400, in the form of,— |  |
 |  | • | for single flush cisterns, litres per full flush; and |
 |  | • | for dual-flush cisterns, 3 figures, being litres per full flush, litres per half flush, and average flush. |
@@ -268,11 +278,11 @@ Clothes washing machine labels must comply with subclauses B.3.1 and B.3.4 and c
   - (iv) the dimensions and font sizes within the light blue section, but not the height of the light blue section itself, may be adjusted to the extent reasonably necessary to accommodate the variations illustrated below:
 - (b) figure B5 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b5v6.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b5v6.jpg)
 
 - (c) figure B6 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b6v3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b6v3.jpg)
 
 <a id="DLM2789654"></a>
 
@@ -287,11 +297,11 @@ Dishwasher labels must comply with subclauses B.3.1 and B.3.3 and clause B.4 of 
   - (iv) the dimensions and font sizes within the light blue section, but not the height of the light blue section itself, may be adjusted to the extent reasonably necessary to accommodate the variations illustrated below:
 - (b) figure B3 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b3v3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b3v3.jpg)
 
 - (c) figure B4 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b4v3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b4v3.jpg)
 
 <a id="DLM2789657"></a>
 
@@ -306,7 +316,7 @@ Lavatory equipment labels must comply with subclauses B.3.1 and B.3.5 and clause
   - (iv) the dimensions and font sizes within the light blue section, but not the height of the light blue section itself, may be adjusted to the extent reasonably necessary to accommodate the variations illustrated below:
 - (b) figure B7 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b7v3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b7v3.jpg)
 
 <a id="DLM2789659"></a>
 
@@ -321,19 +331,19 @@ Shower labels must comply with subclauses B.3.1 and B.3.2 and clause B.4 of AS/N
   - (iv) the dimensions and font sizes within the light blue section, but not the height of the light blue section itself, may be adjusted to the extent reasonably necessary to accommodate the variations illustrated below:
 - (b) figure B1 is varied as illustrated for equipment intended for use in mains pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b1mainsv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b1mainsv3.jpg)
 
 - (c) figure B1 is varied as illustrated for equipment intended for use in low or unequal pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b1lowv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b1lowv3.jpg)
 
 - (d) figure B2 is varied as illustrated for equipment intended for use in mains pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b2mainsv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b2mainsv3.jpg)
 
 - (e) figure B2 is varied as illustrated for equipment intended for use in low or unequal pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b2lowv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b2lowv3.jpg)
 
 <a id="DLM2789664"></a>
 
@@ -349,19 +359,19 @@ Tap equipment labels must comply with subclauses B.3.1 and B.3.7 and clause B.4 
 - (b) subclause B.3.7 is varied by omitting all references to flow controllers:
 - (c) figure B9 is varied as illustrated for equipment intended for use in mains pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b9mainsv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b9mainsv3.jpg)
 
 - (d) figure B9 is varied as illustrated for equipment intended for use in low or unequal pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b9lowv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b9lowv3.jpg)
 
 - (e) figure B10 is varied as illustrated for equipment intended for use in mains pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b10mainsv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b10mainsv3.jpg)
 
 - (f) figure B10 is varied as illustrated for equipment intended for use in low or unequal pressure systems:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b10lowv3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b10lowv3.jpg)
 
 <a id="DLM2789669"></a>
 
@@ -376,7 +386,7 @@ Urinal equipment labels must comply with subclauses B.3.1 and B.3.6 and clause B
   - (iv) the dimensions and font sizes within the light blue section, but not the height of the light blue section itself, may be adjusted to the extent reasonably necessary to accommodate the variations illustrated below:
 - (b) figure B8 is varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b8v3.jpg)
+  ![water rating label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b8v3.jpg)
 
 <a id="DLM2789671"></a>
 
@@ -390,11 +400,11 @@ Labels for water-using equipment with a star rating of zero stars must comply wi
   - (iii) figures B11 and B12 are varied by replacing “Does not comply with AS/NZS 6400” with “not water efficient” and by replacing “a joint government and industry program” with “the more stars the more water efficient”:
 - (b) figure B11 is also varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b11v3.jpg)
+  ![water warning label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b11v3.jpg)
 
 - (c) figure B12 is also varied as illustrated:
 
-  ![Image](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b12v3.jpg)
+  ![water warning label](81-consumer-information-standards-water-efficiency-regulations-2010/consumersch2b12v3.jpg)
 
 <a id="DLM2789674"></a>
 
@@ -478,8 +488,24 @@ The regulations require the labelling of equipment when it is supplied or physic
 
 The regulations also require that offers to supply equipment on an Internet site must contain certain information about water efficiency.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 April 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Consumer Information Standards (Water Efficiency) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Consumer Information Standards (Water Efficiency) Regulations 2017 (LI 2017/212): [regulation 14](../2017/212-consumer-information-standards-water-efficiency-regulations-2017.md#DLM7378747)
