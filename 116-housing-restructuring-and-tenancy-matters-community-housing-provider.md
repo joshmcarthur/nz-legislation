@@ -1,5 +1,5 @@
 ---
-title: "Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014"
+title: "Public and Community Housing Management (Community Housing Provider) Regulations 2014"
 work: "secondary-legislation/pco-drafted/2014/116"
 number: "LI 2014/116"
 made: "2014-04-07"
@@ -8,11 +8,13 @@ gazetted: "2014-04-10"
 
 <a id="DLM6013900"></a>
 
-# Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014
+# Public and Community Housing Management (Community Housing Provider) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2015
+**Version as at:** 1 October 2019
+
+**Former title:** Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014
 
 Jerry Mateparae, Governor-General
 
@@ -26,9 +28,15 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry of Housing and Urban Development.
 
-Pursuant to [sections 187](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772945) and [190](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772949) of the Housing Restructuring and Tenancy Matters Act 1992, His Excellency the Governor-General makes the following regulations,—
+<details><summary>Amendment history</summary>
+
+- Regulations name: replaced, on 1 October 2019, by [section 34(3)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
+Pursuant to [sections 187](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772945) and [190](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772949) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427), His Excellency the Governor-General makes the following regulations,—
 
 - (a) acting on the advice and with the consent of the Executive Council; and
 - (b) acting on the recommendation of the Minister of Finance, the Minister of Housing, and the Minister for Social Development given in accordance with [section 191(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772950) of that Act.
@@ -39,7 +47,13 @@ Pursuant to [sections 187](../../../act/public/1992/76-housing-restructuring-act
 
 #### 1 Title
 
-These regulations are the Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014.
+These regulations are the Public and Community Housing Management (Community Housing Provider) Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 1 October 2019, by [section 34(3)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM6013905"></a>
 
@@ -53,13 +67,13 @@ These regulations come into force on 14 April 2014.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
+**Act** means the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 **agency** means the social housing agency appointed under [section 100](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Act
 
 **authority** means the regulatory authority appointed under [section 159](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772911) of the Act
 
-**community housing provider** means a housing provider (other than HNZ or the Corporation) that has, as 1 of its objects, the provision of one or both of the following types of housing:
+**community housing provider** means a housing provider (other than Kāinga Ora–Homes and Communities) that has, as 1 of its objects, the provision of one or both of the following types of housing:
 
 - (a) social rental housing:
 - (b) affordable rental housing
@@ -67,6 +81,13 @@ In these regulations, unless the context otherwise requires,—
 **performance standards** means the performance standards set out in the [Schedule](#DLM6013942)
 
 **register** means the register of community housing providers established under [section 172](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091297) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Act**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Regulation 3 **community housing provider**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 ### Application for registration
 
@@ -346,7 +367,7 @@ Date of notification in *Gazette*: 10 April 2014.
 
 ### 1 General
 
-This is a reprint of the Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Public and Community Housing Management (Community Housing Provider) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -357,6 +378,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136), [34(3)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689)
 
 Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50): [section 16](../../../act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481241)
 
