@@ -10,9 +10,9 @@ gazetted: "2012-04-26"
 
 # Auditor Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 1 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 84](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231527) of the Auditor Regulation Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 84](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231527) of the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -48,7 +48,11 @@ These regulations come into force on 1 May 2012.
 
 #### 3 Interpretation
 
-(1) In these regulations, unless the context otherwise requires, **Act** means the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554).
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554)
+
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
@@ -56,6 +60,7 @@ These regulations come into force on 1 May 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1): replaced, on 1 October 2019, by [regulation 4](../2019/163-auditor-amendment-regulations-2019.md#LMS230602) of the Auditor Amendment Regulations 2019 (LI 2019/163).
 - Regulation 3(3): inserted, on 17 December 2015, by [regulation 4](../2015/281-auditor-amendment-regulations-no-2-2015.md#DLM6642058) of the Auditor Amendment Regulations (No 2) 2015 (LI 2015/281).
 
 </details>
@@ -139,7 +144,26 @@ In addition to the reason given in [section 39(3)(a)](../../../act/public/2011/2
 (2) In addition to the information specified in [section 41(2)(a) to (e)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231475) of the Act, the register must contain the following information about each registered audit firm:
 
 - (a) the firm's business email address and Internet site address:
-- (b) the country, state, or territory in which the firm has its head office or principal place of business.
+- (b) the country, state, or territory in which the firm has its head office or principal place of business:
+- (c) the firm’s New Zealand Business Number (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2)(c): inserted, on 1 October 2019, by [regulation 5](../2019/163-auditor-amendment-regulations-2019.md#LMS230603) of the Auditor Amendment Regulations 2019 (LI 2019/163).
+
+</details>
+
+<a id="LMS261606"></a>
+
+#### 7A Additional criteria for searching register
+
+For the purpose of [section 46(2)(e)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231481) of the Act, the register may be searched by reference to the New Zealand Business Number of a registered audit firm (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 October 2019, by [regulation 6](../2019/163-auditor-amendment-regulations-2019.md#LMS230605) of the Auditor Amendment Regulations 2019 (LI 2019/163).
+
+</details>
 
 <a id="DLM4413412"></a>
 
@@ -180,7 +204,7 @@ In addition to the conditions specified in [section 49(2)(a) and (b)](../../../a
 
 #### 11 Contents of annual report of accredited bodies
 
-In addition to the information specified in [section 51(2)(b)(i) and (ii)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230580) of the Act, the annual report of an accredited body must contain—
+In addition to the information specified in [section 51(2)(b)(i) and (ii)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231487) of the Act, the annual report of an accredited body must contain—
 
 - (a) the most recent audited financial statements of the accredited body; and
 - (b) an assessment by the accredited body of—
@@ -366,6 +390,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auditor Amendment Regulations 2019](../2019/163-auditor-amendment-regulations-2019.md#LMS230591) (LI 2019/163)
 
 [Auditor Amendment Regulations (No 2) 2015](../2015/281-auditor-amendment-regulations-no-2-2015.md#DLM6642050) (LI 2015/281)
 
