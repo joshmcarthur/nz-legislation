@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Other title:** Maori Land Act 1993
 
@@ -224,7 +224,7 @@ In this Act, unless the context otherwise requires,—
 **State Loan Department** means—
 
 - (a) Public Trust:
-- (b) Housing New Zealand Corporation:
+- (b) Kāinga Ora–Homes and Communities:
 - (c) the Māori Trustee
 
 **subdivision consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
@@ -278,7 +278,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Registrar**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **specified not-for-profit entity**: repealed, on 12 May 2017, by [section 19(3)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 4 **State Loan Department** paragraph (b): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 4 **State Loan Department** paragraph (b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 **State Loan Department** paragraph (c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **tikanga Maori**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -9511,6 +9511,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 5](../2017/18-maori-purposes-act-2017.md#DLM6982918)
@@ -9596,8 +9598,6 @@ Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 [Te Ture Whenua Maori Amendment Act 2001](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89676) (2001 No 11)
 
