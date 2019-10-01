@@ -9,11 +9,21 @@ assent: "2001-06-28"
 
 # Housing Corporation Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/37-housing-corporation-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/37/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 **Assent:** 28 June 2001
 
-This Act is administered in Housing New Zealand Corporation.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Corporation Amendment Act 2001: repealed, on 1 October 2019, pursuant to [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,7 +39,7 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-Except as provided in subsections [(3) to (6)](#DLM96736) of section 24, and section [25(2)](#DLM96740), this Act comes into force on 1 July 2001.
+Except as provided in subsections (3) to (6) of [section 24](#DLM96736), and [section 25(2)](#DLM96740), this Act comes into force on 1 July 2001.
 
 <a id="DLM95835"></a>
 
@@ -37,9 +47,9 @@ Except as provided in subsections [(3) to (6)](#DLM96736) of section 24, and sec
 
 <a id="DLM95836"></a>
 
-#### 3 New section [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) inserted
+#### 3 New section 1A inserted
 
-The principal Act is amended by inserting, after section [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following section:
+The principal Act is amended by inserting, after [section 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following section:
 
 > #### 1A Purpose
 >
@@ -52,7 +62,7 @@ The principal Act is amended by inserting, after section [1](https://github.com/
 
 #### 4 Interpretation
 
-Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing the definitions of **committee**, **Corporation**, **land**, and **Minister**, and inserting, in their appropriate alphabetical order, the following definitions:
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing the definitions of **committee**, **Corporation**, **land**, and **Minister**, and inserting, in their appropriate alphabetical order, the following definitions:
 
 > **committee** means a committee appointed under clause 46(1) of Schedule 1A
 >
@@ -86,9 +96,9 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 
 #### 5 Establishment of Corporation
 
-(1) Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “the Housing Corporation of New Zealand”, and substituting the words “Housing New Zealand Corporation”.
+(1) [Section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “the Housing Corporation of New Zealand”, and substituting the words “Housing New Zealand Corporation”.
 
-(2) Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections (2A) to (4), and substituting the following subsections:
+(2) [Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections (2A) to (4), and substituting the following subsections:
 
 > (3) The Corporation—
 >
@@ -97,13 +107,13 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 >
 > (4) The Corporation cannot be disestablished except by Act of Parliament.
 
-(3) The heading of Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “**The Housing Corporation of New Zealand**”, and substituting the words “**Housing New Zealand Corporation**”.
+(3) The heading of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “**The Housing Corporation of New Zealand**”, and substituting the words “**Housing New Zealand Corporation**”.
 
 <a id="DLM95862"></a>
 
-#### 6 New sections [3B to 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) inserted
+#### 6 New sections 3B to 3D inserted
 
-The principal Act is amended by inserting, before section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following sections:
+The principal Act is amended by inserting, before [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following sections:
 
 > #### 3B Objectives of Corporation
 >
@@ -132,9 +142,9 @@ The principal Act is amended by inserting, before section [4](https://github.com
 
 <a id="DLM95866"></a>
 
-#### 7 New section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) substituted
+#### 7 New section 18 substituted
 
-The principal Act is amended by repealing section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following section:
+The principal Act is amended by repealing [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following section:
 
 > #### 18 Functions of Corporation
 >
@@ -170,7 +180,7 @@ The principal Act is amended by repealing section [18](https://github.com/joshmc
 
 #### 8 Powers of Corporation
 
-(1) Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following subsections:
+(1) [Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) Subject to this Act, any other enactment, and the general law, the Corporation—
 >
@@ -183,7 +193,7 @@ The principal Act is amended by repealing section [18](https://github.com/joshmc
 > - (b) any other person or organisation that provides housing without having profit or gain as its principal motive; or
 > - (c) any other person or organisation.
 
-(2) Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by adding the following subsection:
 
 > (6) The Corporation may exercise its powers only for the purpose of performing its functions.
 
@@ -191,13 +201,13 @@ The principal Act is amended by repealing section [18](https://github.com/joshmc
 
 #### 9 Corporation may sell or dispose of all or part of its property
 
-Section [19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
+[Section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
 
 <a id="DLM95870"></a>
 
-#### 10 New sections [19B to 20C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) substituted
+#### 10 New sections 19B to 20C substituted
 
-The principal Act is amended by repealing section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following sections:
+The principal Act is amended by repealing [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following sections:
 
 > #### 19B Validity of transactions
 >
@@ -283,21 +293,21 @@ The principal Act is amended by repealing section [20](https://github.com/joshmc
 
 #### 11 Borrowers to contribute to General Reserve Fund
 
-(1) Section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “General Reserve Fund”, in both places where they occur, and substituting in each case the words “Corporation's funds”.
+(1) [Section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “General Reserve Fund”, in both places where they occur, and substituting in each case the words “Corporation's funds”.
 
-(2) The heading to section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “**General Reserve Fund**”, and substituting the words “**Corporation's funds**”.
+(2) The heading to [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “**General Reserve Fund**”, and substituting the words “**Corporation's funds**”.
 
 <a id="DLM95880"></a>
 
 #### 12 Securities
 
-Section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
+[Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
 
 <a id="DLM95881"></a>
 
-#### 13 New sections [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [30AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) substituted
+#### 13 New sections 30 and 30AA substituted
 
-The principal Act is amended by repealing section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following sections:
+The principal Act is amended by repealing [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following sections:
 
 > #### 30 Borrowing powers of Corporation and subsidiaries
 >
@@ -344,19 +354,19 @@ The principal Act is amended by repealing section [30](https://github.com/joshmc
 
 #### 14 Securities issued by Corporation to be guaranteed by the Crown
 
-Section [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “of the Corporation”, and substituting the words “issued by the Corporation before the commencement of the Housing Corporation Amendment Act 2001”.
+[Section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by omitting the words “of the Corporation”, and substituting the words “issued by the Corporation before the commencement of the Housing Corporation Amendment Act 2001”.
 
 <a id="DLM95885"></a>
 
-#### 15 Sections [33 to 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) repealed
+#### 15 Sections 33 to 37, and 39 repealed
 
-Sections [33 to 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act are repealed.
+[Sections 33 to 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act are repealed.
 
 <a id="DLM95886"></a>
 
-#### 16 New section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) substituted
+#### 16 New section 40 substituted
 
-The principal Act is amended by repealing section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following section:
+The principal Act is amended by repealing [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following section:
 
 > #### 40 Distribution of profits
 >
@@ -368,7 +378,7 @@ The principal Act is amended by repealing section [40](https://github.com/joshmc
 
 #### 17 Annual report
 
-Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
+[Section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) As soon as is practicable after the end of each financial year, the Corporation must give the Minister a report on—
 >
@@ -388,7 +398,7 @@ Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 18 Protection of name of Corporation
 
-(1) Section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and substituting the following subsections:
+(1) [Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) No company or other body corporate may be incorporated or registered under any enactment in New Zealand under—
 >
@@ -402,7 +412,7 @@ Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 > - (b) the name “Housing New Zealand Corporation”; or
 > - (c) any other name so resembling either of those names as to be calculated to deceive.
 
-(2) Section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following subsection:
+(2) [Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) Subsections (1) and (2) do not prevent HNZ from continuing to use the name “Housing New Zealand”.
 
@@ -410,19 +420,19 @@ Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 19 Procuration fees
 
-Section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
+[Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act is repealed.
 
 <a id="DLM95892"></a>
 
 #### 20 Corporation's liability for taxes and rates
 
-Section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) is amended by omitting the expression “1955”, and substituting the expression “1993”.
+[Section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) is amended by omitting the expression “1955”, and substituting the expression “1993”.
 
 <a id="DLM95893"></a>
 
-#### 21 New section [49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) inserted
+#### 21 New section 49A inserted
 
-The principal Act is amended by inserting, after section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following section:
+The principal Act is amended by inserting, after [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following section:
 
 > #### 49A References to Housing Corporation of New Zealand
 >
@@ -434,9 +444,9 @@ The principal Act is amended by inserting, after section [49](https://github.com
 
 <a id="DLM95896"></a>
 
-#### 22 New Parts [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) inserted in principal Act
+#### 22 New Parts 6 and 7 inserted in principal Act
 
-The principal Act is amended by inserting, after Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following Parts:
+The principal Act is amended by inserting, after [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the following Parts:
 
 > ## Part 6 Restructuring of housing entities
 >
@@ -639,9 +649,9 @@ The principal Act is amended by inserting, after Part [5](https://github.com/jos
 
 <a id="DLM96734"></a>
 
-#### 23 New Schedule [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) inserted in principal Act
+#### 23 New Schedule 1A inserted in principal Act
 
-The principal Act is amended by inserting, before Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the schedule set out in Schedule [1](#DLM96742) of this Act.
+The principal Act is amended by inserting, before [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), the schedule set out in [Schedule 1](#DLM96742) of this Act.
 
 <a id="DLM96735"></a>
 
@@ -651,28 +661,28 @@ The principal Act is amended by inserting, before Schedule [1](https://github.co
 
 #### 24 Consequential amendments
 
-(1) The enactments named in Schedule [2](#DLM97027) are amended in the manner indicated in that schedule.
+(1) The enactments named in [Schedule 2](#DLM97027) are amended in the manner indicated in that schedule.
 
-(2) Sections [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act are amended by omitting the words “Housing Corporation of New Zealand” wherever they occur, and substituting in each case the word “Corporation”.
+(2) [Sections 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act are amended by omitting the words “Housing Corporation of New Zealand” wherever they occur, and substituting in each case the word “Corporation”.
 
-(3) The [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) is amended, with effect on the day on which the order under section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force, in the manner indicated in Schedule [3](#DLM97055).
+(3) The [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) is amended, with effect on the day on which the order under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force, in the manner indicated in [Schedule 3](#DLM97055).
 
-(4) Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is amended, with effect on the day on which the order under section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force, by adding to the item “Housing New Zealand” the word “Corporation”.
+(4) [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is amended, with effect on the day on which the order under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force, by adding to the item “Housing New Zealand” the word “Corporation”.
 
 (5) The following enactments are amended, with effect on the day on which the order under section 53 of the principal Act relating to HNZ comes into force, by omitting the item “Housing New Zealand Limited”:
 
-- (a) Schedule 18 of the Income Tax Act 2004:
-- (b) Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
-- (c) Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
+- (a) [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
+- (b) [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
+- (c) [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
 - (d) *\[Repealed\]*
 
-(6) Schedule [2](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM58308) of the [Housing Restructuring (Income-Related Rents) Amendment Act 2000](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57286) is amended, as from its commencement, by omitting from the item relating to section [61H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the word “retail”, and substituting the word “regional”.
+(6) [Schedule 2](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM58308) of the [Housing Restructuring (Income-Related Rents) Amendment Act 2000](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57286) is amended, as from its commencement, by omitting from the item relating to [section 61H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the word “retail”, and substituting the word “regional”.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 1 July 2006, by section [5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
-- Subsection (5)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (5)(d) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3) was amended, as from 1 July 2006, by [section 5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
+- Subsection (5)(a) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (5)(d) was repealed, as from 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -683,14 +693,14 @@ The principal Act is amended by inserting, before Schedule [1](https://github.co
 (1) The following enactments are repealed:
 
 - (a) the Title of the principal Act:
-- (b) sections [5 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [43A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act:
-- (c) the enactments specified in Schedule [4](#DLM97057).
+- (b) [sections 5 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), [43A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), and [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act:
+- (c) the enactments specified in [Schedule 4](#DLM97057).
 
-(2) Sections [7](../1992/76-housing-restructuring-act-1992.md#DLM269488) and [65](../1992/76-housing-restructuring-act-1992.md#DLM269875) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) are repealed, with effect on the day on which the order under section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force.
+(2) [Sections 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) and [65](../1992/76-housing-restructuring-act-1992.md#DLM269875) of the Housing Restructuring and Tenancy Matters Act 1992 are repealed, with effect on the day on which the order under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act relating to HNZ comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 2006, by section [5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
+- Subsection (2) was amended, as from 1 July 2006, by [section 5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
 
 </details>
 
@@ -698,7 +708,7 @@ The principal Act is amended by inserting, before Schedule [1](https://github.co
 
 ## Schedule 1 New Schedule 1A of principal Act
 
-s [23](#DLM96734)
+[s 23](#DLM96734)
 
 > ## Schedule 1A Further provisions relating to Corporation
 >
@@ -1326,13 +1336,13 @@ s [23](#DLM96734)
 
 ## Schedule 2 Consequential amendments coming into force on 1 July 2001
 
-s [24(1)](#DLM96736)
+[s 24(1)](#DLM96736)
 
 <a id="DLM97028"></a>
 
-###### [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) (1969 No 52)
+###### Administration Act 1969 (1969 No 52)
 
-Omit from subsections [(2)](../1969/52-administration-act-1969.md#DLM393030) and [(3)](../1969/52-administration-act-1969.md#DLM393030) of section 65 the words “the Housing Corporation of New Zealand” wherever they occur and substitute in each case the words “Housing New Zealand Corporation”.
+Omit from subsections (2) and (3) of [section 65](../1969/52-administration-act-1969.md#DLM393030) the words “the Housing Corporation of New Zealand” wherever they occur and substitute in each case the words “Housing New Zealand Corporation”.
 
 <a id="DLM97029"></a>
 
@@ -1342,57 +1352,57 @@ Omit from section 42(2)(b) the words “the Housing Corporation of New Zealand�
 
 <a id="DLM97030"></a>
 
-###### [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) (1964 No 32)
+###### Family Benefits (Home Ownership) Act 1964 (1964 No 32)
 
-Omit from sections [6A(1)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351954), [8(4)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351961), [13(2)(b)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351977), and [13(8)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351977), the words “the Housing Corporation of New Zealand” and substitute in each case the words “Housing New Zealand Corporation”.
+Omit from [sections 6A(1)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351954), [8(4)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351961), [13(2)(b)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351977), and [13(8)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351977), the words “the Housing Corporation of New Zealand” and substitute in each case the words “Housing New Zealand Corporation”.
 
 <a id="DLM97031"></a>
 
-###### [Finance Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) (1986 No 134)
+###### Finance Act 1986 (1986 No 134)
 
-Omit from section [3(4)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 3(4)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97032"></a>
 
-###### [Finance Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) (1987 No 200)
+###### Finance Act 1987 (1987 No 200)
 
-Omit from section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97033"></a>
 
-###### [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) (1988 No 107)
+###### Finance Act 1988 (1988 No 107)
 
-Omit from section [20(2)](../1988/107-finance-act-1988.md#DLM133279) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 20(2)](../1988/107-finance-act-1988.md#DLM133279) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97034"></a>
 
-###### [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357) (1981 No 47)
+###### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-Insert in the second column of the item in Schedule [3](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52294) relating to section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act before the word “Housing” the words “Housing New Zealand Corporation and”.
+Insert in the second column of the item in [Schedule 3](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52294) relating to [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act before the word “Housing” the words “Housing New Zealand Corporation and”.
 
 <a id="DLM97035"></a>
 
-###### [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) (1974 No 51)
+###### Home Ownership Savings Act 1974 (1974 No 51)
 
-Omit from the definition in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from the definition in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97036"></a>
 
-###### [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (1955 No 51)
+###### Housing Act 1955 (1955 No 51)
 
-Omit from the definition in section [2(1)](../1955/51-housing-act-1955.md#DLM291045) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from the definition in [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97037"></a>
 
-###### [Housing Assets Transfer Act 1993](../1993/50-housing-assets-transfer-act-1993.md#DLM302546) (1993 No 50)
+###### Housing Assets Transfer Act 1993 (1993 No 50)
 
-Omit from the Title and the definition in section [2](../1993/50-housing-assets-transfer-act-1993.md#DLM302553) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute in each case the words “Housing New Zealand Corporation”.
+Omit from the Title and the definition in [section 2](../1993/50-housing-assets-transfer-act-1993.md#DLM302553) of **Corporation** the words “the Housing Corporation of New Zealand” and substitute in each case the words “Housing New Zealand Corporation”.
 
 <a id="DLM97038"></a>
 
-###### [Housing Restructuring Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+###### Housing Restructuring Act 1992 (1992 No 76)
 
-Repeal the definition in section [2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **company** and substitute the following:
+Repeal the definition in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **company** and substitute the following:
 
 > **company**,—
 >
@@ -1401,13 +1411,11 @@ Repeal the definition in section [2(1)](../1992/76-housing-restructuring-act-199
 >   - (ii) on 1 July 2001 vested in the Corporation under section 52(1) of the Housing Corporation Act 1974; but
 > - (b) on and after that day, must be read as a reference to the Corporation as that company's successor
 
-.
+Omit from the definition in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **Corporation** the words “Corporation of New Zealand” and substitute the words “New Zealand Corporation”.
 
-Omit from the definition in section [2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **Corporation** the words “Corporation of New Zealand” and substitute the words “New Zealand Corporation”.
+Repeal the definitions in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **responsible Minister** and **shareholding Ministers**.
 
-Repeal the definitions in section [2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of **responsible Minister** and **shareholding Ministers**.
-
-Repeal section [64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) and substitute the following:
+Repeal [section 64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) and substitute the following:
 
 > (1) The company—
 >
@@ -1424,97 +1432,97 @@ Repeal section [64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) a
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
 <a id="DLM97043"></a>
 
-###### [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) (1953 No 50)
+###### Insurance Companies' Deposits Act 1953 (1953 No 50)
 
-Omit from section [6A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 6A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97044"></a>
 
-###### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+###### Local Government Act 1974 (1974 No 66)
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Local Government Act 1974 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The item relating to the Local Government Act 1974 was repealed, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
 <a id="DLM97046"></a>
 
-###### [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) (1989 No 68)
+###### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
-Omit from section [86A(8)(b)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170922) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 86A(8)(b)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170922) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97047"></a>
 
-###### [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) (1935 No 34)
+###### Maori Housing Act 1935 (1935 No 34)
 
-Omit from section [10](../1935/34-native-housing-act-1935.md#DLM219077) the words “section 25 of the Housing Corporation Act 1974 in respect of similar loans made by the Housing Corporation of New Zealand” and substitute the words “the Housing Corporation Act 1974 in respect of similar loans made by Housing New Zealand Corporation”.
+Omit from [section 10](../1935/34-native-housing-act-1935.md#DLM219077) the words “section 25 of the Housing Corporation Act 1974 in respect of similar loans made by the Housing Corporation of New Zealand” and substitute the words “the Housing Corporation Act 1974 in respect of similar loans made by Housing New Zealand Corporation”.
 
 <a id="DLM97048"></a>
 
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+###### Ombudsmen Act 1975 (1975 No 9)
 
-Omit from Part [1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 the item “The Housing Corporation of New Zealand.”
+Omit from [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 the item “The Housing Corporation of New Zealand.”
 
-Insert in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, after the item “Hospital and health services.”, the item “Housing New Zealand Corporation.”
+Insert in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, after the item “Hospital and health services.”, the item “Housing New Zealand Corporation.”
 
 <a id="DLM97049"></a>
 
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+###### Public Finance Act 1989 (1989 No 44)
 
-Omit from the proviso to section [88(3)](../1989/44-public-finance-act-1989.md#DLM163177) the words “the Housing” and substitute the words “Housing New Zealand”.
+Omit from the proviso to [section 88(3)](../1989/44-public-finance-act-1989.md#DLM163177) the words “the Housing” and substitute the words “Housing New Zealand”.
 
-Omit from Schedules [4](../1989/44-public-finance-act-1989.md#DLM163544), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806) the item “Housing Corporation of New Zealand.” and substitute in each case the item “Housing New Zealand Corporation.”
+Omit from [Schedules 4](../1989/44-public-finance-act-1989.md#DLM163544), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806) the item “Housing Corporation of New Zealand.” and substitute in each case the item “Housing New Zealand Corporation.”
 
 <a id="DLM97050"></a>
 
-###### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+###### Public Works Act 1981 (1981 No 35)
 
-Omit from section [224(18)](../1981/35-public-works-act-1981.md#DLM48325) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 224(18)](../1981/35-public-works-act-1981.md#DLM48325) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97051"></a>
 
-###### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+###### Securities Act 1978 (1978 No 103)
 
-Omit from section [5(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 5(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97052"></a>
 
-###### [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) (1971 No 51)
+###### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-Omit from section [80(1)(d)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400688) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 80(1)(d)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400688) the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97053"></a>
 
-###### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+###### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
-Omit from paragraph (b) of the definition in section [4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of **State Loan Department** the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from paragraph (b) of the definition in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of **State Loan Department** the words “The Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97054"></a>
 
-###### [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) (1995 No 58)
+###### Waikato Raupatu Claims Settlement Act 1995 (1995 No 58)
 
-Omit from section [11(1)(c)(i)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370561) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
+Omit from [section 11(1)(c)(i)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370561) the words “the Housing Corporation of New Zealand” and substitute the words “Housing New Zealand Corporation”.
 
 <a id="DLM97055"></a>
 
-## Schedule 3 Consequential amendments to [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) coming into force on vesting day
+## Schedule 3 Consequential amendments to Housing Restructuring and Tenancy Matters Act 1992 coming into force on vesting day
 
-s [24(3)](#DLM96736)
+[s 24(3)](#DLM96736)
 
 <details><summary>Amendment history</summary>
 
-- The heading to Schedule 3 was amended, as from 1 July 2006, by section [5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
+- The heading to Schedule 3 was amended, as from 1 July 2006, by [section 5(2)(c)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
 
 </details>
 
-Repeal section [64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) and substitute the following:
+Repeal [section 64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) and substitute the following:
 
 > (1) The Corporation—
 >
@@ -1523,19 +1531,19 @@ Repeal section [64(1)](../1992/76-housing-restructuring-act-1992.md#DLM269872) a
 >   - (i) an employee of the Corporation; or
 >   - (ii) a person engaged by the Corporation under a contract for services providing for the person to exercise that power.
 
-Omit from sections [42 to 45](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [51](../1992/76-housing-restructuring-act-1992.md#DLM269832), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [55 to 62](../1992/76-housing-restructuring-act-1992.md#DLM269848), and [64(2)](../1992/76-housing-restructuring-act-1992.md#DLM269872), and clauses 3 and 4 of Schedule 3, the word “company” wherever it occurs and substitute in each case the word “Corporation”.
+Omit from [sections 42 to 45](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [51](../1992/76-housing-restructuring-act-1992.md#DLM269832), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [55 to 62](../1992/76-housing-restructuring-act-1992.md#DLM269848), and [64(2)](../1992/76-housing-restructuring-act-1992.md#DLM269872), and [clauses 3](../1992/76-housing-restructuring-act-1992.md#DLM270354) and [4](../1992/76-housing-restructuring-act-1992.md#DLM270355) of Schedule 3, the word “company” wherever it occurs and substitute in each case the word “Corporation”.
 
-Omit from sections [42](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [57](../1992/76-housing-restructuring-act-1992.md#DLM269856), and [58](../1992/76-housing-restructuring-act-1992.md#DLM269858), and clause 7 of Schedule 2 the word “company's” wherever it occurs and substitute in each case the word “Corporation's”.
+Omit from [sections 42](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [57](../1992/76-housing-restructuring-act-1992.md#DLM269856), and [58](../1992/76-housing-restructuring-act-1992.md#DLM269858), and [clause 7](../1992/76-housing-restructuring-act-1992.md#DLM270318) of Schedule 2 the word “company's” wherever it occurs and substitute in each case the word “Corporation's”.
 
-Insert in the definition in clause [1](../1992/76-housing-restructuring-act-1992.md#DLM270337) of Schedule 3 of **55+ rent protection programme** after the word “company” the words “or its predecessor Housing New Zealand Limited”.
+Insert in the definition in [clause 1](../1992/76-housing-restructuring-act-1992.md#DLM270337) of Schedule 3 of **55+ rent protection programme** after the word “company” the words “or its predecessor Housing New Zealand Limited”.
 
-Omit from sections [42](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [57](../1992/76-housing-restructuring-act-1992.md#DLM269856), and [58](../1992/76-housing-restructuring-act-1992.md#DLM269858), and clause [7](../1992/76-housing-restructuring-act-1992.md#DLM270318) of Schedule [2](../1992/76-housing-restructuring-act-1992.md#DLM270302) the word “company's” wherever it occurs and substitute in each case the word “Corporation's”.
+Omit from [sections 42](../1992/76-housing-restructuring-act-1992.md#DLM269660), [47](../1992/76-housing-restructuring-act-1992.md#DLM269821), [52](../1992/76-housing-restructuring-act-1992.md#DLM269840), [57](../1992/76-housing-restructuring-act-1992.md#DLM269856), and [58](../1992/76-housing-restructuring-act-1992.md#DLM269858), and [clause 7](../1992/76-housing-restructuring-act-1992.md#DLM270318) of [Schedule 2](../1992/76-housing-restructuring-act-1992.md#DLM270302) the word “company's” wherever it occurs and substitute in each case the word “Corporation's”.
 
 <a id="DLM97057"></a>
 
 ## Schedule 4 Consequential repeals
 
-s [25(1)(c)](#DLM96740)
+[s 25(1)(c)](#DLM96740)
 
 <a id="DLM97058"></a>
 
@@ -1547,34 +1555,32 @@ s [25(1)(c)](#DLM96740)
 
 <a id="DLM97060"></a>
 
-###### [Housing Restructuring Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+###### Housing Restructuring Act 1992 (1992 No 76)
 
-Sections [4 to 6](../1992/76-housing-restructuring-act-1992.md#DLM269481), and [8 to 21](../1992/76-housing-restructuring-act-1992.md#DLM269489).
+[Sections 4 to 6](../1992/76-housing-restructuring-act-1992.md#DLM269481), and [8 to 21](../1992/76-housing-restructuring-act-1992.md#DLM269489).
 
 <a id="DLM97061"></a>
 
-###### [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) (1992 No 142)
+###### Public Finance Amendment Act 1992 (1992 No 142)
 
-So much of Schedule [2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to section [41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act.
+So much of [Schedule 2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to [section 41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the principal Act.
 
 <a id="DLM97062"></a>
 
-###### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+###### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
-So much of Schedule [1](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202454) as relates to the principal Act.
+So much of [Schedule 1](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202454) as relates to the principal Act.
 
-**Legislative history**
+**Eprint notes**
 
-7 December 2000 Introduction (Bill 93-1)
+### 1 General
 
-13 December 2000 First reading and referral to Social Services Committee
+This is an eprint of the Housing Corporation Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-7 May 2001 Reported from Social Services Committee (Bill 93-2)
+### 2 About this eprint
 
-17 May 2001 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-14, 19, 21 June 2001 Committee of the whole House (Bill 93-3)
+### 3 Amendments incorporated in this eprint
 
-26 June 2001 Third reading
-
-28 June 2001 Royal assent
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 30](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191133)
