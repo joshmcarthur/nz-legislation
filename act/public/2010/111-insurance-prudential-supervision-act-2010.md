@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 7 September 2010
 
@@ -426,7 +426,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 (2) A person does not carry on insurance business in New Zealand for the purposes of this Act if the person is—
 
-- (a) a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation, the Earthquake Commission, or the Housing New Zealand Corporation); or
+- (a) a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or the Earthquake Commission); or
 - (b) an entity named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; or
 - (c) the National Provident Fund Board (as continued in existence under [section 12](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225877) of the National Provident Fund Restructuring Act 1990) or a subsidiary of the Board; or
 - (d) a public entity (within the meaning of [section 5(1)](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001) that is declared by regulations to be an entity to which this paragraph applies; or
@@ -460,6 +460,12 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 **specified place of accommodation** means a hotel, motel, boarding house, or lodging house used for the provision of temporary or transient accommodation.
 
 (6) Subsection (1) is subject to subsections (2) to (4) and [section 9](#DLM3005114).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM3005114"></a>
 
@@ -5507,6 +5513,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 56](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223527)
 
