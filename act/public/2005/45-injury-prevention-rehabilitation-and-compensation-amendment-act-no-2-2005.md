@@ -9,9 +9,15 @@ assent: "2005-05-10"
 
 # Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/45/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/45/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2019
 
 **Assent:** 10 May 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,9 +33,9 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) Sections [3(3)](#DLM347056), [(4)](#DLM347056), and [(6)](#DLM347056), [4](#DLM347065), [5](#DLM347066), [6](#DLM347068), [7](#DLM347076), [9 to 20](#DLM347080), [24 to 33](#DLM347208), [35](#DLM347223), [36 to 43](#DLM347224), [46 to 49](#DLM347235), [52(2)](#DLM347243), [55](#DLM347246), [56(1)](#DLM347248), [59](#DLM347251), [60(1) to (5)](#DLM347253) and [(7)](#DLM347076), Schedule [1](#DLM347261), and Part [2](#DLM347613) of Schedule 2 come into force on 1 July 2005.
+(1) [Sections 3(3), (4), and (6)](#DLM347056), [4](#DLM347065), [5](#DLM347066), [6](#DLM347068), [7](#DLM347076), [9 to 20](#DLM347080), [24 to 33](#DLM347208), [35](#DLM347223), [36 to 43](#DLM347224), [46 to 49](#DLM347235), [52(2)](#DLM347243), [55](#DLM347246), [56(1)](#DLM347248), [59](#DLM347251), [60(1) to (5) and (7)](#DLM347253), [Schedule 1](#DLM347261), and [Part 2](#DLM347255) of Schedule 2 come into force on 1 July 2005.
 
-(2) Sections [3(2)](#DLM347056), [(5)](#DLM347056), and [(7)](#DLM347056), [52(1)](#DLM347243), and [53](#DLM347244) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes, including different dates for different repeals set out in section [3(2)(a) to (t)](#DLM347056).
+(2) [Sections 3(2), (5), and (7)](#DLM347056), [52(1)](#DLM347243), and [53](#DLM347244) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes, including different dates for different repeals set out in section [3(2)(a) to (t)](#DLM347056).
 
 (3) Sections [44](#DLM347232) and [56(2)](#DLM347248) come into force on 1 April 2006.
 
@@ -47,6 +53,12 @@ OIC LI 2019/195 2019-10-01
 
 Within Section 2(2) above, brings into force section 3(2)(a) to (f), (h), (j) to (r), and (t), (5), and (7), and section 52(1).
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 3(2)(a) to (f), (h), (j) to (r), and (t), (5), and (7), and section 52(1) brought into force, on 1 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#LMS235274) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 Commencement Order 2019 (LI 2019/195).
+
+</details>
+
 <a id="DLM347055"></a>
 
 ## Part 1 Substantive amendments to principal Act
@@ -55,7 +67,7 @@ Within Section 2(2) above, brings into force section 3(2)(a) to (f), (h), (j) to
 
 #### 3 Interpretation
 
-(1) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of acupuncturist, and substituting the following definition:
+(1) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of acupuncturist, and substituting the following definition:
 
 > **acupuncturist** means—
 >
@@ -64,7 +76,7 @@ Within Section 2(2) above, brings into force section 3(2)(a) to (f), (h), (j) to
 >   - (i) is a qualified health professional registered to practise in some other medical discipline in New Zealand who holds a recognised postgraduate qualification in acupuncture of a minimum of 120 credits (1 year full time) at Level 8 or above on the New Zealand Register of Quality Assured Qualifications; or
 >   - (ii) holds a National Diploma in Acupuncture (Level 7) or equivalent according to the criteria for the New Zealand Register of Quality Assured Qualifications
 
-(2) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended—
+(2) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended—
 
 - (a) by repealing the definition of **acupuncturist**:
 - (b) by repealing the definition of **audiologist**:
@@ -87,19 +99,19 @@ Within Section 2(2) above, brings into force section 3(2)(a) to (f), (h), (j) to
 - (s) by repealing the definition of **registered health professional**:
 - (t) by repealing the definition of **speech therapist**.
 
-(3) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definitions of **medical error** and **medical mishap**.
+(3) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definitions of **medical error** and **medical mishap**.
 
-(4) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **personal injury caused by medical misadventure.**
+(4) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **personal injury caused by medical misadventure.**
 
-(5) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **registered health professional**, and substituting the following definition:
+(5) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **registered health professional**, and substituting the following definition:
 
 > **registered health professional** means a registered health professional of a type defined in regulations made under this Act
 
-(6) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by inserting, in its appropriate alphabetical order, the following definition:
+(6) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by inserting, in its appropriate alphabetical order, the following definition:
 
 > **treatment injury** has the meaning set out in section 32
 
-(7) Section [6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **treatment provider**, and substituting the following definition:
+(7) [Section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the principal Act is amended by repealing the definition of **treatment provider**, and substituting the following definition:
 
 > **treatment provider** means a treatment provider of a type defined in regulations made under this Act
 
@@ -107,7 +119,7 @@ Within Section 2(2) above, brings into force section 3(2)(a) to (f), (h), (j) to
 
 #### 4 Earnings as an employee: what it does not include
 
-Section [11(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620) of the principal Act is amended by adding the word “; or” and adding the following paragraph:
+[Section 11(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620) of the principal Act is amended by adding the word “; or” and adding the following paragraph:
 
 > - (h) any pension that is paid in the circumstances set out in any of the following provisions:
 >   - (i) section DF 4 of the Income Tax Act 1994 or section DC 2 of the Income Tax Act 2004:
@@ -118,7 +130,7 @@ Section [11(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act
 
 #### 5 New section 13 substituted
 
-The principal Act is amended by repealing section [13](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100636), and substituting the following section:
+The principal Act is amended by repealing [section 13](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100636), and substituting the following section:
 
 > #### 13 Earnings of private domestic workers
 >
@@ -128,7 +140,7 @@ The principal Act is amended by repealing section [13](../2001/49-injury-prevent
 
 #### 6 New section 19 substituted
 
-The principal Act is amended by repealing section [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100678), and substituting the following section:
+The principal Act is amended by repealing [section 19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100678), and substituting the following section:
 
 > #### 19 Key terms in this Part
 >
@@ -150,23 +162,23 @@ The principal Act is amended by repealing section [19](../2001/49-injury-prevent
 
 #### 7 Cover for personal injury suffered in New Zealand (except mental injury caused by certain criminal acts)
 
-(1) Section [20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687), and substituting the following paragraph:
+(1) [Section 20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) personal injury that is treatment injury suffered by the person:
 
-(2) Section [20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph [(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687), and substituting the following paragraph:
+(2) [Section 20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) treatment injury in circumstances described in section 32(7):
 
-(3) Section [20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph [(d)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687), and substituting the following paragraph:
+(3) [Section 20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph (d), and substituting the following paragraph:
 
 > - (d) personal injury that is a consequence of treatment given to the person for another personal injury for which the person has cover:
 
-(4) Section [20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph [(f)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687), and substituting the following paragraph:
+(4) [Section 20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph (f), and substituting the following paragraph:
 
 > - (f) personal injury caused by a gradual process, disease, or infection that is treatment injury suffered by the person:
 
-(5) Section [20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph [(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687), and substituting the following paragraph:
+(5) [Section 20(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100687) of the principal Act is amended by repealing paragraph (i), and substituting the following paragraph:
 
 > - (i) personal injury that is a cardio-vascular or cerebrovascular episode that is treatment injury suffered by the person:
 
@@ -174,7 +186,7 @@ The principal Act is amended by repealing section [19](../2001/49-injury-prevent
 
 #### 8 New section 21A inserted
 
-The principal Act is amended by inserting, after section [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100693), the following section:
+The principal Act is amended by inserting, after [section 21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100693), the following section:
 
 > #### 21A Cover under Accident Rehabilitation and Compensation Insurance Act 1992 for mental injury caused by certain criminal acts
 >
@@ -219,13 +231,13 @@ The principal Act is amended by inserting, after section [21](../2001/49-injury-
 
 #### 9 Cover for personal injury suffered outside New Zealand (except mental injury caused by certain criminal acts)
 
-(1) Section [22](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by repealing subsection [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697), and substituting the following subsection:
+(1) [Section 22](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) A person has cover for treatment injury if he or she suffers the personal injury on or after 1 July 2005 as a result of treatment given to him or her while outside New Zealand, but only if the circumstances described in subsection (4) exist.
 
-(2) Section [22(4)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
+(2) [Section 22(4)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
 
-(3) Section [22](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by repealing subsection [(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697), and substituting the following subsection:
+(3) [Section 22](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100697) of the principal Act is amended by repealing subsection (5), and substituting the following subsection:
 
 > (5) Section 38 describes how the date on which the person suffers the personal injury referred to in subsection (4)(c) is determined.
 
@@ -233,14 +245,14 @@ The principal Act is amended by inserting, after section [21](../2001/49-injury-
 
 #### 10 Accident
 
-(1) Section [25(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904) of the principal Act is amended by repealing paragraph [(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904), and substituting the following paragraph:
+(1) [Section 25(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904) is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) a specific event or a series of events, other than a gradual process, that—
 >   - (i) involves the application of a force (including gravity), or resistance, external to the human body; or
 >   - (ii) involves the sudden movement of the body to avoid a force (including gravity), or resistance, external to the body; or
 >   - (iii) involves a twisting movement of the body:
 
-(2) Section [25(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904) of the principal Act is amended by repealing paragraph [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904), and substituting the following paragraphs:
+(2) [Section 25(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100904) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraphs:
 
 > - (b) the inhalation of any solid, liquid, gas, or foreign object on a specific occasion, which kind of occurrence does not include the inhalation of a virus, bacterium, protozoan, or fungus, unless that inhalation is the result of the criminal act of a person other than the injured person:
 > - (ba) the oral ingestion of any solid, liquid, gas, fungus, or foreign object on a specific occasion, which kind of occurrence does not include the ingestion of a virus, bacterium, or protozoan, unless that ingestion is the result of the criminal act of a person other than the injured person:
@@ -249,13 +261,13 @@ The principal Act is amended by inserting, after section [21](../2001/49-injury-
 
 #### 11 Work-related personal injury
 
-Section [28(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100918) of the principal Act is amended by omitting the words “personal injury caused by medical misadventure”, and substituting the words “treatment injury as defined in section 32”.
+[Section 28(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100918) of the principal Act is amended by omitting the words “personal injury caused by medical misadventure”, and substituting the words “treatment injury as defined in section 32”.
 
 <a id="DLM347083"></a>
 
 #### 12 Personal injury caused by work-related gradual process, disease, or infection
 
-Section [30](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100926) of the principal Act is amended by inserting, after subsection [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100926), the following subsection:
+[Section 30](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100926) of the principal Act is amended by inserting, after subsection (4), the following subsection:
 
 > (4A) This Act covers personal injury caused by a work-related gradual process, disease, or infection only if—
 >
@@ -266,7 +278,7 @@ Section [30](../2001/49-injury-prevention-rehabilitation-and-compensation-act-20
 
 #### 13 New sections 32 to 34 substituted
 
-The principal Act is amended by repealing sections [32 to 34](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100934), and substituting the following sections:
+The principal Act is amended by repealing [sections 32 to 34](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100934), and substituting the following sections:
 
 > #### 32 Treatment injury
 >
@@ -353,7 +365,7 @@ The principal Act is amended by repealing sections [32 to 34](../2001/49-injury-
 
 #### 14 New section 38 substituted
 
-The principal Act is amended by repealing section [38](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100956), and substituting the following section:
+The principal Act is amended by repealing [section 38](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100956), and substituting the following section:
 
 > #### 38 Date on which person is to be regarded as suffering treatment injury
 >
@@ -369,7 +381,7 @@ The principal Act is amended by repealing section [38](../2001/49-injury-prevent
 
 #### 15 Responsibilities of Corporation after claim lodged
 
-Section [50](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100975) of the principal Act is amended by inserting, as subsection (2), the following subsection:
+[Section 50](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100975) of the principal Act is amended by inserting, as subsection (2), the following subsection:
 
 > (2) If the claim is for cover for a treatment injury, the Corporation must provide the claimant with information on the role of the Health and Disability Commissioner under the Code of Health and Disability Services Consumers' Rights.
 
@@ -377,7 +389,7 @@ Section [50](../2001/49-injury-prevention-rehabilitation-and-compensation-act-20
 
 #### 16 Time for making claim
 
-Section [53](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100979) of the principal Act is amended by adding the following subsection:
+[Section 53](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100979) of the principal Act is amended by adding the following subsection:
 
 > (4) Despite subsection (3), if a claim is for a treatment injury, a person must lodge the claim under section 48,—
 >
@@ -392,13 +404,13 @@ Section [53](../2001/49-injury-prevention-rehabilitation-and-compensation-act-20
 
 #### 17 Steps Corporation takes to action complicated claims for cover
 
-Section [57(1)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100984) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
+[Section 57(1)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100984) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
 
 <a id="DLM347200"></a>
 
 #### 18 New section 62 substituted
 
-The principal Act is amended by repealing section [62](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100991), and substituting the following section:
+The principal Act is amended by repealing [section 62](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100991), and substituting the following section:
 
 > #### 62 Decision on claim for treatment injury
 >
@@ -412,13 +424,13 @@ The principal Act is amended by repealing section [62](../2001/49-injury-prevent
 
 #### 19 Corporation must give notice of decisions
 
-Section [64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100994) of the principal Act is amended by repealing subsection [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100994).
+[Section 64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100994) of the principal Act is amended by repealing subsection (3).
 
 <a id="DLM347203"></a>
 
 #### 20 New section 68 substituted
 
-(1) The principal Act is amended by repealing section [68](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101402), and substituting the following section:
+(1) The principal Act is amended by repealing [section 68](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101402), and substituting the following section:
 
 > #### 68 Corporation provides entitlements in accordance with this Act
 >
@@ -433,15 +445,15 @@ Section [64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-20
 >
 > (4) The exercise of a discretion under subsection (3) is subject to section 134(1A).
 
-(2) To avoid doubt, the discretion under section [68(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101402) (as substituted by subsection [(1)](#DLM347203)) applies only to the provision of entitlements for periods starting on or after the date on which this section comes into force.
+(2) To avoid doubt, the discretion under [section 68(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101402) (as substituted by subsection (1)) applies only to the provision of entitlements for periods starting on or after the date on which this section comes into force.
 
 <a id="DLM347205"></a>
 
 #### 21 Corporation to determine incapacity of claimant who, at time of incapacity, was earner
 
-(1) The heading to section [103](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101458) of the principal Act is amended by omitting the words “at time of incapacity, was earner”, and substituting the words “at time of personal injury, was earner or on unpaid parental leave”.
+(1) The heading to [section 103](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101458) of the principal Act is amended by omitting the words “at time of incapacity, was earner”, and substituting the words “at time of personal injury, was earner or on unpaid parental leave”.
 
-(2) Section [103](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101458) of the principal Act is amended by adding the following subsections:
+(2) [Section 103](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101458) of the principal Act is amended by adding the following subsections:
 
 > (4) The references in subsections (1) and (2) to a personal injury are references to a personal injury for which the person has cover under this Act.
 >
@@ -451,7 +463,7 @@ Section [64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-20
 
 #### 22 Corporation to determine incapacity of claimant who, at time of incapacity, had ceased to be an employee, was a potential earner, or had purchased weekly compensation under section 223
 
-Section [105](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101462) of the principal Act is amended by adding the following subsections:
+[Section 105](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101462) of the principal Act is amended by adding the following subsections:
 
 > (3) The references in subsection (2) to a personal injury are references to a personal injury for which the person has cover under this Act.
 >
@@ -461,13 +473,13 @@ Section [105](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 23 When claimant's vocational independence to be assessed
 
-Section [109(2)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101468) of the principal Act is amended by omitting the words “since the previous determination”, and substituting the words “due to the injuries that were assessed in the previous vocational independence or capacity for work assessment”.
+[Section 109(2)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101468) of the principal Act is amended by omitting the words “since the previous determination”, and substituting the words “due to the injuries that were assessed in the previous vocational independence or capacity for work assessment”.
 
 <a id="DLM347208"></a>
 
 #### 24 Corporation may suspend, cancel, or decline entitlements
 
-Section [117](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101482) of the principal Act is amended by inserting, after subsection [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101482), the following subsections:
+[Section 117](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101482) of the principal Act is amended by inserting, after subsection (3), the following subsections:
 
 > (3A) If the Corporation declines, under subsection (3), to provide an entitlement for any period, the Corporation must start providing the entitlement again if satisfied that—
 >
@@ -490,23 +502,23 @@ Section [117](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 25 Who may apply for review
 
-(1) Section [134](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101820) of the principal Act is amended by inserting, after subsection (1), the following subsection:
+(1) [Section 134](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101820) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) However, a decision of the Corporation regarding the exercise of discretion under section 68(3) is not reviewable under Part 5.
 
-(2) Section [134](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101820) of the principal Act is amended by repealing subsection [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101820) (which relates to review applications by registered health professionals or organisations).
+(2) [Section 134](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101820) of the principal Act is amended by repealing subsection (4) (which relates to review applications by registered health professionals or organisations).
 
 <a id="DLM347210"></a>
 
 #### 26 How to apply for review
 
-Section [135(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823) of the principal Act is amended by inserting, after the words “subsection (2)(f) and (g)”, the words “and any time frame prescribed in regulations made under section 328A for the lodgement of a review application”.
+[Section 135(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823) of the principal Act is amended by inserting, after the words “subsection (2)(f) and (g)”, the words “and any time frame prescribed in regulations made under section 328A for the lodgement of a review application”.
 
 <a id="DLM347211"></a>
 
 #### 27 New section 135A inserted
 
-The principal Act is amended by inserting, after section [135](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823), the following section:
+The principal Act is amended by inserting, after [section 135](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823), the following section:
 
 > #### 135A Time frame for lodging review application where alternative dispute resolution conducted about same matter
 >
@@ -518,19 +530,19 @@ The principal Act is amended by inserting, after section [135](../2001/49-injury
 
 #### 28 Persons entitled to be present and heard at hearing
 
-Section [142](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101833) of the principal Act is amended by repealing paragraphs [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101833) and [(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101833) (which relate to the rights of registered health professionals or organisations at review hearings).
+[Section 142](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101833) of the principal Act is amended by repealing paragraphs (b) and (c) (which relate to the rights of registered health professionals or organisations at review hearings).
 
 <a id="DLM347214"></a>
 
 #### 29 Who may appeal against review decision
 
-Section [149](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101842) of the principal Act is amended by repealing subsection [(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101842) (which relates to the right of appeal to a District Court of registered health professionals or organisations).
+[Section 149](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101842) of the principal Act is amended by repealing subsection (5) (which relates to the right of appeal to a District Court of registered health professionals or organisations).
 
 <a id="DLM347215"></a>
 
 #### 30 Application and source of funds
 
-Section [167](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) of the principal Act is amended by adding the following subsection:
+[Section 167](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) of the principal Act is amended by adding the following subsection:
 
 > (4) The funds in the Employers' Account must also be applied to meet the costs of entitlements for personal injury caused by work-related gradual process, disease, or infection if—
 >
@@ -541,7 +553,7 @@ Section [167](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 31 New section 168A inserted
 
-The principal Act is amended by inserting, after section [168](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101876), the following section:
+The principal Act is amended by inserting, after [section 168](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101876), the following section:
 
 > #### 168A Private domestic workers to pay levies
 >
@@ -561,7 +573,7 @@ The principal Act is amended by inserting, after section [168](../2001/49-injury
 
 #### 32 Employer levy not payable on earnings over specified maximum
 
-Section [172(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102400) of the principal Act is amended by repealing paragraph [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102400), and substituting the following paragraph:
+[Section 172(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102400) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) each employer may apply in writing to the Corporation for a pro rata refund of the excess levy paid, to be calculated according to the following formula:
 >
@@ -577,7 +589,7 @@ Section [172(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-ac
 
 #### 33 Application and source of funds
 
-Section [192](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102452) of the principal Act is amended by adding the following subsection:
+[Section 192](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102452) of the principal Act is amended by adding the following subsection:
 
 > (6) The funds in the Residual Claims Account must also be applied to meet the costs of entitlements for personal injury caused by work-related gradual process, disease, or infection if—
 >
@@ -588,13 +600,13 @@ Section [192](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 34 Liability to pay Residual Claims levy
 
-The principal Act is amended by repealing section [193(9)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454) (which relates to Residual Claims levies payable by shearing contractors).
+The principal Act is amended by repealing [section 193(9)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454) (which relates to Residual Claims levies payable by shearing contractors).
 
 <a id="DLM347223"></a>
 
 #### 35 Application and source of funds
 
-Section [201](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102481) of the principal Act is amended by adding the following subsection:
+[Section 201](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102481) of the principal Act is amended by adding the following subsection:
 
 > (4) The funds in the Self-Employed Work Account must also be applied to meet the costs of entitlements for personal injury caused by work-related gradual process, disease, or infection if—
 >
@@ -605,25 +617,25 @@ Section [201](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 36 Effect of agreement
 
-(1) Section [210](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102812) of the principal Act is amended by repealing subsection [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102812), and substituting the following subsection:
+(1) [Section 210](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102812) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) A person who purchases weekly compensation under section 209, suffers personal injury in a particular cover period for which there is an agreement under section 209, and then, when that agreement no longer has effect, suffers incapacity or subsequent incapacity arising from that personal injury, is entitled to receive the following amount of weekly compensation for loss of earnings:
 >
 > - (a) the amount specified in an agreement made under section 209 that is in force at the time the incapacity commences; or
 > - (b) the amount calculated under Schedule 1, if no agreement under section 209 exists at the time the incapacity commences.
 
-(2) Subsection [(3)](#DLM347224) applies to persons who,—
+(2) Subsection (3) applies to persons who,—
 
-- (a) before the commencement of this section, suffered personal injury in a particular cover period for which there was an agreement under section [209](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102811) of the principal Act and then, in a different cover period, suffered incapacity or subsequent incapacity arising from that personal injury; and
+- (a) before the commencement of this section, suffered personal injury in a particular cover period for which there was an agreement under [section 209](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102811) of the principal Act and then, in a different cover period, suffered incapacity or subsequent incapacity arising from that personal injury; and
 - (b) immediately before the commencement of this section, were receiving weekly compensation for that incapacity or subsequent incapacity.
 
-(3) Persons to whom this section applies are entitled to continue receiving weekly compensation as if subsection [(1)](#DLM347224) had not been enacted.
+(3) Persons to whom this section applies are entitled to continue receiving weekly compensation as if subsection (1) had not been enacted.
 
 <a id="DLM347225"></a>
 
 #### 37 Application and source of funds
 
-Section [218(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102831) of the principal Act is amended by repealing paragraph [(d)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102831), and substituting the following paragraph:
+[Section 218(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102831) of the principal Act is amended by repealing paragraph (d), and substituting the following paragraph:
 
 > - (d) a treatment injury.
 
@@ -631,7 +643,7 @@ Section [218(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-ac
 
 #### 38 Persons eligible to purchase weekly compensation
 
-Section [223](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102844) of the principal Act is amended by repealing subsection [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102844), and substituting the following subsection:
+[Section 223](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102844) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) The application may be made only by a person who—
 >
@@ -642,24 +654,24 @@ Section [223](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 39 Application and source of funds
 
-Section [227](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102850) of the principal Act is amended by omitting from subsections [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102850) and [(3)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102850) the words “medical misadventure”, and substituting in each case the word “treatment”.
+[Section 227](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102850) of the principal Act is amended by omitting from subsections (1) and (3)(a) the words “medical misadventure”, and substituting in each case the word “treatment”.
 
 <a id="DLM347228"></a>
 
 #### 40 Application and source of funds
 
-(1) Section [228](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing subsection [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856), and substituting the following subsection:
+(1) [Section 228](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing subsection (1), and substituting the following subsection:
 
 > (1) The purpose of the Medical Misadventure Account is to finance entitlements provided under this Act in respect of—
 >
 > - (a) treatment injury (other than the excluded kind of injury specified in subsection (3)); or
 > - (b) personal injury caused by medical misadventure for which cover was accepted before 1 July 2005 or is accepted in accordance with section 34.
 
-(2) Section [228](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing subsection [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856), and substituting the following subsection:
+(2) [Section 228](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) The excluded kind of injury is treatment injury, where the treatment is provided for a work-related personal injury.
 
-(3) Section [228(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing paragraph [(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856), and substituting the following paragraph:
+(3) [Section 228(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102856) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) entitlements in respect of persons who have cover for treatment injury (other than the excluded kind of injury specified in subsection (3)); and
 
@@ -667,31 +679,31 @@ Section [227](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 41 Levy categories and rates
 
-(1) Section [229(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102863) of the principal Act is amended by repealing paragraph [(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102863), and substituting the following paragraph:
+(1) [Section 229(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102863) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) prescribe levies in relation to treatment injury:
 
-(2) Section [229(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102863) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
+(2) [Section 229(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102863) of the principal Act is amended by omitting the words “medical misadventure”, and substituting the word “treatment”.
 
 <a id="DLM347230"></a>
 
 #### 42 Residual Claims levy and employer levy payable by employers on disposal or cessation of business or when ceasing to employ
 
-Section [232(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102874) of the principal Act is amended by omitting the word “Commissioner” wherever it appears, and substituting in each case the word “Corporation”.
+[Section 232(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102874) of the principal Act is amended by omitting the word “Commissioner” wherever it appears, and substituting in each case the word “Corporation”.
 
 <a id="DLM347231"></a>
 
 #### 43 Levies payable to Commissioner and Corporation by self-employed person or private domestic worker who ceases to derive earnings as such
 
-(1) Section [233](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881) of the principal Act is amended by omitting from the heading the words “Commissioner and”.
+(1) [Section 233](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881) of the principal Act is amended by omitting from the heading the words “Commissioner and”.
 
-(2) Section [233(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881) of the principal Act is amended by omitting the word “Commissioner”, and substituting the word “Corporation”.
+(2) [Section 233(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881) of the principal Act is amended by omitting the word “Commissioner”, and substituting the word “Corporation”.
 
 <a id="DLM347232"></a>
 
 #### 44 New section 244 substituted
 
-The principal Act is amended by repealing section [244](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), and substituting the following section:
+The principal Act is amended by repealing [section 244](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), and substituting the following section:
 
 > #### 244 Amounts of levy exempt from payment
 >
@@ -709,7 +721,7 @@ The principal Act is amended by repealing section [244](../2001/49-injury-preven
 
 #### 45 Management of Accounts
 
-Section [274](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103180) of the principal Act is amended by inserting, after subsection (3), the following subsections:
+[Section 274](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103180) of the principal Act is amended by inserting, after subsection (3), the following subsections:
 
 > (3A) The costs of claims for personal injury caused by work-related gradual process, disease, or infection to which section 167(4) or section 192(6) or section 201(4) applies may be apportioned to the Employers' Account, the Residual Claims Account, and the Self-Employed Work Account in a way that the Corporation considers appropriate having regard to the exposure period of the claimant to the injury-causing agent.
 >
@@ -719,7 +731,7 @@ Section [274](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 46 Disclosure of information by Corporation for benefit purposes
 
-Section [281(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) of the principal Act is amended by adding the following paragraph:
+[Section 281(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) of the principal Act is amended by adding the following paragraph:
 
 > - (c) an allowance established by regulations made under section 303 of the Education Act 1989.
 
@@ -727,7 +739,7 @@ Section [281(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-ac
 
 #### 47 New section 284 substituted
 
-The principal Act is amended by repealing section [284](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103407), and substituting the following section:
+The principal Act is amended by repealing [section 284](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103407), and substituting the following section:
 
 > #### 284 Reporting of risk of harm to public
 >
@@ -744,13 +756,13 @@ The principal Act is amended by repealing section [284](../2001/49-injury-preven
 
 #### 48 Section 285 repealed
 
-The principal Act is amended by repealing section [285](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103409) (which relates to personal injuries in the nature of medical misadventure).
+The principal Act is amended by repealing [section 285](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103409) (which relates to personal injuries in the nature of medical misadventure).
 
 <a id="DLM347239"></a>
 
 #### 49 New section 286 substituted
 
-The principal Act is amended by repealing section [286](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103412), and substituting the following section:
+The principal Act is amended by repealing [section 286](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103412), and substituting the following section:
 
 > #### 286 Corporation to provide information to Department of Labour
 >
@@ -791,7 +803,7 @@ The principal Act is amended by repealing section [286](../2001/49-injury-preven
 
 #### 50 Service agreement for purchase of public health acute services and other health services
 
-Section [301](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103440) of the principal Act is amended by adding the following subsections:
+[Section 301](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103440) of the principal Act is amended by adding the following subsections:
 
 > (4) The service agreement may also provide for the Crown to refund to the Corporation any amount overpaid by the Corporation in a previous financial year for public health acute services.
 >
@@ -801,7 +813,7 @@ Section [301](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 51 Proceedings for personal injury
 
-Section [317(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the principal Act is amended by repealing paragraph [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473), and substituting the following paragraph:
+[Section 317(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) any of sections 92B, 92E, 92R, 122, 122A, 122B, 123, or 124 of the Human Rights Act 1993.
 
@@ -809,43 +821,43 @@ Section [317(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-ac
 
 #### 52 Regulations relating to definitions
 
-(1) Section [322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act is amended by repealing paragraphs [(e)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) and [(f)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482), and substituting the following paragraphs:
+(1) [Section 322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act is amended by repealing paragraphs (e) and (f), and substituting the following paragraphs:
 
 > - (e) defining a type or types of registered health professional for the purposes of this Act:
 > - (f) defining a type or types of treatment provider for the purposes of this Act:
 > - (fa) defining a health occupational group or part of a health occupational group for the purposes of this Act:
 
-(2) Section [322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act is amended by repealing paragraph [(g)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482).
+(2) [Section 322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act is amended by repealing paragraph (g).
 
-(3) At any time before the commencement of subsection [(1)](#DLM347243), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for 1 or more of the following purposes:
+(3) At any time before the commencement of subsection (1), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) defining a type or types of registered health professional for the purposes of the principal Act:
 - (b) defining a type or types of treatment provider for the purposes of the principal Act:
 - (c) defining a health occupational group or part of a health occupational group for the purposes of the principal Act.
 
-(4) The Minister may not make any recommendation under subsection [(3)](#DLM347243) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(4) The Minister may not make any recommendation under subsection (3) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
 
-(5) Any consultation undertaken by or on behalf of the Minister before the commencement of this subsection about the making of regulations for any purpose referred to in subsection [(3)](#DLM347243) is to be treated as consultation for the purpose of subsection [(4)](#DLM347243).
+(5) Any consultation undertaken by or on behalf of the Minister before the commencement of this subsection about the making of regulations for any purpose referred to in subsection (3) is to be treated as consultation for the purpose of subsection (4).
 
-(6) On the commencement of subsection [(1)](#DLM347243), any regulations then in force under subsection [(3)](#DLM347243) continue to have effect as if they were made under section [322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act.
+(6) On the commencement of subsection (1), any regulations then in force under subsection (3) continue to have effect as if they were made under [section 322(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) of the principal Act.
 
 <a id="DLM347244"></a>
 
 #### 53 Section 322A repealed
 
-The principal Act is amended by repealing section [322A](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103484) (which relates to the definition of **health practitioner**).
+The principal Act is amended by repealing [section 322A](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103484) (which relates to the definition of **health practitioner**).
 
 <a id="DLM347245"></a>
 
 #### 54 Regulations relating to rehabilitation
 
-Section [324(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103487) of the principal Act is amended by repealing subparagraph [(ii)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103487) (which relates to the provision of copies of draft regulations relating to rehabilitation).
+[Section 324(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103487) of the principal Act is amended by repealing subparagraph (ii) (which relates to the provision of copies of draft regulations relating to rehabilitation).
 
 <a id="DLM347246"></a>
 
 #### 55 New section 328A inserted
 
-The principal Act is amended by inserting, after section [328](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494), the following section:
+The principal Act is amended by inserting, after [section 328](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494), the following section:
 
 > #### 328A Regulations relating to alternative dispute resolution
 >
@@ -861,9 +873,9 @@ The principal Act is amended by inserting, after section [328](../2001/49-injury
 
 #### 56 Regulations relating to levies
 
-(1) Section [329(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act is amended by omitting the words “sections 193 and 202”, and substituting the words “sections 168A and 193”.
+(1) [Section 329(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act is amended by omitting the words “sections 193 and 202”, and substituting the words “sections 168A and 193”.
 
-(2) Section [329](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act is amended by adding the following paragraph:
+(2) [Section 329](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act is amended by adding the following paragraph:
 
 > - (o) prescribing exempt amounts of levy for the purpose of section 244, which amounts may differ depending on whether the amount invoiced is for—
 >   - (i) a single type of levy; or
@@ -874,13 +886,13 @@ The principal Act is amended by inserting, after section [328](../2001/49-injury
 
 #### 57 Consultation requirements for regulations relating to levy setting
 
-Section [331(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of the principal Act is amended by repealing subparagraph [(ii)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) (which relates to the provision of copies of draft regulations relating to levy setting).
+[Section 331(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of the principal Act is amended by repealing subparagraph (ii) (which relates to the provision of copies of draft regulations relating to levy setting).
 
 <a id="DLM347250"></a>
 
 #### 58 Cessation of weekly compensation under any former Act because of capacity for work
 
-Section [369](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104179) of the principal Act is amended by repealing subsection [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104179), and substituting the following subsection:
+[Section 369](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104179) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) An assessment of capacity to work that was commenced under a former Act and not completed before the commencement of this Act may be completed under the former Act and have effect as if it were an assessment of vocational independence under this Act.
 
@@ -888,7 +900,7 @@ Section [369](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2
 
 #### 59 New section 377 substituted
 
-The principal Act is amended by repealing section [377](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104190), and substituting the following section:
+The principal Act is amended by repealing [section 377](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104190), and substituting the following section:
 
 > #### 377 Independence allowance for personal injury suffered before 1 July 1999
 >
@@ -908,33 +920,33 @@ The principal Act is amended by repealing section [377](../2001/49-injury-preven
 
 #### 60 Further amendments to principal Act
 
-(1) Schedule [1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the principal Act is amended in the manner set out in Schedule [1](#DLM347261).
+(1) [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the principal Act is amended in the manner set out in [Schedule 1](#DLM347261).
 
-(2) The amendments set out in Schedule [1](#DLM347261) that relate to clauses [38](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104848), [38A](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104857), [39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104860), [40(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104868), and [41](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104871) of Schedule 1 of the principal Act apply only to claims for weekly compensation that are made on or after the date of commencement of subsection [(1)](#DLM347253).
+(2) The amendments set out in [Schedule 1](#DLM347261) that relate to [clauses 38](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104848), [38A](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104857), [39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104860), [40(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104868), and [41](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104871) of Schedule 1 of the principal Act apply only to claims for weekly compensation that are made on or after the date of commencement of subsection (1).
 
-(3) Clause [36(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104840) of Schedule 1 of the principal Act is amended by inserting, after the word “or (b)”, the word “or (c)”.
+(3) [Clause 36(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104840) of Schedule 1 of the principal Act is amended by inserting, after the word “or (b)”, the word “or (c)”.
 
-(4) Clause [44](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104883) of Schedule 1 of the principal Act is amended by repealing subclause [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104883), and substituting the following subclause:
+(4) [Clause 44](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104883) of Schedule 1 of the principal Act is amended by repealing subclause (4), and substituting the following subclause:
 
 > (4) Unless the personal injury is a motor vehicle injury, a work-related personal injury, or a treatment injury, payments under this clause come from the Earners' Account.
 
-(5) Clause [55](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105411) of Schedule 1 of the principal Act is amended by repealing subclause [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105411) and substituting the following subclause:
+(5) [Clause 55](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105411) of Schedule 1 of the principal Act is amended by repealing subclause (3) and substituting the following subclause:
 
 > (3) A person who suffers treatment injury or personal injury caused by medical misadventure is not entitled to lump sum compensation for permanent impairment under this schedule if the date of the treatment which caused the personal injury was before 1 April 2002.
 
-(6) The principal Act is amended in the manner set out in Part [1](#DLM347294) of Schedule 2.
+(6) The principal Act is amended in the manner set out in [Part 1](#DLM347294) of Schedule 2.
 
-(7) The principal Act is amended in the manner set out in Part [2](#DLM347613) of Schedule 2.
+(7) The principal Act is amended in the manner set out in [Part 2](#DLM347613) of Schedule 2.
 
 <a id="DLM347254"></a>
 
 #### 61 Amendments to principal Act and Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005
 
-(1) Clause [66](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105430) of Schedule 1 of the principal Act is amended by inserting, after the word “spouse's” in both places where it occurs, the words “or partner's”.
+(1) [Clause 66](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105430) of Schedule 1 of the principal Act is amended by inserting, after the word “spouse's” in both places where it occurs, the words “or partner's”.
 
-(2) Clause [69](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105443) of Schedule 1 of the principal Act is amended by inserting, after the word “spouse's” in both places where it occurs, the words “or partner's”.
+(2) [Clause 69](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105443) of Schedule 1 of the principal Act is amended by inserting, after the word “spouse's” in both places where it occurs, the words “or partner's”.
 
-(3) The [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005](12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335959) is consequentially amended by omitting, from Part [3](12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335977) of the Schedule, the words “Section 66(4) and (5) and section 69(1) and (2).”
+(3) The [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005](12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335959) is consequentially amended by omitting, from [Part 3](12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335977) of the Schedule, the words “Section 66(4) and (5) and section 69(1) and (2).”
 
 <a id="DLM347255"></a>
 
@@ -954,13 +966,13 @@ The principal Act is amended by repealing section [377](../2001/49-injury-preven
 
 #### 63 New Zealand Superannuation Act 2001 amended
 
-(1) Section [7(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the [New Zealand Superannuation Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by omitting the words “clauses 25, 68, or 72 of Schedule 1 of the Accident Insurance Act 1998”, and substituting the words “clause 52 or clause 68 or clause 72 of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001”.
+(1) [Section 7(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation Act 2001 is amended by omitting the words “clauses 25, 68, or 72 of Schedule 1 of the Accident Insurance Act 1998”, and substituting the words “clause 52 or clause 68 or clause 72 of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001”.
 
-(2) Section [15(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the [New Zealand Superannuation Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by repealing the definition of **earner premium**.
+(2) [Section 15(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation Act 2001 is amended by repealing the definition of **earner premium**.
 
-(3) Section [16(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by omitting the words “earner premium”, and substituting the words “earner levies”.
+(3) [Section 16(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the New Zealand Superannuation Act 2001 is amended by omitting the words “earner premium”, and substituting the words “earner levies”.
 
-(4) Section [16](../2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by adding, as subsection (2), the following subsection:
+(4) [Section 16](../2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the New Zealand Superannuation Act 2001 is amended by adding, as subsection (2), the following subsection:
 
 > (2) In this section, **earner levies** means the levies payable under section 219(1) and (2) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
@@ -977,7 +989,7 @@ The following regulations are revoked:
 
 #### 65 Regulations relating to levies for Employers' Account and Self-Employed Work Account
 
-(1) This section applies to the regulations relating to Employers' Account levies, and the regulations relating to Self-Employed Work Account levies, that are in force under section [329](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act when this section comes into force.
+(1) This section applies to the regulations relating to Employers' Account levies, and the regulations relating to Self-Employed Work Account levies, that are in force under [section 329](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the principal Act when this section comes into force.
 
 (2) The Governor-General may, by Order in Council, make regulations amending the regulations to which this section applies for 1 or more of the following purposes:
 
@@ -985,7 +997,7 @@ The following regulations are revoked:
 - (b) to apply the regulations relating to Employers' Account levies to private domestic workers:
 - (c) to make any other changes necessary or desirable to make the regulations consistent with the provisions of this Act relating to private domestic workers.
 
-(3) Neither section [330](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104106) nor section [331](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of the principal Act applies to regulations made under subsection [(2)](#DLM347260).
+(3) Neither [section 330](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104106) nor [section 331](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of the principal Act applies to regulations made under subsection (2).
 
 <a id="DLM347261"></a>
 
@@ -995,51 +1007,51 @@ s [60(1)](#DLM347253)
 
 <a id="DLM347262"></a>
 
-###### Clause [4(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104548)
+###### Clause 4(1)
 
 Omit the words “is not liable to” and substitute the words “is not required to”.
 
 <a id="DLM347263"></a>
 
-###### Clause [13](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594)
+###### Clause 13
 
-Omit from subclauses [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594), [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594), [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594), and [(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594) the words “is not liable to” and substitute in each case the words “is not required to”.
+Omit from subclauses (2), (3), (4), and (5) the words “is not liable to” and substitute in each case the words “is not required to”.
 
 <a id="DLM347264"></a>
 
-###### Clause [15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104598)
+###### Clause 15
 
-Omit from subclauses [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104598), [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104598), and [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104598) the words “is not liable to” and substitute in each case the words “is not required to”.
+Omit from subclauses (2), (3), and (4) the words “is not liable to” and substitute in each case the words “is not required to”.
 
 <a id="DLM347265"></a>
 
-###### Clause [17(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104801)
+###### Clause 17(2)
 
 Omit the words “is not liable to” and substitute the words “is not required to”.
 
 <a id="DLM347266"></a>
 
-###### Clause [19(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104804)
+###### Clause 19(3)
 
-Omit from paragraphs [(e)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104804) and [(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104804) the words “not liable to” and substitute in each case the words “not required to”.
+Omit from paragraphs (e) and (i) the words “not liable to” and substitute in each case the words “not required to”.
 
-Repeal paragraph [(j)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104804) and substitute:
+Repeal paragraph (j) and substitute:
 
 > - (j) not required to repair or replace any home or modifications that are not insured and that are damaged.
 
 <a id="DLM347267"></a>
 
-###### Clause [22](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809)
+###### Clause 22
 
-Omit from subclause [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809) the words “is not liable to” and substitute the words “is not required to”.
+Omit from subclause (1) the words “is not liable to” and substitute the words “is not required to”.
 
-Omit from subclause [(2)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809) and [(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809) the words “not liable for” and substitute in each case the words “not required to meet”.
+Omit from subclause (2)(b) and (c) the words “not liable for” and substitute in each case the words “not required to meet”.
 
-Omit from subclause [(2)(e)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809) and [(f)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104809) the words “not liable to” and substitute in each case the words “not required to”.
+Omit from subclause (2)(e) and (f) the words “not liable to” and substitute in each case the words “not required to”.
 
 <a id="DLM347268"></a>
 
-###### Clause [38](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104848)
+###### Clause 38
 
 Repeal and substitute:
 
@@ -1104,7 +1116,7 @@ Repeal and substitute:
 
 <a id="DLM347277"></a>
 
-###### Clause [39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104860)
+###### Clause 39
 
 Repeal and substitute:
 
@@ -1158,7 +1170,7 @@ Repeal and substitute:
 
 <a id="DLM347285"></a>
 
-###### Clause [40(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104868)
+###### Clause 40(2)
 
 Repeal and substitute:
 
@@ -1166,7 +1178,7 @@ Repeal and substitute:
 
 <a id="DLM347286"></a>
 
-###### Clause [41](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104871)
+###### Clause 41
 
 Repeal and substitute:
 
@@ -1192,9 +1204,9 @@ Repeal and substitute:
 
 <a id="DLM347288"></a>
 
-###### Clause [42](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104874)
+###### Clause 42
 
-Repeal subclauses [(3) to (6)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104874) and substitute:
+Repeal subclauses (3) to (6) and substitute:
 
 > (3) The minimum weekly earnings are—
 >
@@ -1209,27 +1221,27 @@ Repeal subclauses [(3) to (6)](../2001/49-injury-prevention-rehabilitation-and-c
 
 <a id="DLM347289"></a>
 
-###### Clause [43(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104879)
+###### Clause 43(3)
 
-Repeal paragraph [(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104879) and substitute:
+Repeal paragraph (a) and substitute:
 
 > - (a) unless paragraph (b) applies, 3 months if the employee had entered into an employment agreement, or had arranged to enter into an employment agreement, before the incapacity commenced; or
 
 <a id="DLM347290"></a>
 
-###### Clause [52](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404)
+###### Clause 52
 
-Omit from subclause [(1)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404) the word “is” and substitute the words “first becomes”.
+Omit from subclause (1)(a) the word “is” and substitute the words “first becomes”.
 
-Omit from subclause [(1)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404) the word “immediately”.
+Omit from subclause (1)(a) the word “immediately”.
 
-Insert in subclause [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404), before the words “becomes entitled”, the word “first”.
+Insert in subclause (3), before the words “becomes entitled”, the word “first”.
 
-Insert in subclause [(6)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404), before the words “becomes entitled”, the word “first”.
+Insert in subclause (6), before the words “becomes entitled”, the word “first”.
 
 <a id="DLM347291"></a>
 
-###### Clause [55(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105411)
+###### Clause 55(2)
 
 Add:
 
@@ -1237,7 +1249,7 @@ Add:
 
 <a id="DLM347292"></a>
 
-###### Clause [67(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105436)
+###### Clause 67(5)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
@@ -1245,79 +1257,79 @@ Omit the words “is not liable to” and substitute the words “must not”.
 
 ## Schedule 2 Further amendments to principal Act
 
-s [60(6)](#DLM347253), [(7)](#DLM347253)
+[s 60(6), (7)](#DLM347253)
 
 <a id="DLM347294"></a>
 
-### 1 Amendments that have come into force on the day after the date of Royal assent
+### Part 1 Amendments that have come into force on the day after the date of Royal assent
 
 <a id="DLM347295"></a>
 
-###### Section [87](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101434)
+###### Section 87
 
-Repeal subsection [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101434) and substitute:
+Repeal subsection (2) and substitute:
 
 > (2) The corporation must provide the vocational rehabilitation for the minimum period necessary to achieve its purpose, but must not provide any vocational rehabilitation for longer than 3 years (which need not be consecutive).
 
 <a id="DLM347296"></a>
 
-###### Section [118(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101485)
+###### Section 118(1)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347297"></a>
 
-###### Section [119(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101487)
+###### Section 119(1)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347298"></a>
 
-###### Section [120(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101489)
+###### Section 120(1)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347299"></a>
 
-###### Section [121(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101492)
+###### Section 121(1)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347600"></a>
 
-###### Section [127](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806)
+###### Section 127
 
-Omit from subsections [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806), [(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806), and [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806) the words “is not liable to” and substitute in each case the words “must not”.
+Omit from subsections (1), (2), and (3) the words “is not liable to” and substitute in each case the words “must not”.
 
 <a id="DLM347601"></a>
 
-###### Section [128](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101809)
+###### Section 128
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347602"></a>
 
-###### Section [167](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870)
+###### Section 167
 
-Insert in subsection [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870), after the words “to employees”, the words “and private domestic workers”.
+Insert in subsection (1), after the words “to employees”, the words “and private domestic workers”.
 
-Omit from subsection [(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) the expression “section 168” and substitute the words “sections 168 and 168A”.
+Omit from subsection (2)(a) the expression “section 168” and substitute the words “sections 168 and 168A”.
 
-Insert in subsection [(3)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870), after the words “of employees”, the words “and private domestic workers”.
+Insert in subsection (3)(a), after the words “of employees”, the words “and private domestic workers”.
 
 <a id="DLM347603"></a>
 
-###### Section [169(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101885)
+###### Section 169(2)
 
 Omit the expression “section 168” and substitute the words “sections 168 and 168A”.
 
 <a id="DLM347604"></a>
 
-###### Section [193](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454)
+###### Section 193
 
-Repeal subsection [(8)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454).
+Repeal subsection (8).
 
-Add to subsection [(9)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454) the word “; and” and also add:
+Add to subsection (9) the word “; and” and also add:
 
 > - (d) a private domestic worker.
 
@@ -1327,92 +1339,92 @@ Add:
 
 <a id="DLM347605"></a>
 
-###### Section [200](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102475)
+###### Section 200
 
-Insert, after subsection [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102475):
+Insert, after subsection (1):
 
 > (1A) Nothing in this Act requires a private domestic worker to pay a Residual Claims levy on his or her relevant earnings that exceed the specified maximum. For the purpose of this subsection, the relevant earnings are the person's earnings as a private domestic worker together with his or her earnings as an employee (other than as a private domestic worker).
 
 <a id="DLM347606"></a>
 
-###### Section [201](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102481)
+###### Section 201
 
-Repeal subsection [(2)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102481).
+Repeal subsection (2)(b).
 
-Repeal subsection [(3)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102481).
+Repeal subsection (3)(b).
 
 <a id="DLM347607"></a>
 
-###### Section [233](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881)
+###### Section 233
 
 Omit from the heading the words “or private domestic worker”.
 
-Repeal subsection [(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102881).
+Repeal subsection (3).
 
 <a id="DLM347608"></a>
 
-###### Section [235(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102891)
+###### Section 235(1)
 
-Insert in paragraph [(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102891), after the words “self-employed persons”, the words “and from private domestic workers”.
+Insert in paragraph (a), after the words “self-employed persons”, the words “and from private domestic workers”.
 
-Insert in paragraph [(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102891), after the words “self-employed persons”, the words “, from private domestic workers,”.
+Insert in paragraph (b), after the words “self-employed persons”, the words “, from private domestic workers,”.
 
 <a id="DLM347609"></a>
 
-###### Section [324(3)(d)(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103487)
+###### Section 324(3)(d)(i)
 
 Omit the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347610"></a>
 
-###### Section [327](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103492)
+###### Section 327
 
-Repeal paragraph [(e)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103492).
+Repeal paragraph (e).
 
 <a id="DLM347611"></a>
 
-###### Section [329(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497)
+###### Section 329(b)
 
 Omit the expression “193” and substitute the expression “168A”.
 
 <a id="DLM347612"></a>
 
-###### Section [379](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104193)
+###### Section 379
 
-Omit from subsection [(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104193) the words “is not liable to” and substitute the words “must not”.
+Omit from subsection (1) the words “is not liable to” and substitute the words “must not”.
 
 <a id="DLM347613"></a>
 
-### 2 Amendments that come into force on 1 July 2005
+### Part 2 Amendments that come into force on 1 July 2005
 
 <a id="DLM347614"></a>
 
-###### Section [127](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806)
+###### Section 127
 
-Omit from subsection [(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101806) the words “is not liable to” and substitute the words “is not required to”.
+Omit from subsection (4) the words “is not liable to” and substitute the words “is not required to”.
 
 <a id="DLM347615"></a>
 
-###### Section [129(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101811)
+###### Section 129(2)
 
 Omit the words “is not liable to” and substitute the words “is not required to”.
 
 <a id="DLM347616"></a>
 
-###### Section [379(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104193)
+###### Section 379(2)
 
 Omit the words “is not liable to” and substitute the words “is not required to”.
 
-**Legislative history**
+**Reprint notes**
 
-2 August 2004 Introduction (Bill 165-1)
+### 1 General
 
-5 August 2004 First reading and referral to Health Committee
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-17 December 2004 Reported from Health Committee (Bill 165-2)
+### 2 About this reprint
 
-3 May 2005 Second reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-4 May 2005 Committee of the whole House
+### 3 Amendments incorporated in this reprint
 
-5 May 2005 Third reading
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#LMS235270) (LI 2019/195)
