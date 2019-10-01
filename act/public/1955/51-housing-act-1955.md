@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 21 October 1955
 
@@ -23,11 +23,9 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Housing and Urban Development.
 
-An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the Parliament of New Zealand relating to State housing
-
 <details><summary>Amendment history</summary>
 
-- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
+- Title: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -45,11 +43,11 @@ This Act may be cited as the Housing Act 1955.
 
 **acquisition** or **acquire**, in relation to any land, includes the taking or setting apart of the land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and its vesting pursuant to any Act, and its purchase, leasing, or acquisition in any other manner whatsoever
 
-**Corporation** means Housing New Zealand Corporation
-
 **district** means a district of a local authority
 
 **dwelling** means any building or part of a building that is suitable for residential accommodation of any kind; and includes every garage, shed, and other building used in connection therewith; but does not include the land appurtenant to a dwelling
+
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -79,9 +77,9 @@ Reference to any motorway, road, street, access way, or service lane shall be de
 
 - Section 2(1) **acquisition** or **acquire**: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) **Board**: repealed, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 2(1) **Corporation**: replaced, on 14 October 1974, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
-- Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **Corporation**: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **district**: inserted, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Ministry**: inserted, on 25 February 2016, by [section 4](../2016/3-housing-amendment-act-2016.md#DLM6690901) of the Housing Amendment Act 2016 (2016 No 3).
 
@@ -91,13 +89,13 @@ Reference to any motorway, road, street, access way, or service lane shall be de
 
 #### 2A Minister may exclusively administer land declared subject to this section
 
-(1) The Minister may, after notifying the Corporation and by notice in the *Gazette*, declare any State housing land or class of State housing land (including any dwellings, other buildings, and chattels on that land) to be land that is subject to this section (**section 2A land**).
+(1) The Minister may, after notifying Kāinga Ora–Homes and Communities and by notice in the *Gazette*, declare any State housing land or class of State housing land (including any dwellings, other buildings, and chattels on that land) to be land that is subject to this section (**section 2A land**).
 
-(2) The effect of a declaration is that the Minister, to the exclusion of the Corporation, has and may perform and exercise the functions, powers, and duties of the Corporation under this Act in respect of section 2A land.
+(2) The effect of a declaration is that the Minister, to the exclusion of Kāinga Ora–Homes and Communities, has and may perform and exercise the functions, powers, and duties of Kāinga Ora–Homes and Communities under this Act in respect of section 2A land.
 
 (3) However, [sections 32 to 34](#DLM291330) do not apply in respect of section 2A land.
 
-(4) The Corporation is not responsible or liable for the Minister’s performance or exercise of functions, powers, or duties under subsection (2).
+(4) Kāinga Ora–Homes and Communities is not responsible or liable for the Minister’s performance or exercise of functions, powers, or duties under subsection (2).
 
 (5) A declaration made under subsection (1) is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -108,6 +106,9 @@ Reference to any motorway, road, street, access way, or service lane shall be de
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 25 February 2016, by [section 5](../2016/3-housing-amendment-act-2016.md#DLM6516724) of the Housing Amendment Act 2016 (2016 No 3).
+- Section 2A(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2A(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2A(4): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -163,15 +164,16 @@ provided that no Maori land shall be taken for State housing purposes without th
 
 #### 6 Power to purchase land, dwellings, etc, for State housing purposes
 
-(1) There may from time to time be purchased or taken on lease, out of money appropriated by Parliament for the purpose or (subject to any direction of the Minister) out of money received by the Corporation under subsection (1) of [section 32](#DLM291330), such land, dwellings, buildings, and chattels as may be required for State housing purposes.
+(1) There may from time to time be purchased or taken on lease, out of money appropriated by Parliament for the purpose or (subject to any direction of the Minister) out of money received by Kāinga Ora–Homes and Communities under subsection (1) of [section 32](#DLM291330), such land, dwellings, buildings, and chattels as may be required for State housing purposes.
 
-(2) Any lease which is taken as aforesaid may be for such term of years, at such rent, and on such terms and conditions as to payment of rent, renewals, compensation for improvements, purchase of outstanding interests of the lessor, and other matters, as may be determined by the Minister or by the Corporation subject to his direction.
+(2) Any lease which is taken as aforesaid may be for such term of years, at such rent, and on such terms and conditions as to payment of rent, renewals, compensation for improvements, purchase of outstanding interests of the lessor, and other matters, as may be determined by the Minister or by Kāinga Ora–Homes and Communities subject to his direction.
 
 1919 No 32 s 10; 1920 No 49 s 2; 1943 No 3 s 2(4)
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 6(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 6(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -199,13 +201,13 @@ The cost of doing all or any of the following may be paid or contributed to out 
 
 (1) The Minister, from time to time out of money appropriated by Parliament for the purpose, may cause dwellings and ancillary commercial buildings to be erected for State housing purposes on any State housing land, and may cause any dwelling or building on any such land to be demolished or rebuilt.
 
-(2) The Minister or the Corporation may from time to time alter, enlarge, repair, or otherwise improve any dwelling or building on any State housing land.
+(2) The Minister or Kāinga Ora–Homes and Communities may from time to time alter, enlarge, repair, or otherwise improve any dwelling or building on any State housing land.
 
 1919 No 32 s 11; 1943 No 3 s 2(4)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 9(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -267,11 +269,11 @@ The cost of doing all or any of the following may be paid or contributed to out 
 
 #### 14 Power to hold and dispose of shares in company formed to erect flats
 
-The Corporation may from time to time, upon such terms as it thinks fit, acquire, hold, and dispose of shares and other rights in any company or organization formed with the object of acquiring State housing land for the purpose of erecting thereon living accommodation comprising 2 or more separate flats or apartments or with the object of purchasing State housing land on which such living accommodation has been erected.
+Kāinga Ora–Homes and Communities may from time to time, upon such terms as it thinks fit, acquire, hold, and dispose of shares and other rights in any company or organization formed with the object of acquiring State housing land for the purpose of erecting thereon living accommodation comprising 2 or more separate flats or apartments or with the object of purchasing State housing land on which such living accommodation has been erected.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 14: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -281,7 +283,7 @@ The Corporation may from time to time, upon such terms as it thinks fit, acquire
 
 #### 15 Disposal of State housing land by sale or lease
 
-(1) Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Corporation.
+(1) Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by Kāinga Ora–Homes and Communities.
 
 (2) To avoid doubt, [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply (and have never applied) to the disposal of State housing land if the land is disposed of as 1 or more of the following:
 
@@ -306,7 +308,7 @@ Subsections (2)–(4) of this section are repealed on 15 September 2026.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 15(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 15(2): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
 - Section 15(3): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
 - Section 15(4): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
@@ -317,29 +319,29 @@ Subsections (2)–(4) of this section are repealed on 15 September 2026.
 
 #### 16 Sale of State housing land
 
-(1) Subject to any direction of the Minister, any State housing land may be sold for cash or under an agreement for sale in such manner, at such price, and on such terms and conditions as the Corporation thinks fit.
+(1) Subject to any direction of the Minister, any State housing land may be sold for cash or under an agreement for sale in such manner, at such price, and on such terms and conditions as Kāinga Ora–Homes and Communities thinks fit.
 
-(2) Without limiting the power of the Corporation to fix the selling price or the terms and conditions of sale in connection with any such sale, it is hereby declared that the Corporation may—
+(2) Without limiting the power of Kāinga Ora–Homes and Communities to fix the selling price or the terms and conditions of sale in connection with any such sale, it is hereby declared that Kāinga Ora–Homes and Communities may—
 
 - (a) allow discount at such rate as it thinks fit on any money so paid in excess of a minimum deposit, and on any principal money paid in respect of the selling price in excess of the payments of principal for the time being due in respect of the sale:
-- (b) allow the remission of the whole or any part of the unpaid balance of the selling price on the death of the purchaser or of any other specified person whom the Corporation considers to be the wage earner of the purchaser's household before the purchaser or specified person attains an age to be fixed by the Corporation in consideration of a payment of such amount, or of an increase of the selling price by such amount, as the Corporation may determine:
-- (c) make the sale conditional on the land not being sold within a specified period fixed by the Corporation without the land being offered to the Crown at a price to be agreed upon or determined by arbitration:
-- (d) make the sale conditional on the purchaser remaining the sole owner of the land for a specified period fixed by the Corporation, and on the purchaser residing and making his home in a dwelling erected on the land and not parting with the possession of it during that period; and may permit these conditions to be fulfilled, in the event of the purchaser's death, by a specified member of the purchaser's household approved by the Corporation either at the time of sale or subsequently:
-- (e) allow a reduction of the rate of interest on the whole or any part of the purchase price, and a remission of interest on such part of the purchase price as the Corporation thinks fit, while the terms and conditions of the sale or any specified terms and conditions are being fulfilled:
-- (f) allow a remission of part of the purchase price if the terms and conditions of the sale or any specified terms and conditions are complied with for such period as may be fixed by the Corporation:
+- (b) allow the remission of the whole or any part of the unpaid balance of the selling price on the death of the purchaser or of any other specified person whom Kāinga Ora–Homes and Communities considers to be the wage earner of the purchaser's household before the purchaser or specified person attains an age to be fixed by Kāinga Ora–Homes and Communities in consideration of a payment of such amount, or of an increase of the selling price by such amount, as Kāinga Ora–Homes and Communities may determine:
+- (c) make the sale conditional on the land not being sold within a specified period fixed by Kāinga Ora–Homes and Communities without the land being offered to the Crown at a price to be agreed upon or determined by arbitration:
+- (d) make the sale conditional on the purchaser remaining the sole owner of the land for a specified period fixed by Kāinga Ora–Homes and Communities, and on the purchaser residing and making his home in a dwelling erected on the land and not parting with the possession of it during that period; and may permit these conditions to be fulfilled, in the event of the purchaser's death, by a specified member of the purchaser's household approved by Kāinga Ora–Homes and Communities either at the time of sale or subsequently:
+- (e) allow a reduction of the rate of interest on the whole or any part of the purchase price, and a remission of interest on such part of the purchase price as Kāinga Ora–Homes and Communities thinks fit, while the terms and conditions of the sale or any specified terms and conditions are being fulfilled:
+- (f) allow a remission of part of the purchase price if the terms and conditions of the sale or any specified terms and conditions are complied with for such period as may be fixed by Kāinga Ora–Homes and Communities:
 - (g) accept as security for any part of the purchase price a mortgage in favour of the Crown.
 
 1950 No 93 s 23
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(c): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(d): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(e): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(f): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2)(e): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 16(2)(f): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 16(2)(g): inserted, on 23 December 1980, by section 2 of the Housing Amendment Act 1980 (1980 No 114).
 
 </details>
@@ -348,14 +350,14 @@ Subsections (2)–(4) of this section are repealed on 15 September 2026.
 
 #### 17 Licences to occupy
 
-Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full the Corporation is unable to confer on the purchaser a title to the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) on account of roads not having been dedicated, surveys not having been completed, or any other reason, the Corporation may issue to the purchaser a licence to occupy the land in such form as the Corporation thinks fit.
+Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full Kāinga Ora–Homes and Communities is unable to confer on the purchaser a title to the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) on account of roads not having been dedicated, surveys not having been completed, or any other reason, Kāinga Ora–Homes and Communities may issue to the purchaser a licence to occupy the land in such form as Kāinga Ora–Homes and Communities thinks fit.
 
 1950 No 93 s 24
 
 <details><summary>Amendment history</summary>
 
+- Section 17: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 17: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 17: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 
 </details>
 
@@ -365,7 +367,7 @@ Where any State housing land has been sold (whether before or after the commence
 
 (1) Despite anything to the contrary in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), an agreement for sale or a licence to occupy under [section 16](#DLM291099) or [17](#DLM291301) may be registered under the Land Transfer Act 2017 by creating a record of title for it, and the same registration fee is payable on any such agreement or licence as on a lease instrument.
 
-(2) Any such agreement or licence may describe the land comprised in it by reference to the plan of the land held by the Corporation as well as by any other mode of description; and, where a copy of that plan is deposited with the Registrar-General of Land or a plan of the land is endorsed on the agreement or licence, the Registrar-General of Land must register the agreement or licence even though a plan of the land has not been deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
+(2) Any such agreement or licence may describe the land comprised in it by reference to the plan of the land held by Kāinga Ora–Homes and Communities as well as by any other mode of description; and, where a copy of that plan is deposited with the Registrar-General of Land or a plan of the land is endorsed on the agreement or licence, the Registrar-General of Land must register the agreement or licence even though a plan of the land has not been deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
 (3) If a plan of the land has not been deposited that adequately defines the land under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, the Registrar-General of Land may record in the record of title for the agreement or licence that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
@@ -375,9 +377,9 @@ Where any State housing land has been sold (whether before or after the commence
 
 (6) The same fee shall be payable on the registration of any transfer, mortgage, lease, transmission, or other disposition of the land comprised in any such agreement or licence, as on the registration of a similar transfer, mortgage, lease, transmission, or other disposition of an estate in fee simple in land.
 
-(7) The covenants, conditions, and restrictions contained or implied in any such agreement or licence registered under this section, and the amount of or allocation of the purchase price or the rate or rates of interest payable thereon, may from time to time be varied by a memorandum of variation thereof signed by the Corporation and the purchaser or licensee for the time being and registered in a form approved by the Registrar-General of Land. The same registration fee shall be payable on any such memorandum of variation as on a lease variation instrument. If the land affected by the memorandum of variation is at the time of registration thereof subject to any mortgage, then, except where that mortgage is in favour of the Corporation, the memorandum shall not be binding on the mortgagee unless he has consented thereto in writing upon the memorandum.
+(7) The covenants, conditions, and restrictions contained or implied in any such agreement or licence registered under this section, and the amount of or allocation of the purchase price or the rate or rates of interest payable thereon, may from time to time be varied by a memorandum of variation thereof signed by Kāinga Ora–Homes and Communities and the purchaser or licensee for the time being and registered in a form approved by the Registrar-General of Land. The same registration fee shall be payable on any such memorandum of variation as on a lease variation instrument. If the land affected by the memorandum of variation is at the time of registration thereof subject to any mortgage, then, except where that mortgage is in favour of Kāinga Ora–Homes and Communities, the memorandum shall not be binding on the mortgagee unless he has consented thereto in writing upon the memorandum.
 
-(8) Where the Corporation lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, the Corporation may send a notice of rescission or surrender to the Registrar-General of Land, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
+(8) Where Kāinga Ora–Homes and Communities lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, Kāinga Ora–Homes and Communities may send a notice of rescission or surrender to the Registrar-General of Land, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
 
 (9) Where the purchaser's estate or interest under any such registered agreement or under any such registered licence is subject to any registered encumbrance, lien, or other interest, the Registrar-General of Land, before issuing a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in respect of the land, shall make all entries necessary to record on the record of title every existing registered encumbrance, lien, and interest, in the order of their registered priority; and the purchaser's estate or interest in the land shall be subject to every such encumbrance, lien, and interest as if it had been created in respect of that estate.
 
@@ -387,11 +389,13 @@ Where any State housing land has been sold (whether before or after the commence
 
 - Section 18(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 18(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(4): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(7): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 18(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(8): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 18(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 18(8): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 18(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -400,11 +404,12 @@ Where any State housing land has been sold (whether before or after the commence
 
 #### 19 Leases and tenancies
 
-Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) and to any general directions of the Minister, every lease or tenancy granted by the Corporation of State housing land shall be on such terms, at such rent, and otherwise as the Corporation may stipulate.
+Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) and to any general directions of the Minister, every lease or tenancy granted by Kāinga Ora–Homes and Communities of State housing land shall be on such terms, at such rent, and otherwise as Kāinga Ora–Homes and Communities may stipulate.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
+- Section 19: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -412,17 +417,19 @@ Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancie
 
 #### 19A Special provisions applying to rent payable under leases and tenancies of State housing land
 
-(1) Notwithstanding anything in this Act, the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), any other enactment, or rule of law, for the purposes of determining the rent payable under a lease or tenancy granted by the Corporation in respect of State housing land, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358) and whether or not the land or the lease or tenancy has been vested in Housing New Zealand Limited pursuant to the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427),—
+(1) Notwithstanding anything in this Act, the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), any other enactment, or rule of law, for the purposes of determining the rent payable under a lease or tenancy granted by Kāinga Ora–Homes and Communities in respect of State housing land, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358) and whether or not the land or the lease or tenancy has been vested in Housing New Zealand Limited pursuant to the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427),—
 
 - (a) no term or condition shall be taken to be implied in the lease or tenancy, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358), limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined:
-- (b) no effect shall be given to any representation made by or on behalf of the Corporation, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358), limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined.
+- (b) no effect shall be given to any representation made by or on behalf of Kāinga Ora–Homes and Communities, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358), limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined.
 
-(2) Nothing in subsection (1) shall be taken as imposing any liability on the Crown or the Corporation to pay compensation to any person.
+(2) Nothing in subsection (1) shall be taken as imposing any liability on the Crown or Kāinga Ora–Homes and Communities to pay compensation to any person.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 18 August 1992, by [section 2(1)](../1992/77-housing-amendment-act-1992.md#DLM270364) of the Housing Amendment Act 1992 (1992 No 77).
-- Section 19A(1): amended, on 1 July 2006, by [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 19A(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 19A(1)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 19A(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -440,22 +447,23 @@ Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancie
 
 <a id="DLM291310"></a>
 
-#### 21 Power of Corporation to require information, and to terminate sales and leases where false information is furnished
+#### 21 Power of Kāinga Ora–Homes and Communities to require information, and to terminate sales and leases where false information is furnished
 
-(1) The Corporation may require any applicant for the purchase, lease, or tenancy of any State housing land on which any dwelling or other building is erected, or the wife, husband, civil union partner, or de facto partner of that applicant,—
+(1) Kāinga Ora–Homes and Communities may require any applicant for the purchase, lease, or tenancy of any State housing land on which any dwelling or other building is erected, or the wife, husband, civil union partner, or de facto partner of that applicant,—
 
-- (a) to furnish such information as the Corporation may specify as to the means and circumstances of the applicant and of the wife, husband, civil union partner, or de facto partner of the applicant:
+- (a) to furnish such information as Kāinga Ora–Homes and Communities may specify as to the means and circumstances of the applicant and of the wife, husband, civil union partner, or de facto partner of the applicant:
 - (b) to verify any such information by statutory declaration.
 
-(2) If any such applicant is convicted under section 302 of the Justices of the Peace Act 1927, or under section 133 of the Crimes Act 1908, of an offence in respect of any statutory declaration made for the purposes of this section, the Corporation may thereupon terminate any lease or tenancy or rescind any agreement for sale which it has granted to or entered into with the applicant either alone or together with any other person in respect of any State housing land, and may recover possession of the land to which the lease, tenancy, or agreement relates, notwithstanding anything to the contrary in the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
+(2) If any such applicant is convicted under section 302 of the Justices of the Peace Act 1927, or under section 133 of the Crimes Act 1908, of an offence in respect of any statutory declaration made for the purposes of this section, Kāinga Ora–Homes and Communities may thereupon terminate any lease or tenancy or rescind any agreement for sale which it has granted to or entered into with the applicant either alone or together with any other person in respect of any State housing land, and may recover possession of the land to which the lease, tenancy, or agreement relates, notwithstanding anything to the contrary in the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
 
 <details><summary>Amendment history</summary>
 
-- Section 21 heading: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 21(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 21(1): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 21(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 21(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 21(1)(a): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 21(2): amended, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
 - Section 21(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 
@@ -467,12 +475,13 @@ Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancie
 
 Where any notice rescinding an agreement for sale under this Part has been given upon default under the agreement—
 
-- (a) the acceptance by or on behalf of the Corporation of any money payable under the agreement shall not of itself constitute evidence of a new agreement or operate as a waiver of the notice; and
-- (b) it shall not be necessary for the Corporation to wait any further period or give any other notice or make any further demand, any rule of law or equity to the contrary notwithstanding.
+- (a) the acceptance by or on behalf of Kāinga Ora–Homes and Communities of any money payable under the agreement shall not of itself constitute evidence of a new agreement or operate as a waiver of the notice; and
+- (b) it shall not be necessary for Kāinga Ora–Homes and Communities to wait any further period or give any other notice or make any further demand, any rule of law or equity to the contrary notwithstanding.
 
 <details><summary>Amendment history</summary>
 
-- Section 22(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 22(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 22(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -480,17 +489,18 @@ Where any notice rescinding an agreement for sale under this Part has been given
 
 #### 23 Recovery of possession of land
 
-(1) Notwithstanding anything to the contrary in [sections 51](../2017/30-land-transfer-act-2017.md#DLM6731181) and [52](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 or in any other Act, where the Corporation lawfully rescinds an agreement for sale granted under this Part, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to the Corporation:
+(1) Notwithstanding anything to the contrary in [sections 51](../2017/30-land-transfer-act-2017.md#DLM6731181) and [52](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 or in any other Act, where Kāinga Ora–Homes and Communities lawfully rescinds an agreement for sale granted under this Part, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to Kāinga Ora–Homes and Communities:
 
-provided that this subsection shall not apply to persons who claim by virtue of an instrument approved by the Corporation and who have complied with all the terms and conditions of that approval.
+provided that this subsection shall not apply to persons who claim by virtue of an instrument approved by Kāinga Ora–Homes and Communities and who have complied with all the terms and conditions of that approval.
 
-(2) In any action for possession of State housing land, a certificate by a person purporting to be the manager of any branch of the Corporation as to the value of the land, and as to whether any lease or tenancy has been granted in writing in respect of the land, and as to whether the land is State housing land, or as to any of those matters, shall, in the absence of proof to the contrary, be sufficient evidence in respect of the matter or matters so certified.
+(2) In any action for possession of State housing land, a certificate by a person purporting to be the manager of any branch of Kāinga Ora–Homes and Communities as to the value of the land, and as to whether any lease or tenancy has been granted in writing in respect of the land, and as to whether the land is State housing land, or as to any of those matters, shall, in the absence of proof to the contrary, be sufficient evidence in respect of the matter or matters so certified.
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 23(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 23(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 23(1) proviso: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 23(1) proviso: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 23(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -500,21 +510,21 @@ provided that this subsection shall not apply to persons who claim by virtue of 
 
 #### 24 Power to grant easements, etc
 
-The Corporation may from time to time grant any easement, right of way, right of occupation, or any other right or privilege or concession in, upon, over, or under any State housing land.
+Kāinga Ora–Homes and Communities may from time to time grant any easement, right of way, right of occupation, or any other right or privilege or concession in, upon, over, or under any State housing land.
 
 1940 No 14 s 9; 1943 No 3 s 2(4)
 
 <details><summary>Amendment history</summary>
 
-- Section 24: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 24: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM291318"></a>
 
-#### 25 Corporation may issue easement certificates
+#### 25 Kāinga Ora–Homes and Communities may issue easement certificates
 
-Subject to the provisions of this Part, the Corporation may issue the following classes of easement certificates:
+Subject to the provisions of this Part, Kāinga Ora–Homes and Communities may issue the following classes of easement certificates:
 
 - (a) pipeline certificates:
 - (b) right of way certificates:
@@ -522,17 +532,24 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 1953 No 115 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 25: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
 <a id="DLM291319"></a>
 
 #### 26 Pipeline certificates
 
-(1) The Corporation may at any time issue a pipeline certificate in any case where,—
+(1) Kāinga Ora–Homes and Communities may at any time issue a pipeline certificate in any case where,—
 
 - (a) any pipeline has been constructed by the Crown over or through land all or part of which, at the time of the construction, was State housing land; and
-- (b) the pipeline passes over or through more than 1 parcel of land or land which (in the opinion of the Corporation) is intended for subdivision into more than 1 parcel; and
+- (b) the pipeline passes over or through more than 1 parcel of land or land which (in the opinion of Kāinga Ora–Homes and Communities) is intended for subdivision into more than 1 parcel; and
 - (c) 1 or more of the parcels of land has been or is intended to be disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
-(2) In addition to its powers under subsection (1), the Corporation may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
+(2) In addition to its powers under subsection (1), Kāinga Ora–Homes and Communities may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
 
 - (a) the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the Registrar-General of Land or the Registrar of Deeds; or
 - (b) the right to construct the pipeline was reserved at the time of the disposal of the land by the Crown; or
@@ -540,10 +557,10 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 (3) Every such pipeline certificate shall—
 
-- (a) be executed by the Corporation:
-- (b) specify the land over or through which the pipeline passes and the several parcels of land which are served or (in the opinion of the Corporation) are intended to be served by the pipeline:
+- (a) be executed by Kāinga Ora–Homes and Communities:
+- (b) specify the land over or through which the pipeline passes and the several parcels of land which are served or (in the opinion of Kāinga Ora–Homes and Communities) are intended to be served by the pipeline:
 - (c) specify the nature of the pipeline:
-- (d) have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of the Corporation) intended to be served by the pipeline, and the land over or through which the pipeline has been constructed.
+- (d) have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of Kāinga Ora–Homes and Communities) intended to be served by the pipeline, and the land over or through which the pipeline has been constructed.
 
 (4) While any pipeline certificate remains registered in accordance with [section 29](#DLM291322) against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
 
@@ -559,10 +576,13 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 <details><summary>Amendment history</summary>
 
-- Section 26(1)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(1)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 26(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 26(3)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 26(3)(d): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(3)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(3)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 26(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -571,14 +591,14 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 #### 27 Right of way certificates
 
-(1) The Corporation may at any time issue a right of way certificate in any case where,—
+(1) Kāinga Ora–Homes and Communities may at any time issue a right of way certificate in any case where,—
 
-- (a) in the opinion of the Corporation, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
+- (a) in the opinion of Kāinga Ora–Homes and Communities, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
 - (b) after the right of way came into existence, 1 or more of the parcels of land has been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
 (2) Every such right of way certificate shall—
 
-- (a) be executed by the Corporation:
+- (a) be executed by Kāinga Ora–Homes and Communities:
 - (b) specify the several parcels of land served by the right of way and the land over which the right of way exists:
 - (c) have endorsed thereon or refer to a diagram showing the several parcels of land served by the right of way and the land over which the right of way exists.
 
@@ -592,7 +612,9 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1)(a): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 27(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 27(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 27(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -600,7 +622,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 #### 28 Party wall certificates
 
-(1) The Corporation may at any time issue a party wall certificate in respect of a party wall in any building if—
+(1) Kāinga Ora–Homes and Communities may at any time issue a party wall certificate in respect of a party wall in any building if—
 
 - (a) the building was erected or acquired for State housing purposes; and
 - (b) the party wall separates 2 or more separate dwellings within the building; and
@@ -608,7 +630,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 (2) Every such party wall certificate shall—
 
-- (a) be executed by the Corporation:
+- (a) be executed by Kāinga Ora–Homes and Communities:
 - (b) specify the party wall to which the certificate relates, the land which is the site of the wall, the separate dwellings of which the party wall forms part, and the land appurtenant to those dwellings:
 - (c) specify the dwelling or dwellings which have been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment:
 - (d) have endorsed thereon or refer to a diagram showing the party wall, dwellings, and land specified in the certificate.
@@ -621,17 +643,24 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 1953 No 115 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 28(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
+
 <a id="DLM291322"></a>
 
 #### 29 Registration of easement certificates
 
-(1) Any easement certificate issued by the Corporation as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
+(1) Any easement certificate issued by Kāinga Ora–Homes and Communities as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
 (2) Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered owner of all land indicated in the certificate as affected thereby.
 
 (3) Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
-- (a) by the issue by the Corporation of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
+- (a) by the issue by Kāinga Ora–Homes and Communities of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
 
   provided that an easement certificate shall not be varied under this paragraph so as to make it more onerous in respect of any land which is not for the time being State housing land:
 
@@ -646,7 +675,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 (7) *\[Repealed\]*
 
-(8) The Registrar-General of Land shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar-General of Land or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
+(8) The Registrar-General of Land shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar-General of Land or any other person (other than Kāinga Ora–Homes and Communities) on behalf of the Crown in respect of any such registration.
 
 (9) No person shall have any claim against the Crown under [subpart 3](../2017/30-land-transfer-act-2017.md#DLM6731188) of Part 2 of the Land Transfer Act 2017 by reason of any omission, mistake, or misfeasance of any person other than the Registrar-General of Land or his officers or clerks in relation to the registration of a certificate under this section.
 
@@ -654,12 +683,15 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(3)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 29(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(8): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -669,12 +701,18 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 #### 30 Easement certificate to be evidence of compliance with Act
 
-The issue by the Corporation of any certificate which may be registered under [section 29](#DLM291322) shall,—
+The issue by Kāinga Ora–Homes and Communities of any certificate which may be registered under [section 29](#DLM291322) shall,—
 
 - (a) before the expiration of 12 years from the date of the registration of the certificate under this section, be sufficient evidence in the absence of proof to the contrary that the requirements of this Part in respect of the certificate have been complied with:
 - (b) after the expiration of 12 years from that date, be conclusive evidence that those requirements have been complied with.
 
 1953 No 115 [s 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM291327"></a>
 
@@ -692,43 +730,50 @@ The issue by the Corporation of any certificate which may be registered under [s
 
 <a id="DLM291330"></a>
 
-#### 32 Payments to be made to and by the Corporation
+#### 32 Payments to be made to and by Kāinga Ora–Homes and Communities
 
-(1) All amounts payable to the Crown in respect of land, dwellings, buildings, and chattels administered by the Corporation under this Act, and all amounts which if this Act had not been passed would have been payable into the Housing Account, shall be paid to the Corporation.
+(1) All amounts payable to the Crown in respect of land, dwellings, buildings, and chattels administered by Kāinga Ora–Homes and Communities under this Act, and all amounts which if this Act had not been passed would have been payable into the Housing Account, shall be paid to Kāinga Ora–Homes and Communities.
 
-(2) The Corporation shall pay out of the money received pursuant to subsection (1)—
+(2) Kāinga Ora–Homes and Communities shall pay out of the money received pursuant to subsection (1)—
 
 - (a) all necessary expenses which it has to pay for repairing, renovating, rebuilding, and improving any such land, dwellings, buildings, and chattels and keeping them in a fit and proper state:
-- (b) all amounts required for the acquisition of land, dwellings, buildings, and chattels by the Corporation pursuant to [Part 1](#DLM3596000) and for the repair, alteration, enlargement, or improvement thereof:
-- (c) interest and other charges on the capital liability to the Crown in respect of the land and buildings administered by the Corporation:
-- (d) all expenses of or incidental to the administration of this Act, including such remuneration to the Corporation in respect of the administration of this Act as may from time to time be approved by the Minister of Finance:
+- (b) all amounts required for the acquisition of land, dwellings, buildings, and chattels by Kāinga Ora–Homes and Communities pursuant to [Part 1](#DLM3596000) and for the repair, alteration, enlargement, or improvement thereof:
+- (c) interest and other charges on the capital liability to the Crown in respect of the land and buildings administered by Kāinga Ora–Homes and Communities:
+- (d) all expenses of or incidental to the administration of this Act, including such remuneration to Kāinga Ora–Homes and Communities in respect of the administration of this Act as may from time to time be approved by the Minister of Finance:
 - (e) the amount of any loans or payments which under the provisions of any other Act would have been payable out of the Housing Account if this Act had not been passed.
 
-(3) The Corporation shall make such provision as it thinks fit for the depreciation of assets, insurances, reserves, and for such other matters as are in its opinion necessary.
+(3) Kāinga Ora–Homes and Communities shall make such provision as it thinks fit for the depreciation of assets, insurances, reserves, and for such other matters as are in its opinion necessary.
 
 (4) Any money required to carry out works authorized under [Part 1](#DLM3596000) may be paid out of money appropriated by Parliament for the purpose.
 
-(5) Any money required by the Corporation for the purposes of this Act or for the purposes of any other Act directing that money may be paid or loans made for the purposes of housing may be paid by the Minister of Finance to the Corporation out of public money appropriated by Parliament for the purpose.
+(5) Any money required by Kāinga Ora–Homes and Communities for the purposes of this Act or for the purposes of any other Act directing that money may be paid or loans made for the purposes of housing may be paid by the Minister of Finance to Kāinga Ora–Homes and Communities out of public money appropriated by Parliament for the purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 32(2)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 32 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 32(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 32(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 32(2)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 32(2)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 32(2)(c): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
-- Section 32(3): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 32(2)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 32(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 32(5): replaced, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 32(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM291337"></a>
 
-#### 33 Corporation to pay money not required for housing purposes to Crown Bank Account
+#### 33 Kāinga Ora–Homes and Communities to pay money not required for housing purposes to Crown Bank Account
 
-Where the Corporation is of the opinion that the amount of money held by it on behalf of the Crown is in excess of the amount reasonably required to meet expenditure under [section 32](#DLM291330), it shall pay the amount of the excess to a Crown Bank Account.
+Where Kāinga Ora–Homes and Communities is of the opinion that the amount of money held by it on behalf of the Crown is in excess of the amount reasonably required to meet expenditure under [section 32](#DLM291330), it shall pay the amount of the excess to a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
+- Section 33 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 33 heading: amended, on 1 July 1989, pursuant to [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
-- Section 33 heading: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 33: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 33: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 33: amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 33: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
@@ -739,7 +784,7 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 #### 34 Annual report
 
-(1) As soon as practicable after the end of each financial year ending with 30 June, a statement of financial position, a statement of financial performance, and such other statements as may be necessary to show fully the financial results and position (duly audited by the Auditor-General), together with a report on the operations for the financial year in respect of all land, dwellings, buildings, and chattels subject to this Act and under the administration of the Corporation, shall be submitted to the Minister.
+(1) As soon as practicable after the end of each financial year ending with 30 June, a statement of financial position, a statement of financial performance, and such other statements as may be necessary to show fully the financial results and position (duly audited by the Auditor-General), together with a report on the operations for the financial year in respect of all land, dwellings, buildings, and chattels subject to this Act and under the administration of Kāinga Ora–Homes and Communities, shall be submitted to the Minister.
 
 (2) A copy of the statement of financial position, statement of financial performance, statements, and report shall be laid before Parliament within 28 days after the date on which they are furnished to the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within 28 days after the date of the commencement of the next ensuing session.
 
@@ -747,6 +792,7 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 34(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 - Section 34(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 34(1): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
@@ -774,25 +820,29 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 #### 36 Execution of documents
 
-(1) Any deed or document required to be executed on behalf of the Crown for the purposes of this Act may be executed on behalf of the Crown by the Corporation, or by the Minister, or by any person authorized by the Minister in that behalf either generally or in respect of any specified deed or document or of any specified class or classes of deeds or documents.
+(1) Any deed or document required to be executed on behalf of the Crown for the purposes of this Act may be executed on behalf of the Crown by Kāinga Ora–Homes and Communities, or by the Minister, or by any person authorized by the Minister in that behalf either generally or in respect of any specified deed or document or of any specified class or classes of deeds or documents.
 
-(2) The Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
+(2) Kāinga Ora–Homes and Communities may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
 
-(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by the Corporation to the Registrar-General of Land shall have the same effect as a like request made by the Minister of Lands.
+(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by Kāinga Ora–Homes and Communities to the Registrar-General of Land shall have the same effect as a like request made by the Minister of Lands.
 
 (4) Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any transfer instrument to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
 
-(5) For the purposes of the Fencing Act 1908, the occupier of any State housing land shall be deemed to include the Corporation and the Minister; and no person shall be concerned to inquire into the validity of any notice purporting to be signed by or on behalf of the Corporation or the Minister.
+(5) For the purposes of the Fencing Act 1908, the occupier of any State housing land shall be deemed to include Kāinga Ora–Homes and Communities and the Minister; and no person shall be concerned to inquire into the validity of any notice purporting to be signed by or on behalf of Kāinga Ora–Homes and Communities or the Minister.
 
 1919 No 32 ss 32, 33; 1940 No 14 s 10; 1947 No 60 [s 23](../1947/60-statutes-amendment-act-1947.md#DLM246280); 1950 No 93 s 26
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 36(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 36(2): amended, on 8 December 1971, by [section 2(a)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(2) proviso: repealed, on 8 December 1971, by [section 2(b)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(3): replaced, on 1 April 1988, by section 2 of the Housing Amendment Act 1988 (1988 No 66).
+- Section 36(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 36(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 36(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 36(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -802,15 +852,17 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 The Registrar-General of Land must not register any instrument that purports to transfer, lease, or in any other way dispose in whole or in part of the purchaser's interest in any agreement registered under [section 18](#DLM291302) or under the provisions of any corresponding former enactment, unless—
 
-- (a) the instrument is in favour of the Crown or the Corporation, or the Crown or the Corporation is a party to the instrument; or
+- (a) the instrument is in favour of the Crown or Kāinga Ora–Homes and Communities, or the Crown or Kāinga Ora–Homes and Communities is a party to the instrument; or
 - (b) the instrument is an application to register the settlement of the land as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254); or
 - (c) the instrument is a disposition by way of mortgage; or
-- (d) the consent of the Corporation is endorsed on the instrument.
+- (d) the consent of Kāinga Ora–Homes and Communities is endorsed on the instrument.
 
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 8 December 1971, by [section 3(1)](../1971/101-housing-amendment-act-1971.md#DLM405336) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 37: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 37(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 37(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -820,23 +872,32 @@ The Registrar-General of Land must not register any instrument that purports to 
 
 (1) This section applies when the Registrar-General of Land is presented with a record of title issued pursuant to the Housing Act 1919, the Workers' Dwellings Act 1910, or any former Workers' Dwellings Act.
 
-(2) The Registrar-General of Land must, without requiring the payment of any fee, at the request of the Corporation, cancel any endorsement, memorial, restriction, or limitation imposed by or under any of the Acts listed in subsection (1) or by or under section 22 of the State Advances Corporation Act 1936.
+(2) The Registrar-General of Land must, without requiring the payment of any fee, at the request of Kāinga Ora–Homes and Communities, cancel any endorsement, memorial, restriction, or limitation imposed by or under any of the Acts listed in subsection (1) or by or under section 22 of the State Advances Corporation Act 1936.
 
-(3) The Registrar-General of Land must not cancel an easement issued under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md) of the Finance Act (No 2) 1952 unless the Corporation requests him or her to do so.
+(3) The Registrar-General of Land must not cancel an easement issued under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md) of the Finance Act (No 2) 1952 unless Kāinga Ora–Homes and Communities requests him or her to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 38(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 38(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM291353"></a>
 
-#### 39 Corporation agent of the Crown
+#### 39 Kāinga Ora–Homes and Communities agent of the Crown
 
-In respect of the exercise of its functions under this Act the Corporation shall be deemed to be and always to have been the agent of the Crown, and shall be entitled accordingly to all the privileges which the Crown enjoys. The Corporation shall answer and act in its own name in respect of all such matters.
+In respect of the exercise of its functions under this Act Kāinga Ora–Homes and Communities shall be deemed to be and always to have been the agent of the Crown, and shall be entitled accordingly to all the privileges which the Crown enjoys. Kāinga Ora–Homes and Communities shall answer and act in its own name in respect of all such matters.
 
 1940 No 14 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 39 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 39: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM291354"></a>
 
@@ -1051,19 +1112,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Housing Legislation Amendment Act 2016 (2016 No 41): [Part 2](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949243)
 
 [Housing Amendment Act 2016](../2016/3-housing-amendment-act-2016.md#DLM6516702) (2016 No 3)
 
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680)
-
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
 
@@ -1083,8 +1142,6 @@ Housing Amendment Act 1988 (1988 No 66)
 
 Residential Tenancies Act 1986 (1986 No 120): [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
 
-Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
-
 Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
 Housing Amendment Act 1980 (1980 No 114)
@@ -1092,8 +1149,6 @@ Housing Amendment Act 1980 (1980 No 114)
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 Local Government Amendment Act 1979 (1979 No 59): [sections 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672), [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673)
-
-Housing Corporation Act 1974 (1974 No 19): [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
 
 Public Works Amendment Act 1973 (1973 No 44): section 3(4)
 
