@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 15 October 1981
 
@@ -751,7 +751,6 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | Gambling Act 2003: [section 267](../2003/51-gambling-act-2003.md#DLM209780) | New Zealand Lotteries Commission |
 | Gambling Act 2003: [section 268](../2003/51-gambling-act-2003.md#DLM209781) | Golden Kiwi |
 | Geneva Conventions Act 1958: [section 8](../1958/19-geneva-conventions-act-1958.md#DLM318062) | Red Cross or Geneva Cross<br>Red Crescent<br>Red Crystal<br>Red Lion and Sun |
-| Housing Corporation Act 1974: [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) | Housing New Zealand Corporation and Housing Corporation of New Zealand |
 | Local Government Act 1974: [section 696](../1974/66-local-government-act-1974.md#DLM424264) | Coats of arms of city, borough, county, district, town, regional, and united councils |
 | Museum of New Zealand Te Papa Tongarewa Act 1992: [section 23](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265) | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
 | National War Memorial Act 1992: [section 15](../1992/20-national-war-memorial-act-1992.md#DLM260656) | National War Memorial, War Memorial, Carillon, and Hall of Memories |
@@ -780,7 +779,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Gaming and Lotteries Act 1977: section 116: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 3 Gaming and Lotteries Act 1977: section 139: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 3 Geneva Conventions Act 1958: section 8: amended, on 23 April 2014, by [section 14](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827823) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
-- Schedule 3 Housing Corporation Act 1974: section 43: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Schedule 3 Housing Corporation Act 1974: section 43: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 Industrial Design Act 1966: section 30: repealed, on 10 December 1988, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 - Schedule 3 Museum of New Zealand Te Papa Tongarewa Act 1992: section 23: inserted, on 1 July 1992, by [section 33(1)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260279) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 - Schedule 3 National War Memorial Act 1992: section 15: inserted, on 1 July 1992, by [section 16](../1992/20-national-war-memorial-act-1992.md#DLM260658) of the National War Memorial Act 1992 (1992 No 20).
@@ -883,6 +882,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -920,8 +921,6 @@ Racing Act 2003 (2003 No 3): [section 69(1)](https://github.com/joshmcarthur/nz-
 Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
 
 Sport and Recreation New Zealand Act 2002 (2002 No 38): [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Children’s Health Camps Board Dissolution Act 1999 (1999 No 141): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md)
 
