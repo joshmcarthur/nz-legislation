@@ -9,9 +9,9 @@ assent: "1935-10-26"
 
 # Maori Housing Act 1935
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2019
 
 **Former title:** Native Housing Act 1935
 
@@ -223,12 +223,12 @@ provided that where the said land or such other lands are owned by other persons
 
 #### 10 Rate of interest on advances
 
-The rate of interest to be charged on advances made under this Act shall be such rate as the chief executive determines, but not in excess of the rate fixed under the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) in respect of similar loans made by Housing New Zealand Corporation.
+The rate of interest to be charged on advances made under this Act shall be such rate as the chief executive determines, but not in excess of the rate in respect of similar loans made by Kāinga Ora–Homes and Communities.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 18 August 1992, by [section 39](../1992/76-housing-restructuring-act-1992.md#DLM269649) of the Housing Amendment Act 1992 (1992 No 76).
-- Section 10: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 10: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -537,7 +537,7 @@ Any dwelling disposed of by way of sale under this Act shall be sold at a price 
 
 (1) Subject to the provisions of this Act, every dwelling disposed of by way of sale under this Act shall be disposed of pursuant to an agreement containing such terms and conditions as the chief executive thinks fit.
 
-(2) Where the purchase money is payable by instalments the purchaser shall pay interest on the amount of the purchase money from time to time outstanding at a rate to be determined by the chief executive, not exceeding in any case the current rate fixed under section [10](#DLM219077) of the principal Act in respect of advances under that Act.
+(2) Where the purchase money is payable by instalments the purchaser shall pay interest on the amount of the purchase money from time to time outstanding at a rate to be determined by the chief executive, not exceeding in any case the current rate fixed under [section 10](#DLM219077) of the principal Act in respect of advances under that Act.
 
 (3) The chief executive may from time to time, in the chief executive's discretion, and either unconditionally or upon or subject to such conditions as he or she thinks fit, extend the time allowed by any agreement under this section for the payment of the whole or any part of the purchase money, interest, or other moneys payable thereunder.
 
@@ -1064,6 +1064,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
@@ -1071,8 +1073,6 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
 
