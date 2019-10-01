@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 1 October 2019
 
 **Assent:** 4 October 2007
 
@@ -5271,17 +5271,22 @@ A covenant for the benefit of 2 or more covenantees binds the covenantor to perf
 
 (2) Without limiting the covenants that are void under subsection (1), covenants to the following effect are void:
 
-- (a) a covenant that the transferee will not directly or indirectly convey the land to Housing New Zealand Corporation, any other central or local government body, or a private body that may facilitate the occupation of housing on the land by people selected by the corporation or the body:
-- (b) a covenant that the transferee will not directly or indirectly convey the land to Housing New Zealand Corporation, a subsidiary company of Housing New Zealand Corporation, any other central or local government body, or a private body that provides housing to tenants on a subsidised basis:
+- (a) a covenant that the transferee will not directly or indirectly convey the land to Kāinga Ora–Homes and Communities, any other central or local government body, or a private body that may facilitate the occupation of housing on the land by people selected by the corporation or the body:
+- (b) a covenant that the transferee will not directly or indirectly convey the land to Kāinga Ora–Homes and Communities, a subsidiary company of Kāinga Ora–Homes and Communities, any other central or local government body, or a private body that provides housing to tenants on a subsidised basis:
 - (c) a covenant that the transferee will not directly or indirectly convey the land to a central or local government body or a private body for the purposes of public or institutional housing.
 
 (3) This section applies only to covenants entered into on or after the day on which this section comes into force.
+
+(4) In this section, **Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171).
 
 2008 No 67 [ss 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 277A: inserted, on 6 August 2010, by [section 8(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925113) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 277A(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 277A(2)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 277A(4): inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -9300,6 +9305,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229608)
 
