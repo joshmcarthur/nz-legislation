@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 29 March 2018
 
@@ -7070,7 +7070,7 @@ In this subpart, unless the context otherwise requires,—
   - (ii) the Government Communications Security Bureau; and
   - (iii) the New Zealand Security Intelligence Service; and
   - (iv) Statistics New Zealand:
-- (b) a Crown agent named in [Part 1 of Schedule 1](../2004/115-crown-entities-act-2004.md#DLM329636) of the Crown Entities Act 2004:
+- (b) a Crown agent named in [Part 1 of Schedule 1](../2004/115-crown-entities-act-2004.md#LMS117664) of the Crown Entities Act 2004:
 - (c) an independent Crown entity named in [Part 3 of Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (d) the New Zealand Police:
 - (e) the New Zealand Defence Force
@@ -10163,7 +10163,7 @@ Can be brought into force earlier. See s 2(5)(b)
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-s 9
+[s 9](#DLM7039195)
 
 <a id="DLM7039959"></a>
 
@@ -10330,18 +10330,17 @@ A notice issued under [section 9](https://github.com/joshmcarthur/nz-legislation
 
 #### 8 Prohibited imports: goods prohibited under Schedule 1 of 1996 Act
 
-(1) This clause applies to any goods that are specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act immediately before the specified date unless the importation of the goods—
-
-- (a) is prohibited (conditionally or unconditionally) under [section 95](#DLM7039308) or [96](#DLM7039309) of this Act; or
-- (b) is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
-
-(2) The importation of the goods is prohibited and the goods are prohibited imports for the purposes of this Act.
-
-(3) This clause is repealed at the close of the 12-month period that starts with the specified date.
-
 OIC LI 2018/148 2019-10-01
 
 [Customs and Excise Act 2018](#DLM7038920)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: repealed, on 1 October 2019, by Schedule 1 clause 8(3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7039967"></a>
 
@@ -15066,7 +15065,7 @@ In [regulation 3](../../../secondary-legislation/pco-drafted/2016/106-maritime-l
 
 #### New Zealand Customs Service Medal Regulations 2008 (SR 2008/76)
 
-In regulation 3, replace “Customs and Excise Act 1996” with “Customs and Excise Act 2018”.
+In [regulation 3](../../../secondary-legislation/pco-drafted/2008/76-new-zealand-customs-service-medal-regulations-2008.md#DLM1213006), replace “Customs and Excise Act 1996” with “Customs and Excise Act 2018”.
 
 <a id="DLM7040485"></a>
 
@@ -15547,6 +15546,8 @@ Maritime Powers Extension Act 2018 (2018 No 38): Part 1 [subpart 1](38-maritime-
 
 Social Security Act 2018 (2018 No 32): [section 459](32-social-security-act-2018.md#DLM6784038)
 
+Statutes Amendment Act 2018 (2018 No 27): [section 42](27-statutes-amendment-act-2018.md#LMS73557)
+
 [Customs and Excise Act 2018 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65216) (LI 2018/148)
 
-Statutes Amendment Act 2018 (2018 No 27): [section 42](27-statutes-amendment-act-2018.md#LMS73557)
+Customs and Excise Act 2018 (2018 No 4): Schedule 1 [clause 8(3)](#LMS11401)
