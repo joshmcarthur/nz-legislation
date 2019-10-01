@@ -9,9 +9,9 @@ assent: "1964-11-02"
 
 # Family Benefits (Home Ownership) Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/32/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/32/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 3 November 1964
 
@@ -57,6 +57,8 @@ This Act may be cited as the Family Benefits (Home Ownership) Act 1964.
 
 **family benefit** means the benefit of that name that was, until 31 March 1991, payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in respect of a child under 16 years of age
 
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
+
 **land** includes any estate or interest, whether freehold or chattel, in real property
 
 **Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
@@ -77,6 +79,7 @@ This Act may be cited as the Family Benefits (Home Ownership) Act 1964.
 - Section 2(1) **department**: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **family benefit**: substituted, on 1 April 1991, by section 2(2) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
+- Section 2(1) **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **Minister**: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **pay period**: amended, on 1 April 1991, by section 2(1) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
 - Section 2(1) **pay period**: amended, on 1 April 1965, pursuant to [section 135(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (1964 No 136).
@@ -192,14 +195,14 @@ provided that—
 
 #### 6A Cessation of advances for housing purposes
 
-(1) Notwithstanding anything in [section 6](#DLM351950) or in any other provision of this Act, no advance under section 6 shall be made to any applicant who has been granted an advance by Housing New Zealand Corporation as a Homestart loan and designated as such by the Corporation.
+(1) Notwithstanding anything in [section 6](#DLM351950) or in any other provision of this Act, no advance under section 6 shall be made to any applicant who has been granted an advance by Housing New Zealand Corporation or Kāinga Ora–Homes and Communities as a Homestart loan and designated as such by the Corporation or Kāinga Ora–Homes and Communities.
 
 (2) Notwithstanding anything in [section 10](#DLM351968) or in any other provision of this Act, no certificate of eligibility shall be issued under section 10, and no renewal of any such certificate of eligibility shall be made, in respect of any application received by the chief executive, on or after 1 October 1986.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 6 August 1986, by section 2(1) of the Family Benefits (Home Ownership) Amendment Act 1986 (1986 No 40).
-- Section 6A(1): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37) .
+- Section 6A(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 6A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -237,7 +240,7 @@ provided that—
 
 (3) Where the beneficiary is married, the chief executive may require the application to be made jointly by the beneficiary and the spouse of the beneficiary.
 
-(4) It shall be the duty of every person to make true answers to all questions put to him by any member of the Commission or by a Registrar of the department or by any authorised officer or agent of the department or of Housing New Zealand Corporation or of Te Puni Kōkiri in respect of any application for an advance or other matter arising under this Act or any regulations under this Act, and without requiring the payment of any fee, to furnish in writing such certificates and information as may be required for the purposes of this Act or of any such regulations.
+(4) It shall be the duty of every person to make true answers to all questions put to him by any member of the Commission or by a Registrar of the department or by any authorised officer or agent of the department or of Kāinga Ora–Homes and Communities or of Te Puni Kōkiri in respect of any application for an advance or other matter arising under this Act or any regulations under this Act, and without requiring the payment of any fee, to furnish in writing such certificates and information as may be required for the purposes of this Act or of any such regulations.
 
 SR 1958/37 r 4
 
@@ -246,7 +249,7 @@ SR 1958/37 r 4
 - Section 8(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 8(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 8(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(4): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 8(4): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 8(4): amended, on 1 January 1992, pursuant to section 9(3)(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -357,7 +360,7 @@ SR 1959/37 r 8; SR 1961/141 r 6
 (2) Every charge created under this section shall be taken—
 
 - (a) in favour of Her Majesty the Queen in any case where a loan on the security of the land has been granted or applied for under the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037):
-- (b) in favour of Housing New Zealand Corporation as agent for the chief executive in every other case.
+- (b) in favour of Kāinga Ora–Homes and Communities as agent for the chief executive in every other case.
 
 (3) Notwithstanding anything in any other Act, where the amount of any advance is applied in discharging or partially discharging any registered encumbrance existing on the land, the charge created by this section shall, when registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or other appropriate Act, have priority over all registered encumbrances over which the encumbrances so discharged or partially discharged had priority, subject to the registration before the registration of the charge of a discharge or partial discharge, as the case may be, of the encumbrances so wholly or partially discharged.
 
@@ -379,7 +382,7 @@ provided that the charge holder may agree to accept a lower ranking in order of 
 - (a) on the part of the person giving it, the covenants by the mortgagor specified in [Part 1](../2007/91-property-law-act-2007.md#DLM1409100) of Schedule 2 of the Property Law Act 2007; and
 - (b) in favour of the charge holder, the powers and conditions specified in that schedule.
 
-(8) Where the land over which any such charge in favour of Housing New Zealand Corporation as agent for the chief executive is taken is a tenure of any of the kinds referred to in [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974, the provisions of that section, as far as they are applicable and with the necessary modifications, shall apply as if the advance was a loan granted by the chief executive and as if references in that section to a mortgage and to the mortgagor were references to the charge and the person giving the charge respectively.
+(8) *\[Repealed\]*
 
 (9) Every such charge in favour of Her Majesty the Queen may be enforced, sued upon, varied, or released on behalf of Her Majesty by any person for the time being authorised by the Board of Maori Affairs under [section 30](../1938/17-native-housing-amendment-act-1938.md#DLM224985) of the Maori Housing Amendment Act 1938 or section 10 of the Maori Affairs Act 1953 to take proceedings or execute documents for the purposes of the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026).
 
@@ -389,14 +392,12 @@ provided that the charge holder may agree to accept a lower ranking in order of 
 
 <details><summary>Amendment history</summary>
 
-- Section 13(2)(b): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 13(2)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 13(2)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 13(6): repealed, on 1 April 1978, by section 126(a) of the Public Finance Act 1977 (1977 No 65).
 - Section 13(7): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 13(7A): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 13(8): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 13(8): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 13(8): amended, on 14 October 1974, pursuant to [section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 13(8): repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -1385,13 +1386,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
 
@@ -1420,8 +1421,6 @@ Social Security Amendment Act (No 2) 1977 (1977 No 133): [section 3(2)](https://
 Public Finance Act 1977 (1977 No 65): section 126(a), (c)
 
 Maori Affairs Amendment Act 1974 (1974 No 73): section 5(2)
-
-Housing Corporation Act 1974 (1974 No 19): [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
 
 Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
 
