@@ -10,9 +10,9 @@ gazetted: "2016-06-09"
 
 # Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 2 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -673,11 +673,15 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 ### Subpart 3 Amendments to subpart 2
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: revoked, on 2 October 2019, by [regulation 29](#DLM6856299).
+
+</details>
+
 <a id="DLM6856295"></a>
 
 #### 25 Regulation 22 amended
-
-In [regulation 22(1)](#DLM6856290), delete “and (bc)”.
 
 2019-07-01
 
@@ -685,17 +689,29 @@ In [regulation 22(1)](#DLM6856290), delete “and (bc)”.
 
 Also rr 26, 28 (see r 2(3))
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25: revoked, on 2 October 2019, by [regulation 29](#DLM6856299).
+
+</details>
+
+*\[Revoked\]*
+
 <a id="DLM6856296"></a>
 
 #### 26 Regulation 23 amended
 
-Revoke [regulation 23(1)(b)](#DLM6856291).
+<details><summary>Amendment history</summary>
+
+- Regulation 26: revoked, on 2 October 2019, by [regulation 29](#DLM6856299).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6856297"></a>
 
 #### 27 Regulation 23 revoked
-
-Revoke [regulation 23](#DLM6856291).
 
 2019-10-01
 
@@ -703,21 +719,41 @@ Revoke [regulation 23](#DLM6856291).
 
 See r 2(4)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 2 October 2019, by [regulation 29](#DLM6856299).
+
+</details>
+
+*\[Revoked\]*
+
 <a id="DLM6856298"></a>
 
 #### 28 Regulation 24 amended
 
-In [regulation 24(1)](#DLM6856293), delete “and (bc)”.
+<details><summary>Amendment history</summary>
+
+- Regulation 28: revoked, on 2 October 2019, by [regulation 29](#DLM6856299).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6856299"></a>
 
 #### 29 Subpart revoked
 
-This subpart is revoked at the beginning of 2 October 2019.
-
 2019-10-02
 
 [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](#DLM6856200)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: revoked, on 2 October 2019, by regulation 29.
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS220759"></a>
 
