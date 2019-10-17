@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2019
+**Version as at:** 17 October 2019
 
 Patsy Reddy, Governor-General
 
@@ -362,9 +362,16 @@ For the purpose of paragraph (i) of the definition of income in [clause 5](../..
 - (b) any interest derived from compensation or an *ex gratia* payment referred to in paragraph (a):
 - (c) any interest derived from any pre-paid funeral of the person or of the person’s spouse or partner that is referred to in paragraph (d) of the definition of exempt assets in [clause 4](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41711) of Schedule 2 of the Act:
 - (d) for the first 12 months after the payment concerned is made, any interest derived by a person from any lump sump payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of MSD correcting a specified processing error (as defined in [clause 25](#LMS96027) of Schedule 3):
-- (e) for the first 12 months after the payment concerned is made, any income derived from a lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040) of Schedule 3) made to the person on or after 18 August 2017.
+- (e) for the first 12 months after the payment concerned is made, any income derived from a lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040) of Schedule 3) made to the person on or after 18 August 2017:
+- (f) for the first 12 months after the payment concerned is made, any MSD lump sum payment (as defined in [clause 36](#LMS266058) of Schedule 3) made to the person on or after 17 October 2019, and any income derived (directly or indirectly) by the person from the payment.
 
 SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(f): inserted, on 17 October 2019, by [regulation 4](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS254537) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
+
+</details>
 
 <a id="LMS95906"></a>
 
@@ -498,11 +505,13 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 19 | Housing New Zealand Corporation lump sum payment to which [clause 31](#LMS147001) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 20 | Christchurch mosques attack support payment and income to which [clause 33](#LMS182352) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 21 | Refund of a debt repayment and income to which [clause 35](#LMS193573) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the date the refund is made |
+| 22 | An MSD lump sum payment and income to which [clause 37](#LMS266059) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 
 SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 17 October 2019, by [regulation 5(1)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
 - Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 1 table: amended, on 16 April 2019, by [regulation 4(1)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
@@ -1217,6 +1226,50 @@ This clause applies to—
 
 </details>
 
+<a id="LMS266060"></a>
+
+## Part 21 MSD lump sum payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 21: inserted, on 17 October 2019, by [regulation 5(2)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
+
+</details>
+
+<a id="LMS266058"></a>
+
+#### 36 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**benefit** includes special assistance granted under a programme approved under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018
+
+**MSD lump sum payment** means a lump sum payment of a benefit—
+
+- (a) that was made on or after 17 October 2019 by MSD; and
+- (b) that is not a lump sum payment made by MSD of a kind specified in any other clause of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 36: inserted, on 17 October 2019, by [regulation 5(2)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
+
+</details>
+
+<a id="LMS266059"></a>
+
+#### 37 Payments and income
+
+This clause applies to—
+
+- (a) an MSD lump sum payment made to a person (**A**); and
+- (b) any income derived (directly or indirectly) by A from the payment referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 37: inserted, on 17 October 2019, by [regulation 5(2)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -1238,6 +1291,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250392) (LI 2019/216)
 
 [Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209250) (LI 2019/129)
 
