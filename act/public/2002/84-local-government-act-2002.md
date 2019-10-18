@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2019
+**Version as at:** 18 October 2019
 
 **Assent:** 24 December 2002
 
@@ -1337,7 +1337,7 @@ There continues to be a Local Government Commission.
 - (a) issue summonses requiring the attendance of witnesses before the Commission or the production of documents; and
 - (b) do any other act preliminary or incidental to the investigation or consideration of any matter by the Commission.
 
-1974 No 66 [Schedule 3A cl 8](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 8
 
 <a id="DLM171847"></a>
 
@@ -1347,7 +1347,7 @@ There continues to be a Local Government Commission.
 
 (2) However, the Commission may receive as evidence any statement, document, information, or matter that may, in its opinion, assist it to deal effectively with the matter being dealt with, whether or not the same would be admissible in a court of law.
 
-1974 No 66 [Schedule 3A cl 9](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 9
 
 <details><summary>Amendment history</summary>
 
@@ -10178,7 +10178,7 @@ In this Part, **2019 Act** means the [Local Government (Community Well-being) Am
 | Bay of Plenty Regional Council | Local Government (Bay of Plenty Region) Reorganisation Order 1989, *Gazette* 1989, p 2275 |
 | Canterbury Regional Council | Local Government (Canterbury Region) Reorganisation Order 1989, *Gazette* 1989, p 2296 |
 | Hawke's Bay Regional Council | Local Government (Hawke's Bay Region) Reorganisation Order 1989, *Gazette* 1989, p 2334 |
-| Manawatu–Wanganui Regional Council | Local Government (Manawatu-Wanganui Region) Reorganisation Order 1989, *Gazette* 1989, p 2351 |
+| Manawatū–Whanganui Regional Council | Local Government (Manawatu-Wanganui Region) Reorganisation Order 1989, *Gazette* 1989, p 2351 |
 | Northland Regional Council | Local Government (Northland Region) Reorganisation Order 1989, *Gazette* 1989, p 2391 |
 | Otago Regional Council | Local Government (Otago Region) Reorganisation Order 1989, *Gazette* 1989, p 2408 |
 | Southland Regional Council | Local Government (Southland Region) Reorganisation Order 1989, *Gazette* 1989, p 2430 |
@@ -10189,6 +10189,7 @@ In this Part, **2019 Act** means the [Local Government (Community Well-being) Am
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 18 October 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md#LMS254093) of the Local Government (Manawatū–Whanganui Regional Council) Order 2019 (LI 2019/221).
 - Schedule 2 Part 1: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -11719,7 +11720,7 @@ The members are to be paid remuneration by way of fees, allowances, or expenses 
 - (b) a majority of the members if the number of members is odd; but
 - (c) in no case, to be fewer than 2 members.
 
-1974 No 66 [Schedule 3A cl 3(1), (2)](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 3(1), (2)
 
 <a id="DLM175193"></a>
 
@@ -11745,7 +11746,7 @@ The members are to be paid remuneration by way of fees, allowances, or expenses 
 - (a) a deliberative vote; and
 - (b) a casting vote if there are more than 2 members voting and there is an equality of votes.
 
-1974 No 66 [Schedule 3A cl 3(5)](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 3(5)
 
 <a id="DLM175195"></a>
 
@@ -11806,7 +11807,7 @@ The Commission must appoint the times and places for all its ordinary meetings.
 
 (3) The Commission may pay to a person engaged under subclause (2), for services rendered by the person, the fees or commissions or both that it thinks fit, and may reimburse the person for expenses reasonably incurred in rendering services for the Commission.
 
-1974 No 66 [Schedule 3A cls 5, 6](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cls 5, 6
 
 ### Interested members
 
@@ -11902,7 +11903,7 @@ The validity of a transaction entered into by the Commission is not affected by 
 
 (4) [Clauses 8 to 23](#DLM175192) apply to a committee with all necessary modifications.
 
-1974 No 66 [Schedule 3A cl 2(1), (2), (3)](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 2(1), (2), (3)
 
 <a id="DLM175614"></a>
 
@@ -11946,7 +11947,7 @@ A delegation—
 
 (2) A person may hold office under this clause in conjunction with any other office in the Public Service.
 
-1974 No 66 [Schedule 3A cl 7](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 7
 
 <a id="DLM175620"></a>
 
@@ -11971,7 +11972,7 @@ A delegation—
 
 (2) A copy of the report must be presented to the House of Representatives as soon as practicable after its receipt by the Minister.
 
-1974 No 66 [Schedule 3A cl 10](../1974/66-local-government-act-1974.md#DLM425456)
+1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 10
 
 <a id="DLM175622"></a>
 
@@ -19667,6 +19668,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Manawatū–Whanganui Regional Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md#LMS254088) (LI 2019/221)
 
 [Local Government (Community Well-being) Amendment Act 2019](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30965) (2019 No 17)
 
