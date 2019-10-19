@@ -9,9 +9,9 @@ assent: "2016-05-09"
 
 # Environment Canterbury (Transitional Governance Arrangements) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2019-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 19 October 2019
 
 **Assent:** 9 May 2016
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Environment Canterbury (Transitional Governance Arrangements) Act 2016: repealed, on the close of 18 October 2019, by [section 7(1)](#DLM6567459) (and see [section 7(2)](#DLM6567459)).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -970,3 +976,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](48-senior-courts-act-2016.md#DLM5759564)
+
+Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20): [section 7(1)](#DLM6567459)
