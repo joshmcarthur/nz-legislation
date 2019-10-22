@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 22 October 2019
 
 **Assent:** 26 June 1975
 
@@ -1173,6 +1173,8 @@ Law Commission
 
 Learning Media Limited
 
+Local Government Commission
+
 Management agencies under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), if they are corporate bodies, in their role under pest management plans or pathway management plans
 
 Maori Heritage Council
@@ -1470,6 +1472,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Learning State Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Schedule 1 Part 2 Legal Services Board: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
+- Schedule 1 Part 2 Local Government Commission: inserted, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1945,6 +1948,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617)
 
