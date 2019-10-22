@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 22 October 2019
 
 **Assent:** 31 March 1987
 
@@ -112,6 +112,8 @@ under [Part 3B](#DLM104633)
 
 **day** means a period of 24 hours beginning at midnight and ending with the following midnight
 
+**declared spawning area** means an area declared under [section 26ZJA](#LMS270965)
+
 **Department** means the Department of Conservation
 
 **Deputy Director-General** means a Deputy Director-General of Conservation
@@ -149,7 +151,15 @@ under [Part 3B](#DLM104633)
 - (c) all other fresh or estuarine waters where freshwater fish indigenous to or introduced into New Zealand are found:
 - (d) all waters in the mouth of every river or stream, and the mouth of every river and stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or lying within a distance of 500 metres from any place where at low tide the waters of a river or stream meet the waters of the sea
 
-**freshwater fish** includes all species of finfish of the Classes Agnatha and Osteichthyes, and all shellfish of the Classes Mollusca and Crustacea, that must, at any time in the life history of the species, inhabit fresh water; and includes any part thereof and such finfish and shellfish that seasonally migrate into or out of freshwater
+**freshwater fish** means—
+
+- (a) all species of Anguillidae *Anguilla*, Cyprinidae, Eleotridae *Gobiomorphus*, Galaxiidae, Ictaluridae, Percidae, Poeciliidae, Retropinnidae, and Salmonidae:
+- (b) all species of *Echyridella*:
+- (c) all species of *Paranephrops*:
+- (d) Cheimarrichthyidae *Cheimarrichthys fosteri*:
+- (e) Geotridae *Geotria australis*:
+- (f) Gobiidae *Acentrogobius pflaumii*:
+- (g) Microdesmidae *Parioglossus marginalis*
 
 **freshwater fisheries management plan** means a freshwater fisheries management plan approved under [section 17K](#DLM104621)
 
@@ -165,7 +175,7 @@ under [Part 3B](#DLM104633)
 
 **hunting weapon** means a weapon within the meaning of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926)
 
-**indigenous fish** means any freshwater fish that is indigenous to New Zealand
+**indigenous freshwater fish** means any freshwater fish that is indigenous to New Zealand
 
 **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
 
@@ -213,6 +223,8 @@ and **licensee** has a corresponding meaning
 **marginal strip** means any strip of land reserved or deemed to be reserved by [section 24](#DLM104699) or [section 24E(3)](#DLM104933) or [section 24G](#DLM104937) for the purposes specified in [section 24C](#DLM104926); and includes any part of any such strip
 
 **Minister** means the Minister of Conservation
+
+**national park** means a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
 **natural resources** means—
 
@@ -319,6 +331,8 @@ but does not include any person who has seized or taken custody of the dog under
 
 **Taupo Fishery** means the fishery to which [section 14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
+**Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and includes any regulations, bylaws, or other legislative instruments made under that Act
+
 **vehicle** has the same meaning as in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); but includes any vehicle from which any wheels have been removed
 
 **warranted officer** means a person—
@@ -365,6 +379,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **controlled dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **day**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) **declared spawning area**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) **Director**: inserted, on 25 November 1994, by [section 2(1)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **District Anglers Notice**: repealed, on 13 March 1996, by [section 2(1)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **effect**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -375,7 +390,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **fishing**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **foreshore**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **freshwater**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **freshwater fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **freshwater fish**: replaced, on 22 October 2019, by [section 4(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) **freshwater fisheries management plan**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **game**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **game bird habitat stamp**: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
@@ -383,7 +398,8 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **guide dog**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2(1) **historic resource**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 2(1) **indigenous fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **indigenous fish**: repealed, on 22 October 2019, by [section 4(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 2(1) **indigenous freshwater fish**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) **infringement fee**: inserted, on 21 December 2018, by [section 4](../2018/61-conservation-infringement-system-act-2018.md#DLM7116132) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 4](../2018/61-conservation-infringement-system-act-2018.md#DLM7116132) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **lake**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -395,6 +411,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **Maori**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) **Maori land**: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
 - Section 2(1) **marginal strip**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **national park**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) **nature conservation**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **New Zealand Conservation Authority** or **Conservation Authority** or **Authority**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **New Zealand Fish and Game Council**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -419,6 +436,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **sports fishing guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **taking**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Taupo Fishery**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **Treaty settlement legislation**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **walkway**: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
@@ -1611,7 +1629,7 @@ The following provisions shall apply to the preparation and approval of draft co
 
 #### 17J Freshwater fisheries management plans
 
-(1) The purpose of a freshwater fisheries management plan is to implement general policies and establish detailed objectives for the management of freshwater fisheries within any area or areas.
+(1) The purpose of a freshwater fisheries management plan is to implement general policies and establish detailed objectives for the management of freshwater fisheries within any area or areas or throughout all New Zealand.
 
 (2) The Director-General may prepare for approval by the Minister such freshwater fisheries management plans as are necessary for the management of all freshwater fisheries other than sports fisheries.
 
@@ -1621,13 +1639,15 @@ The following provisions shall apply to the preparation and approval of draft co
 - (b) any policy approved under this Act or any other Act in respect of the area to which the plan relates, or any part of that area; or
 - (c) any provision in any conservation management strategy or conservation management plan.
 
-(4) Any freshwater fisheries management plan may apply to any 1 or more freshwater fish species within any area.
+(4) Any freshwater fisheries management plan may apply to any 1 or more freshwater fish species within any area or throughout all New Zealand.
 
 (5) In preparing any freshwater fisheries management plan, the Director-General shall have regard to any sports fish and game management plan having effect in that area.
 
 <details><summary>Amendment history</summary>
 
 - Section 17J: inserted, on 10 April 1990, by [section 13(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208330) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17J(1): amended, on 22 October 2019, by [section 5(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73123) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 17J(4): amended, on 22 October 2019, by [section 5(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73123) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -4137,9 +4157,11 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 - (a) any person using a landing net to secure freshwater fish lawfully taken with a rod and line; or
 - (b) any person who, having unintentionally taken any freshwater fish contrary to the provisions of this Act or any regulations made under it, immediately returns the fish with as little injury as possible, to the water; or
-- (c) the taking, holding, possession, sale, or disposal of freshwater fish under the authority of—
-  - (i) the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the Marine Farming Act 1971, or any regulations made under either of those Acts; or
-  - (ii) the registration of a fish farmer under [Part 9A](../1996/88-fisheries-act-1996.md#DLM397980) of the Fisheries Act 1996.
+- (c) the taking, holding, possession, sale, or disposal of freshwater fish by—
+  - (i) a person who is specifically authorised under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) or any regulations made under that Act; or
+  - (ii) a person who is specifically authorised under any regulations made under [section 48B](#DLM106905) of this Act; or
+  - (iii) a person acting under the authority of a registration of a fish farmer under [Part 9A](../1996/88-fisheries-act-1996.md#DLM397980) of the Fisheries Act 1996; or
+  - (iv) a person who is specifically authorised by or under Treaty settlement legislation.
 
 (3) To avoid doubt, subsection (2) does not limit or affect [section 26ZI](#DLM105796) or [section 26ZM](#DLM106010).
 
@@ -4150,7 +4172,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - Section 26ZG: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZG(2): amended, on 1 January 2005, by [section 3(1)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(2)(a): amended, on 13 March 1996, by [section 23(2)](../1996/1-conservation-amendment-act-1996.md#DLM373311) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZG(2)(c): substituted, on 1 January 2005, by [section 3(2)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
+- Section 26ZG(2)(c): replaced, on 22 October 2019, by [section 6](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73124) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZG(3): added, on 1 January 2005, by [section 3(3)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 
 </details>
@@ -4175,6 +4197,92 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 - Section 26ZH: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZH(2): added, on 1 October 1998, by [section 305(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430218) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+
+</details>
+
+### Indigenous freshwater fish
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS268908"></a>
+
+#### 26ZHA Approval under specified Acts to access public land is not approval for recreational fishing of indigenous freshwater fish
+
+(1) An approval under this Act or an Act listed in [Schedule 1](#DLM107200) that enables access to public land for recreation purposes is not of itself an approval for recreational fishing of indigenous freshwater fish in any fisheries water on that land.
+
+(2) In subsection (1), an approval under an Act includes an approval under any instrument made under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 26ZHA: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS268910"></a>
+
+#### 26ZHB Prohibitions and restrictions on taking of indigenous freshwater fish
+
+(1) A person must not take any indigenous freshwater fish from a conservation area except in accordance with an authorisation given under [section 26ZHC(1)(a)](#LMS270957) or [26ZHD](#LMS270959).
+
+(2) A person may take indigenous freshwater fish from freshwater that is not a conservation area or part of a conservation area only if—
+
+- (a) the person takes the fish in accordance with an authorisation given under [section 26ZHC(1)(b)](#LMS270957) or [26ZHD](#LMS270959); or
+- (b) the person takes the fish—
+  - (i) primarily as food for human consumption, including for sale as food for human consumption; and
+  - (ii) in accordance with any regulations or notice made under this Act; or
+- (c) the person—
+  - (i) takes the fish from the waters in a manner that does not lead to its injury or death; and
+  - (ii) returns the fish to those waters as soon as practicable after taking it; and
+  - (iii) at all times until the fish is returned, keeps the fish in close proximity to the waters, the person, and any fishing device used to take the fish.
+
+(3) A person who contravenes subsection (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 26ZHB: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS270957"></a>
+
+#### 26ZHC Director-General may authorise taking of indigenous fish on application
+
+(1) The Director-General may, on application, give a person written authorisation to take indigenous freshwater fish—
+
+- (a) from a conservation area if the Director-General is satisfied that the activity is consistent with the purpose for which the land is held and any requirements in regulations have been met; or
+- (b) from a freshwater area that is not a conservation area or part of a conservation area if the Director-General is satisfied that the activity is consistent with the management of freshwater fisheries in that area and any requirements in regulations have been met.
+
+(2) An authorisation may be subject to any conditions or restrictions specified by the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 26ZHC: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS270959"></a>
+
+#### 26ZHD Director-General may authorise taking of indigenous fish by *Gazette* notice
+
+(1) The Director-General may, by notice in the *Gazette*, give authorisation for the taking of indigenous freshwater fish from an area other than a national park.
+
+(2) The notice must specify—
+
+- (a) the kind of indigenous fish that may be taken; and
+- (b) the area from which the fish may be taken; and
+- (c) the manner in which the fish may be taken.
+
+(3) An authorisation may be subject to any conditions or restrictions specified by the Director-General.
+
+(4) A notice under this section is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 26ZHD: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -4209,28 +4317,86 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 </details>
 
+### Spawning fish
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2019, by [section 8](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73130) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
 <a id="DLM105798"></a>
 
 #### 26ZJ Offences relating to spawning fish
 
 (1) Every person commits an offence who—
 
-- (a) disturbs or damages the spawning ground of any freshwater fish:
-- (b) disturbs or injures the eggs or larvae of any freshwater fish:
-- (c) is in possession of the eggs or larvae of any freshwater fish:
-- (d) with any spear, gaff, speargun, net, trap, or similar device takes any sports fish from any river or stream where sports fish are congregating or have congregated for spawning:
-- (e) while in the vicinity of any river or stream where sports fish are congregating or have congregated for spawning, has possession or control of any spear, gaff, speargun, trap, or similar device or material suitable for the taking of any sports fish, in circumstances likely to result in the taking of sports fish.
+- (a) contravenes [section 26ZJA(3)](#LMS270965):
+- (b) without authorisation, disturbs or injures the eggs or larvae of any freshwater fish:
+- (c) without authorisation, takes or has possession of the eggs or larvae of any freshwater fish:
+- (d) disturbs any sports fish that are congregating or have congregated to spawn:
+- (e) with any spear, gaff, speargun, net, trap, or similar device takes any sports fish from any river or stream where sports fish are congregating or have congregated for spawning:
+- (f) while in the vicinity of any river or stream where sports fish are congregating or have congregated for spawning, has possession or control of any spear, gaff, speargun, trap, or similar device or material suitable for the taking of any sports fish, in circumstances likely to result in the taking of sports fish.
 
-(2) Nothing in subsection (1) shall apply to—
+(2) Subsection (1)(a) to (c) does not apply to the taking of freshwater fish subsequently found to contain eggs or larvae.
 
-- (a) the taking of freshwater fish or the eggs or larvae of such fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority:
-- (b) the taking of freshwater fish subsequently found to contain eggs or larvae.
+(3) Subsection (1)(d) to (f) does not apply to actions taken by a fish and game ranger.
 
-1983 No 14 [s 68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 15
+(4) In this section, **authorisation** means an authorisation given under [section 26ZJA(4) or (5)](#LMS270965).
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZJ: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZJ: replaced, on 22 October 2019, by [section 9](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS226284) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS270965"></a>
+
+#### 26ZJA Director-General may declare spawning area
+
+(1) The Director-General may, by notice in the *Gazette*, declare an area to be a spawning area if the Director-General has reasonable grounds to believe that the area—
+
+- (a) is being used for the spawning of freshwater fish; or
+- (b) is suitable for the spawning of freshwater fish.
+
+(2) Without limiting subsection (1), the Director-General may make a notice declaring a spawning area under that subsection on the recommendation of the New Zealand Fish and Game Council in relation to the spawning of sports fish in the area.
+
+(3) A person must not carry out an activity in a declared spawning area that disturbs or is reasonably likely to disturb the area unless—
+
+- (a) the Director-General has given authorisation under subsection (4) or (5) for the activity to be carried out; and
+- (b) the person complies with any conditions or restrictions specified in the authorisation.
+
+(4) The Director-General may, by notice in the *Gazette*, give authorisation for a specified activity to be carried out in a declared spawning area that disturbs or is reasonably likely to disturb the area, if the Director-General is satisfied that—
+
+- (a) the activity would have no more than a minor effect on the suitability of the area for the spawning of freshwater fish; or
+- (b) the activity is necessary for the restoration of the area; or
+- (c) the purpose of the activity outweighs any adverse effect it may have on the spawning of freshwater fish in the area.
+
+(5) The Director-General may, on application, give a person written authorisation to carry out a specified activity in a declared spawning area that disturbs or is reasonably likely to disturb the area if the Director-General is satisfied that—
+
+- (a) subsection (4)(a), (b), or (c) applies to the activity; and
+- (b) any requirements in regulations have been met.
+
+(6) An authorisation under subsection (4) or (5) may be subject to any conditions or restrictions specified by the Director-General in the authorisation.
+
+(7) In this section, an activity **disturbs a declared spawning area** if it—
+
+- (a) disturbs the spawning of freshwater fish in the area; or
+- (b) makes the area less suitable for the spawning of freshwater fish in the area.
+
+(8) A notice under subsection (4) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 26ZJA: inserted, on 22 October 2019, by [section 9](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS226284) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+### Various restrictions relating to fishing and aquatic life
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2019, by [section 9](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS226284) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -4254,7 +4420,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 (1) The Director-General, by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned, for such period as may be specified in the notice, may, notwithstanding that it is otherwise lawful under this Act,—
 
-- (a) declare any specified waters to be spawning grounds for freshwater fish, and prohibit or impose restrictions and conditions on entry into any such waters or on to any land within a specified distance of any such waters:
+- (a) *\[Repealed\]*
 - (b) prohibit or impose restrictions and conditions on entry into any waters within a specified distance of any device erected in those waters for the purpose of preventing or controlling the movement of fish upstream or downstream or on entry to any land within a specified distance of any such device:
 - (c) prohibit or impose restrictions or conditions on fishing in any waters or in any specified part or parts thereof, or on the taking of any species of fish therein, or on the methods of fishing in such waters:
 - (d) in the case of freshwater fish (other than sports fish) exempt communities either wholly, partially, or conditionally, or in respect of any specified waters, from the operation of any such prohibition, restriction, or other condition in the notice.
@@ -4271,6 +4437,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 - Section 26ZL: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZL(1): amended, on 3 June 1998, by [section 3(1)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(1)(a): repealed, on 22 October 2019, by [section 10](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73135) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZL(2): amended, on 15 November 2000, by [section 3](../2000/56-conservation-amendment-act-2000.md#DLM75778) of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 26ZL(2A): inserted, on 3 June 1998, by [section 3(2)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by [section 25](../1996/1-conservation-amendment-act-1996.md#DLM373315) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -4285,7 +4452,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 (2) The prior approval of the Minister of Fisheries shall be required for the following:
 
-- (a) the movement of live aquatic life between sites where the species already exists:
+- (a) the movement of live aquatic life between locations where the species already exists:
 - (b) the movement of live aquatic life between the islands of New Zealand.
 
 (3) The prior approval of the Minister of Conservation shall be required for the following:
@@ -4295,9 +4462,14 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 (4) The following provisions shall apply where the approval of the Minister of Conservation is required under subsection (3):
 
-- (a) the applicant shall advertise, on at least 2 consecutive Saturdays in at least 1 newspaper circulating in the area concerned, the intention to transfer or release live aquatic life:
+- (a) the applicant must, unless subsection (4A) applies, advertise, on at least 2 consecutive Saturdays in at least 1 newspaper circulating in the area concerned, the intention to transfer or release live aquatic life:
 - (b) every advertisement under paragraph (a) shall state that submissions or objections in respect of its subject matter should be sent to the Director-General within 20 working days after the date specified in the advertisement for that purpose (being a date that is not earlier than the date on which the advertisement is first published):
-- (c) the Director-General may require an applicant to provide an environmental impact assessment report before granting approval.
+- (c) the Director-General may require an applicant to provide an environmental impact assessment report before granting approval:
+- (d) if the live aquatic life that is to be transferred or released is a species of sports fish, at least 10 working days before the Minister decides whether to give approval,—
+  - (i) the Director-General must give written notice to the Fish and Game Council for the region or regions in which the transfer or release of the sports fish is to take place; and
+  - (ii) the Minister must have regard to any comments provided by the Fish and Game Council within the time frame specified in that notice.
+
+(4A) The Director-General may, at the request of the applicant, determine that compliance with subsection (4) is not required if satisfied that the proposed activity is unlikely to have an adverse effect on the freshwater fishery concerned.
 
 (5) Every person commits an offence and is liable to a fine not exceeding $5,000 who contravenes or fails to comply with subsection (1).
 
@@ -4310,7 +4482,11 @@ No competition involving the taking of sports fish shall be held unless it confo
 <details><summary>Amendment history</summary>
 
 - Section 26ZM: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZM(2)(a): amended, on 22 October 2019, by [section 11(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73136) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZM(4)(a): amended, on 22 October 2019, by [section 11(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73136) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZM(4)(b): amended, on 17 May 2005, by [section 3](../2005/47-conservation-amendment-act-2005.md#DLM347636) of the Conservation Amendment Act 2005 (2005 No 47).
+- Section 26ZM(4)(d): inserted, on 22 October 2019, by [section 11(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73136) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZM(4A): inserted, on 22 October 2019, by [section 11(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73136) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZM(5): substituted, on 13 March 1996, by [section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZM(5A): inserted, on 13 March 1996, by[section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZM(7): added, on 13 March 1996, by [section 26(2)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -4367,22 +4543,40 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 #### 26ZP Determination of closed seasons for fishing
 
-(1) In respect of any freshwater fish other than sports fish, the Director-General may, from time to time, by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned, determine a closed season for the whole or any part or parts of the area for such period or periods in any year, month, week, or day that may be most suitable.
+(1) The Director-General may, by notice,—
 
-(2) The Director-General may, in like manner, extend or vary any closed season so determined or vary any closed season so extended.
+- (a) determine a closed season for fishing 1 or more species of freshwater fish (other than sports fish) in an area for a period not exceeding 5 years; or
+- (b) extend or vary a determination or vary a determination that has been extended so long as the total period of the closed season does not exceed 5 years.
 
-(3) During the period of any closed season determined, varied, or extended pursuant to this section for any species of fish it shall be unlawful for any person to take or have in possession any such fish, or in any way injure or disturb any such fish, and every person so doing commits an offence against this Act.
+(2) A notice—
+
+- (a) must state the purpose of the closed season, the species of fish and the area to which the closed season applies, and the duration of the closed season; and
+- (b) does not take effect until the Director-General has published the notice for at least 2 consecutive Saturdays in 1 or more of the daily newspapers circulating in the area concerned.
+
+(3) A person commits an offence who, without authorisation under this section, takes, possesses, or in any way injures or disturbs a fish to which a closed season applies.
 
 (4) Every person who commits an offence against this section is liable to a fine not exceeding $5,000, and to a further fine not exceeding $20 in respect of every fish in relation to which the offence was committed.
 
-(5) Any person who, during any closed season, is found in possession of any sports fish shall be deemed to have taken or obtained that fish during such closed season until the contrary is proved.
+(5) Any person who, during any closed season, is found in possession of any fish shall be deemed to have taken or obtained that fish during such closed season until the contrary is proved.
+
+(6) The Director-General may, on application, give a person written authorisation to take fish to which a closed season applies if satisfied that—
+
+- (a) the taking of the fish is consistent with the purpose of the closed season; and
+- (b) the person has met the requirements (if any) set out in regulations.
+
+(7) An authorisation may be subject to any conditions or restrictions specified by the Director-General or in regulations.
 
 1983 No 14 [s 85(2)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZP: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZP(1): amended, on 3 June 1998, by [section 4](../1998/33-conservation-amendment-act-1998.md#DLM426407) of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZP(1): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(2): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(3): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(5): amended, on 22 October 2019, by [section 12(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(6): inserted, on 22 October 2019, by [section 12(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(7): inserted, on 22 October 2019, by [section 12(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -4453,7 +4647,7 @@ provided that nothing in this subsection applies to sports fish taken legally pu
 
 (2) Subsection (1) does not apply to actions taken by—
 
-- (a) a warranted officer or a fish and game ranger; or
+- (a) a fish and game ranger or an employee or a contractor of the Department; or
 - (b) any person authorised in writing for the purpose by the Director-General, the Director, or the appropriate Fish and Game Council.
 
 (3) In this section, the term **hazardous substance** has the same meaning as in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996.
@@ -4462,6 +4656,7 @@ provided that nothing in this subsection applies to sports fish taken legally pu
 
 - Section 26ZR: substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 26ZR(2): substituted, on 7 July 2010, by [section 5](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040706) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
+- Section 26ZR(2)(a): replaced, on 22 October 2019, by [section 13](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73138) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -5708,8 +5903,8 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing forms of application and the conditions and mode of applying for leases, licences, or permits to be issued under this Act:
-- (b) providing for any proceedings, forms of leases, licences, or permits and other instruments, and for the execution of any other matter or thing arising under and not inconsistent with this Act, and not expressly provided for in it:
+- (a) prescribing forms of application and the conditions and mode of applying for leases, licences, or permits to be issued or authorisations to be given under this Act:
+- (b) providing for any proceedings, forms of leases, licences, permits, or authorisations and other instruments, and for the execution of any other matter or thing arising under and not inconsistent with this Act, and not expressly provided for in it:
 - (c) regulating the protection of natural or historic resources or conservation areas, or conservation areas of any class or description, and the prevention of fires in them:
 - (d) in fulfilment of the conditions of the deed of cession of Stewart Island dated 29 June 1864, and after consultation with the Maori owners, securing to the Maori the Titi Islands and other islands adjacent to Stewart Island mentioned in the deed, and protecting the islands from trespassers, and the birds frequenting them from destruction:
 - (e) providing for the care, management, and protection of any natural or historic resource or any conservation area or areas:
@@ -5731,16 +5926,19 @@ A court may sentence any individual who is convicted of an offence against this 
 - (c) prescribe a scale of fees or levies or a rate based on the time involved in carrying out the work or services:
 - (d) provide for the refund or waiver of any fee or levy by the Minister or the Director-General, in whole or in part, in any specified case or class of cases.
 
-(3) Regulations made under this section may apply to all conservation areas, conservation areas of a specified class or description, or any specified conservation area or conservation areas or any specified part of any conservation area.
+(3) Regulations made under this section that relate to a conservation area may apply to all conservation areas, conservation areas of a specified class or description, or any specified conservation area or conservation areas or any specified part of any conservation area.
 
 (4) For the purposes of this section, the term **conservation organisation** includes the New Zealand Conservation Authority, any Conservation Board, the New Zealand Fish and Game Council, and any Fish and Game Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 48: substituted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48(1)(a): amended, on 22 October 2019, by [section 14(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73139) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48(1)(b): amended, on 22 October 2019, by [section 14(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73139) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48(1)(m): amended, on 15 November 2000, by [section 5](../2000/56-conservation-amendment-act-2000.md#DLM75782) of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 48(1)(n): amended, on 25 October 2013, by [section 8](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by [section 22](../1994/108-conservation-amendment-act-1994.md#DLM341456) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48(3): amended, on 22 October 2019, by [section 14(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73139) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -5769,14 +5967,16 @@ A court may sentence any individual who is convicted of an offence against this 
 
 #### 48A Special regulations relating to freshwater fisheries
 
-(1) Without limiting [section 48](#DLM106689), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Without limiting [section 48](#DLM106689), the Governor-General may from time to time, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) providing for the establishment of an advisory user group for the Taupo Fishery, and prescribing its functions, powers, proceedings, and other necessary matters:
 - (b) prescribing a total allowable catch in respect of any freshwater fish, freshwater fishery, or method of fishing for freshwater fish:
 - (c) prescribing the forms and classes of licences to fish for freshwater fish or sports fish and licences to operate as a sports fishing guide, and providing for the issue of such licences and for the disposal of fees for such licences and of fines recovered under this Act:
 - (d) providing for the Minister to appoint agents and authorise such agents and Fish and Game Councils to issue, on such conditions as may be prescribed in the regulations, licences authorising the holder to fish for sports fish and licences authorising the holder to operate as a sports fishing guide, and providing for licence fees to be paid to such agents and such Councils:
 - (e) prescribing the scope and effect of licences to fish for freshwater fish or sports fish and licences to operate as a sports fishing guide or any specified class of licences, and providing for licences issued in respect of any region to be available in any other region or regions or in all regions:
-- (f) regulating or prohibiting the taking or use or possession or sale of any specified freshwater fish:
+- (f) regulating or prohibiting—
+  - (i) the taking of any specified freshwater fish, including any method of taking that fish; and
+  - (ii) the use, possession, or sale of any specified freshwater fish:
 - (g) providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
 - (h) providing for the recognition of licences granted under any other Act as licences for the purposes of this Act:
 - (i) providing for the variation, renewal, and revocation of licences to fish for freshwater fish or sports fish and licences to operate as a sports fishing guide and for the refusal of the issue of licences in certain cases:
@@ -5792,9 +5992,20 @@ A court may sentence any individual who is convicted of an offence against this 
     - (C) the withdrawal of any such authorisation:
 - (m) regulating, restricting, or imposing conditions on the canning, smoking, freezing, or other preserving of trout or other specified freshwater fish and the possession thereof when canned, smoked, frozen, or otherwise preserved; and providing for the inspection of canneries, smokehouses, freezing chambers, refrigerating works, and any premises (not being a dwellinghouse) where freshwater fish are canned, smoked, frozen, preserved, treated, dressed, or stored:
 - (n) requiring and authorising the provision of devices and facilities to permit or control the passage of freshwater fish or sports fish through or around any dam or other structure impeding the natural movement of fish upstream or downstream:
+- (na) prohibiting, restricting, or regulating any structure or alteration to a water body that could impede or affect the passage of freshwater fish or specified freshwater fish (*see* [clause 6](#LMS271146) of Schedule 1AA):
 - (o) authorising the establishment of fish hatcheries by Fish and Game Councils, or the Department, and regulating the management and operation of such establishments:
 - (p) to prohibit or impose conditions and restrictions on the possession, or the retention in captivity, or the transfer to or release into any waters, of any live aquatic life:
-- (q) prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions.
+- (q) prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
+- (r) in relation to indigenous freshwater fish,—
+  - (i) specifying activities that are reasonably likely to injure or kill specified indigenous freshwater fish; and
+  - (ii) regulating, restricting, or imposing conditions on those specified activities that are reasonably necessary to prevent the killing or injuring of those fish; and
+  - (iii) specifying indigenous freshwater fish that are endangered and restricting or prohibiting the taking of those fish:
+- (s) specifying any requirements that must be met by a person seeking an authorisation under [section 26ZHD](#LMS270959), [26ZJA(5)](#LMS270965), or [26ZP(6)](#DLM106025):
+- (t) imposing conditions or restrictions that apply to an authorisation under [section 26ZP](#DLM106025):
+- (u) specifying freshwater fish that are noxious fish and providing for their control, regulation, or prohibition:
+- (v) imposing reporting requirements relating to the taking, injuring, killing, use, possession, or sale of specified freshwater fish.
+
+(1A) Before making any recommendation under subsection (1), the Minister must consult any person or organisation that the Minister considers is likely to be substantially affected by, or will be representative of the interests of people likely to be substantially affected by, the regulations.
 
 (2) Any such regulations—
 
@@ -5814,19 +6025,36 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (4) Before entering any premises pursuant to subsection (3), a person referred to in that section shall produce evidence of his or her appointment, if requested to do so by the person appearing to be in charge of those premises.
 
+(5) Subsection (6) applies if there is inconsistency between—
+
+- (a) a provision relating to indigenous freshwater fish in regulations made under subsection (1)(b), (f), or (i); and
+- (b) a provision in Treaty settlement legislation, or a provision in regulations relating to Māori fishing rights made under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+
+(6) If this subsection applies, a provision described in subsection (5)(b) prevails over a provision described in subsection (5)(a).
+
 <details><summary>Amendment history</summary>
 
 - Section 48A: inserted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48A(1): amended, on 22 October 2019, by [section 15(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)(c): amended, on 13 March 1996, by [section 36(1)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(d): amended, on 13 March 1996, by [section 36(1)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(e): amended, on 13 March 1996, by [section 36(1)(c)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(f): amended, on 13 March 1996, by [section 36(1)(d)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(f): replaced, on 22 October 2019, by [section 15(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)(i): amended, on 13 March 1996, by [section 36(1)(e)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(l): substituted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 48A(1)(l)(iv): substituted, on 25 November 1994, by [section 23](../1994/108-conservation-amendment-act-1994.md#DLM341457) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48A(1)(q): substituted, on 13 March 1996, by [section 36(2)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(na): inserted, on 22 October 2019, by [section 15(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(r): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(s): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(t): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(u): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(v): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1A): inserted, on 22 October 2019, by [section 15(5)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
 - Section 48A(2B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(5): inserted, on 22 October 2019, by [section 15(6)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(6): inserted, on 22 October 2019, by [section 15(6)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -6066,10 +6294,11 @@ Nothing in this Part prevents the prosecution of, and conviction for, an offence
 
 (1) A person must not, without a permit or an authority under this Act, or in contravention of a condition of a permit or an authority,—
 
-- (a) disturb or damage the spawning ground of any freshwater fish; or
+- (a) disturb a declared spawning area within the meaning of [section 26ZJA(7)](#LMS270965); or
 - (b) disturb or injure the eggs or larvae of any freshwater fish; or
-- (c) have in the person’s possession the eggs or larvae of any freshwater fish; or
-- (d) take, with a spear, gaff, speargun, net, trap, or similar device, any sports fish from a river or stream where sports fish are congregating or have congregated for spawning; or
+- (c) take or have in the person’s possession the eggs or larvae of any freshwater fish; or
+- (ca) disturb any sports fish that are congregating or have congregated to spawn; or
+- (d) with any spear, gaff, speargun, net, trap, or similar device, take any sports fish from a river or stream where sports fish are congregating or have congregated for spawning; or
 - (e) while in the vicinity of any river or stream where sports fish are congregating or have congregated for spawning, have possession or control of any spear, gaff, speargun, net, trap, or similar device or material suitable for the taking of any sports fish, in circumstances likely to result in the taking of sports fish.
 
 (2) Subsection (1)(a) to (c) does not apply to the taking of freshwater fish subsequently found to contain eggs or larvae.
@@ -6079,6 +6308,10 @@ Nothing in this Part prevents the prosecution of, and conviction for, an offence
 <details><summary>Amendment history</summary>
 
 - Section 51F: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 51F(1)(a): replaced, on 22 October 2019, by [section 16(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS261062) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 51F(1)(c): amended, on 22 October 2019, by [section 16(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS261062) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 51F(1)(ca): inserted, on 22 October 2019, by [section 16(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS261062) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 51F(1)(d): amended, on 22 October 2019, by [section 16(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS261062) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -7258,6 +7491,78 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 (2) In this clause, an application is **pending** if it was received by the Minister before the commencement of [Part 4](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669540) of the Resource Legislation Amendment Act 2017 and, as at that commencement, it had not been finally determined.
 
+<a id="LMS271134"></a>
+
+## Part 2 Provisions relating to Conservation (Indigenous Freshwater Fish) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS271136"></a>
+
+#### 2 Interpretation
+
+In this Part, **commencement date** means the commencement date of the [Conservation (Indigenous Freshwater Fish) Amendment Act 2019](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73105).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS271138"></a>
+
+#### 3 Taking of fish in accordance with prior authorisations not affected
+
+[Section 26ZHB](#LMS268910) does not affect the taking of fish by a person in accordance with an authorisation or permit that was granted under this Act before the commencement date and that is still in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS271140"></a>
+
+#### 4 Application of section 26ZHB(1) to whitebait fishing in conservation areas delayed
+
+(1) Until the date that the first notice under [section 26ZHD](#LMS270959) authorising the taking of whitebait comes into force, [section 26ZHB(1)](#LMS268910) does not apply to a person who fishes for whitebait from a conservation area in accordance with the [Whitebait Fishing Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) or [Whitebait Fishing (West Coast) Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md).
+
+(2) The notice described in subclause (1) must not come into force on a date earlier than 2 years after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS271142"></a>
+
+#### 5 Application of section 26ZHB to taking of fish in compliance with consent under Resource Management Act 1991
+
+[Section 26ZHB](#LMS268910) does not affect a person who takes freshwater fish in order to comply with a condition of a consent that was granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) before the commencement date, if before that date, the person was not required to obtain any kind of authorisation or permit under this Act to take the fish.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+<a id="LMS271146"></a>
+
+#### 6 Application of regulations made under section 48A(1)(na) to existing hydroelectricity dams
+
+Regulations made under [section 48A(1)(na)](#DLM106694) do not apply to any hydroelectricity dams constructed before the commencement date except where those regulations impose requirements that relate to the maintenance of any structure that could impede or affect the passage of freshwater fish or specified freshwater fish.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 22 October 2019, by [section 17](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS213150) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
 <a id="DLM107200"></a>
 
 ## Schedule 1 Other enactments administered by Department
@@ -7998,6 +8303,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Conservation (Indigenous Freshwater Fish) Amendment Act 2019](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73105) (2019 No 55)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 1](../2018/61-conservation-infringement-system-act-2018.md#DLM7116129)
 
