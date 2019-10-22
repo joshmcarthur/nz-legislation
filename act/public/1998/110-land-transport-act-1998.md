@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 22 October 2019
 
 **Assent:** 8 December 1998
 
@@ -11162,6 +11162,25 @@ OIC
 
 1962 No 135 [s 192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
+<a id="LMS268906"></a>
+
+#### 210A Transfer of responsibilities between regional councils and territorial authorities
+
+(1) A regional council may transfer 1 or more of its responsibilities under this Act to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(2) A territorial authority may transfer 1 or more of its responsibilities under this Act to a regional council under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(3) In this section, **responsibility** means any responsibility, duty, or legal obligation under this Act and includes—
+
+- (a) a responsibility that has previously been transferred under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
+- (b) any powers associated with the responsibility, duty, or legal obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 210A: inserted, on 22 October 2019, by [section 38](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230337) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+
+</details>
+
 <a id="DLM435645"></a>
 
 #### 211 Commissioner to provide traffic accident reports
@@ -13389,6 +13408,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 38](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230337)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 9](../2018/50-courts-matters-act-2018.md#DLM7371864)
 
