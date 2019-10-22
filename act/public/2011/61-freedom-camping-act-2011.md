@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 22 October 2019
 
 **Assent:** 29 August 2011
 
@@ -141,7 +141,7 @@ In this Act, unless the context requires another meaning,—
 
 - (a) means an area of land—
   - (i) that is within the district or region of a local authority; and
-  - (ii) that is controlled or managed by the local authority under any enactment; and
+  - (ii) that is controlled or managed by or on behalf of the local authority under any enactment; and
 - (b) includes any part of an area of land referred to in paragraph (a); but
 - (c) does not include an area of land referred to in paragraph (a) or (b) that is permanently covered by water.
 
@@ -154,6 +154,12 @@ In this Act, unless the context requires another meaning,—
 - (c) does not include an area of land referred to in paragraph (a) or (b) that is permanently covered by water.
 
 (3) In subsection (2), **Auckland** and **Auckland Transport** have the meanings given in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(a)(ii): amended, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+
+</details>
 
 <a id="DLM3742857"></a>
 
@@ -1243,6 +1249,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
