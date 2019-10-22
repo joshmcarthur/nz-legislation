@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2019
+**Version as at:** 22 October 2019
 
 **Assent:** 8 November 1974
 
@@ -205,7 +205,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 **Secretary** means the Secretary for Local Government
 
-**ship** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
+**ship** has the same meaning as it has in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **special consultative procedure** means the procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002
 
@@ -10514,21 +10514,30 @@ provided that—
 
 #### 318 Control and maintenance of boundary roads
 
-(1) Where a final reorganisation scheme under [Part 1](#DLM416138) contains provision whereby any road forms the boundary of 2 or more districts, whether that road is wholly within one or is partly within one and is partly within another of those districts, the Commission, if so requested by any territorial authority affected by the scheme, may determine—
+<details><summary>Amendment history</summary>
 
-- (a) in which council or councils the road shall vest; and
-- (b) which council or councils shall control the road; and
-- (c) whether any other council shall contribute to the cost of the construction, maintenance, lighting, widening, reconstruction, or upgrading of that road, and if so, in what proportions.
+- Section 318: repealed, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
-(2) Where the Commission determines, pursuant to subsection (1)(c) that any council is liable to pay any proportion of the cost of construction, maintenance, lighting, widening, or reconstruction, or upgrading of a road, the amount of that proportion shall be recoverable from that council in any court of competent jurisdiction as a debt due to the council having control of the road.
+</details>
 
-(3) On the commencement of this Part, all warrants made under section 120 of the Public Works Act 1928 before the commencement of this Part shall remain in force until such time as they are either revoked by the Minister, by notice in the *Gazette*, or amended by an Order in Council made under [section 36](#DLM416405) giving effect to a final reorganisation scheme.
+*\[Repealed\]*
 
-1928 No 21 s 120
+<a id="LMS268830"></a>
+
+#### 318A Transfer of responsibilities between regional councils and territorial authorities
+
+(1) A regional council may transfer 1 or more of its responsibilities under this Part to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(2) A territorial authority may transfer 1 or more of its responsibilities under this Part to a regional council under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(3) In this section, **responsibility** means any responsibility, duty, or legal obligation under this Act and includes—
+
+- (a) a responsibility that has previously been transferred under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
+- (b) any powers associated with the responsibility, duty, or legal obligation.
 
 <details><summary>Amendment history</summary>
 
-- Section 318: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 318A: inserted, on 22 October 2019, by [section 42](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246173) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 </details>
 
@@ -20519,6 +20528,8 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM424285"></a>
 
 #### 699D Entitlement to infringement fees
@@ -23556,6 +23567,12 @@ This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-tran
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 91 to 100 brought into force, on 1 October 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/276-maritime-transport-amendment-act-2013-commencement-order-2014.md#DLM6167305) of the Maritime Transport Amendment Act 2013 Commencement Order 2014 (LI 2014/276).
+
+</details>
+
 ### Transitional and savings provisions
 
 <a id="DLM5885605"></a>
@@ -23608,6 +23625,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 42](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246173), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 3](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49049)
 
