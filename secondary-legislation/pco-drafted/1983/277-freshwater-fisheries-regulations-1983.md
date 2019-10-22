@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fisheries Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2016-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2016
+**Version as at:** 22 October 2019
 
 David Beattie, Governor-General
 
@@ -869,7 +869,7 @@ No person, other than an officer acting in his official capacity, shall take or 
 
 <details><summary>Amendment history</summary>
 
-- Part 7: substituted, on 1 August 1993, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 14 (SR 1993/153).
+- Part 7: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
 
@@ -877,43 +877,13 @@ No person, other than an officer acting in his official capacity, shall take or 
 
 #### 51 Authority required for use of electric fishing machines
 
-(1) Except as provided in subclause (2), no person shall use an electric fishing machine for the taking of freshwater fish except with—
-
-- (a) a written authority issued by the Fish and Game Council for the fish and game region in which the waters fished are situated; and
-- (b) a written authority issued by the Director-General.
-
-(2) Subclause (1) shall not apply to—
-
-- (a) an employee of a Fish and Game Council who uses an electric fishing machine in waters within the region of the Council pursuant to an authority issued by the Council; or
-- (b) an officer or employee of the Department of Conservation authorised by the Director-General to use an electric fishing machine.
-
-(3) The Fish and Game Council and the Director-General, respectively,—
-
-- (a) may issue an authority under subclause (1) on such conditions as may be specified in the authority; and
-- (b) may, at any time, in writing vary any of the conditions of the authority.
-
-(4) Every person who holds an authority under subclause (1) shall comply with the conditions imposed under subclause (3).
-
-(5) The Fish and Game Council may withdraw an authority issued by the Council and the Director-General may withdraw an authority issued by him or her, under subclause (1), where the holder breaches any condition imposed under subclause (3).
-
-(6) Every withdrawal of an authority shall be notified in writing to the holder of the authority.
-
-(7) Any person may appeal to the Minister—
-
-- (a) against a refusal by the Fish and Game Council to issue an authority under subclause (1)(a); or
-- (b) against a refusal by the Director-General to issue an authority under subclause (1)(b); or
-- (c) against the imposition by the Director-General or the Fish and Game Council, in accordance with subclause (3)(a), of any conditions of an authority; or
-- (d) against the variation by the Director-General or the Fish and Game Council, in accordance with subclause (3)(b), of any conditions of an authority; or
-- (e) against the withdrawal by the Director-General or the Fish and Game Council of any authority issued under subclause (1),—
-
-and the Minister may confirm, modify, or reverse the decision.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51: substituted, on 1 August 1993, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 14 (SR 1993/153).
-- Regulation 51(7): substituted, on 1 October 1995, by regulation 5 of the Freshwater Fisheries Regulations 1983, Amendment No 18 (SR 1995/178).
+- Regulation 51: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93275"></a>
 
@@ -1106,59 +1076,55 @@ Where a Fish and Game Council approves a fishing competition under this Part and
 
 #### 58 Authorised introduction of indigenous or exotic species
 
-No person or Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) shall, without the written authority in that behalf of the Director-General, place, liberate, or introduce into any lake, river, or stream any indigenous or exotic species of mollusca, crustacea, protozoa, insecta, or of annelid, nematode, platyhelminth worm, or oligochaete worm.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 58: amended, on 19 September 1985, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 58: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93704"></a>
 
 #### 59 Restricted authority to liberate fish or ova
 
-No person shall liberate any fish or fish ova of any description whatever in the waters of any lake, river, or stream within any area of jurisdiction of the Fish and Game Council for that area without the prior written consent of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of that area.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 59: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 59: amended, on 10 April 1990, pursuant to [section 39(1)(c)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 59: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93705"></a>
 
 #### 60 General authority to liberate fish or ova
 
-No person shall liberate any fish or fish ova of any description whatever in the waters of any lake, river, or stream, not being part of an area of jurisdiction of the Fish and Game Council for that area, without the prior written consent of the Director-General.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 60: amended, on 10 April 1990, pursuant to [section 39(1)(c)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 60: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93706"></a>
 
 #### 61 Restricted authority to introduce indigenous or exotic fish or ova
 
-(1) No person or Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) shall, without the written authority of the Director-General, place, liberate, or introduce into any lake, river, or stream any fish or fish ova of any species whatsoever which the person or Council cannot show to the satisfaction of the Director-General to be already present in that lake, river, or stream.
-
-(2) For the purposes of this regulation, that portion of any river or stream above any waterfall or dam shall be deemed to be a separate river or stream from that portion of the river or stream below the waterfall or dam.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 61(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 61: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93707"></a>
 
 #### 62 Transfer of sports fish
 
-(1) Notwithstanding [regulation 61](#DLM93706) no person shall, without the written authority of the Director-General, transfer any sports fish or fish ova from any lake, river, or stream of any catchment and place, liberate, or introduce such sports fish or fish ova into any lake, river, or stream of any other catchment.
+(1) No person shall, without the written authority of the Director-General, transfer any sports fish or fish ova from any lake, river, or stream of any catchment and place, liberate, or introduce such sports fish or fish ova into any lake, river, or stream of any other catchment.
 
 (2) For the purposes of this regulation any lake, river, or stream that is permanently interconnected by an artificial waterway, that provides passage for fish, shall be deemed to be part of the same catchment:
 
@@ -1167,8 +1133,8 @@ provided that the Director-General shall not authorise such transfers of fish or
 <details><summary>Amendment history</summary>
 
 - Regulation 62 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 62(1): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Regulation 62(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 62(1): amended, on 19 September 1985, by regulation 9 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
 - Regulation 62(2) proviso: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -1177,20 +1143,13 @@ provided that the Director-General shall not authorise such transfers of fish or
 
 #### 63 Transfer of live aquatic life
 
-(1) No person shall, without the written authority of the Director-General, transfer any live freshwater aquatic life from any island being part of New Zealand to any other island being part of New Zealand.
-
-(2) The Director-General shall not give his authority for any transfer involving sports fish or fish ova that are to be placed, liberated, or introduced into any lake, river, or stream without the written agreement of the Fish and Game Council or Councils within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) that administer the waters of the catchment into which the transfer is to be made.
-
-(3) Nothing in this regulation shall apply to the transfer of any ornamental tropical fish or goldfish that has been bred and kept only in an artificial aquarium or artificial pond.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 63: substituted, on 19 September 1985, by regulation 10 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
-- Regulation 63(2): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 63(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 63(3): added, on 22 August 1986, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
+- Regulation 63: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93711"></a>
 
@@ -1198,12 +1157,13 @@ provided that the Director-General shall not authorise such transfers of fish or
 
 No person shall, except with the prior consent in writing of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the district within which it is proposed to catch or keep the fish and except in compliance with such conditions as the Council may lay down—
 
-- (a) obtain or keep in captivity any live sports fish or any mosquito fish *(Gambusia affinis)*.
+- (a) obtain or keep in captivity any live sports fish.
 - (b) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 64: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 64(a): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Regulation 64(a): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 64(a): amended, on 22 August 1986, by regulation 4(a) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
 - Regulation 64(b): revoked, on 22 August 1986, by regulation 4(b) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
@@ -1350,17 +1310,25 @@ No person shall intentionally fish for, take, or kill grayling or fish of the ge
 
 #### 70 No killing of indigenous fish
 
-(1) No person shall in any water intentionally kill or destroy indigenous fish.
+<details><summary>Amendment history</summary>
 
-(2) No person, having taken indigenous fish from any water, shall leave the fish upon the bank or shore of any stream or lake, except where such indigenous fish is used in accordance with any provisions of a District Anglers Notice relating to lures.
+- Regulation 70: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM93731"></a>
 
 #### 71 Taking of indigenous fish
 
-Nothing in [regulation 70](#DLM93730) shall be construed as a restriction on the taking of whitebait, or eels, or other indigenous fish for the purposes of scientific research or for purposes of human consumption, or as affecting the operation of any other regulations which restrict the taking of any indigenous fish:
+<details><summary>Amendment history</summary>
 
-provided that no person shall sell or trade or have in his possession for the purposes of sale or trade any freshwater crayfish or koura (*Paranephrops* sp.)
+- Regulation 71: revoked, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM93732"></a>
 
@@ -1372,7 +1340,7 @@ provided that no person shall sell or trade or have in his possession for the pu
 
 (1) Every person who commits an offence against these regulations for which no penalty is provided elsewhere than in this regulation is liable on conviction to a fine not exceeding $5,000.
 
-(2) Every person commits an offence against these regulations who contravenes, or fails to comply with, any of [regulations 20](#DLM93229), [21](#DLM93231), [22](#DLM93234), [24 to 38](#DLM93237), [40](#DLM93255), [42](#DLM93261), [43(2)](#DLM93262), [44(5)](#DLM93263), [45](#DLM93264), [47](#DLM93266), [48](#DLM93267), [50](#DLM93269), [51(1), 51(4)](#DLM93272), [57A](#DLM93289), [57E(1)](#DLM93297), [58 to 66](#DLM93702), [67B(2)](#DLM93722), and [68 to 71](#DLM93727).
+(2) Every person commits an offence against these regulations who contravenes, or fails to comply with, any of [regulations 20](#DLM93229), [21](#DLM93231), [22](#DLM93234), [24 to 38](#DLM93237), [40](#DLM93255), [42](#DLM93261), [43(2)](#DLM93262), [44(5)](#DLM93263), [45](#DLM93264), [47](#DLM93266), [48](#DLM93267), [50](#DLM93269),  [57A](#DLM93289), [57E(1)](#DLM93297), [62](#DLM93707), [64 to 66](#DLM93711), [67B(2)](#DLM93722), [68](#DLM93727), and [69](#DLM93729).
 
 (3) Every person commits an offence against these regulations who fails to comply with any requirement made by the Director-General under [regulation 43(1)](#DLM93262) or [regulation 44(1)](#DLM93263).
 
@@ -1382,7 +1350,7 @@ provided that no person shall sell or trade or have in his possession for the pu
 
 - Regulation 72(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 72(2): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
-- Regulation 72(2): amended, on 1 August 1993, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 14 (SR 1993/153).
+- Regulation 72(2): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Regulation 72(3): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 - Regulation 72(4): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 
@@ -1499,11 +1467,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55): [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142)
+
 [Freshwater Fisheries Amendment Regulations 2016](../2016/81-freshwater-fisheries-amendment-regulations-2016.md#DLM6808629) (LI 2016/81)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-[Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238822)
+[Freshwater Fisheries Amendment Regulations 1997](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238822) (SR 1997/176)
 
 Freshwater Fisheries Regulations 1983, Amendment No 18 (SR 1995/178)
 
