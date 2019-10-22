@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2019
+**Version as at:** 22 October 2019
 
 **Assent:** 29 September 1989
 
@@ -5129,25 +5129,112 @@ Within 1 year of the date of a notice under any of [sections 78J(1)](#DLM180106)
 
 <a id="DLM180131"></a>
 
-#### 79 Grants for boards
+#### 79 Grants and supplementary grants for boards
 
-(1) Subject to subsection (2), in each financial year, boards must be paid, out of public money appropriated by Parliament for the purpose, such grants and supplementary grants, of such amounts, as the Minister determines.
+(1) In or for a financial year, boards must be paid, out of public money appropriated by Parliament for the purpose, such grants and supplementary grants, of such amounts, as the Minister determines.
 
-(2) In determining the amount of any grant, the Minister shall take no account of foreign students (other than students exempted under [section 4A(1)](#DLM177449)) enrolled or likely to be enrolled at any school or institution administered by the board concerned.
+(1A) Subsection (1) is subject to subsections (2) and (3) and [section 79D](#LMS268794).
+
+(2) In determining the amount of any grant, the Minister shall take no account of international students (other than students exempted under [section 4A(1)](#DLM177449)) enrolled or likely to be enrolled at any school administered by the board concerned.
 
 (3) A supplementary grant is paid subject to the condition that it will be used for the purposes set out in the grant, and a board that receives a supplementary grant must use it for those purposes only.
 
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced, on 8 August 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 79 heading: amended, on 22 October 2019, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
 - Section 79 heading: amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 79(1): amended, on 22 October 2019, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
 - Section 79(1): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 79(1): amended, on 29 October 2016, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 79(1): amended, on 25 October 2001, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 79(1A): inserted, on 22 October 2019, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
+- Section 79(2): amended, on 22 October 2019, by [section 5(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
+- Section 79(2): amended, on 22 October 2019, by [section 5(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
 - Section 79(2): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 79(2): amended, on 29 October 2016, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 79(3): inserted, on 25 October 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 79(3): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
+
+<a id="LMS268742"></a>
+
+#### 79A Discretionary grants for boards
+
+(1) The Minister may, in or for a financial year, make discretionary grants to boards out of public money appropriated by Parliament for the purpose.
+
+(2) Subsection (1) is subject to subsections (3) to (8) and [section 79D](#LMS268794).
+
+(3) The Minister must determine the amount of each discretionary grant made under subsection (1).
+
+(4) In determining the amount of a discretionary grant, the Minister must take no account of international students (other than students exempted under [section 4A(1)](#DLM177449)) enrolled or likely to be enrolled at any school administered by the board concerned.
+
+(5) A discretionary grant made under subsection (1)—
+
+- (a) must be made subject to the condition that a board that receives it does not seek or receive any solicited voluntary payment from parents; and
+- (b) may also be made subject to other conditions (except a condition that it will be used for the purposes set out in the grant) determined by the Minister and published in the *Gazette* (in their entirety, or by way of a general description and an indication of where the full text can be obtained).
+
+(6) A discretionary grant may be paid to a board only if the board has decided by resolution to receive the grant.
+
+(7) A board that receives a discretionary grant must take all reasonable steps to ensure that all conditions of the grant are complied with.
+
+(8) In this section and [section 79B](#LMS268792),—
+
+**parent**, in relation to any student, means a person who is the student’s mother, father, or guardian
+
+**solicited voluntary payment from parents**, for a board, means a payment that is—
+
+- (a) to be made or made by or on behalf of a parent, or parents, of any student, or students, likely to be enrolled or enrolled at any school administered by the board; and
+- (b) a payment that the parent has, or that those parents have, no legal obligation to make; and
+- (c) sought in any way, directly or indirectly, from the parent or those parents, by or on behalf of the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 22 October 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
+
+</details>
+
+<a id="LMS268792"></a>
+
+#### 79B Minister may prescribe exemptions to mandatory condition
+
+(1) The Minister may, by notice in the *Gazette*, prescribe exemptions to the condition in [section 79A(5)(a)](#LMS268742).
+
+(2) Exemptions prescribed by a notice given under this section enable any board, or class or classes of boards, specified in the notice to which a discretionary grant is made or to be made to seek or receive any solicited voluntary payment from parents for any student activity or student activities specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 79B: inserted, on 22 October 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
+
+</details>
+
+<a id="LMS268793"></a>
+
+#### 79C Application of Legislation Act 2012
+
+A notice given under [section 79A(5)(b)](#LMS268742) or [79B](#LMS268792) or both and applying to any class or classes of boards is not a legislative instrument, but is a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 79C: inserted, on 22 October 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
+
+</details>
+
+<a id="LMS268794"></a>
+
+#### 79D Effect of non-compliance with earlier discretionary grants
+
+(1) In determining for the purposes of [section 79](#DLM180131) or [79A](#LMS268742) the amount of any grant, supplementary grant, or discretionary grant payable to a board in respect of a school in or for a financial year, the Minister—
+
+- (a) must have regard to the extent to which the board has, in any 1 or more earlier financial years, in respect of the school, failed to comply with all or any conditions of a discretionary grant paid to the board in respect of the school in or for those 1 or more earlier financial years; and
+- (b) may, after consulting the board, determine for the grant, supplementary grant, or discretionary grant an amount that is less than it would otherwise have been.
+
+(2) However, the total of all reductions (if any) made under subsection (1)(b) because of non-compliance with all or any conditions of a discretionary grant paid to the board in respect of the school in or for those 1 or more earlier financial years must not exceed the amount of that discretionary grant.
+
+<details><summary>Amendment history</summary>
+
+- Section 79D: inserted, on 22 October 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) of the Education (School Donations) Amendment Act 2019 (2019 No 52).
 
 </details>
 
@@ -25872,7 +25959,7 @@ Careers New Zealand is dissolved.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 10: repealed, on 2 January 2018, by [Schedule 1 clause 10(2)](#DLM7340064).
+- Schedule 1 clause 10: repealed, on 2 January 2018, by Schedule 1 clause 10(2).
 
 </details>
 
@@ -26465,6 +26552,8 @@ In this schedule, unless the context otherwise requires,—
 - Schedule 6 clause 1F: repealed, on 19 May 2017, by [section 158(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 ### Directions under section 107 of Crown Entities Act 2004
 
@@ -29446,6 +29535,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (School Donations) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) (2019 No 52)
 
 Education Amendment Act 2019 (2019 No 18): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
 
