@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 22 October 2019
 
 **Assent:** 4 December 2006
 
@@ -436,15 +436,17 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 (1) If the whole or any part of the district of any local authority in which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force is included within the district of any other local authority, that subsection, or those subsections, ceases or cease to apply to the district or part of the district so included unless—
 
 - (a) that subsection, or those subsections, is or are in force in the district of the last-mentioned local authority; or
-- (b) the Order in Council under [section 25](../2002/84-local-government-act-2002.md#DLM171834) of the Local Government Act 2002 specifies that the subsection, or those subsections, is or are to continue in force in the first-mentioned district or part of the district.
+- (b) the Order in Council under [section 25A](../2002/84-local-government-act-2002.md#LMS270950) of the Local Government Act 2002 specifies that the subsection, or those subsections, is or are to continue in force in the first-mentioned district or part of the district.
 
-(2) If the whole or any part of the district of a local authority is included within the district of any other local authority to which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force then, unless the Order in Council under [section 25](../2002/84-local-government-act-2002.md#DLM171834) of the Local Government Act 2002 otherwise provides, that subsection, or those subsections, comes or come into force in the district or part of the district so included on the date on which the relevant reorganisation scheme becomes operative.
+(2) If the whole or any part of the district of a local authority is included within the district of any other local authority to which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force then, unless the Order in Council under [section 25A](../2002/84-local-government-act-2002.md#LMS270950) of the Local Government Act 2002 otherwise provides, that subsection, or those subsections, comes or come into force in the district or part of the district so included on the date on which the relevant reorganisation implementation scheme becomes operative.
 
 1976 No 69 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1)(b): amended, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 17(1)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 17(2): amended, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 17(2): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
@@ -3718,6 +3720,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 23](../2018/27-statutes-amendment-act-2018.md#DLM7227158)
 
