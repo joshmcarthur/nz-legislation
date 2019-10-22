@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 22 October 2019
 
 **Assent:** 12 November 2003
 
@@ -278,7 +278,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (b) when used in—
   - (i) [Parts 2](#DLM227127) and [4](#DLM1473931), includes a unitary authority except the Auckland Council:
   - (ii) [Part 3](#DLM227577), includes a unitary authority:
-  - (iii) [Part 5](#DLM5285410), includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
+  - (iii) [Part 5](#DLM5285410), includes—
+    - (A) Auckland Transport:
+    - (B) a unitary authority except the Auckland Council:
+    - (C) any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
 **regional land transport plan** means a regional land transport plan prepared under [Part 2](#DLM227127), as from time to time amended or varied
 
@@ -437,6 +440,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **rail vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **railway line access provider**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **regional council**: replaced, on 13 June 2013, by [section 6(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional council** paragraph (b)(iii): replaced, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) **regional land transport committee**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **regional land transport plan**: inserted, on 13 June 2013, by [section 6(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **regional land transport programme**: repealed, on 13 June 2013, by [section 6(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -535,6 +539,25 @@ This Act binds the Crown.
 - Section 7A: inserted, on 1 August 2008, by [section 8](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313382) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 7A(2): replaced, on 13 June 2013, by [section 7(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662960) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 7A(3): repealed, on 13 June 2013, by [section 7(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662960) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="LMS268841"></a>
+
+#### 7B Transfer of responsibilities between regional councils and territorial authorities
+
+(1) A regional council may transfer 1 or more of its responsibilities under this Act to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(2) A territorial authority may transfer 1 or more of its responsibilities under this Act to a regional council under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002.
+
+(3) In this section, **responsibility** means any responsibility, duty, or legal obligation under this Act and includes—
+
+- (a) a responsibility that has previously been transferred under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
+- (b) any powers associated with the responsibility, duty, or legal obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 22 October 2019, by [section 40](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230207) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 </details>
 
@@ -6857,6 +6880,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 40](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230207), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 [Land Transport Management (Regional Fuel Tax) Amendment Act 2018](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24580) (2018 No 15)
 
