@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 17 October 2016
 
@@ -942,9 +942,23 @@ A person may be appointed as Chief Community Magistrate if he or she has held a 
 - (a) a salary, or a fee, or an allowance at the rate determined by the Governor-General by Order in Council; and
 - (b) any additional allowances, such as travelling allowances or other incidental or minor allowances, as determined by the Governor-General by Order in Council.
 
+(2A) An Order in Council made under subsection (1)(b) or (2), or a provision of any such order, may be made so as to come into force on a specified date that is—
+
+- (a) the date on which the order is made; or
+- (b) any other date, whether that date is before or after the date on which the order is made.
+
+(2B) If no date is specified under subsection (2A) for the coming into force of an Order in Council or a provision of any such order, the order or provision comes into force on the date on which the order is made.
+
 (3) An Order in Council made under subsection (1)(b) or (2) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1947 No 16 [s 11G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2A): inserted, on 24 October 2019, by [section 49](../2019/56-statutes-amendment-act-2019.md#LMS58952) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 60(2B): inserted, on 24 October 2019, by [section 49](../2019/56-statutes-amendment-act-2019.md#LMS58952) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942352"></a>
 
@@ -3048,18 +3062,26 @@ A charging order has the following effect (subject, in the case of a charging or
 
 <a id="DLM6942551"></a>
 
-#### 187 Charging order in respect of land expires after 2 years
+#### 187 Expiry of charging order in respect of land
 
-(1) A charging order in respect of land expires 2 years from the date of the order.
+(1) *\[Repealed\]*
 
 (2) A charging order expires on the earlier of the following dates:
 
 - (a) the date that is the end of the period that is 2 years after the date on which the order was made:
 - (b) when an instrument of transfer or deed of conveyance or assignment is registered following the execution of a sale order.
 
-(3) Despite subsection (1), the court may extend the period for which a charging order is in force beyond the 2-year period.
+(3) Despite subsection (2)(a), the court may extend the period for which a charging order is in force beyond the 2-year period.
 
 1947 No 16 [s 96A(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 187 heading: replaced, on 24 October 2019, by [section 50(1)](../2019/56-statutes-amendment-act-2019.md#LMS58953) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 187(1): repealed, on 24 October 2019, by [section 50(2)](../2019/56-statutes-amendment-act-2019.md#LMS58953) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 187(3): amended, on 24 October 2019, by [section 50(3)](../2019/56-statutes-amendment-act-2019.md#LMS58953) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942552"></a>
 
@@ -3503,13 +3525,19 @@ If a person expects to be sued by 2 or more persons making adverse claims to the
 
 (1) A Judge may make a limited order under [section 213](#DLM6942603) if, in civil proceedings about the same matter in the court, the Judge considers that at least 2 or more of the proceedings are or were totally without merit.
 
-(2) A Judge may make an extended order under [section 213](#DLM6942603) if, in at least 2 proceedings about any matter in the court, the Judge considers that 2 or more of the proceedings are or were totally without merit.
+(2) A Judge may make an extended order under [section 213](#DLM6942603) if, in at least 2 proceedings about any matter in the court, the Judge considers that the proceedings are or were totally without merit.
 
 (3) In determining whether the proceedings are or were totally without merit, the Judge may take into account the nature of any other interlocutory application, appeal, or criminal prosecution involving the party to be restrained, but is not limited to those considerations.
 
 (4) The proceedings concerned must be proceedings commenced or continued by the party to be restrained, whether against the same person or different persons.
 
 (5) For the purposes of this section and [sections 215](#DLM6942607) and [216](#DLM6942608), an appeal in a civil proceeding must be treated as part of that proceeding and not as a distinct proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 214(2): amended, on 24 October 2019, by [section 51](../2019/56-statutes-amendment-act-2019.md#LMS58956) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942607"></a>
 
@@ -9528,6 +9556,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 14](../2019/56-statutes-amendment-act-2019.md#LMS58957)
 
 [District Court (District Court Judges) Amendment Act 2019](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206219) (2019 No 26)
 
