@@ -9,9 +9,9 @@ assent: "1964-11-17"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 18 November 1964
 
@@ -601,15 +601,17 @@ A local authority may expend such money as it thinks fit for the purposes of cle
 
 <a id="DLM6044924"></a>
 
-#### 29B Financial statements must be audited
+#### 29B Audits
 
-(1) Trustees must ensure that the financial statements of the trustees are audited.
+(1) Subsection (2) applies, for a financial year, to trustees of cemeteries that have total operating expenditure for the financial year of $1 million or more.
 
-(2) Trustees are public entities as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is their auditor.
+(2) Trustees must ensure that the financial statements for the financial year are audited.
+
+(3) Trustees are public entities as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is their auditor.
 
 <details><summary>Amendment history</summary>
 
-- Section 29B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 29B: replaced, on 24 October 2019, by [section 14](../2019/56-statutes-amendment-act-2019.md#LMS58895) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -1572,6 +1574,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 4](../2019/56-statutes-amendment-act-2019.md#LMS58896)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
