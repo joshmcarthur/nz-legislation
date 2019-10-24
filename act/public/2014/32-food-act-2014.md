@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 6 June 2014
 
@@ -5737,12 +5737,18 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 
 (3) The statement is protected by qualified privilege.
 
-(4) The chief executive must not delegate the power in this section.
+(4) *\[Repealed\]*
 
 (5) This section does not limit—
 
 - (a) any other enactment or rule of law; or
 - (b) the functions of the chief executive or of any other person or body.
+
+<details><summary>Amendment history</summary>
+
+- Section 289(4): repealed, on 24 October 2019, by [section 61](../2019/56-statutes-amendment-act-2019.md#LMS169706) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM2996420"></a>
 
@@ -11987,6 +11993,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 18](../2019/56-statutes-amendment-act-2019.md#LMS169701)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
