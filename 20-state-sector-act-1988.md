@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 30 March 1988
 
@@ -1486,7 +1486,7 @@ shall be established in respect of each vacancy.
 
 (3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive shall be determined in each case by agreement between the Commissioner and the chief executive, but the Commissioner must consult the Prime Minister and the Minister of State Services about the conditions of employment before finalising those conditions of employment with the chief executive.
 
-(4) In the case of the Government Statistician, the Commissioner shall not be required to obtain the agreement of the Prime Minister and the Minister of State Services before finalising the conditions of employment of the Government Statistician.
+(4) In the case of the Government Statistician, the Commissioner shall not be required to consult the Prime Minister and the Minister of State Services before finalising the conditions of employment of the Government Statistician.
 
 <details><summary>Amendment history</summary>
 
@@ -1494,6 +1494,7 @@ shall be established in respect of each vacancy.
 - Section 38(3): amended, on 18 July 2013, by [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 38(3): amended, on 18 July 2013, by [section 34(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 38(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 38(4): amended, on 24 October 2019, by [section 149](../2019/56-statutes-amendment-act-2019.md#LMS59117) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 38(4): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
@@ -2170,7 +2171,7 @@ Where a chief executive of a department intends to fill a position that is vacan
   - (iv) is on terms and conditions of employment (including redundancy and superannuation conditions) that are no less favourable; and
   - (v) is on terms that treat service within the State services as if it were continuous service.
 
-(2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply in relation to the offer of an alternative position.
+(2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply in relation to either position described in subsection (1).
 
 (3) This section overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
 
@@ -2179,6 +2180,7 @@ Where a chief executive of a department intends to fill a position that is vacan
 <details><summary>Amendment history</summary>
 
 - Section 61A: replaced, on 18 July 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 61A(2): amended, on 24 October 2019, by [section 150](../2019/56-statutes-amendment-act-2019.md#LMS59118) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -2541,7 +2543,7 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 
 #### 74AB Boards of Trustees indemnified by Commissioner
 
-(1) If, in any claim or proceedings, a Board of Trustees becomes liable for costs or damages that arise from the exercise or purported exercise of any of the powers conferred on the Commissioner by [section 74AA](#DLM129792), the Commissioner must, out of money appropriated for the purpose by Parliament, indemnify the Board for those costs or damages.
+(1) If, in any claim or proceedings, a Board of Trustees becomes liable for costs or damages that arise from the exercise or purported exercise of any of the powers conferred on the Commissioner by [section 74AA](#DLM129792), the Commissioner must, out of an appropriation by Parliament, indemnify the Board for those costs or damages.
 
 (2) However, a Board of Trustees may not be indemnified for any costs or damages to the extent that those costs or damages arise out of conduct of the Board that, in the reasonable opinion of the Commissioner,—
 
@@ -2551,6 +2553,7 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 <details><summary>Amendment history</summary>
 
 - Section 74AB: inserted, on 6 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/15-state-sector-amendment-act-2004.md) of the State Sector Amendment Act 2004 (2004 No 15).
+- Section 74AB(1): amended, on 24 October 2019, by [section 151](../2019/56-statutes-amendment-act-2019.md#LMS59119) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -4432,7 +4435,13 @@ This order comes into force on 30 April 2012.
 
 #### 4 Application of consequential changes to references provisions
 
-Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 30 April 2012 and ending on 30 June 2013, after the name of the Ministry of Agriculture and Forestry is changed to Ministry for Primary Industries.
+Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 30 April 2012 and ending on 30 June 2020, after the name of the Ministry of Agriculture and Forestry is changed to Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 30 June 2016, by [clause 4](../../../secondary-legislation/pco-drafted/2016/123-state-sector-ministry-for-primary-industries-amendment-order-2016.md#DLM6854914) of the State Sector (Ministry for Primary Industries) Amendment Order 2016 (LI 2016/123).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -4625,6 +4634,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 42](../2019/56-statutes-amendment-act-2019.md#LMS59120)
 
 [State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/246-state-sector-office-for-maori-crown-relationste-arawhiti-order-2018.md) (LI 2018/246)
 
