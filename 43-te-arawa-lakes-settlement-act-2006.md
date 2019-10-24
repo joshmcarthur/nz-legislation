@@ -9,9 +9,9 @@ assent: "2006-09-25"
 
 # Te Arawa Lakes Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 24 October 2019
 
 **Assent:** 25 September 2006
 
@@ -147,7 +147,7 @@ This Act binds the Crown.
   - (ii) provision for consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
 
-(4) [Part 2](#DLM381873) provides cultural redress for Te Arawa by vesting 13 Te Arawa lakebeds in the Trustees, and includes provisions relating to—
+(4) [Part 2](#DLM381873) provides cultural redress for Te Arawa by vesting 14 Te Arawa lakebeds in the Trustees, and includes provisions relating to—
 
 - (a) the revocation of the statutory status of areas of the Te Arawa lakebeds and of a statutory appointment; and
 - (b) the vesting of the fee simple estate of each Te Arawa lakebed in trust in the Trustees; and
@@ -174,6 +174,12 @@ This Act binds the Crown.
 - (b) a list of the iwi and hapū of Te Arawa; and
 - (c) the reserve sites affected by the vesting of the Te Arawa lakebeds in the Trustees of the Te Arawa Lakes Trust; and
 - (d) the place names associated with the Rotorua lakes that are to be changed, assigned, or restored by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4): amended, on 24 October 2019, by [section 157](../2019/56-statutes-amendment-act-2019.md#LMS59123) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381611"></a>
 
@@ -351,6 +357,8 @@ In this Act, unless the context otherwise requires,—
 
 **included species** has the meaning set out in [section 72(1)](#DLM381997)
 
+**inclusion date** means the date that is 20 business days after the date on which [Part 44](../2019/56-statutes-amendment-act-2019.md#LMS59143) of the Statutes Amendment Act 2019 comes into force
+
 **initial trustees** means the members of the Arawa Māori Trust Board holding office at the date of the trust deed
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
@@ -425,7 +433,7 @@ In this Act, unless the context otherwise requires,—
 
 **statutory plan** has the meaning set out in [section 59](#DLM381960)
 
-**submerged land** means land that, at the settlement date,—
+**submerged land** means land that, at the settlement date or the inclusion date (as the case may be),—
 
 - (a) would be covered by the waters of the relevant lake—
   - (i) at that lake’s highest level without exceeding its margin, in the case of a lake not controlled by artificial means; or
@@ -440,7 +448,7 @@ In this Act, unless the context otherwise requires,—
 
 **Te Arawa fisheries area** has the meaning set out in [section 72(1)](#DLM381997)
 
-**Te Arawa lakebed** means, in respect of each Te Arawa lake except Lake Ōkaro, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of [Schedule 1](#DLM382185), including the subsoil beneath that land and plants attached to that land, but excluding—
+**Te Arawa lakebed** means, in respect of each Te Arawa lake, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of [Schedule 1](#DLM382185), including the subsoil beneath that land and plants attached to that land, but excluding—
 
 - (a) the Crown stratum; and
 - (b) any submerged land not owned by the Crown; and
@@ -474,6 +482,9 @@ In this Act, unless the context otherwise requires,—
 - Section 11 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 **inclusion date**: inserted, on 24 October 2019, by [section 158(3)](../2019/56-statutes-amendment-act-2019.md#LMS59128) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11 **submerged land**: amended, on 24 October 2019, by [section 158(1)](../2019/56-statutes-amendment-act-2019.md#LMS59128) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11 **Te Arawa lakebed**: amended, on 24 October 2019, by [section 158(2)](../2019/56-statutes-amendment-act-2019.md#LMS59128) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -650,9 +661,19 @@ In this Act, **Te Arawa lakes remaining annuity issues**—
 
 #### 19 Timing of actions or matters
 
-(1) Subject to subsection (2), actions or matters occurring under this Act occur or take effect on and from the settlement date.
+(1) Subject to subsections (1A) and (2), actions or matters occurring under this Act occur or take effect on and from the settlement date.
 
-(2) If a provision of this Act requires an action or matter to occur or take effect on a date other than the settlement date, that action or matter occurs or takes effect on and from that other date.
+(1A) In respect of the Lake Ōkaro lakebed, actions or matters occurring under this Act occur or take effect on and from the inclusion date.
+
+(2) If a provision of this Act requires an action or matter to occur or take effect on a date other than the settlement date or the inclusion date (as the case may be), that action or matter occurs or takes effect on and from that other date.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 24 October 2019, by [section 159(1)](../2019/56-statutes-amendment-act-2019.md#LMS59129) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 19(1A): inserted, on 24 October 2019, by [section 159(2)](../2019/56-statutes-amendment-act-2019.md#LMS59129) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 19(2): amended, on 24 October 2019, by [section 159(3)](../2019/56-statutes-amendment-act-2019.md#LMS59129) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381873"></a>
 
@@ -682,6 +703,14 @@ In this Act, **Te Arawa lakes remaining annuity issues**—
 
 - (a) that part vests in the Crown as Crown land under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), subject to [section 82(1)](../1977/66-reserves-act-1977.md#DLM444936) of the Reserves Act 1977; and
 - (b) the Minister of Conservation may direct that the payment for that part be paid and applied in the manner provided for in [section 82(1)](../1977/66-reserves-act-1977.md#DLM444936) of the Reserves Act 1977 as if the direction had been given under section 82(1)(a) of that Act.
+
+(3) However, subsection (2) does not apply to Lake Okaro Recreation Reserve.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): inserted, on 24 October 2019, by [section 160](../2019/56-statutes-amendment-act-2019.md#LMS59130) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381879"></a>
 
@@ -779,16 +808,26 @@ The Trustees of the Te Arawa Lakes Trust are not liable under any enactment or r
 
 (1) This section applies to the fee simple estate in a Te Arawa lakebed vested by [section 23](#DLM381881).
 
-(2) On receiving the written application of a person authorised by the chief executive of Land Information New Zealand, the Registrar-General must, in accordance with the application, create 1 or more computer freehold registers for the fee simple estate in land that forms all or part of a Te Arawa lakebed in the names of the Trustees of the Te Arawa Lakes Trust as at the settlement date, subject to, and, where applicable, with the benefit of, the encumbrances that are registrable or notifiable and that are described in the written application.
+(2) On receiving the written application of a person authorised by the chief executive of Land Information New Zealand, the Registrar-General must, in accordance with the application, create 1 or more computer freehold registers for the fee simple estate in land that forms all or part of a Te Arawa lakebed in the names of the Trustees of the Te Arawa Lakes Trust as at the settlement date or the inclusion date (as the case may be), subject to, and, where applicable, with the benefit of, the encumbrances that are registrable or notifiable and that are described in the written application.
 
 (3) Subsection (2) applies subject to completing any survey necessary to create a computer freehold register.
 
 (4) When issuing a computer freehold register under this section, the Registrar-General must record on the register that the land is subject to the provisions of [sections 24 to 46](#DLM381883).
 
-(5) Written application must be made for a computer freehold register as soon as is reasonably practicable after the settlement date, but no later than—
+(5) Written application must be made for a computer freehold register as soon as is reasonably practicable after the settlement date or the inclusion date (as the case may be), but no later than—
 
-- (a) 24 months after the Te Arawa lakebeds vest in the Trustees of the Te Arawa Lakes Trust by [section 23](#DLM381881); or
-- (b) a later date that is agreed in writing between the Trustees and the Crown.
+- (a) 24 months after the Te Arawa lakebeds (except the Lake Ōkaro lakebed) vest in the Trustees of the Te Arawa Lakes Trust by [section 23](#DLM381881); or
+- (b) in respect of the Lake Ōkaro lakebed, 24 months after the inclusion date.
+
+(6) Despite subsection (5)(a) or (b), the Trustees and the Crown may agree in writing a later date for the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 24 October 2019, by [section 161(1)](../2019/56-statutes-amendment-act-2019.md#LMS59131) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 29(5): replaced, on 24 October 2019, by [section 161(2)](../2019/56-statutes-amendment-act-2019.md#LMS59131) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 29(6): inserted, on 24 October 2019, by [section 161(2)](../2019/56-statutes-amendment-act-2019.md#LMS59131) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Boundaries
 
@@ -848,7 +887,7 @@ The common law right of navigation applies in, on, or over each Te Arawa lakebed
 
 #### 33 Existing structures on Te Arawa lakebeds
 
-(1) In this section, in the definition of Te Arawa lakebed in [section 11](#DLM381617), and in [sections 34](#DLM381904), [35](#DLM381905), [40](#DLM381915), and [45](#DLM381923), **existing structure** means a structure in or on a Te Arawa lakebed, to the extent that it is in or on a Te Arawa lakebed and exists on the settlement date, regardless of whether the structure, at any time before the settlement date,—
+(1) In this section, in the definition of Te Arawa lakebed in [section 11](#DLM381617), and in [sections 34](#DLM381904), [35](#DLM381905), [40](#DLM381915), and [45](#DLM381923), **existing structure** means a structure in or on a Te Arawa lakebed, to the extent that it is in or on a Te Arawa lakebed and exists on the settlement date or the inclusion date (as the case may be), regardless of whether the structure, at any time before the settlement date or the inclusion date (as the case may be),—
 
 - (a) complied with—
   - (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any equivalent prior legislation; or
@@ -862,6 +901,12 @@ The common law right of navigation applies in, on, or over each Te Arawa lakebed
 
 - (a) without the consent of the Trustees of the Te Arawa Lakes Trust as the owners of the lakebeds; and
 - (b) without charge by the Trustees.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 24 October 2019, by [section 162](../2019/56-statutes-amendment-act-2019.md#LMS59132) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381904"></a>
 
@@ -886,7 +931,7 @@ The Trustees of the Te Arawa Lakes Trust are not liable for an existing structur
 
 #### 36 Existing commercial activities
 
-(1) In this section and [sections 40](#DLM381915) and [45](#DLM381923), **existing commercial activity** means a commercial activity that, immediately before the settlement date, is or may have been capable of being conducted lawfully in or on, or so as otherwise to affect, the relevant Te Arawa lakebed (whether or not it was in fact conducted at any time before the settlement date)—
+(1) In this section and [sections 40](#DLM381915) and [45](#DLM381923), **existing commercial activity** means a commercial activity that, immediately before the settlement date or the inclusion date (as the case may be), is or may have been capable of being conducted lawfully in or on, or so as otherwise to affect, the relevant Te Arawa lakebed (whether or not it was in fact conducted at any time before the settlement date or the inclusion date (as the case may be))—
 
 - (a) including, but not limited to, an activity of a kind described in subpart C of Part 1 of the Cultural Redress Schedule; but
 - (b) not including the modification or erection of a structure in or on a Te Arawa lakebed, or the attachment of a structure to a lakebed.
@@ -907,6 +952,12 @@ The Trustees of the Te Arawa Lakes Trust are not liable for an existing structur
 
 - (a) the activity has, in whole or in part, a commercial purpose; or
 - (b) any pecuniary gain results from carrying out the activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 24 October 2019, by [section 163](../2019/56-statutes-amendment-act-2019.md#LMS59133) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Public utilities
 
@@ -976,7 +1027,7 @@ If a public utility authority has a right or authorisation by or under an enactm
 
 #### 41 New commercial activities and new structures require written consent of Trustees
 
-(1) Unless the Trustees of the Te Arawa Lakes Trust first give their written consent as the owners of the Te Arawa lakebeds, no person may, on or after the settlement date,—
+(1) Unless the Trustees of the Te Arawa Lakes Trust first give their written consent as the owners of the Te Arawa lakebeds, no person may, on or after the settlement date or the inclusion date (as the case may be),—
 
 - (a) perform a commercial activity that, under an enactment or rule of law, requires the consent of the owners of a Te Arawa lakebed; or
 - (b) erect or modify a structure in or on, or attach a structure to, a Te Arawa lakebed.
@@ -987,6 +1038,12 @@ If a public utility authority has a right or authorisation by or under an enactm
 - (b) [section 39](#DLM381914) or [section 42](#DLM381919) applies to that activity or structure.
 
 (3) The Trustees of the Te Arawa Lakes Trust may impose conditions on the grant of their consent, including the imposition of a charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 24 October 2019, by [section 164](../2019/56-statutes-amendment-act-2019.md#LMS59134) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Limits as to effect of this Part
 
@@ -1041,18 +1098,30 @@ If a public utility authority has a right or authorisation by or under an enactm
 
 - (a) existing structures:
 - (b) existing commercial activities:
-- (c) public utilities that exist in or on a Te Arawa lakebed on the settlement date.
+- (c) public utilities that exist in or on a Te Arawa lakebed on the settlement date or the inclusion date (as the case may be).
 
 (2) The Crown is liable for rates payable under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) in respect of the interests listed in subsection (1) and for which the Trustees of the Te Arawa Lakes Trust would otherwise be liable as the owners of the Te Arawa lakebeds.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1)(c): amended, on 24 October 2019, by [section 165](../2019/56-statutes-amendment-act-2019.md#LMS59135) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381924"></a>
 
 #### 46 Liability of public utility authority for rates assessed
 
-A public utility authority must reimburse the Trustees of the Te Arawa Lakes Trust for rates assessed under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) in respect of a public utility that did not exist in or on a Te Arawa lakebed on the settlement date if the Trustees are—
+A public utility authority must reimburse the Trustees of the Te Arawa Lakes Trust for rates assessed under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) in respect of a public utility that did not exist in or on a Te Arawa lakebed on the settlement date or the inclusion date (as the case may be) if the Trustees are—
 
 - (a) liable for the rates assessed as the owners of the relevant Te Arawa lakebed; and
 - (b) not otherwise able to require reimbursement of those rates by charging under an enactment, as provided for by [section 38(3)(b)](#DLM381913) or [section 39(b)](#DLM381914).
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 24 October 2019, by [section 166](../2019/56-statutes-amendment-act-2019.md#LMS59136) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381925"></a>
 
@@ -1242,12 +1311,18 @@ In this subpart,—
 
 **statutory acknowledgement** means the acknowledgement made by the Crown under [section 60](#DLM381980) in relation to the statutory area, on the terms set out in this subpart
 
-**statutory area** means the Crown stratum above each Te Arawa lakebed
+**statutory area** means the Crown stratum above each Te Arawa lakebed, except the Lake Ōkaro lakebed
 
 **statutory plan**—
 
 - (a) means a **district plan**, **proposed plan**, **regional coastal plan**, **regional plan**, or **regional policy statement** as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
 - (b) includes a proposed policy statement provided for by [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 59 **statutory area**: amended, on 24 October 2019, by [section 167](../2019/56-statutes-amendment-act-2019.md#LMS59138) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM381980"></a>
 
@@ -1925,6 +2000,13 @@ The Te Arawa Maori Trust Board Order 1988 (SR 1988/96) is revoked.
 | Bed of Lake Ngāhewa | 8.8300 hectares, more or less, being Section 1 SO 338991 |  |
 | Bed of Lake Ngāpouri | 23.8700 hectares, more or less, being Section 2 SO 338993. Part *Gazette* 1988, page 2728 |  |
 | Bed of Lake Tutaeinanga | 3.9400 hectares, more or less, being Section 1 SO 338993. Part *Gazette* notice H. 641893 |  |
+| Bed of Lake Ōkaro | 31.4200 hectares, more or less, being Section 1 SO 458555. Part *Gazette* notice H. 694591 |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Bed of Lake Ōkaro: inserted, on 24 October 2019, by [section 168](../2019/56-statutes-amendment-act-2019.md#LMS59140) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM382187"></a>
 
@@ -1966,12 +2048,19 @@ The Te Arawa Maori Trust Board Order 1988 (SR 1988/96) is revoked.
 | --- | --- | --- |
 | Lake Ngāpouri | Lake Ngapouri Wildlife Management Reserve | *Gazette* 1988, page 2728 |
 | Lake Ōkareka | Lake Okareka Scenic Reserve | *Gazette* 1930, page 3616 (noted on *Gazette* Notice H. 515184) |
+| Lake Ōkaro | Lake Okaro Recreation Reserve | *Gazette* 1986, page 4682 (registered as *Gazette* Notice H. 694591) |
 | Lake Ōkataina (parts) | Lake Okataina Scenic Reserve | *Gazette* 1931, page 1685 (registered as Proclamation 8001) |
 | Lake Rerewhakaaitu (part) | Lake Rerewhakaaitu Recreation Reserve | *Gazette* 1985, page 1237 (Part *Gazette* Notice H. 581685) |
 | Lake Rotomahana (parts) | Waimangu Scenic Reserve | *Gazette* 1910, page 3825 (Part *Gazette* Notice H. 306305) |
 |  | Unnamed scenic reserve | *Gazette* 1908, page 612 |
 | Lake Tarawera (eastern part) | Lake Tarawera Scenic Reserve | *Gazette* 1974, page 13 (registered as *Gazette* Notice S. 643146) |
 | Lake Tutaeinanga | Lake Tutaeinanga Wildlife Management Reserve | *Gazette* 1986, page 458 (registered as *Gazette* Notice H. 641893) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Lake Ōkaro: inserted, on 24 October 2019, by [section 169](../2019/56-statutes-amendment-act-2019.md#LMS59142) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM382191"></a>
 
@@ -2120,6 +2209,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 44](../2019/56-statutes-amendment-act-2019.md#LMS59143)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
