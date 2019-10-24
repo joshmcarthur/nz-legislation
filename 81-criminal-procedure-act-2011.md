@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 17 October 2011
 
@@ -4344,6 +4344,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - (a) making or refusing to make an order under [section 79](#DLM3360143) (as to admissibility of evidence):
 - (b) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (which relates to the cross-examination of a complainant):
 - (c) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (which relates to the identity of a witness):
+- (ca) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (d) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
 
 1961 No 43 [s 379A(1)(aa), (e), (f), (g)](../1961/43-crimes-act-1961.md#DLM331903)
@@ -4351,6 +4352,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 215(1): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 215(2)(ca): inserted, on 24 October 2019, by [section 31](../2019/56-statutes-amendment-act-2019.md#LMS58929) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -7048,7 +7050,7 @@ A Registrar who is also a constable has no jurisdiction to exercise any power or
 (1) If a defendant is found guilty of, or pleads guilty to, an infringement offence (whether or not an infringement notice has been issued), the court—
 
 - (a) must not convict the defendant; but
-- (b) may order the defendant to pay any fine and costs and may make any other order that the court would be authorised to order or make on convicting the defendant of that offence.
+- (b) may order the defendant to pay any fine and costs and may make any other order that the court would be authorised to order or make as if the court were able to convict a defendant of the offence.
 
 (2) Every reference in this or any other Act, or in any regulation or bylaw, to a conviction for an offence is, in relation to an infringement offence, deemed to be a reference to—
 
@@ -7057,9 +7059,18 @@ A Registrar who is also a constable has no jurisdiction to exercise any power or
 
 (3) However, [sections 229](#DLM3360397), [244](#DLM3360419), and [246](#DLM3360421) do not apply to any deemed order that the defendant pay a fine and costs under [section 21(5) or (5A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
+(3A) This section applies to every infringement offence whether or not there is an express reference to a conviction in the infringement offence provision or in any provision specifying the penalty for the infringement offence.
+
 (4) Subsection (1) overrides any other provision of this Act or any other Act.
 
 1957 No 87 [s 78A](../1957/87-summary-proceedings-act-1957.md#DLM311856)
+
+<details><summary>Amendment history</summary>
+
+- Section 375(1)(b): amended, on 24 October 2019, by [section 32(1)](../2019/56-statutes-amendment-act-2019.md#LMS153223) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 375(3A): inserted, on 24 October 2019, by [section 32(2)](../2019/56-statutes-amendment-act-2019.md#LMS153223) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM3360593"></a>
 
@@ -17220,6 +17231,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 10](../2019/56-statutes-amendment-act-2019.md#LMS58930)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 5](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158727)
 
