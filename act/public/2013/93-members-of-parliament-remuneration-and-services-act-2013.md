@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 18 November 2013
 
@@ -101,6 +101,8 @@ In this Act, unless the context otherwise requires,—
 
 **authorised person** has the meaning set out in [section 46](#DLM4034621)
 
+**Chief Executive** means the Chief Executive of the Parliamentary Service
+
 **corrupt practice** has the meaning set out in [section 40](#DLM4034610)
 
 **declaration day** has the meaning set out in [section 40](#DLM4034610)
@@ -123,8 +125,6 @@ In this Act, unless the context otherwise requires,—
 - (a) a spouse or partner of the person:
 - (b) a child or stepchild of the person, if that child or stepchild is under 18 years of age:
 - (c) a dependent child of the person
-
-**General Manager** means the General Manager of the Parliamentary Service
 
 **Minister** includes every member of the Executive Council
 
@@ -153,6 +153,13 @@ In this Act, unless the context otherwise requires,—
 - (a) the payment of money or an allowance for those services; and
 - (b) any other means of meeting the travel needs or obligations of the person; and
 - (c) additional costs that are associated with, or incidental to, travel by the person that are not provided for as part of any other entitlement of the person (whether under [Part 2](#DLM4034269) or [3](#DLM4034278) or any determination or directions issued under one of those Parts).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Chief Executive**: inserted, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 5 **General Manager**: repealed, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034266"></a>
 
@@ -202,7 +209,13 @@ This Act binds the Crown.
 
 (1) The salaries and allowances under [section 8](#DLM4034270) must be determined under [section 12](../1977/110-higher-salaries-commission-act-1977.md#DLM15697) of the Remuneration Authority Act 1977, and the relevant sections of that Act apply accordingly (*see*, for example, [sections 16](../1977/110-higher-salaries-commission-act-1977.md#DLM16152) and [17A to 19](../1977/110-higher-salaries-commission-act-1977.md#DLM16161)).
 
-(2) The General Manager must ensure that a copy of the Remuneration Authority's determination under [section 8](#DLM4034270) is publicly available as soon as practicable after the General Manager receives it from the Remuneration Authority in accordance with [section 16(1)(a)(iv)](../1977/110-higher-salaries-commission-act-1977.md#DLM16152) of the Remuneration Authority Act 1977.
+(2) The Chief Executive must ensure that a copy of the Remuneration Authority's determination under [section 8](#DLM4034270) is publicly available as soon as practicable after the Chief Executive receives it from the Remuneration Authority in accordance with [section 16(1)(a)(iv)](../1977/110-higher-salaries-commission-act-1977.md#DLM16152) of the Remuneration Authority Act 1977.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034272"></a>
 
@@ -430,8 +443,14 @@ Despite anything in this Part, if a person receives a salary as head of mission 
 
 The Remuneration Authority may, at any time in the course of preparing a determination under this Part,—
 
-- (a) require the Clerk of the House of Representatives, the General Manager, the chief executive of the department responsible for Ministerial Services, any party, or any member of Parliament to provide information that it considers necessary for the purposes of making its determination:
+- (a) require the Clerk of the House of Representatives, the Chief Executive, the chief executive of the department responsible for Ministerial Services, any party, or any member of Parliament to provide information that it considers necessary for the purposes of making its determination:
 - (b) obtain advice from any professional adviser or other person whose background or experience the Authority considers may assist it in making its determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034286"></a>
 
@@ -444,9 +463,16 @@ The Remuneration Authority may, at any time in the course of preparing a determi
 - (c) the Leader of the Opposition:
 - (d) the Minister Responsible for Ministerial Services:
 - (e) the chief executive of the department responsible for Ministerial Services:
-- (f) the General Manager.
+- (f) the Chief Executive.
 
-(2) The General Manager must ensure that a copy of every determination made under [section 17](#DLM4034282) is publicly available as soon as practicable after the General Manager receives it.
+(2) The Chief Executive must ensure that a copy of every determination made under [section 17](#DLM4034282) is publicly available as soon as practicable after the Chief Executive receives it.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(f): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 20(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034287"></a>
 
@@ -454,7 +480,7 @@ The Remuneration Authority may, at any time in the course of preparing a determi
 
 (1) The Remuneration Authority must prescribe procedures for resolving issues that arise about how any provision of a determination made under [section 17](#DLM4034282) is to be interpreted or applied or is to operate, including—
 
-- (a) procedures that provide for the participation of the General Manager, in respect of issues concerning entitlements of members of Parliament, qualifying electoral candidates, or family members of those persons; and
+- (a) procedures that provide for the participation of the Chief Executive, in respect of issues concerning entitlements of members of Parliament, qualifying electoral candidates, or family members of those persons; and
 - (b) procedures that provide for the participation of the chief executive of the department responsible for Ministerial Services or the person nominated by the chief executive as his or her representative for the purposes of this section, in respect of issues concerning entitlements of Ministers or family members of Ministers; and
 - (c) procedures that are required to be followed before any issue may be referred to the Authority for final determination under subsection (3).
 
@@ -464,11 +490,18 @@ The Remuneration Authority may, at any time in the course of preparing a determi
 
 - (a) satisfy itself that all procedures for resolving that issue have been followed in accordance with subsection (1) and that it has not been possible to resolve the issue by agreement under those procedures; and
 - (b) make a final determination on the issue about how the provision of the determination is to be interpreted or applied or is to operate; and
-- (c) as soon as practicable, communicate that determination to the General Manager.
+- (c) as soon as practicable, communicate that determination to the Chief Executive.
 
 (4) This section is subject to [section 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000.
 
 1977 No 110 [s 12(1)(bb)](../1977/110-higher-salaries-commission-act-1977.md#DLM15697)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(3)(c): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034288"></a>
 
@@ -522,7 +555,13 @@ Before issuing directions under [section 23](#DLM4034290), the Speaker must—
 
 #### 25 Publication of Speaker's directions
 
-The General Manager must ensure that a copy of all directions issued by the Speaker under [section 23](#DLM4034290) are publicly available as soon as practicable after they are issued.
+The Chief Executive must ensure that a copy of all directions issued by the Speaker under [section 23](#DLM4034290) are publicly available as soon as practicable after they are issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034293"></a>
 
@@ -530,7 +569,7 @@ The General Manager must ensure that a copy of all directions issued by the Spea
 
 (1) The Speaker must prescribe procedures for resolving issues that arise about how any provision of the directions issued under [section 23](#DLM4034290) is to be interpreted or applied or is to operate, including—
 
-- (a) procedures that provide for the participation of the General Manager; and
+- (a) procedures that provide for the participation of the Chief Executive; and
 - (b) procedures that are required to be followed before an issue may be referred to the Speaker for final determination under subsection (3).
 
 (2) If it is not possible to resolve an issue by agreement under the resolution procedures prescribed under subsection (1), that issue may be referred to the Speaker for final determination.
@@ -539,9 +578,16 @@ The General Manager must ensure that a copy of all directions issued by the Spea
 
 - (a) satisfy himself or herself that all procedures for resolving that issue have been followed in accordance with subsection (1) and that it has not been possible to resolve the issue by agreement under those procedures; and
 - (b) make a final determination on the issue about how the provision of the directions is to be interpreted or applied or is to operate; and
-- (c) as soon as practicable, communicate that determination to the General Manager.
+- (c) as soon as practicable, communicate that determination to the Chief Executive.
 
 (4) This section is subject to [section 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 26(3)(c): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Services determined by Minister Responsible for Ministerial Services
 
@@ -595,16 +641,25 @@ The chief executive of the department responsible for Ministerial Services must 
 - (a) a member of Parliament is entitled to an accommodation service under a determination made by the Remuneration Authority under [section 17(1)(a)](#DLM4034282) or a family member of a member of Parliament is entitled to a travel service under a determination made by the Authority under [section 17(1)(c)](#DLM4034282); and
 - (b) the cost of doing the activity in a different way is less than the cost of the entitlement under that determination.
 
-(2) If this section applies, the General Manager may, at the request of the member of Parliament, approve the conversion of the entitlement into a right to receive a service costing a lesser amount.
+(2) If this section applies, the Chief Executive may, at the request of the member of Parliament, approve the conversion of the entitlement into a right to receive a service costing a lesser amount.
 
-(3) Before granting approval under subsection (2), the General Manager must be satisfied that the service costing the lesser amount is for a parliamentary purpose and that the cost of the service represents a fair value for the service provided.
+(3) Before granting approval under subsection (2), the Chief Executive must be satisfied that the service costing the lesser amount is for a parliamentary purpose and that the cost of the service represents a fair value for the service provided.
 
-(4) The General Manager must inform the Remuneration Authority in writing of any conversion relating to a service determined by the Authority under [section 17(1)(a) or (c)](#DLM4034282) that the General Manager approves under this section.
+(4) The Chief Executive must inform the Remuneration Authority in writing of any conversion relating to a service determined by the Authority under [section 17(1)(a) or (c)](#DLM4034282) that the Chief Executive approves under this section.
 
 (5) Subsections (1) to (4) apply, with all necessary modifications, to—
 
-- (a) entitlements to accommodation services of Ministers and travel services of family members of Ministers under a determination made by the Remuneration Authority under [section 17(1)(b) or (c)](#DLM4034282) and entitlements to travel services of Ministers under a determination made by the Minister Responsible for Ministerial Services under [section 27](#DLM5224500) as if, for every reference to the General Manager, there were substituted a reference to the chief executive of the department responsible for Ministerial Services or the person nominated by the chief executive as his or her representative for the purposes of this section; and
+- (a) entitlements to accommodation services of Ministers and travel services of family members of Ministers under a determination made by the Remuneration Authority under [section 17(1)(b) or (c)](#DLM4034282) and entitlements to travel services of Ministers under a determination made by the Minister Responsible for Ministerial Services under [section 27](#DLM5224500) as if, for every reference to the Chief Executive, there were substituted a reference to the chief executive of the department responsible for Ministerial Services or the person nominated by the chief executive as his or her representative for the purposes of this section; and
 - (b) entitlements to services under directions issued by the Speaker under [section 23](#DLM4034290).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 31(3): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 31(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 31(5)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034296"></a>
 
@@ -635,7 +690,7 @@ The chief executive of the department responsible for Ministerial Services must 
 
 #### 33 Quarterly reports on travel and accommodation expenses
 
-(1) The General Manager must, as soon as practicable after the end of each quarter, prepare and make publicly available a report setting out, in respect of each member of Parliament and each party,—
+(1) The Chief Executive must, as soon as practicable after the end of each quarter, prepare and make publicly available a report setting out, in respect of each member of Parliament and each party,—
 
 - (a) the total expenses incurred against the appropriation in [section 22(1)](#DLM4034288) to provide each category of travel service and accommodation service determined by the Remuneration Authority under [section 17](#DLM4034282); and
 - (b) the total expenses incurred to provide each category of travel service directed by the Speaker under [section 23(1)(a)](#DLM4034290); and
@@ -646,6 +701,12 @@ The chief executive of the department responsible for Ministerial Services must 
 
 - (a) the total expenses incurred against the appropriation in [section 22(2)](#DLM4034288) to provide each category of accommodation service determined by the Remuneration Authority under [section 17](#DLM4034282); and
 - (b) the total expenses incurred to provide each category of travel service determined by the Minister Responsible for Ministerial Services under [section 27](#DLM5224500).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Services in respect of official inter-parliamentary relations programme
 
@@ -781,7 +842,7 @@ refer to section 2(1). sections 39 to 42 come into force on 1 July 2014.
 
 (1) The Remuneration Authority must prescribe procedures for resolving issues that arise about a person's eligibility for travel entitlements under [section 39](#DLM4034609) or how any provision of [Schedule 2](#DLM4034661) is to be interpreted or applied or is to operate, including—
 
-- (a) procedures that provide for the participation of the General Manager; and
+- (a) procedures that provide for the participation of the Chief Executive; and
 - (b) procedures that are required to be followed before any issue may be referred to the Authority for final determination under subsection (3).
 
 (2) If it is not possible to resolve an issue by agreement under the resolution procedures prescribed under subsection (1), that issue may be referred to the Remuneration Authority for final determination.
@@ -790,7 +851,14 @@ refer to section 2(1). sections 39 to 42 come into force on 1 July 2014.
 
 - (a) on receiving a referral under subsection (2), satisfy itself that all procedures for resolving that issue have been followed in accordance with subsection (1) and that it has not been possible to resolve the issue by agreement under those procedures; and
 - (b) make a final determination on the issue about the person's eligibility for travel entitlements or how the provision of[Schedule 2](#DLM4034661)is to be interpreted or applied or is to operate; and
-- (c) as soon as practicable, communicate that determination to the General Manager.
+- (c) as soon as practicable, communicate that determination to the Chief Executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 41(3)(c): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM4034614"></a>
 
@@ -878,7 +946,7 @@ A statement setting out, in respect of each former member of Parliament and his 
 (2) In this section, **authorised person** means,—
 
 - (a) in relation to an annuity under [section 43(1)(b)](#DLM4034616), a person who has been authorised to make decisions under this section by the Minister Responsible for Ministerial Services; and
-- (b) in relation to a payment made under [section 45(2) or (3)](#DLM4034619), the General Manager.
+- (b) in relation to a payment made under [section 45(2) or (3)](#DLM4034619), the Chief Executive.
 
 (3) An authorised person must pay, or arrange for the payment of, an annuity or payment referred to in this section in accordance with any decision made by the authorised person under subsection (1).
 
@@ -894,6 +962,7 @@ A statement setting out, in respect of each former member of Parliament and his 
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 46(6): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 46(7): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
@@ -1489,6 +1558,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37): [Part 2](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75394)
 
