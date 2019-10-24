@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 15 October 1981
 
@@ -642,16 +642,13 @@ Where any association (whether incorporated or unincorporated) is guilty of an o
 
 #### 26A Power to amend Schedule 2A
 
-The Governor-General may, from time to time, by Order in Council,—
-
-- (a) amend [Schedule 2A](#DLM52266) by adding, omitting, or amending the specification or description of any emblem, word, or name:
-- (b) revoke [Schedule 2A](#DLM52266) or a Part of Schedule 2A and substitute a new Schedule 2A or a new Part of Schedule 2A.
-
 <details><summary>Amendment history</summary>
 
-- Section 26A: inserted, on 19 December 1998, by [section 4](../1998/121-flags-emblems-and-names-protection-amendment-act-1998.md#DLM19324) of the Flags, Emblems, and Names Protection Amendment Act 1998 (1998 No 121).
+- Section 26A: repealed, on 24 October 2019, by [section 59](../2019/56-statutes-amendment-act-2019.md#LMS58976) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM52254"></a>
 
@@ -881,6 +878,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 59](../2019/56-statutes-amendment-act-2019.md#LMS58976)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
