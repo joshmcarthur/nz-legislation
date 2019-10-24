@@ -9,9 +9,9 @@ assent: "1965-10-05"
 
 # Winston Churchill Memorial Trust Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 24 October 2019
 
 **Assent:** 6 October 1965
 
@@ -23,13 +23,35 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Department of Internal Affairs.
 
-An Act to establish the Winston Churchill Memorial Trust Fund, to constitute a Board to administer the Fund, and to make provision with respect to the Fund
+Title
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 24 October 2019, by [section 178](../2019/56-statutes-amendment-act-2019.md#LMS59158) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM373165"></a>
 
 #### 1 Short Title
 
 This Act may be cited as the Winston Churchill Memorial Trust Act 1965.
+
+<a id="LMS273125"></a>
+
+#### 1A Purpose
+
+The purpose of this Act is to establish and maintain a trust fund in order to benefit—
+
+- (a) occupations, callings, trades, businesses, and professions carried on (or intended to be carried on) in New Zealand:
+- (b) New Zealand generally:
+- (c) the Commonwealth as a beneficial influence in world affairs.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 24 October 2019, by [section 179](../2019/56-statutes-amendment-act-2019.md#LMS59160) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM373166"></a>
 
@@ -207,9 +229,16 @@ No act or proceedings of the Board, or of any committee thereof, or of any perso
 
 - (a) to administer the Winston Churchill Memorial Trust Fund in accordance with this Act:
 - (b) to consider applications for payments from the Fund and to determine those persons to whom grants, awards, or fellowships are to be made under this Act:
+- (ba) to increase public awareness of the Fund and to promote the other functions of the Board and the purpose of this Act:
 - (c) to exercise such functions as may be lawfully conferred on it by or under this or any other Act or otherwise howsoever.
 
 (2) The Board shall have all such powers, rights, and authorities as may be necessary or expedient to enable it to carry out its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(ba): inserted, on 24 October 2019, by [section 180](../2019/56-statutes-amendment-act-2019.md#LMS59161) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Establishment of Fund and financial provisions
 
@@ -274,9 +303,12 @@ provided that, notwithstanding any rule of law or equity to the contrary, the Bo
 
 #### 18 Authorised expenditure
 
-(1) Subject to the provisions of this Act, the Board may apply the income of the fund in such manner beneficial to the community as the Board thinks fit for all or any of the following purposes:
+(1) Subject to the provisions of this Act, the Board may apply the income of the Fund in such manner beneficial to the community as the Board thinks fit for all or any of the following purposes:
 
 - (a) the making of grants or awards or the provision of fellowships to qualified persons who will, in the opinion of the Board, contribute to the general advancement of any occupation, calling, trade, business, or profession carried on or intended to be carried on in New Zealand, or to the benefit in general of New Zealand, or to the maintenance or advancement of the Commonwealth as a beneficial influence in world affairs:
+- (aa) the payment of reasonable costs incurred in—
+  - (i) increasing public awareness of the Fund; and
+  - (ii) promoting the functions of the Board and the purpose of this Act:
 - (b) the payment of the costs of administration of the affairs of the Board, including its committees and agencies and the provision of office accommodation.
 
 (2) No person shall be qualified to receive any benefit under paragraph (a) of subsection (1) unless he is—
@@ -287,6 +319,8 @@ provided that, notwithstanding any rule of law or equity to the contrary, the Bo
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 24 October 2019, by [section 181(1)](../2019/56-statutes-amendment-act-2019.md#LMS59162) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 18(1)(aa): inserted, on 24 October 2019, by [section 181(2)](../2019/56-statutes-amendment-act-2019.md#LMS59162) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 18(2)(ab): inserted, on 16 December 1988, by section 2 of the Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220).
 
 </details>
@@ -415,13 +449,25 @@ The Board shall be exempt from the payment of land tax and income tax.
 
 (1) The Board is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There may be paid to the members of the Board and of any committee appointed by the Board out of the funds of the Board, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+(2) There may be paid to the members of the Board and of any committee appointed by the Board out of the Fund travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 24 October 2019, by [section 182](../2019/56-statutes-amendment-act-2019.md#LMS59163) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM373406"></a>
 
 #### 25 Unauthorised expenditure
 
-The Board may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than 100 pounds.
+The Board may, in any financial year, expend out of the Fund for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than 100 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 24 October 2019, by [section 183](../2019/56-statutes-amendment-act-2019.md#LMS65391) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -503,6 +549,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 47](../2019/56-statutes-amendment-act-2019.md#LMS59164)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
