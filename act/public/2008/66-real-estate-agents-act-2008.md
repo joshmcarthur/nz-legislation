@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 16 September 2008
 
@@ -1498,7 +1498,7 @@ If, under [section 91(a)](#DLM1152076), a Committee lays before the Disciplinary
   - (i) to rectify, at his or her or its own expense, any error or omission; or
   - (ii) where it is not practicable to rectify the error or omission, to take steps to provide, at his or her or its own expense, relief, in whole or in part, from the consequences of the error or omission:
 - (g) order the licensee to pay to the Authority a fine not exceeding $10,000 in the case of an individual or $20,000 in the case of a company:
-- (h) order the licensee, or the agent for whom the person complained about works, to make his or her or its business available for inspection or take advice in relation to management from persons specified in the order:
+- (h) order the licensee, or the agent for whom the person complained about works, to make his or her or its business (including any records, accounts, and assets) available for inspection or take advice in relation to management from persons specified in the order:
 - (i) order the licensee to pay the complainant any costs or expenses incurred in respect of the inquiry, investigation, or hearing by the Committee.
 
 (2) An order under this section may be made on and subject to any terms and conditions that the Committee thinks fit.
@@ -1507,6 +1507,7 @@ If, under [section 91(a)](#DLM1152076), a Committee lays before the Disciplinary
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1)(h): amended, on 24 October 2019, by [section 119](../2019/56-statutes-amendment-act-2019.md#LMS59068) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 93(1)(h): amended, on 14 November 2018, by [section 233(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374537) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -3127,6 +3128,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 34](../2019/56-statutes-amendment-act-2019.md#LMS59069)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 16](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374532)
 
