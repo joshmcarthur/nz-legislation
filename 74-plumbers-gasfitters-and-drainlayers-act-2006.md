@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 4 December 2006
 
@@ -2465,7 +2465,18 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 
 (2) Each member is appointed for a term of 3 years or any shorter term as is specified in the notice of appointment, and may be reappointed from time to time, but no person is eligible to be a member for more than 9 consecutive years.
 
+(3) A member continues in office despite the expiry of his or her term of office until—
+
+- (a) a successor is appointed; or
+- (b) the member is reappointed.
+
 1976 No 69 [s 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 135(3): inserted, on 24 October 2019, by [section 108](../2019/56-statutes-amendment-act-2019.md#LMS59040) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM397742"></a>
 
@@ -2771,22 +2782,25 @@ The Board must provide the annual report for a financial year to the Minister as
 
 #### 153 Board to publish reports
 
-(1) The Board must, as soon as practicable after giving the annual report to the Minister under [section 152](#DLM397758),—
+As soon as practicable after giving a report to the Minister under [section 152](#DLM397758), the Board must make the report publicly available on an Internet site maintained by or on behalf of the Board.
 
-- (a) publicly notify that the report has been given to the Minister and where copies of the report may be inspected and purchased; and
-- (b) make copies of the report available to the public at the place set out in the public notification, on request, for inspection free of charge and for purchase at a reasonable cost.
+<details><summary>Amendment history</summary>
 
-(2) In this section, **publicly notify** means publish a notice—
+- Section 153: replaced, on 24 October 2019, by [section 109](../2019/56-statutes-amendment-act-2019.md#LMS59042) of the Statutes Amendment Act 2019 (2019 No 56).
 
-- (a) in 1 or more daily newspapers circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (b) in the *Gazette*; and
-- (c) on an Internet website maintained by or on behalf of the Board so that it is available at all reasonable times.
+</details>
 
 <a id="DLM397761"></a>
 
 #### 154 Annual reports to be presented to House of Representatives
 
-The Minister must present a copy of the annual report given to him or her under [section 152](#DLM397758) to the House of Representatives no later than 12 sitting days after the date on which the Minister receives that report.
+The Minister must present a copy of the annual report given to him or her under [section 152](#DLM397758) to the House of Representatives no later than 10 sitting days after the date on which the Minister receives that report.
+
+<details><summary>Amendment history</summary>
+
+- Section 154: amended, on 24 October 2019, by [section 110](../2019/56-statutes-amendment-act-2019.md#LMS59043) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM397762"></a>
 
@@ -3720,6 +3734,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 31](../2019/56-statutes-amendment-act-2019.md#LMS59044)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
