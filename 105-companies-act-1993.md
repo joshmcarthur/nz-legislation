@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 28 September 1993
 
@@ -320,18 +320,27 @@ and **related company** has a corresponding meaning.
   - (i) the place of business in New Zealand of the overseas company; or
   - (ii) if the overseas company has more than 1 place of business in New Zealand, the principal place of business in New Zealand of the overseas company.
 
-(3) However, subsections (1) and (2) do not apply to the public notice required to be given by the Registrar under [sections 319(1)(c)](#DLM322833), [320(1)](#DLM322841), [328(3)(a)](#DLM322855), [341(4)(b)](#DLM322877), and [360A(2)(b)](#DLM323204).
+(3) However, subsections (1) and (2) do not apply to the public notice required to be given—
 
-(4) The public notice required to be given by the Registrar under the provisions referred to in subsection (3) must be given by publishing the notice in at least 1 issue of the *Gazette*.
+- (a) by the Registrar under [sections 319(1)(c)](#DLM322833), [320(1)](#DLM322841), [328(3)(a)](#DLM322855), [341(4)(b)](#DLM322877), and [360A(2)(b)](#DLM323204); and
+- (b) by the Secretary to the Treasury under [section 324(3)](#DLM322850).
+
+(4) The public notice required to be given by the Registrar under the provisions referred to in subsection (3)(a) must be given by publishing the notice in at least 1 issue of the *Gazette*.
 
 (5) The Registrar must ensure that a copy of the notice referred to in subsection (4) is available on an Internet site maintained by or on behalf of the Registrar, at all reasonable times, for a period of not less than 20 working days.
 
+(6) The public notice required to be given by the Secretary to the Treasury under the provision referred to in subsection (3)(b) must be given by publishing the notice in at least 1 issue of the *Gazette*.
+
+(7) The Secretary to the Treasury must ensure that a copy of the notice referred to in subsection (6) is available on an Internet site maintained by or on behalf of the Treasury, at all reasonable times, for a period of not less than 20 working days.
+
 <details><summary>Amendment history</summary>
 
-- Section 3(3): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
-- Section 3(3): amended, on 30 May 2017, by [section 13](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971651) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 3(3): replaced, on 24 October 2019, by [section 23(1)](../2019/56-statutes-amendment-act-2019.md#LMS58911) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3(4): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(4): amended, on 24 October 2019, by [section 23(2)](../2019/56-statutes-amendment-act-2019.md#LMS58911) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3(5): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(6): inserted, on 24 October 2019, by [section 23(3)](../2019/56-statutes-amendment-act-2019.md#LMS58911) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3(7): inserted, on 24 October 2019, by [section 23(3)](../2019/56-statutes-amendment-act-2019.md#LMS58911) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -12483,6 +12492,8 @@ to a person who sent or delivered to the Registrar a request that the company be
 
 (3) The Secretary to the Treasury must, forthwith on becoming aware of the vesting of the property, give public notice of the vesting, setting out the name of the former company and particulars of the property.
 
+(3A) However, subsection (3) does not apply to the extent that the property is rights under a security or charge and the Secretary to the Treasury is satisfied that all amounts and all other obligations secured by the security or charge are paid, performed, or otherwise discharged.
+
 (4) Where property is vested in the Crown under this section, a person who would have been entitled to receive all or part of the property, or payment from the proceeds of its realisation, if it had been in the hands of the company immediately before the removal of the company from the New Zealand register, or any other person claiming through that person, may apply to the court for an order—
 
 - (a) vesting all or part of the property in that person; or
@@ -12499,6 +12510,7 @@ to a person who sent or delivered to the Registrar a request that the company be
 
 <details><summary>Amendment history</summary>
 
+- Section 324(3A): inserted, on 24 October 2019, by [section 24](../2019/56-statutes-amendment-act-2019.md#LMS58912) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 324(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -16292,6 +16304,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 7](../2019/56-statutes-amendment-act-2019.md#LMS58913)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 1 subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
 
