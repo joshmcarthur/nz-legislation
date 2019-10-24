@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2019-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 26 July 1989
 
@@ -1053,7 +1053,10 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 (2) End-of-year performance information on an appropriation must be provided,—
 
-- (a) for a multi-category appropriation, by the appropriation administrator; and
+- (a) for a multi-category appropriation,—
+  - (i) by a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company if the resources from that appropriation are used by that entity, organisation, or company only; or
+  - (ii) by a department if, in accordance with a direction under [section 7C(2)(c)(i)](#DLM5467903), the resources from that appropriation are used by that department only; or
+  - (iii) by the appropriation administrator, in any other case; and
 - (b) for an appropriation described in subsection (3), by the appropriation Minister; and
 - (c) for any other appropriation, by a department, a departmental agency, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
@@ -1062,6 +1065,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15C(2)(a): replaced, on 24 October 2019, by [section 114](../2019/56-statutes-amendment-act-2019.md#LMS59058) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 15C(2)(c): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 15C(3): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
 
@@ -1963,7 +1967,7 @@ All financial statements and forecast financial statements included in reports a
 
 - (a) relate to a period of at least 40 consecutive financial years commencing with the financial year in which the statement is prepared; and
 - (b) be accompanied by—
-  - (i) a statement of responsibility signed by the Secretary stating that the Treasury has, in preparing the statement under subsection (1), used its best professional judgments about the risks and the outlook; and
+  - (i) a statement of responsibility signed by the Secretary stating that the Treasury has, in preparing the statement under subsection (1), used its best professional judgements about the risks and the outlook; and
   - (ii) a statement of all significant assumptions underlying any projections included in the statement under subsection (1).
 
 <details><summary>Amendment history</summary>
@@ -2244,7 +2248,7 @@ All financial statements and forecast financial statements included in reports a
 
 (3) The statement referred to in subsection (2)(b) must be accompanied by a statement that the economic and fiscal update has been prepared by the Treasury—
 
-- (a) using its best professional judgments; and
+- (a) using its best professional judgements; and
 - (b) on the basis of economic and fiscal information available to it before the day on which the contents of the update or the relevant aspect of the update were finalised.
 
 <details><summary>Amendment history</summary>
@@ -3485,6 +3489,38 @@ A department's annual report must include—
 
 </details>
 
+<a id="LMS272449"></a>
+
+### Subpart 1A Special requirements for end-of-year performance information
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 24 October 2019, by [section 115](../2019/56-statutes-amendment-act-2019.md#LMS59062) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS272448"></a>
+
+#### 45LA End-of-year performance information for newly established performance reporters
+
+(1) The Minister may (at the Minister’s discretion) exempt a performance reporter from the obligation to provide end-of-year performance information under [section 19A](#DLM6184287) if the performance reporter—
+
+- (a) was established during the last 4 months of a financial year; and
+- (b) is identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for the financial year.
+
+(2) A performance reporter that is exempted under subsection (1) must, after the end of the performance reporter’s first full financial year, provide the end-of-year performance information required by [section 19C](#DLM6184290) in respect of the period—
+
+- (a) starting from the date on which the performance reporter is established; and
+- (b) ending at the end of the performance reporter’s first full financial year.
+
+(3) In this section, **performance reporter** has the meaning given in [section 19A(1)](#DLM6184287).
+
+<details><summary>Amendment history</summary>
+
+- Section 45LA: inserted, on 24 October 2019, by [section 115](../2019/56-statutes-amendment-act-2019.md#LMS59062) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM162719"></a>
 
 ### Subpart 2 Application of Crown Entities Act 2004 to Schedule 4 organisations
@@ -3552,7 +3588,7 @@ A department's annual report must include—
 
 #### 45O Special provisions relating to Reserves Boards
 
-(1) Despite [section 45M(2)](#DLM162721), [section 150(3) and (4)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Reserves Board (as defined by [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) and accordingly, the Minister of Conservation is not required to present the annual financial statements of a Reserves Board to the House of Representatives.
+(1) Despite [section 45M(1A)](#DLM162721), [section 150(3) and (4)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Reserves Board (as defined by [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) and accordingly, the Minister of Conservation is not required to present the annual financial statements of a Reserves Board to the House of Representatives.
 
 (2) The Minister of Conservation must, in each year, send to each member of Parliament copies of the annual financial statements of a Reserves Board that manages a reserve in the member's electoral district.
 
@@ -3563,6 +3599,7 @@ A department's annual report must include—
 <details><summary>Amendment history</summary>
 
 - Section 45O: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45O(1): amended, on 24 October 2019, by [section 116](../2019/56-statutes-amendment-act-2019.md#LMS59063) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -6029,25 +6066,29 @@ This Part is repealed 4 years after the commencement date.
 
 **Note**: A tick alongside the name of an organisation means that the section of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears above the tick applies to that organisation.
 
-| **Name or description of organisation** | **SOI**<br>**139** | **Annual report**<br>**150** | **SP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
-| Asia New Zealand Foundation |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Game Animal Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
-| the Māori Trustee |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| National Pacific Radio Trust |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Game Bird Habitat Trust Board |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
-| New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
-| Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
-| Pacific Co-operation Foundation |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Pacific Island Business Development Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Te Ariki trust |  |  |  |  |  |  |  |  |
+| **Name or description of organisation** | **SOI**<br>**139** | **SPE**<br>**149C** | **Annual report**<br>**150** | **SP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |  |
+| Asia New Zealand Foundation |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Game Animal Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
+| the Māori Trustee |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| National Pacific Radio Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Fish and Game Council and Fish and Game Councils |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Game Bird Habitat Trust Board |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Government Property Corporation |  |  |  |  |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
+| New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |  |
+| Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |  |
+| Pacific Co-operation Foundation |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Pacific Island Business Development Trust |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Te Ariki trust |  |  |  |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 24 October 2019, by [section 117(1)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4: amended, on 24 October 2019, by [section 117(2)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4: amended, on 24 October 2019, by [section 117(3)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4: amended, on 24 October 2019, by [section 117(4)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87022) of the Public Finance (Leadership Development Centre Trust) Order 2018 (LI 2018/171).
 - Schedule 4: amended, on 30 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298056) of the Public Finance (National Pacific Radio Trust) Order 2017 (LI 2017/129).
 - Schedule 4: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
@@ -6271,6 +6312,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 33](../2019/56-statutes-amendment-act-2019.md#LMS59065)
 
 [Public Finance (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md#LMS259609) (LI 2019/239)
 
