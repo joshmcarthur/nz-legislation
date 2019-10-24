@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 21 December 2004
 
@@ -3795,23 +3795,37 @@ The Archives Act 1957 applies to a Crown entity that is a government office for 
 
 #### 182 Existing members exempt from qualification requirements
 
-Every member of a statutory entity or Crown entity company or a Crown entity subsidiary in office at the commencement of this section may continue in office for the remainder of his or her current term of office as if [sections 30](#DLM329956) and [89](#DLM330330) had not been enacted.
+<details><summary>Amendment history</summary>
+
+- Section 182: repealed, on 24 October 2019, by [section 38](../2019/56-statutes-amendment-act-2019.md#LMS58939) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330593"></a>
 
 #### 183 Term of office of existing members other than ex officio members
 
-Every member of a statutory entity (other than an ex officio member) in office at the commencement of this section may continue in office for the remainder of his or her current term of office as if [section 32(1)](#DLM329959) had not been enacted.
+<details><summary>Amendment history</summary>
+
+- Section 183: repealed, on 24 October 2019, by [section 39](../2019/56-statutes-amendment-act-2019.md#LMS58940) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330594"></a>
 
 #### 184 Term of office of existing ex officio members
 
-(1) Every ex officio member of a statutory entity (other than the Secretary for Justice who is an ex officio member of the Electoral Commission) who is in office at the date of commencement of this section ceases to be a member on that date.
+<details><summary>Amendment history</summary>
 
-(2) An ex officio member is not entitled to any compensation or other payment or benefit relating to his or her ceasing to be an ex officio member under this section.
+- Section 184: repealed, on 24 October 2019, by [section 40](../2019/56-statutes-amendment-act-2019.md#LMS58941) of the Statutes Amendment Act 2019 (2019 No 56).
 
-(3) In this section and [sections 183](#DLM330593), [185](#DLM330595), and [186](#DLM330596), an **ex officio member** is a member who holds office as a member because he or she is a representative of any part of the Public Service.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330595"></a>
 
@@ -3825,7 +3839,13 @@ Every chairperson and deputy chairperson of a statutory entity (other than an ex
 
 (1) Every committee that exists at the commencement of this section continues in existence under this Act until it is disestablished under this Act.
 
-(2) Every member of the committee (other than an ex officio member) who is in office at that date continues in office under this Act until the person is removed under this Act or his or her term of office expires.
+(2) Every member of the committee (other than a member who holds office because the person is a representative of any part of the Public Service) who is in office at that date continues in office under this Act until the person is removed under this Act or his or her term of office expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 186(2): amended, on 24 October 2019, by [section 41](../2019/56-statutes-amendment-act-2019.md#LMS58942) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM330597"></a>
 
@@ -3894,20 +3914,25 @@ The commencement of this Act does not affect the completion of a matter or thing
 
 #### 195 Existing bank accounts
 
-There is a period of grace of 6 months after [section 158](#DLM330562) comes into force during which—
+<details><summary>Amendment history</summary>
 
-- (a) a Crown entity must continue to comply with [section 24](../1989/44-public-finance-act-1989.md#DLM161643) of the Public Finance Act 1989, and (or, as the case may be, or) its entity's Act (if relevant), as if this Act and the [Public Finance Amendment Act 2004](113-public-finance-amendment-act-2004.md#DLM327268) had not been passed; and
-- (b) neither [section 158](#DLM330562), nor any amendment of an entity's Act in relation to bank accounts in [Schedule 6](#DLM1928304) of this Act, apply to a Crown entity.
+- Section 195: repealed, on 24 October 2019, by [section 42](../2019/56-statutes-amendment-act-2019.md#LMS58943) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331106"></a>
 
 #### 196 Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005
 
-(1) This section applies to the period between the date on which this section comes into force and the start of 1 April 2005 (which is the date on which the new rules in [sections 160 to 164](#DLM330565) relating to securities, borrowing, guarantees, indemnities, and derivative transactions apply) (the **transitional period**).
+<details><summary>Amendment history</summary>
 
-(2) The rules relating to securities, borrowing, guarantees, indemnities, and derivative transactions that would have applied if this Act and the [Public Finance Amendment Act 2004](113-public-finance-amendment-act-2004.md#DLM327268) had not been enacted continue to apply during the transitional period.
+- Section 196: repealed, on 24 October 2019, by [section 43](../2019/56-statutes-amendment-act-2019.md#LMS58944) of the Statutes Amendment Act 2019 (2019 No 56).
 
-(3) Therefore, for example, the Crown entity must comply, during the transitional period, with the rules relating to those things that were in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) or the entity's Act, as the case may be, immediately before the commencement of this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331107"></a>
 
@@ -4995,6 +5020,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 12](../2019/56-statutes-amendment-act-2019.md#LMS58945)
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617)
 
