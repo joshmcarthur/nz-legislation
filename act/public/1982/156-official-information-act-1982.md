@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 17 December 1982
 
@@ -737,7 +737,19 @@ has a right to and shall, on request made under this subsection, be given access
 
 #### 22 Right of access to internal rules affecting decisions
 
-(1) Subject to [section 6(a) to (d)](#DLM65366), [section 7](#DLM65368), [section 9(2)(a), (b), (ba), (i), and (j)](#DLM65371), and [section 10](#DLM65377) and to subsections (2) and (6), every person has a right to and shall, on request made under this section, be given access to any document (including a manual) which is held by a department or Minister of the Crown or organisation and which contains policies, principles, rules, or guidelines in accordance with which decisions or recommendations are made in respect of any person or body of persons in his or its personal capacity.
+(1) On a request made under this section, a person has a right to, and must be given access to, any document (including a manual) that—
+
+- (a) is held by a department, a Minister of the Crown, or an organisation; and
+- (b) contains policies, principles, rules, or guidelines in accordance with which decisions or recommendations are made in respect of any person or body of persons in their personal capacity.
+
+(1A) Subsection (1) is subject to—
+
+- (a) subsection (2):
+- (b) subsection (6):
+- (c) [section 6(a) to (d)](#DLM65366):
+- (d) [section 7](#DLM65368):
+- (e) [section 9(2)(a), (b), (ba), (i), and (j)](#DLM65371) (to the extent that there is no countervailing public interest in making the information available):
+- (f) [section 10](#DLM65377).
 
 (2) The right conferred by subsection (1) may be exercised only by—
 
@@ -749,9 +761,9 @@ has a right to and shall, on request made under this subsection, be given access
 
 (3) [Sections 12(2) and (3)](#DLM65382), [13 to 15A](#DLM65385), and [19](#DLM65608) shall apply, with all necessary modifications, to a request made under subsection (1).
 
-(4) Where, by virtue of any of the provisions of [section 6(a) to (d)](#DLM65366), [section 7](#DLM65368), [section 9(2)(a), (b), (ba), (i), and (j)](#DLM65371), there is good reason for withholding some of the information contained in a document to which subsection (1) relates, the department or Minister of the Crown or organisation shall, unless it is impracticable to do so, either—
+(4) If there is good reason under subsection (1A)(c), (d), or (e) for withholding some of the information contained in a document referred to in subsection (1), the department, Minister of the Crown, or organisation must, unless it is impracticable to do so,—
 
-- (a) make a copy of that document available with such deletions or alterations as are necessary; or
+- (a) make a copy of that document available with any deletions or alterations that are necessary; or
 - (b) provide another document stating the substance and effect of the document except as it relates to the information withheld.
 
 (5) Where a document is made available under subsection (4), the department or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to the applicant—
@@ -766,9 +778,10 @@ has a right to and shall, on request made under this subsection, be given access
 
 <details><summary>Amendment history</summary>
 
-- Section 22(1): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 22(1): replaced, on 24 October 2019, by [section 100(1)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 22(1A): inserted, on 24 October 2019, by [section 100(1)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 22(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 22(4): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 22(4): replaced, on 24 October 2019, by [section 100(2)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 22(5)(b): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(6): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
@@ -1899,6 +1912,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 28](../2019/56-statutes-amendment-act-2019.md#LMS59033)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
