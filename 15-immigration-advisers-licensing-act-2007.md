@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 4 May 2007
 
@@ -926,8 +926,14 @@ The following orders for disciplinary sanctions made by the Tribunal under [sect
 
 (3) If the Tribunal decides to suspend the licence, the Tribunal must—
 
-- (a) include in the notice under subsection (1)(d) the grounds for the decision, the date on which the suspension takes effect, and the period or duration of the suspension; and
+- (a) include in the notice under subsection (2)(d) the grounds for the decision, the date on which the suspension takes effect, and the period or duration of the suspension; and
 - (b) specify in the notice the right of the licensee to appeal to the District Court under [section 81](#DLM407394).
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3)(a): amended, on 24 October 2019, by [section 71](../2019/56-statutes-amendment-act-2019.md#LMS156043) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM407361"></a>
 
@@ -1977,6 +1983,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 21](../2019/56-statutes-amendment-act-2019.md#LMS148861)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 9](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374316)
 
