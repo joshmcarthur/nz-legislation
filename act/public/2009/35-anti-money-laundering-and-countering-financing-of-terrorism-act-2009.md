@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 16 October 2009
 
@@ -1368,11 +1368,12 @@ Information obtained by a third party conducting customer due diligence under [s
 (2) Subsection (1) does not apply to a facility—
 
 - (a) that has a number or other identifier allocated to it and the customer and any person who is authorised to act on behalf of the customer in respect of the facility has had their identity verified in accordance with the relevant customer due diligence requirements; or
-- (b) that has been set up for the Commissioner or for the New Zealand Security Intelligence Service for law enforcement purposes.
+- (b) that has been set up for the Commissioner or for the New Zealand Security Intelligence Service or for the Government Communications Security Bureau for law enforcement purposes.
 
 <details><summary>Amendment history</summary>
 
 - Section 38(2)(a): amended, on 12 December 2012, by [section 5](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989303) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 38(2)(b): amended, on 24 October 2019, by [section 4](../2019/56-statutes-amendment-act-2019.md#LMS58872) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -3129,6 +3130,8 @@ In this subpart, unless the context otherwise requires,—
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM2141025"></a>
 
 #### 123 Occupier entitled to be present during search
@@ -3483,6 +3486,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
 - (g) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (h) [Parts 1 to 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920828) of the Intelligence and Security Act 2017:
+- (ha) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
 - (i) the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (j) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
 - (k) the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
@@ -3506,6 +3510,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 140(2): replaced, on 11 August 2017, by [section 52(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -4195,7 +4200,7 @@ Despite [section 25](../2017/35-anti-money-laundering-and-countering-financing-o
 - (a) a reporting entity must comply with [sections 40](#DLM2140892), [41](#DLM2140893), and [43 to 48](#DLM2140896) (as they read before the commencement of [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act) (which relate to suspicious transaction reports); and
 - (b) a reporting entity and any other person may rely on [section 42](#DLM2140894) of the principal Act (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act); and
 - (c) a reporting entity must not comply with [sections 39A](#DLM7407616), [41](#DLM2140893), and [43 to 48](#DLM2140896) (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act); and
-- (d) for the purposes of giving effect to paragraphs (a) and (c), [section 42](#DLM2140894) (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act) and sections [139](#DLM2141043), [140](#DLM2141044), [142](#DLM2141047), [143](#DLM2141048), [144](#DLM2141049), [145](#DLM2141050), [146](#DLM2141051), [147](#DLM2141052), [148](#DLM2141053), [153](#DLM2141061), and [154](#DLM2141062) (as amended or inserted by [sections 50 to 61](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the 2017 Act) apply with any necessary modifications; and
+- (d) for the purposes of giving effect to paragraphs (a) and (c), [section 42](#DLM2140894) (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act) and [sections 139](#DLM2141043), [140](#DLM2141044), [142](#DLM2141047), [143](#DLM2141048), [144](#DLM2141049), [145](#DLM2141050), [146](#DLM2141051), [147](#DLM2141052), [148](#DLM2141053), [153](#DLM2141061), and [154](#DLM2141062) (as amended or inserted by [sections 50 to 61](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the 2017 Act) apply with any necessary modifications; and
 - (e) subject to paragraphs (b) and (d), for the purposes of, and to the extent necessary for, giving effect to paragraphs (a) and (c), this Act (as it read before the enactment of the 2017 Act) continues in force.
 
 <a id="DLM7409392"></a>
@@ -4380,6 +4385,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 1](../2019/56-statutes-amendment-act-2019.md#LMS58874)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
