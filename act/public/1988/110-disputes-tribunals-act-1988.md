@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 24 October 2019
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -1581,7 +1581,7 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 - (b) where an order has been made under [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), or a term of an agreed settlement has been varied under section 47(3)(a), and, in all such cases, shall be limited to rehearing the enforcement proceedings taken under those sections; or
 - (c) where an agreed settlement has been approved by the Tribunal under [section 18(3)](#DLM133656) and, after the hearing, a party to the settlement discovers facts directly relevant to the dispute that could not, with reasonable diligence, have been obtained before the hearing and that, if known at the time, would have had a bearing on whether that party agreed to the settlement.
 
-(3) Every application for a rehearing shall be made within 28 days after the Tribunal's order (or, in the case of an agreed settlement, the Tribunal's approval of the settlement or the variation of a term of that settlement under [section 47(3)(a)](#DLM133698), as the case may require) or within such further time as the Tribunal may, on application, allow, and shall be served upon the other parties to the proceedings.
+(3) Every application for a rehearing shall be made within 20 working days after the Tribunal's order (or, in the case of an agreed settlement, the Tribunal's approval of the settlement or the variation of a term of that settlement under [section 47(3)(a)](#DLM133698), as the case may require) or within such further time as the Tribunal may, on application, allow, and shall be served upon the other parties to the proceedings.
 
 (4) Upon a rehearing being granted,—
 
@@ -1598,6 +1598,7 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 
 - Section 49(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 49(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49(3): amended, on 24 October 2019, by [section 45](../2019/56-statutes-amendment-act-2019.md#LMS148912) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -2307,6 +2308,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): [section 45](../2019/56-statutes-amendment-act-2019.md#LMS148912)
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374190)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
@@ -2327,7 +2330,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Disputes Tribunals Amendment Act 2009](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2009 No 22)
+[Disputes Tribunals Amendment Act 2009](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919600) (2009 No 22)
 
 Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264)
 
@@ -2349,7 +2352,7 @@ Hire Purchase Amendment Act 1999 (1999 No 6): section 3(a)
 
 Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
-Disputes Tribunals Amendment Act 1998 (1998 No 84)
+[Disputes Tribunals Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) (1998 No 84)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
