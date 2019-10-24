@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 17 October 2002
 
@@ -1288,12 +1288,12 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (3) The Commissioner of Police may confer the authority to receive a report under subsection (2) on any specified constable or on constables of any specified level of position or class, or on any constable or constables for the time being holding any specified office or specified class of offices.
 
-(4) If a report under [section 43](#DLM152782) is made by or on behalf of a financial institution or reporting entity in respect of property that came into the possession or immediate control of the financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity, the financial institution or reporting entity need not make a suspicious transaction report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
+(4) If a report under [section 43](#DLM152782) is made by or on behalf of a financial institution or reporting entity in respect of property that came into the possession or immediate control of the financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity, the financial institution or reporting entity need not make a suspicious activity report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
 
 (5) In this section, [section 47](#DLM152787), and [Schedule 5](#DLM154177),—
 
-- (a) in the case of a financial institution to which the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) applies, **facility**, **financial institution**, **suspicious transaction report**, and **transaction** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act; and
-- (b) in the case of a reporting entity to which the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies, **facility**, **reporting entity**, **suspicious transaction report**, and **transaction** have the meanings given to them in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act.
+- (a) in the case of a financial institution to which the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) applies, **facility**, **financial institution**, **suspicious activity report**, and **transaction** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act; and
+- (b) in the case of a reporting entity to which the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies, **facility**, **reporting entity**, **suspicious activity report**, and **transaction** have the meanings given to them in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act.
 
 1996 No 9 [s 15(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
@@ -1305,8 +1305,11 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 - Section 44(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 44(4): amended, on 24 October 2019, by [section 171(1)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 44(4): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 44(5): substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(5)(a): amended, on 24 October 2019, by [section 171(2)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 44(5)(b): amended, on 24 October 2019, by [section 171(2)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -4265,6 +4268,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 171](../2019/56-statutes-amendment-act-2019.md#LMS59146)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
