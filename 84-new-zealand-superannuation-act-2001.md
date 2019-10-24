@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -1466,6 +1466,29 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted, on 23 October 2015, by [section 7](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708816) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+
+</details>
+
+<a id="LMS271919"></a>
+
+#### 59B Fund investment vehicles not required to prepare statements or annual reports
+
+(1) A Fund investment vehicle is not required to do either of the following:
+
+- (a) prepare financial statements or group financial statements that are separate from those prepared for the Fund under [section 66](#DLM114849):
+- (b) have financial statements or group financial statements audited.
+
+(2) If a Fund investment vehicle is a company, the board of the company is not required to prepare an annual report.
+
+(3) Subsections (1) and (2) apply despite anything to the contrary in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), or the [Public Audit Act 2001](10-public-audit-act-2001.md#DLM88540).
+
+(4) This section does not limit [sections 59A(3)](#DLM6636409) and [66 to 68](#DLM114849).
+
+(5) In this section, **annual report** and **board** have the meanings given in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 59B: inserted, on 24 October 2019, by [section 98](../2019/56-statutes-amendment-act-2019.md#LMS59028) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -3202,6 +3225,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 27](../2019/56-statutes-amendment-act-2019.md#LMS59029)
 
 Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 1](../2019/10-accident-compensation-amendment-act-2019.md#LMS31112)
 
