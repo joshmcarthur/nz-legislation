@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 24 October 2019
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -580,7 +580,7 @@ SR 1974/143 r 23(5)
   - (i) the Prime Minister:
   - (ii) the Speaker of the House of Representatives:
   - (iii) the leader of the official Opposition:
-  - (iv) the General Manager of the Parliamentary Service; and
+  - (iv) the Chief Executive of the Parliamentary Service; and
 - (b) by publishing it in the *Gazette* not later than 14 days after the date on which a copy of it is given to the Prime Minister.
 
 (2) A determination to which subsection (1) applies is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) but is not required to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act and is not a disallowable instrument for the purposes of that Act.
@@ -591,6 +591,7 @@ SR 1974/143 r 23(5)
 - Section 16(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 16(1)(a)(iii): amended, on 16 December 2013, by [section 61(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 16(1)(a)(iv): inserted, on 16 December 2013, by [section 61(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 16(1)(a)(iv): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 16(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1166,6 +1167,8 @@ The Chief of Defence Force
 
 The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under [section 166](../2000/24-employment-relations-act-2000.md#DLM60949) of the Employment Relations Act 2000)
 
+The Chief Executive of the Parliamentary Service
+
 The Chief of Navy
 
 The Chief Parliamentary Counsel
@@ -1179,8 +1182,6 @@ The Commissioner of Police and the Deputy Commissioner of Police
 The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
-
-General Manager of the Parliamentary Service
 
 The Health and Disability Commissioner
 
@@ -1237,6 +1238,7 @@ The State Services Commissioner and other Commissioners of the State Services Co
 <details><summary>Amendment history</summary>
 
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4: amended, on 28 September 2017, by [section 326](../2017/10-intelligence-and-security-act-2017.md#DLM7119093) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4: amended, on 1 July 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
@@ -1405,6 +1407,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37): [Part 1](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75390)
 
