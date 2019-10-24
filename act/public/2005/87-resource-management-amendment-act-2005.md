@@ -9,9 +9,9 @@ assent: "2005-08-09"
 
 # Resource Management Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 24 October 2019
 
 **Assent:** 9 August 2005
 
@@ -33,22 +33,22 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in subsections [(2) to (5)](#DLM359906).
+(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in subsections (2) to (5).
 
-(2) Section [22(1)](#DLM359955) comes into force 12 months after the date on which this Act receives the Royal assent.
+(2) [Section 22(1)](#DLM359955) comes into force 12 months after the date on which this Act receives the Royal assent.
 
 (3) The following provisions come into force 24 months after the date on which this Act receives the Royal assent:
 
-- (a) section [22(2)](#DLM359955):
-- (b) section [25(2)](#DLM359960).
+- (a) [section 22(2)](#DLM359955):
+- (b) [section 25(2)](#DLM359960).
 
-(4) Section [67](#DLM360127) comes into force 36 months after the date on which this Act receives the Royal assent.
+(4) [Section 67](#DLM360127) comes into force 36 months after the date on which this Act receives the Royal assent.
 
 (5) The following provisions come into force on a date to be appointed by the Governor-General by Order in Council:
 
-- (a) section [108](#DLM360602):
-- (b) section [115(2) to (4)](#DLM360609):
-- (c) section [117](#DLM360611).
+- (a) [section 108](#DLM360602):
+- (b) [section 115(2) to (4)](#DLM360609):
+- (c) [section 117](#DLM360611).
 
 <a id="DLM359907"></a>
 
@@ -69,7 +69,7 @@ The purpose of this Act is to amend the [Resource Management Act 1991](../1991/6
 
 #### 4 Interpretation
 
-(1) Section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+(1) [Section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **accredited** means to hold a qualification approved and notified under section 39A
 >
@@ -127,21 +127,21 @@ The purpose of this Act is to amend the [Resource Management Act 1991](../1991/6
 >   - (ii) a statutory body; and
 >   - (iii) the Crown
 
-(2) The definition of **declaration** in section [2](../1991/69-resource-management-act-1991.md#DLM230272) of the principal Act is amended by adding the words “or section 313A”.
+(2) The definition of **declaration** in [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the principal Act is amended by adding the words “or section 313A”.
 
 <a id="DLM359926"></a>
 
 #### 5 Certain existing uses in relation to land protected
 
-Section [10(2)](../1991/69-resource-management-act-1991.md#DLM231927) of the principal Act is amended by omitting the word “and” after the expression “357”, and substituting the word “to”.
+[Section 10(2)](../1991/69-resource-management-act-1991.md#DLM231927) of the principal Act is amended by omitting the word “and” after the expression “357”, and substituting the word “to”.
 
 <a id="DLM359927"></a>
 
 #### 6 Functions of Minister for the Environment
 
-(1) Section [24(b)](../1991/69-resource-management-act-1991.md#DLM232535) of the principal Act is amended by omitting the words “regulations under section 43”, and substituting the words “national environmental standards”.
+(1) [Section 24(b)](../1991/69-resource-management-act-1991.md#DLM232535) of the principal Act is amended by omitting the words “regulations under section 43”, and substituting the words “national environmental standards”.
 
-(2) Section [24](../1991/69-resource-management-act-1991.md#DLM232535) of the principal Act is amended by repealing paragraph [(c)](../1991/69-resource-management-act-1991.md#DLM232535), and substituting the following paragraph:
+(2) [Section 24](../1991/69-resource-management-act-1991.md#DLM232535) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) the making of decisions under section 141A on whether and, if relevant, how to intervene in a matter:
 
@@ -149,7 +149,7 @@ Section [10(2)](../1991/69-resource-management-act-1991.md#DLM231927) of the pri
 
 #### 7 New section 24A inserted
 
-The principal Act is amended by inserting, after section [24](../1991/69-resource-management-act-1991.md#DLM232535), the following section:
+The principal Act is amended by inserting, after [section 24](../1991/69-resource-management-act-1991.md#DLM232535), the following section:
 
 > #### 24A Power of Minister for the Environment to investigate and make recommendations
 >
@@ -165,7 +165,7 @@ The principal Act is amended by inserting, after section [24](../1991/69-resourc
 
 #### 8 New section 25A inserted
 
-The principal Act is amended by inserting, after section [25](../1991/69-resource-management-act-1991.md#DLM232541), the following section:
+The principal Act is amended by inserting, after [section 25](../1991/69-resource-management-act-1991.md#DLM232541), the following section:
 
 > #### 25A Minister may direct preparation of plan, change, or variation
 >
@@ -189,7 +189,7 @@ The principal Act is amended by inserting, after section [25](../1991/69-resourc
 
 #### 9 New section 27 substituted
 
-The principal Act is amended by repealing section [27](../1991/69-resource-management-act-1991.md#DLM232545), and substituting the following section:
+The principal Act is amended by repealing [section 27](../1991/69-resource-management-act-1991.md#DLM232545), and substituting the following section:
 
 > #### 27 Minister may require local authorities to supply information
 >
@@ -223,7 +223,7 @@ The principal Act is amended by repealing section [27](../1991/69-resource-manag
 
 #### 10 Delegation of functions by Ministers
 
-Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the principal Act is amended by repealing paragraph [(c)](../1991/69-resource-management-act-1991.md#DLM232556), and substituting the following paragraph:
+[Section 29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) the making of decisions under section 141A on whether and, if relevant, how to intervene in a matter:
 
@@ -231,11 +231,11 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 
 #### 11 Functions of regional councils under this Act
 
-(1) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(c)](../1991/69-resource-management-act-1991.md#DLM232560), the following paragraph:
+(1) [Section 30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
 
 > - (ca) the investigation of land for the purposes of identifying and monitoring contaminated land:
 
-(2) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(f)](../1991/69-resource-management-act-1991.md#DLM232574), the following paragraphs:
+(2) [Section 30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph (f), the following paragraphs:
 
 > - (fa) if appropriate, the establishment of rules in a regional plan to allocate any of the following:
 >   - (i) the taking or use of water (other than open coastal water):
@@ -246,11 +246,11 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 >   - (i) the establishment of rules in a regional coastal plan to allocate the taking or use of heat or energy from open coastal water:
 >   - (ii) the establishment of a rule in a regional coastal plan to allocate space in a coastal marine area under Part 7A:
 
-(3) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(ga)](../1991/69-resource-management-act-1991.md#DLM232560), the following paragraph:
+(3) [Section 30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph (ga), the following paragraph:
 
 > - (gb) the strategic integration of infrastructure with land use through objectives, policies, and methods:
 
-(4) Section [30](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by adding the following subsection:
+(4) [Section 30](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by adding the following subsection:
 
 > (4) A rule to allocate a natural resource established by a regional council in a plan under subsection (1)(fa) or (fb) may allocate the resource in any way, subject to the following:
 >
@@ -267,7 +267,7 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 
 #### 12 Functions of territorial authorities under this Act
 
-Section [31(1)(b)](../1991/69-resource-management-act-1991.md#DLM232574) of the principal Act is amended by inserting, after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM232574), the following subparagraph:
+[Section 31(1)(b)](../1991/69-resource-management-act-1991.md#DLM232574) of the principal Act is amended by inserting, after subparagraph (ii), the following subparagraph:
 
 > - (iia) the prevention or mitigation of any adverse effects of the development, subdivision, or use of contaminated land:
 
@@ -275,25 +275,25 @@ Section [31(1)(b)](../1991/69-resource-management-act-1991.md#DLM232574) of the 
 
 #### 13 Consideration of alternatives, benefits, and costs
 
-(1) Section [32(1)(a)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by omitting the words “regulations made under section 43”, and substituting the words “a national environmental standard”.
+(1) [Section 32(1)(a)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by omitting the words “regulations made under section 43”, and substituting the words “a national environmental standard”.
 
-(2) Section [32](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by inserting, after subsection [(3)](../1991/69-resource-management-act-1991.md#DLM232582), the following subsection:
+(2) [Section 32](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by inserting, after subsection (3), the following subsection:
 
 > (3A) This subsection applies to a rule that imposes a greater prohibition or restriction on an activity to which a national environmental standard applies than any prohibition or restriction in the standard. The evaluation of such a rule must examine whether the prohibition or restriction it imposes is justified in the circumstances of the region or district.
 
-(3) Section [32(4)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by omitting the words “this examination”, and substituting the words “the examinations referred to in subsections (3) and (3A)”.
+(3) [Section 32(4)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act is amended by omitting the words “this examination”, and substituting the words “the examinations referred to in subsections (3) and (3A)”.
 
 <a id="DLM359938"></a>
 
 #### 14 Delegation of powers and functions to employees and other persons
 
-Section [34A](../1991/69-resource-management-act-1991.md#DLM233006) of the principal Act is amended by repealing subsection [(3)](../1991/69-resource-management-act-1991.md#DLM233006).
+[Section 34A](../1991/69-resource-management-act-1991.md#DLM233006) of the principal Act is amended by repealing subsection (3).
 
 <a id="DLM359939"></a>
 
 #### 15 Duty to gather information, monitor, and keep records
 
-Section [35(5)](../1991/69-resource-management-act-1991.md#DLM233009) of the principal Act is amended by inserting, after paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM233009), the following paragraph:
+[Section 35(5)](../1991/69-resource-management-act-1991.md#DLM233009) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (aa) copies of all material incorporated by reference in any plan or proposed plan under Part 3 of Schedule 1; and
 
@@ -301,7 +301,7 @@ Section [35(5)](../1991/69-resource-management-act-1991.md#DLM233009) of the pri
 
 #### 16 New section 35A inserted
 
-The principal Act is amended by inserting, after section [35](../1991/69-resource-management-act-1991.md#DLM233009), the following section:
+The principal Act is amended by inserting, after [section 35](../1991/69-resource-management-act-1991.md#DLM233009), the following section:
 
 > #### 35A Duty to keep records about iwi and hapu
 >
@@ -338,24 +338,24 @@ The principal Act is amended by inserting, after section [35](../1991/69-resourc
 
 #### 17 Administrative charges
 
-(1) Section [36(1)(b)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after the word “compliance”, the words “and existing use certificates”.
+(1) [Section 36(1)(b)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after the word “compliance”, the words “and existing use certificates”.
 
-(2) Section [36(1)(c)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after the word “compliance”, the words “and existing use certificates”.
+(2) [Section 36(1)(c)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after the word “compliance”, the words “and existing use certificates”.
 
-(3) Section [36(1)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after paragraph [(ca)](../1991/69-resource-management-act-1991.md#DLM233023), the following paragraph:
+(3) [Section 36(1)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by inserting, after paragraph (ca), the following paragraph:
 
 > - (cb) charges payable by holders of resource consents, for the carrying out by the local authority of its functions in relation to reviewing consent conditions, if—
 >   - (i) the review is carried out at the request of the consent holder; or
 >   - (ii) the review is carried out under section 128(1)(a); or
 >   - (iii) the review is carried out under section 128(1)(c):
 
-(4) Section [36(6)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by omitting the expression “357 and”, and substituting the expression “357B to”.
+(4) [Section 36(6)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by omitting the expression “357 and”, and substituting the expression “357B to”.
 
 <a id="DLM359943"></a>
 
 #### 18 New headings and sections 36A to 36E inserted
 
-The principal Act is amended by inserting, after section [36](../1991/69-resource-management-act-1991.md#DLM233023), the following headings and sections:
+The principal Act is amended by inserting, after [section 36](../1991/69-resource-management-act-1991.md#DLM233023), the following headings and sections:
 
 > ### Duties of local authorities and applicants
 >
@@ -408,23 +408,23 @@ The principal Act is amended by inserting, after section [36](../1991/69-resourc
 
 #### 19 Persons to have powers of consent authority for purposes of sections 37 and 37A
 
-Section [37B(a)](../1991/69-resource-management-act-1991.md#DLM233052) of the principal Act is amended by omitting the words “given under section 140”, and substituting the words “made under section 141C”.
+[Section 37B(a)](../1991/69-resource-management-act-1991.md#DLM233052) of the principal Act is amended by omitting the words “given under section 140”, and substituting the words “made under section 141C”.
 
 <a id="DLM359952"></a>
 
 #### 20 Hearings to be public and without unnecessary formality
 
-(1) Section [39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by inserting, after the expression “34,”, the expression “34A,”.
+(1) [Section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by inserting, after the expression “34,”, the expression “34A,”.
 
-(2) Section [39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by omitting the expression “357”, and substituting the expression “357C”.
+(2) [Section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by omitting the expression “357”, and substituting the expression “357C”.
 
-(3) Section [39(1)(e)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by adding the words “under section 141B(1)(a)”.
+(3) [Section 39(1)(e)](../1991/69-resource-management-act-1991.md#DLM233065) of the principal Act is amended by adding the words “under section 141B(1)(a)”.
 
 <a id="DLM359953"></a>
 
 #### 21 New section 39A inserted
 
-The principal Act is amended by inserting, after section [39](../1991/69-resource-management-act-1991.md#DLM233065), the following section:
+The principal Act is amended by inserting, after [section 39](../1991/69-resource-management-act-1991.md#DLM233065), the following section:
 
 > #### 39A Accreditation
 >
@@ -437,7 +437,7 @@ The principal Act is amended by inserting, after section [39](../1991/69-resourc
 
 #### 22 New section 39B inserted
 
-(1) The principal Act is amended by inserting, after section [39A](../1991/69-resource-management-act-1991.md#DLM233070), the following section:
+(1) The principal Act is amended by inserting, after [section 39A](../1991/69-resource-management-act-1991.md#DLM233070), the following section:
 
 > #### 39B Persons who may be given hearing authority
 >
@@ -451,7 +451,7 @@ The principal Act is amended by inserting, after section [39](../1991/69-resourc
 >
 > (3) If the local authority wants to give authority to a group of persons that has a chairperson, it may do so only if the chairperson is accredited.
 
-(2) Section [39B](../1991/69-resource-management-act-1991.md#DLM233072) of the principal Act is amended by adding the following subsection:
+(2) [Section 39B](../1991/69-resource-management-act-1991.md#DLM233072) of the principal Act is amended by adding the following subsection:
 
 > (4) If the local authority wants to give authority to a group of persons, whether or not the group has a chairperson, it may do so only if over half of all the persons are accredited.
 
@@ -459,7 +459,7 @@ The principal Act is amended by inserting, after section [39](../1991/69-resourc
 
 #### 23 New section 39C inserted
 
-The principal Act is amended by inserting, after section [39B](../1991/69-resource-management-act-1991.md#DLM233072), the following section:
+The principal Act is amended by inserting, after [section 39B](../1991/69-resource-management-act-1991.md#DLM233072), the following section:
 
 > #### 39C Effect of lack of accreditation
 >
@@ -471,13 +471,13 @@ The principal Act is amended by inserting, after section [39B](../1991/69-resour
 
 #### 24 Provisions relating to hearings
 
-Section [41(1)](../1991/69-resource-management-act-1991.md#DLM233079) of the principal Act is amended by inserting, after the expression “34,”, the expression “34A,”.
+[Section 41(1)](../1991/69-resource-management-act-1991.md#DLM233079) of the principal Act is amended by inserting, after the expression “34,”, the expression “34A,”.
 
 <a id="DLM359960"></a>
 
 #### 25 New sections 41A to 41C inserted
 
-(1) The principal Act is amended by inserting, after section [41](../1991/69-resource-management-act-1991.md#DLM233079), the following sections:
+(1) The principal Act is amended by inserting, after [section 41](../1991/69-resource-management-act-1991.md#DLM233079), the following sections:
 
 > #### 41A Control of hearings
 >
@@ -524,7 +524,7 @@ Section [41(1)](../1991/69-resource-management-act-1991.md#DLM233079) of the pri
 > - (a) the whole submission, if all of it is irrelevant or not in dispute; or
 > - (b) any part of it that is irrelevant or not in dispute.
 
-(2) Section [41C](../1991/69-resource-management-act-1991.md#DLM233086) of the principal Act is amended by adding the following subsections:
+(2) [Section 41C](../1991/69-resource-management-act-1991.md#DLM233086) of the principal Act is amended by adding the following subsections:
 
 > (7) Before or at the hearing, the authority may direct that the whole, or a part, of a submission be struck out if the authority considers—
 >
@@ -540,38 +540,38 @@ Section [41(1)](../1991/69-resource-management-act-1991.md#DLM233079) of the pri
 
 #### 26 Reports to local authorities
 
-(1) Section [42A](../1991/69-resource-management-act-1991.md#DLM233096) of the principal Act is amended by repealing subsection [(1)](../1991/69-resource-management-act-1991.md#DLM233096), and substituting the following subsection:
+(1) [Section 42A](../1991/69-resource-management-act-1991.md#DLM233096) of the principal Act is amended by repealing subsection (1), and substituting the following subsection:
 
 > (1) At any reasonable time before a hearing or, if no hearing is to be held, before the decision is made, a local authority may require an officer of a local authority as defined in section 42(6), or may commission a consultant or any other person employed for the purpose, to prepare a report on information provided on any matter described in section 39(1) by the applicant or any person who made a submission.
 
-(2) Section [42A(3)](../1991/69-resource-management-act-1991.md#DLM233096) of the principal Act is amended by omitting the words “, or the person who made a requirement for a designation or heritage order (as the case may be),”.
+(2) [Section 42A(3)](../1991/69-resource-management-act-1991.md#DLM233096) of the principal Act is amended by omitting the words “, or the person who made a requirement for a designation or heritage order (as the case may be),”.
 
 <a id="DLM359965"></a>
 
 #### 27 Regulations prescribing national environmental standards
 
-Section [43(1)(a)](../1991/69-resource-management-act-1991.md#DLM233303) of the principal Act is amended by inserting, after the expression “section 9,”, the expression “section 11,”.
+[Section 43(1)(a)](../1991/69-resource-management-act-1991.md#DLM233303) of the principal Act is amended by inserting, after the expression “section 9,”, the expression “section 11,”.
 
 <a id="DLM359966"></a>
 
 #### 28 Additional powers to implement national environmental standards
 
-(1) Section [43A(1)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “Regulations made under section 43”, and substituting the words “National environmental standards”.
+(1) [Section 43A(1)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “Regulations made under section 43”, and substituting the words “National environmental standards”.
 
-(2) Section [43A(1)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by repealing paragraph [(b)](../1991/69-resource-management-act-1991.md#DLM233307), and substituting the following paragraph:
+(2) [Section 43A(1)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) allow an activity:
 
-(3) Section [43A(1)(c)](../1991/69-resource-management-act-1991.md#DLM233307) and [(d)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “the regulations” in both places where they appear, and substituting in each place the words “a national environmental standard”.
+(3) [Section 43A(1)(c) and (d)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “the regulations” in both places where they appear, and substituting in each place the words “a national environmental standard”.
 
-(4) Section [43A(1)(e)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting—
+(4) [Section 43A(1)(e)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting—
 
 - (a) the words “the regulations”, and substituting the words “a national environmental standard” ; and
 - (b) the word “regulation” in both places where it appears, and substituting in each place the word “standard”.
 
-(5) Section [43A(1)(f)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “the regulations”, and substituting the words “a national environmental standard”.
+(5) [Section 43A(1)(f)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “the regulations”, and substituting the words “a national environmental standard”.
 
-(6) Section [43A](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by repealing subsection [(2)](../1991/69-resource-management-act-1991.md#DLM233307), and substituting the following subsections:
+(6) [Section 43A](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by repealing subsection (2), and substituting the following subsections:
 
 > (2) A national environmental standard that prohibits an activity—
 >
@@ -613,7 +613,7 @@ Section [43(1)(a)](../1991/69-resource-management-act-1991.md#DLM233303) of the 
 
 #### 29 New sections 43B to 43G substituted
 
-The principal Act is amended by repealing sections [43B to 43E](../1991/69-resource-management-act-1991.md#DLM233317), and substituting the following sections:
+The principal Act is amended by repealing [sections 43B to 43E](../1991/69-resource-management-act-1991.md#DLM233317), and substituting the following sections:
 
 > #### 43B Relationship between national environmental standards and rules or consents
 >
@@ -706,27 +706,27 @@ The principal Act is amended by repealing sections [43B to 43E](../1991/69-resou
 
 #### 30 Restriction on power to make regulations prescribing national environmental standards
 
-(1) The heading of section [44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by omitting the words “**regulations prescribing**”.
+(1) The heading of [section 44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by omitting the words “**regulations prescribing**”.
 
-(2) Section [44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by omitting—
+(2) [Section 44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by omitting—
 
 - (a) the words “regulations under section 43”, and substituting the words “national environmental standard” ; and
-- (b) from paragraphs [(a)(i)](../1991/69-resource-management-act-1991.md#DLM233335) and [(b)(i)](../1991/69-resource-management-act-1991.md#DLM233335) and [(ii)](../1991/69-resource-management-act-1991.md#DLM233335) the word “regulations” in each place where it appears, and substituting in each place the word “standard” ; and
-- (c) from paragraph [(a)(ii)](../1991/69-resource-management-act-1991.md#DLM233335) the words “regulations are”, and substituting the words “standard is”.
+- (b) from paragraphs (a)(i) and (b)(i) and (ii) the word “regulations” in each place where it appears, and substituting in each place the word “standard” ; and
+- (c) from paragraph (a)(ii) the words “regulations are”, and substituting the words “standard is”.
 
-(3) Section [44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by inserting, after the word “public” in both places where it appears, the words “and iwi authorities”.
+(3) [Section 44](../1991/69-resource-management-act-1991.md#DLM233335) of the principal Act is amended by inserting, after the word “public” in both places where it appears, the words “and iwi authorities”.
 
 <a id="DLM359977"></a>
 
 #### 31 Proposed national policy statement
 
-Section [46(a)](../1991/69-resource-management-act-1991.md#DLM233346) of the principal Act is amended by inserting, after the words “comments from”, the words “the relevant iwi authorities and”.
+[Section 46(a)](../1991/69-resource-management-act-1991.md#DLM233346) of the principal Act is amended by inserting, after the words “comments from”, the words “the relevant iwi authorities and”.
 
 <a id="DLM359978"></a>
 
 #### 32 New section 46A inserted
 
-The principal Act is amended by inserting, after section [46](../1991/69-resource-management-act-1991.md#DLM233346), the following section:
+The principal Act is amended by inserting, after [section 46](../1991/69-resource-management-act-1991.md#DLM233346), the following section:
 
 > #### 46A Minister chooses process
 >
@@ -756,7 +756,7 @@ The principal Act is amended by inserting, after section [46](../1991/69-resourc
 
 #### 33 New section 46B inserted
 
-The principal Act is amended by inserting, after section [46A](../1991/69-resource-management-act-1991.md#DLM233349), the following section:
+The principal Act is amended by inserting, after [section 46A](../1991/69-resource-management-act-1991.md#DLM233349), the following section:
 
 > #### 46B Incorporation of material by reference in national policy statements
 >
@@ -766,13 +766,13 @@ The principal Act is amended by inserting, after section [46A](../1991/69-resour
 
 #### 34 Changes to or review or revocation of national policy statements
 
-Section [53](../1991/69-resource-management-act-1991.md#DLM233369) of the principal Act is amended by omitting the words “complying with the same procedure as is set out in sections 46 to 52”, and substituting the words “using 1 of the processes referred to in section 46A(1)”.
+[Section 53](../1991/69-resource-management-act-1991.md#DLM233369) of the principal Act is amended by omitting the words “complying with the same procedure as is set out in sections 46 to 52”, and substituting the words “using 1 of the processes referred to in section 46A(1)”.
 
 <a id="DLM359983"></a>
 
 #### 35 Local authority recognition of national policy statements
 
-Section [55](../1991/69-resource-management-act-1991.md#DLM233372) of the principal Act is amended by repealing subsections [(1)](../1991/69-resource-management-act-1991.md#DLM233372) and [(2)](../1991/69-resource-management-act-1991.md#DLM233372), and substituting the following subsections:
+[Section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) In subsections (2) and (2A), **document** means—
 >
@@ -799,19 +799,19 @@ Section [55](../1991/69-resource-management-act-1991.md#DLM233372) of the princi
 
 #### 36 Preparation of New Zealand coastal policy statements
 
-Section [57(1)](../1991/69-resource-management-act-1991.md#DLM233379) of the principal Act is amended by omitting the words “in the manner set out in sections 46 to 52 as if references in those sections”, and substituting the words “using 1 of the processes referred to in section 46A(1), as if references in sections 46 to 52”.
+[Section 57(1)](../1991/69-resource-management-act-1991.md#DLM233379) of the principal Act is amended by omitting the words “in the manner set out in sections 46 to 52 as if references in those sections”, and substituting the words “using 1 of the processes referred to in section 46A(1), as if references in sections 46 to 52”.
 
 <a id="DLM359986"></a>
 
 #### 37 Contents of New Zealand coastal policy statements
 
-Section [58](../1991/69-resource-management-act-1991.md#DLM233381) of the principal Act is amended by inserting, after the word “state”, the words “objectives and”.
+[Section 58](../1991/69-resource-management-act-1991.md#DLM233381) of the principal Act is amended by inserting, after the word “state”, the words “objectives and”.
 
 <a id="DLM359987"></a>
 
 #### 38 New section 58A inserted
 
-The principal Act is amended by inserting, after section [58](#DLM360116), the following section:
+The principal Act is amended by inserting, after [section 58](#DLM360116), the following section:
 
 > #### 58A Incorporation of material by reference in New Zealand coastal policy statements
 >
@@ -821,9 +821,9 @@ The principal Act is amended by inserting, after section [58](#DLM360116), the f
 
 #### 39 Preparation and change of other regional plans
 
-(1) Section [65(1)](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by omitting the expression “(e), (f), (g), or (ga)”, and substituting the expression “(ca), (e), (f), (fa), (fb), (g), or (ga)”.
+(1) [Section 65(1)](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by omitting the expression “(e), (f), (g), or (ga)”, and substituting the expression “(ca), (e), (f), (fa), (fb), (g), or (ga)”.
 
-(2) Section [65](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by inserting, after subsection [(1)](../1991/69-resource-management-act-1991.md#DLM233613), the following subsection:
+(2) [Section 65](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) A regional council given a direction under section 25A(1) must—
 >
@@ -831,7 +831,7 @@ The principal Act is amended by inserting, after section [58](#DLM360116), the f
 > - (b) prepare a change to its regional plan in a way that implements the direction; or
 > - (c) prepare a variation to its regional plan in a way that implements the direction.
 
-(3) Section [65](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by adding the following subsections:
+(3) [Section 65](../1991/69-resource-management-act-1991.md#DLM233613) of the principal Act is amended by adding the following subsections:
 
 > (6) A regional council must amend a proposed regional plan or regional plan to give effect to a regional policy statement, if—
 >
@@ -850,15 +850,15 @@ The principal Act is amended by inserting, after section [58](#DLM360116), the f
 
 #### 40 Matters to be considered by regional council
 
-(1) Section [66(1)](../1991/69-resource-management-act-1991.md#DLM233620) of the principal Act is amended by inserting, after the expression “Part 2,”, the words “a direction given under section 25A(1),”.
+(1) [Section 66(1)](../1991/69-resource-management-act-1991.md#DLM233620) of the principal Act is amended by inserting, after the expression “Part 2,”, the words “a direction given under section 25A(1),”.
 
-(2) Section [66(2)](../1991/69-resource-management-act-1991.md#DLM233620) of the principal Act is amended by omitting the expression “section 67(2)”, and substituting the words “section 67(3) and (4)”.
+(2) [Section 66(2)](../1991/69-resource-management-act-1991.md#DLM233620) of the principal Act is amended by omitting the expression “section 67(2)”, and substituting the words “section 67(3) and (4)”.
 
 <a id="DLM359991"></a>
 
 #### 41 New section 67 substituted
 
-The principal Act is amended by repealing section [67](../1991/69-resource-management-act-1991.md#DLM233630), and substituting the following section:
+The principal Act is amended by repealing [section 67](../1991/69-resource-management-act-1991.md#DLM233630), and substituting the following section:
 
 > #### 67 Contents of regional plans
 >
@@ -902,7 +902,7 @@ The principal Act is amended by repealing section [67](../1991/69-resource-manag
 
 #### 42 Regional rules
 
-Section [68](../1991/69-resource-management-act-1991.md#DLM233635) of the principal Act is amended by adding the following subsection:
+[Section 68](../1991/69-resource-management-act-1991.md#DLM233635) of the principal Act is amended by adding the following subsection:
 
 > (11) If paragraph (b) of the definition of **contaminated land** applies, a rule may exempt from its coverage an area or class of contaminated land if the rule—
 >
@@ -914,9 +914,9 @@ Section [68](../1991/69-resource-management-act-1991.md#DLM233635) of the princi
 
 #### 43 Implementation of regulations made under section 43
 
-(1) The heading of section [70B](../1991/69-resource-management-act-1991.md#DLM233658) of the principal Act is amended by omitting the words “**regulations made under section 43**”, and substituting the words “**national environmental standards**”.
+(1) The heading of [section 70B](../1991/69-resource-management-act-1991.md#DLM233658) of the principal Act is amended by omitting the words “**regulations made under section 43**”, and substituting the words “**national environmental standards**”.
 
-(2) Section [70B](../1991/69-resource-management-act-1991.md#DLM233658) of the principal Act is amended by omitting—
+(2) [Section 70B](../1991/69-resource-management-act-1991.md#DLM233658) of the principal Act is amended by omitting—
 
 - (a) the words “regulations are made under section 43”, and substituting the words “a national environmental standard is made” ; and
 - (b) the word “regulations” in both places where it appears, and substituting in each place the word “standard”.
@@ -925,11 +925,11 @@ Section [68](../1991/69-resource-management-act-1991.md#DLM233635) of the princi
 
 #### 44 Preparation and change of district plans
 
-(1) Section [73](../1991/69-resource-management-act-1991.md#DLM233667) of the principal Act is amended by inserting, after subsection [(1A)](../1991/69-resource-management-act-1991.md#DLM233667), the following subsection:
+(1) [Section 73](../1991/69-resource-management-act-1991.md#DLM233667) of the principal Act is amended by inserting, after subsection (1A), the following subsection:
 
 > (1B) A territorial authority given a direction under section 25A(2) must prepare a change to its district plan in a way that implements the direction.
 
-(2) Section [73](../1991/69-resource-management-act-1991.md#DLM233667) of the principal Act is amended by adding the following subsections:
+(2) [Section 73](../1991/69-resource-management-act-1991.md#DLM233667) of the principal Act is amended by adding the following subsections:
 
 > (4) A local authority must amend a proposed district plan or district plan to give effect to a regional policy statement, if—
 >
@@ -948,15 +948,15 @@ Section [68](../1991/69-resource-management-act-1991.md#DLM233635) of the princi
 
 #### 45 Matters to be considered by territorial authority
 
-(1) Section [74(1)](../1991/69-resource-management-act-1991.md#DLM233671) of the principal Act is amended by inserting, after the expression “Part 2,”, the words “a direction given under section 25A(2),”.
+(1) [Section 74(1)](../1991/69-resource-management-act-1991.md#DLM233671) of the principal Act is amended by inserting, after the expression “Part 2,”, the words “a direction given under section 25A(2),”.
 
-(2) Section [74(2)](../1991/69-resource-management-act-1991.md#DLM233671) of the principal Act is amended by omitting the expression “section 75(2)”, and substituting the words “section 75(3) and (4)”.
+(2) [Section 74(2)](../1991/69-resource-management-act-1991.md#DLM233671) of the principal Act is amended by omitting the expression “section 75(2)”, and substituting the words “section 75(3) and (4)”.
 
 <a id="DLM359998"></a>
 
 #### 46 New section 75 substituted
 
-The principal Act is amended by repealing section [75](#DLM360139), and substituting the following section:
+The principal Act is amended by repealing [section 75](../1991/69-resource-management-act-1991.md#DLM233681), and substituting the following section:
 
 > #### 75 Contents of district plans
 >
@@ -994,7 +994,7 @@ The principal Act is amended by repealing section [75](#DLM360139), and substitu
 
 #### 47 District rules
 
-Section [76](../1991/69-resource-management-act-1991.md#DLM233685) of the principal Act is amended by adding the following subsection:
+[Section 76](../1991/69-resource-management-act-1991.md#DLM233685) of the principal Act is amended by adding the following subsection:
 
 > (5) If paragraph (b) of the definition of **contaminated land** applies, a rule may exempt from its coverage an area or class of contaminated land if the rule—
 >
@@ -1006,7 +1006,7 @@ Section [76](../1991/69-resource-management-act-1991.md#DLM233685) of the princi
 
 #### 48 Types of activities
 
-Section [77B(2)](../1991/69-resource-management-act-1991.md#DLM233801) of the principal Act is amended by repealing paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM233801), and substituting the following paragraphs:
+[Section 77B(2)](../1991/69-resource-management-act-1991.md#DLM233801) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraphs:
 
 > - (a) a resource consent is required for the activity; and
 > - (aa) the consent authority must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
@@ -1015,7 +1015,7 @@ Section [77B(2)](../1991/69-resource-management-act-1991.md#DLM233801) of the pr
 
 #### 49 Circumstances when further review required
 
-Section [79A](../1991/69-resource-management-act-1991.md#DLM233815) of the principal Act is amended by repealing subsection [(2)](../1991/69-resource-management-act-1991.md#DLM233815), and substituting the following subsection:
+[Section 79A](../1991/69-resource-management-act-1991.md#DLM233815) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) The regional council that has responsibility for the area where the reserve is located must review its regional policy statement and each regional plan to the extent necessary to ensure that they recognise and provide for the management plan. It must start the review within 6 months of the management plan being lodged under subsection (1)(b).
 
@@ -1023,13 +1023,13 @@ Section [79A](../1991/69-resource-management-act-1991.md#DLM233815) of the princ
 
 #### 50 Making an application
 
-Section [88(5)](../1991/69-resource-management-act-1991.md#DLM233858) of the principal Act is amended by omitting the word “and” after the expression “357”, and substituting the word “to”.
+[Section 88(5)](../1991/69-resource-management-act-1991.md#DLM233858) of the principal Act is amended by omitting the word “and” after the expression “357”, and substituting the word “to”.
 
 <a id="DLM360104"></a>
 
 #### 51 New sections 88B and 88C substituted
 
-The principal Act is amended by repealing section [88B](../1991/69-resource-management-act-1991.md#DLM233869), and substituting the following sections:
+The principal Act is amended by repealing [section 88B](../1991/69-resource-management-act-1991.md#DLM233869), and substituting the following sections:
 
 > #### 88B Processing provisions from which periods described in section 88C are excluded
 >
@@ -1107,11 +1107,11 @@ The principal Act is amended by repealing section [88B](../1991/69-resource-mana
 
 #### 52 Further information may be required
 
-(1) Section [92](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the heading, and substituting the heading “**Further information, or agreement, may be requested**”.
+(1) [Section 92](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the heading, and substituting the heading “**Further information, or agreement, may be requested**”.
 
-(2) Section [92(1)](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the word “require”, and substituting the word “request”.
+(2) [Section 92(1)](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the word “require”, and substituting the word “request”.
 
-(3) Section [92](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by repealing subsections [(2)](../1991/69-resource-management-act-1991.md#DLM233884) and [(3)](../1991/69-resource-management-act-1991.md#DLM233884), and substituting the following subsections:
+(3) [Section 92](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by repealing subsections (2) and (3), and substituting the following subsections:
 
 > (2) At any reasonable time before a hearing or, if no hearing is to be held, before the decision is made, a consent authority may commission any person to prepare a report on any matter relating to an application, including information provided by the applicant in the application or under this section, if all the following apply:
 >
@@ -1129,13 +1129,13 @@ The principal Act is amended by repealing section [88B](../1991/69-resource-mana
 > - (a) the applicant refuses, under section 92A, to provide the further information; or
 > - (b) the applicant refuses, under section 92B, to agree to the commissioning of the report.
 
-(4) Section [92(5)](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A(1) and 357C to”.
+(4) [Section 92(5)](../1991/69-resource-management-act-1991.md#DLM233884) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A(1) and 357C to”.
 
 <a id="DLM360108"></a>
 
 #### 53 New sections 92A and 92B inserted
 
-The principal Act is amended by inserting, after section [92](../1991/69-resource-management-act-1991.md#DLM233884), the following sections:
+The principal Act is amended by inserting, after [section 92](../1991/69-resource-management-act-1991.md#DLM233884), the following sections:
 
 > #### 92A Responses to request
 >
@@ -1185,9 +1185,9 @@ The principal Act is amended by inserting, after section [92](../1991/69-resourc
 
 #### 54 Forming opinion as to whether adverse effects are minor or more than minor
 
-(1) Section [94A(b)](../1991/69-resource-management-act-1991.md#DLM234313) of the principal Act is amended by adding the word “; and”.
+(1) [Section 94A(b)](../1991/69-resource-management-act-1991.md#DLM234313) of the principal Act is amended by adding the word “; and”.
 
-(2) Section [94A](../1991/69-resource-management-act-1991.md#DLM234313) of the principal Act is amended by adding the following paragraph:
+(2) [Section 94A](../1991/69-resource-management-act-1991.md#DLM234313) of the principal Act is amended by adding the following paragraph:
 
 > - (c) must disregard any effect on a person who has given written approval to the application.
 
@@ -1195,21 +1195,21 @@ The principal Act is amended by inserting, after section [92](../1991/69-resourc
 
 #### 55 Making of submissions
 
-Section [96(3)](../1991/69-resource-management-act-1991.md#DLM234329) of the principal Act is amended by adding the words “or is neutral”.
+[Section 96(3)](../1991/69-resource-management-act-1991.md#DLM234329) of the principal Act is amended by adding the words “or is neutral”.
 
 <a id="DLM360113"></a>
 
 #### 56 Time limit for submissions
 
-Section [97](../1991/69-resource-management-act-1991.md#DLM234332) of the principal Act is amended by adding the words “under section 93 or service of notice under section 94(1)”.
+[Section 97](../1991/69-resource-management-act-1991.md#DLM234332) of the principal Act is amended by adding the words “under section 93 or service of notice under section 94(1)”.
 
 <a id="DLM360114"></a>
 
 #### 57 Heading amended and new section 99 substituted
 
-(1) The principal Act is amended by adding, to the heading above section [99](../1991/69-resource-management-act-1991.md#DLM234338), the words “*and mediation*”.
+(1) The principal Act is amended by adding, to the heading above [section 99](../1991/69-resource-management-act-1991.md#DLM234338), the words “*and mediation*”.
 
-(2) The principal Act is amended by repealing section [99](../1991/69-resource-management-act-1991.md#DLM234338), and substituting the following section:
+(2) The principal Act is amended by repealing [section 99](../1991/69-resource-management-act-1991.md#DLM234338), and substituting the following section:
 
 > #### 99 Pre-hearing meetings
 >
@@ -1272,7 +1272,7 @@ Section [97](../1991/69-resource-management-act-1991.md#DLM234332) of the princi
 
 #### 58 New section 99A inserted
 
-The principal Act is amended by inserting, after section [99](../1991/69-resource-management-act-1991.md#DLM234338), the following section:
+The principal Act is amended by inserting, after [section 99](../1991/69-resource-management-act-1991.md#DLM234338), the following section:
 
 > #### 99A Mediation
 >
@@ -1297,7 +1297,7 @@ The principal Act is amended by inserting, after section [99](../1991/69-resourc
 
 #### 59 Consideration of applications
 
-Section [104](../1991/69-resource-management-act-1991.md#DLM234355) of the principal Act is amended by inserting, after subsection [(2)](../1991/69-resource-management-act-1991.md#DLM234355), the following subsection:
+[Section 104](../1991/69-resource-management-act-1991.md#DLM234355) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) When considering an application affected by section 124, the consent authority must have regard to the value of the investment of the existing consent holder.
 
@@ -1305,7 +1305,7 @@ Section [104](../1991/69-resource-management-act-1991.md#DLM234355) of the princ
 
 #### 60 Determination of applications for controlled activities
 
-Section [104A](../1991/69-resource-management-act-1991.md#DLM234363) of the principal Act is amended by repealing paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM234363), and substituting the following paragraph:
+[Section 104A](../1991/69-resource-management-act-1991.md#DLM234363) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
 
@@ -1313,9 +1313,9 @@ Section [104A](../1991/69-resource-management-act-1991.md#DLM234363) of the prin
 
 #### 61 Implementation of regulations made under section 43
 
-(1) The heading of section [104F](../1991/69-resource-management-act-1991.md#DLM234375) of the principal Act is amended by omitting the words “**regulations made under section 43**”, and substituting the words “**national environmental standards**”.
+(1) The heading of [section 104F](../1991/69-resource-management-act-1991.md#DLM234375) of the principal Act is amended by omitting the words “**regulations made under section 43**”, and substituting the words “**national environmental standards**”.
 
-(2) Section [104F](../1991/69-resource-management-act-1991.md#DLM234375) of the principal Act is amended by omitting—
+(2) [Section 104F](../1991/69-resource-management-act-1991.md#DLM234375) of the principal Act is amended by omitting—
 
 - (a) the words “regulations are made under section 43”, and substituting the words “a national environmental standard is made” ; and
 - (b) the word “regulations” in both places where it appears, and substituting in each place the word “standard”.
@@ -1324,7 +1324,7 @@ Section [104A](../1991/69-resource-management-act-1991.md#DLM234363) of the prin
 
 #### 62 Decisions on applications to be in writing, etc
 
-Section [113(1)](../1991/69-resource-management-act-1991.md#DLM234856) of the principal Act is amended by inserting, after paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM234856), the following paragraphs:
+[Section 113(1)](../1991/69-resource-management-act-1991.md#DLM234856) of the principal Act is amended by inserting, after paragraph (a), the following paragraphs:
 
 > - (aa) the relevant statutory provisions that were considered by the consent authority; and
 > - (ab) any relevant provisions of the following that were considered by the consent authority:
@@ -1342,25 +1342,25 @@ Section [113(1)](../1991/69-resource-management-act-1991.md#DLM234856) of the pr
 
 #### 63 When resource consent commences
 
-Section [116(1A)](../1991/69-resource-management-act-1991.md#DLM234865) and [(1AB)](../1991/69-resource-management-act-1991.md#DLM234865) of the principal Act is amended by omitting the expression “357” from both places where it appears, and substituting in each case the expression “357A”.
+[Section 116(1A) and (1AB)](../1991/69-resource-management-act-1991.md#DLM234865) of the principal Act is amended by omitting the expression “357” from both places where it appears, and substituting in each case the expression “357A”.
 
 <a id="DLM360123"></a>
 
 #### 64 Application to carry out a restricted coastal activity
 
-Section [117(1)](../1991/69-resource-management-act-1991.md#DLM234875) of the principal Act is amended by omitting the words “as required by section 90”.
+[Section 117(1)](../1991/69-resource-management-act-1991.md#DLM234875) of the principal Act is amended by omitting the words “as required by section 90”.
 
 <a id="DLM360124"></a>
 
 #### 65 Right to appeal
 
-Section [120(2)](../1991/69-resource-management-act-1991.md#DLM234891) of the principal Act is amended by omitting the expression “section 357”, and substituting the words “sections 357A, 357C, and 357D”, and by omitting the word “provides”, and substituting the word “provide”.
+[Section 120(2)](../1991/69-resource-management-act-1991.md#DLM234891) of the principal Act is amended by omitting the expression “section 357”, and substituting the words “sections 357A, 357C, and 357D”, and by omitting the word “provides”, and substituting the word “provide”.
 
 <a id="DLM360125"></a>
 
 #### 66 New section 124 substituted
 
-The principal Act is amended by repealing section [124](../1991/69-resource-management-act-1991.md#DLM235206), and substituting the following section:
+The principal Act is amended by repealing [section 124](../1991/69-resource-management-act-1991.md#DLM235206), and substituting the following section:
 
 > #### 124 Exercise of resource consent while applying for new consent
 >
@@ -1390,7 +1390,7 @@ The principal Act is amended by repealing section [124](../1991/69-resource-mana
 
 #### 67 New sections 124A to 124C inserted
 
-The principal Act is amended by inserting, after section [124](../1991/69-resource-management-act-1991.md#DLM235206), the following sections:
+The principal Act is amended by inserting, after [section 124](../1991/69-resource-management-act-1991.md#DLM235206), the following sections:
 
 > #### 124A When sections 124B and 124C apply and when they do not apply
 >
@@ -1456,25 +1456,25 @@ The principal Act is amended by inserting, after section [124](../1991/69-resour
 
 2008-08-09
 
-[ss 124A, 124B, 124C](../1991/69-resource-management-act-1991.md#DLM230264)
+[sections 124A, 124B, 124C](../1991/69-resource-management-act-1991.md#DLM230264)
 
 <a id="DLM360131"></a>
 
 #### 68 Lapsing of consents
 
-Section [125(1A)](../1991/69-resource-management-act-1991.md#DLM235211) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A and 357C to”.
+[Section 125(1A)](../1991/69-resource-management-act-1991.md#DLM235211) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A and 357C to”.
 
 <a id="DLM360132"></a>
 
 #### 69 Cancellation of consent
 
-Section [126(3)](../1991/69-resource-management-act-1991.md#DLM235217) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A and 357C to”.
+[Section 126(3)](../1991/69-resource-management-act-1991.md#DLM235217) of the principal Act is amended by omitting the expression “357 and”, and substituting the words “357A and 357C to”.
 
 <a id="DLM360133"></a>
 
 #### 70 Change or cancellation of consent condition on application by consent holder
 
-Section [127](../1991/69-resource-management-act-1991.md#DLM235220) of the principal Act is amended by repealing subsections [(1)](../1991/69-resource-management-act-1991.md#DLM235220) and [(2)](../1991/69-resource-management-act-1991.md#DLM235220), and substituting the following subsection:
+[Section 127](../1991/69-resource-management-act-1991.md#DLM235220) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsection:
 
 > (1) The holder of a resource consent may apply to a consent authority for a change or cancellation of a condition of the consent, subject to the following:
 >
@@ -1485,17 +1485,17 @@ Section [127](../1991/69-resource-management-act-1991.md#DLM235220) of the princ
 
 #### 71 Circumstances when consent conditions can be reviewed
 
-(1) Section [128(1)(ba)](../1991/69-resource-management-act-1991.md#DLM235230) of the principal Act is amended by omitting the words “under section 43”.
+(1) [Section 128(1)(ba)](../1991/69-resource-management-act-1991.md#DLM235230) of the principal Act is amended by omitting the words “under section 43”.
 
-(2) Section [128](../1991/69-resource-management-act-1991.md#DLM235230) of the principal Act is amended by repealing subsection [(2)](../1991/69-resource-management-act-1991.md#DLM235230).
+(2) [Section 128](../1991/69-resource-management-act-1991.md#DLM235230) of the principal Act is amended by repealing subsection (2).
 
 <a id="DLM360135"></a>
 
 #### 72 Notice of review
 
-(1) Section [129(1)(d)](../1991/69-resource-management-act-1991.md#DLM235238) of the principal Act is amended by adding the word “; and”.
+(1) [Section 129(1)(d)](../1991/69-resource-management-act-1991.md#DLM235238) of the principal Act is amended by adding the word “; and”.
 
-(2) Section [129(1)](../1991/69-resource-management-act-1991.md#DLM235238) of the principal Act is amended by adding the following paragraph:
+(2) [Section 129(1)](../1991/69-resource-management-act-1991.md#DLM235238) of the principal Act is amended by adding the following paragraph:
 
 > - (e) must advise a consent holder by whom a charge is payable under section 36(1)(cb)—
 >   - (i) of the fact that the charge is payable; and
@@ -1505,7 +1505,7 @@ Section [127](../1991/69-resource-management-act-1991.md#DLM235220) of the princ
 
 #### 73 New section 133A inserted
 
-The principal Act is amended by inserting, after section [133](../1991/69-resource-management-act-1991.md#DLM235257), the following section:
+The principal Act is amended by inserting, after [section 133](../1991/69-resource-management-act-1991.md#DLM235257), the following section:
 
 > #### 133A Minor corrections of resource consents
 >
@@ -1515,17 +1515,17 @@ The principal Act is amended by inserting, after section [133](../1991/69-resour
 
 #### 74 Transferability of water permits
 
-(1) Section [136](../1991/69-resource-management-act-1991.md#DLM235265) of the principal Act is amended by inserting, after subsection [(2)](../1991/69-resource-management-act-1991.md#DLM235265), the following subsection:
+(1) [Section 136](../1991/69-resource-management-act-1991.md#DLM235265) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) A transfer under subsection (1) or subsection (2) may be for a limited period.
 
-(2) Section [136(5)](../1991/69-resource-management-act-1991.md#DLM235265) of the principal Act is amended by inserting, after the expression “subsection (2)(b)(ii),”, the words “and is not for a limited period,”.
+(2) [Section 136(5)](../1991/69-resource-management-act-1991.md#DLM235265) of the principal Act is amended by inserting, after the expression “subsection (2)(b)(ii),”, the words “and is not for a limited period,”.
 
 <a id="DLM360139"></a>
 
 #### 75 New section 137 substituted
 
-The principal Act is amended by repealing section [137](../1991/69-resource-management-act-1991.md#DLM235268), and substituting the following section:
+The principal Act is amended by repealing [section 137](../1991/69-resource-management-act-1991.md#DLM235268), and substituting the following section:
 
 > #### 137 Transferability of discharge permits
 >
@@ -1573,7 +1573,7 @@ The principal Act is amended by repealing section [137](../1991/69-resource-mana
 
 #### 76 New heading substituted
 
-The principal Act is amended by repealing the heading above section [139](../1991/69-resource-management-act-1991.md#DLM235278), and substituting the following heading:
+The principal Act is amended by repealing the heading above [section 139](../1991/69-resource-management-act-1991.md#DLM235278), and substituting the following heading:
 
 > ### Certificates of compliance or existing use
 
@@ -1581,9 +1581,9 @@ The principal Act is amended by repealing the heading above section [139](../199
 
 #### 77 Consent authorities to grant certificates of compliance
 
-(1) Section [139(6)](../1991/69-resource-management-act-1991.md#DLM235278) of the principal Act is amended by omitting the expression “20(2)”, and substituting the expression “20A(2)”.
+(1) [Section 139(6)](../1991/69-resource-management-act-1991.md#DLM235278) of the principal Act is amended by omitting the expression “20(2)”, and substituting the expression “20A(2)”.
 
-(2) Section [139](../1991/69-resource-management-act-1991.md#DLM235278) of the principal Act is amended by adding the following subsection:
+(2) [Section 139](../1991/69-resource-management-act-1991.md#DLM235278) of the principal Act is amended by adding the following subsection:
 
 > (7) Sections 357A and 357C to 358 apply in relation to an application for a certificate of compliance.
 
@@ -1591,7 +1591,7 @@ The principal Act is amended by repealing the heading above section [139](../199
 
 #### 78 New section 139A inserted
 
-The principal Act is amended by inserting, after section [139](../1991/69-resource-management-act-1991.md#DLM235278), the following section:
+The principal Act is amended by inserting, after [section 139](../1991/69-resource-management-act-1991.md#DLM235278), the following section:
 
 > #### 139A Consent authorities to issue existing use certificates
 >
@@ -1638,7 +1638,7 @@ The principal Act is amended by inserting, after section [139](../1991/69-resour
 
 #### 79 New heading and new sections 140 to 141C substituted
 
-The principal Act is amended by repealing the heading above section [140](../1991/69-resource-management-act-1991.md#DLM235288) and sections [140](../1991/69-resource-management-act-1991.md#DLM235288) and [141](../1991/69-resource-management-act-1991.md#DLM235293), and substituting the following heading and sections:
+The principal Act is amended by repealing the heading above [section 140](../1991/69-resource-management-act-1991.md#DLM235288) and sections [140](../1991/69-resource-management-act-1991.md#DLM235288) and [141](../1991/69-resource-management-act-1991.md#DLM235293), and substituting the following heading and sections:
 
 > ### Decisions on proposals of national significance
 >
@@ -1748,7 +1748,7 @@ The principal Act is amended by repealing the heading above section [140](../199
 
 #### 80 New sections 142 to 147 substituted
 
-The principal Act is amended by repealing sections [142 to 147](../1991/69-resource-management-act-1991.md#DLM235402), and substituting the following sections:
+The principal Act is amended by repealing [sections 142 to 147](../1991/69-resource-management-act-1991.md#DLM235402), and substituting the following sections:
 
 > #### 142 Minister may determine not to proceed
 >
@@ -1875,7 +1875,7 @@ The principal Act is amended by repealing sections [142 to 147](../1991/69-resou
 
 #### 81 New sections 148 to 149B inserted
 
-The principal Act is amended by repealing sections [148](../1991/69-resource-management-act-1991.md#DLM235415) and [149](../1991/69-resource-management-act-1991.md#DLM235417), and substituting the following sections:
+The principal Act is amended by repealing [sections 148](../1991/69-resource-management-act-1991.md#DLM235415) and [149](../1991/69-resource-management-act-1991.md#DLM235417), and substituting the following sections:
 
 > #### 148 Board to produce draft report
 >
@@ -1971,7 +1971,7 @@ The principal Act is amended by repealing sections [148](../1991/69-resource-man
 
 #### 82 New section 150 substituted
 
-The principal Act is amended by repealing section [150](../1991/69-resource-management-act-1991.md#DLM235423), and substituting the following section:
+The principal Act is amended by repealing [section 150](../1991/69-resource-management-act-1991.md#DLM235423), and substituting the following section:
 
 > #### 150 Residual powers of authorities
 >
@@ -1996,7 +1996,7 @@ The principal Act is amended by repealing section [150](../1991/69-resource-mana
 
 #### 83 New section 150AA inserted
 
-The principal Act is amended by inserting, after section [150](../1991/69-resource-management-act-1991.md#DLM235423), the following section:
+The principal Act is amended by inserting, after [section 150](../1991/69-resource-management-act-1991.md#DLM235423), the following section:
 
 > #### 150AA Reference to Environment Court
 >
@@ -2026,19 +2026,19 @@ The principal Act is amended by inserting, after section [150](../1991/69-resour
 
 #### 84 Publication, etc, of Order in Council
 
-Section [154(b)(iv)](../1991/69-resource-management-act-1991.md#DLM235481) of the principal Act is amended by omitting, after the word “authorities”, the words “and tribal runanga”.
+[Section 154(b)(iv)](../1991/69-resource-management-act-1991.md#DLM235481) of the principal Act is amended by omitting, after the word “authorities”, the words “and tribal runanga”.
 
 <a id="DLM360172"></a>
 
 #### 85 Plan may specify allocation methods
 
-Section [165H](../1991/69-resource-management-act-1991.md#DLM236036) of the principal Act is amended by inserting, after the words “provide for”, the words “a rule in relation to”.
+[Section 165H](../1991/69-resource-management-act-1991.md#DLM236036) of the principal Act is amended by inserting, after the words “provide for”, the words “a rule in relation to”.
 
 <a id="DLM360173"></a>
 
 #### 86 Preferential rights of iwi
 
-Section [165R(2)](../1991/69-resource-management-act-1991.md#DLM236058) of the principal Act is amended by adding the following paragraph:
+[Section 165R(2)](../1991/69-resource-management-act-1991.md#DLM236058) of the principal Act is amended by adding the following paragraph:
 
 > - (e) section 118 of the Ngati Awa Claims Settlement Act 2005.
 
@@ -2064,13 +2064,13 @@ Section [165R(2)](../1991/69-resource-management-act-1991.md#DLM236058) of the p
 
 #### 89 Further information, public notification, submissions, and hearing
 
-Section [169(1)](../1991/69-resource-management-act-1991.md#DLM236237) of the principal Act is amended by omitting the words “, 95 to 103, and 115”, and substituting the words “, 92A, 92B, and 95 to 103”.
+[Section 169(1)](../1991/69-resource-management-act-1991.md#DLM236237) of the principal Act is amended by omitting the words “, 95 to 103, and 115”, and substituting the words “, 92A, 92B, and 95 to 103”.
 
 <a id="DLM360177"></a>
 
 #### 90 Lapsing of designations which have not been given effect to
 
-Section [184](../1991/69-resource-management-act-1991.md#DLM236292) of the principal Act is amended by adding the following subsection:
+[Section 184](../1991/69-resource-management-act-1991.md#DLM236292) of the principal Act is amended by adding the following subsection:
 
 > (3) A requiring authority may object, under section 357, to a decision not to fix a longer period for the purposes of subsection (1).
 
@@ -2078,13 +2078,13 @@ Section [184](../1991/69-resource-management-act-1991.md#DLM236292) of the princ
 
 #### 91 Further information, public notification, submissions, and hearing
 
-Section [190(1)](../1991/69-resource-management-act-1991.md#DLM236725) of the principal Act is amended by inserting, after the expression “92,”, the expression “92A, 92B,”.
+[Section 190(1)](../1991/69-resource-management-act-1991.md#DLM236725) of the principal Act is amended by inserting, after the expression “92,”, the expression “92A, 92B,”.
 
 <a id="DLM360179"></a>
 
 #### 92 Territorial authority to issue a consent notice
 
-(1) Section [221](../1991/69-resource-management-act-1991.md#DLM237203) of the principal Act is amended by repealing subsection [(3)](../1991/69-resource-management-act-1991.md#DLM237203), and substituting the following subsections:
+(1) [Section 221](../1991/69-resource-management-act-1991.md#DLM237203) of the principal Act is amended by repealing subsection (3), and substituting the following subsections:
 
 > (3) At any time after the deposit of the survey plan,—
 >
@@ -2093,25 +2093,25 @@ Section [190(1)](../1991/69-resource-management-act-1991.md#DLM236725) of the pr
 >
 > (3A) Sections 88 to 121 and 127(4) to 132 apply, with all necessary modifications, in relation to an application made or review conducted under subsection (3).
 
-(2) Section [221(5)](../1991/69-resource-management-act-1991.md#DLM237203) of the principal Act is amended by omitting the words “by any agreement”, and substituting the words “after an application or review”.
+(2) [Section 221(5)](../1991/69-resource-management-act-1991.md#DLM237203) of the principal Act is amended by omitting the words “by any agreement”, and substituting the words “after an application or review”.
 
 <a id="DLM360180"></a>
 
 #### 93 Vesting of ownership of land in coastal marine area or bed of lake or river in the Crown or territorial authority
 
-Section [237A(2)](../1991/69-resource-management-act-1991.md#DLM237276) of the principal Act is amended by omitting the expression “(1)(b)(i)”, and substituting the expression “(1)(b)”.
+[Section 237A(2)](../1991/69-resource-management-act-1991.md#DLM237276) of the principal Act is amended by omitting the expression “(1)(b)(i)”, and substituting the expression “(1)(b)”.
 
 <a id="DLM360181"></a>
 
 #### 94 Transfers to the Crown or regional council
 
-Section [237D(1)](../1991/69-resource-management-act-1991.md#DLM237284) of the principal Act is amended by omitting the words “by the Minister of Conservation or the regional council, as the case may be,”.
+[Section 237D(1)](../1991/69-resource-management-act-1991.md#DLM237284) of the principal Act is amended by omitting the words “by the Minister of Conservation or the regional council, as the case may be,”.
 
 <a id="DLM360182"></a>
 
 #### 95 New section 251A inserted
 
-The principal Act is amended by inserting, after section [251](../1991/69-resource-management-act-1991.md#DLM237653), the following section:
+The principal Act is amended by inserting, after [section 251](../1991/69-resource-management-act-1991.md#DLM237653), the following section:
 
 > #### 251A Appointment of acting Principal Environment Judge
 >
@@ -2131,13 +2131,13 @@ The principal Act is amended by inserting, after section [251](../1991/69-resour
 
 #### 96 Registrar and other officers
 
-(1) Section [260(1)](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM237697), the following paragraph:
+(1) [Section 260(1)](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (aa) may have 1 or more Deputy Registrars; and
 
-(2) Section [260(2)](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after the word “Registrar”, the words, “, a Deputy Registrar,”.
+(2) [Section 260(2)](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after the word “Registrar”, the words, “, a Deputy Registrar,”.
 
-(3) Section [260](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after subsection [(2)](../1991/69-resource-management-act-1991.md#DLM237697), the following subsection:
+(3) [Section 260](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) A Deputy Registrar has all the powers, functions, duties, and immunity of the Registrar subject to the control of the Registrar.
 
@@ -2145,7 +2145,7 @@ The principal Act is amended by inserting, after section [251](../1991/69-resour
 
 #### 97 Protection from legal proceedings
 
-Section [261](../1991/69-resource-management-act-1991.md#DLM237706) of the principal Act is amended by adding the following subsection:
+[Section 261](../1991/69-resource-management-act-1991.md#DLM237706) of the principal Act is amended by adding the following subsection:
 
 > (3) No action lies against the Registrar for anything the Registrar says or does, or omits to say or do, while acting in good faith under section 278(3), section 281(5), or section 281A.
 
@@ -2153,13 +2153,13 @@ Section [261](../1991/69-resource-management-act-1991.md#DLM237706) of the princ
 
 #### 98 Additional dispute resolution
 
-The heading to section [268](../1991/69-resource-management-act-1991.md#DLM237732) of the principal Act is amended by omitting the word “**Additional**”, and substituting the word “**Alternative**”.
+The heading to [section 268](../1991/69-resource-management-act-1991.md#DLM237732) of the principal Act is amended by omitting the word “**Additional**”, and substituting the word “**Alternative**”.
 
 <a id="DLM360187"></a>
 
 #### 99 Representation at proceedings
 
-Section [274](../1991/69-resource-management-act-1991.md#DLM237755) of the principal Act is amended by repealing subsection [(4)](../1991/69-resource-management-act-1991.md#DLM237755), and substituting the following subsections:
+[Section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the principal Act is amended by repealing subsection (4), and substituting the following subsections:
 
 > (4) A person who becomes a party to the proceedings under this section may appear and call evidence in accordance with subsections (4A) and, if relevant, (4B).
 >
@@ -2174,7 +2174,7 @@ Section [274](../1991/69-resource-management-act-1991.md#DLM237755) of the princ
 
 #### 100 Evidence
 
-Section [276](../1991/69-resource-management-act-1991.md#DLM237764) of the principal Act is amended by inserting, after subsection [(1)](../1991/69-resource-management-act-1991.md#DLM237764), the following subsection:
+[Section 276](../1991/69-resource-management-act-1991.md#DLM237764) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) The Court may, whether or not the parties consent,—
 >
@@ -2185,13 +2185,13 @@ Section [276](../1991/69-resource-management-act-1991.md#DLM237764) of the princ
 
 #### 101 Environment Court has powers of District Court
 
-(1) Section [278(1)](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by adding the words “, including, without limitation, the power to commission a report from an independent expert on any matter raised in an appeal, as provided for by rules 342 to 348 of the District Courts Rules 1992”.
+(1) [Section 278(1)](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by adding the words “, including, without limitation, the power to commission a report from an independent expert on any matter raised in an appeal, as provided for by rules 342 to 348 of the District Courts Rules 1992”.
 
-(2) Section [278](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by inserting, after subsection [(1)](../1991/69-resource-management-act-1991.md#DLM237771), the following subsection:
+(2) [Section 278](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) Despite rule 346 of the District Courts Rules 1992, an independent expert from whom a report is commissioned under subsection (1) must be available to be cross-examined by any party.
 
-(3) Section [278](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by repealing subsection [(3)](../1991/69-resource-management-act-1991.md#DLM237771), and substituting the following subsections:
+(3) [Section 278](../1991/69-resource-management-act-1991.md#DLM237771) of the principal Act is amended by repealing subsection (3), and substituting the following subsections:
 
 > (3) If the Registrar is directed to do so by an Environment Judge, the Registrar may act on behalf of the Environment Court or an Environment Judge in doing any act preliminary or incidental to any proceedings, including—
 >
@@ -2207,7 +2207,7 @@ Section [276](../1991/69-resource-management-act-1991.md#DLM237764) of the princ
 
 #### 102 Powers of Environment Commissioner sitting without Environment Judge
 
-Section [280](../1991/69-resource-management-act-1991.md#DLM237785) of the principal Act is amended by repealing subsection [(1)](../1991/69-resource-management-act-1991.md#DLM237795), and substituting the following subsections:
+[Section 280](../1991/69-resource-management-act-1991.md#DLM237785) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) An Environment Commissioner or Environment Commissioners sitting without an Environment Judge may exercise such powers as may be conferred by the Principal Environment Judge either generally or in relation to a particular matter, and on such terms and conditions as the Principal Environment Judge may think fit, including a power to—
 >
@@ -2222,7 +2222,7 @@ Section [280](../1991/69-resource-management-act-1991.md#DLM237785) of the princ
 
 #### 103 Waivers and directions
 
-Section [281](../1991/69-resource-management-act-1991.md#DLM237795) of the principal Act is amended by adding the following subsection:
+[Section 281](../1991/69-resource-management-act-1991.md#DLM237795) of the principal Act is amended by adding the following subsection:
 
 > (5) A Registrar may exercise a power in this section if conferred by the Principal Environment Judge either generally or in relation to a specific matter and, in either case, on such terms and conditions as the Principal Environment Judge thinks fit.
 
@@ -2230,7 +2230,7 @@ Section [281](../1991/69-resource-management-act-1991.md#DLM237795) of the princ
 
 #### 104 New sections 281A and 281B inserted
 
-The principal Act is amended by inserting, after section [281](../1991/69-resource-management-act-1991.md#DLM237795), the following sections:
+The principal Act is amended by inserting, after [section 281](../1991/69-resource-management-act-1991.md#DLM237795), the following sections:
 
 > #### 281A Registrar may waive, reduce, or postpone payment of fee
 >
@@ -2253,11 +2253,11 @@ The principal Act is amended by inserting, after section [281](../1991/69-resour
 
 #### 105 Reference of questions of law to High Court
 
-(1) Section [287(2)](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by omitting the words “of the High Court at Wellington”, and substituting the words “at the appropriate registry of the High Court”.
+(1) [Section 287(2)](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by omitting the words “of the High Court at Wellington”, and substituting the words “at the appropriate registry of the High Court”.
 
-(2) Section [287(4)](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by omitting the words “of the High Court at Wellington”, and substituting the words “at the appropriate registry of the High Court”.
+(2) [Section 287(4)](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by omitting the words “of the High Court at Wellington”, and substituting the words “at the appropriate registry of the High Court”.
 
-(3) Section [287](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by adding the following subsection:
+(3) [Section 287](../1991/69-resource-management-act-1991.md#DLM238219) of the principal Act is amended by adding the following subsection:
 
 > (5) For the purposes of this section, the appropriate registry of the High Court is the office of the High Court nearest to the place where the appeal, inquiry, or other proceedings was or is being conducted.
 
@@ -2265,7 +2265,7 @@ The principal Act is amended by inserting, after section [281](../1991/69-resour
 
 #### 106 New section 290A inserted
 
-The principal Act is amended by inserting, after section [290](../1991/69-resource-management-act-1991.md#DLM238236), the following section:
+The principal Act is amended by inserting, after [section 290](../1991/69-resource-management-act-1991.md#DLM238236), the following section:
 
 > #### 290A Environment Court to have regard to decision that is subject of appeal or inquiry
 >
@@ -2275,7 +2275,7 @@ The principal Act is amended by inserting, after section [290](../1991/69-resour
 
 #### 107 New section 293 substituted
 
-The principal Act is amended by repealing section [293](../1991/69-resource-management-act-1991.md#DLM238246), and substituting the following section:
+The principal Act is amended by repealing [section 293](../1991/69-resource-management-act-1991.md#DLM238246), and substituting the following section:
 
 > #### 293 Environment Court may order change to policy statements and plans
 >
@@ -2309,72 +2309,57 @@ The principal Act is amended by repealing section [293](../1991/69-resource-mana
 
 #### 108 No review of decisions unless right of appeal or reference to inquiry exercised
 
-(1) Section [296](../1991/69-resource-management-act-1991.md#DLM238263) of the principal Act is amended by omitting the heading, and substituting the heading “**No review of certain decisions**”.
-
-OIC
-
-[s 296 heading](../1991/69-resource-management-act-1991.md#DLM230264)
-
-(2) Section [296](../1991/69-resource-management-act-1991.md#DLM238263) of the principal Act is amended by adding, as subsection (2), the following subsection:
-
-> (2) In relation to whether a decision made by a consent authority under section 93 or section 94 to notify or not to notify an application for a resource consent was unauthorised or otherwise invalid,—
->
-> - (a) no application for review under the Judicial Review Procedure Act 2016 may be made; and
-> - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court.
-
-OIC
-
-[s 296(2)](../1991/69-resource-management-act-1991.md#DLM230264)
-
 <details><summary>Amendment history</summary>
 
-- Section 108(2): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 108: repealed, on 24 October 2019, by [section 132](../2019/56-statutes-amendment-act-2019.md#LMS59086) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM360603"></a>
 
 #### 109 Notice of appeal
 
-(1) Section [300(2)](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act is amended by omitting the words “at Wellington”.
+(1) [Section 300(2)](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act is amended by omitting the words “at Wellington”.
 
-(2) Section [300(6)](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act is amended by omitting the words “at Wellington”.
+(2) [Section 300(6)](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360604"></a>
 
 #### 110 Right to appear and be heard on appeal
 
-Section [301(1)(b)](../1991/69-resource-management-act-1991.md#DLM238286) of the principal Act is amended by omitting the words “at Wellington”.
+[Section 301(1)(b)](../1991/69-resource-management-act-1991.md#DLM238286) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360605"></a>
 
 #### 111 Parties to the appeal before the High Court
 
-Section [302(2)(a)](../1991/69-resource-management-act-1991.md#DLM238290) of the principal Act is amended by omitting the words “at Wellington”.
+[Section 302(2)(a)](../1991/69-resource-management-act-1991.md#DLM238290) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360606"></a>
 
 #### 112 Orders of the High Court
 
-Section [303(1)](../1991/69-resource-management-act-1991.md#DLM238292) of the principal Act is amended by omitting the words “at Wellington”.
+[Section 303(1)](../1991/69-resource-management-act-1991.md#DLM238292) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360607"></a>
 
 #### 113 Additional appeals on points of law
 
-Section [305(1)](../1991/69-resource-management-act-1991.md#DLM238297) of the principal Act is amended by omitting the words “at Wellington”.
+[Section 305(1)](../1991/69-resource-management-act-1991.md#DLM238297) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360608"></a>
 
 #### 114 Date of hearing
 
-Section [307](../1991/69-resource-management-act-1991.md#DLM238501) of the principal Act is amended by omitting the words “at Wellington”.
+[Section 307](../1991/69-resource-management-act-1991.md#DLM238501) of the principal Act is amended by omitting the words “at Wellington”.
 
 <a id="DLM360609"></a>
 
 #### 115 Scope and effect of declaration
 
-(1) Section [310](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by repealing paragraph [(b)](../1991/69-resource-management-act-1991.md#DLM238510), and substituting the following paragraphs:
+(1) [Section 310](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraphs:
 
 > - (b) whether, contrary to section 62(3), a provision or proposed provision of a regional policy statement—
 >   - (i) does not, or is not likely to, give effect to a provision or proposed provision of a national policy statement or New Zealand coastal policy statement; or
@@ -2404,9 +2389,9 @@ Section [307](../1991/69-resource-management-act-1991.md#DLM238501) of the princ
 
 #### 116 Notification of application
 
-(1) Section [312(1)](../1991/69-resource-management-act-1991.md#DLM238522) of the principal Act is amended by omitting the words “on the Minister and”.
+(1) [Section 312(1)](../1991/69-resource-management-act-1991.md#DLM238522) of the principal Act is amended by omitting the words “on the Minister and”.
 
-(2) Section [140](../1993/65-resource-management-amendment-act-1993.md#DLM303567) of the [Resource Management Amendment Act 1993](../1993/65-resource-management-amendment-act-1993.md#DLM302692) is consequentially repealed.
+(2) [Section 140](../1993/65-resource-management-amendment-act-1993.md#DLM303567) of the [Resource Management Amendment Act 1993](../1993/65-resource-management-amendment-act-1993.md#DLM302692) is consequentially repealed.
 
 <a id="DLM360611"></a>
 
@@ -2424,23 +2409,23 @@ Section [307](../1991/69-resource-management-act-1991.md#DLM238501) of the princ
 
 #### 118 Cancellation of abatement notice
 
-Section [325A(7)](../1991/69-resource-management-act-1991.md#DLM238577) of the principal Act is amended by omitting the words “; but nothing in section 325(3) shall apply in relation to a notice of appeal lodged under section 325(2) (as applied by this subsection)”.
+[Section 325A(7)](../1991/69-resource-management-act-1991.md#DLM238577) of the principal Act is amended by omitting the words “; but nothing in section 325(3) shall apply in relation to a notice of appeal lodged under section 325(2) (as applied by this subsection)”.
 
 <a id="DLM360613"></a>
 
 #### 119 Meaning of excessive noise
 
-Section [326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the principal Act is amended by omitting the words “regulations made under section 43”, and substituting the words “a national environmental standard”.
+[Section 326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the principal Act is amended by omitting the words “regulations made under section 43”, and substituting the words “a national environmental standard”.
 
 <a id="DLM360614"></a>
 
 #### 120 Emergency works and power to take preventive or remedial action
 
-(1) Section [330](../1991/69-resource-management-act-1991.md#DLM239003) of the principal Act is amended by inserting, after subsection [(1)](../1991/69-resource-management-act-1991.md#DLM238555), the following subsection:
+(1) [Section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) Subsection (1) applies whether or not the adverse effect or sudden event was foreseeable.
 
-(2) Section [330](../1991/69-resource-management-act-1991.md#DLM239003) of the principal Act is amended by inserting, after subsection [(2)](../1991/69-resource-management-act-1991.md#DLM239003), the following subsection:
+(2) [Section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) Sections 9, 12, 13, 14, and 15 do not apply to any action taken under subsection (2).
 
@@ -2448,12 +2433,12 @@ Section [326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the
 
 #### 121 Resource consents for emergency works
 
-(1) Section [330A(1)](../1991/69-resource-management-act-1991.md#DLM239008) of the principal Act is amended—
+(1) [Section 330A(1)](../1991/69-resource-management-act-1991.md#DLM239008) of the principal Act is amended—
 
 - (a) by omitting the expression “330(1)”, and substituting the expression “330” ; and
 - (b) by inserting, after the word “person”, the words “(other than the occupier)”.
 
-(2) Section [330A(2)](../1991/69-resource-management-act-1991.md#DLM239008) of the principal Act is amended—
+(2) [Section 330A(2)](../1991/69-resource-management-act-1991.md#DLM239008) of the principal Act is amended—
 
 - (a) by omitting the expression “330(1)”, and substituting the expression “330” ; and
 - (b) by inserting, after the word “person”, the words “(other than the occupier)”.
@@ -2462,7 +2447,7 @@ Section [326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the
 
 #### 122 Mode of service of summons on master or owner of ship
 
-(1) Section [352A](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by repealing subsection [(1)](../1991/69-resource-management-act-1991.md#DLM239303), and substituting the following subsections:
+(1) [Section 352A](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) If the master or owner of a ship is a defendant in a prosecution for an offence against section 338 for contravening sections 15A, 15B, or 15C, service on the defendant of a summons or other document is effected for the purposes of the Summary Proceedings Act 1957—
 >
@@ -2471,9 +2456,9 @@ Section [326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the
 >
 > (1A) Subsection (1) applies despite any other enactment.
 
-(2) Section [352A(2)](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by inserting, before the words “A District Court”, the word “However,”.
+(2) [Section 352A(2)](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by inserting, before the words “A District Court”, the word “However,”.
 
-(3) Section [352A](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by repealing subsection [(4)](../1991/69-resource-management-act-1991.md#DLM239303), and substituting the following subsection:
+(3) [Section 352A](../1991/69-resource-management-act-1991.md#DLM239303) of the principal Act is amended by repealing subsection (4), and substituting the following subsection:
 
 > (4) In this section,—
 >
@@ -2487,13 +2472,13 @@ Section [326(2)(a)](../1991/69-resource-management-act-1991.md#DLM238589) of the
 
 #### 123 Matters may be determined by arbitration
 
-Section [356(2)(b)](../1991/69-resource-management-act-1991.md#DLM239334) of the principal Act is amended by omitting the words “section 140 (which relates to call-in)”, and substituting the words “section 141C”.
+[Section 356(2)(b)](../1991/69-resource-management-act-1991.md#DLM239334) of the principal Act is amended by omitting the words “section 140 (which relates to call-in)”, and substituting the words “section 141C”.
 
 <a id="DLM360624"></a>
 
 #### 124 Objections to certain decisions and requirements of consent authorities
 
-The principal Act is amended by repealing section [357](../1991/69-resource-management-act-1991.md#DLM239342), and substituting the following heading and sections:
+The principal Act is amended by repealing [section 357](../1991/69-resource-management-act-1991.md#DLM239342), and substituting the following heading and sections:
 
 > ### Rights of objection
 >
@@ -2577,21 +2562,21 @@ The principal Act is amended by repealing section [357](../1991/69-resource-mana
 
 #### 125 Appeals against certain decisions or objections
 
-(1) Section [358(1)](../1991/69-resource-management-act-1991.md#DLM239364) of the principal Act is amended by inserting, after the expression “357”, the words “or section 357A or section 357B”.
+(1) [Section 358(1)](../1991/69-resource-management-act-1991.md#DLM239364) of the principal Act is amended by inserting, after the expression “357”, the words “or section 357A or section 357B”.
 
-(2) Section [358(2)](../1991/69-resource-management-act-1991.md#DLM239364) of the principal Act is amended by omitting the expression “357(7)(c)”, and substituting the expression “357D(2)”.
+(2) [Section 358(2)](../1991/69-resource-management-act-1991.md#DLM239364) of the principal Act is amended by omitting the expression “357(7)(c)”, and substituting the expression “357D(2)”.
 
 <a id="DLM360632"></a>
 
 #### 126 Provisions deemed to be regional rules
 
-Section [369(13)](../1991/69-resource-management-act-1991.md#DLM239805) of the principal Act is amended by omitting the word “and” in the first place where it appears, and substituting the word “to”.
+[Section 369(13)](../1991/69-resource-management-act-1991.md#DLM239805) of the principal Act is amended by omitting the word “and” in the first place where it appears, and substituting the word “to”.
 
 <a id="DLM360633"></a>
 
 #### 127 Regulations
 
-Section [360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the principal Act is amended by inserting, after paragraph [(hh)](../1991/69-resource-management-act-1991.md#DLM239372), the following paragraph:
+[Section 360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the principal Act is amended by inserting, after paragraph (hh), the following paragraph:
 
 > - (hi) prescribing criteria for the exercise, in a particular hearing or class of hearing, of any of the powers specified in sections 41B and 41C:
 
@@ -2599,7 +2584,7 @@ Section [360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the pr
 
 #### 128 Transitional provisions for public utilities
 
-Section [375(1)(a)](../1991/69-resource-management-act-1991.md#DLM239834) of the principal Act is amended by omitting subparagraph [(iv)](../1991/69-resource-management-act-1991.md#DLM239834), and substituting the following subparagraph:
+[Section 375(1)(a)](../1991/69-resource-management-act-1991.md#DLM239834) of the principal Act is amended by omitting subparagraph (iv), and substituting the following subparagraph:
 
 > - (iv) lines as defined by section 5 of the Telecommunications Act 2001.
 
@@ -2607,13 +2592,13 @@ Section [375(1)(a)](../1991/69-resource-management-act-1991.md#DLM239834) of the
 
 #### 129 Schedules 1 and 4 amended
 
-(1) Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the principal Act is amended in the manner indicated in Schedule [1](#DLM360643).
+(1) [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the principal Act is amended in the manner indicated in [Schedule 1](#DLM360643).
 
-(2) Schedule [4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by repealing clause [1(h)](../1991/69-resource-management-act-1991.md#DLM242009), and substituting the following paragraph:
+(2) [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by repealing [clause 1(h)](../1991/69-resource-management-act-1991.md#DLM242009), and substituting the following paragraph:
 
 > - (h) identification of the persons affected by the proposal, the consultation undertaken, if any, and any response to the views of any person consulted:
 
-(3) Schedule [4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by inserting, after clause [1](../1991/69-resource-management-act-1991.md#DLM242009), the following clause:
+(3) [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by inserting, after [clause 1](../1991/69-resource-management-act-1991.md#DLM242009), the following clause:
 
 > #### 1AA
 >
@@ -2622,13 +2607,13 @@ Section [375(1)(a)](../1991/69-resource-management-act-1991.md#DLM239834) of the
 > - (a) oblige the applicant to consult with any person; or
 > - (b) create any ground for expecting that the applicant will consult with any person.
 
-(4) Section [94(b)](../2003/23-resource-management-amendment-act-2003.md#DLM196394) of the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996) is consequentially repealed.
+(4) [Section 94(b)](../2003/23-resource-management-amendment-act-2003.md#DLM196394) of the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996) is consequentially repealed.
 
 <a id="DLM360637"></a>
 
 #### 130 New Schedule 1AA inserted
 
-The principal Act is amended by inserting, after Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686), the Schedule 1AA set out in Schedule [2](#DLM360677).
+The principal Act is amended by inserting, after [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686), the Schedule 1AA set out in [Schedule 2](#DLM360677).
 
 <a id="DLM360638"></a>
 
@@ -2638,59 +2623,59 @@ The principal Act is amended by inserting, after Schedule [1](../1991/69-resourc
 
 - (a) a policy statement, plan, change, or variation that, on or before the commencement of this Act, has been publicly notified but has not proceeded to the stage at which no further appeal is possible; or
 - (b) an application for a resource consent or any other matter in relation to a resource consent that, on or before the commencement of this Act, has been made but has not proceeded to the stage at which no further appeal is possible; or
-- (c) a requirement for a designation or heritage order for which, at the commencement of this Act, notice has been given under sections [168](../1991/69-resource-management-act-1991.md#DLM236221) or [168A](../1991/69-resource-management-act-1991.md#DLM236227) or sections [189](../1991/69-resource-management-act-1991.md#DLM236720) or [189A](../1991/69-resource-management-act-1991.md#DLM236722) of the principal Act, as the case may be, but which has not proceeded to the stage where no further appeal is possible.
+- (c) a requirement for a designation or heritage order for which, at the commencement of this Act, notice has been given under [sections 168](../1991/69-resource-management-act-1991.md#DLM236221) or [168A](../1991/69-resource-management-act-1991.md#DLM236227) or sections [189](../1991/69-resource-management-act-1991.md#DLM236720) or [189A](../1991/69-resource-management-act-1991.md#DLM236722) of the principal Act, as the case may be, but which has not proceeded to the stage where no further appeal is possible.
 
-(2) Subsection [(1)](#DLM360638) applies subject to subsections [(3) to (9)](#DLM360638).
+(2) Subsection (1) applies subject to subsections (3) to (9).
 
-(3) Section [39B(1) to (4)](../1991/69-resource-management-act-1991.md#DLM233072) of the principal Act applies to an application made before the commencement of those provisions if, at their respective commencement dates, the hearing has not commenced.
+(3) [Section 39B(1) to (4)](../1991/69-resource-management-act-1991.md#DLM233072) of the principal Act applies to an application made before the commencement of those provisions if, at their respective commencement dates, the hearing has not commenced.
 
-(4) Sections [67(1)](../1991/69-resource-management-act-1991.md#DLM233630), [(2)](../1991/69-resource-management-act-1991.md#DLM233630), [(3)(a)](../1991/69-resource-management-act-1991.md#DLM233630) and [(b)](../1991/69-resource-management-act-1991.md#DLM233630), [(4)](../1991/69-resource-management-act-1991.md#DLM233630), and [(6)](../1991/69-resource-management-act-1991.md#DLM233630) and [75(1)](../1991/69-resource-management-act-1991.md#DLM233681), [(2)](../1991/69-resource-management-act-1991.md#DLM233681), [(3)(a)](../1991/69-resource-management-act-1991.md#DLM233681) and [(b)](../1991/69-resource-management-act-1991.md#DLM233681), [(4)](../1991/69-resource-management-act-1991.md#DLM233681), and [(5)](../1991/69-resource-management-act-1991.md#DLM233681) of the principal Act, as substituted by sections [41](#DLM359991) and [46](#DLM359998), apply to a proposed plan that, at the commencement of this Act, has been notified.
+(4) [Sections 67(1), (2), (3)(a) and (b), (4), and (6)](../1991/69-resource-management-act-1991.md#DLM233630) and [75(1), (2), (3)(a) and (b), (4), and (5)](../1991/69-resource-management-act-1991.md#DLM233681) of the principal Act, as substituted by [sections 41](#DLM359991) and [46](#DLM359998), apply to a proposed plan that, at the commencement of this Act, has been notified.
 
 (5) If, at the commencement of this Act, a hearing has not commenced, the following provisions apply to an application for a resource consent made before the commencement of this Act:
 
-- (a) section [99](../1991/69-resource-management-act-1991.md#DLM234338) of the principal Act as substituted by this Act; and
-- (b) section [99A](../1991/69-resource-management-act-1991.md#DLM234340) of the principal Act inserted by this Act.
+- (a) [section 99](../1991/69-resource-management-act-1991.md#DLM234338) of the principal Act as substituted by this Act; and
+- (b) [section 99A](../1991/69-resource-management-act-1991.md#DLM234340) of the principal Act inserted by this Act.
 
-(6) The following provisions of the principal Act apply to the matters described in section [140(c)](../1991/69-resource-management-act-1991.md#DLM235288) of the principal Act, whether they arise before or after the commencement of this Act:
+(6) The following provisions of the principal Act apply to the matters described in [section 140(c)](../1991/69-resource-management-act-1991.md#DLM235288) of the principal Act, whether they arise before or after the commencement of this Act:
 
-- (a) the amendment to section [29](../1991/69-resource-management-act-1991.md#DLM232556) made by this Act; and
-- (b) sections [140](../1991/69-resource-management-act-1991.md#DLM235288) and [141](../1991/69-resource-management-act-1991.md#DLM235293) as substituted by this Act; and
-- (c) sections [141B](../1991/69-resource-management-act-1991.md#DLM235298) and [141C](../1991/69-resource-management-act-1991.md#DLM235400) inserted by this Act; and
-- (d) sections [142 to 149](../1991/69-resource-management-act-1991.md#DLM235402) as substituted by this Act; and
-- (e) sections [149A](../1991/69-resource-management-act-1991.md#DLM235419) and [149B](../1991/69-resource-management-act-1991.md#DLM235421) inserted by this Act; and
-- (f) section [150](../1991/69-resource-management-act-1991.md#DLM235423) as substituted by this Act; and
-- (g) section [150AA](../1991/69-resource-management-act-1991.md#DLM235425) inserted by this Act.
+- (a) the amendment to [section 29](../1991/69-resource-management-act-1991.md#DLM232556) made by this Act; and
+- (b) [sections 140](../1991/69-resource-management-act-1991.md#DLM235288) and [141](../1991/69-resource-management-act-1991.md#DLM235293) as substituted by this Act; and
+- (c) [sections 141B](../1991/69-resource-management-act-1991.md#DLM235298) and [141C](../1991/69-resource-management-act-1991.md#DLM235400) inserted by this Act; and
+- (d) [sections 142 to 149](../1991/69-resource-management-act-1991.md#DLM235402) as substituted by this Act; and
+- (e) [sections 149A](../1991/69-resource-management-act-1991.md#DLM235419) and [149B](../1991/69-resource-management-act-1991.md#DLM235421) inserted by this Act; and
+- (f) [section 150](../1991/69-resource-management-act-1991.md#DLM235423) as substituted by this Act; and
+- (g) [section 150AA](../1991/69-resource-management-act-1991.md#DLM235425) inserted by this Act.
 
-(7) Clause [8AA](../1991/69-resource-management-act-1991.md#DLM241229) of Schedule 1 of the principal Act applies to a proposed policy statement or a proposed plan if, at the commencement of this Act, the hearing has not commenced.
+(7) [Clause 8AA](../1991/69-resource-management-act-1991.md#DLM241229) of Schedule 1 of the principal Act applies to a proposed policy statement or a proposed plan if, at the commencement of this Act, the hearing has not commenced.
 
-(8) The amendments to clause [17](../1991/69-resource-management-act-1991.md#DLM241290) of Schedule 1 of the principal Act made by this Act apply to a policy statement or plan that, at the commencement of this Act, is a proposed policy statement or a proposed plan.
+(8) The amendments to [clause 17](../1991/69-resource-management-act-1991.md#DLM241290) of Schedule 1 of the principal Act made by this Act apply to a policy statement or plan that, at the commencement of this Act, is a proposed policy statement or a proposed plan.
 
-(9) Clause [20A](../1991/69-resource-management-act-1991.md#DLM241511) of Schedule 1 of the principal Act applies to a policy statement or plan that, at the commencement of this Act, is operative.
+(9) [Clause 20A](../1991/69-resource-management-act-1991.md#DLM241511) of Schedule 1 of the principal Act applies to a policy statement or plan that, at the commencement of this Act, is operative.
 
-(10) Any material incorporated into a plan by reference before the commencement of this Act is treated as if it had been incorporated under clause [30](../1991/69-resource-management-act-1991.md#DLM232560) of Schedule 1 of the principal Act, and clauses [31 to 35](../1991/69-resource-management-act-1991.md#DLM232574) of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
+(10) Any material incorporated into a plan by reference before the commencement of this Act is treated as if it had been incorporated under [clause 30](../1991/69-resource-management-act-1991.md#DLM232560) of Schedule 1 of the principal Act, and [clauses 31 to 35](../1991/69-resource-management-act-1991.md#DLM232574) of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
 
 <a id="DLM360639"></a>
 
 #### 132 Transitional provisions relating to Resource Management (Waitaki Catchment) Amendment Act 2004
 
-(1) The amendments made by this Act do not apply to a regional plan developed and approved under Part [3](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310998) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971), until that plan has proceeded to the stage at which no further appeal is possible.
+(1) The amendments made by this Act do not apply to a regional plan developed and approved under [Part 3](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310998) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971), until that plan has proceeded to the stage at which no further appeal is possible.
 
-(2) Any material incorporated by reference into a regional plan developed and approved under Part [3](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310998) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) must be treated as if it had been incorporated under clause [30](../1991/69-resource-management-act-1991.md#DLM232560) of Schedule 1 of the principal Act, and clauses [31 to 35](../1991/69-resource-management-act-1991.md#DLM232574) of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
+(2) Any material incorporated by reference into a regional plan developed and approved under [Part 3](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310998) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) must be treated as if it had been incorporated under [clause 30](../1991/69-resource-management-act-1991.md#DLM232560) of Schedule 1 of the principal Act, and [clauses 31 to 35](../1991/69-resource-management-act-1991.md#DLM232574) of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
 
-(3) The amendments made to the principal Act by this Act apply, as far as they are relevant, to an application for a resource consent or to a notice of a requirement to which Part [4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) applies.
+(3) The amendments made to the principal Act by this Act apply, as far as they are relevant, to an application for a resource consent or to a notice of a requirement to which [Part 4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) applies.
 
-(4) However, if a provision of Part [4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) is inconsistent with the amendments to the principal Act made by this Act, to the extent of the inconsistency the provisions of Part [4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) prevail.
+(4) However, if a provision of [Part 4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) is inconsistent with the amendments to the principal Act made by this Act, to the extent of the inconsistency the provisions of [Part 4](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM311425) of the [Resource Management (Waitaki Catchment) Amendment Act 2004](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310971) prevail.
 
 <a id="DLM360640"></a>
 
 #### 133 Transitional provision for service of notice
 
-(1) Subsection [(2)](#DLM360640) applies—
+(1) Subsection (2) applies—
 
 - (a) to plans or proposed plans existing on 1 August 2003; and
 - (b) until those plans are reviewed.
 
-(2) Despite section [94(1)](../1991/69-resource-management-act-1991.md#DLM234306) of the principal Act, a consent authority is not required to serve notice of an application for a resource consent for a controlled or restricted discretionary activity if a rule in a plan or proposed plan expressly provides—
+(2) Despite [section 94(1)](../1991/69-resource-management-act-1991.md#DLM234306) of the principal Act, a consent authority is not required to serve notice of an application for a resource consent for a controlled or restricted discretionary activity if a rule in a plan or proposed plan expressly provides—
 
 - (a) that such an application does not need to be notified; or
 - (b) that notice of such an application does not need to be served.
@@ -2699,15 +2684,15 @@ The principal Act is amended by inserting, after Schedule [1](../1991/69-resourc
 
 #### 134 Transitional provision on allocation plans
 
-The enactment of section [30(1)(fa)](../1991/69-resource-management-act-1991.md#DLM232560) and [(fb)](../1991/69-resource-management-act-1991.md#DLM232560) and [(4)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act by this Act has no effect on any plan made before the day after the date on which this Act receives the Royal assent.
+The enactment of [section 30(1)(fa) and (fb) and (4)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act by this Act has no effect on any plan made before the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM360642"></a>
 
 #### 135 Transitional provisions relating to regulations made under provisions of principal Act
 
-(1) Sections [43B](../1991/69-resource-management-act-1991.md#DLM233317), [43D](../1991/69-resource-management-act-1991.md#DLM233323), and [43E](../1991/69-resource-management-act-1991.md#DLM233327) of the principal Act, as substituted by section [29](#DLM359967), do not apply to national environmental standards made before the commencement of this Act.
+(1) [Sections 43B](../1991/69-resource-management-act-1991.md#DLM233317), [43D](../1991/69-resource-management-act-1991.md#DLM233323), and [43E](../1991/69-resource-management-act-1991.md#DLM233327) of the principal Act, as substituted by [section 29](#DLM359967), do not apply to national environmental standards made before the commencement of this Act.
 
-(2) Regulations made under section [360(1)(hi)](../1991/69-resource-management-act-1991.md#DLM239372) of the principal Act may provide how the powers specified in sections [41B](../1991/69-resource-management-act-1991.md#DLM233084) and [41C](../1991/69-resource-management-act-1991.md#DLM233086) of the principal Act apply to a hearing that has commenced before the regulations come into force.
+(2) Regulations made under [section 360(1)(hi)](../1991/69-resource-management-act-1991.md#DLM239372) of the principal Act may provide how the powers specified in [sections 41B](../1991/69-resource-management-act-1991.md#DLM233084) and [41C](../1991/69-resource-management-act-1991.md#DLM233086) of the principal Act apply to a hearing that has commenced before the regulations come into force.
 
 <a id="DLM360643"></a>
 
@@ -2778,9 +2763,9 @@ Repeal and substitute:
 
 <a id="DLM360646"></a>
 
-###### Clause [3](../1991/69-resource-management-act-1991.md#DLM240695)
+###### [Clause 3](../1991/69-resource-management-act-1991.md#DLM240695)
 
-Omit from subclause [(1)(d)](../1991/69-resource-management-act-1991.md#DLM240695) the words “and tribal runanga”.
+Omit from subclause (1)(d) the words “and tribal runanga”.
 
 Add:
 
@@ -2790,7 +2775,7 @@ Add:
 
 ###### New clauses 3A, 3B, and 3C
 
-Insert, after clause [3](../1991/69-resource-management-act-1991.md#DLM240695):
+Insert, after [clause 3](../1991/69-resource-management-act-1991.md#DLM240695):
 
 > #### 3A Consultation in relation to policy statements
 >
@@ -2845,13 +2830,13 @@ Insert, after clause [3](../1991/69-resource-management-act-1991.md#DLM240695):
 
 <a id="DLM360652"></a>
 
-###### Clause [4(3)](../1991/69-resource-management-act-1991.md#DLM241208)
+###### [Clause 4(3)](../1991/69-resource-management-act-1991.md#DLM241208)
 
 Omit the words “, in accordance with section 168(3)”.
 
 <a id="DLM360653"></a>
 
-###### Clause [5](../1991/69-resource-management-act-1991.md#DLM241213)
+###### [Clause 5](../1991/69-resource-management-act-1991.md#DLM241213)
 
 Repeal subclause (4)(b).
 
@@ -2861,7 +2846,7 @@ Omit from subclause (4)(f), after the word “authorities”, the words “and t
 
 ###### New clause 8AA
 
-Insert, after clause [8A](../1991/69-resource-management-act-1991.md#DLM241227):
+Insert, after [clause 8A](../1991/69-resource-management-act-1991.md#DLM241227):
 
 > #### 8AA Resolution of disputes
 >
@@ -2888,9 +2873,9 @@ Insert, after clause [8A](../1991/69-resource-management-act-1991.md#DLM241227):
 
 <a id="DLM360656"></a>
 
-###### Clause [10](../1991/69-resource-management-act-1991.md#DLM241242)
+###### [Clause 10](../1991/69-resource-management-act-1991.md#DLM241242)
 
-Repeal subclause [(3)](../1991/69-resource-management-act-1991.md#DLM241242) and substitute:
+Repeal subclause (3) and substitute:
 
 > (3) If a local authority publicly notifies a proposed policy statement or plan under clause 5, it must, not later that 2 years after giving that notice, make its decisions under subclause (1) and publicly notify that fact.
 >
@@ -2898,21 +2883,21 @@ Repeal subclause [(3)](../1991/69-resource-management-act-1991.md#DLM241242) and
 
 <a id="DLM360657"></a>
 
-###### Clause [15](../1991/69-resource-management-act-1991.md#DLM241267)
+###### [Clause 15](../1991/69-resource-management-act-1991.md#DLM241267)
 
-Repeal subclause [(2)](../1991/69-resource-management-act-1991.md#DLM241267) and substitute:
+Repeal subclause (2) and substitute:
 
 > (2) If the Environment Court, in a hearing into any provision of a proposed policy statement or plan (other than a proposed regional coastal plan), directs a local authority under section 293(1), the local authority must comply with the Court's directions.
 
-Insert, in subclause [(3)](../1991/69-resource-management-act-1991.md#DLM241267) and paragraph [(b)](../1991/69-resource-management-act-1991.md#DLM241267), before the word “regional”, in both places where it appears, the word “proposed”, and insert in subclause [(3)(b)](../1991/69-resource-management-act-1991.md#DLM241267), after the word “direction”, the words “given under section 293(1)”.
+Insert, in subclause (3) and paragraph (b), before the word “regional”, in both places where it appears, the word “proposed”, and insert in subclause (3)(b), after the word “direction”, the words “given under section 293(1)”.
 
-Omit the word “applicant” from subclause [(3)(a)](../1991/69-resource-management-act-1991.md#DLM241267), and substitute the word “appellant”.
+Omit the word “applicant” from subclause (3)(a), and substitute the word “appellant”.
 
 <a id="DLM360658"></a>
 
-###### Clause [16](../1991/69-resource-management-act-1991.md#DLM241278)
+###### [Clause 16](../1991/69-resource-management-act-1991.md#DLM241278)
 
-Add, to subclause [(1)](../1991/69-resource-management-act-1991.md#DLM241278), the words “under section 292”.
+Add, to subclause (1), the words “under section 292”.
 
 Add:
 
@@ -2920,7 +2905,7 @@ Add:
 
 <a id="DLM360659"></a>
 
-###### Clause [16B](../1991/69-resource-management-act-1991.md#DLM241286)
+###### [Clause 16B](../1991/69-resource-management-act-1991.md#DLM241286)
 
 Add:
 
@@ -2928,21 +2913,21 @@ Add:
 
 <a id="DLM360660"></a>
 
-###### Clause [17](../1991/69-resource-management-act-1991.md#DLM241290)
+###### [Clause 17](../1991/69-resource-management-act-1991.md#DLM241290)
 
-Insert, after subclause [(1)](../1991/69-resource-management-act-1991.md#DLM241286):
+Insert, after subclause (1):
 
 > (1A) However, a local authority may approve a proposed policy statement or plan (other than a regional coastal plan) in respect of which it has initiated a variation.
 >
 > (1B) A variation to a proposed policy statement or plan approved under subclause (1A) must be treated as if it were a change to the policy statement or plan unless the variation has merged in and become part of the proposed policy statement or plan under clause 16B(1).
 
-Omit from subclause [(2)](../1991/69-resource-management-act-1991.md#DLM241290) the words “, with the consent of the Environment Court,”.
+Omit from subclause (2) the words “, with the consent of the Environment Court,”.
 
 <a id="DLM360661"></a>
 
-###### Clause [20](../1991/69-resource-management-act-1991.md#DLM241504)
+###### [Clause 20](../1991/69-resource-management-act-1991.md#DLM241504)
 
-Omit from subclause [(4)(f)](../1991/69-resource-management-act-1991.md#DLM241504), after the word “authorities”, the words “and tribal runanga”.
+Omit from subclause (4)(f), after the word “authorities”, the words “and tribal runanga”.
 
 > #### 20A Correction of operative policy statement or plan
 >
@@ -2952,17 +2937,17 @@ Omit from subclause [(4)(f)](../1991/69-resource-management-act-1991.md#DLM24150
 
 ###### New clause 20A
 
-Insert, after clause [20](../1991/69-resource-management-act-1991.md#DLM241504):
+Insert, after [clause 20](../1991/69-resource-management-act-1991.md#DLM241504):
 
 <a id="DLM360664"></a>
 
-###### Clause [21(3)](../1991/69-resource-management-act-1991.md#DLM241515)
+###### [Clause 21(3)](../1991/69-resource-management-act-1991.md#DLM241515)
 
 Omit the word “regional”.
 
 <a id="DLM360665"></a>
 
-###### Clause [23](../1991/69-resource-management-act-1991.md#DLM241521)
+###### [Clause 23](../1991/69-resource-management-act-1991.md#DLM241521)
 
 Add:
 
@@ -2977,7 +2962,7 @@ Add:
 
 <a id="DLM360666"></a>
 
-###### Clause [27(1)](../1991/69-resource-management-act-1991.md#DLM241534)
+###### [Clause 27(1)](../1991/69-resource-management-act-1991.md#DLM241534)
 
 Repeal and substitute:
 
@@ -2994,7 +2979,7 @@ Repeal and substitute:
 
 ###### New Part 3
 
-Insert, after Part [2](../1991/69-resource-management-act-1991.md#DLM241513):
+Insert, after [Part 2](../1991/69-resource-management-act-1991.md#DLM241513):
 
 > ## Part 3 Incorporation of documents by reference in plans and proposed plans
 >
@@ -3083,7 +3068,7 @@ Insert, after Part [2](../1991/69-resource-management-act-1991.md#DLM241513):
 
 ## Schedule 2 New Schedule 1AA inserted in principal Act
 
-s [130](#DLM360637)
+[s 130](#DLM360637)
 
 > ## Schedule 1AA Incorporation of documents by reference in national environmental standards, national policy statements, and New Zealand coastal policy statements
 >
@@ -3166,6 +3151,6 @@ This eprint is not an official version of the legislation under [section 18](htt
 
 ### 3 Amendments incorporated in this eprint
 
-Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
+Statutes Amendment Act 2019 (2019 No 56): [section 132](../2019/56-statutes-amendment-act-2019.md#LMS59086)
 
-Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
