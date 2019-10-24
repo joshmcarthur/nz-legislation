@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 24 October 2019
 
 **Assent:** 20 April 2005
 
@@ -726,23 +726,36 @@ The Board’s functions are—
 
 (1) The Board must have at least 6, but no more than 8, members.
 
-(2) A member must be appointed by the Governor-General on the recommendation of the Minister.
+(2) A member must be appointed by the Minister.
 
-(3) The Minister must recommend for appointment as members of the Board—
+(3) The Minister must appoint as members of the Board—
 
 - (a) a maximum of 4 people nominated by the New Zealand Institute of Architects; and
 - (b) a maximum of 4 other persons.
 
 (4) The Minister may accept nominations for membership of the Board, but each member is appointed to undertake the functions and duties of a member rather than to represent the interests of any person.
 
+<details><summary>Amendment history</summary>
+
+- Section 52(2): replaced, on 24 October 2019, by [section 121(1)](../2019/56-statutes-amendment-act-2019.md#LMS59072) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 52(3): amended, on 24 October 2019, by [section 121(2)](../2019/56-statutes-amendment-act-2019.md#LMS59072) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM344054"></a>
 
 #### 53 Criteria for appointment
 
-The Minister may only recommend a person for appointment as a member of the Board who, in the Minister’s opinion, is qualified for appointment,—
+The Minister may only appoint a person as a member of the Board who, in the Minister’s opinion, is qualified for appointment,—
 
 - (a) having regard to the functions, duties, and powers of the Board; and
 - (b) because of that person’s knowledge, experience, or expertise.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 24 October 2019, by [section 122](../2019/56-statutes-amendment-act-2019.md#LMS59073) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM344055"></a>
 
@@ -1184,12 +1197,21 @@ On 1 July 2006,—
 
 #### 1 Method of appointment
 
-(1) The Governor-General appoints a member by sending written notice to the member (with a copy to the Board).
+(1) The Minister appoints a member by sending written notice to the member (with a copy to the Board).
 
 (2) The notice of appointment must—
 
 - (a) state the date on which the appointment takes effect; and
 - (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under [clauses 13 to 16](#DLM344321) at the time of the certificate.
+
+(3) When a member of the Board is appointed, the Minister must publish a notice in the *Gazette* confirming the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1(1): amended, on 24 October 2019, by [section 123(1)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule clause 1(3): inserted, on 24 October 2019, by [section 123(2)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM344308"></a>
 
@@ -1215,9 +1237,15 @@ The following persons are disqualified from being members:
 - (c) continues in office despite the expiry of his or her term of office until—
   - (i) the member is reappointed; or
   - (ii) the member’s successor is appointed; or
-  - (iii) the Governor-General informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed.
+  - (iii) the Minister informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed.
 
 (2) This clause is subject to [clause 8](#DLM344314).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3(1)(c)(iii): amended, on 24 October 2019, by [section 123(3)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM344310"></a>
 
@@ -1246,18 +1274,26 @@ The acts of a person as a member are valid even if—
 
 #### 7 Removal from office
 
-(1) The Governor-General may, on the advice of the Minister given after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Board) at any time for any of the following reasons proved to the satisfaction of the Governor-General:
+(1) The Minister may, after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Board) at any time for any of the following reasons proved to the satisfaction of the Minister:
 
 - (a) breach of the member’s duties or the Board’s collective duties under this schedule; or
 - (b) failure or inability to perform, or inadequate performance of, the member’s duties and responsibilities as a member; or
 - (c) misconduct by the member; or
 - (d) any other just cause.
 
-(2) Before giving advice to the Governor-General, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposal to remove him or her.
+(2) Before removing the member, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposal to remove him or her.
 
 (3) The notice of removal must state the reason for the removal.
 
 (4) A member is not entitled to any compensation or other payment or benefit relating to his or her removal from office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7(1): amended, on 24 October 2019, by [section 123(4)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule clause 7(1): amended, on 24 October 2019, by [section 123(5)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule clause 7(2): amended, on 24 October 2019, by [section 123(6)](../2019/56-statutes-amendment-act-2019.md#LMS59074) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM344314"></a>
 
@@ -1689,6 +1725,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 35](../2019/56-statutes-amendment-act-2019.md#LMS59075)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
