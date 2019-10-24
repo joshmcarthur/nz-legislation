@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 11 April 2011
 
@@ -73,8 +73,8 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **capital**, in relation to a person, means that person's capital—
 
-- (a) as defined in [Schedule 1](#DLM3143019); or
-- (b) as defined in regulations if the person is charged with or convicted of a prescribed offence
+- (a) as defined in [Schedule 1](#DLM3143019)
+- (b) *\[Repealed\]*
 
 **civil proceedings** includes—
 
@@ -104,8 +104,8 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **disposable capital**, in relation to a person, means that person's disposable capital—
 
-- (a) as defined in [Schedule 1](#DLM3143019); or
-- (b) as defined in regulations if the person is charged with or convicted of a prescribed offence
+- (a) as defined in [Schedule 1](#DLM3143019)
+- (b) *\[Repealed\]*
 
 **former Act** means the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -113,8 +113,8 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **income**, in relation to a person, means that person's income—
 
-- (a) as defined in [Schedule 1](#DLM3143019); or
-- (b) as defined in regulations if the person is charged with or convicted of a prescribed offence
+- (a) as defined in [Schedule 1](#DLM3143019)
+- (b) *\[Repealed\]*
 
 **interim repayment** means the amount that an aided person is required to pay to the Commissioner under [section 18(1)](#DLM3142832) as a condition of a grant of legal aid
 
@@ -150,8 +150,6 @@ The purpose of this Act is to promote access to justice by establishing a system
 **practice standards** means standards approved by the Secretary that relate to the delivery and provision of legal aid services and specified legal services
 
 **prescribed manner** means the manner prescribed by the Secretary
-
-**prescribed offence** means an offence prescribed in regulations for the purposes of section 9
 
 **prescribed repayment amount** is the amount, based on income and capital, set by regulations for the purposes of [sections 20(1)](#DLM3142835) and [21](#DLM3142836)
 
@@ -224,12 +222,16 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **capital** paragraph (b): repealed, on 24 October 2019, by [section 75(1)](../2019/56-statutes-amendment-act-2019.md#LMS59001) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(1) **civil proceedings** paragraph (a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **civil proceedings** paragraph (a): amended, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) **civil proceedings** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **civil proceedings** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **criminal proceedings** paragraph (b): amended, on 13 February 2012, by [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) **criminal proceedings** paragraph (c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1) **disposable capital** paragraph (b): repealed, on 24 October 2019, by [section 75(2)](../2019/56-statutes-amendment-act-2019.md#LMS59001) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4(1) **income** paragraph (b): repealed, on 24 October 2019, by [section 75(3)](../2019/56-statutes-amendment-act-2019.md#LMS59001) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4(1) **prescribed offence**: repealed, on 24 October 2019, by [section 75(4)](../2019/56-statutes-amendment-act-2019.md#LMS59001) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
@@ -418,20 +420,13 @@ Legal aid may be granted in respect of the following criminal matters:
 
 #### 9 Prescribed offences
 
-(1) If an applicant is charged with or convicted of a prescribed offence, the Commissioner must determine, in the manner set out in regulations, whether the applicant has sufficient means to enable him or her to obtain legal assistance unless subsection (2) applies.
+<details><summary>Amendment history</summary>
 
-(2) However, the Commissioner must determine or, if the case requires, redetermine the applicant's means in accordance with [section 8(3)](#DLM3142818) if—
+- Section 9: repealed, on 24 October 2019, by [section 76](../2019/56-statutes-amendment-act-2019.md#LMS59002) of the Statutes Amendment Act 2019 (2019 No 56).
 
-- (a) the Commissioner considers it possible that the cost of services for the grant may exceed the prescribed maximum grant:
-- (b) an application for an amendment to the grant is made that would result in the cost of services exceeding the prescribed maximum grant:
-- (c) the Commissioner considers that the cost of services exceeds the prescribed maximum grant:
-- (d) the Commissioner receives new information about the applicant's financial circumstances that would suggest that the applicant has sufficient means to enable him or her to obtain legal assistance:
-- (e) the application for the grant of legal aid is in respect of an appeal:
-- (f) any circumstances prescribed in regulations apply.
+</details>
 
-(3) In this section, **prescribed maximum grant** means the maximum amount of legal aid prescribed in regulations that may be granted for a prescribed offence.
-
-(4) To avoid doubt, a redetermination under subsection (2) is not a new application for legal aid.
+*\[Repealed\]*
 
 <a id="DLM3142821"></a>
 
@@ -705,8 +700,8 @@ If the Commissioner has declined an application for legal aid under this Act, th
 - (a) applications for legal aid that come within any of paragraphs (a) to (e)(ii) of the definition of specified application in [section 4(1)](#DLM3142733); or
 - (b) applications for legal aid by a person of a class specified in regulations as exempted from the application of this section; or
 - (c) applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of this section; or
-- (d) a grant made in the manner authorised by [section 16A(1)](#DLM5588300); or
-- (e) applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom [section 9(2)](#DLM3142819) does not apply.
+- (d) a grant made in the manner authorised by [section 16A(1)](#DLM5588300).
+- (e) *\[Repealed\]*
 
 2000 No 42 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -714,6 +709,7 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 - Section 18(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(7): replaced, on 2 September 2013, by [section 9](../2013/43-legal-services-amendment-act-2013.md#DLM4841665) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 18(7)(e): repealed, on 24 October 2019, by [section 77](../2019/56-statutes-amendment-act-2019.md#LMS59003) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -812,9 +808,15 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 (6) Subsection (4) does not apply to victims' claims proceedings.
 
-(7) If an aided person was granted legal aid for a prescribed offence and the Commissioner is required by [section 9(2)](#DLM3142819) to redetermine the person's means, the cost of services for the purposes of calculating a repayment under subsection (4) includes the cost of services calculated under the grant before the aided person's means were redetermined.
+(7) *\[Repealed\]*
 
 2000 No 42 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(7): repealed, on 24 October 2019, by [section 78](../2019/56-statutes-amendment-act-2019.md#LMS59004) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM3142837"></a>
 
@@ -2910,12 +2912,9 @@ Every provider or former provider commits an offence and is liable on conviction
   - (ii) the performance review committee:
   - (iii) the Review Authority:
 - (r) prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act in relation to the operation of the Tribunal, such as its administration and the procedure for reviews conducted by the Tribunal:
-- (s) prescribing the types of offences that are prescribed offences for the purposes of [section 9](#DLM3142819):
-- (t) prescribing definitions of capital, income, and disposable capital to be applied for prescribed offences:
-- (u) in relation to a prescribed offence,—
-  - (i) setting out the manner in which the Commissioner must determine whether the applicant has sufficient means for the purposes of [section 9(1)](#DLM3142819):
-  - (ii) prescribing the maximum amount of legal aid that may be granted:
-  - (iii) prescribing the circumstances in which the Commissioner must, under [section 9(2)](#DLM3142819), determine or redetermine an applicant's means in accordance with [section 8(3)](#DLM3142818):
+- (s) *\[Repealed\]*
+- (t) *\[Repealed\]*
+- (u) *\[Repealed\]*
 - (v) prescribing transitional or savings provisions relating to the coming into force of this Act:
 - (w) prescribing the time frame or time frames in which claims for payment for legal aid services or specified legal services may be made, and different time frames may be prescribed for different classes, stages, or levels of complexity of services provided:
 - (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -2970,6 +2969,9 @@ Every provider or former provider commits an offence and is liable on conviction
 - Section 114(1)(ia): inserted, on 2 September 2013, by [section 24(3)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)(k): replaced, on 2 September 2013, by [section 24(4)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)(o)(ii): amended, on 2 September 2013, by [section 24(5)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(s): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 114(1)(t): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 114(1)(u): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)(w): replaced, on 2 September 2013, by [section 24(6)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(2): amended, on 2 September 2013, by [section 24(7)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(5): repealed, on 2 September 2013, by [section 24(8)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
@@ -4037,6 +4039,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 23](../2019/56-statutes-amendment-act-2019.md#LMS59006)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
