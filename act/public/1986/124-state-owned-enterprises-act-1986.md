@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 18 December 1986
 
@@ -910,10 +910,13 @@ by reason only of changing its name.
 
 #### 31 Review of Ombudsmen Act 1975 and Official Information Act 1982 in relation to State enterprises
 
-The effect of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) on the operation of State enterprises shall be reviewed after 1 April 1989 by a select committee appointed by the House of Representatives for this purpose. The committee shall report to the House of Representatives before 1 April 1990, and shall state in its report—
+<details><summary>Amendment history</summary>
 
-- (a) whether, in its view, either or both of those Acts should continue to apply to State enterprises; and
-- (b) if it considers that either or both Acts should so continue, the changes (if any) that should be made to either or both of those Acts so far as they apply to State enterprises.
+- Section 31: repealed, on 24 October 2019, by [section 146](../2019/56-statutes-amendment-act-2019.md#LMS59112) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM98437"></a>
 
@@ -958,7 +961,13 @@ either generally or in any particular case or cases.
 
 #### 33 Repeals
 
-The enactments specified in [Schedule 6](#DLM98973) are hereby repealed.
+<details><summary>Amendment history</summary>
+
+- Section 33: repealed, on 24 October 2019, by [section 147](../2019/56-statutes-amendment-act-2019.md#LMS59113) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM98444"></a>
 
@@ -1860,33 +1869,11 @@ Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post 
 
 [s 33](#DLM98443)
 
-<a id="DLM2823716"></a>
+<details><summary>Amendment history</summary>
 
-#### Forests Amendment Act 1926 (1926 No 69) (RS Vol 18, p 190)
+- Schedule 6: repealed, on 24 October 2019, by [section 147](../2019/56-statutes-amendment-act-2019.md#LMS59113) of the Statutes Amendment Act 2019 (2019 No 56).
 
-<a id="DLM2823717"></a>
-
-#### Forests Amendment Act 1953 (1953 No 42) (RS Vol 18, p 195)
-
-<a id="DLM2823718"></a>
-
-#### Forests Amendment Act 1964 (1964 No 29) (RS Vol 18, p 196)
-
-<a id="DLM2823719"></a>
-
-#### Forests Amendment Act 1970 (1970 No 62) (RS Vol 18, p 198)
-
-<a id="DLM2823720"></a>
-
-#### Forests Amendment Act 1973 (1973 No 122) (RS Vol 18, p 199)
-
-<a id="DLM2823721"></a>
-
-#### New Zealand Forestry Council Act 1983 (1983 No 137)
-
-<a id="DLM2823722"></a>
-
-#### Timber Floating Act 1954 (1954 No 31) (RS Vol 11, p 529)
+</details>
 
 **Treaty of Waitangi (State Enterprises) Act 1988**
 
@@ -2368,6 +2355,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 41](../2019/56-statutes-amendment-act-2019.md#LMS59114)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 28](../2018/27-statutes-amendment-act-2018.md#DLM7227216)
 
