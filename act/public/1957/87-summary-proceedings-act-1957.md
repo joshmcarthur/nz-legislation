@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 24 October 1957
 
@@ -605,8 +605,8 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS13
 
 - (a) an infringement notice has been issued in respect of an infringement offence; and
 - (b) on the expiration of 28 days from the date of service of the notice, or a copy of the notice,—
-  - (i) the infringement fee for the offence has not been paid to the informant at the address specified in the notice; and
-  - (ii) the informant has not received at that address a notice requesting a hearing in respect of the offence,—
+  - (i) the infringement fee for the offence has not been paid to the informant by a payment method specified in the notice; and
+  - (ii) the informant has not received, at the address specified in the infringement notice, a notice requesting a hearing in respect of the offence,—
 
 the informant may serve on the person or one of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
 
@@ -621,8 +621,8 @@ the informant may serve on the person or one of the persons served with the infr
 
 - (a) a reminder notice has been served under subsection (2); and
 - (b) on the expiration of 28 days from the date of service of that notice,—
-  - (i) the infringement fee for the offence has not been paid to the informant at the address specified in the notice; and
-  - (ii) the informant has not received at that address a notice requesting a hearing in respect of the offence.
+  - (i) the infringement fee for the offence has not been paid to the informant by a payment method specified in the notice; and
+  - (ii) the informant has not received, at the address specified in the infringement notice, a notice requesting a hearing in respect of the offence.
 
 (3A) If—
 
@@ -644,7 +644,7 @@ the informant may, but is not required to, enter into an arrangement allowing th
 (3D) The informant may provide particulars of the reminder notice in accordance with subsections (4) and (4A) if—
 
 - (a) a reminder notice has been served under subsection (3C)(b); and
-- (b) on the expiration of 28 days from the date of service of that notice, the infringement fee for the infringement offence has not been paid to the informant at the address specified in the notice.
+- (b) on the expiration of 28 days from the date of service of that notice, the infringement fee for the infringement offence has not been paid to the informant by a payment method specified in the notice.
 
 (4) For the purposes of subsections (1), (3), and (3D) and subsections (4A) to (5A), the **particulars of a reminder notice** are—
 
@@ -698,16 +698,18 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
   - (i) the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and the [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) apply, with any necessary modifications:
   - (ii) the notice of hearing is to be treated as if it were a charging document:
   - (iii) a copy of the notice served on the defendant under paragraph (b) is to be treated as if it were a summons to the defendant:
-  - (iv) a notice of the defendant filed in the court under paragraph (c) is to be treated as if it were a notice of the defendant pleading guilty to the offence under [section 38](../2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Criminal Procedure Act 2011.
+  - (iv) a notice of the defendant filed in the court under paragraph (c) is to be treated as if it were a notice of the defendant pleading guilty to the offence under [section 38(1)](../2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Criminal Procedure Act 2011, but—
+    - (A) [section 38(2)](../2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Criminal Procedure Act 2011 does not apply; and
+    - (B) despite [sections 117](../2011/81-criminal-procedure-act-2011.md#DLM2568039) and [118](../2011/81-criminal-procedure-act-2011.md#DLM3360207) of the Criminal Procedure Act 2011, the defendant is not required or entitled to appear before the court hearing the proceedings.
 
 (9) Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the court shall order the defendant to pay costs of the prescribed amount in addition to the fine (if any) and other costs (if any) ordered by the court.
 
 (10) In any proceedings for an infringement offence for which an infringement notice has been issued—
 
-- (a) it shall be a defence if the defendant proves that the infringement fee for the offence has been paid to the informant at the address specified in the notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence:
+- (a) it shall be a defence if the defendant proves that the infringement fee for the offence has been paid to the informant by a payment method specified in the notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence:
 - (b) it shall not be a defence that the infringement fee for the offence has been paid otherwise than as referred to in paragraph (a).
 
-(11) Where an infringement fee is paid to the informant at the address specified in the infringement notice but not within the time referred to in subsection (10)(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
+(11) Where an infringement fee is paid to the informant by a payment method specified in the infringement notice but not within the time referred to in subsection (10)(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
 
 (12) In any proceedings for an infringement offence for which an infringement notice has been issued it shall be presumed, unless the contrary is proved, that—
 
@@ -724,10 +726,14 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
 - Section 21(1)(a): replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(1)(b): amended, on 1 March 2007, by [section 6(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): amended, on 9 October 2006, by [section 5(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2)(b)(i): amended, on 24 October 2019, by [section 153(1)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(2)(b)(ii): amended, on 24 October 2019, by [section 153(2)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(2AA): inserted, on 9 October 2006, by [section 5(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2A): inserted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 21(2A): amended, on 9 October 2006, by [section 5(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(3): replaced, on 1 March 2007, by [section 6(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3)(b)(i): amended, on 24 October 2019, by [section 153(3)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(3)(b)(ii): amended, on 24 October 2019, by [section 153(4)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(3A): inserted, on 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3A): amended, on 1 August 2012, by [section 5(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557951) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3A)(a): amended, on 1 March 2007, by [section 6(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -736,6 +742,7 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
 - Section 21(3C): inserted, on 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3C)(a): amended, on 1 August 2012, by [section 5(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557951) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3D): replaced, on 1 March 2007, by [section 6(4)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3D)(b): amended, on 24 October 2019, by [section 153(5)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(4): replaced, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4A): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4B): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -747,6 +754,9 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
 - Section 21(5AB): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5B): inserted, on 1 November 1998, by [section 3(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(8)(d): replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(8)(d)(iv): replaced, on 24 October 2019, by [section 153(6)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(10)(a): amended, on 24 October 2019, by [section 153(7)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(11): amended, on 24 October 2019, by [section 153(8)](../2019/56-statutes-amendment-act-2019.md#LMS153222) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(13): inserted, on 1 November 1998, by [section 3(3)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
@@ -763,6 +773,21 @@ In any proceedings, a computer printout of the particulars of a reminder notice 
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 1 March 2007, by [section 7](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372263) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+
+</details>
+
+<a id="LMS273419"></a>
+
+#### 21B Requirements for infringement notices regarding payment method
+
+If an Act provides that an infringement notice or a reminder notice must contain an address or a place at which an infringement fee may be paid, that requirement is, and always has been, satisfied if the infringement notice—
+
+- (a) specifies 1 or more methods (whether at a physical place or by post or electronic or other means) by which an infringement fee may be paid; or
+- (b) provides for the informant or other person who is entitled to issue the notice to specify in the notice the method or methods (whether at a physical place or by post or electronic or other means) by which an infringement fee may be paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 24 October 2019, by [section 154](../2019/56-statutes-amendment-act-2019.md#LMS264187) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -1789,7 +1814,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
     - (B) had made the request within a time that would reasonably enable the informant to respond before the earliest time at which the informant would be entitled to take action under [section 21(3)](#DLM311346); and
     - (C) believed on reasonable grounds that the informant had not refused to provide the requested information and that action would not be taken under [section 21(3)](#DLM311346) before that information had been provided; and
     - (D) was not provided with the information before action was taken under [section 21(3)](#DLM311346); or
-  - (viii) the defendant paid the infringement fee to the informant at the address specified in the infringement notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence to which the notice relates; or
+  - (viii) the defendant paid the infringement fee to the informant by a payment method specified in the infringement notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence to which the notice relates; or
 - (b) the informant applies to a District Court Judge or Registrar to withdraw the reminder notice filed or deemed to have been filed under [section 21](#DLM311346).
 
 (1A) No more than 1 application, made in reliance on the ground stated in subsection (1)(a)(ii), may be granted in respect of the same defendant for the same infringement offence.
@@ -1857,6 +1882,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - Section 78B(1)(a)(ii): replaced, on 1 August 2012, by [section 8(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1)(a)(iia): inserted, on 1 August 2012, by [section 8(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1)(a)(viii): inserted, on 1 August 2012, by [section 8(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)(a)(viii): amended, on 24 October 2019, by [section 155](../2019/56-statutes-amendment-act-2019.md#LMS264188) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 78B(1A): inserted, on 1 August 2012, by [section 8(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1B): inserted, on 1 August 2012, by [section 8(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1C): inserted, on 1 August 2012, by [section 8(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557955) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -5340,6 +5366,8 @@ Unless otherwise stated in [section 78B](#DLM311858) or [Part 3](#DLM311863), th
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM312916"></a>
 
 #### 122 Power to clear court and forbid report of proceedings
@@ -5501,6 +5529,8 @@ Unless otherwise stated in [section 78B](#DLM311858) or [Part 3](#DLM311863), th
 - Section 134: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM312963"></a>
 
@@ -6449,6 +6479,8 @@ Unless otherwise stated in [section 78B](#DLM311858) or [Part 3](#DLM311863), th
 - Section 184C: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2185852"></a>
 
@@ -7765,6 +7797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 43](../2019/56-statutes-amendment-act-2019.md#LMS148867)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 9](../2018/61-conservation-infringement-system-act-2018.md#DLM7116432)
 
