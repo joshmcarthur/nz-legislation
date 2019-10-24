@@ -9,9 +9,9 @@ assent: "2007-11-13"
 
 # Court Martial Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 13 November 2007
 
@@ -938,7 +938,7 @@ An order specified in [section 39(2)](#DLM1001979) limiting the scope of open co
 
 (4) In determining whether to grant bail under this section, the Judge—
 
-- (a) must take into account the considerations set out in [section 8(1) and (3)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000 and all of the following considerations:
+- (a) must take into account the considerations set out in [section 8(1) and (4)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000 and all of the following considerations:
   - (i) the seriousness of the offence:
   - (ii) whether there are urgent and exceptional circumstances that favour the granting of bail:
   - (iii) the effect on service discipline of releasing the person on bail; and
@@ -950,6 +950,7 @@ An order specified in [section 39(2)](#DLM1001979) limiting the scope of open co
 
 <details><summary>Amendment history</summary>
 
+- Section 49(4)(a): amended, on 24 October 2019, by [section 28](../2019/56-statutes-amendment-act-2019.md#LMS58924) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)(aa): inserted, on 30 November 2018, by [section 30](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398610) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
@@ -1188,13 +1189,20 @@ When sentencing an offender, the Court Martial must pass a sentence that is cons
 
 (3) Subsection (4) applies if the Court Martial sentences a person—
 
-- (a) to be dismissed from Her Majesty's service; or
-- (b) to a term of imprisonment involving dismissal from Her Majesty's service.
+- (a) to be dismissed from His Majesty's service; or
+- (b) to a term of imprisonment involving dismissal from His Majesty's service.
 
 (4) In delivering a sentence, the Judge must state that the dismissal does not take effect—
 
 - (a) until the expiration of the period for lodging an appeal to the Court Martial Appeal Court against the conviction or sentence; or
 - (b) if an appeal to that court, the Court of Appeal, or the Supreme Court is pending, until the appeal is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(3)(a): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 66(3)(b): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1002019"></a>
 
@@ -1293,7 +1301,13 @@ No proceedings before the Court Martial may—
 
 (11) A certificate purporting to be signed by the commanding officer of any accused, or signed by any other officer authorised by that commanding officer to give the certificate, and stating the contents of any part of any Defence Manual, is, in the proceedings against the accused, evidence of the matters stated in the certificate.
 
-(12) If the issue or one of the issues in the proceedings relates to the navigation of one of Her Majesty's New Zealand ships, a navigation report prepared by a competent officer or officers appointed in accordance with the rules of procedure is evidence of the matters stated in the report.
+(12) If the issue or one of the issues in the proceedings relates to the navigation of one of His Majesty's New Zealand ships, a navigation report prepared by a competent officer or officers appointed in accordance with the rules of procedure is evidence of the matters stated in the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(12): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1002028"></a>
 
@@ -1451,7 +1465,7 @@ The Court Martial is to have a seal, which is to be judicially noticed by all co
 
 (2) A delegation—
 
-- (a) must be in writing; and
+- (a) *\[Repealed\]*
 - (b) may be made subject to any restrictions and conditions that the Chief Judge or the Registrar thinks fit; and
 - (c) is revocable at any time, in writing; and
 - (d) does not prevent the performance or exercise of a function, duty, or power by the Registrar.
@@ -1459,6 +1473,12 @@ The Court Martial is to have a seal, which is to be judicially noticed by all co
 (3) A clerk or any other officer of the Court Martial to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred on him or her directly by this Act and not by delegation.
 
 (4) A clerk or any other officer of the Court Martial who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(2)(a): repealed, on 24 October 2019, by [section 29](../2019/56-statutes-amendment-act-2019.md#LMS58925) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM1002048"></a>
 
@@ -1794,6 +1814,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 9](../2019/56-statutes-amendment-act-2019.md#LMS58926)
 
 Military Justice Legislation Amendment Act 2018 (2018 No 36): [Part 2](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398601)
 
