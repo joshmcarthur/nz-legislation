@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 17 December 1992
 
@@ -7003,11 +7003,12 @@ Notwithstanding [clause 2](#DLM284160), every member of the Board whose term of 
 
 (5) An extraordinary vacancy may be filled by the appointment of a person by the Minister.
 
-(6) Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
+(6) Every person appointed to fill an extraordinary vacancy shall be appointed for a term determined by the Minister, not exceeding 3 years.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Schedule 2 clause 4(6): amended, on 24 October 2019, by [section 53(1)](../2019/56-statutes-amendment-act-2019.md#LMS58960) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -7176,7 +7177,13 @@ The Board shall have a seal, which shall be judicially noticed in all courts and
 
 (1) The Board shall in each year furnish to the Minister a report on the operation of the Board in that year.
 
-(2) A copy of every annual report of the Board shall be laid before the House of Representatives not later than 6 sitting days after the date on which it is received by the Minister.
+(2) A copy of every annual report of the Board shall be laid before the House of Representatives not later than 10 sitting days after the date on which it is received by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16(2): amended, on 24 October 2019, by [section 53(2)](../2019/56-statutes-amendment-act-2019.md#LMS58960) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM284177"></a>
 
@@ -8160,6 +8167,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 53](../2019/56-statutes-amendment-act-2019.md#LMS58960)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
