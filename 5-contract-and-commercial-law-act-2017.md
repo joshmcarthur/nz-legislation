@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 1 March 2017
 
@@ -5318,7 +5318,7 @@ A lien referred to in [section 331](#DLM6844739) is discharged when—
 (1) If a lien referred to in [section 331](#DLM6844739) is not discharged and a deposit is not made under [section 333](#DLM6844741), the wharf owner or the warehouse owner (**A**) may, and if required by the shipowner must, at a relevant time, sell by public auction—
 
 - (a) the goods; or
-- (b) the amount of the goods that is necessary to satisfy the charges referred to in [section 338(1)(c)](#DLM6844753) and (d).
+- (b) the amount of the goods that is necessary to satisfy the charges referred to in [section 338(1)(c) and (d)](#DLM6844753).
 
 (2) The goods may be sold under this section either for home consumption or export.
 
@@ -5326,10 +5326,16 @@ A lien referred to in [section 331](#DLM6844739) is discharged when—
 
 - (a) any time after the expiry of 90 days from the time when the goods are placed in A’s custody; or
 - (b) if the goods are of a perishable nature, an earlier time that is fixed by—
-  - (i) Lloyd’s agent (being the person appointed under [section 210](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478571) of the Insurance (Prudential Supervision) Act 2010); or
+  - (i) Lloyd’s agent; or
   - (ii) any surveyor appointed by A.
 
 1908 No 117 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 336(3)(b)(i): amended, on 24 October 2019, by [section 26](../2019/56-statutes-amendment-act-2019.md#LMS58916) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6844751"></a>
 
@@ -7769,6 +7775,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 8](../2019/56-statutes-amendment-act-2019.md#LMS58917)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
