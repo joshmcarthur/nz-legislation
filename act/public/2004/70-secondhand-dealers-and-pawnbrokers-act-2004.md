@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 6 July 2004
 
@@ -1261,7 +1261,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 - (d) the name and signature of the person who conducted the transaction on behalf of the licensed pawnbroker:
 - (e) the redemption date:
 - (f) the amount of money advanced on the goods:
-- (g) the interest to be charged:
+- (g) the redemption fee to be charged:
 - (h) the total redemption price payable at the redemption date, and whether any lesser amount is payable if the goods are redeemed before that date:
 - (i) either—
   - (i) the date on which the goods are redeemed, and the amount for which they are redeemed; or
@@ -1282,6 +1282,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 <details><summary>Amendment history</summary>
 
+- Section 51(2)(g): amended, on 24 October 2019, by [section 136](../2019/56-statutes-amendment-act-2019.md#LMS59094) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 51(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1373,11 +1374,18 @@ A pawnbroker may enter into a pawnbroking contract only at pawnbroking business 
 (1) The redemption price of any pawned goods is—
 
 - (a) the amount of money advanced on the goods; plus
-- (b) the total interest payable by the pledger on redemption of the goods.
+- (b) the redemption fee payable by the pledger on redemption of the goods.
 
-(2) A pawnbroker may charge only interest, and not any other fee or charge (however described), as part of the redemption price of pawned goods.
+(2) A pawnbroker may charge only a redemption fee, and not any other fee or charge (however described), as part of the redemption price of pawned goods.
 
 (3) A pawnbroker may advance only money, and not any other thing, on a pledge.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(b): amended, on 24 October 2019, by [section 137(1)](../2019/56-statutes-amendment-act-2019.md#LMS59095) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 57(2): amended, on 24 October 2019, by [section 137(2)](../2019/56-statutes-amendment-act-2019.md#LMS59095) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM305636"></a>
 
@@ -2259,6 +2267,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 38](../2019/56-statutes-amendment-act-2019.md#LMS59096)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 19](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374599)
 
