@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 12 November 1971
 
@@ -117,8 +117,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
   - (vii) an officer of a force of another State that is declared to be serving together with a New Zealand force under [section 23B](../1990/28-defence-act-1990.md#DLM206014) of the Defence Act 1990, who is for the time being appointed or authorised to be a commanding officer for the purposes of this Act by a superior commander; but
 - (b) does not include any midshipman or officer cadet or chaplain
 
-**Commonwealth force** means a naval, military, or air force raised in any part of the Commonwealth
-
 **competent service authority**—
 
 - (a) means every superior commander; and
@@ -222,11 +220,15 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **private** includes a gunner, trooper, sapper, signalman, driver, or craftsman
 
-**provost officer**—
+**provost officer** means an officer who—
 
-- (a) means a provost marshal, assistant provost marshal, or other officer of the Navy, the Army, or the Air Force duly appointed to exercise the functions conferred by this Act on a provost officer; and
-- (b) includes a person duly attached or lent as a provost officer to, or seconded for service or appointed for duty as a provost officer with, any part of the Armed Forces; but
-- (c) does not include any midshipman or officer cadet or chaplain
+- (a) is not a midshipman, an officer cadet, or a chaplain; and
+- (b) is any of the following:
+  - (i) a provost marshal appointed in writing by or on behalf of the Chief of Defence Force:
+  - (ii) an assistant provost marshal appointed in writing by or on behalf of the Chief of Defence Force or by a provost marshal:
+  - (iii) any other officer of the Navy, the Army, or the Air Force appointed in writing as a provost officer by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal:
+  - (iv) a person attached or lent as a provost officer, with approval in writing by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal, to any part of the Armed Forces:
+  - (v) a person seconded for service or appointed for duty as a provost officer, with approval in writing by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal, with any part of the Armed Forces
 
 **rank**, in relation to any member of the Armed Forces, means the rank held by him for the time being, whether substantive, temporary, acting, or honorary
 
@@ -339,6 +341,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **commanding officer**: substituted, on 1 July 2009, by [section 4(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **Commonwealth force**: repealed, on 24 October 2019, by [section 7(1)](../2019/56-statutes-amendment-act-2019.md#LMS58881) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) **competent service authority**: substituted, on 1 July 2009, by [section 4(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **competent service authority** paragraph (ab): inserted, on 7 July 2010, by [section 4](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039905) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 2(1) **constable**: repealed, on 27 May 1988, by section 2(1) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
@@ -383,7 +386,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **president**: substituted, on 1 July 2009, by [section 4(8)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **private**: amended, on 1 January 1986, by section 2(7) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 2(1) **provost officer**: substituted, on 1 July 2009, by [section 4(9)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **provost officer**: replaced, on 24 October 2019, by [section 7(2)](../2019/56-statutes-amendment-act-2019.md#LMS58881) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) **rank**: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **rating**: amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **Registrar**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -7926,14 +7929,15 @@ For the purposes of [section 200N(2)(f)](#DLM2105136), the president must take i
 
 The record of proceedings of a court of inquiry must not be disclosed to—
 
-- (a) persons not subject to this Act without authority from a superior commander of the service concerned; and
-- (b) persons subject to this Act, unless those persons—
-  - (i) need to be aware of the contents to enable them to perform their service duties; or
-  - (ii) are entitled to a copy under the rules of procedure.
+- (a) people who are not members of the Defence Force (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990), unless the disclosure is authorised by a superior commander of the service concerned; or
+- (b) members of the Defence Force unless—
+  - (i) the members need to be aware of the contents of the record to enable them to perform their service or employment duties; or
+  - (ii) the members are entitled to a copy of the record under the rules of procedure; or
+  - (iii) the disclosure is authorised by a superior commander of the service concerned.
 
 <details><summary>Amendment history</summary>
 
-- Section 200T: inserted, on 1 July 2009, by [section 68](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034320) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 200T: replaced, on 24 October 2019, by [section 8](../2019/56-statutes-amendment-act-2019.md#LMS58883) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -8793,6 +8797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 2](../2019/56-statutes-amendment-act-2019.md#LMS58885)
 
 Military Justice Legislation Amendment Act 2018 (2018 No 36): [Part 1](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398519)
 
