@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 24 August 2004
 
@@ -9902,13 +9902,19 @@ The Building Practitioners Board is established.
 
 (1) The Board must have at least 6 members, but not more than 8 members.
 
-(2) A member must be appointed by the Governor-General on the recommendation of the Minister.
+(2) A member must be appointed by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 344(2): replaced, on 24 October 2019, by [section 10](../2019/56-statutes-amendment-act-2019.md#LMS58888) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM308674"></a>
 
 #### 345 Criteria for appointment
 
-(1) The Minister may recommend a person for appointment as a member of the Board only if, in the Minister's opinion, the person is qualified for appointment—
+(1) The Minister may appoint a person as a member of the Board only if, in the Minister's opinion, the person is qualified for appointment—
 
 - (a) having regard to the functions, duties, and powers of the Board; and
 - (b) because of that person's knowledge, experience, or expertise.
@@ -9916,6 +9922,12 @@ The Building Practitioners Board is established.
 (2) The Minister may accept nominations for membership of the Board, but each member is appointed to undertake the functions and duties of a member rather than to represent the interests of any person.
 
 (3) One member of the Board must be a barrister or solicitor of at least 5 years' standing.
+
+<details><summary>Amendment history</summary>
+
+- Section 345(1): amended, on 24 October 2019, by [section 11](../2019/56-statutes-amendment-act-2019.md#LMS58889) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM308675"></a>
 
@@ -13190,7 +13202,7 @@ The buildings in respect of which the requirement for the provision of access an
 
 #### 1 Method of appointment
 
-(1) The Governor-General appoints a member by sending written notice to the member (with a copy to the Board).
+(1) The Minister appoints a member by sending written notice to the member (with a copy to the Board).
 
 (2) The notice of appointment must—
 
@@ -13199,6 +13211,15 @@ The buildings in respect of which the requirement for the provision of access an
   - (i) consented in writing to being a member; and
   - (ii) certified in writing that he or she is not disqualified from being a member; and
   - (iii) disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under [clauses 15 to 18](#DLM309363) at the time of the certificate.
+
+(3) When a member of the Board is appointed, the Minister must publish a notice in the *Gazette* confirming the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(1): amended, on 24 October 2019, by [section 12(1)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 3 clause 1(3): inserted, on 24 October 2019, by [section 12(2)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM309345"></a>
 
@@ -13233,9 +13254,15 @@ The buildings in respect of which the requirement for the provision of access an
 
 - (a) the member is reappointed; or
 - (b) the member's successor is appointed; or
-- (c) the Governor-General informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed at that time.
+- (c) the Minister informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed at that time.
 
 (4) This clause is subject to [clause 9](#DLM309354).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(3)(c): amended, on 24 October 2019, by [section 12(3)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM309348"></a>
 
@@ -13266,16 +13293,24 @@ A member may hold that office concurrently with any other office.
 
 #### 7 Removal from office
 
-(1) The Governor-General may, on the advice of the Minister given after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Board) at any time for any of the following reasons proved to the satisfaction of the Governor-General:
+(1) The Minister may, after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Board) at any time for any of the following reasons proved to the satisfaction of the Minister:
 
 - (a) breach of the member's duties or the Board's collective duties under this schedule; or
 - (b) failure or inability to perform, or inadequate performance of, the member's duties and responsibilities as a member; or
 - (c) misconduct by the member; or
 - (d) any other just cause.
 
-(2) Before giving advice to the Governor-General, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposal to remove him or her.
+(2) Before removing the member, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposal to remove him or her.
 
 (3) The notice of removal must state the reason for the removal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7(1): amended, on 24 October 2019, by [section 12(4)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 3 clause 7(1): amended, on 24 October 2019, by [section 12(5)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 3 clause 7(2): amended, on 24 October 2019, by [section 12(6)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM309353"></a>
 
@@ -13300,9 +13335,16 @@ A member ceases to hold office if he or she—
 
 #### 10 Position where vacancy in membership
 
-(1) If a member, for any reason, ceases to hold office as a member, the Governor-General may appoint another person to act as a member.
+(1) If a member, for any reason, ceases to hold office as a member, the Minister may appoint another person to act as a member.
 
-(2) A member who is appointed under subclause (1) is appointed for the residue of the term for which the vacating member was appointed.
+(2) A member who is appointed under subclause (1) is appointed for a term determined by the Minister, not exceeding 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(1): amended, on 24 October 2019, by [section 12(7)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 3 clause 10(2): replaced, on 24 October 2019, by [section 12(8)](../2019/56-statutes-amendment-act-2019.md#LMS58890) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM309357"></a>
 
@@ -13893,6 +13935,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 3](../2019/56-statutes-amendment-act-2019.md#LMS58891)
 
 [Building (Exempt Building Work) Order 2019](../../../secondary-legislation/pco-drafted/2019/133-building-exempt-building-work-order-2019.md#LMS199188) (LI 2019/133)
 
