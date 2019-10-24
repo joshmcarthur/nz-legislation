@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 18 December 2012
 
@@ -2731,15 +2731,27 @@ The licensing committee may decide an application for renewal of a licence on th
 
 (3) The committee may hear and determine the application without notice, or direct that notice of the application and the time and place fixed for any hearing be served on any persons and in any manner the committee specifies.
 
-(4) On making an order, the committee—
+(4) On making an order, the committee or the chair (as the case may be)—
 
 - (a) must impose any conditions that this Act requires an on-licence or off-licence (as the case requires) to be issued subject to; and
 - (b) may impose any conditions that this Act enables an on-licence or off-licence (as the case requires) to be issued subject to; and
 - (c) may impose any other reasonable conditions it thinks fit.
 
+(4A) Despite subsection (1), if the application is uncontested, the chair of the committee may make an order instead of the committee.
+
 (5) The person authorised by the order has for the purposes of this Act the same duties, obligations, and liabilities as the holder of the on-licence or off-licence concerned.
 
+(6) For the purposes of this section, if the chair of the committee makes an order instead of the committee, a reference to the committee in any other relevant provision of this Act is to be treated as a reference to the chair.
+
 1989 No 63 [ss 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 136(4): amended, on 24 October 2019, by [section 134(1)](../2019/56-statutes-amendment-act-2019.md#LMS59090) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 136(4A): inserted, on 24 October 2019, by [section 134(2)](../2019/56-statutes-amendment-act-2019.md#LMS59090) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 136(6): inserted, on 24 October 2019, by [section 134(3)](../2019/56-statutes-amendment-act-2019.md#LMS59090) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM3339616"></a>
 
@@ -5567,7 +5579,7 @@ The Minister must recommend the making of an order establishing a licensing trus
 
 (1) This section applies to a licensing trust constituted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and in existence immediately before the commencement of this Act (in this section called an **existing licensing trust**).
 
-(2) The existing licensing trusts are the trusts listed in [Parts 1](#DLM3340038) and [2](#DLM3340039) of Schedule 1.
+(2) The existing licensing trusts are the trusts listed in Parts 1 and 2 of [Schedule 1](#DLM3340037).
 
 (3) An existing licensing trust continues in existence as if it were a trust established under this Act except that the next election of its members must be held on the day on which the next succeeding triennial general election of members of territorial authorities is held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
@@ -7980,6 +7992,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 37](../2019/56-statutes-amendment-act-2019.md#LMS59091)
 
 [Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019](../2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md#LMS245647) (2019 No 47)
 
