@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 22 July 1991
 
@@ -292,7 +292,7 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 **harvestable spat** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**hazardous substance** includes, but is not limited to, any substance defined in section 2 of the Hazardous Substances and New Organisms Act 1996 as a hazardous substance
+**hazardous substance** includes, but is not limited to, any substance defined in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996 as a hazardous substance
 
 **heritage order** has the meaning set out in [section 187](#DLM236705)
 
@@ -400,9 +400,9 @@ but does not include any production land
 
 **Maritime New Zealand** means the authority continued by [section 429](../1994/104-maritime-transport-act-1994.md#DLM338397) of the Maritime Transport Act 1994
 
-**master** in relation to any ship, has the same meaning as in section 2(1) of the Maritime Transport Act 1994
+**master** in relation to any ship, has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
-**mineral** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
+**mineral** has the same meaning as in [section 2(1)](70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **mining** has the same meaning as in the [Crown Minerals Act 1991](70-crown-minerals-act-1991.md#DLM242535)
 
@@ -457,7 +457,7 @@ and once so agreed and set or declared shall not be changed in accordance with [
 - (b) where it is to the exclusion of all or any class of persons who are not expressly allowed to occupy that part of the coastal marine area by a rule in a regional coastal plan and in any relevant proposed regional coastal plan or by a resource consent; and
 - (c) for a period of time and in a way that, but for a rule in the regional coastal plan and in any relevant proposed regional coastal plan or the holding of a resource consent under this Act, a lease or licence to occupy that part of the coastal marine area would be necessary to give effect to the exclusion of other persons, whether in a physical or legal sense
 
-**offshore installation** has the same meaning as in section 222(1) of the Maritime Transport Act 1994
+**offshore installation** has the same meaning as in [section 222(1)](../1994/104-maritime-transport-act-1994.md#DLM336955) of the Maritime Transport Act 1994
 
 **oil transfer site** has the same meaning as in [section 281](../1994/104-maritime-transport-act-1994.md#DLM337618) of the Maritime Transport Act 1994
 
@@ -486,9 +486,9 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **prescribed form** means a form prescribed by regulations made under this Act and containing and having attached such information and documents as those regulations may require
 
-**private road** has the same meaning as in section 315 of the Local Government Act 1974
+**private road** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
-**private way** has the same meaning as in section 315 of the Local Government Act 1974
+**private way** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
 **production land**—
 
@@ -562,7 +562,7 @@ and **production** has a corresponding meaning
 
 **RMA permission right** means the right provided for a customary marine title group by [sections 66](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213382) and [68](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213386) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a motorway as defined in section 2(1) of the Government Roading Powers Act 1989
+**road** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; and includes a motorway as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
 **rule** has the meaning given in [section 43AA](#DLM2412743)
 
@@ -570,7 +570,7 @@ and **production** has a corresponding meaning
 
 **serve** means serve in accordance with [section 352](#DLM239099) or [section 353](#DLM239316)
 
-**ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
+**ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **soil conservation** means avoiding, remedying, or mitigating soil erosion and maintaining the physical, chemical, and biological qualities of soil
 
@@ -578,7 +578,7 @@ and **production** has a corresponding meaning
 
 **special tribunal** means a special tribunal appointed under [section 202](#DLM236756) to hear an application for a water conservation order
 
-**State highway** has the same meaning as in section 2(1) of the Government Roading Powers Act 1989
+**State highway** has the same meaning as in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
 **structure** means any building, equipment, device, or other facility made by people and which is fixed to land; and includes any raft
 
@@ -609,7 +609,7 @@ and **production** has a corresponding meaning
 
 **tikanga Maori** means Maori customary values and practices
 
-**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
+**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
 
 **unit** has the same meaning as in [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010; and includes a future development unit (also defined in section 5(1) of the Unit Titles Act 2010)
 
@@ -1584,7 +1584,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 (2) In this section,—
 
-**radioactive waste or other radioactive matter** has the same meaning as in section 257 of the Maritime Transport Act 1994
+**radioactive waste or other radioactive matter** has the same meaning as in [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352) of the Maritime Transport Act 1994
 
 **toxic or hazardous waste** means any waste or other matter prescribed as toxic or hazardous waste by regulations.
 
@@ -2364,7 +2364,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 (5) The person who must have particular regard to the evaluation report must make the report available for public inspection—
 
-- (a) as soon as practicable after the proposal is made (in the case of a standard or regulation); or
+- (a) as soon as practicable after the proposal is made (in the case of a standard, regulation, national policy statement, or New Zealand coastal policy statement); or
 - (b) at the same time as the proposal is notified.
 
 (6) In this section,—
@@ -2387,6 +2387,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 32(3): amended, on 19 April 2017, by [section 14(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(4): amended, on 19 April 2017, by [section 14(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(4A): inserted, on 19 April 2017, by [section 14(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 32(5)(a): amended, on 24 October 2019, by [section 125](../2019/56-statutes-amendment-act-2019.md#LMS59078) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 32(5)(b): amended, on 19 April 2017, by [section 14(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(6) **proposal**: amended, on 19 April 2017, by [section 14(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
@@ -4253,7 +4254,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (1) As soon as practicable after its appointment, a board of inquiry must ensure that—
 
-- (a) public notice of the proposed national policy statement and inquiry is given; and
+- (a) public notice of the proposed national direction and inquiry is given; and
 - (b) a copy of the short summary of the notice referred to in [section 2AB(1)(b)](#DLM7471351), along with details of the Internet site where the notice can be accessed, is published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin.
 
 (2) Every notice for the purposes of this section shall be in the prescribed form and shall state—
@@ -4267,6 +4268,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 - Section 48 heading: replaced, on 19 April 2017, by [section 40(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 48(1): replaced, on 18 October 2017, by [section 133](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132698) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 48(1)(a): amended, on 24 October 2019, by [section 126](../2019/56-statutes-amendment-act-2019.md#LMS59079) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 48(2)(a): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 48(2)(ab): inserted, on 20 May 2003, by [section 21(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195968) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 48(2)(ab): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -4869,11 +4871,12 @@ In this subpart and [Schedule 1](#DLM240686),—
 
 **relevant iwi authority** means an iwi authority whose area of interest overlaps with, or is adjacent to, the area of interest of an initiating iwi authority
 
-**relevant local authority** means a district or regional council whose area of interest overlaps with, or is adjacent to, the area of interest represented by the initiating iwi authority.
+**relevant local authority** means a local authority whose area of interest overlaps with, or is adjacent to, the area of interest represented by the initiating iwi authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 58L: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58L **relevant local authority**: amended, on 24 October 2019, by [section 127](../2019/56-statutes-amendment-act-2019.md#LMS59081) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -5045,8 +5048,8 @@ If an invitation is initiated under [section 58O(1)](#DLM7236260), the participa
 
 - (a) set out the extent to which the outcome of a dispute resolution process may constitute an agreement—
   - (i) to alter or terminate a Mana Whakahono a Rohe (*see* subsection (5)):
-  - (ii) to conclude a Mana Whakahono a Rohe at a time other than that specified in [section 58Q](#DLM7236265):
-  - (iii) to complete a Mana Whakahono a Rohe at a later date (*see* [section 58T(2)](#DLM7236269)):
+  - (ii) *\[Repealed\]*
+  - (iii) to complete the review of a local authority’s policies and processes (to ensure that they are consistent with a Mana Whakahono a Rohe) at a later date (*see* [section 58T(2)](#DLM7236269)):
   - (iv) jointly to review the effectiveness of a Mana Whakahono a Rohe at a later date (*see* [section 58T(3)](#DLM7236269)):
   - (v) to undertake any additional reporting (*see* [section 58T(5)](#DLM7236269)); and
 - (b) require each of the participating authorities to bear its own costs for any dispute resolution process undertaken.
@@ -5071,6 +5074,8 @@ If an invitation is initiated under [section 58O(1)](#DLM7236260), the participa
 <details><summary>Amendment history</summary>
 
 - Section 58R: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58R(2)(a)(ii): repealed, on 24 October 2019, by [section 128(1)](../2019/56-statutes-amendment-act-2019.md#LMS59082) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 58R(2)(a)(iii): amended, on 24 October 2019, by [section 128(2)](../2019/56-statutes-amendment-act-2019.md#LMS59082) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -6912,12 +6917,12 @@ In this Act, the term **resource consent** means any of the following:
 
 (3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991.
 
-(4) *\[Repealed\]*
+(4) Any mining whose main purpose is to mine mercury must be treated as a prohibited activity.
 
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 87B(4): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 87B(4): inserted, on 24 October 2019, by [section 129](../2019/56-statutes-amendment-act-2019.md#LMS59083) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -14264,7 +14269,7 @@ In this Act—
 - (b) operates or proposes to operate a network for the purpose of—
   - (i) telecommunication as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; or
   - (ii) radiocommunication as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989; or
-- (c) is an electricity operator or electricity distributor as defined in section 2 of the Electricity Act 1992 for the purpose of line function services as defined in that section; or
+- (c) is an electricity operator or electricity distributor as defined in [section 2](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992 for the purpose of line function services as defined in that section; or
 - (d) undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
 - (e) undertakes or proposes to undertake a drainage or sewerage system; or
 - (f) constructs, operates, or proposes to construct or operate, a road or railway line; or
@@ -16833,8 +16838,8 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (a) the plan has been deposited in accordance with [section 224](#DLM237221) or has been approved by the Chief Surveyor for the purposes of [section 228](#DLM237248) and the provisions of section 228(2) have been complied with; or
 - (b) the plan has been deposited in accordance with [section 306](../1974/66-local-government-act-1974.md#DLM420285) of the Local Government Act 1974 or was a Crown plan to which [section 306(7)](../1974/66-local-government-act-1974.md#DLM420285) of the Local Government Act 1974 applied; or
 - (ba) the plan has been approved under Part 25 of the Municipal Corporations Act 1954; or
-- (bb) the plan has been approved under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961; or
-- (bc) the plan did not require the approval of the Council under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and was deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) after the said Part 2 came into force; or
+- (bb) the plan has been approved under Part 2 of the Counties Amendment Act 1961; or
+- (bc) the plan did not require the approval of the Council under Part 2 of the Counties Amendment Act 1961 and was deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) after the said Part 2 came into force; or
 - (c) the plan has been deposited in accordance with the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400); or
 - (d) the record of title is issued to enable effect to be given to any agreement for sale and purchase or agreement to lease or other contract to create an interest in land or a building or part of a building made before the commencement of this Act; or
 - (e) the territorial authority has given a certificate signed by the principal administrative officer or other authorised officer to the effect—
@@ -17125,7 +17130,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 Where—
 
 - (a) land along the mean high water mark or the mark of mean high water springs of the sea, or along the bank of any river, or along the margin of any lake, has—
-  - (i) been set aside as an esplanade reserve under this Part, or has been reserved for the purpose specified in [section 289](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974, or for public purposes pursuant to [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 11 of the Land Subdivision in Counties Act 1946; or
+  - (i) been set aside as an esplanade reserve under this Part, or has been reserved for the purpose specified in [section 289](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974, or for public purposes pursuant to section 29(1) of the Counties Amendment Act 1961 or section 11 of the Land Subdivision in Counties Act 1946; or
   - (ii) been set aside or reserved for public recreation purposes pursuant to any other enactment (whether passed before or after the commencement of this Act and whether or not in force at the commencement of this Act); or
   - (iii) been reserved from sale or other disposition pursuant to [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987, or [section 58](../1948/64-land-act-1948.md#DLM251718) of the Land Act 1948, or the corresponding provisions of any former Act; and
 - (b) a survey plan of land adjoining that land previously set aside or reserved is submitted to the territorial authority under [section 223](#DLM237213)—
@@ -20291,7 +20296,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 (1) In this Act, the term **excessive noise** means any noise that is under human control and of such a nature as to unreasonably interfere with the peace, comfort, and convenience of any person (other than a person in or at the place from which the noise is being emitted), but does not include any noise emitted by any—
 
 - (a) aircraft being operated during, or immediately before or after, flight; or
-- (b) vehicle being driven on a road (within the meaning of section 2(1) of the Land Transport Act 1998); or
+- (b) vehicle being driven on a road (within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998); or
 - (c) train, other than when being tested (when stationary), maintained, loaded, or unloaded.
 
 (2) Without limiting subsection (1), **excessive noise**—
@@ -20803,7 +20808,7 @@ the local authority, the consent authority, or the Police may dispose of the pro
   - (ii) the offence occurred as a consequence of any reckless act or omission by that person with the knowledge that that act or omission would or would be likely to cause a significant or irreversible adverse effect on the coastal marine area; and
 - (b) the commission of the offence has had or is likely to have a significant or irreversible adverse effect on the coastal marine area.
 
-(2) In this section, **foreign ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994.
+(2) In this section, **foreign ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
 <details><summary>Amendment history</summary>
 
@@ -21250,7 +21255,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 **District Court Judge** means a District Court Judge appointed under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200)
 
-**Justice** has the same meaning as in [section 2](../1957/89-justices-of-the-peace-act-1957.md#DLM316197) of the Justice of the Peace Act 1957
+**Justice** has the same meaning as in section 2 of the Justice of the Peace Act 1957
 
 **Registrar** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011.
 
@@ -21725,7 +21730,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (ha) deeming to be included in any regional coastal plan or proposed regional coastal plan rules that may apply generally or specifically and that may do all or any of the following:
   - (i) specify as controlled activities, restricted discretionary activities, discretionary activities, non-complying activities, or prohibited activities, any activities to which [section 15A](#DLM231983) applies:
   - (ii) specify criteria to be considered in considering any application under [section 88](#DLM233858) for a coastal permit to do something that otherwise would contravene [section 15A](#DLM231983) or any application under [section 127](#DLM235220) to change or cancel any condition of such a coastal permit or on a review of conditions of such a coastal permit under [section 128](#DLM235230):
-- (hb) prescribing any substance to be a harmful substance for the purposes of section 2(1):
+- (hb) prescribing any substance to be a harmful substance for the purposes of [section 2(1)](#DLM230272):
 - (hc) prescribing any waste or other matter to be toxic or hazardous waste for the purposes of [section 15C](#DLM231988):
 - (hd) *\[Repealed\]*
 - (he) without limiting paragraph (d), in relation to any coastal permit to do something that otherwise would contravene [section 15A](#DLM231983), requiring the holder of the coastal permit to keep records and furnish to the Director of Maritime New Zealand information and returns as to any matters in relation to any activity carried out under the coastal permit, and prescribing the nature of the records, information, and returns, and the form, manner, and times in or at which they shall be kept or furnished:
@@ -21757,7 +21762,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 
 (2) Any regulations may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette*, within any specified district or region of any local authority or within any specified part of New Zealand, or to any specified class or classes of persons.
 
-(2AA) Any consultation undertaken before the commencement of subsection (1)(bb), (hn), or (ho), in relation to a regulation made under those paragraphs, satisfies the consultation requirements in relation to that regulation.
+(2AA) *\[Repealed\]*
 
 (2A) No regulation shall be made under any of paragraphs (ha) to (he) of subsection (1) except on the recommendation of the Minister after consultation with the Minister of Transport and the Minister of Conservation.
 
@@ -21833,7 +21838,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(hp): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hq): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(2A): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 360(2AA): inserted, on 19 April 2017, by [section 114(8)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 360(2AA): repealed, on 24 October 2019, by [section 130](../2019/56-statutes-amendment-act-2019.md#LMS59084) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 360(2B): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2C): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(2D): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -22121,7 +22126,7 @@ In this Part, the term **permission** means any of the following:
   - (v) *\[Repealed\]*
   - (vi) any damming of a river or stream, and diversion or taking of natural water, and any discharge of natural water into any other natural water, and any use of natural water referred to in section 31 of the Water and Soil Conservation Amendment Act 1973:
   - (vii) any right to dam, divert, take, discharge into, or use water granted under section 3 of the Clutha Development (Clyde Dam) Empowering Act 1982:
-  - (viii) any right to take or use water granted under [sections 4](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97208) or [5](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97210) of the Whakatane Paper Mills, Limited, Water Supply Empowering Act 1936 and transferred to the Whakatane Board Mills Limited by the [Whakatane Board Mills Limited Water Supply Act 1961](../../private/1961/1-whakatane-board-mills-limited-water-supply-act-1961.md#DLM103543) that is in force and is exercisable by that company immediately before the date of commencement of this Act:
+  - (viii) any right to take or use water granted under sections 4 or 5 of the Whakatane Paper Mills, Limited, Water Supply Empowering Act 1936 and transferred to the Whakatane Board Mills Limited by the [Whakatane Board Mills Limited Water Supply Act 1961](../../private/1961/1-whakatane-board-mills-limited-water-supply-act-1961.md#DLM103543) that is in force and is exercisable by that company immediately before the date of commencement of this Act:
 - (e) an approval by a territorial authority, under [section 279](../1974/66-local-government-act-1974.md#DLM420122) of the Local Government Act 1974, of a scheme plan of subdivision within the meaning of [section 270](../1974/66-local-government-act-1974.md#DLM419975) of that Act (or the approval of a plan of subdivision under the corresponding provisions of any former enactment).
 
 <details><summary>Amendment history</summary>
@@ -23817,7 +23822,7 @@ shall be entitled to compensation from the regional council for such taking, acq
 
 (3B) Notwithstanding [section 13(1)(a)](#DLM231970), any use, erection, reconstruction, placement, alteration, extension, removal, or demolition of any structure or part of any structure in, on, under, or over the bed of any river or lake (whether or not commenced or being carried out) which, before 1 October 1991, could have been lawfully commenced and continued without any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, may be continued or commenced at any time after the date of commencement of this Act until a regional plan provides otherwise.
 
-(3C) For the purposes of this Act, each regional plan under [section 368](#DLM239804) shall be deemed to include a rule to the effect that every activity described in [section 13(1)(a) or (b)](#DLM231970), in respect of any line defined in [section 2(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications Act 1987, is a permitted activity in every case where that activity—
+(3C) For the purposes of this Act, each regional plan under [section 368](#DLM239804) shall be deemed to include a rule to the effect that every activity described in [section 13(1)(a) or (b)](#DLM231970), in respect of any line defined in section 2(1A) of the Telecommunications Act 1987, is a permitted activity in every case where that activity—
 
 - (a) will not cause or contribute to the occurrence of—
   - (i) any significant change to the movement of water or sediment in the river or lake; or
@@ -24112,7 +24117,7 @@ for the region or area to which the bylaw relates, in the manner provided in [se
 
 (7) Sections 233, 234(2), 235, 236, 237, and 239 of the Harbours Act 1950, so far as they are applicable and with all necessary modifications, shall continue to apply to those bylaws referred to in subsections (2), (3), and (4) as if the regional council or, as the case may be, the territorial authority, were the Harbour Board.
 
-(8) Where, immediately before the date of commencement of this Act, there was in force any bylaw (in this subsection called a **former bylaw**) made pursuant to [section 3](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76716) of the Lakes District Waterways (Shotover River) Empowering Act 1985, there shall be deemed to be in force, as from the date of commencement of this Act, in substitution for the former bylaw, a new bylaw on the same terms and conditions and with the same force and effect as the former bylaw; and subsections (3) to (7) and (9) and [section 427](#DLM240670) shall apply to the new bylaw as if that new bylaw were a bylaw made by a public body (within the meaning of the Harbours Act 1950) under the Harbours Act 1950.
+(8) Where, immediately before the date of commencement of this Act, there was in force any bylaw (in this subsection called a **former bylaw**) made pursuant to section 3 of the Lakes District Waterways (Shotover River) Empowering Act 1985, there shall be deemed to be in force, as from the date of commencement of this Act, in substitution for the former bylaw, a new bylaw on the same terms and conditions and with the same force and effect as the former bylaw; and subsections (3) to (7) and (9) and [section 427](#DLM240670) shall apply to the new bylaw as if that new bylaw were a bylaw made by a public body (within the meaning of the Harbours Act 1950) under the Harbours Act 1950.
 
 (9) A local authority that has functions, powers, and duties under any bylaw referred to in any of subsections (2), (3), (4), and (8) may, while the bylaw is in existence, transfer any 1 or more of those functions, powers, or duties to another public authority in accordance with [section 33](#DLM232593).
 
@@ -24854,7 +24859,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 - (b) any person that has an interest in the proposed policy statement or plan greater than the interest that the general public has; and
 - (c) the local authority itself.
 
-(1A) However, in the case of submissions on a proposed change to a policy statement or plan, the only persons (in addition to the relevant local authority) who may make a further submission are—
+(1A) However, in the case of submissions on a proposed change to a policy statement or plan for which limited notification has been given under [clause 5A](#DLM7238808), the only persons (in addition to the relevant local authority) who may make a further submission are—
 
 - (a) the persons given limited notification under [clause 5A(3)](#DLM7238808); and
 - (b) the persons given a copy of the proposed change under [clause 5A(8)](#DLM7238808).
@@ -24865,6 +24870,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 - Schedule 1 clause 8: replaced, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 8(1A): inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 8(1A): amended, on 24 October 2019, by [section 131](../2019/56-statutes-amendment-act-2019.md#LMS59085) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 8(2): amended, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -29795,6 +29801,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): [sections 125–131](../2019/56-statutes-amendment-act-2019.md#LMS59078)
+
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 39](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177)
 
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 47](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381917)
@@ -29817,7 +29825,7 @@ Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
-Resource Legislation Amendment Act 2017 (2017 No 15): [Part 1 subpart 1](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669139), [Part 1 subpart 2](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669357), [section 188](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501)
+Resource Legislation Amendment Act 2017 (2017 No 15): Part 1 [subpart 1](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669139), Part 1 [subpart 2](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669357), [section 188](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501)
 
 Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): [section 41](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095)
 
