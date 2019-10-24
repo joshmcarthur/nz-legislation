@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 24 October 2019
 
 **Former title:** Superannuation Act 1956
 
@@ -8572,13 +8572,7 @@ provided that, if the Minister of Finance so directs, the amount to be paid into
 
 (3) *\[Repealed\]*
 
-(4) This section shall expire with the close of such date as may be appointed by the Governor-General by Order in Council.
-
-OIC
-
-[s 95](#DLM447993)
-
-Self-expiry – see subsection (4)
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -8590,7 +8584,7 @@ Self-expiry – see subsection (4)
 - Section 95(2): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 95(2): amended, on 1 October 1995, by [section 30](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366270) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 95(3): repealed, on 1 October 1995, by [section 30](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366270) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 95(4): replaced, on 30 June 1991, by section 3 of the Government Superannuation Fund Amendment Act (No 2) 1991 (1991 No 59).
+- Section 95(4): repealed, on 24 October 2019, by [section 63](../2019/56-statutes-amendment-act-2019.md#LMS58980) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -12251,6 +12245,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 19](../2019/56-statutes-amendment-act-2019.md#LMS58981)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 17](../2018/27-statutes-amendment-act-2018.md#DLM7227130)
 
