@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 1 December 1977
 
@@ -214,7 +214,7 @@ This Act binds the Crown.
 
 (1) Subject to subsection (2), a person is a New Zealand citizen by birth if—
 
-- (a) the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
+- (a) the person was born in New Zealand on or after 1 January 1949 and before 1 January 2006; or
 - (b) the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least one of the person's parents was—
   - (i) a New Zealand citizen; or
   - (ii) entitled in terms of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to be in New Zealand indefinitely, or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
@@ -280,7 +280,7 @@ This Act binds the Crown.
 
 (2) A person who is a New Zealand citizen by virtue of subsection (1) may apply for his or her citizenship status to be registered in accordance with regulations made under this Act.
 
-(3) For the purposes of this section, the Secretary may issue a certificate stating a person's status under this section and, in the absence of evidence to the contrary, a certificate to such effect signed by the Secretary, or by a person authorised for the purpose by the Secretary, shall be sufficient evidence of the matters stated in the certificate.
+(3) For the purposes of this section, the Secretary may issue a certificate stating a person's status under this section and, in the absence of evidence to the contrary, a certificate to such effect shall be sufficient evidence of the matters stated in the certificate.
 
 (4) The citizenship of any New Zealand citizen by descent that has lapsed before the commencement of the [Citizenship Amendment Act 2000](../2000/9-citizenship-amendment-act-2000.md#DLM54921) is reinstated with effect from the time it lapsed.
 
@@ -291,6 +291,7 @@ This Act binds the Crown.
 - Section 7(1): replaced, on 21 April 2005, by [section 6](../2005/43-citizenship-amendment-act-2005.md#DLM346746) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 7(2): replaced, on 10 December 2001, by [section 5](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121275) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 7(3): inserted, on 18 November 1992, by [section 5](../1992/104-citizenship-amendment-act-1992.md#DLM280676) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 7(3): amended, on 24 October 2019, by [section 21](../2019/56-statutes-amendment-act-2019.md#LMS58907) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 7(4): inserted, on 8 April 2000, by [section 3(2)](../2000/9-citizenship-amendment-act-2000.md#DLM54927) of the Citizenship Amendment Act 2000 (2000 No 9).
 
 </details>
@@ -1150,6 +1151,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 6](../2019/56-statutes-amendment-act-2019.md#LMS58908)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sections 27–29](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25406)
 
