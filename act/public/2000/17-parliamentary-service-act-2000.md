@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 24 October 2019
 
 **Assent:** 27 June 2000
 
@@ -58,6 +58,8 @@ In this Act, unless the context otherwise requires,—
 - (a) the building known as Bowen House situated on the corner of Lambton Quay and Bowen Street in Wellington; or
 - (b) any land adjoining that building
 
+**Chief Executive** means the Chief Executive of the Parliamentary Service
+
 **department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
 **Deputy Speaker** means—
@@ -74,8 +76,6 @@ In this Act, unless the context otherwise requires,—
 - (c) an advertisement of the kind described in [section 3B(2)(c)](#DLM3519017)
 
 **funding entitlements for parliamentary purposes** has the meaning given to it by [section 3B](#DLM3519017)
-
-**General Manager** means the General Manager of the Parliamentary Service
 
 **government initiated referendum** means a binding or indicative referendum initiated by the Government
 
@@ -118,9 +118,11 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 3 **Chief Executive**: inserted, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3 **election advertisement**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **electioneering**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **funding entitlements for parliamentary purposes**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 **General Manager**: repealed, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3 **government initiated referendum**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **qualifying electoral candidate**: inserted, on 16 December 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3 **referendum advertisement**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
@@ -262,13 +264,14 @@ Every determination made by the Remuneration Authority under [section 17](https:
 The purposes of this Act are as follows:
 
 - (a) to establish mechanisms for providing services and funding entitlements for parliamentary purposes:
-- (b) to provide for the governance arrangements of the Parliamentary Service, in particular, by making the General Manager of the Parliamentary Service responsible to the Speaker:
+- (b) to provide for the governance arrangements of the Parliamentary Service, in particular, by making the Chief Executive of the Parliamentary Service responsible to the Speaker:
 - (c) to reconstitute the Parliamentary Service Commission as a policy body:
 - (d) to provide for regular and independent reviews of the amounts appropriated in Appropriation Acts for services and funding to support the parliamentary operations of members of Parliament, parties, and qualifying electoral candidates:
 - (e) to provide for the ownership and control of land and other assets held for parliamentary purposes.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(d): replaced, on 16 December 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
@@ -404,40 +407,58 @@ The principal duties of the Parliamentary Service are—
 
 *\[Repealed\]*
 
-### General Manager of Parliamentary Service
+### Chief Executive of Parliamentary Service
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM55888"></a>
 
-#### 10 General Manager of Parliamentary Service
+#### 10 Chief Executive of Parliamentary Service
 
-The General Manager is the administrative head of the Parliamentary Service.
+The Chief Executive is the administrative head of the Parliamentary Service.
 
 1985 No 128 s 28
 
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: amended, on 24 October 2019, by [section 104(1)](../2019/56-statutes-amendment-act-2019.md#LMS155966) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 10: amended, on 24 October 2019, by [section 104(2)](../2019/56-statutes-amendment-act-2019.md#LMS155966) (see also [section 105](../2019/56-statutes-amendment-act-2019.md#LMS155982)) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM55889"></a>
 
-#### 11 Principal responsibilities of General Manager
+#### 11 Principal responsibilities of Chief Executive
 
-(1) The General Manager is responsible to the Speaker for each of the following matters:
+(1) The Chief Executive is responsible to the Speaker for each of the following matters:
 
 - (a) the carrying out of the duties and functions of the Parliamentary Service:
 - (b) the tendering of advice to the Speaker and to the Parliamentary Service Commission:
 - (c) the general conduct of the Service:
 - (d) the efficient, effective, and economical management of the activities of the Service.
 
-(2) In addition to the responsibilities in subsection (1), the General Manager must—
+(2) In addition to the responsibilities in subsection (1), the Chief Executive must—
 
 - (a) ensure that information is provided in accordance with [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013; and
-- (b) perform the functions conferred on the General Manager by that Act, and under any procedures prescribed by the Remuneration Authority in accordance with that Act.
+- (b) perform the functions conferred on the Chief Executive by that Act, and under any procedures prescribed by the Remuneration Authority in accordance with that Act.
 
-(3) The General Manager is responsible to the Remuneration Authority for the matters referred to in subsection (2).
+(3) The Chief Executive is responsible to the Remuneration Authority for the matters referred to in subsection (2).
 
 1988 No 20 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 11 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 11(2): inserted, on 16 December 2013, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 11(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11(2)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 11(3): inserted, on 16 December 2013, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 11(3): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -473,7 +494,7 @@ There is a commission called the Parliamentary Service Commission.
 - (b) to advise the Speaker on proposed directions relating to the allocation and administration of funding appropriated in Appropriation Acts to support the parliamentary operations of members of Parliament, parties, and qualifying electoral candidates:
 - (c) to recommend to the Speaker persons who are suitable to be members of a review committee.
 
-(2) The Commission may at any time require the Speaker or the General Manager to report on, or inquire into, matters relating to the administration of this Act or the exercise or performance of any function, duty, or power under this Act.
+(2) The Commission may at any time require the Speaker or the Chief Executive to report on, or inquire into, matters relating to the administration of this Act or the exercise or performance of any function, duty, or power under this Act.
 
 (3) The Commission has any other function or power conferred on it by or under any enactment.
 
@@ -489,6 +510,7 @@ There is a commission called the Parliamentary Service Commission.
 
 - Section 14(1): replaced, on 16 December 2013, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 14(1)(c): replaced, on 17 December 2016, by [section 75](../2016/104-statutes-amendment-act-2016.md#DLM6623856) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 14(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 14(4)(b): amended, on 16 December 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 14(4)(c): inserted, on 16 December 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
@@ -658,9 +680,16 @@ The land described in [Schedule 3](#DLM56370) is declared—
 
 (2) No person is entitled to terminate, alter, or otherwise affect in any way the interests, licences, and rights vested in the Parliamentary Corporation by subsection (1), simply because of the vesting under that subsection.
 
-(3) The General Manager must keep a copy of the lease at the General Manager's office.
+(3) The Chief Executive must keep a copy of the lease at the Chief Executive’s office.
 
-(4) As long as any land or premises that are subject to the lease continue to be part of the parliamentary precincts, any person may send to the General Manager a written application to inspect the lease; and in that case the General Manager must give the applicant a reasonable opportunity to inspect the lease during ordinary business hours at the General Manager's office.
+(4) As long as any land or premises that are subject to the lease continue to be part of the parliamentary precincts, any person may send to the Chief Executive a written application to inspect the lease; and in that case the Chief Executive must give the applicant a reasonable opportunity to inspect the lease during ordinary business hours at the Chief Executive’s office.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 24(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56309"></a>
 
@@ -721,7 +750,7 @@ The Parliamentary Corporation has the following functions:
 (1) The Parliamentary Corporation consists of the following:
 
 - (a) the Speaker:
-- (b) the General Manager:
+- (b) the Chief Executive:
 - (c) 2 members of the Parliamentary Service Commission (other than the Speaker) appointed by the Commission.
 
 (2) A member of the Corporation who holds office under subsection (1)(c) ceases to be a member if one of the following events occurs:
@@ -732,6 +761,12 @@ The Parliamentary Corporation has the following functions:
 (3) Despite subsection (2)(b), a member of the Corporation who holds office under subsection (1)(c) immediately before the dissolution or expiry of Parliament continues to hold office until the first meeting of the House of Representatives after the general election of its members.
 
 (4) A member of the Corporation who holds office under subsection (1)(c) may, by written notice to the chairperson of the Corporation, resign the office at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56315"></a>
 
@@ -871,13 +906,19 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 
 [s 12](#DLM55891)
 
-### General Manager and Acting General Manager
+### Chief Executive and Acting Chief Executive
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56332"></a>
 
-#### 1 Appointment of General Manager
+#### 1 Appointment of Chief Executive
 
-(1) The General Manager of the Parliamentary Service is appointed by the Governor-General on the recommendation of a committee consisting of—
+(1) The Chief Executive of the Parliamentary Service is appointed by the Governor-General on the recommendation of a committee consisting of—
 
 - (a) the Speaker, who chairs the committee constituted under this clause:
 - (b) a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the House:
@@ -899,27 +940,42 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 
 1985 No 128 s 35(2)–(6)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 1(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM56333"></a>
 
 #### 2 Obligation to advertise vacancies
 
-No person may be appointed as the General Manager of the Parliamentary Service unless the vacancy has been notified in a manner that the Speaker thinks sufficient to enable suitably qualified persons to apply for the position.
+No person may be appointed as the Chief Executive of the Parliamentary Service unless the vacancy has been notified in a manner that the Speaker thinks sufficient to enable suitably qualified persons to apply for the position.
 
 1985 No 128 s 36
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56334"></a>
 
 #### 3 Remuneration and conditions of employment
 
-(1) The remuneration of the General Manager is determined from time to time by the Remuneration Authority under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
+(1) The remuneration of the Chief Executive is determined from time to time by the Remuneration Authority under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
-(2) The terms and conditions of employment of the General Manager (other than remuneration) are determined from time to time by the State Services Commissioner with the agreement of the Speaker.
+(2) The terms and conditions of employment of the Chief Executive (other than remuneration) are determined from time to time by the State Services Commissioner with the agreement of the Speaker.
 
 1988 No 126 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 3(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 1 clause 3(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -927,28 +983,42 @@ No person may be appointed as the General Manager of the Parliamentary Service u
 
 #### 4 Term of office
 
-(1) The General Manager is appointed for a term of 5 years; but is eligible for reappointment from time to time.
+(1) The Chief Executive is appointed for a term of 5 years; but is eligible for reappointment from time to time.
 
-(2) When the term for which a person has been appointed as General Manager expires, that person, unless sooner vacating or removed from office under [clause 5](#DLM56337), continues to hold office until—
+(2) When the term for which a person has been appointed as Chief Executive expires, that person, unless sooner vacating or removed from office under [clause 5](#DLM56337), continues to hold office until—
 
 - (a) that person is reappointed; or
 - (b) a successor to that person is appointed.
 
 1988 No 126 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 4(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM56337"></a>
 
-#### 5 Removal of General Manager from office
+#### 5 Removal of Chief Executive from office
 
-The State Services Commissioner may, with the agreement of the Speaker, for just cause or excuse, remove the General Manager from office.
+The State Services Commissioner may, with the agreement of the Speaker, for just cause or excuse, remove the Chief Executive from office.
 
 1985 No 128 s 36B
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 5: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM56338"></a>
 
-#### 6 Acting General Manager of Parliamentary Service
+#### 6 Acting Chief Executive of Parliamentary Service
 
-(1) When there is a vacancy in the position of General Manager or when the General Manager is (for whatever reason) absent from duty, the functions, duties, and powers of the General Manager must be exercised or performed by a person whom the Speaker directs to exercise those functions, duties, and powers.
+(1) When there is a vacancy in the position of Chief Executive or when the Chief Executive is (for whatever reason) absent from duty, the functions, duties, and powers of the Chief Executive must be exercised or performed by a person whom the Speaker directs to exercise those functions, duties, and powers.
 
 (2) A person whom the Speaker directs must be an employee of the Parliamentary Service or an employee of a department.
 
@@ -957,6 +1027,13 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 (4) No direction and no act done by a person acting under a direction given under this clause may, in a proceeding, be questioned on the ground that the occasion for the direction had not arisen or had ceased or on the ground that the person had not been appointed to a position to which the direction relates.
 
 1985 No 128 s 34
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 6(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Employment in Parliamentary Service
 
@@ -967,58 +1044,79 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 (1) The provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply in respect of employment within the Parliamentary Service as if—
 
 - (a) the Service were a department; and
-- (b) all references to the chief executive were references to the General Manager.
+- (b) the Chief Executive of the Service were the chief executive of that department.
 
 (2) Nothing in any other Part of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) applies in respect of the Service or persons employed in the Service.
 
 (3) Subclause (2) is subject to [clause 15](#DLM56352).
 
-(4) Despite [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the General Manager is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the General Manager must consult with the State Services Commissioner about the conditions of employment to be included in the collective agreement.
+(4) Despite [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Chief Executive is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the Chief Executive must consult with the State Services Commissioner about the conditions of employment to be included in the collective agreement.
 
 1985 No 128 s 39
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 7(1)(b): replaced, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 7(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Schedule 1 clause 7(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
 <a id="DLM56342"></a>
 
-#### 8 Delegation of powers by General Manager
+#### 8 Delegation of powers by Chief Executive
 
-(1) The General Manager may delegate to a specified employee, or to employees of a specified class, of the Parliamentary Service any function, duty, or power (other than this power of delegation) that the General Manager can exercise—
+(1) The Chief Executive may delegate to a specified employee, or to employees of a specified class, of the Parliamentary Service any function, duty, or power (other than this power of delegation) that the Chief Executive can exercise—
 
 - (a) under an enactment; or
 - (b) under a delegation made under an enactment.
 
-(2) A delegation must be in writing and signed by the General Manager.
+(2) A delegation must be in writing and signed by the Chief Executive.
 
 (3) A delegate must exercise or perform the functions, duties, or powers delegated—
 
-- (a) in accordance with any condition attaching to the delegation and any general or special direction given by the General Manager; but
+- (a) in accordance with any condition attaching to the delegation and any general or special direction given by the Chief Executive; but
 - (b) otherwise in the same manner and with the same effect as if they had been conferred or imposed on the delegate directly by this Act.
 
 (4) Every person appearing to act under a delegation is, in the absence of proof to the contrary, to be regarded as acting in accordance with the terms of the delegation.
 
 1985 No 128 s 31(1)–(4)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 8(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 8(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 8(3)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM56343"></a>
 
 #### 9 Status of delegations
 
-(1) The General Manager is not prevented from exercising or performing any function, duty, or power delegated under [clause 8](#DLM56342).
+(1) The Chief Executive is not prevented from exercising or performing any function, duty, or power delegated under [clause 8](#DLM56342).
 
-(2) The General Manager may revoke a delegation at any time by written notice to the delegate.
+(2) The Chief Executive may revoke a delegation at any time by written notice to the delegate.
 
 (3) A delegation continues in force according to its tenor until it is revoked.
 
-(4) If the person who made the delegation ceases to hold office as General Manager, the delegation continues to have effect as if made,—
+(4) If the person who made the delegation ceases to hold office as Chief Executive, the delegation continues to have effect as if made,—
 
-- (a) until the appointment of the next General Manager, by the person acting as General Manager; and
-- (b) after that appointment, by the next General Manager.
+- (a) until the appointment of the next Chief Executive, by the person acting as Chief Executive; and
+- (b) after that appointment, by the next Chief Executive.
 
 1985 No 128 s 31(5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 9(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 9(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 9(4)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 9(4)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56344"></a>
 
@@ -1042,7 +1140,7 @@ The Parliamentary Library forms part of the Parliamentary Service.
 
 #### 12 Functions of Parliamentary Library
 
-(1) The general function of the Parliamentary Library is to provide to the persons specified in subclause (2) the library, information, research, and reference services required by the General Manager.
+(1) The general function of the Parliamentary Library is to provide to the persons specified in subclause (2) the library, information, research, and reference services required by the Chief Executive.
 
 (2) The Parliamentary Library must provide the services referred to in subclause (1) to the following persons:
 
@@ -1055,17 +1153,30 @@ The Parliamentary Library forms part of the Parliamentary Service.
 
 1951 No 128 s 50
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM56348"></a>
 
 #### 13 Parliamentary Librarian
 
 (1) The head of the Parliamentary Library (called the Parliamentary Librarian) is an employee of the Parliamentary Service.
 
-(2) Before appointing a person to the position of Parliamentary Librarian, the General Manager must consult with any committee, established under [clause 8](#DLM56342) of Schedule 2, that is responsible for providing advice on the Parliamentary Library.
+(2) Before appointing a person to the position of Parliamentary Librarian, the Chief Executive must consult with any committee, established under [clause 8](#DLM56342) of Schedule 2, that is responsible for providing advice on the Parliamentary Library.
 
-(3) The holder of the position of Parliamentary Librarian is responsible to the General Manager.
+(3) The holder of the position of Parliamentary Librarian is responsible to the Chief Executive.
 
 1985 No 128 s 51
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 13(3): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 ### Audits and reviews of Parliamentary Service
 
@@ -1092,13 +1203,14 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 (2) For the purposes of this clause, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies, with all necessary modifications, as if—
 
 - (a) the Service were a department; and
-- (b) the General Manager of the Service were the chief executive of that department.
+- (b) the Chief Executive of the Service were the chief executive of that department.
 
 1988 No 126 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 15(1A): inserted, on 18 July 2013, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Schedule 1 clause 15(2)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -1298,11 +1410,18 @@ All that parcel of land containing 4.5592 hectares, more or less, being Section 
 
 <a id="DLM56374"></a>
 
-#### 2 Chief executive and Secretary
+#### 2 Chief executive and Secretary of Corporation
 
-(1) The General Manager is the chief executive of the Corporation.
+(1) The Chief Executive is the chief executive of the Corporation.
 
 (2) The chief executive may appoint an employee of the Parliamentary Service to be the Secretary of the Corporation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4 clause 2(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56375"></a>
 
@@ -1313,8 +1432,14 @@ All that parcel of land containing 4.5592 hectares, more or less, being Section 
 (2) Every meeting of the Corporation requires the presence of—
 
 - (a) the chairperson or a deputy appointed, under [clause 5](#DLM56377), by the chairperson; and
-- (b) the General Manager or a deputy appointed, under [clause 5](#DLM56377), by the General Manager; and
+- (b) the Chief Executive or a deputy appointed, under [clause 5](#DLM56377), by the Chief Executive; and
 - (c) 1 member appointed under [section 29(1)(c)](#DLM56314) or a deputy appointed, under [clause 5](#DLM56377), by such a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3(2)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56376"></a>
 
@@ -1372,9 +1497,15 @@ Subject to the provisions of this Act, the Corporation may regulate its procedur
 
 (3) A member of Parliament may sign, in the place of the Speaker, a document to which the common seal is affixed if that member is authorised by a delegation, given under [section 34](#DLM56321), to sign the document or documents of that kind.
 
-(4) An employee of the Parliamentary Service may sign, in the place of the General Manager, a document to which the common seal is affixed if that employee is authorised by a delegation, given under [clause 8](#DLM56342) of Schedule 1, to sign the document or documents of that kind.
+(4) An employee of the Parliamentary Service may sign, in the place of the Chief Executive, a document to which the common seal is affixed if that employee is authorised by a delegation, given under [clause 8](#DLM56342) of Schedule 1, to sign the document or documents of that kind.
 
 (5) The seal of the Corporation must be judicially noticed in all courts and for all purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 9(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM56382"></a>
 
@@ -1455,6 +1586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 30](../2019/56-statutes-amendment-act-2019.md#LMS148863)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 22](../2016/104-statutes-amendment-act-2016.md#DLM6623853)
 
