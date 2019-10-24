@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 7 August 2014
 
@@ -301,11 +301,13 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (ba) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 <details><summary>Amendment history</summary>
 
 - Section 7 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 7 **working day** paragraph (ba): inserted, on 24 October 2019, by [section 173](../2019/56-statutes-amendment-act-2019.md#LMS59151) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -756,6 +758,7 @@ The production in proceedings of a statement of principles or an amendment of a 
 - (j) the maximum amount payable for funeral expenses for a veteran whose death is attributable to qualifying service ([section 153](#DLM5618938)):
 - (k) the maximum amount payable for funeral expenses for a veteran whose death is not attributable to qualifying service ([section 154](#DLM5618939)):
 - (l) the lump sum payment to a surviving spouse or partner of a veteran receiving the veteran’s pension ([section 174](#DLM5538032)):
+- (la) the rates of annuities or allowances payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956 (*see* [clause 2](#DLM5618942) of Schedule 1 of this Act):
 - (m) the survivor’s grant ([clause 53](#DLM5602411) of Schedule 2):
 - (n) child care payments for children of deceased veterans ([clause 64](#DLM5602423) of Schedule 2).
 
@@ -771,6 +774,12 @@ The production in proceedings of a statement of principles or an amendment of a 
 
 - (a) the prescribed formula specifies a minimum movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
 - (b) the movement in the New Zealand Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(la): inserted, on 24 October 2019, by [section 174](../2019/56-statutes-amendment-act-2019.md#LMS59152) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5538052"></a>
 
@@ -4742,7 +4751,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 
 (1) This section applies to a person who is receiving any of the following entitlements:
 
-- (a) first week compensation:
+- (a) *\[Repealed\]*
 - (b) weekly compensation:
 - (c) weekly income compensation:
 - (d) a veteran's pension under—
@@ -4758,6 +4767,12 @@ VANZ must provide the resources and administrative support necessary to enable t
 (3) A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
 2001 No 49 [s 310](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103455)
+
+<details><summary>Amendment history</summary>
+
+- Section 271(1)(a): repealed, on 24 October 2019, by [section 175](../2019/56-statutes-amendment-act-2019.md#LMS59153) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5587219"></a>
 
@@ -4938,7 +4953,15 @@ Section 29 of the War Pensions Act 1954 continues in force, as if this Act had n
 
 (1) [Section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956 continue in force as if this Act had not been passed, but only for the persons who (immediately before the commencement of this Act) were receiving or entitled to receive an annuity or allowance in addition to his or her pension.
 
-(2) This clause applies subject to Part [2](#DLM5618943).
+(1A) However, the rates of annuities or allowances payable under subclause (1) must be adjusted in accordance with [section 31(1)(la)](#DLM5639034) of this Act (and may not be prescribed under [section 29A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954).
+
+(2) This clause applies subject to [Part 2](#DLM5618943).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1A): inserted, on 24 October 2019, by [section 176](../2019/56-statutes-amendment-act-2019.md#LMS59154) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5659515"></a>
 
@@ -7362,6 +7385,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 46](../2019/56-statutes-amendment-act-2019.md#LMS59155)
 
 [Veterans' Support Amendment Act 2019](../2019/31-veterans-support-amendment-act-2019.md#LMS203374) (2019 No 31)
 
