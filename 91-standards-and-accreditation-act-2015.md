@@ -9,9 +9,9 @@ assent: "2015-10-20"
 
 # Standards and Accreditation Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 24 October 2019
 
 **Assent:** 20 October 2015
 
@@ -46,7 +46,7 @@ This Act is the Standards and Accreditation Act 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by the [Standards and Accreditation Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667209) (LI 2015/312).
+- Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667214) of the Standards and Accreditation Act Commencement Order 2015 (LI 2015/312).
 
 </details>
 
@@ -839,10 +839,13 @@ S 47 comes in force by OIC or 6 mths after assent - read s 2
 - (b) calling for nominations to be sent to the Minister; and
 - (c) stating a date after which the Minister may decline to accept nominations, being a date not less than 28 days after the date of the first publication of the notice.
 
-(3) A notice under subclause (2)—
+(3) A notice under subclause (2) may be published on an Internet site or in print media and for the period or with the frequency that the Minister thinks appropriate.
 
-- (a) must be published at least twice in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (b) may be published in any other media, and on any other occasions, that the Minister thinks appropriate.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(3): replaced, on 24 October 2019, by [section 144(1)](../2019/56-statutes-amendment-act-2019.md#LMS59108) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5947004"></a>
 
@@ -920,9 +923,15 @@ The acts of a person as a member or chairperson of the Board are valid even thou
 
 (2) The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
 
-(3) The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+(3) *\[Repealed\]*
 
 2005 No 39 Schedule 2 [cl 7](../2005/39-charities-act-2005.md#DLM4572451)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(3): repealed, on 24 October 2019, by [section 144(2)](../2019/56-statutes-amendment-act-2019.md#LMS59108) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5947010"></a>
 
@@ -953,7 +962,13 @@ The chairperson of the Board holds that office until—
 
 (2) The notice of resignation must state the date on which the resignation takes effect.
 
-(3) The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(3): repealed, on 24 October 2019, by [section 144(2)](../2019/56-statutes-amendment-act-2019.md#LMS59108) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5947013"></a>
 
@@ -1688,5 +1703,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 40](../2019/56-statutes-amendment-act-2019.md#LMS59109)
 
 [Standards and Accreditation Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667209) (LI 2015/312)
