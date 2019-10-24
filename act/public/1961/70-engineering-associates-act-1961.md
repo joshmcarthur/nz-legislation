@@ -9,9 +9,9 @@ assent: "1961-11-23"
 
 # Engineering Associates Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 24 October 2019
 
 **Assent:** 24 November 1961
 
@@ -75,9 +75,23 @@ In this Act, unless the context otherwise requires,—
 
 (3) Except as provided in [section 10](#DLM336878), every member of the Board shall hold office for a term of 2 years but may from time to time be reappointed.
 
+(3A) A member continues in office despite the expiry of the member’s term of office until—
+
+- (a) a successor is appointed; or
+- (b) the member is reappointed.
+
+(3B) When a member of the Board is appointed, the Minister must publish a notice in the *Gazette* confirming the appointment.
+
 (4) The Minister may appoint any member of an association nominated as such by that association to be the deputy of that association's member on the Board to act in the event of the absence from any meeting of the Board of the member whose deputy he is.
 
 (5) Where any member (being an employee of the Government service and not being a nominee of an association) is absent from any meeting he may authorise any other officer of his Department to attend the meeting in his stead. While any person is attending any meeting of the Board pursuant to this subsection, he shall be deemed for all purposes to be a member of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(3A): inserted, on 24 October 2019, by [section 55](../2019/56-statutes-amendment-act-2019.md#LMS58964) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3(3B): inserted, on 24 October 2019, by [section 55](../2019/56-statutes-amendment-act-2019.md#LMS58964) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM336869"></a>
 
@@ -163,7 +177,7 @@ Except as expressly provided in this Act or in any regulations made under this A
 
 (2) If any member of the Investigation Committee becomes a member of the Board, his office as a member of the Committee shall be thereby vacated.
 
-(3) If any member of the Board or Committee dies or is removed from office or resigns, the vacancy so created shall, as soon as practicable, be filled in the manner in which the appointment to the vacant office was originally made. Every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
+(3) If any member of the Board or Committee dies or is removed from office or resigns, the vacancy so created shall, as soon as practicable, be filled in the manner in which the appointment to the vacant office was originally made. Every person so appointed shall be appointed for a term determined by the Minister, not exceeding 2 years.
 
 (4) Unless he sooner vacates his office as provided in the foregoing provisions of this section, every member of the Board and of the Committee shall continue in office until his successor comes into office, notwithstanding anything to the contrary in this Act.
 
@@ -172,6 +186,77 @@ Except as expressly provided in this Act or in any regulations made under this A
 <details><summary>Amendment history</summary>
 
 - Section 10(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 10(3): amended, on 24 October 2019, by [section 56](../2019/56-statutes-amendment-act-2019.md#LMS58965) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+### Reporting by Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS271812"></a>
+
+#### 10A Board to prepare annual report
+
+The Board must prepare an annual report on its operations for each period ending with 31 March in each year.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS271813"></a>
+
+#### 10B Form and content of annual report
+
+(1) An annual report must include all the information that is necessary to enable an informed assessment to be made of the Board’s performance during the year.
+
+(2) An annual report must be in writing, and be dated and signed on behalf of the Board by 2 members.
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS271814"></a>
+
+#### 10C Board to give annual report to Minister
+
+The Board must give the annual report to the Minister as soon as practicable after 31 March in each year.
+
+<details><summary>Amendment history</summary>
+
+- Section 10C: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS271815"></a>
+
+#### 10D Board to publish reports
+
+As soon as practicable after giving a report to the Minister, the Board must make the report publicly available on an Internet site maintained by or on behalf of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 10D: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+<a id="LMS271816"></a>
+
+#### 10E Annual reports to be presented to House of Representatives
+
+The Minister must present a copy of the annual report to the House of Representatives no later than 10 sitting days after the date on which the Minister receives the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 10E: inserted, on 24 October 2019, by [section 57](../2019/56-statutes-amendment-act-2019.md#LMS58972) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -574,6 +659,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 16](../2019/56-statutes-amendment-act-2019.md#LMS58973)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
