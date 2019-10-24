@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 16 November 2009
 
@@ -213,11 +213,11 @@ In this Act, unless the context otherwise requires,—
 
 **deportation liability notice** means a notice that states the matters referred to in [section 171](#DLM1440863), and, for the purposes of serving a notice, includes a copy of the notice
 
-**deportation order**—
+**deportation order** means—
 
-- (a) means an order containing the information described in [section 176](#DLM1440871) that, when served on a person in accordance with [section 175](#DLM1440870), authorises the person's deportation to be executed; and
-- (ab) for the purposes of serving or executing an order described in paragraph (a), includes a copy of the order; and
-- (b) includes an Order in Council made under [section 163](#DLM1440851)
+- (a) an order that contains the information described in [section 176](#DLM1440871) and that, when served on a person in accordance with [section 175](#DLM1440870), authorises the person’s deportation to be executed:
+- (b) an Order in Council made under [section 163](#DLM1440851):
+- (c) a copy of the order specified in paragraph (a) or (b)
 
 **designated agency** means the agency designated by the Prime Minister under [section 264(1)](#DLM1441001) for the purpose of recognising lawyers as special advocates
 
@@ -478,7 +478,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **departure hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 4 **deportation order** paragraph (ab): inserted, on 7 May 2015, by [section 4(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **deportation order**: replaced, on 24 October 2019, by [section 65](../2019/56-statutes-amendment-act-2019.md#LMS58987) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
@@ -4177,7 +4177,7 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 (1) The Minister may at any time, by written notice, cancel a person’s liability for deportation.
 
-(2) The Minister may at any time, by written notice, suspend a residence class visa holder's liability for deportation—
+(2) The Minister may at any time, by written notice (a **suspension notice**), suspend a residence class visa holder's liability for deportation—
 
 - (a) for a period not exceeding 5 years; and
 - (b) subject to the visa holder complying with any conditions stated in the notice (which take effect from the date specified in the notice, being a date not earlier than the date of notification).
@@ -4187,10 +4187,12 @@ A deportation liability notice must be signed by the Minister or an immigration 
 - (a) has given good reason under [section 155(2)](#DLM1440842), [156(2)(b)](#DLM1440843), or [157(2)](#DLM1440844) why the person should not be deported; or
 - (b) has purported to apply to the Minister for any other reason.
 
-(3) Where a person fails to comply with the conditions stated in a notice under subsection (2),—
+(3) Where a person fails to comply with the conditions stated in a suspension notice,—
 
-- (a) the Minister may reactivate the person's liability for deportation by causing a deportation liability notice to be served on the person that sets out the grounds of the reactivation; and
-- (b) subject to [section 175A(4)](#DLM6471304), the person has 28 days from the date the deportation liability notice is served to leave New Zealand.
+- (a) the Minister may reactivate the person's liability for deportation by causing a deportation liability notice (a **reactivation notice**) to be served on the person that sets out the grounds of the reactivation; and
+- (b) subject to [section 175A(4)](#DLM6471304), the person has 28 days from the date on which the reactivation notice is served to—
+  - (i) lodge an appeal with the Tribunal on the grounds specified in [section 155](#DLM1440842), [156](#DLM1440843), [158](#DLM1440846), [159](#DLM1440847), [160](#DLM1440848), [161,](#DLM1440849) or [162](#DLM1440850), if the person deferred lodging an appeal under [section 173A(2)](#LMS272291); or
+  - (ii) leave New Zealand.
 
 (4) In the case of a person who has appealed against his or her liability for deportation, the Minister must notify the Tribunal if the person’s liability for deportation is cancelled, suspended, or reactivated under subsection (1), (2), or (3)(a).
 
@@ -4202,8 +4204,11 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 <details><summary>Amendment history</summary>
 
+- Section 172(2): amended, on 24 October 2019, by [section 66(1)](../2019/56-statutes-amendment-act-2019.md#LMS58988) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 172(2A): inserted, on 7 May 2015, by [section 47(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655098) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 172(3)(b): amended, on 7 May 2015, by [section 47(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655098) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 172(3): amended, on 24 October 2019, by [section 66(2)](../2019/56-statutes-amendment-act-2019.md#LMS58988) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 172(3)(a): amended, on 24 October 2019, by [section 66(3)](../2019/56-statutes-amendment-act-2019.md#LMS58988) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 172(3)(b): replaced, on 24 October 2019, by [section 66(4)](../2019/56-statutes-amendment-act-2019.md#LMS58988) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
 
@@ -4224,6 +4229,26 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (6) In this section, **victim** means a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims’ Rights Act 2002.
 
 1987 No 74 [s 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<a id="LMS272291"></a>
+
+#### 173A Person may defer lodging appeal against liability for deportation
+
+(1) This section applies to a residence class visa holder who is—
+
+- (a) liable for deportation under [section 155](#DLM1440842), [156](#DLM1440843), [158](#DLM1440846), [159](#DLM1440847), [160](#DLM1440848), [161](#DLM1440849), or [162](#DLM1440850); and
+- (b) entitled to appeal to the Tribunal on the grounds specified in any one of those provisions; and
+- (c) served with a suspension notice under [section 172(2)](#DLM1440865).
+
+(2) The person may defer lodging an appeal with the Tribunal against their liability for deportation until the person is served with a reactivation notice under [section 172(3)](#DLM1440865).
+
+(3) If the person chooses to lodge an appeal with the Tribunal after being served with a reactivation notice, the time periods specified in [sections 155(4)](#DLM1440842), [156(3)](#DLM1440843), [158(3)](#DLM1440846), [159(2)](#DLM1440847), [160(3)](#DLM1440848), [161(2)](#DLM1440849), and [162(2)](#DLM1440850) do not apply to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 173A: inserted, on 24 October 2019, by [section 67](../2019/56-statutes-amendment-act-2019.md#LMS189590) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM1440867"></a>
 
@@ -5251,9 +5276,16 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (3) If the person’s liability for deportation is cancelled under [section 172](#DLM1440865) or [174(2)](#DLM1440867), the Tribunal may dispense with its consideration of any aspects of the appeal that have not been determined at that point.
 
-(4) If the person is served with a deportation liability notice under [section 172(3)](#DLM1440865), the Tribunal must then continue to determine any aspects of the person’s appeal that have not yet been determined.
+(4) If the person is served with a reactivation notice under [section 172(3)](#DLM1440865), the Tribunal must then continue to determine any aspects of the person’s appeal that have not yet been determined.
 
-(5) To avoid doubt, a suspension of liability for deportation does not affect any time limit by which an appeal must be lodged under this Act.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 214(4): amended, on 24 October 2019, by [section 68(1)](../2019/56-statutes-amendment-act-2019.md#LMS189592) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 214(5): repealed, on 24 October 2019, by [section 68(2)](../2019/56-statutes-amendment-act-2019.md#LMS189592) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM1440931"></a>
 
@@ -5636,9 +5668,17 @@ In any proceedings in which more than 1 appeal or matter is heard together, the 
 
 #### 236 Appeals against deportation liability where person serving prison sentence
 
-(1) Where a person appealing against his or her liability for deportation is serving a sentence of imprisonment in a prison, the Tribunal must, with a view to determining the appeal before the person’s release, consider and determine any appeal on humanitarian grounds as close as practicable to the date of the person’s parole eligibility date or (in the case of a person serving a short-term sentence) statutory release date.
+(1) Where a person appealing against his or her liability for deportation is serving a sentence of imprisonment in a prison, the Tribunal must, with a view to determining the appeal before the person’s release, consider and determine any appeal on humanitarian grounds as soon as practicable after the appeal is lodged but before the person’s parole eligibility date or (in the case of a person serving a short-term sentence) before the person’s statutory release date.
 
 (2) In this section, **parole eligibility date**, **short-term sentence**, and **statutory release date** have the meanings given in [section 4](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 236(1): amended, on 24 October 2019, by [section 69(a)](../2019/56-statutes-amendment-act-2019.md#LMS58989) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 236(1): amended, on 24 October 2019, by [section 69(b)](../2019/56-statutes-amendment-act-2019.md#LMS58989) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 236(1): amended, on 24 October 2019, by [section 69(c)](../2019/56-statutes-amendment-act-2019.md#LMS58989) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM1440961"></a>
 
@@ -13795,6 +13835,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 20](../2019/56-statutes-amendment-act-2019.md#LMS58990)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
