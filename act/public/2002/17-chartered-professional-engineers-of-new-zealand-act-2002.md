@@ -9,9 +9,9 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 24 October 2019
 
 **Assent:** 31 May 2002
 
@@ -753,24 +753,41 @@ The Council must exercise its powers only for the purpose of performing its func
 
 #### 49 Composition of board
 
-The Council's board must have at least 6, but no more than 8, members appointed by the Governor-General on the recommendation of the Minister.
+The Council's board must have at least 6, but no more than 8, members appointed by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 24 October 2019, by [section 16](../2019/56-statutes-amendment-act-2019.md#LMS58899) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM144887"></a>
 
 #### 50 Criteria for appointment
 
-(1) The Minister must recommend for appointment as members of the Council—
+(1) The Minister must appoint as members of the Council—
 
 - (a) 3 persons nominated by the Institution of Professional Engineers of New Zealand Incorporated; and
 - (b) 1 person nominated by the Association of Consulting Engineers of New Zealand; and
-- (c) 1 person nominated by the Minister whom the Minister considers to be representative of consumers; and
-- (d) 1 to 3 other persons nominated by the Minister.
+- (c) 1 person whom the Minister considers to be representative of consumers; and
+- (d) 1 to 3 other persons.
 
-(2) The Minister must—
+(2) The Minister—
 
-- (a) recommend persons under subsection (1)(a), (b), and (d) who are knowledgeable about professional engineering; and
-- (b) in recommending persons under subsection (1)(a), (b), and (d), have regard to the aim that the members collectively represent the range of engineering practices and disciplines; and
-- (c) not recommend a person who is a member of the governing body of the Registration Authority or an employee of the Registration Authority.
+- (a) must only appoint as a member of the Council a person who, in the Minister’s opinion, is qualified for appointment,—
+  - (i) having regard to the functions, duties, and powers of the Council; and
+  - (ii) because of that person’s knowledge, experience, or expertise; and
+  - (iii) having regard to the aim that the members collectively represent the range of engineering practices and disciplines; and
+- (b) must not appoint a person who is a member of the governing body of the Registration Authority or an employee of the Registration Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 24 October 2019, by [section 17(1)](../2019/56-statutes-amendment-act-2019.md#LMS58900) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 50(1)(c): amended, on 24 October 2019, by [section 17(2)](../2019/56-statutes-amendment-act-2019.md#LMS58900) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 50(1)(d): amended, on 24 October 2019, by [section 17(2)](../2019/56-statutes-amendment-act-2019.md#LMS58900) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 50(2): replaced, on 24 October 2019, by [section 17(3)](../2019/56-statutes-amendment-act-2019.md#LMS58900) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM144888"></a>
 
@@ -879,12 +896,13 @@ The Council must provide the annual report to the Minister as soon as practicabl
 
 #### 58 Council to publish reports
 
-(1) As soon as practicable after giving a report to the Minister under [section 53](#DLM144891) or [section 57](#DLM144895), the Council must—
+As soon as practicable after giving a report to the Minister under [section 53](#DLM144891) or [57](#DLM144895), the Council must make the report publicly available on an Internet site maintained by or on behalf of the Council.
 
-- (a) publicly notify that the report has been given to the Minister and where copies of the report may be inspected and purchased; and
-- (b) make copies of the report available to the public at the place set out in the public notification, on request, for inspection free of charge and for purchase at a reasonable cost of providing the copy.
+<details><summary>Amendment history</summary>
 
-(2) In this section, **publicly notify** means notify to the public in writing by at least 1 electronic and 1 non-electronic medium that is widely available to the public in at least Auckland, Hamilton, Wellington, Christchurch, and Dunedin.
+- Section 58: replaced, on 24 October 2019, by [section 18](../2019/56-statutes-amendment-act-2019.md#LMS58902) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM144898"></a>
 
@@ -1097,12 +1115,21 @@ On the end of the transitional period, the enactments specified in [Schedule 2](
 
 #### 1 Method of appointment
 
-(1) The Governor-General appoints a member by sending written notice to the member (with a copy to the Council).
+(1) The Minister appoints a member by sending written notice to the member (with a copy to the Council).
 
 (2) The notice of appointment must—
 
 - (a) state the date on which the appointment takes effect; and
 - (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under [clauses 13 to 16](#DLM145145) at the time of the certificate.
+
+(3) When a member of the Council is appointed, the Minister must publish a notice in the *Gazette* confirming the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(1): amended, on 24 October 2019, by [section 19(1)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 1(3): inserted, on 24 October 2019, by [section 19(2)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM145131"></a>
 
@@ -1135,9 +1162,15 @@ The following persons are disqualified from being a member:
 - (c) continues in office despite the expiry of his or her term of office until—
   - (i) the member is reappointed; or
   - (ii) the member's successor is appointed; or
-  - (iii) the Governor-General informs the member by written notice (with a copy to the Council) that the member is not to be reappointed and no successor is to be appointed.
+  - (iii) the Minister informs the member by written notice (with a copy to the Council) that the member is not to be reappointed and no successor is to be appointed.
 
 (2) This section is subject to [clause 8](#DLM145138).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(1)(c)(iii): amended, on 24 October 2019, by [section 19(3)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM145134"></a>
 
@@ -1166,18 +1199,26 @@ The acts of a person as a member are valid even if—
 
 #### 7 Removal from office
 
-(1) The Governor-General may, on the advice of the Minister given after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Council) at any time for any of the following reasons proved to the satisfaction of the Governor-General:
+(1) The Minister may, after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Council) at any time for any of the following reasons proved to the satisfaction of the Minister:
 
 - (a) breach of the member's duties or the board's collective duties under this schedule; or
 - (b) failure or inability to perform, or inadequate performance of, the member's duties and responsibilities as a member; or
 - (c) misconduct by the member; or
 - (d) any other just cause.
 
-(2) Before giving advice to the Governor-General, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposal to remove him or her.
+(2) Before removing the member, the Minister must give the member a reasonable opportunity to make written submissions or be heard on the proposed removal.
 
 (3) The notice of removal must state the reason for the removal.
 
 (4) A member is not entitled to any compensation or other payment or benefit relating to his or her removal from office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1): amended, on 24 October 2019, by [section 19(4)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 7(1): amended, on 24 October 2019, by [section 19(5)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 7(2): replaced, on 24 October 2019, by [section 19(6)](../2019/56-statutes-amendment-act-2019.md#LMS58903) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM145138"></a>
 
@@ -1736,6 +1777,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 5](../2019/56-statutes-amendment-act-2019.md#LMS58904)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
