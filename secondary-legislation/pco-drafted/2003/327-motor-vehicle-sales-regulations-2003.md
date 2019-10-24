@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2019
+**Version as at:** 24 October 2019
 
 Silvia Cartwright, Governor-General
 
@@ -106,9 +106,13 @@ An application for registration as a motor vehicle trader made by a company must
 
 #### 7 Licensed motor vehicle dealers to provide further information
 
-(1) This regulation applies to a person who, immediately before the date of commencement of the Act, held a motor vehicle dealer's licence that was in force under the former Act.
+<details><summary>Amendment history</summary>
 
-(2) A person to whom this regulation applies must provide to the Registrar, in addition to the information and other matters required under [section 152(3)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188955) of the Act, the information specified in [Part 3](#DLM224890) of Schedule 1.
+- Regulation 7: revoked, on 24 October 2019, by [section 87(2)(a)](../../../act/public/2019/56-statutes-amendment-act-2019.md#LMS59017) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM224875"></a>
 
@@ -312,10 +316,13 @@ An application for registration as a motor vehicle trader made by a company must
 
 ### Part 3 Further information to be provided by licensed motor vehicle dealers
 
-The information provided by a licensed motor vehicle dealer must contain the following information:
+<details><summary>Amendment history</summary>
 
-- the dealer's current motor vehicle dealer's licence number; and
-- the dealer's current registered licensed motor vehicle dealer name.
+- Schedule 1 Part 3: revoked, on 24 October 2019, by [section 87(2)(b)](../../../act/public/2019/56-statutes-amendment-act-2019.md#LMS59017) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM224891"></a>
 
@@ -499,6 +506,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [section 87](../../../act/public/2019/56-statutes-amendment-act-2019.md#LMS59017)
 
 [Motor Vehicle Sales Amendment Regulations 2019](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230667) (LI 2019/165)
 
