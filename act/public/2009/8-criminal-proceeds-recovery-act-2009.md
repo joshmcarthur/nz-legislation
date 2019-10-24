@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 October 2019
 
 **Assent:** 21 April 2009
 
@@ -1365,7 +1365,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 - (a) restrained property in his or her custody and control under a restraining order; and
 - (b) foreign restrained property in his or her custody and control under a foreign restraining order registered in New Zealand; and
-- (c) property in his or her custody and control under section 111.
+- (c) property in his or her custody and control under [section 111](#DLM1451308).
 
 (2) Without limiting the generality of subsection (1), the Official Assignee may do any of the following:
 
@@ -1400,7 +1400,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 (1) If a court makes an assets forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the specified period (as described in subsection (2)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
-- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (b) secondly, by paying to the Legal Services Commissioner the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
   - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
   - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
@@ -1421,7 +1421,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 <details><summary>Amendment history</summary>
 
-- Section 82(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 82(1)(b): amended, on 24 October 2019, by [section 34](../2019/56-statutes-amendment-act-2019.md#LMS58933) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 82(1)(c): replaced, on 1 August 2012, by [section 4](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3851200) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
@@ -1435,7 +1435,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 (1) If the High Court makes a profit forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the specified period (as described in subsection (2)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
-- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (b) secondly, by paying to the Legal Services Commissioner the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
   - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
   - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
@@ -1463,7 +1463,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 <details><summary>Amendment history</summary>
 
-- Section 83(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 83(1)(b): amended, on 24 October 2019, by [section 35](../2019/56-statutes-amendment-act-2019.md#LMS58934) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 83(1)(c): replaced, on 1 August 2012, by [section 5](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3851201) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
@@ -1493,8 +1493,8 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 If a court makes an instrument forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the relevant appeal period (defined in [section 73(3)](#DLM1451214)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
-- (a) first, by paying the costs recoverable by the Official Assignee under section 87:
-- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
+- (b) secondly, by paying to the Legal Services Commissioner the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following outstanding amounts imposed on the former interest holder:
   - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
   - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
@@ -1503,7 +1503,7 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 <details><summary>Amendment history</summary>
 
-- Section 85(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 85(b): amended, on 24 October 2019, by [section 36](../2019/56-statutes-amendment-act-2019.md#LMS58935) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 85(c): replaced, on 1 August 2012, by [section 6](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3555903) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
@@ -3637,6 +3637,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): [Part 11](../2019/56-statutes-amendment-act-2019.md#LMS58936)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
@@ -3652,7 +3654,5 @@ Search and Surveillance Act 2012 (2012 No 24): [sections 214–219](../2012/24-s
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Criminal Proceeds (Recovery) Amendment Act 2011](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3555904) (2011 No 35)
-
-Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
