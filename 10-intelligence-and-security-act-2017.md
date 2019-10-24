@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 24 October 2019
 
 **Assent:** 28 March 2017
 
@@ -5857,13 +5857,21 @@ A Commissioner may be removed from office by the Governor-General, on address fr
 (1) A Commissioner must be paid, out of public money and without further appropriation than this clause,—
 
 - (a) a salary at the rate determined by the Remuneration Authority; and
-- (b) allowances (if any) determined by the Remuneration Authority.
+- (b) allowances (if any) determined by the Remuneration Authority; and
+- (c) in respect of time spent travelling in the performance of the Commissioner’s functions, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 (2) The rate of salary and the allowances (if any) determined by the Remuneration Authority must be those applicable to an Acting High Court Judge.
 
-(3) A Commissioner is entitled to receive, in respect of time spent travelling in the performance of his or her functions, travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly as if a Commissioner were a member of a statutory board and the travelling were in the service of a statutory board.
+(3) The [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if a Commissioner were a member of a statutory board and the travelling were in the service of a statutory board.
 
 1969 No 24 [s 5E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(1)(c): inserted, on 24 October 2019, by [section 73(1)](../2019/56-statutes-amendment-act-2019.md#LMS58993) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 3 clause 3(3): replaced, on 24 October 2019, by [section 73(2)](../2019/56-statutes-amendment-act-2019.md#LMS58993) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6921509"></a>
 
@@ -6553,6 +6561,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 22](../2019/56-statutes-amendment-act-2019.md#LMS58994)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 366](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55705)
 
