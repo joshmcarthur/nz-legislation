@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 17 October 2011
 
@@ -295,6 +295,18 @@ and **private prosecutor** has a corresponding meaning
 - Section 5 **rules of court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **rules of court**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
+
+<a id="LMS274888"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS220076) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 29 October 2019, by [section 28](../2018/50-courts-matters-act-2018.md#LMS104262) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -1164,6 +1176,7 @@ A judicial officer or Registrar may receive an election under [section 50](#DLM3
 - (a) whether the defendant intends to change his or her plea:
 - (b) whether the prosecutor intends to seek leave to amend or withdraw any charges:
 - (c) whether the prosecutor proposes to add a new charge or charges against the defendant:
+- (ca) whether any charges are to be heard together under [section 138(1)](#DLM3360228) (including together with charges heard against 1 or more other defendants):
 - (d) whether the defendant requests a sentence indication under [section 61](#DLM3360116):
 - (e) whether the prosecutor or the defendant, or both, consider there is a matter (other than one in paragraph (a), (b), or (d)) that requires judicial intervention and, if so, the nature of that matter:
 - (f) if the offence is a category 2 or 3 offence, whether the prosecutor considers that it is a protocol offence and,—
@@ -1180,6 +1193,12 @@ A judicial officer or Registrar may receive an election under [section 50](#DLM3
   - (ii) any issue that the defendant will, or will not, dispute at the trial or on which the defendant intends to rely at the trial:
 - (d) the number of witnesses proposed to be called, the estimated duration of the trial, and any other information in relation to the management of the trial that is required by rules of court:
 - (e) any other information required by rules of court.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1)(ca): inserted, on 29 October 2019, by [section 31](../2018/50-courts-matters-act-2018.md#DLM7371586) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3865730"></a>
 
@@ -1660,8 +1679,8 @@ This subpart applies to a proceeding—
 (1) A **formal statement** is a statement recorded in any medium by a person who is a potential witness in a criminal proceeding where—
 
 - (a) the statement contains the evidence of that witness; and
-- (b) the statement contains, or is accompanied by, a declaration by the witness that the statement is true and that the witness made it with the knowledge that it is to be used in court proceedings; and
-- (c) the statement complies with subsections (2) and (3) if applicable.
+- (b) the statement contains, or is accompanied by, a declaration by the witness that the statement is true and that the witness made it with the knowledge that it may be used in court proceedings; and
+- (c) the statement complies with subsection (2), (3), or (3A) if applicable.
 
 (2) If a formal statement under subsection (1) is made by a person aged under 18 years, the statement must specify the age of that person.
 
@@ -1669,6 +1688,11 @@ This subpart applies to a proceeding—
 
 - (a) the statement or declaration must be read to that person before the person authenticates it; and
 - (b) the reader must attach to the statement or declaration an authenticated statement by that reader to the effect that the statement or declaration was read to the person and that the person to whom it was read appeared to understand its contents.
+
+(3A) Despite subsection (1)(b), if a formal statement under subsection (1) is made by a person aged under 18 years or by a person who is incapable of making the declaration required by subsection (1)(b), and is in the form of a video record, no declaration is required but the statement must—
+
+- (a) be made in the manner prescribed by regulations made under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462); and
+- (b) substantially comply with the requirements prescribed in those regulations (including any provisions in those regulations requiring the witness to tell the truth).
 
 (4) When filing a formal statement, the prosecutor may file, in addition to the statement itself, a summary of the parts of it that the prosecutor intends to rely on as evidence at the trial.
 
@@ -1678,6 +1702,9 @@ This subpart applies to a proceeding—
 
 <details><summary>Amendment history</summary>
 
+- Section 82(1)(b): amended, on 29 October 2019, by [section 32(1)](../2018/50-courts-matters-act-2018.md#DLM7371587) of the Courts Matters Act 2018 (2018 No 50).
+- Section 82(1)(c): amended, on 29 October 2019, by [section 32(2)](../2018/50-courts-matters-act-2018.md#DLM7371587) of the Courts Matters Act 2018 (2018 No 50).
+- Section 82(3A): inserted, on 29 October 2019, by [section 32(3)](../2018/50-courts-matters-act-2018.md#DLM7371587) of the Courts Matters Act 2018 (2018 No 50).
 - Section 82(5): inserted, on 1 July 2013, by [section 7](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115901) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 
 </details>
@@ -2681,6 +2708,40 @@ If a retrial or rehearing is ordered under [section 125](#DLM3865749) or [126](#
 
 1957 No 87 [s 43(5)](../1957/87-summary-proceedings-act-1957.md#DLM311647); 1961 No 43 [s 335(1), (2), (4), (5)](../1961/43-crimes-act-1961.md#DLM331418)
 
+<a id="LMS274894"></a>
+
+#### 136A Procedure if charge added during trial
+
+(1) During the trial, the court may, on the prosecutor’s application, grant leave to add a charge in the proceedings (the **new charge**).
+
+(2) Leave may be granted under subsection (1) only if the court is satisfied—
+
+- (a) that there is a variance between the proof and the existing charge or charges; and
+- (b) the new charge fits with the proof; and
+- (c) the time for filing a charging document under [section 25](#DLM3360067) for the new charge has not expired; and
+- (d) that the defendant will not be, or has not been, misled or prejudiced in his or her defence by the addition of the new charge during the trial.
+
+(3) Subsection (4) applies if the court is satisfied that—
+
+- (a) the defendant will be, or has been, misled or prejudiced in his or her defence by the addition of the new charge during the trial; but
+- (b) the effect of that prejudice can be removed by adjourning or postponing the trial.
+
+(4) If this subsection applies, the court may grant leave to add the new charge and may—
+
+- (a) adjourn the trial; or
+- (b) postpone the trial and discharge the jury.
+
+(5) If the court grants leave to add a new charge under subsection (1) or (4),—
+
+- (a) a charging document is deemed to have been filed in accordance with [section 14](#DLM3360057) in respect of the new charge; and
+- (b) leave is deemed to have been given under [section 138(2)](#DLM3360228) for the new charge to be added to the proceeding, and [section 139](#DLM3360229) applies accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 136A: inserted, on 29 October 2019, by [section 35](../2018/50-courts-matters-act-2018.md#LMS25751) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 ### Proceedings conducted together
 
 <a id="DLM3360227"></a>
@@ -2708,30 +2769,31 @@ If a retrial or rehearing is ordered under [section 125](#DLM3865749) or [126](#
 
 #### 138 Trial of different charges together
 
-(1) The prosecutor may—
+(1) The prosecutor may, by notifying the court before which a proceeding is being heard, propose that—
 
-- (a) notify the court before which a proceeding is being conducted proposing that—
-  - (i) 2 or more charges be heard together; or
-  - (ii) the charges against 1 defendant be heard with charges against 1 or more other defendants:
-- (b) amend a notification given under paragraph (a).
+- (a) 2 or more charges against 1 defendant be heard together; or
+- (b) the charges against 1 defendant be heard with charges against 1 or more other defendants.
 
-(2) Despite subsection (1), if the prosecutor seeks to give or amend a notification involving a charge in respect of which the proceeding has been adjourned after the entry of a not guilty plea, the prosecutor must seek the leave of the court.
+(2) Despite subsection (1), the prosecutor must seek leave for the charges to be heard together if the notification involves a charge in respect of which the proceedings have been adjourned—
 
-(3) Charges must be heard together in accordance with any notification given under subsection (1)(a) or amended under subsection (1)(b) unless the court—
+- (a) for trial, if the trial procedure is the Judge-alone procedure; or
+- (b) for trial callover, if the trial procedure is the jury trial procedure.
 
-- (a) does not grant leave where the prosecutor seeks leave under subsection (2); or
-- (b) makes an order under subsection (4).
+(3) Unless the court makes an order under subsection (4), charges must be heard together—
 
-(4) If the court before which the proceeding is being conducted thinks it is in the interests of justice to do so, it may, on its own motion or on the application of a defendant, order that 1 or more charges against the defendant be heard separately.
+- (a) in accordance with any notification given under subsection (1); or
+- (b) if leave is granted under subsection (2).
 
-(5) An order under subsection (4) may be made either before or during the trial, and,—
+(4) If the court before which the proceeding is being conducted considers it is in the interests of justice to do so, it may, on its own motion or on the application of the prosecutor or a defendant, order that 1 or more charges against the defendant be heard separately.
+
+(5) An order under subsection (4) may be made before or during the trial, and,—
 
 - (a) if it is made during the course of a Judge-alone trial, the court must adjourn the trial of the charges in respect of which the trial is not to proceed; and
-- (b) if it is made during the course of a jury trial, the jury must be discharged from giving a verdict on the charges on which the trial is not to proceed.
+- (b) if it is made during the course of a jury trial, the jury must be discharged from giving a verdict on the charges in respect of which the trial is not to proceed.
 
 <details><summary>Amendment history</summary>
 
-- Section 138: replaced, on 1 July 2013, by [section 8](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785522) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 138: replaced, on 29 October 2019, by [section 36](../2018/50-courts-matters-act-2018.md#DLM7371590) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3898,6 +3960,28 @@ When the Solicitor-General or a Crown prosecutor assumes responsibility for a Cr
 (4) A charge is withdrawn under this section on the filing of a notice to withdraw the charge.
 
 (5) The withdrawal of a charge under this section is not a bar to any other proceeding in the same matter.
+
+<a id="LMS274898"></a>
+
+#### 192A Power of Solicitor-General or Crown prosecutor to join charge or charges
+
+(1) Without the leave of the court, the Solicitor-General or a Crown prosecutor may, on filing a notice under [section 189](#DLM3360323) in relation to a proceeding, or before the trial and within any prescribed period after filing that notice, file in the court hearing the proceeding a notice that—
+
+- (a) 2 or more charges against 1 defendant are to be heard together:
+- (b) the charges against 1 defendant are to be heard with charges against 1 or more other defendants.
+
+(2) Subsection (1) overrides [section 138(2)](#DLM3360228).
+
+(3) Subsection (1) does not prevent—
+
+- (a) the Solicitor-General or a Crown prosecutor seeking the leave of the court under [section 138(2)](#DLM3360228) for charges to be heard together; or
+- (b) the court, on its own motion or on the application of the prosecutor or defendant, ordering under [section 138(4)](#DLM3360228) that 1 or more charges against a defendant be heard separately.
+
+<details><summary>Amendment history</summary>
+
+- Section 192A: inserted, on 29 October 2019, by [section 39](../2018/50-courts-matters-act-2018.md#LMS25842) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3360326"></a>
 
@@ -7750,7 +7834,7 @@ OIC SR 2013/162 2013-07-01
 
 ## Schedule 1AA Transitional, savings, and related provisions
 
-[s 7A](#LMS220044)
+[ss 5A](#LMS274888), [7A](#LMS220044)
 
 <details><summary>Amendment history</summary>
 
@@ -7824,6 +7908,28 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 3: inserted, on 1 July 2019, by [section 48](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158726) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS279452"></a>
+
+## Part 2 Provision relating to Courts Matters Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 29 October 2019, by [section 48](../2018/50-courts-matters-act-2018.md#LMS43015) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS279454"></a>
+
+#### 4 Declaration made under old law continues to be admissible
+
+A declaration containing the statement required by [section 82(1)(b)](#DLM3360149) of the principal Act (as it read before the amendments made by [section 32](../2018/50-courts-matters-act-2018.md#DLM7371587) of the Courts Matters Act 2018) continues to be admissible in proceedings on and after the commencement of section 32 of the Courts Matters Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 29 October 2019, by [section 48](../2018/50-courts-matters-act-2018.md#LMS43015) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -11981,7 +12087,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 [Section 29](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005123): omit “summary”.
 
-[Section 31(5)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1758289): omit “summary”.
+[Section 31(5)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478301): omit “summary”.
 
 [Section 34(6)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478308): omit “summary”.
 
