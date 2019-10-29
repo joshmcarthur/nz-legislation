@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 11 December 2012
 
@@ -186,7 +186,7 @@ This Act binds the Crown.
 - (a) must arrange for a reprint of the Act or legislative instrument to be published in electronic form so that an up-to-date version of the legislation is available in accordance with [section 9](#DLM2998500) as soon as practicable; and
 - (b) may also arrange for the reprint to be published in printed form.
 
-(6) All copies and reprints of legislation published under this section must include a statement that they are published under the authority of the New Zealand Government.
+(6) *\[Repealed\]*
 
 (7) The Chief Parliamentary Counsel performs functions under this section subject to any directions given by the Attorney-General.
 
@@ -194,29 +194,37 @@ This Act binds the Crown.
 
 1989 No 142 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 6(6): repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) (see also [section 5](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265605)) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
+
 ### Availability
 
 <a id="DLM2997698"></a>
 
 #### 7 Designation of places where printed copies of legislation may be purchased
 
-(1) The Attorney-General must, by notice in the *Gazette* or in some other manner, designate places where printed copies of legislation that are published under [section 6](#DLM2997696) are available for purchase by members of the public.
+<details><summary>Amendment history</summary>
 
-(2) Copies may be made available for purchase by members of the public not only at the places designated under subsection (1) but also at other places.
+- Section 7: repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
-1989 No 142 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2997699"></a>
 
 #### 8 Sale of copies of legislation
 
-(1) The Chief Parliamentary Counsel must ensure that printed copies of legislation that are published under [section 6](#DLM2997696) are available for purchase by members of the public at the places designated under section 7(1).
+<details><summary>Amendment history</summary>
 
-(2) The price of printed copies of legislation must be reasonable, having regard to the actual cost of printing and making the copies available for sale.
+- Section 8: repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
-(3) When the repeal or expiry of an Act or the revocation or expiry of regulations or a legislative instrument takes effect, subsection (1) ceases to apply to that legislation.
+</details>
 
-1989 No 142 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+*\[Repealed\]*
 
 <a id="DLM2998500"></a>
 
@@ -266,10 +274,16 @@ A copy of every legislative instrument made after the commencement of this secti
 - (b) the date on which the legislative instrument was made:
 - (c) the Act or other authority under which the legislative instrument was made:
 - (d) the number allocated to the legislative instrument under section 11:
-- (e) the places at which copies of the legislative instrument may be purchased:
+- (e) information about ways that copies of the legislative instrument may be accessed or purchased:
 - (f) any other information the Chief Parliamentary Counsel considers appropriate.
 
 1989 No 142 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(e): replaced, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM2998506"></a>
 
@@ -525,6 +539,14 @@ In this subpart, unless the context otherwise requires,—
 
   A reference in a form to “this \[blank\] day of \[blank\] 19…” may be changed to “\[*Date*\]”.
 
+- (ka) a reference to a method of setting or determining a date or time (for example, a commencement that is calculated on a specified number of months after Royal assent) may be replaced with an exact reference to that date or time (once it is set or determined):
+
+  **Example**
+
+  **Example**
+
+  A commencement clause states that the Act commences 6 months after Royal assent. If Royal assent is on 1 March 2020, this statement can be replaced with a statement that the Act commences on 1 September 2020.
+
 - (l) a provision in the nature of a savings, transitional, validation, or other similar provision that is contained in an amending enactment may be incorporated as a provision of the enactment it amends, and all necessary consequential amendments may be made:
 - (m) changes may be made to show the effect of any amendment or repeal, and changes may be made that are purely consequential on any amendment made, by another enactment, to the legislation reprinted:
 
@@ -544,6 +566,12 @@ In this subpart, unless the context otherwise requires,—
 (3) Alternative text that is inserted in a reprint to indicate the effect of an element (for example, a graphical image such as a crest, map, or medal) does not form part of an official version of the reprinted enactment.
 
 1989 No 142 [s 17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(ka): inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM2998534"></a>
 
@@ -628,6 +656,8 @@ In this subpart, unless the context otherwise requires,—
 
 (4) The Attorney-General must present a revision programme to the House of Representatives as soon as practicable after it is approved by the Government.
 
+(4A) The Attorney-General may amend, or replace, the 3-yearly revision programme if the Attorney-General complies with subsections (3) and (4) (applied as if the amendment or replacement were the draft or programme).
+
 (5) The PCO's annual report under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 may (without limitation) make—
 
 - (a) recommendations for the repeal of obsolete or redundant enactments or provisions of enactments, if their repeal is not suitable for inclusion in a revision; and
@@ -635,6 +665,12 @@ In this subpart, unless the context otherwise requires,—
   - (i) the revision powers set out in [section 31](#DLM2998548):
   - (ii) the reprint powers under [subpart 2](#DLM2998524):
   - (iii) the procedure for the certification of revision Bills.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4A): inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM2998548"></a>
 
@@ -652,15 +688,37 @@ In this subpart, unless the context otherwise requires,—
 - (f) include new or additional purpose provisions, outline or overview provisions, examples, diagrams, graphics, flowcharts, readers’ notes, lists of defined terms, and other similar devices to aid accessibility and readability:
 - (g) include new or additional provisions alerting users of the revision to enactments that are not incorporated in the revision but are relevant to the subject matter of the revision:
 - (h) correct typographical, punctuation, and grammatical errors, and other similar errors:
-- (i) make minor amendments to clarify Parliament's intent, or reconcile inconsistencies between provisions:
-- (j) update any monetary amount (other than an amount specified for the purpose of jurisdiction or an offence or penalty), having regard to movements in the Consumers Price Index over the relevant period, or provide for the amount to be prescribed by Order in Council:
-- (k) omit forms and schedules from the Acts or parts of Acts revised, and instead authorise the matters in those forms and schedules to be prescribed by or under regulations:
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
+- (k) *\[Repealed\]*
 - (l) make consequential amendments to enactments that are not incorporated, or are incorporated only in part, in the revision:
 - (m) include any necessary repeals, savings, and transitional provisions.
+
+(2A) A revision Bill may also—
+
+- (a) make minor amendments to clarify Parliament’s intent, to resolve ambiguity, or to reconcile inconsistencies between provisions (or to do all of those things):
+- (b) update any monetary amount (other than an amount specified for the purpose of jurisdiction or an offence or penalty), having regard to movements in the New Zealand Consumers Price Index over the relevant period, or provide for the amount to be prescribed by Order in Council:
+- (c) make minor amendments to update how provisions can be complied with, or operate, in a way that takes account of changes in technology if those amendments are consistent with the spirit and meaning of the law:
+- (d) for the purpose of enabling matters of general principle to be contained in Acts and matters of detail to be contained in secondary legislation,—
+  - (i) omit forms, schedules, or other matters of detail from the Acts or parts of Acts revised, and instead authorise those matters to be prescribed by or under Orders in Council:
+  - (ii) include matters currently prescribed by Order in Council made under the Acts or parts of Acts revised:
+  - (iii) make any other change that is necessary for the purpose of implementing subparagraph (i) or (ii) or that is consequential on doing so.
+
+(2B) A revision Bill must not change the effect of the law, except as authorised by subsection (2A).
 
 (3) A revision Bill must not change the effect of the law, except as authorised by subsection (2)(i) or (j).
 
 (4) To avoid doubt, the changes that may be made in a revision Bill include (without limitation) any of the changes that may be made in a reprint under [subpart 2](#DLM2998524).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2)(i): repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(2)(j): repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(2)(k): repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(2A): inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(2B): inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM2998549"></a>
 
@@ -683,11 +741,17 @@ In this subpart, unless the context otherwise requires,—
 (3) The certifiers may certify a revision Bill if they are satisfied that—
 
 - (a) the revision powers set out in section 31 have been exercised appropriately in the preparation of the revision; and
-- (b) the revision Bill does not change the effect of the law, except as authorised by [section 31(2)(i) or (j)](#DLM2998548).
+- (b) the revision Bill does not change the effect of the law, except as authorised by [section 31(2A)](#DLM2998548).
 
 (4) Before certifying a revision Bill, the certifiers may require the Chief Parliamentary Counsel to make whatever changes they consider necessary.
 
 (5) When a revision Bill has been certified, the Chief Parliamentary Counsel must give the revision Bill and certificate to the Attorney-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3)(b): amended, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM3398201"></a>
 
@@ -1651,14 +1715,27 @@ Nothing in this subpart affects the application of [sections 29 to 32](../2015/9
 
 (1) Confidential communications between a client of the PCO and the Chief Parliamentary Counsel (or between a client of the PCO and another counsel in the PCO) are subject to legal professional privilege, but nothing in this subsection limits or affects the Standing Orders of the House of Representatives.
 
-(2) In subsection (1), **confidential communications** includes (without limitation)—
+(2) In this section,—
+
+**client** includes a Minister of the Crown, a member of Parliament, a government department, an instrument of the Crown, a judicial officer, and a promoter of a local or private Bill
+
+**confidential communications** includes (without limitation)—
 
 - (a) drafting instructions received by the PCO and communications between any client of the PCO and any counsel in the PCO that relate to the subject matter of the instructions:
-- (b) drafts of legislation prepared by or on behalf of the PCO.
+- (b) drafts of legislation prepared by or on behalf of the PCO
 
-(3) In this section, **client** includes a Minister of the Crown, a member of Parliament, a government department, an instrument of the Crown, a judicial officer, and a promoter of a local or private Bill.
+**counsel** includes a person who holds a legal qualification referred to in [section 68(2)](#DLM3398206) and is working for the PCO as a contractor or secondee in relation to drafting of legislation.
+
+(3) *\[Repealed\]*
 
 Legislative Standards Act 1992 (Qld) s 9A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): replaced, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 61(3): repealed, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 ### Powers of Chief Parliamentary Counsel
 
@@ -1834,6 +1911,20 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 - (c) reviewing those appointments made to an advertised vacant position within the PCO that are the subject of any complaint by an employee of the PCO.
 
 1988 No 20 [ss 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<a id="LMS275008"></a>
+
+#### 75A Secondments from elsewhere in State services for developing senior leadership and management capability
+
+[Sections 74](#DLM2998630) and [75](#DLM2998631) do not apply to any secondment arranged under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+1988 No 20 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM3398207"></a>
 
@@ -4359,6 +4450,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
