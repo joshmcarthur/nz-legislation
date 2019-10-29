@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 17 November 1994
 
@@ -1937,10 +1937,13 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make maritime rules for any purpose for which the Minister may make maritime rules under this Part.
 
-(2) An Order in Council made under subsection (1)—
+(2) Any maritime rule or any amendment to a maritime rule made by Order in Council must (despite [section 448(2)](#DLM338867)) be notified and made available in accordance with sections 448(2) and [449](#DLM338868) as if the Minister had made the rule or the amendment to the rule.
 
-- (a) is a regulation or an instrument for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
-- (b) is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(2A) An Order in Council—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (2) and [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act); and
+- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (3) To avoid doubt,—
 
@@ -1950,6 +1953,8 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 23 October 2013, by [section 10](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698723) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36A(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 36A(2A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -10896,10 +10901,13 @@ The Minister may from time to time make marine protection rules for all or any o
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make marine protection rules for any purpose for which the Minister may make marine protection rules under this Part.
 
-(2) An Order in Council made under subsection (1)—
+(2) Any marine protection rule or any amendment to a marine protection rule made by Order in Council must (despite [section 448(2)](#DLM338867)) be notified and made available in accordance with sections 448(2) and [449](#DLM338868) as if the Minister had made the rule or the amendment to the rule.
 
-- (a) is a regulation or an instrument for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
-- (b) is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(2A) An Order in Council—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (2) and [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act); and
+- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (3) To avoid doubt,—
 
@@ -10909,6 +10917,8 @@ The Minister may from time to time make marine protection rules for all or any o
 <details><summary>Amendment history</summary>
 
 - Section 390A: inserted, on 23 October 2013, by [section 66](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698942) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390A(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 390A(2A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -12216,18 +12226,27 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - (b) contain a statement specifying the objective of the rule and the extent of any consultation under this Act; and
 - (c) set out fully the requirements of the rule, except where by reason of size or length certain information is incorporated in the rule by reference under [section 452](#DLM338874).
 
-(2) Subject to [section 449](#DLM338868), notice of the making of a rule under this Act shall be given in the *Gazette* and the rule shall be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
+(2) If a rule is made under this Act (except for a rule made by an Order in Council under [section 36A(1)](#DLM5689900) or [390A(1)](#DLM5693057)),—
+
+- (a) notice of the making of the rule must be given by the Authority in the *Gazette*; and
+- (b) the rule must be made available by the Authority for purchase by members of the public at a reasonable price; and
+- (c) the notice must specify a place where the rule is available for inspection free of charge and for purchase.
 
 (3) *\[Repealed\]*
 
-(4) Subject to [section 449](#DLM338868), every rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director shall come into force on the date of its notification in the *Gazette*.
+(4) Every rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director shall come into force on the date of its notification in the *Gazette*.
+
+(5) Subsections (2) and (4) are subject to [section 449](#DLM338868).
 
 1990 No 98 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 448(1)(a): replaced, on 23 October 2013, by [section 80(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 448(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 448(3): repealed, on 23 October 2013, by [section 80(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 448(4): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 448(5): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -12274,9 +12293,12 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (5) No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
-(5A) A rule made by the Governor-General under this Act is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+(5A) *\[Repealed\]*
 
-(6) Any other rule made under this Act is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) A rule made under this Act (except for a rule made by an Order in Council under [section 36A(1)](#DLM5689900) or [390A(1)](#DLM5693057))—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act).
 
 (7) So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
@@ -12291,9 +12313,8 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - Section 451(2A): inserted, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4): replaced, on 23 October 2013, by [section 81(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(5): amended, on 9 June 1999, by [section 36(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 451(5A): inserted, on 23 October 2013, by [section 81(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 451(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 451(6): amended, on 23 October 2013, by [section 81(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(5A): repealed, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -15535,6 +15556,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 12](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374409)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -15564,8 +15587,6 @@ Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment 
 [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442) (2013 No 84)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 86](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532)
 
