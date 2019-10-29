@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2018-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2018
+**Version as at:** 29 October 2019
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -62,6 +62,8 @@ Pursuant to [section 60](../../../act/public/1988/110-disputes-tribunals-act-198
 
 **Act** means the [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133281)
 
+**approved form**, in relation to any matter, means the form that is approved for the purposes of the matter by the chief executive after consultation with the Principal Disputes Referee
+
 **working day**, in relation to the Tribunal, means a day other than—
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, or Waitangi Day; or
@@ -71,12 +73,14 @@ Pursuant to [section 60](../../../act/public/1988/110-disputes-tribunals-act-198
 
 (1A) Any term or expression that is defined in the Act and is used, but not defined, in these rules, has the same meaning as in the Act.
 
-(2) In these rules, a reference to a numbered form is a reference to the form so numbered in the [Schedule](#DLM129310).
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 2(1): replaced, on 14 September 2018, by [rule 5](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71540) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 2(1) **approved form**: inserted, on 29 October 2019, by [rule 4(1)](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254937) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 - Rule 2(1A): inserted, on 14 September 2018, by [rule 5](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71540) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 2(2): revoked, on 29 October 2019, by [rule 4(2)](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254937) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -104,36 +108,25 @@ These rules apply to all proceedings under the Act.
 
 #### 4 Lodging claim and confidentiality
 
-(1) A claim lodged with the Tribunal must be—
-
-- (a) in [form 1](#DLM129311); or
-- (b) in an online form that has the same effect as [form 1](#DLM129311) and that is made available on an Internet site maintained by the Ministry of Justice.
-
-(2) A Registrar may keep the applicant’s residential address and other contact details confidential (which means that they are kept from the respondent) if—
-
-- (a) requested by the applicant; and
-- (b) the Registrar has reasonable cause to believe that disclosing the details to the respondent could prejudice the personal safety of the applicant or the applicant’s family.
-
 <details><summary>Amendment history</summary>
 
-- Rule 4: replaced, on 14 September 2018, by [rule 7](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71544) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 4: revoked, on 29 October 2019, by [rule 5](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254938) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3821401"></a>
 
 #### 4A Memorandum of agreement to extend financial limit must be in prescribed form
 
-A memorandum of the parties’ agreement, under [section 13(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Act, that the Tribunal has jurisdiction to hear and determine the claim, must be—
-
-- (a) in [form 1A](#DLM3822111); or
-- (b) in an online form that has the same effect as [form 1A](#DLM3822111) and that is made available on an Internet site maintained by the Ministry of Justice.
-
 <details><summary>Amendment history</summary>
 
-- Rule 4A: replaced, on 14 September 2018, by [rule 8](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71546) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 4A: revoked, on 29 October 2019, by [rule 5](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254938) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128848"></a>
 
@@ -162,9 +155,13 @@ A memorandum of the parties’ agreement, under [section 13(1)](../../../act/pub
 
 #### 6 Notice of hearing
 
-(1) [Form 2](#DLM129315) shall be used for the purpose of giving notice of the time and place of hearing to the applicant pursuant to [section 25(1)(a)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133668) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) [Form 3](#DLM129319) shall be used for the purpose of giving notice, pursuant to [section 25(1)(b)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133668) of the Act, of a claim and of the time and place of hearing to the respondent and to every person specified in [section 25(1)(b)(ii)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133668) of the Act.
+- Rule 6: revoked, on 29 October 2019, by [rule 6](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254939) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128856"></a>
 
@@ -184,26 +181,29 @@ A memorandum of the parties’ agreement, under [section 13(1)](../../../act/pub
 
 #### 8 Form of acknowledgement from applicant's insurer
 
-Every acknowledgement from an applicant's insurer lodged under [section 29(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133674) of the Act shall be in [form 4](#DLM129323), or in an online form to the same effect and made available on an Internet site maintained by the Ministry of Justice.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8: amended, on 14 September 2018, by [rule 11](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71549) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Rule 8: amended, on 1 October 2012, by [rule 6](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631809) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Rule 8: revoked, on 29 October 2019, by [rule 7](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254940) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM128858"></a>
 
-#### 9 Approval of representative
+#### 9 Approval of representative under section 38 of Act
 
-(1) Any party to any proceedings who wishes to appear by a representative shall apply to the Tribunal for approval of that party's representative before the hearing, and the Tribunal may approve the proposed representative at any time before the commencement of the hearing.
+(1) Before the commencement of a hearing, a party to any proceedings who wishes to be represented at the hearing must apply to the Tribunal for any necessary approval under [section 38](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Act.
 
-(2) Nothing in this rule limits the power of the Tribunal to approve a representative on the application of a party or otherwise at any time after a hearing has commenced.
+(2) The Tribunal may give the necessary approval before the commencement of the hearing.
+
+(3) Nothing in this rule limits the power of the Tribunal to give an approval under [section 38](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Act on the application of a party or otherwise at any time after a hearing has commenced.
+
+(4) In this rule, **officer**, in relation to an insurer’s agent, means an individual who is an employee, officer, or member of the agent.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9(2): amended, on 14 September 2018, by [rule 12](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71550) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 9: replaced, on 29 October 2019, by [rule 8](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254943) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -270,7 +270,7 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 #### 14 Summons to witness
 
-(1) Subject to subclause (2), the Tribunal may at any time during any proceedings, by a summons in [form 5](#DLM129326), summon any person—
+(1) Subject to subclause (2), the Tribunal may at any time during any proceedings, by a summons in the approved form, summon any person—
 
 - (a) to attend before the Tribunal, or any Investigator appointed by the Tribunal in respect of the proceedings, at the time and place specified in the summons; and
 - (b) to give evidence in the proceedings; and
@@ -280,6 +280,7 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 <details><summary>Amendment history</summary>
 
+- Rule 14(1): amended, on 29 October 2019, by [rule 9](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254944) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 - Rule 14(1): amended, on 14 September 2018, by [rule 16(1)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71554) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 - Rule 14(2): amended, on 14 September 2018, by [rule 16(2)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71554) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 
@@ -333,13 +334,13 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 #### 18 Failure to give evidence
 
-(1) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $500 who—
+(1) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) has been duly served in accordance with these rules with a summons issued under [rule 14](#DLM128865); and
 - (b) has been paid or offered the sum specified in [rule 15(2)](#DLM128866); and
 - (c) fails without sufficient cause to comply with the directions of the summons or with the requirements of [rule 16](#DLM128867) in respect of the summons.
 
-(2) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $500 who—
+(2) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) is present at any proceedings before the Tribunal (whether or not as a result of the service of any summons on that person); and
 - (b) is required to give evidence in the proceedings; and
@@ -351,8 +352,10 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 <details><summary>Amendment history</summary>
 
+- Rule 18(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Rule 18(1): amended, on 1 July 2013, by [rule 4](../2013/179-disputes-tribunals-amendment-rules-2013.md#DLM5185116) of the Disputes Tribunals Amendment Rules 2013 (SR 2013/179).
 - Rule 18(1)(b): amended, on 14 September 2018, by [rule 19(1)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71557) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 18(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Rule 18(2): amended, on 1 July 2013, by [rule 4](../2013/179-disputes-tribunals-amendment-rules-2013.md#DLM5185116) of the Disputes Tribunals Amendment Rules 2013 (SR 2013/179).
 - Rule 18(2)(a): amended, on 14 September 2018, by [rule 19(2)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71557) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 
@@ -378,15 +381,17 @@ The Tribunal may from time to time adjourn a hearing on such conditions as it th
 
 #### 20 Notice of objection to enforcement of order
 
-(1) This rule applies if a person is given notice, under [section 45(2)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133696) of the Act, of an application to the District Court to issue a process to enforce an order provided for by [section 19(3)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133657) of the Act (requiring a party to pay money to another as an alternative to compliance with a work order).
+(1) For the purposes of [section 45(3)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133696) of the Act, the period within which a party may file a notice of objection is 15 working days after the Registrar of the District Court gives notice of the application to the party under section 45(2) of the Act.
 
-(2) A person wishing to object to the application must file a notice of objection in [form 6](#DLM129328) within 15 working days after being given notice of the application.
+(2) *\[Revoked\]*
 
 (3) The notice of objection must be filed in the office of the court where the application was made.
 
 <details><summary>Amendment history</summary>
 
 - Rule 20: replaced, on 14 September 2018, by [rule 21](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71563) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 20(1): replaced, on 29 October 2019, by [rule 10](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254945) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
+- Rule 20(2): revoked, on 29 October 2019, by [rule 10](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254945) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -394,25 +399,25 @@ The Tribunal may from time to time adjourn a hearing on such conditions as it th
 
 #### 21 Requests for enforcement of work orders
 
-A request under [section 46(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133697) of the Act for the enforcement of a work order must be made to a Registrar in [form 7](#DLM129330).
-
 <details><summary>Amendment history</summary>
 
-- Rule 21: replaced, on 14 September 2018, by [rule 21](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71563) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 21: revoked, on 29 October 2019, by [rule 11](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254946) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128876"></a>
 
 #### 22 Requests for enforcement of agreed settlements
 
-A request under [section 47(2)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133698) of the Act for the enforcement of a term of an agreed settlement must be made to a Registrar in [form 8](#DLM129332).
-
 <details><summary>Amendment history</summary>
 
-- Rule 22: replaced, on 14 September 2018, by [rule 21](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71563) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 22: revoked, on 29 October 2019, by [rule 11](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254946) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128878"></a>
 
@@ -420,12 +425,13 @@ A request under [section 47(2)](../../../act/public/1988/110-disputes-tribunals-
 
 An application for a rehearing under [section 49](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134101) of the Act must—
 
-- (a) be in [form 9](#DLM129334) or in an online form that has the same effect and that is made available on an Internet site maintained by the Ministry of Justice; and
+- (a) be in the approved form; and
 - (b) specify the grounds on which the application is made.
 
 <details><summary>Amendment history</summary>
 
 - Rule 23: replaced, on 14 September 2018, by [rule 21](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71563) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 23(a): replaced, on 29 October 2019, by [rule 12](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254947) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -433,9 +439,16 @@ An application for a rehearing under [section 49](../../../act/public/1988/110-d
 
 #### 24 Notice of appeal
 
-(1) Every notice of appeal filed pursuant to [section 50(3)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134102) of the Act shall be in [form 10](#DLM129336).
+(1) *\[Revoked\]*
 
-(2) Every notice of appeal shall specify the grounds of the appeal, which grounds shall be specified with sufficient particularity as to give full advice to both the court and the other parties of the issues involved.
+(2) Every notice of appeal filed under [section 50(3)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134102) of the Act shall specify the grounds of the appeal, which grounds shall be specified with sufficient particularity as to give full advice to both the court and the other parties of the issues involved.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24(1): revoked, on 29 October 2019, by [rule 13(1)](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254948) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
+- Rule 24(2): amended, on 29 October 2019, by [rule 13(2)](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254948) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
+
+</details>
 
 ### Transfer of proceedings
 
@@ -505,7 +518,13 @@ Where an order is made under [section 36(1) or (2)](../../../act/public/1988/110
 
 #### 28 Forms
 
-Where, by these rules, any form is directed or authorised to be used, such variations may be made in the form as the circumstances of any particular case require.
+<details><summary>Amendment history</summary>
+
+- Rule 28: revoked, on 29 October 2019, by [rule 14](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254949) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128889"></a>
 
@@ -589,6 +608,21 @@ The following documents that are issued by the Tribunal must be sealed with the 
 
 - Rule 34(1): amended, on 14 September 2018, by [rule 29](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71573) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 - Rule 34(2): amended, on 1 July 2014, by [rule 4](../2014/177-disputes-tribunals-amendment-rules-2014.md#DLM6113612) of the Disputes Tribunals Amendment Rules 2014 (LI 2014/177).
+
+</details>
+
+<a id="LMS279249"></a>
+
+#### 34A Confidentiality of applicant’s contact details
+
+A Registrar may keep an applicant’s residential address and other contact details confidential from the respondent (including any person appointed or approved under the Act as a representative of the respondent) if—
+
+- (a) the applicant requests the Registrar to keep those contact details confidential; and
+- (b) the Registrar has reasonable cause to believe that the disclosure of those contact details to the respondent could prejudice the personal safety of the applicant or the applicant’s family.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34A: inserted, on 29 October 2019, by [rule 15](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254951) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -850,7 +884,7 @@ Proceedings are not invalidated by the use of prescribed forms in force immediat
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: replaced, on 14 September 2018, by [rule 33(1)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Schedule 1: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -860,221 +894,9 @@ Proceedings are not invalidated by the use of prescribed forms in force immediat
 
 [r 4](#DLM128847)
 
-###### What is this form for?
-
-Use this form to make a claim to the Tribunal.
-
-- (1) Fill in all sections and print in capital letters.
-- (2) Submit 3 copies of this form by post or in person to the District Court closest to your physical address.
-
-  **Note**: If you live in Auckland, there are 5 District Courts: North Shore, Waitakere, Auckland City, Manukau and Papakura. Full address details for all District Courts can be found at www.justice.govt.nz/contact-us
-
-- (3) Before submitting this form, check that you’ve filled in all the sections, signed and dated the form, and included the filing fee. This form will be returned to you if it’s incomplete, unsigned, or undated, the filing fee isn’t included, or you don’t give us 3 copies.
-
-###### What happens after you have submitted this form
-
-The Tribunal will send a copy of this form, as supplied by the applicant, to all other parties (to all the respondent(s)) to the claim.
-
-###### Part 1: Applicant (you, the individual or organisation/company making the claim)
-
-If claiming as a trustee of a trust, state that and name all other trustees (if any) of the trust.
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-<a id="LMS87082"></a>
-
-###### Do you want to keep your details confidential?
-
-- □ Please keep my details confidential for my safety and/or the safety of my family (tell us your reasons in Part 7).
-  - □ I want to keep my physical address confidential (give us your physical address for our use and a different address for the other party to use to send you documents).
-  - □ I want to keep my phone numbers and email address confidential.
-
-<a id="LMS87083"></a>
-
-###### *Physical address (you must give us a physical address. We will not give it to the other party if you have requested confidentiality)*
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-<a id="LMS87085"></a>
-
-###### Postal address (if different from physical address or if you want to keep your physical address confidential)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-**Note:** If your address or contact details change, you must notify the Tribunal immediately.
-
-<a id="LMS87087"></a>
-
-###### Do you need an interpreter?
-
-- □ Yes. What language do you speak? \[*name of language*\]
-
-###### Part 2: First respondent (the individual or organisation you are claiming against)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second respondent (another individual or organisation you are claiming against)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Applicant's insurance and insurer
-
-Is this a claim that could be covered by your insurer? Yes / No
-
-If you have been, are entitled to be, or have sought to be, indemnified (that is, compensated) by your insurer for any loss caused by or arising out of the act, omission, or event on which the claim is based, complete the following:
-
-Full legal name of your insurer:
-
-Your insurance claim number:
-
-Your insurer’s postal address:
-
-###### Part 5: Details of your dispute
-
-How much do you want the Tribunal to award you?
-
-(Even if you’re not asking the Tribunal to award you money, it’s important to tell us the value of the dispute. If your claim is for more than $15,000 (and less than $20,000), please fill in an “Agreement to Extend Financial Limit” form (Disputes Tribunal form 1A) available at www.justice.govt.nz/tribunals).
-
-What do you claim happened? Include specific details, including relevant dates and locations, of the dispute.
-
-###### Part 6: Applicant's contact with respondent(s)
-
-Outline what, specifically, you have done to resolve the issue. For example,—
-
-- What did the respondent(s) say when you asked the respondent(s) to pay or otherwise resolve the issue?
-- How did you contact the respondent(s) (for example, by telephone or email)?
-- On what date did you contact the respondent(s)?
-- When and how did the respondent(s) reply?
-- How is your claim disputed by the respondent(s)?
-
-<a id="LMS87201"></a>
-
-###### Part 7: Keep my contact details confidential
-
-Tell us why you want to keep your address and/or contact details confidential, for example because you have concerns for your safety and/or the safety of your family. Please attach any documents that support your request, such as a protection order or restraining order against the respondent.
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 1: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(2)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(3)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(4)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(5)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(6)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(7)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(8)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(9)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 1: amended, on 14 September 2018, by [rule 33(10)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Schedule 1 form 1: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1084,85 +906,9 @@ Date:
 
 [r 4A](#DLM3821401)
 
-###### What is this form for?
-
-Use this form to extend the financial limit of your Disputes Tribunal claim. Complete this agreement only if your claim is for more than $15,000 but is not for more than $20,000. The Tribunal can only hear and determine claims within that range if all parties agree to the Tribunal being authorised to do that, and sign and date this form (if submitting this form by post or in person), or if all parties agree and complete this form online.
-
-<a id="DLM4631817"></a>
-
-###### Ways to complete this form
-
-This form may be completed by post or in person, or online by all parties at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
-
-###### Completing and submitting this form by post or in person
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) Check, before submitting this form, that it is complete and that all parties have signed and dated it.
-- (4) Submit this form by post or in person to the District Court closest to the applicant's physical address.
-
-###### Part 1: Applicant's claim and parties to it
-
-Applicant's claim: \[*reference number or brief description of claim*\]
-
-Applicant's name (individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-First respondent's name (individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-Name of second respondent (if any, individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-Applicant's insurer's full legal name (if a party under section 28(4) or (5) or 29(3)(b) of the Act):
-
-Attention (insurer's contact):
-
-Respondent's insurer's full legal name (if a party under section 35(6) of the Act):
-
-Attention (insurer's contact):
-
-###### Part 2: Agreement
-
-We agree to extend the financial limit of the applicant's claim to (maximum $20,000): $\[*amount*\]
-
-Applicant’s signature:
-
-Date:
-
-\_\_\_\_
-
-First respondent’s signature:
-
-Date:
-
-\_\_\_\_
-
-Second respondent’s signature:
-
-Date:
-
-\_\_\_\_
-
-Applicant's insurer’s signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 1A: inserted, on 19 May 2011, by [rule 8(b)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 1A: amended, on 1 October 2012, by [rule 11(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
-- Schedule 1 form 1A: amended, on 1 October 2012, by [rule 11(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
-- Schedule 1 form 1A: amended, on 1 October 2012, by [rule 11(3)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule 1 form 1A: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1172,11 +918,9 @@ Date:
 
 [r 6(1)](#DLM128855)
 
-![Form 2](34-disputes-tribunals-rules-1989/disputesf2.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 2: substituted, on 13 September 1999, by [rule 5](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290647) of the Disputes Tribunals Amendment Rules 1999 (SR 1999/245).
+- Schedule 1 form 2: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1186,11 +930,9 @@ Date:
 
 [r 6(2)](#DLM128855)
 
-![Form 3](34-disputes-tribunals-rules-1989/disputesf3.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 3: substituted, on 13 September 1999, by [rule 5](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290647) of the Disputes Tribunals Amendment Rules 1999 (SR 1999/245).
+- Schedule 1 form 3: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1200,105 +942,9 @@ Date:
 
 [r 8](#DLM128857)
 
-###### What is this form for?
-
-Use this form if you (the applicant) have been, are entitled to be, or have sought to be, indemnified (that is, compensated) by your insurer for any loss caused by or arising out of the act, omission, or event on which your Disputes Tribunal claim is based, and your insurer wishes to waive notice of proceedings, or to abandon rights of subrogation, or both, in respect of your Disputes Tribunal claim.
-
-<a id="DLM4631819"></a>
-
-###### Ways to complete this form
-
-This form may be completed by post or in person, or online at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
-
-###### Completing and submitting this form by post or in person
-
-- (1) This form is to be filled in by you (you must fill in Part 1) and your insurer (it must fill in Parts 2 to 4).
-- (2) Print in capital letters.
-- (3) Check, before submitting this form, that it is complete and that you and your insurer have signed and dated it.
-- (4) Submit this form with your Disputes Tribunal Claim Form.
-- (5) Submit this form by post or in person to your closest District Court.
-
-###### What is subrogation?
-
-Subrogation is an insurer taking the place of an insured person, and having the benefit of the insured person’s rights, in respect of the insured person’s claim against a third person.
-
-###### Part 1: Parties and insurers
-
-Applicant's name (individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-First respondent's name (individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-Name of second respondent (if any, individual or organisation):
-
-Attention (organisation's contact):
-
-\_\_\_\_
-
-Applicant's insurer's full legal name:
-
-Attention (insurer's contact):
-
-###### Part 2: Waiver of notice of proceedings
-
-Does the applicant's insurer require notice? Yes / No
-
-###### Part 3: Subrogation
-
-Select and complete the options that apply.
-
-There are no uninsured losses.
-
-***or***
-
-There are uninsured losses of the following amount, namely: $\[*amount*\]
-
-The insured losses are of the following amount, namely: $\[*amount*\]
-
-The applicant's insurer abandons subrogation rights in respect of $\[*amount*\] and wishes to exercise subrogation rights in respect of the balance of the insured losses of $\[*amount*\].
-
-***or***
-
-The applicant's insurer abandons all subrogation rights.
-
-###### Part 4: Applicant's insurer's details
-
-Insurance claim number:
-
-Applicant's insurer's full legal name:
-
-Attention (insurer's contact):
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Fax number:
-
-Email address:
-
-Insurer’s signature:
-
-Date:
-
-Applicant’s signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 4: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 4: amended, on 1 October 2012, by [rule 12(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631818) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
-- Schedule 1 form 4: amended, on 1 October 2012, by [rule 12(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631818) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule 1 form 4: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1308,29 +954,11 @@ Date:
 
 [r 14(1)](#DLM128865)
 
-[Disputes Tribunals Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133281)
+<details><summary>Amendment history</summary>
 
-In the District Court
+- Schedule 1 form 5: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
-at \[*place*\]
-
-DT No:
-
-**To** \[*name of witness*\]
-
-\[*Address*\]
-
-###### You are required to attend the Disputes Tribunal to give evidence as a witness in a dispute between:
-
-\[*Name*\], \[*address*\], applicant, and \[*name*\], \[*address*\], respondent.
-
-The Tribunal hearing will be held at \[*place*\] on \[*date*\] at \[*time*\], and, after that, at such times and places to which the proceedings may be adjourned.
-
-You are required to attend the hearing at the above place and time, and to bring with you and produce at the hearing the following documents:
-
-(Deputy) Registrar:
-
-Date:
+</details>
 
 <a id="DLM129328"></a>
 
@@ -1338,169 +966,9 @@ Date:
 
 [r 20](#DLM128874)
 
-###### What is this form for?
-
-Use this form to object to an application made to the District Court for the issue of any process to enforce an order—
-
-- requiring you to pay money as an alternative to compliance with a work order; and
-- that you believe that you have already complied with.
-
-###### Completing and submitting this form
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) A notice of objection may only be given on the ground that you believe that the order of the Disputes Tribunal requiring you to pay money has been complied with.
-- (4) This form must be submitted within 15 working days after you are given notice of the application to the District Court for the issue of any process to enforce the order requiring you to pay money.
-- (5) Check, before submitting this form, that it is complete and that you have signed and dated it.
-- (6) Submit this form by post or in person to the District Court where the Disputes Tribunal claim was heard.
-
-###### Part 1: Party (individual or organisation) objecting to enforcement of order
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 2: First party (individual or organisation) seeking enforcement of order
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second party (another individual or organisation, if any) seeking enforcement of order
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Decision
-
-Date of Tribunal decision:
-
-Place of hearing (that is, name of the District Court where the Disputes Tribunal hearing was held):
-
-CIV number (as stated on the Tribunal's decision):
-
-###### Part 5: Declaration
-
-I, the objector, believe the order was fully complied with on or before: \[*date*\].
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 6: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 6: amended, on 14 September 2018, by [rule 33(11)(a)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 6: amended, on 14 September 2018, by [rule 33(11)(b)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Schedule 1 form 6: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1510,167 +978,9 @@ Date:
 
 [r 21](#DLM128875)
 
-###### What is this form for?
-
-Use this form to make a request for the enforcement of a work order.
-
-###### Completing and submitting this form
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) Check, before submitting this form, that it is complete and that you have signed and dated it.
-- (4) You must submit a copy of your request and any relevant supporting evidence by post or in person to the District Court where your original Disputes Tribunal claim was heard.
-
-###### Part 1: Applicant (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 2: First respondent (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second respondent (if any, individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Decision
-
-Date of Tribunal decision:
-
-Place of hearing (that is, name of the District Court where the Disputes Tribunal hearing was held):
-
-CIV number (as stated on the Tribunal's decision):
-
-###### Part 5: Request
-
-State the following information:
-
-- the term(s) of the order you want enforced:
-- the reasons why you consider the order has not been complied with:
-- whether the other party has complied with the alternative money order:
-- all other relevant information (if any).
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 7: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule 1 form 7: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1680,162 +990,9 @@ Date:
 
 [r 22](#DLM128876)
 
-###### What is this form for?
-
-Use this form if you wish to have enforced a term of an agreed settlement that has not been complied with.
-
-###### Completing and submitting this form
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) Check, before submitting this form, that it is complete and that you have signed and dated it.
-- (4) Submit this form by post or in person to the District Court where your original Disputes Tribunal claim was heard.
-
-###### Part 1: Applicant (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 2: First respondent (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second respondent (if any, individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Decision
-
-Date of Tribunal decision:
-
-Place of hearing (that is, name of the District Court where the Disputes Tribunal hearing was held):
-
-CIV number (as stated on the Tribunal's decision):
-
-###### Part 5: Request
-
-State the term you want enforced, the reasons why you consider the term has not been complied with, and any other relevant information.
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 8: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule 1 form 8: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -1845,175 +1002,9 @@ Date:
 
 [r 23](#DLM128878)
 
-###### What is this form for?
-
-Use this form to apply for a rehearing of your dispute. An application for rehearing can only be made after a Disputes Tribunal order (or approval of agreed settlement or variation of term of agreed settlement). You should provide reasons and evidence to support your application. Filing the application does not stop any enforcement action being brought against you
-
-<a id="DLM4631821"></a>
-
-###### Ways to complete this form
-
-This form may be completed by post or in person, or online at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
-
-###### Completing and submitting this form by post or in person
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) This application must be filed within 20 working days after the Disputes Tribunal order (or approval of agreed settlement or variation of term of agreed settlement). If an order made by the Tribunal requires you to make a payment within that 20-working-day period for filing, you should file this application as early as possible.
-- (4) If you are filing after that 20-working-day period for filing, you will need to write to the Disputes Tribunal seeking permission for your application to be considered, and explaining your reason for filing late.
-- (5) Check, before submitting this form, that it is complete and that you have signed and dated it.
-- (6) Submit this form by post or in person to the District Court where your original Disputes Tribunal claim was heard.
-
-###### Part 1: Applicant (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 2: First respondent (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second respondent (if any, individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Grounds
-
-State the reasons you are applying for a rehearing.
-
-###### Part 5: Decision
-
-Date of Tribunal decision:
-
-Place of hearing (that is, name of the District Court where the Disputes Tribunal hearing was held):
-
-CIV number (as stated on the Tribunal's decision):
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 9: substituted, on 19 May 2011, by [rule 8(b)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 9: amended, on 14 September 2018, by [rule 33(12)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 9: amended, on 14 September 2018, by [rule 33(13)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 9: amended, on 14 September 2018, by [rule 33(14)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 9: amended, on 1 October 2012, by [rule 13(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631820) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
-- Schedule 1 form 9: amended, on 1 October 2012, by [rule 13(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631820) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule 1 form 9: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -2023,196 +1014,9 @@ Date:
 
 [r 24](#DLM128880)
 
-###### What is this form for?
-
-Use this form to appeal to the District Court against a decision of the Disputes Tribunal.
-
-###### Completing and submitting this form
-
-- (1) Fill in all sections below.
-- (2) Print in capital letters.
-- (3) The only grounds for an appeal are that the manner in which the Referee conducted the hearing (for example, because the Referee failed to have regard to a provision of an enactment brought to the Referee's attention) or the manner in which the investigator carried out the investigation was—
-  - (a) unfair to you; and
-  - (b) prejudicially affected the result of the proceedings.
-- (4) This notice of appeal must be filed within 20 working days after the Disputes Tribunal’s order (or approval of agreed settlement or variation of term of agreed settlement).
-- (5) If you are filing after that 20-working-day period for filing, you should do so only within any further time for filing that a District Court Judge has allowed you to have when you have applied for it.
-- (6) Check, before submitting this form, that it is complete and that you have signed and dated it.
-- (7) Submit this form and any relevant supporting evidence by post or in person to the District Court where your original Disputes Tribunal claim was heard.
-
-###### Part 1: Appellant (you, the individual or organisation appealing against the Tribunal's decision)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 2: First respondent (individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 3: Second respondent (if any, individual or organisation)
-
-Individual's family name(s):
-
-Individual's first name(s):
-
-Organisation's name (if a corporation or unincorporated body of persons, for example, an individual's employer):
-
-Attention (organisation's contact):
-
-###### Physical address (a physical address is required)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Postal address (if different from physical address)
-
-Street or road (number and name):
-
-Rural delivery number:
-
-Suburb:
-
-City, town, or district:
-
-Postcode:
-
-###### Contact details
-
-Daytime telephone number:
-
-Mobile telephone number:
-
-Email address:
-
-###### Part 4: Appellant's insurer (if any)
-
-If your insurer was a party to the claim (under section 28(4) or (5), 29(3)(b), or 35(6) of the Act), complete the following:
-
-Your insurer's full legal name:
-
-Your insurance claim number:
-
-Your insurer’s postal address:
-
-###### Part 5: Decision
-
-Date of Tribunal decision:
-
-Place of hearing (that is, name of the District Court where the Disputes Tribunal hearing was held):
-
-CIV number (as stated on the Tribunal's decision):
-
-###### Part 6: Appeal
-
-What are you appealing against?
-
-State what was—
-
-- (a) unfair to you; and
-- (b) prejudicially affected your claim.
-
-\_\_\_\_
-
-Forms submitted by (select the option that applies):
-
-Appellant:
-
-***or***
-
-Appellant’s lawyer:
-
-\_\_\_\_
-
-Signature:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 10: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
-- Schedule 1 form 10: amended, on 14 September 2018, by [rule 33(15)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Schedule 1 form 10: amended, on 14 September 2018, by [rule 33(16)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71583) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Schedule 1 form 10: revoked, on 29 October 2019, by [rule 16](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254952) of the Disputes Tribunal Amendment Rules 2019 (LI 2019/226).
 
 </details>
 
@@ -2249,6 +1053,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Disputes Tribunal Amendment Rules 2019](../2019/226-disputes-tribunal-amendment-rules-2019.md#LMS254928) (LI 2019/226)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Disputes Tribunal Amendment Rules 2018](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71528) (LI 2018/139)
 
