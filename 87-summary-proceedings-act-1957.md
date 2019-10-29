@@ -2,16 +2,16 @@
 title: "Summary Proceedings Act 1957"
 work: "act/public/1957/87"
 number: "1957 No 87"
-assent: "1957-10-23"
+assent: "1957-10-24"
 ---
 
 <a id="DLM310742"></a>
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 24 October 1957
 
@@ -2843,6 +2843,37 @@ The Crown is not liable to any person for any error, omission, or delay in apply
 
 </details>
 
+<a id="LMS276611"></a>
+
+#### 87AAA Agreements to vary charge on land
+
+(1) If any land owned by a defendant is subject to a charge referred to in [section 87(2A)(b)](#DLM312228), a Registrar may, if he or she considers that it would be unjust or unreasonable to require immediate payment of the amount charged, enter into an agreement with the defendant for the release of all or part of the land from all or part of the charge.
+
+(2) The agreement may provide for all or part of the charge to attach to any other land owned by the defendant, and may be subject to conditions.
+
+(3) The agreement has the effect of—
+
+- (a) releasing from the charge any land agreed to be released from the charge; and
+- (b) subjecting any land agreed to be subject to a charge to the charge as agreed.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AAA: inserted, on 29 October 2019, by [section 64](../2018/50-courts-matters-act-2018.md#DLM7371758) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS276613"></a>
+
+#### 87AAB Enforcement of charge on land
+
+A transfer or an act done with the intention, or having the effect, of defeating a charge referred to in [section 87(2A)](#DLM312228) is void, except where the transfer or act is to, or in favour of, a purchaser in good faith for value who, at the time of the transfer or act, had no notice of the charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AAB: inserted, on 29 October 2019, by [section 64](../2018/50-courts-matters-act-2018.md#DLM7371758) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM312233"></a>
 
 #### 87AA Power to obtain information in respect of beneficiaries
@@ -3274,7 +3305,8 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 (1) After considering the report of the Registrar prepared under section [88(2)(b)](#DLM312264) or [88AD(2)(c)](#DLM4290129) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
 
-- (a) refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in [section 87(2)](#DLM312228), as specified in the direction, be invoked; or
+- (a) refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in [section 87(2) or (2A)](#DLM312228), as specified in the direction, be invoked; or
+- (ab) if the total amount of any fine or fines owed by the defendant is $50,000 or more and the District Court Judge or Community Magistrate is satisfied that a sale order will not cause undue hardship to the defendant or the dependants of the defendant, make a sale order in a form approved under [section 209A](#DLM4296866) authorising the District Court Judge, Community Magistrate, or Registrar, as the case requires, to sell some or all of the defendant’s property (including land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)), and the proceeds of sale must be dealt with under [section 100RA](#LMS277075); or
 - (b) subject to [section 106E](#DLM312642), direct that a warrant of commitment in the prescribed form be issued; or
 - (c) subject to [sections 80A to 80ZM](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of home detention; or
 - (d) subject to [sections 69B to 80](../2002/9-sentencing-act-2002.md#DLM136069) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of community detention; or
@@ -3306,6 +3338,8 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 - Section 88AE: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 88AE heading: amended, on 26 March 2015, by [section 7(1)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(1): amended, on 26 March 2015, by [section 7(2)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 88AE(1)(a): amended, on 29 October 2019, by [section 68(1)](../2018/50-courts-matters-act-2018.md#DLM7371763) of the Courts Matters Act 2018 (2018 No 50).
+- Section 88AE(1)(ab): inserted, on 29 October 2019, by [section 68(2)](../2018/50-courts-matters-act-2018.md#DLM7371763) of the Courts Matters Act 2018 (2018 No 50).
 - Section 88AE(3): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 88AE(4)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -3899,12 +3933,13 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 The purposes of [sections 98 to 100T](#DLM312558) are—
 
-- (a) to enable a fine or any fines in default to be collected more effectively through the seizure of property; and
+- (a) to enable a fine or any fines in default to be collected more effectively through the seizure and, where appropriate, sale of real and personal property; and
 - (b) in cases where the fine or fines in default relate to traffic offending, to reduce opportunities for offending of that kind.
 
 <details><summary>Amendment history</summary>
 
 - Section 97: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 97(a): amended, on 29 October 2019, by [section 72](../2018/50-courts-matters-act-2018.md#DLM7371767) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4081,7 +4116,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 #### 100E Release of property if fine and other costs paid or if certain appeals successful
 
-(1) Any property that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
+(1) Any property (whether real property or personal property) that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
 
 - (a) the fine:
 - (b) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
@@ -4108,6 +4143,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100E: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100E(1): amended, on 29 October 2019, by [section 73](../2018/50-courts-matters-act-2018.md#DLM7371769) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4115,7 +4151,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 #### 100F Release of property to certain owners
 
-(1) If satisfied that the defendant does not own the seized property, the Registrar or a District Court Judge must release the property to a person who satisfies the Registrar or the Judge that—
+(1) If satisfied that the defendant does not own the seized property (whether real property or personal property), the Registrar or a District Court Judge must release the property to a person who satisfies the Registrar or the Judge that—
 
 - (a) the person is the owner of the property; and
 - (b) in the case of a motor vehicle seized in respect of a traffic fine, the person is not a substitute for the defendant or a nominee for the defendant or the substitute.
@@ -4139,6 +4175,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100F: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100F(1): amended, on 29 October 2019, by [section 74](../2018/50-courts-matters-act-2018.md#DLM7371770) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4188,7 +4225,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 (1) This section applies if—
 
-- (a) the property seized is subject to a lease; and
+- (a) the property seized (whether real property or personal property) is subject to a lease; and
 - (b) the lessor is not the defendant; and
 - (c) in the case of a motor vehicle seized in respect of a traffic fine, the lessor is not a substitute for the defendant or a nominee for the defendant or the substitute.
 
@@ -4207,6 +4244,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100H: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100H(1)(a): amended, on 29 October 2019, by [section 75(1)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100H(1)(c): replaced, on 14 November 2018, by [section 75(2)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100H(5): amended, on 14 November 2018, by [section 75(3)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 
@@ -4219,28 +4257,39 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 (1) This section applies if—
 
 - (a) [section 100H](#DLM2603834) applies; but
-- (b) the lessor does not apply to the court for the release of the property under [section 100H(2)](#DLM2603834) before it is sold or disposed of; and
+- (b) the lessor does not apply to the court for the release of the property (whether real property or personal property) under [section 100H(2)](#DLM2603834) before it is sold or disposed of; and
 - (c) the proceeds of the sale have not been fully applied.
 
 (2) The lessor may apply to the court for the release of the proceeds of the sale of the property that have not been applied.
 
 (3) On an application under subsection (2), the Registrar or a District Court Judge may release the proceeds of the sale of the property in accordance with subsections (4) and (5).
 
-(4) The proceeds of the sale of the property must be applied in accordance with [section 100R](#DLM2603845) as if the definitions of security agreement and security interest in [section 79](#DLM311866) included a lease and the lessor were a secured party as defined in that subsection.
+(4) The proceeds of the sale of the property must be applied in accordance with [section 100R](#DLM2603845) or [100RA](#LMS277075), as the case requires, as if the definitions of security agreement and security interest in [section 79](#DLM311866) included a lease and the lessor were a secured party as defined in that subsection.
 
-(5) However, despite subsection (4), [section 100R](#DLM2603845) applies subject to the following modifications:
+(5) However, despite subsection (4), if [section 100R](#DLM2603845) applies, it applies subject to the following modifications:
 
 - (a) the proceeds of the sale of the property must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled under the lease; and
 - (b) the proceeds of the sale of the property must be applied in the manner and order of priority set out in [section 100R](#DLM2603845), except that,—
   - (i) in the case of a lease for a term of 1 year or less, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 100R(1)(a) and (b)](#DLM2603845), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
   - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 100R(1)(c)](#DLM2603845), and section 100R(2) applied.
 
+(5A) Despite subsection (4), if [section 100RA](#LMS277075) applies, it applies subject to the following modifications:
+
+- (a) the proceeds of the sale of the property must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled under the lease; and
+- (b) the proceeds of the sale of the property must be applied in the manner and order of priority set out in [section 100RA](#LMS277075), except that,—
+  - (i) in the case of a lease for a term of 1 year or less, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 100RA(1)(a)](#LMS277075), but before they are applied for the remainder of the payments described in section 100RA(1)(b) to (g); and
+  - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 100RA(1)(b)](#LMS277075), and section 100RA(2) applied.
+
 (6) On the release of the proceeds of the sale of the property to the lessor, the lease is cancelled.
 
 <details><summary>Amendment history</summary>
 
 - Section 100I: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100I(1)(b): amended, on 29 October 2019, by [section 76(1)](../2018/50-courts-matters-act-2018.md#DLM7371772) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100I(4): amended, on 29 October 2019, by [section 76(2)](../2018/50-courts-matters-act-2018.md#DLM7371772) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100I(5): amended, on 29 October 2019, by [section 76(3)](../2018/50-courts-matters-act-2018.md#DLM7371772) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100I(5)(b)(i): amended, on 26 March 2015, by [section 10](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404909) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 100I(5A): inserted, on 29 October 2019, by [section 76(4)](../2018/50-courts-matters-act-2018.md#DLM7371772) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4248,7 +4297,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 #### 100J Claims by secured parties
 
-(1) The Registrar or a District Court Judge must, on application or on his or her own initiative, recognise a security agreement in respect of seized property if satisfied that a person has rights over that property as a secured party.
+(1) The Registrar, a Community Magistrate, or a District Court Judge must, on application or on his or her own initiative, recognise a security agreement in respect of property to be sold (whether real property or personal property) if satisfied that a person has rights over that property as a secured party.
 
 (2) The rights of a secured party may not be recognised under subsection (1) if the secured party is—
 
@@ -4271,6 +4320,8 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100J: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100J(1): amended, on 29 October 2019, by [section 77(1)](../2018/50-courts-matters-act-2018.md#DLM7371773) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100J(1): amended, on 29 October 2019, by [section 77(2)](../2018/50-courts-matters-act-2018.md#DLM7371773) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4316,7 +4367,7 @@ the Registrar must certify that the secured party's security interest is subject
 
 #### 100L Sale of secured property by secured party or by court
 
-(1) When the applicability of a default balance has been ascertained under [section 100K](#DLM2603837), a District Court Judge or the Registrar may, if the property has not yet been sold,—
+(1) When the applicability of a default balance has been ascertained under [section 100K](#DLM2603837), a District Court Judge or the Registrar may, if the property (whether real property or personal property) has not yet been sold,—
 
 - (a) release the property to a secured party, at the request of the secured party, and direct the secured party to sell the property and account for the proceeds of sale in accordance with [section 100N](#DLM2603840); or
 - (b) order the sale of the property under [section 100P](#DLM2603842).
@@ -4332,6 +4383,7 @@ the Registrar must certify that the secured party's security interest is subject
 <details><summary>Amendment history</summary>
 
 - Section 100L: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100L(1): amended, on 29 October 2019, by [section 78](../2018/50-courts-matters-act-2018.md#DLM7371774) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4367,7 +4419,7 @@ the Registrar must certify that the secured party's security interest is subject
   - (ii) the amount owing under the security agreement relating to the secured property; and
   - (iii) the amount of costs and expenses of, and incidental to, the sale.
 
-(2) The Registrar must then apply the balance remaining in accordance with [section 100R(1)(c) to (j) and (2)](#DLM2603845) or section 100RA(1)(b) to (g), with all necessary modifications.
+(2) The Registrar must then apply the balance remaining in accordance with [section 100R(1)(c) to (j) and (2)](#DLM2603845) or [section 100RA(1)(b) to (g)](#LMS277075), with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
@@ -4387,27 +4439,29 @@ the Registrar must certify that the secured party's security interest is subject
 - (b) the property may be recovered under that warrant as the property of the defendant or (if the property is a motor vehicle seized from a substitute of the defendant) the substitute for the defendant; and
 - (c) [section 98](#DLM312558) applies in respect of the property with all necessary modifications.
 
-(2) As soon as practicable after the property is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the property as if it were a sale under [section 100P](#DLM2603842) and apply the proceeds of sale in accordance with [section 100R(1)](#DLM2603845) or, as the case requires, in accordance with a direction under section 100R(5).
+(2) As soon as practicable after the property is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the property as if it were a sale under [section 100P](#DLM2603842) and apply the proceeds of sale in accordance with [section 100R(1)](#DLM2603845) or [100RA(1)](#LMS277075) or, as the case requires, in accordance with a direction under section 100R(5) or 100RA(3).
 
 (3) A secured party who fails, in whole or in part, to pay into court the money required under [section 100N(1)(b)](#DLM2603840) is liable to the Crown for any amount not paid, and that amount may be recovered from the secured party as a debt due to the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 100O: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100O(2): amended, on 29 October 2019, by [section 80(1)](../2018/50-courts-matters-act-2018.md#DLM7371776) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100O(2): amended, on 29 October 2019, by [section 80(2)](../2018/50-courts-matters-act-2018.md#DLM7371776) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
 <a id="DLM2603842"></a>
 
-#### 100P Sale or disposal of property seized
+#### 100P Sale or disposal of property
 
-(1) If any fine in respect of which property has been seized under a warrant to seize property remains unpaid, a District Court Judge or the Registrar may, after the expiry of the relevant period specified in subsection (2), order—
+(1) If any fine in respect of which property has been seized under a warrant to seize property or may be sold under a sale order remains unpaid, a District Court Judge or the Registrar may, after the expiry of the relevant period specified in subsection (2), order—
 
 - (a) that the property be sold at public auction or in any other manner that the Judge or Registrar directs; or
 - (b) in the case of a negotiable instrument, that the Registrar obtain payment under, assign, or otherwise dispose of the negotiable instrument; or
 - (c) in the case of money, that the Registrar apply the money in accordance with [section 100R](#DLM2603845).
 
-(2) The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or, if the property is a motor vehicle that was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
+(2) The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
 
 - (a) the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
 - (b) the expiry of 8 days after the day on which the motor vehicle was seized.
@@ -4429,6 +4483,8 @@ the Registrar must certify that the secured party's security interest is subject
 - (a) 7 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act; or
 - (b) any longer period specified by the Registrar in writing.
 
+(7A) If real property is sold under this section, a District Court Judge or Community Magistrate must issue an order vesting the property in the person who bought it.
+
 (8) The sale of property by the Registrar is deferred by a pending claim in respect of the property only if the costs of storage have been paid under [section 100Q](#DLM2603844) or a deposit has been paid, or security has been provided, under [section 100F](#DLM2603832).
 
 (9) However, the property may be sold and the proceeds of the sale must be held until the pending claim is determined if—
@@ -4436,11 +4492,19 @@ the Registrar must certify that the secured party's security interest is subject
 - (a) the costs of storage have not been paid under [section 100Q](#DLM2603844); or
 - (b) a deposit has not been paid, or security has not been provided, under [section 100F](#DLM2603832).
 
-(10) The purchaser or assignee of property sold or disposed of under this section obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale or disposition.
+(10) The purchaser or assignee of property sold, or disposed of, under this section obtains as a consequence of this section,—
+
+- (a) in the case of personal property, good title to the property free of all ownership and other proprietary interests held in the property before that sale or disposition:
+- (b) in the case of real property, on registration, the estate or interests of the previous registered owner, freed of any registered mortgage, or charge.
 
 <details><summary>Amendment history</summary>
 
 - Section 100P: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100P heading: amended, on 29 October 2019, by [section 81(1)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(1): amended, on 29 October 2019, by [section 81(2)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2): amended, on 29 October 2019, by [section 81(3)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(7A): inserted, on 29 October 2019, by [section 81(4)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(10): replaced, on 29 October 2019, by [section 81(5)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4460,9 +4524,9 @@ the Registrar must certify that the secured party's security interest is subject
 
 <a id="DLM2603845"></a>
 
-#### 100R Application of proceeds of sale
+#### 100R Application of proceeds of sale of personal property
 
-(1) When property is sold under [section 100P](#DLM2603842), the proceeds of the sale must be applied in the following manner and order of priority:
+(1) When personal property is sold under [section 100P](#DLM2603842), the proceeds of the sale must be applied in the following manner and order of priority:
 
 - (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
 - (b) in payment of the costs of the sale (including all costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part preliminary to sale):
@@ -4486,6 +4550,32 @@ the Registrar must certify that the secured party's security interest is subject
 <details><summary>Amendment history</summary>
 
 - Section 100R: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100R heading: amended, on 29 October 2019, by [section 82(1)](../2018/50-courts-matters-act-2018.md#DLM7371778) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100R(1): amended, on 29 October 2019, by [section 82(2)](../2018/50-courts-matters-act-2018.md#DLM7371778) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS277075"></a>
+
+#### 100RA Application of proceeds of sale of real property
+
+(1) When real property is sold under [section 100P](#DLM2603842), following the making of a sale order under [section 88AE(1)(ab)](#DLM4290130), the proceeds of the sale must be applied in the following manner and order of priority:
+
+- (a) in payment of the costs of the sale (including all costs incurred in selling the property and in complying with the provisions of this Part preliminary to sale):
+- (b) if 1 or more security agreements have been recognised under [section 100J](#DLM2603836) before the proceeds of the sale are fully applied, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement less any applicable default balance certified, under [section 100K](#DLM2603837), in respect of that agreement:
+- (c) in payment of any amount of reparation payable by the defendant:
+- (d) in payment of any offender levy:
+- (e) in payment of the fine specified in the order:
+- (f) in payment to any secured party or secured parties of the applicable default balance or the applicable default balances certified under [section 100K](#DLM2603837) and deducted under paragraph (b):
+- (g) to the defendant.
+
+(2) If any proceeds of sale are required to be applied to 2 or more mortgages under subsection (1)(f), those proceeds must be applied in the order of the priority determined for those mortgages by [section 185](../2007/91-property-law-act-2007.md#DLM969368) of the Property Law Act 2007.
+
+(3) The Judge or a Community Magistrate may, on application or on his or her own initiative, give any directions as to the application of the proceeds of sale under subsection (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 100RA: inserted, on 29 October 2019, by [section 83](../2018/50-courts-matters-act-2018.md#DLM7371779) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
