@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 16 November 2009
 
@@ -12483,7 +12483,7 @@ No member of the Tribunal is personally liable for any act done or omitted to be
 
 #### 11 Power to summon witnesses
 
-(1) For the purposes of its proceedings, the Tribunal may of its own motion, or on application, issue in writing a summons in the prescribed form requiring any person to attend at the time and place specified in the summons and to give evidence, and to produce any papers, documents, records, or things in that person’s possession or under that person’s control that are relevant to the subject of the proceedings.
+(1) For the purposes of its proceedings, the Tribunal may of its own motion, or on application, issue in writing a summons in a form approved by the chief executive of the Ministry of Justice after consultation with the chair of the Tribunal requiring any person to attend at the time and place specified in the summons and to give evidence, and to produce any papers, documents, records, or things in that person’s possession or under that person’s control that are relevant to the subject of the proceedings.
 
 (2) For the purposes of this Act, the power to issue summonses, or to do any other act preliminary or incidental to the hearing of any matter by the Tribunal, may be exercised by the Tribunal, by the chair or deputy chair of the Tribunal, or by an officer of the Tribunal purporting to act by direction or with the authority of the Tribunal or the chair or deputy chair of the Tribunal.
 
@@ -12493,6 +12493,7 @@ No member of the Tribunal is personally liable for any act done or omitted to be
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 11(1): amended, on 29 October 2019, by [section 106(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule 2 clause 11(2): amended, on 14 November 2018, by [section 106(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule 2 clause 11(2): amended, on 14 November 2018, by [section 106(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -12589,6 +12590,22 @@ The hearing of a matter or any part of it may be conducted by telephone, audiovi
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 18A: inserted, on 14 November 2018, by [section 106(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277058"></a>
+
+#### 18B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunal and how to commence proceedings:
+- (b) any requirements that must be met to bring proceedings:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18B: inserted, on 29 October 2019, by [section 106(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
