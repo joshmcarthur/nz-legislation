@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 29 October 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 339](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367832) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 339](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367832) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -56,7 +56,9 @@ These regulations come into force on 1 August 2008.
 
 **chairperson** means the chairperson, deputy chairperson, or any other member of the Disciplinary Tribunal acting for the time being in the capacity of the chairperson
 
-**Disciplinary Tribunal** or **Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by [section 226](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366779) of the Act and whose office is at the Tribunals Unit
+**Disciplinary Tribunal** or **Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by [section 226](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366779) of the Act and whose office is at the Ministry of Justice
+
+**Ministry** means the Ministry of Justice
 
 **party** means a party to proceedings before the Disciplinary Tribunal
 
@@ -69,15 +71,33 @@ These regulations come into force on 1 August 2008.
 - (a) to file 8 copies of the document with the Disciplinary Tribunal; or
 - (b) to file the document with the Disciplinary Tribunal in accordance with any directions of the chairperson
 
-**Tribunals Unit** means the Tribunals Unit of the Ministry of Justice in Wellington.
+(1A) *\[Revoked\]*
+
+(1B) *\[Revoked\]*
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the meaning given in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **Ministry**: inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 3(1) **Disciplinary Tribunal or Tribunal**: amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 3(1) **Tribunals Unit**: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 3(1A): revoked, on 29 October 2019 (after being inserted by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 on this date), by [regulation 4](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255024) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+- Regulation 3(1B): revoked, on 29 October 2019 (after being inserted by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 on this date), by [regulation 4](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255024) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+
+</details>
 
 <a id="DLM1386426"></a>
 
 #### 4 Forms
 
-The forms set out in the [Schedule](#DLM1386464) may be varied as the circumstances of a particular case may require.
+<details><summary>Amendment history</summary>
+
+- Regulation 4: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1386427"></a>
 
@@ -87,7 +107,7 @@ The forms set out in the [Schedule](#DLM1386464) may be varied as the circumstan
 
 #### 5 Laying and service of charge by Standards Committee
 
-(1) A charge laid under [section 154](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366194) of the Act by a Standards Committee must be in form A and must be supported by affidavit.
+(1) A charge laid under [section 154](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366194) of the Act by a Standards Committee must be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal and must be supported by affidavit.
 
 (2) The Standards Committee laying the charge must ensure that the person charged and the complainant (if any) are, without delay, served with—
 
@@ -95,11 +115,17 @@ The forms set out in the [Schedule](#DLM1386464) may be varied as the circumstan
 - (b) a copy of the charge; and
 - (c) a copy of the supporting affidavit.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1386429"></a>
 
 #### 6 Laying and service of charge by Legal Complaints Review Officer
 
-(1) A charge laid under [section 212(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366762) of the Act by the Legal Complaints Review Officer must be in form B and must be supported by affidavit.
+(1) A charge laid under [section 212(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366762) of the Act by the Legal Complaints Review Officer must be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal and must be supported by affidavit.
 
 (2) The Legal Complaints Review Officer must ensure that the person charged and the complainant (if any) are served with—
 
@@ -109,13 +135,19 @@ The forms set out in the [Schedule](#DLM1386464) may be varied as the circumstan
 
 SR 1984/224 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1386430"></a>
 
 #### 7 Response to charge
 
 (1) A person against whom a charge is laid under [section 154](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366194) or [212](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366762) of the Act must, within 10 working days of being served with the charge or within a time specified by the Disciplinary Tribunal,—
 
-- (a) file a written response to the charge in form C; and
+- (a) file a written response to the charge in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal; and
 - (b) serve the response on the party that laid the charge.
 
 (2) The response must state—
@@ -126,6 +158,12 @@ SR 1984/224 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1984/224 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1386431"></a>
 
 #### 8 Application for interim suspension of practitioner
@@ -134,9 +172,15 @@ An application under [section 155](../../../act/public/2006/1-lawyers-and-convey
 
 - (a) must state the grounds of the application in terms of [section 245(2)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367300) of the Act:
 - (b) may be made without notice:
-- (c) must be in form D.
+- (c) must be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal.
 
 SR 1984/224 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(c): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386432"></a>
 
@@ -144,9 +188,15 @@ SR 1984/224 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 An application under [section 245(4)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367300) of the Act by a practitioner for the revocation of an interim suspension order or direction, or both, must—
 
-- (a) be in form E; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal; and
 - (b) be filed with the Tribunal; and
 - (c) be served on the party that laid the charge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386433"></a>
 
@@ -221,7 +271,7 @@ SR 1984/224 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) An application to the Disciplinary Tribunal under [section 248](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367303) of the Act for consent to employ a person specified in subsection (1) of that section must—
 
-- (a) be in form F; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal; and
 - (b) state the reasons why the person should be employed; and
 - (c) be supported by affidavit.
 
@@ -229,6 +279,12 @@ SR 1984/224 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - (a) file the application with the Disciplinary Tribunal; and
 - (b) serve, without delay, notice of the application on the New Zealand Law Society, or as the case may require, the New Zealand Society of Conveyancers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386440"></a>
 
@@ -274,7 +330,13 @@ SR 1984/224 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the New Zealand Law Society, if the applicant is a lawyer or an incorporated law firm; or
 - (b) the New Zealand Society of Conveyancers, if the applicant is a conveyancing practitioner or an incorporated conveyancing firm.
 
-(2) The chairperson may direct the case officer to arrange for the application and the hearing to be advertised in form G or as the chairperson thinks fit.
+(2) The chairperson may direct the case officer to arrange for the application and the hearing to be advertised in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Disciplinary Tribunal or as the chairperson thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386443"></a>
 
@@ -408,21 +470,37 @@ SR 1984/224 [r 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) delivering it to the person personally; or
 - (b) addressing the document for service at the address for service and—
   - (i) leaving the document at that address; or
-  - (ii) sending the document by registered post to that address; or
-  - (iii) sending the document by electronic means if all parties agree; or
+  - (ii) sending the document to that address by any form of prepaid delivery service that requires acknowledgement of receipt of delivery; or
+  - (iii) sending the document by electronic communication to an electronic address provided by the person as an address for the giving or service of documents of that kind; or
 - (c) any other manner directed by the Disciplinary Tribunal.
 
 (2) If no address for service is given, the address for service is the address of the person's last known place of abode or business in New Zealand.
 
-(3) Where service is not effected personally or at the address for service, proof that the document was so addressed and left or so posted is, unless the contrary is shown, proof of service.
+(3) If service is not effected personally, proof that the document was addressed, and left or sent, as referred to in subclause (1)(b) is, unless the contrary is shown, proof of service.
 
-(4) Where service is effected by registered post, service is deemed to have been effected, unless the contrary is shown, at the time the document would have been delivered in the ordinary course of post.
+(4) If service is effected by sending the document by electronic communication, the document is, unless the contrary is shown, served at the time when the communication containing the document first enters an information system outside the control of the originator.
 
-(5) In this regulation, **document** includes any notice.
+(5) In this regulation,—
+
+**document** includes any notice
+
+**information system** has the same meaning as it has in the [Electronic Courts and Tribunals Act 2016](../../../act/public/2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505)
+
+**serve** includes give or send.
 
 (6) This regulation does not apply to the service of a witness summons under [regulation 26](#DLM1386451).
 
 SR 1984/224 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(b)(ii): replaced, on 29 October 2019 (after being amended by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 on this date), by [regulation 5(1)](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255031) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+- Regulation 29(1)(b)(iii): replaced, on 29 October 2019, by [regulation 5(2)](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255031) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+- Regulation 29(3): replaced, on 29 October 2019, by [regulation 5(3)](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255031) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+- Regulation 29(4): inserted, on 29 October 2019 (after the previous regulation 29(4) was revoked by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 on this date), by [regulation 5(4)](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255031) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+- Regulation 29(5): replaced, on 29 October 2019, by [regulation 5(5)](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255031) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019 (LI 2019/229).
+
+</details>
 
 <a id="DLM1386456"></a>
 
@@ -459,7 +537,7 @@ SR 1984/224 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) direct or permit a party to file and serve any affidavits, documents, or lists of documents in reply, within a time that the chairperson thinks fit:
 - (c) direct the order in which the parties must present their cases at the hearing, having regard to the onus of proof on any particular issue:
 - (d) direct a party charged to file and serve, within a time that the chairperson thinks fit, a schedule of admissions or denials of the charges made against that party:
-- (e) subject to [section 239](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366793) of the Act and notwithstanding regulation 25, direct that the evidence at the hearing be given by affidavit or orally, or partly by affidavit and partly orally:
+- (e) subject to [section 239](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366793) of the Act and notwithstanding [regulation 25](#DLM1386450), direct that the evidence at the hearing be given by affidavit or orally, or partly by affidavit and partly orally:
 - (f) direct any party to file and serve on every other party written submissions within a time that the chairperson thinks fit:
 - (g) give any other directions that the chairperson thinks fit for the purposes described in subclause (1).
 
@@ -467,16 +545,15 @@ SR 1984/224 [r 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM1386459"></a>
 
-#### 33 Sittings of Disciplinary Tribunal using telephone conference or video link
+#### 33 Sittings of Disciplinary Tribunal using telephone conference or audiovisual link
 
-The chairperson may at any time convene a sitting of the Disciplinary Tribunal by telephone conference or video link for all or any of the following purposes:
+The hearing of a matter, or any part of a matter, may be conducted by telephone, audiovisual link, or any other remote access facility if the chairperson of the Tribunal considers it appropriate and the necessary facilities are available.
 
-- (a) to consider (whether on the application of the party that laid the charge or of its own motion) the making of an interim order of suspension of a practitioner from practice under [section 245](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367300) of the Act:
-- (b) to consider the granting of consent to employ a person under [section 248](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367303) of the Act:
-- (c) to consider any other matters involved in an inquiry or hearing, other than the substantive hearing of charges or other proceedings:
-- (d) to consider any matters relating to the affairs or administration of the Tribunal.
+<details><summary>Amendment history</summary>
 
-SR 1984/224 [r 34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
+- Regulation 33: replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386460"></a>
 
@@ -488,15 +565,21 @@ Any order or decision of the Disciplinary Tribunal may, if the Tribunal thinks f
 
 #### 35 Retention of documents and exhibits
 
-The Tribunals Unit must retain any books, papers, or other exhibits produced or used at a hearing of the Disciplinary Tribunal until the time for appeal has expired and, if an appeal is made, until the appeal is heard or otherwise disposed of.
+The Ministry must retain any books, papers, or other exhibits produced or used at a hearing of the Disciplinary Tribunal until the time for appeal has expired and, if an appeal is made, until the appeal is heard or otherwise disposed of.
 
 SR 1984/224 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35: amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386462"></a>
 
 #### 36 Record of proceedings
 
-(1) A record of the proceedings of the Disciplinary Tribunal must be taken at every hearing and stored by the Tribunals Unit on behalf of the Tribunal at the conclusion of the hearing.
+(1) A record of the proceedings of the Disciplinary Tribunal must be taken at every hearing and stored by the Ministry on behalf of the Tribunal at the conclusion of the hearing.
 
 (2) The following people are entitled at all reasonable times to inspect the record or a transcript of it and may receive a copy of the transcript on request:
 
@@ -515,6 +598,12 @@ SR 1984/224 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) receive a copy of the transcript.
 
 SR 1984/224 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1386463"></a>
 
@@ -541,51 +630,23 @@ A fee of $320 (inclusive of goods and services tax) is payable to the Disciplina
 
 [r 4](#DLM1386426)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1386465"></a>
 
 ### A Charge laid by Standards Committee against practitioner, former practitioner, employee, or former employee under section 154 of Lawyers and Conveyancers Act 2006
 
 [r 5](#DLM1386428)
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+<details><summary>Amendment history</summary>
 
-No: \[*number of proceedings*\]
+- Schedule form A: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether person charged is a lawyer, former lawyer, conveyancing practitioner, former conveyancing practitioner, etc*\]
-
-###### To the chairperson of the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-**To** \[*name of person charged*\]
-
-**To** \[*name of complainant, if charge relates to a complaint*\]
-
-###### Charge\*
-
-|  |
-| --- |
-| \*If more than 1 charge is laid, repeat this section as many times as is necessary to set out each charge and the particulars of that charge. |
-
-The \[*name of Standards Committee that is laying charge*\] charges \[*full name*\] of \[*address*\] with \[*specify charge*\]. The particulars of the charge are that: \[*Set out in numbered paragraphs the alleged facts that charge relies on. Include all matters that must be established in order to prove charge.*\]
-
-###### Affidavit
-
-This charge is supported by the evidence of \[*full name*\] set out in his or her affidavit of \[*date*\].
-
-Date:
-
-Signature:
-
-\[*name and position of person signing charge and name of Standards Committee that is laying charge*\]
-
-###### Address for service
-
-\[*Specify address for service and telephone number in accordance with regulation 21*.\]
+</details>
 
 <a id="DLM1386466"></a>
 
@@ -593,53 +654,11 @@ Signature:
 
 [r 6](#DLM1386429)
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+<details><summary>Amendment history</summary>
 
-No: \[*number of proceedings*\]
+- Schedule form B: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether person charged is a lawyer, former lawyer, conveyancing practitioner, former conveyancing practitioner, etc*\]
-
-###### To the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-**To** \[*name of person charged*\]
-
-**To** \[*name of complainant, if charge relates to a complaint*\]
-
-###### Charge\*
-
-|  |
-| --- |
-| \*If more than 1 charge is laid, repeat this section as many times as is necessary to set out each charge and the particulars of that charge. |
-
-The \[*Legal Complaints Review Officer/Deputy Legal Complaints Review Officer\**\] charges \[*full name*\] of \[*address*\] with \[*specify charge*\]. The particulars of the charge are that: \[*Set out in numbered paragraphs the alleged facts that charge relies on. Include all matters that must be established in order to prove charge.*\]
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Affidavit
-
-This charge is supported by the evidence of \[*full name*\] set out in his or her affidavit of \[*date*\].
-
-Date:
-
-Signature:
-
-(Legal Complaints Review Officer/Deputy Legal Complaints Review Officer\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Address for service
-
-\[*Specify address for service and telephone number in accordance with regulation 21.*\]
+</details>
 
 <a id="DLM1386467"></a>
 
@@ -647,59 +666,11 @@ Signature:
 
 [r 7](#DLM1386430)
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+<details><summary>Amendment history</summary>
 
-No: \[*number of proceedings*\]
+- Schedule form C: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether person charged is a lawyer, former lawyer, conveyancing practitioner, former conveyancing practitioner, etc*\]
-
-###### To the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-**To** \[*name of person who laid charge*\]
-
-###### Response to charge\*
-
-|  |
-| --- |
-| \*If more than 1 charge has been laid, repeat this section as many times as is necessary to respond to each charge and the particulars of each charge. |
-
-\[*Specify whether charge itself is admitted or denied and which facts alleged in support of charge are admitted and which are denied.*\]
-
-###### Representation and appearance
-
-*Select the statement that applies.*
-
-*Statement A*
-
-I, \[*name*\], act for \[*name of person charged*\]. \[*Name of person charged*\] wishes/does not wish\* to be represented by me at any hearings or sittings of the Disciplinary Tribunal in relation to this charge.
-
-|  |
-| --- |
-| \*Select one. |
-
-*Statement B*
-
-I am self-represented. I wish/do not wish\* to attend any hearings or sittings of the Disciplinary Tribunal in relation to this charge.
-
-|  |
-| --- |
-| \*Select one. |
-
-Date:
-
-Signature:
-
-(person charged/representative of person charged\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM1386468"></a>
 
@@ -707,58 +678,11 @@ Signature:
 
 [r 8](#DLM1386431)
 
-|  |
-| --- |
-| \*Omit “without notice” if application is to be served on practitioner in respect of whom application is being made. |
+<details><summary>Amendment history</summary>
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+- Schedule form D: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-No: \[*number of proceedings*\]
-
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether person charged is a lawyer, former lawyer, conveyancing practitioner, former conveyancing practitioner, etc*\]
-
-###### To the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-**\*To** \[*the person charged*\]
-
-|  |
-| --- |
-| \*Omit if application is being made without notice to the practitioner concerned. |
-
-**This document notifies you that**—
-
-- (1) This is an application by \[*name*\] on \[*date*\] to the Disciplinary Tribunal for an order suspending \[*name of person charged*\] from practising as a barrister, solicitor, barrister and solicitor, or conveyancing practitioner\* pending the determination of the charge against him or her.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) The grounds on which the order is sought are as follows: \[*specify concisely the grounds on which order is sought*\].
-- (3) The application is made in reliance on—
-  - (a) section 155/section 212(2)\* of the Lawyers and Conveyancers Act 2006; and
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-  - (b) \[*specify any other provisions of any enactment, principle of law, or judicial decision relied on*\].
-- (4) The charge or charges to which the application relates are attached \[*attach charge or charges*\].
-
-Date:
-
-Signature:
-
-(solicitor for applicant/counsel for applicant/applicant\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM1386469"></a>
 
@@ -766,78 +690,11 @@ Signature:
 
 [r 9](#DLM1386432)
 
-|  |
-| --- |
-| \*Select one. |
+<details><summary>Amendment history</summary>
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+- Schedule form E: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-No: \[*number of proceedings*\]
-
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether person charged is a lawyer, former lawyer, conveyancing practitioner, former conveyancing practitioner, etc*\]
-
-###### To the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-**To** \[*the person who laid charge*\]
-
-###### This document notifies you that—
-
-- (1) *For this paragraph select the statement that applies.*
-
-  *Statement A*
-
-  This is an application by \[*name*\] on \[*date*\] to the Disciplinary Tribunal for an order revoking the Disciplinary Tribunal’s order of \[*date*\] suspending \[*name*\] from practising as a barrister, solicitor, barrister and solicitor, or conveyancing practitioner\* pending the determination of the charge against him or her.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-  *Statement B*
-
-  This is an application by \[*name*\], on \[*date*\] to the Disciplinary Tribunal for an order revoking the Disciplinary Tribunal’s direction of \[*date*\] directing that \[*give details of how Disciplinary Tribunal ordered the suspension of the practitioner to be publicised*\].
-
-  *Statement C*
-
-  This is an application by \[*name*\] on \[*date*\] to the Disciplinary Tribunal for orders—
-
-  - (a) revoking the Disciplinary Tribunal’s order of \[*date*\] suspending \[*name*\] from practising as a barrister, solicitor, barrister and solicitor, or conveyancing practitioner\* pending the determination of the charge against him or her; and
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-  - (b) revoking the Disciplinary Tribunal’s direction of \[*date*\] directing that \[*give details of how Disciplinary Tribunal ordered the suspension of the practitioner to be publicised*\].
-- (2) The grounds on which the/each\* order is sought are as follows: \[*specify concisely the grounds on which order is sought*\].
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) The application is made in reliance on—
-  - (a) section 245(4)(a)/ 245(4)(b)/ 245(4)(c)\* of the Lawyers and Conveyancers Act 2006; and
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-  - (b) \[*specify any other provisions of any enactment, principle of law, or judicial decision relied on*\].
-- (4) The charge or charges to which the application relates are attached \[*attach charge or charges*\].
-
-Date:
-
-Signature:
-
-(solicitor for applicant/counsel for applicant/applicant\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM1386470"></a>
 
@@ -845,50 +702,11 @@ Signature:
 
 [r 15](#DLM1386439)
 
-In the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+<details><summary>Amendment history</summary>
 
-No: \[*number of proceedings*\]
+- Schedule form F: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-In the matter of the Lawyers and Conveyancers Act 2006
-
-and
-
-In the matter of \[*full name*\], a \[*specify whether the person previously practised or was employed*\]
-
-###### To the New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-and
-
-###### \*To the New Zealand Law Society
-
-|  |
-| --- |
-| \*Select for applications to which section 248(2)(a) applies. |
-
-###### \*To the New Zealand Society of Conveyancers
-
-|  |
-| --- |
-| \*Select for applications to which section 248(2)(b) applies. |
-
-###### **This document notifies you that**—
-
-- (1) This is an application by \[*name*\] on \[*date*\] to the Disciplinary Tribunal for an order consenting to the employment by the applicant of \[*name*\], who \[*specify how the person previously practised or was employed*\] and is the subject of an order dated \[*specify date and effect of order*\].
-- (2) The grounds on which the order is sought are as follows: \[*specify concisely the grounds on which order is sought*\].
-- (3) The application is made in reliance on—
-  - (a) section 248(1) of the Lawyers and Conveyancers Act 2006; and
-  - (b) \[*specify any other provisions of any enactment, principle of law, or judicial decision relied on*\]; and
-  - (c) the supporting affidavit of \[*name*\].
-
-Date:
-
-Signature:
-
-(solicitor for applicant/counsel for applicant/applicant\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM1386471"></a>
 
@@ -896,86 +714,37 @@ Signature:
 
 [r 18](#DLM1386442)
 
-###### New Zealand Lawyers and Conveyancers Disciplinary Tribunal
+<details><summary>Amendment history</summary>
 
-###### Application by \[*name*\] for consent to employ \[*name*\]
+- Schedule form G: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-\[*Name of applicant*\] has applied to the New Zealand Lawyers and Conveyancers Disciplinary Tribunal for consent to employ \[*name*\].
-
-\[*Briefly explain why consent is required to employ that person—eg, the person concerned is a former lawyer who has been struck off the roll.*\]
-
-You may object to this application by setting out the reasons for your objection in writing. You should also state in your objection whether you wish to appear at the hearing of the application and be heard by the Disciplinary Tribunal.
-
-###### Your written objection must be sent to—
-
-The New Zealand Lawyers and Conveyancers Disciplinary Tribunal
-
-Tribunals Unit
-
-Ministry of Justice
-
-\[*Address*\]
-
-###### You must also send a copy of your objection to—
-
-The New Zealand Law Society/New Zealand Society of Conveyancers\* at \[*address*\].
-
-|  |
-| --- |
-| \*Select one. |
-
-Any objection must be received by the Disciplinary Tribunal by \[*date as directed by chairperson at issues conference*\].
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255017) (LI 2019/229)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2013](../2013/217-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM5182900) (SR 2013/217)
 
