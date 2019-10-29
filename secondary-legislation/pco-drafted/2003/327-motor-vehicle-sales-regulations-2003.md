@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 Silvia Cartwright, Governor-General
 
@@ -257,7 +257,15 @@ A fee payable under [regulation 13(1)(e)](#DLM224883) must be paid—
 
 #### 16 Forms
 
-The forms set out in [Schedule 3](#DLM224895) are the forms that must be used for the matters under the Act to which the forms relate.
+(1) The forms set out in [Schedule 3](#DLM224895) are the forms that must be used for the matters under the Act to which the forms relate.
+
+(2) Despite subclause (1) and [Schedule 3](#DLM224895), forms for use in the Motor Vehicle Disputes Tribunal must be in a form approved by the chief executive of the Ministry of Justice after consultation with all adjudicators.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM224887"></a>
 
@@ -481,9 +489,13 @@ I, \[*full name and address of applicant*\], apply under [section 28](../../../a
 
 ### 4 Application for proceedings before a Motor Vehicle Disputes Tribunal under clause 4 of Schedule 1 of the Motor Vehicle Sales Act 2003
 
-![Form of Application for proceedings before a Motor Vehicle Disputes Tribunal under clause 4 of Schedule 1 of the Motor Vehicle Sales Act 2003](327-motor-vehicle-sales-regulations-2003/motorsch3form3g1.jpg)
+<details><summary>Amendment history</summary>
 
-![Form of Particulars of Complaint](327-motor-vehicle-sales-regulations-2003/motorsch3form3g2.jpg)
+- Schedule 3 form 4: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Revoked\]*
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -510,6 +522,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2019 (2019 No 56): [section 87](../../../act/public/2019/56-statutes-amendment-act-2019.md#LMS59017)
 
 [Motor Vehicle Sales Amendment Regulations 2019](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230667) (LI 2019/165)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51) [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Motor Vehicle Sales (Fees) Amendment Regulations 2013](../2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md#DLM5186505) (SR 2013/220)
 
