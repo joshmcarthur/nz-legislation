@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 16 October 1978
 
@@ -445,32 +445,32 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 - (a) hear and determine all questions and disputes arising under this Act in relation to any of the matters specified in paragraphs (a) to (o) of subsection (1) of [section 24](#DLM21877); and
 - (b) exercise the powers conferred by subsection (2) or subsection (3) of that section.
 
-(2) Subject to subsection (3), in the exercise of its jurisdiction under subsection (1) the Disputes Tribunal shall not—
+(2) In the exercise of its jurisdiction under subsection (1), the Disputes Tribunal shall not—
 
 - (a) make an order under [section 24(2)(a)](#DLM21877)—
-  - (i) requiring a person to pay an amount exceeding $15,000:
-  - (ii) requiring a person to incur any expense that exceeds $15,000:
-  - (iii) declaring a person not liable to another for an amount exceeding $15,000:
-  - (iv) requiring a person to remove a fence where the value of the fence exceeds $15,000:
-- (b) enter judgment under [section 24(2)(b)](#DLM21877) for an amount exceeding $15,000—
+  - (i) requiring a person to pay an amount exceeding $30,000:
+  - (ii) requiring a person to incur any expense that exceeds $30,000:
+  - (iii) declaring a person not liable to another for an amount exceeding $30,000:
+  - (iv) requiring a person to remove a fence where the value of the fence exceeds $30,000:
+- (b) enter judgment under [section 24(2)(b)](#DLM21877) for an amount exceeding $30,000—
 
 and an order or judgment of the Tribunal that exceeds any such restriction shall be entirely of no effect.
 
-(3) Where, in respect of any proceedings under subsection (1), the jurisdiction of the Disputes Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsection (2) shall be read as if every reference in that subsection to $15,000 were a reference to $20,000.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 1 March 1989, by [section 73](../1988/110-disputes-tribunals-act-1988.md#DLM134147) of the Disputes Tribunals Act 1988 (1988 No 110).
 - Section 24A heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24A(2): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 24A(2)(a)(i): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 24A(2)(a)(ii): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 24A(2)(a)(iii): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 24A(2)(a)(iv): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 24A(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 24A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 24A(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 24A(2)(a)(i): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)(a)(ii): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)(a)(iii): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)(a)(iv): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(3): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -671,6 +671,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -678,8 +680,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
-
-Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
