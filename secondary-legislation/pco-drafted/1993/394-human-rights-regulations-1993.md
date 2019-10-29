@@ -10,9 +10,9 @@ gazetted: "1993-12-16"
 
 # Human Rights Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/394/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/394/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 29 October 2019
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 13th day of December 1993
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 144](../../../act/public/1993/82-human-rights-act-1993.md#DLM305707) of the Human Rights Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 144](../../../act/public/1993/82-human-rights-act-1993.md#DLM305707) of the [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md#DLM304211), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -78,16 +78,27 @@ Pursuant to [section 144](../../../act/public/1993/82-human-rights-act-1993.md#D
 
 - (a) personally; or
 - (b) by leaving it at that person's usual or last known place of residence or business or at the address specified by that person in any application or other document received from that person; or
+- (ba) electronically; or
 - (c) by posting it in a letter addressed to that person at that place of residence or business or at that address; or
 - (d) where the person has a document exchange box number, by leaving the notice or document at a document exchange for direction to that document exchange box number; or
 - (e) where the person has a facsimile number, by transmitting the notice or document to that facsimile number.
 
 (3) However, if the person is the Attorney-General, the notice or other document must be served on, or given to, him or her by delivery in accordance with subclause (2) to, or to the office of, the Solicitor-General.
 
+(4) If a notice or any other communication is served in electronic form under subclause (2)(ba), then, unless the contrary is shown,—
+
+- (a) the notice or any other communication is served at the time the electronic communication containing the notice or communication first enters an information system outside the control of its originator; and
+- (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(5) In this regulation, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1): amended, on 21 March 2002, by [regulation 3(1)](../2002/18-human-rights-amendment-regulations-2002.md#DLM110808) of the Human Rights Amendment Regulations 2002 (SR 2002/18).
+- Regulation 3(2)(ba): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 3(3): added, on 21 March 2002, by [regulation 3(2)](../2002/18-human-rights-amendment-regulations-2002.md#DLM110808) of the Human Rights Amendment Regulations 2002 (SR 2002/18).
+- Regulation 3(4): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 3(5): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -148,7 +159,7 @@ For the purposes of [regulation 3](#DLM184876), where the person on or to whom a
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 December 1993.
 
@@ -160,13 +171,15 @@ This is a reprint of the Human Rights Regulations 1993 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51) [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
