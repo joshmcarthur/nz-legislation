@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 15 December 1994
 
@@ -4103,7 +4103,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 - (1) by the close of Monday, 15 March, no challenges have been received. The rights owner can apply to the Tribunal at any time after that, up until the close of Sunday, 4 April (end of quarantine period); or
 - (2) on Monday, 15 March, a valid challenge is received. Whether or not the challenge is rejected, the rights owner cannot apply to the Tribunal until after Monday, 29 March (last day on which challenge could be rejected) and must do so before the close of Sunday, 4 April (end of quarantine period).
 
-(2) The application must be in the prescribed form and include or be accompanied by—
+(2) The application must be in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Tribunal, and include or be accompanied by—
 
 - (a) a copy of the enforcement notice as forwarded to the rights owner; and
 - (b) evidence that the rights owner is the owner, or acts as agent for the owner, of the material in which copyright is alleged to be infringed; and
@@ -4124,6 +4124,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 <details><summary>Amendment history</summary>
 
 - Section 122J: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122J(2): amended, on 29 October 2019, by [section 6](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374141) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4131,7 +4132,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 #### 122K Notice of proceedings
 
-(1) The Tribunal must give notice of the proceedings, in the prescribed form, to the account holder and any parties that the Tribunal directs to be joined.
+(1) The Tribunal must give notice of the proceedings, in a form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Tribunal, to the account holder and any parties that the Tribunal directs to be joined.
 
 (2) The notice of proceedings must—
 
@@ -4148,6 +4149,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 <details><summary>Amendment history</summary>
 
 - Section 122K: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122K(1): amended, on 29 October 2019, by [section 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374142) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -8473,6 +8475,31 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 </details>
 
+<a id="LMS273466"></a>
+
+#### 209A Delegation by chairperson of Tribunal
+
+(1) The chairperson of the Tribunal may delegate any of the chairperson’s functions, duties, and powers to a member of the Tribunal who holds the qualifications set out in [section 206(2)(b)](#DLM346874) and the chairperson is satisfied has the necessary capability, skills, and experience to perform or exercise those functions, duties, and powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the chairperson.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 210](#DLM346879) for work undertaken in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 209A: inserted, on 29 October 2019, by [section 11](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374149) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM346879"></a>
 
 #### 210 Remuneration and travelling allowances
@@ -8847,6 +8874,49 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 <details><summary>Amendment history</summary>
 
 - Section 224A: inserted, on 14 November 2018, by [section 19](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374160) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS273473"></a>
+
+#### 224B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunal and how to commence a proceeding:
+- (b) any requirements that must be met for a proceeding:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 224B: inserted, on 29 October 2019, by [section 20](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374163) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS273482"></a>
+
+#### 224C Online publication of final written decisions
+
+(1) Every final written decision of the Tribunal must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 213(5)](#DLM346883).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the Tribunal nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Tribunal and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Section 224C: inserted, on 29 October 2019, by [section 20](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374163) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -10455,13 +10525,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 1](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838038) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735))
-
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 2](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374138)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962192)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 1](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838038) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735))
 
 [Copyright Amendment Act 2016](../2016/59-copyright-amendment-act-2016.md#DLM6944111) (2016 No 59)
 
