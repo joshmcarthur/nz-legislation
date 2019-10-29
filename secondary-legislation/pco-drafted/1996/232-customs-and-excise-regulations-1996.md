@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 29 October 2019
 
 Michael Hardie Boys, Governor General
 
@@ -5325,7 +5325,7 @@ A person **acts professionally** in relation to the person’s use of a register
 
 (1) An application for an appeal to be heard by a Customs Appeal Authority under the Act shall—
 
-- (a) be in [form 14](#DLM221670) and contain the particulars specified in that form; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with all Customs Appeal Authorities and contain the particulars specified in that form; and
 - (b) be filed in an office of the Tribunals Division of the Ministry of Justice; and
 - (c) be accompanied by a fee of $410.
 
@@ -5333,6 +5333,7 @@ A person **acts professionally** in relation to the person’s use of a register
 
 <details><summary>Amendment history</summary>
 
+- Regulation 81(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 81(1)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Regulation 81(1)(c): amended, on 1 July 2013, by [regulation 4](../2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md#DLM5183208) of the Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013 (SR 2013/211).
 
@@ -5969,65 +5970,9 @@ Signature of Customs officer:
 
 [r 81](#DLM221290)
 
-[Clause 11](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040192) of Schedule 8, Customs and Excise Act 2018
-
-###### Part 1—Appellant details
-
-Appellant's full name:
-
-of \[*address*\]:
-
-Name of legal advisor or agent:
-
-Address for service of documents:
-
-Daytime phone number: \[*area code*\] \[*telephone number*\]
-
-Fax number: \[*area code*\] \[*fax number*\]
-
-###### Part 2—Decision appealed against
-
-Name of person who made the decision appealed against \[*if known*\]:
-
-If applicable, the entry number relating to the goods in respect of which the decision appealed against was made:
-
-The Appellant hereby appeals against the decision of the chief executive of the New Zealand Customs Service dated \[*date*\] that:
-
-###### Part 3—The facts of the case
-
-The Appellant relies on the following facts in support of the appeal:
-
-###### Part 4—Grounds of appeal
-
-The following are the grounds on which the Appellant bases this appeal:
-
-###### Part 5—List of documents
-
-The Appellant relies on the following documents:
-
-Signature of Appellant or agent:
-
-Date:
-
-**This form once completed is to be sent to:**
-
-The Registrar
-
-Customs Appeal Authority
-
-Tribunals Division
-
-Ministry of Justice
-
-Box 5027
-
-WELLINGTON
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 14: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Schedule 2 form 14: amended, on 1 December 2004, by [regulation 12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Schedule 2 form 14: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Services Amendment Act 2003 (2003 No 41).
+- Schedule 2 form 14: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -6756,6 +6701,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Customs and Excise Amendment Regulations 2019](../2019/45-customs-and-excise-amendment-regulations-2019.md#LMS124770) (LI 2019/45)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118899) (LI 2018/233)
 
