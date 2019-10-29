@@ -9,9 +9,9 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 29 October 2019
 
 **Assent:** 20 August 1993
 
@@ -376,7 +376,7 @@ Consumer Products Warranties Act 1977 ss 2(a), 34 (Saskatchewan)
 
 (3) For the purpose of applying the provisions of [Part 5](#DLM312855) to the supply of gas and electricity to consumers, that Part must be applied as if gas and electricity were goods, and as if gas retailers and electricity retailers were the suppliers of those goods.
 
-(4) To avoid doubt, the guarantee provided by [section 7A](#DLM6159820) is the only guarantee provided under this Act that relates to the supply of gas (other than non-reticulated gas) or electricity by gas retailers and electricity retailers.
+(4) To avoid doubt, the guarantee provided by [section 7A](#DLM6159815) is the only guarantee provided under this Act that relates to the supply of gas (other than non-reticulated gas) or electricity by gas retailers and electricity retailers.
 
 <details><summary>Amendment history</summary>
 
@@ -1166,16 +1166,16 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - (c) direct the transfer or assignment or delivery of possession of any property exceeding $350,000 in value:
 - (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $350,000.
 
-(4) Subject to subsection (6), the Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $15,000.
+(4) The Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $30,000.
 
-(5) Subject to subsection (6), the Disputes Tribunal may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
+(5) The Disputes Tribunal may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
 
-- (a) require a person to pay an amount exceeding $15,000:
-- (b) vest any property exceeding $15,000 in value:
-- (c) direct the transfer or assignment or delivery of possession of any property exceeding $15,000 in value:
-- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $15,000.
+- (a) require a person to pay an amount exceeding $30,000:
+- (b) vest any property exceeding $30,000 in value:
+- (c) direct the transfer or assignment or delivery of possession of any property exceeding $30,000 in value:
+- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $30,000.
 
-(6) Where in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsections (4) and (5) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -1190,16 +1190,16 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - Section 47(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(3)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(4): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 47(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 47(4): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 47(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(5): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
-- Section 47(5)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 47(5)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 47(5)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 47(5)(d): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 47(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 47(6): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(5)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(5)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(5)(d): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(6): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1299,13 +1299,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-[Consumer Guarantee Amendment Act 2013](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787603) (2013 No 144)
-
-Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
+[Consumer Guarantees Amendment Act 2013](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787603) (2013 No 144)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
