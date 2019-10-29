@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 18 December 2006
 
@@ -695,11 +695,17 @@ The provisions of this Act (other than those of [sections 22(6)](#DLM403950) and
 
 (2) To add the owner of a dwellinghouse in a multi-unit complex or stand-alone complex to a claim in respect of the complex under [section 26(2)](#DLM403955), the representative must—
 
-- (a) apply to the tribunal, in writing, and in a form (if any) approved for the purpose by the chair, for its consent under [section 26(2)](#DLM403955); and
+- (a) apply to the tribunal, in writing, and in a form (if any) approved for the purpose by the chief executive of the Ministry after consultation with the chair, for its consent under [section 26(2)](#DLM403955); and
 - (b) give the tribunal a copy of a written notice from the owner—
   - (i) authorising the representative to take action (unless the person concerned is taken to be the representative under [section 21(2)](#DLM403948), in which case that kind of authorisation is not required); and
   - (ii) authorising invasive testing by an assessor relating to the owner's dwellinghouse; and
 - (c) obtain the tribunal's consent under [section 26(2)](#DLM403955).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2)(a): amended, on 29 October 2019, by [section 324](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374700) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM403957"></a>
 
@@ -1328,7 +1334,7 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 
 #### 62 How to initiate adjudication
 
-(1) A claimant initiates the adjudication of a claim by applying to the tribunal, in writing and in a form (if any) approved for the purpose by the chair, to have the claim adjudicated, and serving a copy of the application for adjudication on—
+(1) A claimant initiates the adjudication of a claim by applying to the tribunal, in writing and in a form (if any) approved for the purpose by the chief executive of the Ministry after consultation with the chair, to have the claim adjudicated, and serving a copy of the application for adjudication on—
 
 - (a) the other party or parties to the adjudication; and
 - (b) the department.
@@ -1354,6 +1360,7 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 
 <details><summary>Amendment history</summary>
 
+- Section 62(1): amended, on 29 October 2019, by [section 325](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374701) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 62(3)(c): amended, on 29 August 2007, by [section 8(a)](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967872) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 62(3)(c): amended, on 29 August 2007, by [section 8(b)](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967872) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 
@@ -2107,9 +2114,9 @@ The chair of the tribunal is responsible for making such arrangements as are pra
 
 (1) The chair may delegate to another member all or any of the chair's duties under the following sections:
 
-- (a) [section 27(2)(a)](#DLM403956) (approval of form of application for tribunal's consent under [section 26(2)](#DLM403955)):
+- (a) [section 27(2)(a)](#DLM403956) (consultation about form of application for tribunal's consent under [section 26(2)](#DLM403955)):
 - (b) [section 49](#DLM403982) (reconsideration of chief executive's decision on whether claim meets eligibility criteria):
-- (c) [section 62(1) and (3)](#DLM404104) (approval of form of application for adjudication):
+- (c) [section 62(1) and (3)](#DLM404104) (consultation about form of application for adjudication):
 - (d) [section 64](#DLM404107) (assignment of member to act as tribunal):
 - (e) [section 101(3)](#DLM404152) (presiding over tribunal):
 - (f) [section 106](#DLM404157) (manner of provision of adjudication services):
@@ -2117,7 +2124,7 @@ The chair of the tribunal is responsible for making such arrangements as are pra
 - (h) [section 114](#DLM404166) (practice directions):
 - (i) [section 117(d)](#DLM404171) (approval of manner of sending notice or other document as sufficient service or sufficient giving of it for purposes of Act or regulations):
 - (j) [section 124(2)](#DLM404178) (notification to territorial authorities for land information memorandum purposes):
-- (k) [clause 9(3)](#DLM404443) of Schedule 3 (approval of form of witness summons).
+- (k) [clause 9(3)](#DLM404443) of Schedule 3 (consultation about form of witness summons).
 
 (2) The delegation—
 
@@ -2132,6 +2139,14 @@ The chair of the tribunal is responsible for making such arrangements as are pra
 
 - (a) may perform the duties delegated in the same manner and with the same effect as if they had been conferred or imposed on the delegate directly by this Act; but
 - (b) must perform them (and may further delegate them to the extent that the delegation permits) only in accordance with any terms and conditions stated in the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1)(a): amended, on 29 October 2019, by [section 328](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 107(1)(c): amended, on 29 October 2019, by [section 328](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 107(1)(k): amended, on 29 October 2019, by [section 328](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404159"></a>
 
@@ -2256,6 +2271,49 @@ For the purpose of guiding the members and officers of the tribunal, and parties
 <details><summary>Amendment history</summary>
 
 - Section 114: amended, on 14 November 2018, by [section 331](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12066) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278882"></a>
+
+#### 114A Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the tribunal and how to commence a proceeding:
+- (b) any requirements that must be met to bring a proceeding:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 114A: inserted, on 29 October 2019, by [section 332](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374711) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278887"></a>
+
+#### 114B Online publication of final written decisions
+
+(1) Every final written decision of the tribunal must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 69(3)](#DLM404112) and [clause 14](#DLM404448) of Schedule 3.
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the tribunal nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the tribunal and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Section 114B: inserted, on 29 October 2019, by [section 332](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374711) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3708,12 +3766,13 @@ Any party to an adjudication may give and call evidence.
 
 (2) No summons under subclause (1) may be issued to a member.
 
-(3) The summons must be in a form (if any) approved for the purpose by the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
+(3) The summons must be in a form (if any) approved for the purpose by the chief executive of the Ministry of Justice after consultation with the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 9(1): replaced, on 14 November 2018, by [section 337(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule 3 clause 9(1A): inserted, on 14 November 2018, by [section 337(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 9(3): amended, on 29 October 2019, by [section 337(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3997,7 +4056,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 subpart 22 (except [sections 324](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374700), [325](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374701), [328](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374706), [332](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374711), and [337(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720))
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 22](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374697)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
