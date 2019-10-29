@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 13 August 1996
 
@@ -3534,12 +3534,6 @@ The explanatory note of an Order in Council made under [section 74(7)](#DLM39651
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2020-01-01
-
-[Fisheries (Schedule 8) Order 2018](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72472)
-
-This order is deemed revoked at the end of 2019 unless confirmed prior to that date. Confirmed with drafter to interpret “the end of 2019” as “the end of 31 December 2019”, see also s 47C(3)(d) of the Legislation Act 2012 (KB 23/08/18)
 
 <details><summary>Amendment history</summary>
 
@@ -12805,6 +12799,8 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 (5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
 
+(5A) A new notice is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act) only if the revoked notice is a disallowable instrument for the purposes of the Legislation Act 2012 under [section 303](#DLM399927) of this Act.
+
 (6) In this section, in any particular case,—
 
 **new notice** means—
@@ -12820,34 +12816,31 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 <details><summary>Amendment history</summary>
 
 - Section 302A: inserted, on 31 August 2012, by [section 5](../2012/63-fisheries-amendment-act-2012.md#DLM4444108) of the Fisheries Amendment Act 2012 (2012 No 63).
+- Section 302A(5A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
 <a id="DLM399927"></a>
 
-#### 303 Certain notices to have status of regulations
+#### 303 Application of Legislation Act 2012 to instruments given by notice in *Gazette*
 
-(1) A notice given under this Act that is required to be published in the *Gazette*—
+An instrument that is required by or under this Act to be given by notice in the *Gazette*—
 
-- (a) is a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md); and
-- (b) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), but is not a disallowable instrument for the purposes of that Act and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(2) Subsection (1) does not apply to any notice given under any of [sections 11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [16](#DLM395525), [20](#DLM395549), [60](#DLM396347), [186K](#DLM398308), [186Q](#DLM398320), [186ZE](#DLM398353), [188](#DLM398372), [265A](#DLM399341), [283](#DLM399380), [295](#DLM399399), [296P](#DLM399546), [307](#DLM399953), [341](#DLM400434), [368](#DLM400739), and [369](#DLM400746).
-
-(3) A notice given under [section 11(4)(b)(i)](#DLM395397) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-1983 No 14 [s 92A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 26
+- (a) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), unless this Act expressly provides otherwise; and
+- (b) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act) only if it is made under 1 or more of the following sections of this Act:
+  - (i) [sections 11(4)](#DLM395397), [15(5)](#DLM395524), and [16(1)](#DLM395525) (which relate to sustainability measures under [Part 3](#DLM395396)):
+  - (ii) [sections 17B(5)](#DLM395536), [18](#DLM395538), [19(5)](#DLM395540), and [33(b)](#DLM395921) (which relate to the quota management system under [Part 4](#DLM395527)):
+  - (iii) [section 113ZD(3)](#DLM397395) (which relates to high seas fishing under [Part 6A](#DLM397306)):
+  - (iv) [sections 186A(1)](#DLM397974) and [186B(1)](#DLM397977) (which relate to taiapure-local fisheries and customary fishing under [Part 9](#DLM397957)):
+  - (v) [section 186Q(4)(b)](#DLM398320) (which relates to aquaculture matters under [Part 9A](#DLM397980)):
+  - (vi) [section 192A(2)](#DLM398393) (which relates to restrictions on acquisitions of fish under [Part 10](#DLM398370)):
+  - (vii) [section 271(1)](#DLM399360) (which relates to cost recovery under [Part 14](#DLM399327)):
+  - (viii) [sections 307](#DLM399953), [312(3)](#DLM399965), and [313(1)](#DLM399967) (which relate to miscellaneous matters under [Part 16](#DLM399598)):
+  - (ix) [sections 368(6)](#DLM400739), [368A(5), 368A(8), 368A(11)](#DLM400740), and [369(6)](#DLM400746) (which relate to miscellaneous matters under [Part 17](#DLM399969)).
 
 <details><summary>Amendment history</summary>
 
-- Section 303(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 303(2): substituted, on 1 October 2004, by [section 56](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310935) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 303(2): amended, on 31 August 2012, by [section 6](../2012/63-fisheries-amendment-act-2012.md#DLM4444114) of the Fisheries Amendment Act 2012 (2012 No 63).
-- Section 303(2): amended, on 27 March 2008, by [section 7(a)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
-- Section 303(2): amended, on 27 March 2008, by [section 7(b)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
-- Section 303(2): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 303(2): amended, on 1 January 2005, by [section 18](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324318) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 303(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 303: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -18845,14 +18838,6 @@ This Act is the [Overseas Investment Act 2005](../2005/82-overseas-investment-ac
 
 ### Subpart 7 Transitional provisions and amendments to other enactments
 
-### Amendments to Fisheries Act 1996
-
-<a id="DLM3206876"></a>
-
-#### 73 New sections 56 to 58B substituted in Fisheries Act 1996
-
-*Amendment(s) incorporated in the Act(s)*.
-
 ### Transitional provisions
 
 <a id="DLM3206879"></a>
@@ -18996,6 +18981,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Overseas Investment Amendment Act 2018 (2018 No 25): [section 50](../2018/25-overseas-investment-amendment-act-2018.md#LMS47386)
 
