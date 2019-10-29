@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 29 November 1988
 
@@ -345,7 +345,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 <a id="DLM2680789"></a>
 
-#### 7C Incorporation of provisions by reference in regulations
+#### 7C Incorporation of provisions by reference in Orders in Council
 
 (1) An Order in Council made under [section 9](#DLM137087) or [10](#DLM137091) may incorporate by reference any provisions set out in—
 
@@ -365,6 +365,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 <details><summary>Amendment history</summary>
 
 - Section 7C: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7C heading: amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -422,15 +423,22 @@ An amendment to, or replacement of, provisions incorporated under [section 7C](#
 
 <a id="DLM2680793"></a>
 
-#### 7G Application of Legislation Act 2012
+#### 7G Application of Legislation Act 2012 to provisions incorporated by reference: publication and disallowance
 
-(1) An Order in Council that incorporates material by reference under [section 7C](#DLM2680789), or amends or replaces such an order, is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to—
 
-(2) However, material incorporated by reference under [section 7C](#DLM2680789) does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) provisions incorporated by reference under [section 7C](#DLM2680789) of this Act; or
+- (b) an amendment to, or replacement of, those provisions.
+
+(2) [Subpart 1 of Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 applies to an Order in Council that incorporates provisions under [section 7C](#DLM2680789) of this Act.
+
+(3) However, material incorporated by reference under [section 7C](#DLM2680789) of this Act does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+(4) This section must be treated as applying on and from 5 August 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 7G: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 7G: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -505,7 +513,7 @@ the appropriate rate of duty or exemption specified in Part 2.
 (1) The chief executive must—
 
 - (a) ensure that copies of the documents referred to in subsection (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (b) ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places specified in a notice given under subsection (5).
 
 (2) The documents are—
 
@@ -530,11 +538,14 @@ Examples of other information are—
 - details of prohibited imports:
 - tables explaining the correlation between former and current Tariff items.
 
+(5) The chief executive must give notice in the *Gazette* stating that copies of the documents referred to in subsection (2) can (in accordance with subsection (1)(b)) be purchased at specified places.
+
 <details><summary>Amendment history</summary>
 
 - Section 9B: inserted, on 1 January 2010, by [section 8](../2009/62-tariff-amendment-act-2009.md#DLM2584126) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 9B(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9B(1)(b): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 9B(4) example: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 9B(5): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -542,12 +553,15 @@ Examples of other information are—
 
 #### 9C Application of Legislation Act 2012
 
-Orders in Council amending or modifying the Tariff made under [section 9](#DLM137087) or [10](#DLM137091) on or after the date on which [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 comes into force are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Orders in Council amending or modifying the Tariff made under [section 9](#DLM137087) or [10](#DLM137091)—
+
+- (a) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 9B](#DLM2681030) of this Act); and
+- (c) are not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Section 9C: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 9C: amended, on 5 December 2013, by [section 4](../2013/135-tariff-amendment-act-2013.md#DLM5627908) of the Tariff Amendment Act 2013 (2013 No 135).
+- Section 9C: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -1200,6 +1214,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 8](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838393) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41))
@@ -1211,8 +1227,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 [Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485202) (2015 No 88)
 
 [Tariff Amendment Act 2015](../2015/36-tariff-amendment-act-2015.md#DLM6404914) (2015 No 36)
-
-[Tariff Amendment Act 2013](../2013/135-tariff-amendment-act-2013.md#DLM5627900) (2013 No 135)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
