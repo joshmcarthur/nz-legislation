@@ -10,9 +10,9 @@ gazetted: "2002-02-21"
 
 # Human Rights Review Tribunal Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2003-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2003
+**Version as at:** 29 October 2019
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of February 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -54,11 +54,6 @@ These regulations come into force on 21 March 2002.
 
 **Act** means the [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md#DLM304211)
 
-**Chairperson**—
-
-- (a) means the Chairperson of the Tribunal; and
-- (b) includes a Deputy Chairperson who is for the time being acting, under [section 102](../../../act/public/1993/82-human-rights-act-1993.md#DLM305404) of the Act, for the Chairperson of the Tribunal
-
 **Commission** means the Human Rights Commission continued by [section 4](../../../act/public/1993/82-human-rights-act-1993.md#DLM304269) of the Act
 
 **Director of Human Rights Proceedings** means the Director of Human Rights Proceedings or alternate Director of Human Rights Proceedings appointed under [section 20A](../../../act/public/1993/82-human-rights-act-1993.md#DLM304432) of the Act
@@ -81,13 +76,15 @@ These regulations come into force on 21 March 2002.
 
 **Tribunal** means the Human Rights Review Tribunal continued by [section 93](../../../act/public/1993/82-human-rights-act-1993.md#DLM304983) of the Act.
 
-(2) Whenever there are 2 Chairpersons of the Tribunal, every reference in these regulations to “the Chairperson” must be read as a reference to either Chairperson.
+(2) *\[Revoked\]*
 
 SR 1996/226 r 2
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **Chairperson**: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 3(1) **Secretary**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Regulation 3(2): revoked, on 29 October 2019, by [regulation 4](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256111) of the Human Rights Review Tribunal Amendment Regulations 2019 (LI 2019/227).
 
 </details>
 
@@ -111,21 +108,18 @@ SR 1996/226 r 3
 
 #### 5 Commencement of proceedings
 
-(1) Proceedings are commenced by filing a form—
+(1) A proceeding described in the first column of the table in [regulation 6](#DLM110842) is commenced by an application being filed by, or on behalf of, the person, persons, or body described in the second column of the table opposite the description of the proceeding.
 
-- (a) approved for the purpose by the Tribunal; and
-- (b) provided by the chief executive of the Ministry of Justice.
+(2) An application must be—
 
-(2) The form must be filed in the office of the Tribunals Division of the Ministry of Justice in Wellington.
+- (a) made on an approved form; and
+- (b) filed with the Ministry of Justice.
 
-(3) The form must be completed and filed by, or on behalf of, the person or persons or body bringing the proceedings, as specified in column 2 of the table in [regulation 6](#DLM110842).
-
-SR 1996/226 r 4
+(3) In this regulation, **approved form** means a form approved by the chief executive of the Ministry of Justice after consultation with the Chairperson of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1)(b): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Regulation 5(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Regulation 5: replaced, on 29 October 2019 (after being amended by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 on this date), by [regulation 5](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256114) of the Human Rights Review Tribunal Amendment Regulations 2019 (LI 2019/227).
 
 </details>
 
@@ -133,7 +127,7 @@ SR 1996/226 r 4
 
 #### 6 Person or body bringing proceedings
 
-The table referred to in [regulation 5(3)](#DLM110841) is as follows:
+The table referred to in [regulation 5(1)](#DLM110841) is as follows:
 
 | **Proceedings** | **Person or body bringing them** |
 | --- | --- |
@@ -154,6 +148,12 @@ The table referred to in [regulation 5(3)](#DLM110841) is as follows:
 | Under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 | the aggrieved individual |
 | Under [section 50](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334107) of the Health and Disability Commissioner Act 1994 | the Director of Proceedings |
 | Under [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994 | the aggrieved person |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 29 October 2019, by [regulation 6](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256115) of the Human Rights Review Tribunal Amendment Regulations 2019 (LI 2019/227).
+
+</details>
 
 ### Informal applications
 
@@ -223,13 +223,18 @@ SR 1996/226 r 5(3)
 
 #### 12 Notice of proceedings
 
-As soon as practicable after proceedings have been commenced, the Secretary must,—
+As soon as practicable after proceedings have been commenced,—
 
-- (a) refer the proceedings to the Chairperson for determination by the Tribunal; and
-- (b) cause to be served on the defendant a notice of the kind described in [regulation 13](#DLM110852); and
-- (c) if the proceedings are of a kind referred to in column 1 of the table in [regulation 14](13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md#DLM109362), cause to be served on the persons or bodies referred to in column 2 of that table in the same row as the reference to the proceedings, a notice informing those persons or bodies of the proceedings.
+- (a) the Secretary must refer the proceedings to the Chairperson of the Tribunal for determination:
+- (b) the applicant must—
+  - (i) ensure that a notice of the kind described in [regulation 13](#DLM110852) is served on the defendant; and
+  - (ii) if the proceedings are of a kind referred to in the first column of the table in [regulation 14](#DLM110853), ensure that a notice of the proceedings is served on the persons or bodies referred to in the second column of that table in the same row as the reference to the kind of proceedings.
 
-SR 1996/226 r 6
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM110852"></a>
 
@@ -239,18 +244,24 @@ The notice referred to in [regulation 12(b)](#DLM110851) must—
 
 - (a) inform the defendant of the proceedings; and
 - (b) state the place for the filing of a statement of reply and the time within which the statement of reply is required, by or under [regulation 15(1) or (2)](#DLM110856), to be filed; and
-- (c) warn the defendant that, if the statement of reply is not filed within the time required by or under [regulation 15(1) or (2)](#DLM110856), the Tribunal or the Chairperson may proceed at once to fix a time and place for the hearing of the proceedings; and
+- (c) warn the defendant that, if the statement of reply is not filed within the time required by or under [regulation 15(1) or (2)](#DLM110856), the Tribunal or the Chairperson or a Deputy Chairperson may proceed at once to fix a time and place for the hearing of the proceedings; and
 - (d) warn the defendant that the Tribunal may refuse to hear the defendant if, by the time of the hearing, the defendant—
   - (i) has not filed a statement of reply within the time required by or under [regulation 15(1) or (2)](#DLM110856), or in accordance with leave of the Tribunal granted under regulation 15(3); and
   - (ii) has not applied for the leave of the Tribunal, under [regulation 15(3)](#DLM110856), to file a statement of reply outside the time required by or under regulation 15(1) or (2).
 
 SR 1996/226 r 6(b)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(c): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM110853"></a>
 
 #### 14 Other persons or bodies to be notified of proceedings
 
-The table referred to in [regulation 12(c)](#DLM110851) is as follows:
+The table referred to in [regulation 12(b)(ii)](#DLM110851) is as follows:
 
 | **Proceedings** | **Person or bodies to be served** |
 | --- | --- |
@@ -275,10 +286,10 @@ SR 1996/226 r 6(c)
 
 (1) A defendant who intends to defend the proceedings—
 
-- (a) must, within 30 days after the day on which the notice of proceedings is served on the defendant, file in the office of the Tribunals Division of the Ministry of Justice in Wellington a statement of reply to the plaintiff's claim; and
+- (a) must, within 22 working days after the day on which the notice of proceeding is served on the defendant, file with the Ministry of Justice a statement of reply to the plaintiff’s claim;
 - (b) must serve a copy of the statement of reply on the plaintiff and any other party.
 
-(2) Despite subclause (1), in proceedings involving an alleged breach of information privacy principle 6 (set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) of the Privacy Act 1993, the Chairperson may shorten the time for the filing of a statement of reply if, on an application for the purpose by the plaintiff in the proceedings, the Chairperson is satisfied that the urgency of the case requires the Chairperson to do so.
+(2) Despite subclause (1), in proceedings involving an alleged breach of information privacy principle 6 (set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) of the Privacy Act 1993, the Chairperson or a Deputy Chairperson may shorten the time for the filing of a statement of reply if, on an application for the purpose by the plaintiff in the proceedings, the Chairperson or a Deputy Chairperson is satisfied that the urgency of the case requires the Chairperson or a Deputy Chairperson to do so.
 
 (3) A defendant who fails to file a statement of reply within the time required by or under subclause (1) or (2) may do so only with the leave of the Tribunal.
 
@@ -288,7 +299,8 @@ SR 1996/226 r 7
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1)(a): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Regulation 15(1)(a): replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 15(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -296,12 +308,12 @@ SR 1996/226 r 7
 
 #### 16 Conduct of proceedings: power to give directions, etc
 
-(1) Subject to decisions of the Tribunal, the Chairperson may give any directions and do any other things—
+(1) Subject to decisions of the Tribunal, the Chairperson or a Deputy Chairperson may give any directions and do any other things—
 
 - (a) that are necessary or desirable for the proceedings to be heard, determined, or otherwise dealt with, as fairly, efficiently, simply, and speedily as is consistent with justice; and
 - (b) that are not inconsistent with the Act or, as the case requires, the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or the [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), or with these regulations.
 
-(2) For example, the Chairperson may direct that separate proceedings be heard, determined, or otherwise dealt with, together, if—
+(2) For example, the Chairperson or a Deputy Chairperson may direct that separate proceedings be heard, determined, or otherwise dealt with, together, if—
 
 - (a) they are proceedings under provisions specified in different paragraphs of subclause (3); and
 - (b) they relate to the same defendant (whether or not any or all of them also relate to any other person); and
@@ -315,11 +327,18 @@ SR 1996/226 r 7
 
 SR 1996/226 r 8
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 16(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM110858"></a>
 
 #### 17 Meeting of parties before any hearing
 
-(1) Before the hearing of any proceedings, the Chairperson may convene a meeting of the parties to the proceedings—
+(1) Before the hearing of any proceedings, the Chairperson or a Deputy Chairperson may convene a meeting of the parties to the proceedings—
 
 - (a) to ascertain, if possible, the issues in dispute between the parties to the proceedings; and
 - (b) to determine whether or not it is necessary or desirable to give directions or do other things, under [regulation 16](#DLM110857); and
@@ -327,7 +346,7 @@ SR 1996/226 r 8
 
 (2) Every person who has a right to appear in those proceedings, under any provision (for example, under [section 92G](../../../act/public/1993/82-human-rights-act-1993.md#DLM304933) or [section 92H](../../../act/public/1993/82-human-rights-act-1993.md#DLM304936)) of the Act or, as the case requires, under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 or [section 55](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334118) of the Health and Disability Commissioner Act 1994, may also attend the meeting.
 
-(3) The meeting must be presided over by the Chairperson.
+(3) The meeting must be presided over by the Chairperson or a Deputy Chairperson.
 
 (4) A record must be made of every decision made at the meeting, and a copy of the record must be provided to—
 
@@ -336,11 +355,18 @@ SR 1996/226 r 8
 
 SR 1996/226 r 9
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 17(3): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM110859"></a>
 
 #### 18 Time and place of hearing
 
-(1) The Tribunal or the Chairperson must fix a time and place for the hearing of the proceedings.
+(1) The Tribunal or the Chairperson or a Deputy Chairperson must fix a time and place for the hearing of the proceedings.
 
 (2) The Secretary must cause a notice stating the time and place fixed to be served—
 
@@ -357,6 +383,12 @@ SR 1996/226 r 9
   - (ii) the Health and Disability Commissioner.
 
 SR 1996/226 r 10
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Hearing and decision
 
@@ -424,53 +456,28 @@ The Complaints Review Tribunal Regulations 1996 (SR 1996/226) are consequentiall
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 February 2002.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Human Rights Review Tribunal Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Rights Review Tribunal Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Human Rights Review Tribunal Amendment Regulations 2019](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256104) (LI 2019/227)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
