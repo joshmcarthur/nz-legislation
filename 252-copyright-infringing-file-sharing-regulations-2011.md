@@ -10,7 +10,9 @@ gazetted: "2011-07-21"
 
 # Copyright (Infringing File Sharing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/252/en/2011-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/252/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 October 2019
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 18th day of July 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 234](../../../act/public/1994/143-copyright-act-1994.md#DLM347113) of the Copyright Act 1994, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [section 234](../../../act/public/1994/143-copyright-act-1994.md#DLM347113) of the [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md#DLM345633), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -48,12 +56,12 @@ These regulations come into force on 1 September 2011.
 
 **response notice** means a notice sent by a rights owner, via an IPAP, to an account holder in response to a challenge by the account holder to an infringement notice
 
-**rights owner notice** means a notice, referred to in section 122C of the Act, that—
+**rights owner notice** means a notice, referred to in [section 122C](../../../act/public/1994/143-copyright-act-1994.md#DLM3976083) of the Act, that—
 
 - (a) is provided by a rights owner to an IPAP; and
 - (b) sets out all the alleged infringements against the copyright of the rights owner that occurred at a single IP address during a single day.
 
-(2) Terms that are defined in section 122A of the Act and that are used, but not defined, in these regulations have the meanings given to them by section 122A of the Act.
+(2) Terms that are defined in [section 122A](../../../act/public/1994/143-copyright-act-1994.md#DLM3976056) of the Act and that are used, but not defined, in these regulations have the meanings given to them by section 122A of the Act.
 
 ### Notices
 
@@ -86,13 +94,13 @@ These regulations come into force on 1 September 2011.
 
 (5) If an IPAP specifies a process by which rights owners can provide rights owner notices to the IPAP, then as long as that process is consistent with the Act and these regulations, rights owners must comply with the process specified by the IPAP, unless otherwise agreed by the IPAP.
 
-(6) An IPAP may ignore, for the purposes of its obligations under section 122C of the Act, any IP addresses identified in a rights owner notice that are not IP addresses that the IPAP allocates, or allocated at the relevant time, and the IPAP is not required (despite section 122T(2)(a) of the Act) to retain any information relating to those IP addresses.
+(6) An IPAP may ignore, for the purposes of its obligations under [section 122C](../../../act/public/1994/143-copyright-act-1994.md#DLM3976083) of the Act, any IP addresses identified in a rights owner notice that are not IP addresses that the IPAP allocates, or allocated at the relevant time, and the IPAP is not required (despite [section 122T(2)(a)](../../../act/public/1994/143-copyright-act-1994.md#DLM3976102) of the Act) to retain any information relating to those IP addresses.
 
 <a id="DLM3886638"></a>
 
 #### 5 Infringement notices
 
-(1) Every infringement notice sent to an account holder concerning an alleged infringement must, in addition to complying with the requirements of sections 122C to 122F of the Act, set out or include the following:
+(1) Every infringement notice sent to an account holder concerning an alleged infringement must, in addition to complying with the requirements of [sections 122C to 122F](../../../act/public/1994/143-copyright-act-1994.md#DLM3976083) of the Act, set out or include the following:
 
 - (a) in relation to each alleged infringement identified in the notice, all the details specified in [regulation 4(2)](#DLM3886606):
 - (b) an infringement notice number:
@@ -127,7 +135,7 @@ These regulations come into force on 1 September 2011.
 
 #### 7 Maximum fee that IPAPs may charge rights owners
 
-The maximum amount that an IPAP may charge a rights owner for performing the functions required of the IPAP under sections 122A to 122T of the Act is $25 per rights owner notice sent to the IPAP.
+The maximum amount that an IPAP may charge a rights owner for performing the functions required of the IPAP under [sections 122A to 122T](../../../act/public/1994/143-copyright-act-1994.md#DLM3976056) of the Act is $25 per rights owner notice sent to the IPAP.
 
 ### Applications to Copyright Tribunal for orders
 
@@ -135,19 +143,27 @@ The maximum amount that an IPAP may charge a rights owner for performing the fun
 
 #### 8 Application fees
 
-The fee payable in respect of an application for an order under section 122O of the Act is $200.
+The fee payable in respect of an application for an order under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act is $200.
 
 <a id="DLM3886612"></a>
 
-#### 9 Application form
+#### 9 Application forms
 
-An application by a rights owner for an order under section 122O of the Act must be made in form 2 as set out in the [Schedule](#DLM3886602).
+(1) An application by a rights owner under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act must be made in a form approved by the chief executive of the Ministry of Justice.
+
+(2) The chief executive of the Ministry of Justice must consult the chairperson of the tribunal before approving a form under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3886643"></a>
 
 #### 10 Right to withdraw application
 
-(1) Any person who has applied to the Tribunal for an order under section 122O of the Act may withdraw the application at any time before the Tribunal makes the order.
+(1) Any person who has applied to the Tribunal for an order under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act may withdraw the application at any time before the Tribunal makes the order.
 
 (2) No part of the application fee is refundable if a person withdraws an application.
 
@@ -155,7 +171,7 @@ An application by a rights owner for an order under section 122O of the Act must
 
 #### 11 Single member may determine application on papers
 
-If an application for an order under section 122O of the Act is to be determined on the papers, the application may be determined by any 1 or more of the Tribunal members acting as the Tribunal.
+If an application for an order under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act is to be determined on the papers, the application may be determined by any 1 or more of the Tribunal members acting as the Tribunal.
 
 ### Amount of Tribunal awards
 
@@ -163,12 +179,12 @@ If an application for an order under section 122O of the Act is to be determined
 
 #### 12 Calculation of sums payable under section 122O of the Act
 
-(1) The sum that the Tribunal may order an account holder to pay under section 122O of the Act is the lesser of—
+(1) The sum that the Tribunal may order an account holder to pay under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act is the lesser of—
 
 - (a) the sum of the amounts referred to in subclause (2)(a) to (d); and
 - (b) $15,000.
 
-(2) If the Tribunal orders an account holder, under section 122O of the Act, to pay a rights owner a sum, the Tribunal must determine the following:
+(2) If the Tribunal orders an account holder, under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act, to pay a rights owner a sum, the Tribunal must determine the following:
 
 - (a) for each work in which the Tribunal is satisfied that copyright has been infringed at the IP address of the account holder,—
   - (i) if the work was legally available for purchase in electronic form at the time of the infringement, the reasonable cost of purchasing the work in electronic form at that time; or
@@ -220,97 +236,32 @@ In order for a challenge to be valid, it must be received by the IPAP no later t
 
 [r 9](#DLM3886612)
 
-###### Applicant
+<details><summary>Amendment history</summary>
 
-Name of applicant:
+- Schedule form 2: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-Contact details of applicant:
-
-Address for service of applicant:
-
-###### Evidence of ownership
-
-If the applicant is the owner of copyright in a work that is alleged to have been infringed, evidence of that ownership:
-
-***or***
-
-If the applicant is not the owner of copyright in a work that is alleged to have been infringed, evidence that the applicant is acting as agent for the owner of that copyright:
-
-###### Representative
-
-If the applicant is the representative of either the owner of the copyright or the agent of the owner,—
-
-- the name of the representative:
-- contact details of the representative:
-- an address for service of the representative:
-
-###### Enforcement notice
-
-Notice number of the enforcement notice to which the application relates:
-
-Name of the IPAP that sent the enforcement notice:
-
-Date of the enforcement notice:
-
-###### Challenges to enforcement notice
-
-Have you received any challenges to the enforcement notice or any preceding detection or warning notice? Yes/No.
-
-*If yes, attach copies of the challenges and any responses.*
-
-###### Infringement
-
-Infringements to which this application relates:
-
-###### Amount claimed
-
-Amount claimed in respect of each of those infringements, in accordance with [regulation 12(2)(a)](#DLM3886616):
-
-The total fee or fees paid by the applicant to the IPAP in respect of those infringements:
-
-Application fee paid by the applicant to the Tribunal:
-
-Any other amount claimed by the applicant:
-
-\[*If the applicant is claiming any other amount, set out the basis for that claim.*\]
-
-Total amount that the applicant is seeking from the account holder (which must be no more than $15,000):
-
-Date:
-
-Signature:
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3886649"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 September 2011, prescribe matters relevant to the Copyright (Infringing File Sharing) Amendment Act 2011, which also comes into force on that date. That Act inserted into the [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md#DLM345633) (the **Act**) a special regime for enabling copyright owners to take enforcement action against people who illegally share copyright works via the Internet.
-
-The regulations—
-
-- set out the matters that must be included in the notice to be sent from rights owners to Internet protocol address providers (**IPAPs**). This notice is called a **rights owner notice**. Each rights owner notice must identify all the alleged infringements against the rights owner's copyright that occurred at a single IP address during a single day:
-- describe the content of infringement notices. These requirements are additional to the requirements set out in the Act:
-- prescribe the form of the challenge notice, which is the notice that an account holder may send to a rights owner, via an IPAP, to challenge an infringement notice.
-
-The regulations prescribe that the maximum fee that an IPAP may charge a rights owner for a rights owner notice is $25 per notice.
-
-In relation to applications by rights owners to the Copyright Tribunal to enforce infringement notices, the regulations prescribe the application fee as $200. The regulations also prescribe the form of the application and set out certain other procedural matters.
-
-The manner of calculating the amount that the Tribunal may award under section 122O of the Act is set out in [regulation 12](#DLM3886616). The [Act](../../../act/public/1994/143-copyright-act-1994.md#DLM345633) provides that the amount awarded must not exceed $15,000. The regulations require the Tribunal to identify the various components of the award, which are—
-
-- the cost of each infringement, as determined in accordance with the regulations; and
-- the fees paid by the rights owner to the IPAP in respect of those infringements; and
-- the application fee paid by the rights owner to the Tribunal; and
-- any amount the Tribunal considers appropriate as a deterrent against further offending.
-
-These components (except the last) must be identified by the applicant in the application form. If the total of these amounts in greater than $15,000, the Tribunal may award only the maximum of $15,000.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 July 2011.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Copyright (Infringing File Sharing) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
