@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 11 April 2011
 
@@ -1809,6 +1809,37 @@ On receipt of an application for review, the chairperson of the Tribunal—
 
 2000 No 42 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
+<a id="LMS278403"></a>
+
+#### 55A Procedure
+
+(1) The Tribunal may regulate its procedures as it sees fit, subject to this Act, any regulations made under it, and any practice notes issued under [section 65(2)(b)](#DLM3142894).
+
+(2) Forms for use in the Tribunal may be approved by the chief executive of the Ministry after consulting the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, on 29 October 2019, by [section 138](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374381) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278448"></a>
+
+#### 55B Tribunal may strike out application for review
+
+The Tribunal may strike out, in whole or in part, an application for review if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+<details><summary>Amendment history</summary>
+
+- Section 55B: inserted, on 29 October 2019, by [section 138](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374381) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM3142883"></a>
 
 #### 56 Determination of review
@@ -1843,6 +1874,22 @@ On receipt of an application for review, the chairperson of the Tribunal—
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 14 November 2018, by [section 139](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374384) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278407"></a>
+
+#### 57B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry:
+
+- (a) information about the purpose of the Tribunal and how to bring proceedings:
+- (b) any requirements that must be met to bring proceedings:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 29 October 2019, by [section 140](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374386) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2407,6 +2454,46 @@ The Review Authority may strike out, in whole or in part, a review if satisfied 
 <details><summary>Amendment history</summary>
 
 - Section 87D: inserted, on 14 November 2018, by [section 148](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374398) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278426"></a>
+
+#### 87E Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry:
+
+- (a) information about the purpose of the Review Authority and how to bring proceedings:
+- (b) any requirements that must be met to bring proceedings:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 87E: inserted, on 29 October 2019, by [section 149](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374401) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278450"></a>
+
+#### 87F Online publication of final written decisions
+
+(1) Every final written decision of the Review Authority must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 86A](#LMS137076).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the Review Authority nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Review Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 87F: inserted, on 29 October 2019, by [section 149](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374401) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3853,11 +3940,14 @@ Civil proceedings may not be brought against any person who supplies information
 
 #### 25 Procedure
 
-The Review Authority may regulate his or her procedure as he or she thinks fit, subject to this Act, any regulations made under it, and any practice notes issued under [section 87D](#LMS137154).
+(1) The Review Authority may regulate his or her procedure as he or she thinks fit, subject to this Act, any regulations made under it, and any practice notes issued under [section 87D](#LMS137154).
+
+(2) Forms for use by the Review Authority may be approved by the chief executive of the Ministry after consulting the Review Authority.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 25: replaced, on 14 November 2018, by [section 152(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 25(2): inserted, on 29 October 2019, by [section 152(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
