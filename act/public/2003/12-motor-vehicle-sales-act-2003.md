@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 9 April 2003
 
@@ -2892,11 +2892,14 @@ The Crown is not liable to make a payment to, or otherwise compensate, any perso
 
 #### 1 Procedure generally
 
-Except as otherwise provided in this Act and subject to the rules of natural justice and any practice notes issued under [clause 17](#LMS135012), the procedure of a Disputes Tribunal is to be the procedure that the adjudicator thinks fit.
+(1) Except as otherwise provided in this Act and subject to the rules of natural justice and any practice notes issued under [clause 17](#LMS135012), the procedure of a Disputes Tribunal is to be the procedure that the adjudicator thinks fit.
+
+(2) Forms for use in the Disputes Tribunals may be approved by the chief executive of the Ministry of Justice after consulting all the adjudicators.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1: amended, on 14 November 2018, by [section 171(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 1(1): amended, on 14 November 2018, by [section 171(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 1(2): inserted, on 29 October 2019, by [section 171(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2948,7 +2951,13 @@ An adjudicator is responsible for making any arrangements that are practicable t
 
 #### 4 Filing of applications
 
-Proceedings before the Disputes Tribunal must be commenced by the filing of an application in the prescribed form, together with the prescribed filing fee (if any), at the office of the Disputes Tribunal.
+Proceedings before the Disputes Tribunal must be commenced by the filing of an application in a form approved by the chief executive of the Ministry of Justice after consultation with all adjudicators, together with the prescribed filing fee (if any), at the office of the Disputes Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: amended, on 29 October 2019, by [section 171(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM188983"></a>
 
@@ -3116,15 +3125,33 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 </details>
 
+<a id="LMS279668"></a>
+
+#### 9D Summons to witness
+
+(1) A Disputes Tribunal may, on its own initiative or at the request of a party, by a summons in a form approved by the chief executive of the Ministry after consulting all the adjudicators, summon any person—
+
+- (a) to attend before the Tribunal at the time and place specified in the summons; and
+- (b) to give evidence in the proceedings; and
+- (c) to produce to the Tribunal any documents in that person’s possession or control that are specified in the summons.
+
+(2) The power to issue a witness summons may be exercised by a Disputes Tribunal, an adjudicator, or any officer of a Tribunal purporting to act at the direction or with the authority of the Tribunal or an adjudicator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9D: inserted, on 29 October 2019, by [section 171(9)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="LMS134993"></a>
 
 #### 9E Service of summons
 
-(1) Every summons issued under clause 9D must be served on the person to whom it is directed, either by personally delivering it to that person or, if that person refuses to accept it, by bringing it to that person’s attention, within a reasonable time before the time specified in the summons for that person’s attendance.
+(1) Every summons issued under [clause 9D](#LMS279668) must be served on the person to whom it is directed, either by personally delivering it to that person or, if that person refuses to accept it, by bringing it to that person’s attention, within a reasonable time before the time specified in the summons for that person’s attendance.
 
 (2) There must be paid or tendered to the witness at the time of service of the summons, or at any other reasonable time before the time at which the witness’s attendance is required, the sum that the Registrar estimates to be payable to the witness under [clause 9G](#LMS135010) for allowances and travelling expenses (but not for fees).
 
-(3) A witness is not obliged to comply with a summons issued under clause 9D unless the sum specified in subclause (2) is paid or tendered to the witness in accordance with that subclause.
+(3) A witness is not obliged to comply with a summons issued under [clause 9D](#LMS279668) unless the sum specified in subclause (2) is paid or tendered to the witness in accordance with that subclause.
 
 <details><summary>Amendment history</summary>
 
@@ -3136,7 +3163,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 #### 9F Obligation on witness to attend extends to adjourned proceedings
 
-(1) The obligation on a witness summoned under clause 9D to attend any proceedings extends to any time and place to which the proceedings are adjourned, but only if [clause 9E(2)](#LMS134993) has first been complied with in respect of each subsequent attendance.
+(1) The obligation on a witness summoned under [clause 9D](#LMS279668) to attend any proceedings extends to any time and place to which the proceedings are adjourned, but only if [clause 9E(2)](#LMS134993) has first been complied with in respect of each subsequent attendance.
 
 (2) A Disputes Tribunal or an adjudicator may excuse a witness from any further attendance.
 
@@ -3166,7 +3193,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (1) A person commits an offence if the person—
 
-- (a) has been served with a summons issued under clause 9D; and
+- (a) has been served with a summons issued under [clause 9D](#LMS279668); and
 - (b) has been paid or tendered witness expenses in accordance with [clause 9G](#LMS135010); and
 - (c) fails without sufficient cause to comply with the directions of the summons or with the requirements of [clause 9F](#LMS135009) in respect of the summons.
 
@@ -3180,7 +3207,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (3) The penalty for an offence against this clause is set out in [section 116A](#LMS134943).
 
-(4) The payment of a fine does not release a person from any liability under any other action for failing to comply with the directions of a summons issued under clause 9D.
+(4) The payment of a fine does not release a person from any liability under any other action for failing to comply with the directions of a summons issued under [clause 9D](#LMS279668).
 
 <details><summary>Amendment history</summary>
 
@@ -3346,6 +3373,22 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 17: inserted, on 14 November 2018, by [section 171(12)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS279670"></a>
+
+#### 18 Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of Disputes Tribunals and how to commence a claim:
+- (b) any requirements that must be met to bring a claim:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 29 October 2019, by [section 171(13)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
