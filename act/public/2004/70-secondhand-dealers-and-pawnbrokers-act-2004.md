@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 6 July 2004
 
@@ -223,11 +223,11 @@ This Act binds the Crown.
 
 (2) Every application must be—
 
-- (a) in a form approved by the Licensing Authority; and
+- (a) in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 - (b) *\[Repealed\]*
 - (c) accompanied by any prescribed fee.
 
-(3) An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
+(3) An application by an individual must be accompanied by a photograph of the applicant, authenticated in the prescribed manner, and must include the following information:
 
 - (a) the applicant’s full name, residential address, and date of birth:
 - (b) the name under which the applicant engages in business:
@@ -248,8 +248,10 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(2)(a): amended, on 29 October 2019, by [section 276(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(b): repealed, on 14 November 2018, by [section 276(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(c): amended, on 14 November 2018, by [section 276(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(3): amended, on 29 October 2019, by [section 276(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -293,10 +295,19 @@ This Act binds the Crown.
 
 (4) For the purpose of checking whether or not a company is disqualified from holding a licence, a Licensing Authority may seek information about the company’s criminal convictions.
 
+(5) Despite subsection (3)(a), if the relevant conviction is for a minor offence, a Licensing Authority may waive the company’s disqualification and issue a licence to the company if the Authority is satisfied, on the basis of written material before him or her, that there are special reasons why the company should not be disqualified taking into account—
+
+- (a) the character, circumstances, and background of every person concerned in the management of the company; and
+- (b) the nature of the offence.
+
+(6) In this section, **minor offence** means an offence that is, or the consequences of which are, minor in nature.
+
 <details><summary>Amendment history</summary>
 
 - Section 10(1): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(4): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(5): inserted, on 29 October 2019, by [section 277](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374611) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(6): inserted, on 29 October 2019, by [section 277](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374611) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -377,9 +388,9 @@ If a Licensing Authority declines an application, he or she must immediately not
 
 <a id="DLM305180"></a>
 
-#### 16 Cancellation of licences
+#### 16 Cancellation or suspension of licences
 
-(1) A Licensing Authority must cancel a licence,—
+(1) A Licensing Authority must cancel or suspend a licence,—
 
 - (a) in the case of a licence held by an individual, if the licence holder ceases to be eligible to hold a certificate; or
 - (b) in the case of a licence held by a company,—
@@ -397,7 +408,15 @@ If a Licensing Authority declines an application, he or she must immediately not
   - (i) the Licensing Authority, has not yet determined whether or not the person is eligible to hold a certificate; or
   - (ii) the Licensing Authority has advised the company, in writing, that the person is not eligible to hold a certificate, but less than 2 weeks has elapsed since the advice was sent.
 
-(4) A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
+(3A) If a Licensing Authority suspends a certificate,—
+
+- (a) the suspension must be for an initial fixed period of not more than 3 months; and
+- (b) at the end of that period, the Authority must, if, following the final determination of the complaint, he or she thinks it is appropriate,—
+  - (i) extend the suspension for a further period specified by the Authority; or
+  - (ii) lift the suspension; or
+  - (iii) cancel the certificate.
+
+(4) A cancellation or suspension must be in writing, with reasons, and state the date on which the cancellation or suspension takes effect.
 
 (5) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled licence, and every certified copy of it, to a Licensing Authority immediately upon cancellation of the licence.
 
@@ -405,9 +424,14 @@ If a Licensing Authority declines an application, he or she must immediately not
 
 <details><summary>Amendment history</summary>
 
+- Section 16 heading: amended, on 29 October 2019, by [section 279(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374614) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(1): amended, on 29 October 2019, by [section 279(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374614) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(1): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(2): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(3): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(3A): inserted, on 29 October 2019, by [section 279(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374614) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(4): amended, on 29 October 2019, by [section 279(4)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374614) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(4): amended, on 29 October 2019, by [section 279(4)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374614) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(5): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -418,6 +442,11 @@ If a Licensing Authority declines an application, he or she must immediately not
 #### 17 Updating licence information
 
 (1) If any of the details that were included on the licence application change (for example, new places of business are added or a person concerned in the management of the company leaves), the licence holder must immediately advise a Licensing Authority of the change.
+
+(1A) The advice must be—
+
+- (a) in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
+- (b) accompanied by any prescribed fee.
 
 (2) On receiving advice under subsection (1), a Licensing Authority must, if those details are reflected on the licence that has been issued, issue an amended licence (and certified copies, if applicable). An amended licence is not a new or renewed licence.
 
@@ -430,6 +459,7 @@ If a Licensing Authority declines an application, he or she must immediately not
 <details><summary>Amendment history</summary>
 
 - Section 17(1): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 17(1A): inserted, on 29 October 2019, by [section 280](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374615) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 17(2): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 17(3): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -511,12 +541,12 @@ If a Licensing Authority declines an application, he or she must immediately not
 
 (1) An application for a certificate must—
 
-- (a) be made to the Licensing Authority on a form approved by the Licensing Authority; and
-- (b) be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner; and
-- (c) be accompanied by a statutory declaration by the applicant as to the truth of the information supplied in the application; and
-- (d) be accompanied by the prescribed fee.
+- (a) be made to a Licensing Authority on a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
+- (b) be accompanied by a photograph of the applicant, authenticated in the prescribed manner; and
+- (c) *\[Repealed\]*
+- (d) be accompanied by any prescribed fee.
 
-(2) The form approved by the Licensing Authority must, without limitation, require the following information to be supplied:
+(2) The approved form must, without limitation, require the following information to be supplied:
 
 - (a) the applicant’s full name and date of birth:
 - (b) the applicant’s contact address and prescribed contact details:
@@ -526,6 +556,11 @@ If a Licensing Authority declines an application, he or she must immediately not
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1)(a): replaced, on 29 October 2019, by [section 281(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)(b): amended, on 29 October 2019, by [section 281(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)(c): repealed, on 29 October 2019, by [section 281(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)(d): amended, on 29 October 2019, by [section 281(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(2): amended, on 29 October 2019, by [section 281(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(3): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -553,19 +588,29 @@ A person is disqualified from holding a certificate if he or she—
 
 - (a) the disqualified person applies in writing to the Licensing Authority for a waiver; and
 - (b) any prescribed fee is paid; and
-- (c) the disqualification is on 1 or more of the grounds set out in [section 22(b) to (h)](#DLM305188); and
-- (d) the Licensing Authority is satisfied, on the basis of the written material before him or her, that there are special reasons why the person should not be disqualified from holding a certificate.
+- (c) 1 or both of the following apply to the disqualification:
+  - (i) the disqualification is on the ground set out in [section 22(a)](#DLM305188) and the relevant conviction is for a minor offence:
+  - (ii) the disqualification is on 1 or more of the grounds set out in [section 22(b) to (h)](#DLM305188); and
+- (d) the Licensing Authority is satisfied, on the basis of written material before him or her, that there are special reasons why the person should not be disqualified from holding a certificate taking into account—
+  - (i) the person’s character, circumstances, and background; and
+  - (ii) the nature of any offence relevant to the person’s disqualification.
 
-(2) A person who wishes to seek a waiver of disqualification may do so only in connection with an application for a certificate or licence, or an application for renewal of a certificate or licence, or in connection with the cancellation or suspension of a certificate or the cancellation of a licence.
+(2) A person who wishes to seek a waiver of disqualification may do so only in connection with an application for a certificate or licence, or an application for renewal of a certificate or licence, or in connection with the cancellation or suspension of a certificate or the cancellation or suspension of a licence.
 
 (3) A waiver expires on the expiry of any certificate or licence to which it relates.
 
 (4) A Licensing Authority may, at any time, cancel a waiver, by notice in writing (with reasons) to the person concerned, if satisfied on reasonable grounds that the waiver should no longer apply.
 
+(5) In this section, **minor offence** means an offence that is, or the consequences of which are, minor in nature.
+
 <details><summary>Amendment history</summary>
 
 - Section 23(1): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 23(1)(c): replaced, on 29 October 2019, by [section 282(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374617) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 23(1)(d): replaced, on 29 October 2019, by [section 282(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374617) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 23(2): amended, on 29 October 2019, by [section 282(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374617) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 23(4): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 23(5): inserted, on 29 October 2019, by [section 282(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374617) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -623,22 +668,37 @@ A person is disqualified from holding a certificate if he or she—
 (1) An applicant who receives a copy of a Police objection may—
 
 - (a) request a hearing in person before a Licensing Authority on whether to dismiss or uphold the objection, in which case the request must be—
-  - (i) in writing and accompanied by the prescribed fee (if any); and
-  - (ii) received by the Licensing Authority within 3 weeks of the date on which the notice of objection was sent; or
-- (b) make written submissions to the Licensing Authority, in which case the submissions must be received by the Licensing Authority within 3 weeks of the date on which the notice of objection was sent.
+  - (i) in writing and accompanied by any prescribed fee; and
+  - (ii) received by the Licensing Authority within 15 working days of the date on which the notice of objection was sent; or
+- (b) make written submissions to a Licensing Authority, in which case the submissions must be received by the Licensing Authority within 15 working days of the date on which the notice of objection was sent.
 
 (2) If an applicant requests a hearing in person,—
 
 - (a) if the applicant is also disqualified from holding a certificate, a Licensing Authority may not hold a hearing on the Police objection until after he or she has made a decision under [section 23](#DLM305189) on whether to waive the disqualification; and
-- (b) if the applicant is not disqualified from holding a certificate, a Licensing Authority must arrange a time and place for the hearing under [section 27](#DLM305193) and give the Commissioner of Police and the applicant at least 14 days’ written notice of it.
+- (b) if the applicant is not disqualified from holding a certificate, a Licensing Authority must arrange a time and place for the hearing under [section 27](#DLM305193) and give the Commissioner of Police and the applicant at least 10 working days’ written notice of it.
 
-(3) If an applicant sends written submissions to the Licensing Authority, or if the Licensing Authority has not heard from the applicant within 3 weeks of the date on which the notice of objection was sent, the Licensing Authority must, on the basis of the written material before him or her, determine whether to uphold or dismiss the Police objection.
+(3) If an applicant sends written submissions to a Licensing Authority, or if a Licensing Authority has not heard from the applicant within 15 working days of the date on which the notice of objection was sent, the Authority must, on the basis of the written material before him or her, determine whether to uphold or dismiss the Police objection.
+
+(4) If the applicant is not disqualified from holding a certificate and does not request a hearing in person, a Licensing Authority may require the applicant to attend a hearing in person.
+
+(5) If a Licensing Authority requires a hearing in person, it must—
+
+- (a) arrange a time and place for the hearing under [section 27](#DLM305193); and
+- (b) give the Commissioner of Police and the applicant at least 10 working days’ written notice of the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Section 26(1)(a): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(1)(a)(i): amended, on 29 October 2019, by [section 283(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(1)(a)(ii): amended, on 29 October 2019, by [section 283(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(1)(b): amended, on 29 October 2019, by [section 283(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(1)(b): amended, on 29 October 2019, by [section 283(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 26(2)(a): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(2)(b): amended, on 29 October 2019, by [section 283(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 26(2)(b): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(3): replaced, on 29 October 2019, by [section 283(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(4): inserted, on 29 October 2019, by [section 283(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(5): inserted, on 29 October 2019, by [section 283(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374618) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1060,6 +1120,15 @@ A person is disqualified from holding a certificate if he or she—
 - (d) the date of the transaction:
 - (e) any other prescribed information.
 
+(3A) The dealers record must show the following information with respect to any functioning motor vehicle acquired by a licensed secondhand dealer in the course of business as a secondhand dealer:
+
+- (a) the identity of the person from whom the vehicle is acquired, which must include the matters set out in subsection (2)(a):
+- (b) the name and signature of the person who conducted the transaction on behalf of the licensed secondhand dealer:
+- (c) the date of the transaction:
+- (d) the vehicle’s vehicle identification number (VIN) or chassis number:
+- (e) the vehicle’s registration number, if available:
+- (f) any other prescribed information.
+
 (4) The information required to be shown in the dealers record must be added to the record as soon as practicable after the information is available.
 
 (5) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
@@ -1070,11 +1139,18 @@ A person is disqualified from holding a certificate if he or she—
   - (iii) add information to it as soon as practicable after the information is available; or
 - (b) makes a false entry in his or her dealers record.
 
+(6) In this section, **functioning motor vehicle** includes—
+
+- (a) a motor vehicle that will function if minor repairs are made to it, including the replacement or addition of a part:
+- (b) a motor vehicle that does not comply with any legal requirement that must be met for it to operate on the road.
+
 1963 No 10 ss 12, 12A
 
 <details><summary>Amendment history</summary>
 
+- Section 42(3A): inserted, on 29 October 2019, by [section 288(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374621) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 42(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42(6): inserted, on 29 October 2019, by [section 288(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374621) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1114,7 +1190,7 @@ A person is disqualified from holding a certificate if he or she—
 - (b) in the case of an itinerant secondhand dealer, in the possession of that dealer; or
 - (c) if regulations provide that dealers records may also be kept elsewhere, in accordance with the regulations.
 
-(2) The information in the dealers record relating to any article or scrap metal must be kept for not less than 3 years from the date of the transaction relating to that article or scrap metal.
+(2) The information in the dealers record relating to any article, scrap metal, or functioning motor vehicle must be kept for not less than 3 years from the date of the transaction relating to that article, scrap metal, or functioning motor vehicle.
 
 (3) Every dealers record must be kept available for inspection (at any reasonable hour) on request by a constable.
 
@@ -1124,6 +1200,7 @@ A person is disqualified from holding a certificate if he or she—
 
 <details><summary>Amendment history</summary>
 
+- Section 44(2): amended, on 29 October 2019, by [section 289](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374623) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 44(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1944,6 +2021,50 @@ The responsible Minister must ensure that the department that is authorised to p
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 14 November 2018, by [section 298](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374638) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS279191"></a>
+
+#### 77B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Licensing Authorities and how to make an application or a complaint:
+- (b) any requirements that must be met for an application or a complaint:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 77B: inserted, on 29 October 2019, by [section 299](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374640) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS279196"></a>
+
+#### 77C Online publication of final written decisions
+
+(1) Every final written decision of a Licensing Authority must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 76C](#LMS138717).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, a Licensing Authority nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in a Licensing Authority and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers:
+- (c) an oral decision transcribed by an official transcription service.
+
+<details><summary>Amendment history</summary>
+
+- Section 77C: inserted, on 29 October 2019, by [section 299](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374640) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
