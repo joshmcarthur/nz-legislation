@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 4 May 2007
 
@@ -720,6 +720,31 @@ The chair of the Tribunal is responsible for making such arrangements as are pra
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 14 November 2018, by [section 108](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374319) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277885"></a>
+
+#### 41B Delegation by chair of Tribunal
+
+(1) The chair of the Tribunal may delegate any of the chair’s functions, duties, and powers to a member of the Tribunal who he or she is satisfied has the necessary capability, skills, and experience to perform or exercise those functions, duties, and powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the chair.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [clause 4](#DLM407623) of the Schedule for work undertaken in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 41B: inserted, on 29 October 2019, by [section 109](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374321) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1850,13 +1875,14 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 (1) For the purposes of any matter before the Tribunal, the Tribunal may, on its own initiative or at the request of a party, issue a summons to any person requiring that person to attend before the Tribunal and give evidence.
 
-(2) The summons must be in the prescribed form, and may require the person to produce before the Tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the matter.
+(2) The summons must be in a form approved by the chief executive of the Ministry of Justice after consultation with the chair of the Tribunal, and may require the person to produce before the Tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the matter.
 
 (3) The power to issue a summons under this clause may be exercised by the Tribunal or the chair of the Tribunal or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or the chair of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 6(1): replaced, on 14 November 2018, by [section 114(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 6(2): amended, on 29 October 2019, by [section 114(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule clause 6(3): amended, on 14 November 2018, by [section 114(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule clause 6(3): amended, on 14 November 2018, by [section 114(7)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -1965,6 +1991,49 @@ The Tribunal must have a seal, which must be judicially noticed in all courts an
 <details><summary>Amendment history</summary>
 
 - Schedule clause 12: inserted, on 14 November 2018, by [section 114(10)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277888"></a>
+
+#### 13 Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunal and how to commence proceedings:
+- (b) any requirements that must be met to bring proceedings:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 13: inserted, on 29 October 2019, by [section 114(11)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277898"></a>
+
+#### 14 Online publication of final written decisions
+
+(1) Every final written decision of the Tribunal must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subclauses (1) and (2) are subject to [section 50A](#LMS136770).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subclause (1) in favour of publication, the Tribunal nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this clause, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Tribunal and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 14: inserted, on 29 October 2019, by [section 114(11)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
