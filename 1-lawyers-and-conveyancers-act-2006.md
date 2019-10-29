@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 20 March 2006
 
@@ -4095,12 +4095,13 @@ In the case of the exercise by a Standards Committee (or by any person on its be
 
 Every application for a review under [section 193](#DLM366740) must—
 
-- (a) be in the prescribed form; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with the Legal Complaints Review Officer; and
 - (b) be lodged with the Legal Complaints Review Officer within 30 working days after a copy or notice of the determination, requirement, or order made, or the direction given, or the performance or exercise of the function or power, by the Standards Committee (or by any person on its behalf or with its authority) is served on, given to, or otherwise brought to the attention of, the applicant for review (which, in the absence of proof to the contrary, is presumed to have occurred on the fifth working day after it is made, given, or performed or exercised); and
 - (c) be accompanied by the prescribed fee (if any).
 
 <details><summary>Amendment history</summary>
 
+- Section 198(a): amended, on 29 October 2019, by [section 119](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374347) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 198(b): replaced, on 20 November 2012, by [section 12(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765236) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 
 </details>
@@ -4249,6 +4250,8 @@ The Legal Complaints Review Officer may—
 
 (5) Subject to this Act, any rules made under this Act, and any practice notes issued under [section 215A](#LMS138285), the Legal Complaints Review Officer may regulate his or her procedure in such manner as he or she thinks fit.
 
+(6) Forms for use by the Legal Complaints Review Officer may be approved by the chief executive of the Ministry of Justice after consulting the Legal Complaints Review Officer.
+
 1988 No 2 [s 23(2), (3)(b), (c), (4)](../1988/2-police-complaints-authority-act-1988.md#DLM126296)
 
 <details><summary>Amendment history</summary>
@@ -4260,6 +4263,7 @@ The Legal Complaints Review Officer may—
 - Section 206(3B): inserted, on 14 November 2018, by [section 121(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(4): amended, on 14 November 2018, by [section 121(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(5): amended, on 14 November 2018, by [section 121(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(6): inserted, on 29 October 2019, by [section 121(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4459,6 +4463,22 @@ The Legal Complaints Review Officer may not, in any decision, direction, or orde
 <details><summary>Amendment history</summary>
 
 - Section 215A: inserted, on 14 November 2018, by [section 124](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374354) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278150"></a>
+
+#### 215B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Legal Complaints Review Officer and how to commence a review:
+- (b) any requirements that must be met to request a review:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 215B: inserted, on 29 October 2019, by [section 125](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374357) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4886,6 +4906,50 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 <details><summary>Amendment history</summary>
 
 - Section 239(4): amended, on 1 August 2007, by [section 216](69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+
+</details>
+
+<a id="LMS278152"></a>
+
+#### 239A Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Disciplinary Tribunal and how to bring proceedings:
+- (b) any requirements that must be met to bring proceedings:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 239A: inserted, on 29 October 2019, by [section 128](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35577) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278186"></a>
+
+#### 239B Online publication of final written decisions
+
+(1) Every final written decision of the Disciplinary Tribunal must be published on an Internet site as soon as practicable, unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 240](#DLM366795).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the Disciplinary Tribunal nevertheless determines that the decision, or any part of it, should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Disciplinary Tribunal and is any of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers:
+- (c) an oral decision transcribed by an official transcription service.
+
+<details><summary>Amendment history</summary>
+
+- Section 239B: inserted, on 29 October 2019, by [section 128](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35577) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -6916,7 +6980,7 @@ The enactments specified in [Schedule 6](#DLM368195) are amended in the manner i
 
 OIC 2008-08-01
 
-[Section 8](../2004/90-care-of-children-act-2004.md#DLM317244) **lawyer** of the Care of Children Act 2004 [Section 393(4)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 50(1)](../1994/143-copyright-act-1994.md#DLM345976) **prescribed library** paragraph (c) of the Copyright Act 1994 [Section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) **legal adviser** paragraph (a) of the Corrections Act 2004 [Section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) **lawyer** of the Credit Contracts and Consumer Finance Act 2003 [Section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) **lawyer** of the Criminal Investigations (Bodily Samples) Act 1995 [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) **lawyer** of the Domestic Violence Act 1995 [Section 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 [Section 3(1)(la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 222(2)](../2003/51-gambling-act-2003.md#DLM209713)of the Gambling Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) **solicitor** of the Housing Corporation Act 1974 [Section 43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section 43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section NF 9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section NF 9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)**lawyer** of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 [Section 8(f)](../1981/23-juries-act-1981.md#DLM44673) of the Juries Act 1981 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **lawyer** of the Legal Services Act 2000 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **Special Fund** of the Legal Services Act 2000 [Section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 Schedule 3 [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 [Section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) **lawyer** of the Property (Relationships) Act 1976 [Section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) **lawyer** of the Retirement Villages Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) **authorised transaction** paragraph (b) of the Securities Transfer Act 1991 [Section 24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 [Section 198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 [Section 20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(3)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 2(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798) **local registration authority** paragraph (b)(ii) of the Trans-Tasman Mutual Recognition Act 1997 [Section 5(1)(ha)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of the Unclaimed Money Act 1971 [Section 4](../2002/39-victims-rights-act-2002.md#DLM157820) **lawyer** of the Victims' Rights Act 2002
+[Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [Evidence Amendment Act (No 2) 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812)
 
 ### Repeals
 
@@ -6928,7 +6992,7 @@ The enactments specified in [Schedule 7](#DLM368266) are repealed.
 
 OIC 2008-08-01
 
-[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 [Section 5(7)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 [Schedule Part 1](../1999/64-estate-duty-repeal-act-1999.md#DLM30508) of the Estate Duty Repeal Act 1999 [Schedule 4](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391459) of the Institute of Chartered Accountants of New Zealand Act 1996 [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 [Section 14](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM224102) of the New Zealand Council of Law Reporting Act 1938 [Schedule](../1998/2-postal-services-act-1998.md#DLM423790) of the Postal Services Act 1998 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 [Schedule 2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) of the Public Finance Amendment Act 1992 [Schedule 2](../2004/113-public-finance-amendment-act-2004.md#DLM328871) Part 1 of the Public Finance Amendment Act 2004 [Part 6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379) of the Trans-Tasman Mutual Recognition Act 1997
+[Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) [Criminal Investigations (Bodily Samples) Amendment Act 2003](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221438) [Department of Justice (Restructuring) Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) [Estate Duty Repeal Act 1999](../1999/64-estate-duty-repeal-act-1999.md#DLM30070) [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) [New Zealand Council of Law Reporting Act 1938](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM223650) [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) [Private Savings Banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268) [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792)
 
 ### Transitional provisions in respect of complaints and disciplinary proceedings
 
@@ -8305,6 +8369,8 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 
 (3) The power to issue a witness summons may be exercised by the Tribunal, the chairperson, the deputy chairperson, the chairperson of a division, or any officer of the Tribunal purporting to act at the direction or with the authority of the Tribunal or any of those persons.
 
+(3A) A witness summons must be in a form approved by the chief executive of the Ministry of Justice after consulting the Tribunal.
+
 (4) The Tribunal may—
 
 - (a) require a copy of anything that is produced to be provided to any person appearing at the hearing; and
@@ -8319,6 +8385,7 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 6: replaced, on 14 November 2018, by [section 135(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 4 clause 6(3A): inserted, on 29 October 2019, by [section 135(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
