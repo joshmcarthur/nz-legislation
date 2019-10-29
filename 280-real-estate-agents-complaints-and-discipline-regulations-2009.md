@@ -10,7 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Complaints and Discipline) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/280/en/2009-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/280/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 October 2019
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Pursuant to [section 156(1)(f)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166), (g), and (n) of the Real Estate Agents Act 2008, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 156(1)(f), (g), and (n)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166) of the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,7 +60,7 @@ These regulations come into force on 17 November 2009.
 
 **proceedings** means proceedings before the Disciplinary Tribunal.
 
-(2) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+(2) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the Act.
 
 <a id="DLM2374030"></a>
 
@@ -100,12 +108,18 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 - (a) a copy of the charge; and
 - (b) written notice of the Committee's determination that the complaint or allegation should be considered by the Disciplinary Tribunal; and
-- (c) the form approved by the chairperson for responding to the charge.
+- (c) the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson for responding to the charge.
 
 (2) If the charge relates to a complaint, the Committee must also, without delay, ensure the complainant is given—
 
 - (a) a copy of the charge; and
 - (b) written notice of the Committee's determination that the complaint should be considered by the Disciplinary Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(c): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM2375519"></a>
 
@@ -113,7 +127,7 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 (1) A person against whom a charge is laid under [section 91](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152076) of the Act must, within 10 working days of being given the information specified in [regulation 6(1)](#DLM2374008),—
 
-- (a) file a written response to the charge (or each charge if more than 1) in the form approved by the chairperson for responding to the charge; and
+- (a) file a written response to the charge (or each charge if more than 1) in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson for responding to the charge; and
 - (b) give the response to the Complaints Assessment Committee that laid the charge.
 
 (2) The response must state—
@@ -123,6 +137,12 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 - (c) which of the facts alleged in the charge (or each charge if more than 1) are admitted and which are denied; and
 - (d) in relation to the charge (or each charge if more than 1), whether the charge itself is admitted or denied; and
 - (e) whether the person wishes to be heard by the Disciplinary Tribunal (whether in person or by his or her legal counsel or agent).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM2375520"></a>
 
@@ -144,8 +164,9 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 (1) A notice of an appeal under [section 111](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152097) of the Act by an appellant against the determination of a Complaints Assessment Committee notified under [section 81](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152066) or [94](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152079) of the Act must be—
 
-- (a) in the form approved by the chairperson; and
+- (a) in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson; and
 - (b) accompanied by the notice of determination of the Complaints Assessment Committee and any other document required by the form to be attached; and
+- (ba) accompanied by a fee of $30; and
 - (c) filed with the Disciplinary Tribunal.
 
 (2) The notice of appeal must state—
@@ -159,14 +180,22 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 - (a) the Complaints Assessment Committee that made the determination; and
 - (b) any other person who has been notified under [section 81](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152066) or [94](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152079) of the Act of the determination appealed against.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 9(1)(ba): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM2375522"></a>
 
 #### 10 Application to review determination of Registrar
 
 (1) An application to the Disciplinary Tribunal under [section 112](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152098) of the Act to review a determination of the Registrar must be—
 
-- (a) in the form approved by the chairperson; and
+- (a) in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson; and
 - (b) accompanied by any document required by the form to be attached; and
+- (ba) accompanied by a fee of $30; and
 - (c) filed with the Disciplinary Tribunal.
 
 (2) The application must state—
@@ -176,6 +205,13 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 - (c) whether the applicant wishes to be heard by the Disciplinary Tribunal (whether in person or by his or her legal counsel or agent).
 
 (3) A copy of the application must be given, without delay, by the Disciplinary Tribunal to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 10(1)(ba): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM2375523"></a>
 
@@ -213,17 +249,25 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 #### 14 Service of witness summons
 
-A summons issued under [clause 6](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152193) of Schedule 1 of the Act must be in the form set out in the [Schedule](#DLM2374023) of these regulations.
+A summons issued under [clause 6](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152193) of Schedule 1 of the Act must be in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM2375525"></a>
 
 #### 15 Failure to appear
 
-If a party fails to appear at the hearing of the Disciplinary Tribunal, the Tribunal may, having regard to all the circumstances,—
+<details><summary>Amendment history</summary>
 
-- (a) adjourn the hearing; or
-- (b) on proof of service on the party of the notice of hearing, hear and determine the proceeding in the party's absence; or
-- (c) dismiss the proceedings.
+- Regulation 15: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2375526"></a>
 
@@ -240,7 +284,7 @@ If a party fails to appear at the hearing of the Disciplinary Tribunal, the Trib
 The chairperson is responsible for—
 
 - (a) making such arrangements as are practicable to ensure the orderly and expeditious discharge of the functions of the Disciplinary Tribunal:
-- (b) furnishing, within 3 months after the end of each financial year, an annual report to the Minister on the performance of the chairperson's functions under the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900) including details of both the number of determinations and the nature of those determinations made by the Disciplinary Tribunal during the period to which it relates.
+- (b) furnishing, within 3 months after the end of each financial year, an annual report to the Minister on the performance of the chairperson's functions under the Act including details of both the number of determinations and the nature of those determinations made by the Disciplinary Tribunal during the period to which it relates.
 
 <a id="DLM2374023"></a>
 
@@ -248,49 +292,44 @@ The chairperson is responsible for—
 
 [r 14](#DLM2374027)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM2375528"></a>
 
 ### Form Witness summons
 
 [r 14](#DLM2374027)
 
-In the matter of \[*specify*\], being proceedings before the Real Estate Agents Disciplinary Tribunal under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+<details><summary>Amendment history</summary>
 
-###### To \[*name*\] of \[*full address*\]
+- Schedule form: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-You are ordered to—
-
-- (a) attend at \[*place*\] on \[*date*\] at \[*time*\] and to give evidence in relation to the proceedings before the Disciplinary Tribunal:
-- (\*(b) bring with you and produce at the same time and place the following: \[*specify the books, papers, documents, records, or things in the person's possession or under the person's control to be produced*\].
-
-|  |
-| --- |
-| \*Include this paragraph if the witness is required to produce specified items. |
-
-Date:
-
-Signature:
-
-(on behalf of the Disciplinary Tribunal)
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2375530"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 17 November 2009, relate to the content and form of complaints about licensees (*[Part 1](#DLM2374030)*), and the conduct of proceedings before the Disciplinary Tribunal and the responsibilities of the chairperson of the Tribunal (*[Part 2](#DLM2374032)*).
-
-The [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), which also comes fully into force on 17 November 2009, replaces the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and introduces a new regulatory regime for the real estate industry. In addition to these regulations, the following 3 instruments form part of that regulatory regime:
-
-- the Real Estate Agents (Audit) Regulations 2009:
-- the [Real Estate Agents (Duties of Licensees) Regulations 2009](281-real-estate-agents-duties-of-licensees-regulations-2009.md#DLM2372570):
-- the Real Estate Agents (Licensing) Regulations 2009.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Real Estate Agents (Complaints and Discipline) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
