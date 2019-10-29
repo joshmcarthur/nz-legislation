@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 29 October 2019
 
 **Former title:** Family Courts Rules 2002
 
@@ -4839,7 +4839,7 @@ SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) is—
   - (i) signed by the Judge (or by a Registrar, in accordance with [rule 12(4)](#DLM144160)); or
-  - (ii) authenticated by the Judge in accordance with subclause (4A); and
+  - (ii) authenticated by the Judge in accordance with [rule 206A](#DLM7436478); and
 - (b) is endorsed with the date and time that purport to be the date on which and the time at which—
   - (i) the Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
   - (ii) the Judge authenticated the judgment in accordance with paragraph (a)(ii).
@@ -4856,6 +4856,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Rule 197(4): replaced, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 197(4)(a)(i): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 197(4)(a)(ii): amended, on 29 October 2019, by [rule 4](../2019/230-family-court-amendment-rules-2019.md#LMS255128) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Rule 197(4A): revoked, on 1 September 2017, by [rule 19](../2017/189-family-court-amendment-rules-2017.md#DLM7377225) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -20509,18 +20510,22 @@ A duly completed information sheet (in [form PPPR 14](#DLM2512678)) must accompa
 
 ###### Number of welfare guardians
 
-The court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the court is satisfied that it would be in the interests of that person to do so.
+The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
 
 ###### Wishes of the person in respect of whom the application is made
 
 So far as is practicable in the circumstances, the court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 7: amended, on 29 October 2019, by [rule 5(1)](../2019/230-family-court-amendment-rules-2019.md#LMS255129) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Schedule 9 form PPPR 7: amended, on 29 October 2019, by [rule 5(2)](../2019/230-family-court-amendment-rules-2019.md#LMS255129) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Schedule 9 form PPPR 7: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 9 form PPPR 7: amended, on 7 August 2008, by [rule 27](../2008/207-family-courts-amendment-rules-2008.md#DLM1425838) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 7: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
@@ -20608,18 +20613,22 @@ The term **relative**, in relation to any person, means—
 
 ###### Number of welfare guardians
 
-The court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the court is satisfied that it would be in the interests of that person to do so.
+The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
 
 ###### Wishes of the person in respect of whom the application is made
 
 So far as is practicable in the circumstances, the court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 8: amended, on 29 October 2019, by [rule 5(1)](../2019/230-family-court-amendment-rules-2019.md#LMS255129) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Schedule 9 form PPPR 8: amended, on 29 October 2019, by [rule 5(2)](../2019/230-family-court-amendment-rules-2019.md#LMS255129) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Schedule 9 form PPPR 8: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 9 form PPPR 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 8: amended, on 7 August 2008, by [rule 28](../2008/207-family-courts-amendment-rules-2008.md#DLM1425839) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -20737,9 +20746,15 @@ A duly completed information sheet (in [form PPPR 14](#DLM2512678)) must accompa
 
 If the court appoints 2 or more managers, their responsibility must be jointly held unless the court orders otherwise.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify a date by which the manager or managers must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 form PPPR 10: amended, on 29 October 2019, by [rule 6](../2019/230-family-court-amendment-rules-2019.md#LMS255130) of the Family Court Amendment Rules 2019 (LI 2019/230).
+
+</details>
 
 <a id="DLM2512675"></a>
 
@@ -20825,12 +20840,13 @@ The term **relative**, in relation to any person, means—
 
 If the court appoints 2 or more managers, their responsibility must be jointly held unless the court orders otherwise.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify a date by which the manager or managers must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 11: amended, on 29 October 2019, by [rule 6](../2019/230-family-court-amendment-rules-2019.md#LMS255130) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Schedule 9 form PPPR 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 11: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -20917,16 +20933,26 @@ The term **relative**, in relation to any person, means—
 - (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
 - (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
 
+<a id="LMS279842"></a>
+
+###### Number of welfare guardians
+
+The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
+
 ###### Two or more managers
 
 If the court appoints 2 or more managers, their responsibility is jointly held unless the court orders otherwise.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify a date by which the welfare guardian or the manager (*or* managers *or* the welfare guardian and the manager(s)) must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 12: amended, on 29 October 2019, by [rule 7(1)](../2019/230-family-court-amendment-rules-2019.md#LMS255132) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Schedule 9 form PPPR 12: amended, on 29 October 2019, by [rule 7(2)](../2019/230-family-court-amendment-rules-2019.md#LMS255132) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 12: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
@@ -21032,16 +21058,26 @@ The term **relative**, in relation to any person, means—
 - (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
 - (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
 
+<a id="LMS279845"></a>
+
+###### Number of welfare guardians
+
+The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
+
 ###### Two or more managers
 
 If the court appoints 2 or more managers, their responsibility must be jointly held unless the court orders otherwise.
 
-###### Periodic reviews of order
+###### Periodic review of order
 
 If the court makes an order, it will be required to specify a date by which the welfare guardian or the manager(s) (*or* the welfare guardian and the manager(s)) must apply to the court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 13: amended, on 29 October 2019, by [rule 7(1)](../2019/230-family-court-amendment-rules-2019.md#LMS255132) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Schedule 9 form PPPR 13: amended, on 29 October 2019, by [rule 7(2)](../2019/230-family-court-amendment-rules-2019.md#LMS255132) of the Family Court Amendment Rules 2019 (LI 2019/230).
 - Schedule 9 form PPPR 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -22626,6 +22662,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Court Amendment Rules 2019](../2019/230-family-court-amendment-rules-2019.md#LMS255121) (LI 2019/230)
 
 [Family Court (Family Violence and Other Matters) Amendment Rules 2019](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193956) (LI 2019/94)
 
