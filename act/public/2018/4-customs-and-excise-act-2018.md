@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 29 March 2018
 
@@ -2331,7 +2331,7 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 (6) The article—
 
-- (a) is goods for the purposes of this Act as it applies in relation to imported goods or the importation of goods (including (without limitation) for the purposes of the definition of prohibited imports in section 5(1)); but
+- (a) is goods for the purposes of this Act as it applies in relation to imported goods or the importation of goods (including (without limitation) for the purposes of the definition of prohibited imports in [section 5(1)](#DLM7038971)); but
 - (b) is not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [ss 54(1)(aa)–(ac), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(1)(a)–(ac), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
@@ -2380,7 +2380,7 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under section [47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (11) In this section,—
 
@@ -2416,6 +2416,12 @@ Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of P
 [Customs Import Prohibition (Goods Produced by Prison Labour) Order 2019](../../../secondary-legislation/pco-drafted/2019/211-customs-import-prohibition-goods-produced-by-prison-labour-order-2019.md#LMS240928)
 
 Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+
+2021-01-01
+
+[Customs Import Prohibition (High-power Laser Pointers) Order 2019](../../../secondary-legislation/pco-drafted/2019/294-customs-import-prohibition-high-power-laser-pointers-order-2019.md#LMS283355)
+
+revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
 
 <a id="DLM7039316"></a>
 
@@ -3126,7 +3132,7 @@ where—
 (1) This section applies if—
 
 - (a) a person notifies the chief executive that the person is a purchaser to whom [section 129(3)](#DLM7039389) applies in respect of any goods; but
-- (b) there is a dispute between that person and the chief executive as to whether section 129(3) applies.
+- (b) there is a dispute between that person and the chief executive as to whether [section 129(3)](#DLM7039389) applies.
 
 (2) If the chief executive has taken possession of the goods under [section 129(2)(a)](#DLM7039389) but the goods have not been sold, the chief executive must retain possession of the goods pending the resolution of the dispute.
 
@@ -8260,7 +8266,7 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 
 - (a) a place in New Zealand; or
 - (b) a place outside New Zealand if,—
-  - (i) after making an application under section 355(1), the specified person is authorised to keep the prescribed records, or to cause the prescribed records to be kept, at that place; or
+  - (i) after making an application under [section 355(1)](#DLM7039814), the specified person is authorised to keep the prescribed records, or to cause the prescribed records to be kept, at that place; or
   - (ii) after making an application under [section 355(2)](#DLM7039814), another person is authorised to keep the prescribed records for the specified person at that place.
 
 1996 No 27 [ss 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [286(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
@@ -11249,7 +11255,7 @@ Excise-equivalent duty is levied in respect of any goods specified in Part B of 
 (1) The chief executive must—
 
 - (a) ensure that copies of the documents referred to in subclause (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) ensure that copies of the documents referred to in subclause (2) are available for purchase at a reasonable price at the places designated under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (b) ensure that copies of the documents referred to in subclause (2) are available for purchase at a reasonable price at the places specified in a notice given under subsection (5).
 
 (2) The documents are as follows:
 
@@ -11264,7 +11270,16 @@ Excise-equivalent duty is levied in respect of any goods specified in Part B of 
 
 (4) Nothing in this clause prevents the chief executive from ensuring that other information is published or made available with the Excise and Excise-equivalent Duties Table, so long as in doing so the chief executive ensures that it is indicated clearly that the other information does not form part of, or have legal effect as part of, that table.
 
+(5) The chief executive must give notice in the *Gazette* specifying where copies of the documents referred to in subclause (2) can be purchased.
+
 1996 No 27 [s 76C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 17(1)(b): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Schedule 3 clause 17(5): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM7040030"></a>
 
@@ -13003,9 +13018,15 @@ Every Authority must have a seal that must be judicially noted in all courts.
 
 #### 11 Commencement of proceedings
 
-Proceedings before an Authority must be commenced by the lodging of an application in the prescribed way, together with the prescribed fee (if any), with the Authority.
+Proceedings before an Authority must be commenced by the lodging of an application in a form approved by the chief executive of the Ministry of Justice after consulting all the Authorities, together with the prescribed fee (if any), with the Authority.
 
 1996 No 27 [ss 254(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [286(1)(bb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 11: amended, on 29 October 2019, by [section 24(7)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM7040193"></a>
 
@@ -13165,11 +13186,14 @@ For the purpose of dealing with the matters before it, an Authority may on the A
 
 (2) The power to issue a witness summons may be exercised by an Authority or any officer of an Authority purporting to act by the direction or with the authority of that Authority.
 
+(3) A witness summons must be in a form approved by the chief executive of the Ministry of Justice after consulting all the Authorities.
+
 1996 No 27 [s 262](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 23(2): inserted, on 14 November 2018, by [section 24(11)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 23(3): inserted, on 29 October 2019, by [section 24(12)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -13312,6 +13336,22 @@ An Authority may at any time dismiss an appeal if it is satisfied that the appea
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 30A: inserted, on 14 November 2018, by [section 24(17)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS275591"></a>
+
+#### 30B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Authorities and how to commence an appeal:
+- (b) any requirements that must be met for an appeal:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 30B: inserted, on 29 October 2019, by [section 24(18)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -15539,6 +15579,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 3](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34620)
 
