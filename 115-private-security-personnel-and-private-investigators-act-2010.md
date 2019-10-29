@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 20 September 2010
 
@@ -1360,6 +1360,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
   - (vi) offence of dishonesty; or
   - (vii) offence of violence; or
   - (viii) offence under this Act of working while not holding a licence or relevant certificate of approval or employing or engaging a person without a relevant certificate of approval, or an offence under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), or [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974; or
+- (fa) is adjudged bankrupt, makes any assignment for the benefit of his or her creditors, or makes any composition with his or her creditors; or
 - (g) holds a licence or certificate of approval that has been suspended; or
 - (h) has, within the preceding 7 years, had a licence or certificate of approval cancelled under this Act or the [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md); or
 - (i) does not meet the requirements prescribed in regulations made under [section 114(1)(h)](#DLM1594649); or
@@ -1369,6 +1370,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - Section 62(f)(iii): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 62(f)(iiia): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 62(fa): inserted, on 29 October 2019, by [section 197](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374492) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1603,7 +1605,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 (1) A constable may at any time file a written complaint with a Licensing Authority against a licensee.
 
-(2) A person other than a constable may at any time, with the leave of the Authority, file a written complaint with the Authority against a licensee.
+(2) A person other than a constable may at any time, with the leave of a Licensing Authority, file a written complaint with that Authority against a licensee.
 
 (3) The Authority must refuse leave under subsection (2) unless the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
@@ -1612,18 +1614,22 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (a) that 1 or more grounds of disqualification under [section 62](#DLM2840738) or [63](#DLM2840740), as the case may be, now apply to the licensee:
 - (b) that there are 1 or more grounds for cancelling the licence under [section 80](#DLM1594608):
 - (c) that the licensee has contravened any provision of this Act or regulations made under this Act:
-- (d) that the licensee or, if the licensee is a company, any officer of the company, has been guilty of misconduct or gross negligence in the course of the business to which the licence relates:
+- (d) that the licensee or, if the licensee is a company, any officer of the company, has been guilty of unsatisfactory conduct or misconduct or gross negligence:
 - (e) that a false statement was made in the application for the licence.
 
 (5) The complaint must specify the grounds on which it is made.
 
-(6) The complainant must, within 7 days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the licensee.
+(6) The complainant must, within 5 working days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the licensee.
 
 1974 No 48 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(2): replaced, on 29 October 2019, by [section 198(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(4)(d): amended, on 29 October 2019, by [section 198(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(4)(d): amended, on 29 October 2019, by [section 198(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(6): amended, on 29 October 2019, by [section 198(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 73(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1634,7 +1640,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 (1) A constable may at any time file a written complaint with a Licensing Authority against a certificate holder.
 
-(2) A person other than a constable may at any time, with the leave of the Authority, file a written complaint with the Authority against a certificate holder.
+(2) A person other than a constable may at any time, with the leave of a Licensing Authority, file a written complaint with that Authority against a certificate holder.
 
 (3) The Authority must refuse leave under subsection (2) unless the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
@@ -1643,18 +1649,22 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (a) that 1 or more grounds of disqualification under [section 62](#DLM2840738) now apply to the certificate holder:
 - (b) that there are 1 or more grounds for cancelling the certificate of approval under [section 83](#DLM1594612):
 - (c) that the certificate holder has contravened any provision of this Act or regulations made under this Act:
-- (d) that the certificate holder has been guilty of misconduct or gross negligence in the course of being a responsible employee:
+- (d) that the certificate holder has been guilty of unsatisfactory conduct or misconduct or gross negligence:
 - (e) that a false statement was made in the application for the certificate of approval.
 
 (5) The complaint must specify the grounds on which it is made.
 
-(6) The complainant must, within 7 days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the certificate holder.
+(6) The complainant must, within 5 working days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the certificate holder.
 
 1974 No 48 s 59
 
 <details><summary>Amendment history</summary>
 
 - Section 74(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(2): replaced, on 29 October 2019, by [section 199(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(4)(d): amended, on 29 October 2019, by [section 199(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(4)(d): amended, on 29 October 2019, by [section 199(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(6): amended, on 29 October 2019, by [section 199(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 74(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1856,6 +1866,19 @@ A licensee or certificate holder or person who employs or engages any repossessi
   - (vii) reprimand the licensee:
   - (viii) if the Licensing Authority is satisfied in the case of a licensee that is a company that the grounds for disciplinary action relate to any conduct or omission by a particular officer of the company, make an order directing the licensee to terminate the employment of that officer within the time the Licensing Authority specifies in the order.
 
+(1A) If unsatisfactory conduct is proved, a Licensing Authority—
+
+- (a) must not take action under subsection (1) in relation to that conduct; but
+- (b) may take action under subsection (1B).
+
+(1B) If, after a hearing in accordance with [section 77](#DLM1594604), a Licensing Authority is satisfied that unsatisfactory conduct has been proved on the complaint or under section 77(1)(b), as the case may be, the Authority may do all or any of the following things that may be appropriate:
+
+- (a) order that the licensee undergo training:
+- (b) order that the licensee work under supervision for a period that the Authority specifies in the order:
+- (c) order that the licensee work subject to conditions and for a period that the Authority specifies in the order:
+- (d) reprimand the licensee:
+- (e) order that the licensee apologise to the complainant.
+
 (2) If, after the hearing, a Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
 
 (3) A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
@@ -1879,6 +1902,8 @@ A licensee or certificate holder or person who employs or engages any repossessi
 <details><summary>Amendment history</summary>
 
 - Section 78(1): amended, on 14 November 2018, by [section 204(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374502) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(1A): inserted, on 29 October 2019, by [section 204(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374502) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(1B): inserted, on 29 October 2019, by [section 204(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374502) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(5): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -1924,6 +1949,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 (1) This section applies (and, under [section 78](#DLM1594606), an Authority may cancel the licence) if—
 
 - (a) a person specified in subsection (2) has breached a condition of the licence imposed under [section 33(7)](#DLM1594543):
+- (aa) the Licensing Authority determines that a person specified in subsection (2) is no longer suitable to carry on the class of business to which the licence relates because of the person’s character, circumstances, or background:
 - (b) a person specified in subsection (2) has been convicted of an offence under any of the provisions specified in [Schedule 1](#DLM1594663):
 - (c) a person specified in subsection (2) in the course of carrying on the business to which the licence relates uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409):
 - (d) a person specified in subsection (2), having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
@@ -1944,6 +1970,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 <details><summary>Amendment history</summary>
 
 - Section 80(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 80(1)(aa): inserted, on 29 October 2019, by [section 206](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374504) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1972,6 +1999,19 @@ A licensee or certificate holder or person who employs or engages any repossessi
   - (vi) fine the certificate holder any amount not exceeding $2,000:
   - (vii) reprimand the certificate holder.
 
+(1A) If unsatisfactory conduct is proved, a Licensing Authority—
+
+- (a) must not take action under subsection (1) in relation to that conduct; but
+- (b) may take action under subsection (1B).
+
+(1B) If, after a hearing in accordance with [section 77](#DLM1594604), a Licensing Authority is satisfied that unsatisfactory conduct has been proved on the complaint or under section 77(1)(b), as the case may be, the Authority may do all or any of the following things that may be appropriate:
+
+- (a) order that the certificate holder undergo training:
+- (b) order that the certificate holder work under supervision for a period that the Authority specifies in the order:
+- (c) order that the certificate holder work subject to conditions and for a period that the Authority specifies in the order:
+- (d) reprimand the certificate holder:
+- (e) order that the certificate holder apologise to the complainant.
+
 (2) If, after a hearing, a Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
 
 (3) A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
@@ -1994,6 +2034,8 @@ A licensee or certificate holder or person who employs or engages any repossessi
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 14 November 2018, by [section 207(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374505) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(1A): inserted, on 29 October 2019, by [section 207(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374505) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(1B): inserted, on 29 October 2019, by [section 207(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374505) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(5): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -2006,11 +2048,12 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 This section applies (and, under [section 81](#DLM1594610), cancellation of the certificate of approval is mandatory) if—
 
-- (a) the Licensing Authority is satisfied that 1 or more grounds of disqualification under [section 62](#DLM2840738) now apply to the certificate holder and the Licensing Authority is satisfied that, because of this, the certificate holder is not suitable to hold a certificate; or
+- (a) a Licensing Authority is satisfied that 1 or more grounds of disqualification under [section 62](#DLM2840738) apply to the certificate holder and the Authority is satisfied that, because of this, the certificate holder is not suitable to hold a certificate; or
 - (b) a Licensing Authority is satisfied that the certificate was issued by mistake or by reason of fraud on the part of the applicant for the certificate.
 
 <details><summary>Amendment history</summary>
 
+- Section 82(a): replaced, on 29 October 2019, by [section 208](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374506) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 82(b): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -2022,6 +2065,7 @@ This section applies (and, under [section 81](#DLM1594610), cancellation of the 
 This section applies (and, under [section 81](#DLM1594610), an Authority may cancel the certificate of approval) if—
 
 - (a) the certificate holder has breached a condition of the certificate of approval imposed under [section 53(7)](#DLM1594575):
+- (ab) the Licensing Authority determines that the certificate holder is no longer suitable to carry on the class of business to which the certificate relates because of the person’s character, circumstances, or background:
 - (b) the certificate holder has been convicted of an offence under any of the provisions specified in [Schedule 1](#DLM1594663):
 - (c) the certificate holder, in the course of carrying on the business to which the certificate relates, uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409):
 - (d) the certificate holder, having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
@@ -2036,6 +2080,7 @@ This section applies (and, under [section 81](#DLM1594610), an Authority may can
 
 - Section 83: amended, on 14 November 2018, by [section 209(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374507) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83: amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(ab): inserted, on 29 October 2019, by [section 209(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374507) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2368,6 +2413,50 @@ The chief executive of the responsible department must provide for the Licensing
 <details><summary>Amendment history</summary>
 
 - Section 96A: inserted, on 14 November 2018, by [section 218](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374516) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278475"></a>
+
+#### 96B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive:
+
+- (a) information about the purpose of the Licensing Authorities and how to make an application or a complaint:
+- (b) any requirements that must be met for an application or a complaint:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 96B: inserted, on 29 October 2019, by [section 219](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374518) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278479"></a>
+
+#### 96C Online publication of final written decisions
+
+(1) Every final written decision of a Licensing Authority must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 77B](#LMS137642).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, a Licensing Authority nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in a Licensing Authority and is any of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers:
+- (c) an oral decision transcribed by an official transcription service.
+
+<details><summary>Amendment history</summary>
+
+- Section 96C: inserted, on 29 October 2019, by [section 219](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374518) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
