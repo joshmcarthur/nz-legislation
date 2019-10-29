@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 29 October 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -78,8 +78,6 @@ under a tax law
 
 **interlocutory application** means an application to the Authority in any challenge or objection for an order relating to a matter of procedure; and includes an application for a rehearing under [section 20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the Taxation Review Authorities Act 1994 and an application to review an order made, or a direction given, on any interlocutory application
 
-**notice of claim** means a document in the form prescribed by [regulation 7](#DLM272204) for filing a challenge in the general jurisdiction of an Authority
-
 **notice of proposed adjustment** means a notice of proposed adjustment issued by the Commissioner under [section 89B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353143) of the Tax Administration Act 1994 or by the disputant under [section 89D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353160) of that Act
 
 **objector** means the person by whom any objection to an assessment of tax or duty or to a decision or determination of the Commissioner of Inland Revenue has been made
@@ -104,7 +102,7 @@ under a tax law
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **disputable decision**: substituted, on 1 April 2005, by [section 165](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326468) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Regulation 2 **notice of claim**: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 224(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389069) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Regulation 2 **notice of claim**: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 2 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -157,12 +155,13 @@ The parties to a challenge are the disputant and the Commissioner.
 
 #### 7 Form
 
-(1) A notice of claim filed in the general jurisdiction must be in [form 1](#DLM272242) of the Schedule.
+(1) A notice of claim filed in the general jurisdiction must be in a form approved by the chief executive of the Ministry of Justice after consultation with all Authorities.
 
 (2) Variations to the notice of claim may be made if required by the circumstances of the challenge.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 7(1): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 227(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389073) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -191,12 +190,14 @@ The parties to a challenge are the disputant and the Commissioner.
 
 A disputant must file 3 copies of a notice of claim with the Registrar of the Authority by—
 
-- (a) delivering them to the Taxation Review Authority at the offices of the Tribunals Unit, AMP Building, 86 Customhouse Quay, Wellington; or
-- (b) posting them to the Taxation Review Authority, Tribunals Unit, Private Bag 32001, Wellington 6146.
+- (a) delivering them to the Taxation Review Authority at the Ministry of Justice; or
+- (b) posting them to the Taxation Review Authority at the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9: substituted, on 26 March 2009, by [regulation 4](../2009/31-taxation-review-authorities-amendment-regulations-2009.md#DLM1837807) of the Taxation Review Authorities Amendment Regulations 2009 (SR 2009/31).
+- Regulation 9(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 9(b): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -477,12 +478,12 @@ The parties to an appeal are the objector and the Commissioner.
 
 (2) The case must comprise of—
 
-- (a) a notice in the prescribed form containing—
+- (a) a notice containing—
   - (i) particulars of the assessment made by the Commissioner to which the objection has been made; and
   - (ii) the grounds of objection given by the objector; and
   - (iii) the question for the determination of the Authority; and
 - (b) the points of objection served by the objector; and
-- (c) a notice in the prescribed form stating—
+- (c) a notice stating—
   - (i) any further facts which the Commissioner considers are relevant to the issues to be determined by the Authority; and
   - (ii) the issues which the Commissioner requires to be determined by the Authority.
 
@@ -494,6 +495,13 @@ The parties to an appeal are the objector and the Commissioner.
 - (b) may, if it refuses to make such an order, make such other orders as in the circumstances it thinks fit, whether relating to the filing of the case, or otherwise.
 
 (5) The contents of the case are not conclusive as to the matters contained in the case either against the objector or the Commissioner, except so far as agreed to in writing by or on behalf of the objector and the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 22(2)(c): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM272224"></a>
 
@@ -593,9 +601,15 @@ At the directions hearing, the Authority may do all or any of the following (wit
 
 #### 30 Attendance
 
-(1) The Authority may permit a disputant or objector, or their legal representative, or any other person representing the disputant or objector, to attend the directions hearing by way of a telephone conference linkup and may direct whether the cost be met by the disputant or objector or by the Authority.
+(1) The Authority may permit a disputant or objector, or their legal representative, or any other person representing the disputant or objector, to attend the directions hearing by way of a telephone conference linkup, or by audio-visual link (AVL) and may direct whether the cost be met by the disputant or objector or by the Authority.
 
 (2) If a disputant or objector fails to attend the directions hearing, the challenge or objection is deemed to be withdrawn and the disputant or objector may not proceed with the challenge or objection without the consent of the Authority under [regulation 32](#DLM272234) or [regulation 33](#DLM272235), as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM272233"></a>
 
@@ -654,9 +668,16 @@ As soon as practicable after the directions hearing, the Registrar must send to 
 
 #### 35 Selection of Authority
 
-(1) If there is more than 1 Authority, then the Commissioner must select the Authority that is to hear the challenge or appeal.
+(1) If there is more than 1 Authority, then the Authorities must select the Authority that is to hear the challenge or appeal.
 
-(2) When selecting the Authority, the Commissioner must have due regard to the convenience of the disputant or objector, as the case may be.
+(2) When selecting the Authority, the Authorities must have due regard to the convenience of the disputant or objector, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 35(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM272239"></a>
 
@@ -701,53 +722,13 @@ The Taxation Review Authority Regulations 1994 (SR 1994/41) are consequentially 
 
 ### Form 1 Notice of claim
 
-In the Taxation Review Authority
-
-|  |  |  |
-| --- | --- | --- |
-|  | No \_\_\_\_ | / \_\_\_\_ . |
-| *In the matter of* | \[*specify the appropriate Act(s), for example the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
-| *Between* | \[*full name, address, and occupation*\] |  |
-|  | **Disputant** |  |
-| *And* | **the Commissioner of Inland Revenue** |  |
-|  | **Defendant** |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| **NOTICE OF CLAIM** |  |  |
-| Dated: \_\_\_\_\_\_ |  |  |
-|  |  |  |
-
-|  |
-| --- |
-| If you are being represented by an agent (for example, a lawyer or accountant), include their details. It is recommended that the agent should prepare the notice of claim. |
-| If you are not being represented by an agent, include your full name, address, occupation, and telephone number. |
-
-###### Claim
-
-The disputant says that:
-
-- (1) \[*Set out the claim in numbered paragraphs. Either give such particulars of time, place, amounts, names of persons, nature, and dates of instruments and other circumstances as will enable the Authority and the Commissioner of Inland Revenue to be sufficiently informed about the claim or, if statements of position have been issued under [section 89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994, attach a copy of both the disputant's and the Commissioner's statements of position, and state which of the propositions in them are accepted and which are not accepted.*\]
-- (2) On \[*date*\], the Commissioner made a disputable decision, namely \[*provide details*\]. A written notice of this disputable decision is attached.
-- (3) The disputant challenges this disputable decision on the following grounds: \[*specify the grounds of challenge. Note that where a disclosure notice has been issued, [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994 prevents the introduction of issues and propositions of law which have not been disclosed in either the disputant's or the Commissioner's statement of position.*\]
-
-###### Attachments
-
-- (A) Commissioner's statement of position \[*if applicable*\].
-- (B) Disputant's statement of position \[*if applicable*\].
-- (C) Commissioner's notice of disputable decision.
-
-###### Address for service
-
-This document is filed by \[*name*\], on behalf of the disputant whose address for service is \[*describe geographical address and any other acceptable arrangements for service, for example, PO box or fax number.*\]
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 1: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 233(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389079) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule form 1: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 233(2)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389079) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule form 1: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule form 1: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Revoked\]*
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -834,6 +815,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 373](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55717)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
