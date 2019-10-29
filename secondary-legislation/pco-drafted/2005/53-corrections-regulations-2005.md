@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 29 October 2019
 
 Silvia Cartwright, Governor-General
 
@@ -1668,31 +1668,17 @@ In [regulations 65B to 65D](#DLM5922409),—
 
 <a id="DLM316212"></a>
 
-#### 66 Individual cells
+#### 66 Individual cells and shared cells
 
-(1) As far as practicable in the circumstances, prisoners detained in a prison must be accommodated in individual cells.
+(1) A prisoner may be accommodated in a shared cell unless the prison manager is satisfied that the prisoner is unsuited for the shared cell accommodation that is available.
 
-(2) Despite subclause (1), a prisoner detained in a prison may be accommodated in a shared cell—
+(2) Before accommodating a prisoner in a shared cell, the prison manager must ensure that the prisoner is assessed to determine whether he or she is suited for the available shared cell accommodation.
 
-- (a) if the manager believes that accommodating that prisoner in a shared cell—
-  - (i) will facilitate the management of a prisoner in the prison; or
-  - (ii) is necessary because of an emergency of any kind; or
-- (b) in the circumstances described in subclause (2A).
-
-(2A) The circumstances are that—
-
-- (a) the manager believes that accommodating that prisoner in a shared cell is necessary because a single cell is not reasonably available; and
-- (b) the chief executive has issued instructions under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act for the purpose of ensuring that the use of shared cells is safe, secure, humane, and effective; and
-- (c) the accommodation of that prisoner in a shared cell is in accordance with those instructions.
-
-(3) Subclause (1) does not prohibit 2 or more prisoners from being accommodated in one cell if that cell is designed and equipped to accommodate the number of prisoners to be accommodated in it.
-
-SR 2000/81 r 51
+(3) A prisoner who is assessed as unsuited for the available shared cell accommodation must be accommodated in an individual cell.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 66(2): replaced, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 66(2A): inserted, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 66: replaced, on 29 October 2019, by [section 41](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23182) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -3377,7 +3363,7 @@ A designated collection officer who is required to take hair samples from a pris
 
 Before taking hair samples from a prisoner, the designated collection officer who is required to take the samples must—
 
-- (a) inform the prisoner verbally of the information contained in [form 1A](#DLM4054904) of Schedule 8; and
+- (a) inform the prisoner verbally of the information contained in form 1A of Schedule 8; and
 - (b) ask the prisoner to sign that form; and
 - (c) give a copy of that form to the prisoner.
 
@@ -4440,12 +4426,13 @@ The rates of remuneration for work done by Visiting Justices who are not Distric
 
 #### 196 No legitimate expectation as to conditions, etc
 
-(1) To avoid doubt, a prisoner does not have any legitimate expectation of—
+<details><summary>Amendment history</summary>
 
-- (a) being accommodated in, or of being provided with, the same or similar conditions during the whole term of his or her sentence, period of remand, or other period of detention; or
-- (b) being provided with the same or similar programmes or opportunities during the whole term of his or her sentence, period of remand, or other period of detention.
+- Regulation 196: revoked, on 29 October 2019, by [section 42](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23183) of the Corrections Amendment Act 2019 (2019 No 57).
 
-(2) Subclause (1) does not affect any entitlement conferred on a prisoner by the Act or these regulations.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317085"></a>
 
@@ -4581,13 +4568,13 @@ Desk with seating
 
 General power outlet
 
-Heating as appropriate for climatic conditions
+Heating appropriate to climatic conditions and suitable for the number of occupants and the daily regime
 
 Intercom, alarm, or call button
 
 A reflective surface (such as polished stainless steel) for personal grooming
 
-Privacy screening consistent with safe custodial management
+Privacy screening consistent with safe custodial management (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
 
 Natural lighting
 
@@ -4601,9 +4588,17 @@ Toilet
 
 Hand washing facilities
 
-Fresh or conditioned air
+Fresh or conditioned air suitable for the number of occupants and the daily regime
 
 Automatic fire detector
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part A: amended, on 29 October 2019, by [section 44(1)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+- Schedule 3 Part A: amended, on 29 October 2019, by [section 44(2)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+- Schedule 3 Part A: amended, on 29 October 2019, by [section 44(3)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM317503"></a>
 
@@ -4613,13 +4608,25 @@ Artificial lighting
 
 Bed
 
-Heating as appropriate for climatic conditions
+Heating appropriate to climatic conditions and suitable for the number of occupants and the daily regime
 
 Natural lighting
 
-Fresh or conditioned air
+Fresh or conditioned air suitable for the number of occupants and the daily regime
 
 Automatic fire detector
+
+Intercom, alarm, or call button (in the case of a shared cell)
+
+Privacy screening consistent with safe custodial management (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part B: amended, on 29 October 2019, by [section 44(4)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+- Schedule 3 Part B: amended, on 29 October 2019, by [section 44(5)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+- Schedule 3 Part B: amended, on 29 October 2019, by [section 44(6)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM317504"></a>
 
@@ -6217,6 +6224,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Corrections Amendment Act 2019 (2019 No 57): [Part 2](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23186)
 
 Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
 
