@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 26 August 1993
 
@@ -3473,7 +3473,7 @@ The purpose of this Part is to provide for the eradication or effective manageme
 
 (8) As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must—
 
-- (a) publish a notice in the *Gazette* stating that the Governor-General has approved the direction and the date on which the Governor-General approved it; and
+- (a) publish in the *Gazette* the Order in Council approving the direction; and
 - (b) publicly notify the direction in whatever form he or she thinks appropriate; and
 - (c) send a copy of the direction to every management agency and regional council.
 
@@ -3482,6 +3482,7 @@ The purpose of this Part is to provide for the eradication or effective manageme
 <details><summary>Amendment history</summary>
 
 - Section 57: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 57(8)(a): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 57(9): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -5724,6 +5725,12 @@ The explanatory note of a levy order made under [section 100L](#DLM4758114) must
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2021-07-01
+
+[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315332)
+
+This order deemed revoked at the close of 30 June 2021 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 100S: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -6263,18 +6270,6 @@ The explanatory note of a readiness or response levy order made under [section 1
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2020-07-01
-
-[Biosecurity (Response—Avocado Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/52-biosecurity-responseavocado-levy-order-2019.md#LMS164743)
-
-This order deemed revoked on close of 30 June 2020 unless confirmed prior to that date.
-
-2020-01-01
-
-[Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018](../../../secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62343)
-
-This order deemed revoked on close of 31 December 2019 unless confirmed prior to that date.
-
 2021-01-01
 
 [Biosecurity (Response—Milksolids Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/181-biosecurity-responsemilksolids-levy-order-2019.md#LMS233594)
@@ -6296,6 +6291,24 @@ This order deemed revoked on close of 31 December 2020 unless confirmed prior to
 2021-01-01
 
 [Biosecurity (Response—Plantation Forestry Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/244-biosecurity-responseplantation-forestry-levy-order-2019.md#LMS259423)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Readiness and Response—Fresh Tomatoes Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/322-biosecurity-readiness-and-responsefresh-tomatoes-levy-order-2019.md#LMS293639)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Readiness and Response—Meat Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/323-biosecurity-readiness-and-responsemeat-levy-order-2019.md#LMS293928)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Readiness and Response—Citrus Fruit Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/324-biosecurity-readiness-and-responsecitrus-fruit-levy-order-2019.md#LMS293795)
 
 This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
@@ -11576,7 +11589,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Biosecurity Amendment Act (No 2) 2008.
+This Act is the [Biosecurity Amendment Act (No 2) 2008](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147700).
 
 <a id="LMS47307"></a>
 
@@ -11632,6 +11645,12 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 (1) Section 19 and Part 2 come into force on the date appointed by the Governor-General by Order in Council.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 19 and Part 2 brought into force, on 8 September 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359614) of the Biosecurity Law Reform Act 2012 Commencement Order 2017 (LI 2017/173).
+
+</details>
 
 <a id="LMS47327"></a>
 
@@ -11792,6 +11811,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 3](../2018/27-statutes-amendment-act-2018.md#DLM7227050)
 
