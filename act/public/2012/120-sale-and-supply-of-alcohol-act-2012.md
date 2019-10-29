@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 18 December 2012
 
@@ -5164,7 +5164,7 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 
 (2) Every application for an order must—
 
-- (a) be made in the prescribed form and manner; and
+- (a) be in a form approved by the chief executive after consultation with the chairperson of the licensing authority and be made in the prescribed manner; and
 - (b) contain the prescribed particulars; and
 - (c) be made to the licensing authority.
 
@@ -5190,6 +5190,12 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 (6) Instead of making an order under subsection (5), the licensing authority may adjourn the application for any period it thinks fit to give the licensee an opportunity to remedy any matters that the licensing authority may require to be remedied within that period.
 
 1989 No 63 [s 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 280(2)(a): replaced, on 29 October 2019, by [section 272](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374597) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3339805"></a>
 
@@ -5302,7 +5308,7 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 
 (2) Every application for an order under this section must—
 
-- (a) be made in the prescribed form and manner; and
+- (a) be in a form approved by the chief executive after consultation with the chairperson of the licensing authority and be made in the prescribed manner; and
 - (b) contain the prescribed particulars; and
 - (c) be made to the licensing authority.
 
@@ -5325,6 +5331,12 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 (6) Instead of making an order under subsection (5), the licensing authority may adjourn the application for any period it thinks fit to give the manager an opportunity to remedy any matters that the licensing authority may require to be remedied within that period.
 
 1989 No 63 [s 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 285(2)(a): replaced, on 29 October 2019, by [section 273](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374598) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3339810"></a>
 
