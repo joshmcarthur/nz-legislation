@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 3 June 2004
 
@@ -57,6 +57,14 @@ This Act is the Corrections Act 2004.
 #### 3 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**at-risk assessment** means, in relation to a prisoner, an assessment of the prisoner’s risk of self-harm made under [section 49(2)](#DLM295461) or 61A
+
+**at-risk cell** means a cell that has been designated as an at-risk cell under section 61H
+
+**at-risk management plan**, in relation to a prisoner, means the plan established for that prisoner under section 61D
+
+**at-risk prisoner** means a prisoner who has received an at-risk assessment indicating that the prisoner is at risk of self-harm and the at-risk assessment has not been reversed or revoked
 
 **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals:
 
@@ -106,6 +114,8 @@ This Act is the Corrections Act 2004.
 **courtroom custodial services** means the provision of persons to undertake courtroom custodial duties
 
 **department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
+
+**Director-General of an intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **disciplinary offence** means an offence against discipline under [subpart 5](#DLM296501) of Part 2
 
@@ -175,9 +185,13 @@ This Act is the Corrections Act 2004.
 
 **hearing adjudicator** means a person designated as a hearing adjudicator under [section 15](#DLM295413)
 
+**imaging technology search** has the meaning given to that term in [section 92B](#LMS278705)
+
 **Independent Police Conduct Authority** includes any employee of the Authority
 
 **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under [section 28](#DLM295430)
+
+**intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **investigating officer** means an officer (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) or other duly authorised person investigating a complaint under [section 49](../1990/28-defence-act-1990.md#DLM206085) of that Act
 
@@ -292,6 +306,12 @@ This Act is the Corrections Act 2004.
 - (a) means a programme designed to reduce reoffending by facilitating the rehabilitation of prisoners sentenced to imprisonment and their reintegration into society; and
 - (b) includes any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme
 
+**rub-down search** has the meaning given to that term in [section 89](#DLM296026)
+
+**scanner search** has the meaning given to that term in [section 92A](#LMS278703)
+
+**scope of practice** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
 **security contract** means a contract entered into with the chief executive under [section 166](#DLM296556)
 
 **security contractor** means a person who is a party to a security contract under which that person is to provide escort services or courtroom custodial services, or both
@@ -300,11 +320,15 @@ This Act is the Corrections Act 2004.
 
 **security officer** means any person appointed or engaged under [section 17](#DLM295415)
 
+**self-care unit** means accommodation of a residential style
+
 **self-harm**, in relation to a prisoner, means harm inflicted by the prisoner on himself or herself
 
 **sentence of imprisonment** has the same meaning as in [section 4](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002
 
 **service prisoner** means a service prisoner as defined in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971
+
+**shared cell** means a cell shared by a prisoner with 1 or more other prisoners
 
 **specified visitor** means—
 
@@ -336,6 +360,8 @@ This Act is the Corrections Act 2004.
 - (l) a service authority nominated by the commanding officer of a prisoner who is a service prisoner for the purpose of visiting that prisoner; or
 - (m) a consular representative; or
 - (n) an investigating officer
+
+**strip search** has the meaning given to that term in [section 90](#DLM296027)
 
 **trust account** means a trust account operated under [section 46](#DLM295456)
 
@@ -375,6 +401,10 @@ This Act is the Corrections Act 2004.
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 15 December 2005, by [section 3](../2005/97-corrections-amendment-act-2005.md#DLM361178) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) **at-risk assessment**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **at-risk cell**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **at-risk management plan**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **at-risk prisoner**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **attendance for judicial purposes** paragraph (f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **authorised property**: replaced, on 4 June 2013, by [section 4(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
@@ -382,12 +412,15 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **biometric information**: inserted, on 22 August 2017, by [section 15](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151404) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 3(1) **contract prison**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) **Director-General of an intelligence and security agency**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) **escort duty** paragraph (a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) **imaging technology search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) **intelligence and security agency**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **legal adviser** paragraph (a): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) **legal adviser** paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **monitor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
@@ -404,8 +437,14 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **person under control or supervision** paragraph (d): repealed, on 17 December 2016, by [section 28(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **prison management contract**: inserted, on 8 December 2009, by [section 4](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888317) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) **rub-down search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **scanner search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **scope of practice**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **self-care unit**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **shared cell**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (a)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (b)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **strip search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **unauthorised item** paragraph (ba): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (bb): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (c): replaced, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -564,6 +603,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 - (ea) the power to reconsider a prisoner's security classification under [section 48(2)](#DLM295459); or
 - (f) the powers conferred by [section 58](#DLM295473) or [section 59(1)(b)](#DLM295474) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
 - (g) the power to grant approvals under [sections 66(5)(a)](#DLM295485) and [66A(2)](#DLM5265651) (which relate to the types and conditions of work in which prisoners will be employed); or
+- (gaa) the power under [section 81AB](#LMS278684) to reconsider a decision refusing approval for a placement, or ending the placement, of a child; or
 - (ga) the power to approve an employee for the purposes of any regulations made under this Act; or
 - (h) the power to appoint security monitors under [section 172](#DLM296562); or
 - (i) the power to issue guidelines or instructions under [section 196](#DLM297114); or
@@ -576,6 +616,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 
 - Section 10(ea): inserted, on 4 June 2013, by [section 5(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(g): replaced, on 4 June 2013, by [section 5(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 10(gaa): inserted, on 29 October 2019, by [section 5](../2019/57-corrections-amendment-act-2019.md#LMS23118) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 10(ga): inserted, on 4 June 2013, by [section 5(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(j): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
@@ -785,6 +826,24 @@ A hearing adjudicator has the following powers and functions:
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 4 June 2013, by [section 7](../2013/5-corrections-amendment-act-2013.md#DLM4035938) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
+<a id="LMS278350"></a>
+
+#### 19B Delegation of powers and functions of health centre managers
+
+(1) A health centre manager may, either generally or particularly, delegate any of the powers and functions of the health centre manager under this Act or regulations made under this Act to a person specified in subsection (2) or (3).
+
+(2) In the case of a health centre manager appointed to a corrections prison that is not a contract prison, the delegation may be made to a registered health professional who is an employee of the department.
+
+(3) In the case of a health centre manager appointed to a contract prison, the delegation may be made to a registered health professional who is an employee of the contractor (or subcontractor, within the meaning of [section 199C](#DLM2633814)) that manages the contract prison.
+
+(4) [Section 13(2) and (5) to (7)](#DLM295411) applies to a delegation under this section, and any reference in those provisions to a prison manager is taken to be a reference to a health centre manager.
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 29 October 2019, by [section 6](../2019/57-corrections-amendment-act-2019.md#LMS23120) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -1568,6 +1627,8 @@ The chief executive must ensure that, as far as is practicable, every prisoner i
 
 (3) Each plan must be prepared, and revised at regular intervals, in accordance with any prescribed requirements and any relevant instructions issued under [section 196](#DLM297114).
 
+(3A) A plan may comprise more than 1 document, and those documents may be kept in different physical or electronic locations.
+
 (4) Each plan must—
 
 - (a) be based on an assessment of the needs, capacities, and disposition of the prisoner; and
@@ -1576,6 +1637,12 @@ The chief executive must ensure that, as far as is practicable, every prisoner i
 - (d) outline how the prisoner may be prepared for eventual release from the prison and successful reintegration into the community; and
 - (e) include any prescribed matter or other matter required to be included in the plan by instructions issued under [section 196](#DLM297114); and
 - (f) be consistent with the resources available to the chief executive to manage the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(3A): inserted, on 29 October 2019, by [section 9](../2019/57-corrections-amendment-act-2019.md#LMS23128) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM295464"></a>
 
@@ -2280,13 +2347,20 @@ SR 2000/81 r 97(1)
 
 (5) The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a Police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
 
-(6) Every prisoner who makes an outgoing telephone call must meet the cost of that call, except where this Act, or any regulations made under this Act, provide otherwise.
+(6) Every prisoner who makes an outgoing telephone call may be required to—
+
+- (a) meet the cost of the call; or
+- (b) pay a fee set by the chief executive.
+
+(7) Despite subsection (6), a prisoner is not required to meet the cost of an outgoing telephone call or to pay a fee if this Act, or any regulations made under this Act, provides otherwise.
 
 SR 2000/81 r 107
 
 <details><summary>Amendment history</summary>
 
 - Section 77(4A): inserted, on 1 July 2019, by [section 51](../2018/47-family-violence-amendments-act-2018.md#LMS113542) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 77(6): replaced, on 29 October 2019, by [section 13](../2019/57-corrections-amendment-act-2019.md#LMS23143) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 77(7): inserted, on 29 October 2019, by [section 13](../2019/57-corrections-amendment-act-2019.md#LMS23143) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2384,12 +2458,51 @@ SR 2000/81 r 47
 - (a) subsection (2)(b)(i) or (ii) is not being met; or
 - (b) the mother’s responsibilities under the parenting agreement are not being met.
 
-(6) In this section and [sections 81B](#DLM4040603) and [81C](#DLM4040604), unless the context otherwise requires, **child’s placement** or **placement** means the placement of a child with his or her mother in prison in accordance with this section.
+(5A) If the chief executive refuses approval for a child’s placement under subsection (1), or ends a placement under subsection (5), the chief executive must—
+
+- (a) provide reasons for the decision; and
+- (b) notify the prisoner in writing of the decision and the process for reconsideration of the decision.
+
+(6) In this section and [sections 81AB](#LMS278684) to [81C](#DLM4040604), unless the context otherwise requires, **child’s placement** or **placement** means the placement of a child with his or her mother in prison in accordance with this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 19 September 2011, by [section 5](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131603) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Section 81A(4)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 81A(5A): inserted, on 29 October 2019, by [section 14(1)](../2019/57-corrections-amendment-act-2019.md#LMS23144) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 81A(6): amended, on 29 October 2019, by [section 14(2)](../2019/57-corrections-amendment-act-2019.md#LMS23144) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278684"></a>
+
+#### 81AB Reconsideration of decision relating to child’s placement
+
+(1) At the request of the prisoner, the chief executive must reconsider a decision (the **decision**) under [section 81A](#DLM4040600)—
+
+- (a) refusing approval for the child’s placement (*see* [section 81A(2)](#DLM4040600)); or
+- (b) ending the child’s placement (*see* [section 81A(5)](#DLM4040600)).
+
+(2) A request for reconsideration must be made within 14 days after the prisoner has been notified in writing of the decision.
+
+(3) The chief executive must reconsider the decision against the relevant criteria set out in [section 81A](#DLM4040600), except that the chief executive is not required to repeat the steps set out in section 81A(4).
+
+(4) A decision is not suspended while it is being reconsidered.
+
+(5) On reconsideration of the decision, the chief executive may do any of the following:
+
+- (a) affirm it:
+- (b) amend it:
+- (c) rescind it and substitute a different decision.
+
+(6) The chief executive must—
+
+- (a) provide reasons for the outcome under subsection (5); and
+- (b) notify the prisoner in writing of the outcome.
+
+<details><summary>Amendment history</summary>
+
+- Section 81AB: inserted, on 29 October 2019, by [section 15](../2019/57-corrections-amendment-act-2019.md#LMS23147) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2449,6 +2562,35 @@ A parenting agreement to which [section 81A(2)(c)](#DLM4040600) relates must inc
 (2) This section does not apply to accommodation to which [section 61](#DLM295476) applies.
 
 SR 2000/81 r 50
+
+<a id="LMS278686"></a>
+
+#### 82A Types of permitted accommodation
+
+Subject to any restrictions set out in this Act or regulations made under this Act, a prisoner may be accommodated in an individual cell, a shared cell, or a self-care unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 29 October 2019, by [section 16](../2019/57-corrections-amendment-act-2019.md#LMS23150) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278688"></a>
+
+#### 82B No legitimate expectation as to conditions, etc
+
+(1) To avoid doubt, a prisoner does not have any legitimate expectation of—
+
+- (a) being accommodated in, or of being provided with, the same or similar conditions during the whole term of his or her sentence, period of remand, or other period of detention; or
+- (b) being provided with the same or similar programmes or opportunities during the whole term of his or her sentence, period of remand, or other period of detention.
+
+(2) Subsection (1) does not affect any entitlement conferred on a prisoner by this Act or regulations made under it.
+
+<details><summary>Amendment history</summary>
+
+- Section 82B: inserted, on 29 October 2019, by [section 16](../2019/57-corrections-amendment-act-2019.md#LMS23150) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296016"></a>
 
@@ -2578,26 +2720,31 @@ SR 2000/81 r 50
 - (a) may not be used for any disciplinary purpose:
 - (b) must be used in a manner that minimises harm and discomfort to the prisoner.
 
-(5) A prison manager may authorise the use of a mechanical restraint on a prisoner for more than 24 hours only if, in the opinion of a medical officer, continued restraint is necessary to protect the prisoner from self-harm.
+(5) A mechanical restraint must not be used on a prisoner for more than 24 hours at a time unless the use of the restraint for more than 24 hours—
 
-(5A) An authorisation under subsection (5) must—
+- (a) is authorised by the prison manager and is, in the opinion of a medical officer, necessary to protect the prisoner from self-harm; or
+- (b) is, in the case of a prisoner who has been temporarily removed to a hospital outside the prison for treatment, necessary to prevent the escape of the prisoner or to maintain public safety.
+
+(5A) An authorisation under subsection (5)(a) must—
 
 - (a) be in writing; and
 - (b) specify the type of restraint to be used; and
 - (c) specify the time during which the prisoner is to be kept under restraint; and
 - (d) include a record of the medical officer's opinion that the restraint is necessary to protect the prisoner from self-harm.
 
-(6) Despite subsections (1) to (4), chains and irons may not be fitted or attached—
+(6) Despite subsections (1) to (5), chains or irons must not be fitted or attached to a prisoner in any circumstances.
 
-- (a) to a prisoner's neck or torso, in any circumstances; or
-- (b) to a prisoner's leg unless, for medical reasons, any other form of restraint would be impractical.
+(7) In subsection (6), **chains or irons** does not include handcuffs.
 
 1954 No 51 s 19
 
 <details><summary>Amendment history</summary>
 
-- Section 87(5): replaced, on 4 June 2013, by [section 21](../2013/5-corrections-amendment-act-2013.md#DLM4035962) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5): replaced, on 29 October 2019, by [section 17(1)](../2019/57-corrections-amendment-act-2019.md#LMS23152) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 87(5A): inserted, on 4 June 2013, by [section 21](../2013/5-corrections-amendment-act-2013.md#DLM4035962) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5A): amended, on 29 October 2019, by [section 17(2)](../2019/57-corrections-amendment-act-2019.md#LMS23152) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 87(6): replaced, on 29 October 2019, by [section 17(3)](../2019/57-corrections-amendment-act-2019.md#LMS23152) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 87(7): inserted, on 29 October 2019, by [section 17(3)](../2019/57-corrections-amendment-act-2019.md#LMS23152) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2671,36 +2818,135 @@ Particulars of the use of force, non-lethal weapons, and mechanical restraints m
 
 <a id="DLM296029"></a>
 
-#### 91 Definition of scanner search
+#### 91 Definition of scanner search for purposes of Public Safety (Public Protection Orders) Act 2014
 
-For the purposes of this Act, a **scanner search** means a search of a person while he or she is fully clothed using an electronic device designed to identify the presence of unauthorised items.
+For the purposes of the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), a **scanner search** means a search of a person while he or she is fully clothed using an electronic device designed to identify the presence of unauthorised items.
+
+<details><summary>Amendment history</summary>
+
+- Section 91 heading: amended, on 29 October 2019, by [section 18(1)](../2019/57-corrections-amendment-act-2019.md#LMS265432) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 91: amended, on 29 October 2019, by [section 18(2)](../2019/57-corrections-amendment-act-2019.md#LMS265432) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296031"></a>
 
-#### 92 Definition of x-ray search
+#### 92 Definition of x-ray search for purposes of Public Safety (Public Protection Orders) Act 2014
 
-(1) For the purposes of this Act, an **x-ray search** means the search of a fully or partially clothed person using an x-ray machine or other prescribed device that is designed to identify the presence of items that are internally concealed.
+(1) For the purposes of the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), an **x-ray search** means the search of a fully or partially clothed person using an x-ray machine or other prescribed device that is designed to identify the presence of items that are internally concealed.
 
-(2) For the purpose of facilitating an x-ray search, the person conducting the search may require the person being searched to—
+(2) For the purpose of facilitating an x-ray search under that Act, the person conducting the search may require the person being searched to—
 
 - (a) remove any item of clothing that needs to be removed in order to carry out the search:
 - (b) comply with any other procedure that needs to be undertaken to carry out the search.
+
+<details><summary>Amendment history</summary>
+
+- Section 92 heading: amended, on 29 October 2019, by [section 19(1)](../2019/57-corrections-amendment-act-2019.md#LMS265433) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 92(1): amended, on 29 October 2019, by [section 19(2)](../2019/57-corrections-amendment-act-2019.md#LMS265433) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 92(2): amended, on 29 October 2019, by [section 19(3)](../2019/57-corrections-amendment-act-2019.md#LMS265433) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278703"></a>
+
+#### 92A Meaning of scanner search for purposes of this Act
+
+(1) For the purposes of this Act, **scanner search** means a search of a person and the person’s clothing or possessions using an electronic device (whether or not the device uses imaging technology) designed to identify the presence of unauthorised items that are concealed—
+
+- (a) in a person’s body:
+- (b) beneath or within clothing or possessions.
+
+(2) For the purpose of facilitating a scanner search under this Act, the person conducting the search may require the person being searched to—
+
+- (a) remove any item of outer clothing (including, without limitation, any jacket, jumper, or sweatshirt) that needs to be removed in order to carry out the search, except where the person being searched has no other clothing, or only underclothing, under that outer clothing:
+- (b) remove any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories:
+- (c) comply with any other procedure that needs to be undertaken to carry out the search.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 29 October 2019, by [section 20](../2019/57-corrections-amendment-act-2019.md#LMS23160) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278705"></a>
+
+#### 92B Meaning of imaging technology search
+
+For the purposes of this Act, **imaging technology search**—
+
+- (a) means a scanner search that produces an image of the body or part of the body (whether external or internal) of the person being searched; and
+- (b) includes, without limitation, a search using an x-ray machine or a body scanner.
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 29 October 2019, by [section 20](../2019/57-corrections-amendment-act-2019.md#LMS23160) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278707"></a>
+
+#### 92C Particular matters relating to imaging technology searches
+
+(1) An image produced as a result of an imaging technology search must,—
+
+- (a) so far as practicable, avoid showing a clear image of the body beneath clothing; and
+- (b) obscure the genitals or make them not easily distinguishable if they are included in the image.
+
+(2) An image produced as a result of an imaging technology search must be retained only as long as is necessary to determine the presence of an unauthorised item.
+
+(3) Despite anything to the contrary in another enactment, a person who conducts an imaging technology search must not, without reasonable excuse, photograph or copy the image or provide the image to another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 92C: inserted, on 29 October 2019, by [section 20](../2019/57-corrections-amendment-act-2019.md#LMS23160) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS278709"></a>
+
+#### 92D Particular restrictions when imaging technology search used as alternative to strip search
+
+(1) The restrictions in [section 92C(1)](#LMS278707) do not apply where an imaging technology search is used as an alternative to a strip search under [section 98(9)](#DLM296038).
+
+(2) However, an image that is produced using imaging technology—
+
+- (a) may be viewed only by an officer or a constable of the same sex as the person who is searched; and
+- (b) may not be viewed by another prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Section 92D: inserted, on 29 October 2019, by [section 20](../2019/57-corrections-amendment-act-2019.md#LMS23160) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296033"></a>
 
 #### 93 Restrictions on internal examinations
 
-Nothing in this Act authorises or permits the internal examination of any body orifice of any person by any officer, except as provided by [sections 89](#DLM296026), [90](#DLM296027), and [92](#DLM296031).
+Nothing in this Act authorises or permits the internal examination of any body orifice of any person by any officer, except as provided by [sections 89](#DLM296026), [90](#DLM296027), and [92B](#LMS278705).
 
 1954 No 51 s 21F
+
+<details><summary>Amendment history</summary>
+
+- Section 93: amended, on 29 October 2019, by [section 21](../2019/57-corrections-amendment-act-2019.md#LMS265434) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296034"></a>
 
 #### 94 Restrictions on searches
 
-(1) A rub-down search or strip search may be carried out only by a person of the same sex as the person to be searched, and no strip search may be carried out in view of any person who is not of the same sex as the person to be searched.
+(1) The following searches may be carried out only by a person of the same sex as the person to be searched:
 
-(2) A person who carries out a scanner search, rub-down search, strip search, or x-ray search must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
+- (a) a rub-down search:
+- (b) a strip search:
+- (c) an imaging technology search that is used as an alternative to a strip search under [section 98(9)](#DLM296038).
+
+(1A) A strip search must not be carried out in view of any person who is not of the same sex as the person to be searched.
+
+(2) A person who carries out a scanner search, rub-down search, or strip search must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
 
 (3) No officer may conduct a strip search unless one of the following persons is also present:
 
@@ -2718,6 +2964,9 @@ Nothing in this Act authorises or permits the internal examination of any body o
 
 <details><summary>Amendment history</summary>
 
+- Section 94(1): replaced, on 29 October 2019, by [section 22(1)](../2019/57-corrections-amendment-act-2019.md#LMS23161) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 94(1A): inserted, on 29 October 2019, by [section 22(1)](../2019/57-corrections-amendment-act-2019.md#LMS23161) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 94(2): amended, on 29 October 2019, by [section 22(2)](../2019/57-corrections-amendment-act-2019.md#LMS23161) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 94(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 94(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2735,7 +2984,11 @@ Authority conferred by this Act to search any person includes the authority to d
 
 #### 96 Authority to search property
 
-(1) Authority conferred by this Act to conduct a scanner search of any person includes the authority to search any item carried by, or in the possession of, that person.
+(1) Authority conferred by this Act to conduct a scanner search of any person includes the authority to search—
+
+- (a) any item carried by, or in the possession of, that person:
+- (b) any outer clothing removed for the purposes of the search:
+- (c) any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories removed for the purposes of the search.
 
 (2) Authority conferred by this Act to conduct a rub-down search of any person includes the authority to search—
 
@@ -2743,7 +2996,7 @@ Authority conferred by this Act to search any person includes the authority to d
 - (b) any outer clothing removed, raised, lowered, or opened for the purposes of the search:
 - (c) any head covering, gloves, or footwear (including socks or stockings) removed for the purposes of the search.
 
-(3) Authority conferred by this Act to conduct a strip search or x-ray search of any prisoner includes the authority to search—
+(3) Authority conferred by this Act to conduct a strip search of any prisoner includes the authority to search—
 
 - (a) any item of clothing removed, raised, lowered, or opened for the purposes of the search:
 - (b) any item carried by, or in the possession of, that prisoner.
@@ -2754,13 +3007,16 @@ Authority conferred by this Act to search any person includes the authority to d
 
 (6) Authority conferred by this Act to search any item includes the authority to use any force that is reasonable in the circumstances for the purpose of breaking open that item.
 
-(7) Authority to search any cell or other place, vehicle, or item, includes the authority to use an aid or aids such as a chemical substance or x-ray or imaging equipment or some other mechanical, electrical, or electronic device, or other similar aid.
+(7) Authority to search any cell or other place, vehicle, or item, includes the authority to use an aid or aids such as a chemical substance or imaging equipment or some other mechanical, electrical, or electronic device, or other similar aid.
 
 1954 No 51 s 21I
 
 <details><summary>Amendment history</summary>
 
+- Section 96(1): replaced, on 29 October 2019, by [section 23(1)](../2019/57-corrections-amendment-act-2019.md#LMS23162) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 96(3): amended, on 29 October 2019, by [section 23(2)](../2019/57-corrections-amendment-act-2019.md#LMS23162) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 96(7): inserted, on 3 April 2009, by [section 9](../2009/3-corrections-amendment-act-2009.md#DLM1485303) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 96(7): amended, on 29 October 2019, by [section 23(3)](../2019/57-corrections-amendment-act-2019.md#LMS23162) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2775,7 +3031,7 @@ Authority conferred by this Act to search any person includes the authority to d
 - (a) the officer conducting the search; or
 - (b) any other person (being a constable, an officer of Customs, or any member of the Armed Forces) who may accompany the officer for the purposes of the search.
 
-(3) While any officer is using a dog for the purposes of searching any person, the person who has control of the dog must not allow that dog to come into physical contact with the person being searched.
+(3) While any officer is using a dog for the purposes of searching any person, the officer who has control of the dog must take reasonable steps to prevent the dog from coming into physical contact with the person being searched.
 
 (4) Any officer who uses a dog for the purposes of searching any person must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of dignity consistent with the purpose of the search.
 
@@ -2784,6 +3040,7 @@ Authority conferred by this Act to search any person includes the authority to d
 <details><summary>Amendment history</summary>
 
 - Section 97(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 97(3): replaced, on 29 October 2019, by [section 24](../2019/57-corrections-amendment-act-2019.md#LMS23163) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2854,7 +3111,7 @@ Authority conferred by this Act to search any person includes the authority to d
 - (a) the nature of the prescribed procedure is such that there is a risk that the prisoner may dilute, contaminate, or otherwise tamper with the sample; and
 - (b) a strip search is necessary to ensure that such dilution, contamination, or tampering does not occur.
 
-(9) An officer may conduct an x-ray search of a prisoner in the prescribed manner if the officer has reasonable grounds to believe that the prisoner has an unauthorised item concealed in or around the prisoner's body.
+(9) If a prisoner is required to undergo a strip search under this section, a scanner search may be undertaken as an alternative if the chief executive has approved the device as suitable for the purpose of replacing a strip search.
 
 1954 No 51 s 21K
 
@@ -2870,6 +3127,7 @@ Authority conferred by this Act to search any person includes the authority to d
 - Section 98(8): amended, on 3 April 2009, by [section 10(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(8)(a): amended, on 4 June 2013, by [section 23(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8)(b): amended, on 4 June 2013, by [section 23(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(9): replaced, on 29 October 2019, by [section 25(4)](../2019/57-corrections-amendment-act-2019.md#LMS23164) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -2888,6 +3146,8 @@ Authority conferred by this Act to search any person includes the authority to d
 - (a) must be refused admission to the prison or that part of the prison or, as the case may be, refused access to that prisoner:
 - (b) if the person is already inside the prison or visiting the prisoner, may be required to leave the prison or the other place where the prisoner is.
 
+(4A) Any person may be refused admission to a prison or part of the prison, refused access to a prisoner, or required to leave the prison or place where the prisoner is (as the case may be) if the person refuses to remove an item of outer clothing (on the grounds that the person has no other clothing, or only underclothing, under that outer clothing) for the purpose of a scanner search or a rub-down search.
+
 (5) A person who is in a prison or visiting a prisoner and who refuses to consent to a rub-down search in accordance with subsection (3) may be required to undergo a rub-down search, and reasonable force may be used for the purposes of carrying out that search.
 
 (6) A person may not be required to undergo a rub-down search under subsection (5) unless,—
@@ -2904,6 +3164,12 @@ Authority conferred by this Act to search any person includes the authority to d
 - (c) a person entering a prison in the course of the person's employment.
 
 1954 No 51 s 21L
+
+<details><summary>Amendment history</summary>
+
+- Section 99(4A): inserted, on 29 October 2019, by [section 26](../2019/57-corrections-amendment-act-2019.md#LMS265435) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296041"></a>
 
@@ -3022,13 +3288,19 @@ As far as practicable in the circumstances, staff members must take the followin
 - (c) the need to maintain the security and order of the prison:
 - (d) the need to prevent the commission of offences:
 - (e) the need to ensure the safety of any person:
-- (f) the need to prevent the entry of unauthorised items into the prison.
+- (f) the need to prevent the entry of unauthorised items into the prison:
+- (g) the interests of victims:
+- (h) the potential impacts of the written material on persons beyond the intended recipient, including the potential for the sharing and publication of the material:
+- (i) the potential for messages to be disseminated through coded references.
 
 SR 2000/81 r 96
 
 <details><summary>Amendment history</summary>
 
 - Section 104: amended, on 4 June 2013, by [section 25](../2013/5-corrections-amendment-act-2013.md#DLM4035968) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 104(g): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 104(h): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 104(i): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -3092,13 +3364,14 @@ SR 2000/81 r 101
 - (a) the prisoner or the other person asks the manager to do so; or
 - (b) the other person is under 16 years, and his or her guardian asks the manager to do so; or
 - (c) the other person is a prisoner, and neither prisoner has first notified the prison manager of his or her intention to correspond; or
-- (d) it is correspondence that the manager believes on reasonable grounds is likely to—
-  - (i) threaten or intimidate a person to whom it is being sent by the prisoner; or
+- (d) the manager believes on reasonable grounds that the correspondence may, directly or indirectly,—
+  - (i) threaten or intimidate any person; or
   - (ii) endanger the safety or welfare of any person; or
   - (iii) pose a threat to the security of the prison; or
   - (iv) promote or encourage the commission of an offence, or involve, or facilitate the commission or possible commission of, an offence; or
   - (v) prejudice the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences, and the right to a fair trial); or
-  - (vi) breach an order or direction of any court (for example, a direction given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011) or constitute contempt of court.
+  - (vi) breach an order or direction of any court (for example, a direction given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011) or constitute contempt of court; or
+  - (vii) promote or encourage hostility towards any group of persons on 1 or more of the grounds specified in [section 21](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
 
 (2) If mail or an unauthorised item found in any mail is withheld, the prisoner to or from whom the mail was directed must be informed that the mail or item, as the case may be, has been withheld, unless it is to be forwarded to an enforcement officer.
 
@@ -3108,11 +3381,13 @@ SR 2000/81 r 102
 
 <details><summary>Amendment history</summary>
 
-- Section 108(1)(d): amended, on 3 April 2009, by [section 16(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d): amended, on 29 October 2019, by [section 28(1)](../2019/57-corrections-amendment-act-2019.md#LMS265437) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 108(1)(d)(i): amended, on 29 October 2019, by [section 28(2)](../2019/57-corrections-amendment-act-2019.md#LMS265437) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 108(1)(d)(iv): amended, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(v): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(vi): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(vi): amended, on 1 July 2019, by [section 52](../2018/47-family-violence-amendments-act-2018.md#LMS113543) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 108(1)(d)(vii): inserted, on 29 October 2019, by [section 28(3)](../2019/57-corrections-amendment-act-2019.md#LMS265437) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -3421,10 +3696,7 @@ The chief executive must take all practicable steps to ensure that—
 
 (6) An authorised person may allow any eligible employee to read a transcript of a prisoner call for the purpose of providing a written translation.
 
-(7) In this section, **intelligence and security agency** means—
-
-- (a) the New Zealand Security Intelligence Service:
-- (b) the Government Communications Security Bureau.
+(7) *\[Repealed\]*
 
 1954 No 51 s 21T
 
@@ -3433,7 +3705,7 @@ The chief executive must take all practicable steps to ensure that—
 - Section 117(1AAA): inserted, on 28 September 2017, by [section 252(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 117(2)(c): replaced, on 28 September 2017, by [section 252(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 117(2A): inserted, on 28 September 2017, by [section 252(3)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 117(7): inserted, on 28 September 2017, by [section 252(4)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(7): repealed, on 29 October 2019, by [section 29](../2019/57-corrections-amendment-act-2019.md#LMS265438) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -3441,7 +3713,7 @@ The chief executive must take all practicable steps to ensure that—
 
 #### 118 Restrictions on disclosure of information
 
-(1) An authorised person must not knowingly disclose a prisoner call otherwise than under [section 117](#DLM296089) or in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) An authorised person must not knowingly disclose a prisoner call otherwise than under [section 117](#DLM296089).
 
 (2) An authorised person who is listening to a prisoner call must not knowingly allow any other person to listen to it, except under [section 117](#DLM296089).
 
@@ -3450,6 +3722,12 @@ The chief executive must take all practicable steps to ensure that—
 (4) A person who, under [section 115(2)](#DLM296086), has heard a prisoner call or a recording of a prisoner call, or read a transcript of a prisoner call, must not knowingly disclose the call except to an authorised person.
 
 1954 No 51 s 21U
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1): amended, on 29 October 2019, by [section 30](../2019/57-corrections-amendment-act-2019.md#LMS265439) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM296091"></a>
 
@@ -3479,9 +3757,11 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
 
-(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (except an intelligence and security agency) must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
-(4) Nothing in subsections (1) and (3) applies to any record of any information adduced in proceedings in any court or tribunal.
+(3A) The Director-General of an intelligence and security agency must ensure that every recording of a prisoner call held by the agency that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as practicable if the recording is not required, or is no longer required, by the agency for the purpose of its functions.
+
+(4) Nothing in subsections (1), (3), and (3A) applies to any record of any information adduced in proceedings in any court or tribunal.
 
 (5) Subsection (6) applies if—
 
@@ -3498,6 +3778,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - Section 120(1): replaced, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 120(1A): inserted, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(3): amended, on 29 October 2019, by [section 31(1)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 120(3A): inserted, on 29 October 2019, by [section 31(2)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 120(4): amended, on 29 October 2019, by [section 31(3)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -3652,7 +3935,11 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
   - (ii) biometric information being collected from the prisoner:
   - (iii) measurements being taken from the prisoner:
   - (iv) any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
-- (n) being a prisoner who is temporarily removed from prison under [section 62](#DLM295478), is in breach of any condition imposed under [section 64](#DLM295480).
+- (n) being a prisoner who is temporarily removed from prison under [section 62](#DLM295478), is in breach of any condition imposed under [section 64](#DLM295480):
+- (o) tattoos another prisoner:
+- (p) receives a tattoo with his or her consent:
+- (q) tattoos himself or herself:
+- (r) contacts a person in breach of a court order or direction of any court.
 
 (2) If an allegation referred to in subsection (1)(j) is against a staff member of a prison or a security officer,—
 
@@ -3670,6 +3957,10 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 
 - Section 128(1)(d): amended, on 3 April 2009, by [section 21](../2009/3-corrections-amendment-act-2009.md#DLM1098343) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 128(1)(m): replaced, on 22 August 2017, by [section 17](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151409) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 128(1)(o): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 128(1)(p): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 128(1)(q): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 128(1)(r): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -4080,17 +4371,13 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <a id="DLM296524"></a>
 
-#### 146 Contravention of section 110A or 118
+#### 146 Offences in relation to mail, information, and images
 
-Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-1954 No 51 s 21U(5)
+Every person who contravenes [section 92C(3)](#LMS278707), [110A](#DLM1955267), or [118](#DLM296090) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 146 heading: amended, on 3 April 2009, by [section 28(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098349) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 146: amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 146: amended, on 3 April 2009, by [section 28(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098349) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 146: replaced, on 29 October 2019, by [section 33](../2019/57-corrections-amendment-act-2019.md#LMS23167) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -6164,11 +6451,11 @@ Regulations made under [section 200(1)(c)](#DLM297121) may include (without limi
   - (ii) any thing discovered as a result of any search conducted under this Act:
 - (e) regulating the standards of accommodation to be provided to prisoners or any class of prisoner, and the facilities to be provided or not provided:
 - (f) regulating the security classification of prisoners:
-- (g) regulating the conditions of prisoners whose opportunity to associate with other prisoners is restricted or denied under [section 58](#DLM295473) or [section 59](#DLM295474) or [section 60](#DLM295475):
+- (g) regulating the conditions of prisoners whose opportunity to associate with other prisoners is restricted or denied:
 - (h) regulating the transfer of prisoners:
 - (i) prescribing classes of prisoners who may be temporarily released from custody or temporarily removed from prison under [section 62](#DLM295478), prescribing the purposes for which prisoners may be released or removed under that section, and regulating the release and removal of prisoners under that section:
 - (j) regulating the use and reporting of the use of force, authorising and regulating the use and reporting of the use of specified kinds of mechanical restraints in particular circumstances, and authorising and regulating the use of and reporting of the use of specified kinds of non-lethal weapons:
-- (k) regulating x-ray searches:
+- (k) regulating imaging technology searches:
 - (l) prescribing 1 or more types of procedure to which a prisoner may be required to submit, under [section 124](#DLM296097), for the purpose of detecting whether or not the prisoner has used drugs, consumed alcohol, or both:
 - (m) regulating those procedures, including (without limitation)—
   - (i) prescribing how procedures may be carried out:
@@ -6189,6 +6476,8 @@ Regulations made under [section 200(1)(c)](#DLM297121) may include (without limi
 
 - Section 202(c): replaced, on 22 August 2017, by [section 18](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151410) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(ca): inserted, on 22 August 2017, by [section 18](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151410) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 202(g): amended, on 29 October 2019, by [section 34(1)](../2019/57-corrections-amendment-act-2019.md#LMS23168) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 202(k): amended, on 29 October 2019, by [section 34(2)](../2019/57-corrections-amendment-act-2019.md#LMS23168) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 202(ma): inserted, on 5 March 2013, by [section 46](../2013/5-corrections-amendment-act-2013.md#DLM4777720) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
@@ -6201,6 +6490,7 @@ Regulations made under [section 200(1)(d)](#DLM297121) may include (without limi
 
 - (a) requiring different regimes for different classes of prisoners (for example, provisions designed to ensure the safety and welfare of young persons in prisons or persons detained solely as a consequence of a warrant or other order issued under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)):
 - (b) requiring persons detained solely as a consequence of a warrant or other order issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be treated as a prisoner on remand for the purposes of any specified provision:
+- (ba) prescribing matters that must be included in rehabilitative programmes, and different matters may be prescribed for different rehabilitative programmes and different classes of prisoners:
 - (c) prescribing conditions relating to the care of children of female prisoners who are allowed to remain with or visit their mothers in prison:
 - (d) regulating the appearance of prisoners (including the clothing to be worn by prisoners and the cutting of prisoners' hair):
 - (e) regulating the employment of prisoners, including their hours of work and the application or payment of earnings:
@@ -6212,6 +6502,7 @@ Regulations made under [section 200(1)(d)](#DLM297121) may include (without limi
 <details><summary>Amendment history</summary>
 
 - Section 203(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 203(ba): inserted, on 29 October 2019, by [section 35](../2019/57-corrections-amendment-act-2019.md#LMS23169) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 203(c): replaced, on 19 September 2011, by [section 6](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131610) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
 </details>
@@ -7153,6 +7444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Corrections Amendment Act 2019](../2019/57-corrections-amendment-act-2019.md#LMS23078) (2019 No 57)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
