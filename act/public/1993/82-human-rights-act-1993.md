@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 10 August 1993
 
@@ -2540,11 +2540,12 @@ A settlement between parties to a complaint may be enforced by proceedings befor
 
 #### 92BA Lodging of applications
 
-Proceedings before the Tribunal are to be commenced by the lodging of an application in the prescribed form.
+Proceedings before the Tribunal are to be commenced by the lodging of an application in a form approved by the chief executive of the Ministry of Justice after consultation with the Chairperson of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
 - Section 92BA: inserted, on 1 December 2004, by [section 5](../2004/88-human-rights-amendment-act-2004.md#DLM316654) of the Human Rights Amendment Act 2004 (2004 No 88).
+- Section 92BA: amended, on 29 October 2019, by [section 77](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374287) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3463,6 +3464,8 @@ The Chairperson of the Tribunal is responsible for making such arrangements as a
 
 (5) The Tribunal may regulate its procedure as it thinks fit, subject to this Act and any regulations made under it, and any practice notes issued under [section 121A](#LMS136566).
 
+(6) Forms for use in the Tribunal may be approved by the chief executive of the Ministry of Justice after consulting the Chairperson.
+
 1977 No 49 s 50; 1993 No 35 s 5(2)
 
 <details><summary>Amendment history</summary>
@@ -3474,6 +3477,7 @@ The Chairperson of the Tribunal is responsible for making such arrangements as a
 - Section 104(4B): inserted, on 14 November 2018, by [section 89(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 104(4C): inserted, on 14 November 2018, by [section 89(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 104(5): replaced, on 14 November 2018, by [section 89(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(6): inserted, on 29 October 2019, by [section 89(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3859,6 +3863,49 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 <details><summary>Amendment history</summary>
 
 - Section 121A: inserted, on 14 November 2018, by [section 94](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374301) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277626"></a>
+
+#### 121B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunal and how to commence a proceeding:
+- (b) any requirements that must be met for a proceeding:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 121B: inserted, on 29 October 2019, by [section 95](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374303) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS277630"></a>
+
+#### 121C Online publication of final written decisions
+
+(1) Every final written decision of the Tribunal must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 107(3)](#DLM305413).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the Tribunal nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Tribunal and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Section 121C: inserted, on 29 October 2019, by [section 95](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374303) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
