@@ -9,9 +9,9 @@ assent: "2018-11-13"
 
 # Courts Matters Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/50-courts-matters-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/50-courts-matters-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/50-courts-matters-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/50/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/50-courts-matters-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/50-courts-matters-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/50-courts-matters-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/50/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 13 November 2018
 
@@ -44,6 +44,7 @@ This Act is the Courts Matters Act 2018.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 7, 10, and 12 to 24 brought into force, on 8 April 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md#LMS169942) of the Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019 (LI 2019/60).
+- Section 2(2): sections 28, 31, 32, 35, 36, 39, 48, 64, 68, 72 to 74, 75(1), 76 to 78, 80 to 83 and Schedule 3 brought into force, on 29 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/225-courts-matters-act-commencement-order-2019.md#LMS255218) of the Courts Matters Act Commencement Order 2019 (LI 2019/225).
 
 </details>
 
@@ -2601,5 +2602,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Courts Matters Act Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/225-courts-matters-act-commencement-order-2019.md#LMS255214) (LI 2019/225)
 
 [Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md#LMS169938) (LI 2019/60)
