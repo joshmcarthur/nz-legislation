@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2017
+**Version as at:** 29 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [sections 264](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339778) and [397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) of the Sale and Supply of Alcohol Act 2012 and [section 38E](../../../act/public/1981/113-summary-offences-act-1981.md#DLM53727) of the Summary Offences Act 1981, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given, in relation to [regulations 40](#DLM5737133) and [41](#DLM5737134) and [forms 1](#DLM5737139) and [2](#DLM5737140) in the Schedule, on the advice of the Minister of Justice) makes the following regulations.
+Pursuant to [sections 264](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339778) and [397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) and [section 38E](../../../act/public/1981/113-summary-offences-act-1981.md#DLM53727) of the [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md#DLM53347), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given, in relation to [regulations 40](#DLM5737133) and [41](#DLM5737134) and [forms 1](#DLM5737139) and [2](#DLM5737140) in the Schedule, on the advice of the Minister of Justice) makes the following regulations.
 
 **Regulations**
 
@@ -1264,8 +1264,8 @@ Signature of applicant:
 ###### Notes
 
 - (1) This form must be accompanied by the prescribed fee.
-- (2) Within 20 working days after filing this application with the District Licensing Committee (or 10 working days if it is an application for renewal), the applicant must give public notice of it in [form 7](#DLM5736986). The notice must be given in compliance with [regulation 36](#DLM5737129), [37](#DLM5737130), or [38](#DLM5737131) of the Sale and Supply of Alcohol Regulations 2013 (whichever applies to this application).
-- (3) Except in the case of a conveyance, within 10 working days after filing this application with the District Licensing Committee, the applicant must ensure that notice of this application in [form 7](#DLM5736986) is attached in a conspicuous place on or adjacent to the site to which this application relates (unless the Secretary of the District Licensing Committee agrees that it is impracticable or unreasonable to do so).
+- (2) Within 20 working days after filing this application with the District Licensing Committee (or 10 working days if it is an application for renewal), the applicant must give public notice of it in [form 7](#DLM5737145). The notice must be given in compliance with [regulation 36](#DLM5737129), [37](#DLM5737130), or [38](#DLM5737131) of the Sale and Supply of Alcohol Regulations 2013(whichever applies to this application).
+- (3) Except in the case of a conveyance, within 10 working days after filing this application with the District Licensing Committee, the applicant must ensure that notice of this application in [form 7](#DLM5737145) is attached in a conspicuous place on or adjacent to the site to which this application relates (unless the Secretary of the District Licensing Committee agrees that it is impracticable or unreasonable to do so).
 
 <a id="DLM5737143"></a>
 
@@ -2088,87 +2088,11 @@ Dated at: \[*place*, *date*\]
 
 [Section 280](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339804), Sale and Supply of Alcohol Act 2012
 
-**To** the Secretary
+<details><summary>Amendment history</summary>
 
-Alcohol Regulatory and Licensing Authority,
+- Schedule form 21: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-Application for the variation (*or* suspension *or* cancellation) of a licence is made in accordance with the details set out below.
-
-###### Details of applicant
-
-- Full legal name: \[*state*\]
-- Postal address for service of documents: \[*state*\]
-- Daytime contact name and telephone number: \[*state*\]
-- Status (*tick appropriate box*):
-
-  |  |  |
-  | --- | --- |
-  | □ Constable | □ Inspector |
-
-###### Details of licensee and manager
-
-- Full legal name of licensee: \[*state*\]
-- Postal address for service of documents for licensee: \[*state*\]
-- Full legal name and address of each manager: \[*state*\]
-- Certificate numbers of each manager's certificate (if known): \[*state*\]
-
-###### Details of licence
-
-- Type of licence (*tick appropriate box*):
-
-  |  |  |  |
-  | --- | --- | --- |
-  | □ On-licence | □ Off-licence | □ Club licence |
-
-- Number: \[*state*\]
-
-###### Details of premises
-
-(*To be included only where the licence applies to any premises that are not a conveyance.*)
-
-- Address: \[*state*\]
-- Name, trading name, or name of building (if any): \[*state*\]
-
-###### Details of conveyance
-
-(*To be included only where the licence applies to any conveyance*)
-
-- Type of conveyance: \[*state*\]
-- Registration number (if any): \[*state*\]
-- Address of home base (if any): \[*state*\]
-- Name, trading name, or name of conveyance (if any): \[*state*\]
-
-###### Action sought
-
-(*tick appropriate box*)
-
-|  |  |  |
-| --- | --- | --- |
-| Variation □ | Suspension □ | Cancellation □ |
-
-###### Conditions
-
-(*To be included only where variation is sought, and, in that case, to be filled in for each condition to which the application relates.*)
-
-- Terms of condition at present: \[*state*\]
-- In what respect does the applicant seek to vary the condition? \[*state*\]
-
-###### Grounds of application
-
-- That the licensed premises have been conducted:
-  - in breach of the following provisions of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) \[*state provisions*\]; and in particular it is alleged as follows: \[*state details of each alleged breach*\]; or
-  - in breach of the following conditions of the licence \[*state conditions*\]; and in particular it is alleged as follows: \[*state details of each alleged breach*\]; or
-  - otherwise in an improper manner; and in particular it is alleged as follows: \[*state details of the improper manner in which it is alleged the licensed premises have been conducted*\]:
-- that the conduct of the licensee is such as to show that he (*or* she) is not a suitable person to hold the licence; and in particular it is alleged as follows: \[*state details of the reasons for alleging that the licensee is unsuitable*\]:
-- the licensed premises are being used in a disorderly manner so as to be obnoxious to neighbouring residents or to the public; and in particular it is alleged as follows: \[*state details of the disorderly manner in which it is alleged the licensed premises are being used*\]:
-
-  |  |
-  | --- |
-  | \*Delete where not applicable. |
-
-Dated at: \[*place*, *date*\]
-
-Signature of applicant:
+</details>
 
 <a id="DLM5737160"></a>
 
@@ -2235,7 +2159,7 @@ Application for the variation (*or* suspension *or* cancellation) of a special l
 
 That the licensed premises have been conducted:
 
-- \*in breach of the following provisions of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339807) \[*state provisions*\]; and in particular it is alleged as follows: \[*state details of each alleged breach*\]; or
+- \*in breach of the following provisions of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) \[*state provisions*\]; and in particular it is alleged as follows: \[*state details of each alleged breach*\]; or
 - \*in breach of the following conditions of the licence \[*state conditions*\]; and in particular it is alleged as follows: \[*state details of each alleged breach*\]; or
 - \*otherwise in an improper manner; and in particular it is alleged as follows: \[*state details of the improper manner in which it is alleged the licensed premises have been conducted*\]:
 
@@ -2257,71 +2181,11 @@ Signature of applicant:
 
 [Section 285](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339809), Sale and Supply of Alcohol Act 2012
 
-**To** the Secretary
+<details><summary>Amendment history</summary>
 
-Alcohol Regulatory and Licensing Authority,
+- Schedule form 23: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-Application for the suspension (*or* cancellation) of a manager's certificate is made in accordance with the details set out below.
-
-###### Details of applicant
-
-- Full legal name: \[*state*\]
-- Postal address for service of documents: \[*state*\]
-- Daytime contact name and telephone number: \[*state*\]
-- Status (*tick appropriate box*):
-
-  |  |  |
-  | --- | --- |
-  | Constable □ | Inspector □ |
-
-###### Details of manager
-
-- Full legal name: \[*state*\]
-- Postal address for service of documents (if known): \[*state*\]
-
-###### Details of certificate
-
-- Number: \[*state*\]
-
-###### Details of employment
-
-(*To be included only where the manager is or was employed on any premises*)
-
-- Address of premises: \[*state*\]
-- Trading or other name (if any): \[*state*\]
-- Kind of licence in force in respect of premises: \[*state*\]
-- Name of licensee: \[*state*\]
-
-###### Details of employment
-
-(*To be included only where the manager is or was employed on any conveyance*)
-
-- Kind of conveyance: \[*state*\]
-- Address of home base (if any): \[*state*\]
-- Trading or other name (if any): \[*state*\]
-- Kind of licence in force in respect of conveyance: \[*state*\]
-- Name of conveyance: \[*state*\]
-
-###### Action sought
-
-(*tick appropriate box*)
-
-|  |  |
-| --- | --- |
-| Suspension □ | Cancellation □ |
-
-###### Grounds of application
-
-- \*That the manager has failed to conduct the licensed premises in a proper manner; and in particular it is alleged as follows: \[*state details of the manner in which it is alleged that the manager has failed to conduct the premises in a proper manner*\]:
-- \*That the conduct of the manager is such as to show that he (*or* she) is not a suitable person to hold the certificate; and in particular it is alleged as follows: \[*state details of the reasons for alleging that the manager is unsuitable*\].
-
-|  |
-| --- |
-| \*Delete where not applicable. |
-
-Dated at: \[*place*, *date*\]
-
-Signature of applicant:
+</details>
 
 <a id="DLM5737162"></a>
 
@@ -2554,6 +2418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Sale and Supply of Alcohol Amendment Regulations 2017](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385412) (LI 2017/219)
 
