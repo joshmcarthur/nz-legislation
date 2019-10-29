@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 17 December 1986
 
@@ -2039,10 +2039,10 @@ Residential Tenancies Act 1978–1981 s 60 (SA)
 (3) The tenant’s liability under subsection (2) is limited,—
 
 - (a) if the property is insured against the destruction or damage, to the lesser of the applicable excess under the insurance and whichever of the following is applicable:
-  - (i) if the tenant pays an income-related rent within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992, the market rent within the meaning of section 2(1) of that Act for the premises for a period of 4 weeks:
+  - (i) if the tenant pays an income-related rent within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992, the market rent within the meaning of section 2(1) of that Act for the premises for a period of 4 weeks:
   - (ii) in any other case, the rent under the tenancy agreement for a period of 4 weeks; or
 - (b) otherwise, to whichever of the following is applicable:
-  - (i) if the tenant pays an income-related rent within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992, the market rent within the meaning of section 2(1) of that Act for the premises for a period of 4 weeks:
+  - (i) if the tenant pays an income-related rent within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992, the market rent within the meaning of section 2(1) of that Act for the premises for a period of 4 weeks:
   - (ii) in any other case, the rent under the tenancy agreement for a period of 4 weeks.
 
 (4) However,—
@@ -3692,6 +3692,31 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 </details>
 
+<a id="LMS278584"></a>
+
+#### 71A Delegation by Principal Tenancy Adjudicator
+
+(1) The Principal Tenancy Adjudicator may delegate any of his or her functions, duties, and powers to another Tenancy Adjudicator (including the Deputy Principal Tenancy Adjudicator) who holds the qualification described in [section 67(2)(a)](#DLM95547) and who the Principal Tenancy Adjudicator is satisfied has the necessary capability, skills, and experience to perform or exercise those functions, duties, and powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Principal Tenancy Adjudicator.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 69(1)](#DLM95557) for work undertaken in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 29 October 2019, by [section 258](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374574) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM95561"></a>
 
 #### 72 Registrars
@@ -4667,7 +4692,15 @@ prescribed by or under this Act and relating to the proceedings.
 
 (6) A witness summons may be set aside by the Tribunal or by the Principal Tenancy Adjudicator if the Tribunal or the Principal Tenancy Adjudicator considers that the summons relates to documents in respect of which any person may have a claim of privilege against disclosure, or that the summons is oppressive, whether because it is too wide or too uncertain or because of lack of time for the person served with the summons to have a reasonable opportunity to comply with it, or for any other reason.
 
+(6A) A witness summons must be in a form approved by the chief executive of the Ministry of Justice after consulting the Principal Tenancy Adjudicator.
+
 (7) Every witness summons shall include a statement informing the person summoned of the right to apply to the Tribunal under subsection (6) to have the summons set aside on the ground that it relates to privileged documents or that compliance with it would be oppressive to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 98(6A): inserted, on 29 October 2019, by [section 262](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104677) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM95914"></a>
 
@@ -5245,6 +5278,49 @@ The chief executive must ensure that assistance is reasonably available from his
 #### 115 Principal Tenancy Adjudicator may issue practice directions
 
 For the purpose of ensuring that the application and administration of this Act is consistent throughout New Zealand, the Principal Tenancy Adjudicator may from time to time issue, for the guidance of other Tenancy Adjudicators, officers of the Tribunal, and parties before the Tribunal, any directions, notes, guidelines, or suggestions (not being inconsistent with this Act or any rules made under [section 116](#DLM95952)) that the Principal Tenancy Adjudicator considers necessary or desirable.
+
+<a id="LMS278587"></a>
+
+#### 115A Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunal and how to commence a proceeding:
+- (b) any requirements that must be met to bring a proceeding:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 29 October 2019, by [section 266](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374583) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278591"></a>
+
+#### 115B Online publication of final written decisions
+
+(1) Every final written decision of the Tribunal must be published on an Internet site as soon as practicable unless there is good reason not to publish it.
+
+(2) A final written decision may be published in part if there is good reason for not publishing the full decision.
+
+(3) Subsections (1) and (2) are subject to [section 95(3)](#DLM95910).
+
+(4) Good reason not to publish a decision, or part of it, includes the following:
+
+- (a) non-publication is necessary because of a suppression order or statutory requirement that affects publication or continued publication:
+- (b) the decision falls into a category of decisions that are of limited public value:
+- (c) taking into account the presumption in subsection (1) in favour of publication, the Tribunal nevertheless determines that the decision or any part of it should not be published because publication or the effect of publication would be contrary to the interests of justice.
+
+(5) In this section, **final written decision** means a written decision that determines, or substantially determines, the outcome of proceedings in the Tribunal and is either of the following:
+
+- (a) a written reserved decision following an oral hearing:
+- (b) a written decision in any case considered on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Section 115B: inserted, on 29 October 2019, by [section 266](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374583) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM95952"></a>
 
@@ -6558,7 +6634,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 (2) If this clause applies,—
 
 - (a) the insurance information sections do not apply to the housing provider; and
-- (b) for the purpose of determining the tenant’s liability under section 49B(2), the premises are treated as not insured against the destruction or damage (so that the applicable limit in section 49B(3)(b) applies).
+- (b) for the purpose of determining the tenant’s liability under [section 49B(2)](#LMS245569), the premises are treated as not insured against the destruction or damage (so that the applicable limit in section 49B(3)(b) applies).
 
 (3) In this clause,—
 
@@ -6568,7 +6644,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 - (b) [section 45(2B) to (2D)](#DLM95099) (as inserted by [section 7](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231181) of the 2019 Amendment Act); and
 - (c) [section 66J(5) to (7)](#DLM3283911) (as inserted by [section 15](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231182) of the 2019 Amendment Act)
 
-**registered community housing provider** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
+**registered community housing provider** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
 
 <details><summary>Amendment history</summary>
 
@@ -6594,7 +6670,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 
 #### 21 Application of section 56A(1) to existing tenancies
 
-Section 56A(1) (as inserted by [section 12](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247543) of the 2019 Amendment Act) applies to a tenant of a tenancy of premises that are unlawful residential premises immediately after the commencement of section 56A(1) as if the tenancy had started on commencement of that section.
+[Section 56A(1)](#LMS245603) (as inserted by [section 12](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247543) of the 2019 Amendment Act) applies to a tenant of a tenancy of premises that are unlawful residential premises immediately after the commencement of section 56A(1) as if the tenancy had started on commencement of that section.
 
 <details><summary>Amendment history</summary>
 
@@ -6618,7 +6694,7 @@ Section 56A(1) (as inserted by [section 12](../2019/37-residential-tenancies-ame
 
 ## Schedule 1 Clauses for rent increases in fixed-term tenancy agreements
 
-[s 24(1A)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381106)
+[s 24(1A)](#DLM95057)
 
 <details><summary>Amendment history</summary>
 
