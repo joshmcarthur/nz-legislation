@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 22 July 1991
 
@@ -4375,10 +4375,16 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (3) The Minister must, as soon as practicable after a national policy statement has been approved,—
 
-- (a) issue the statement by notice in the *Gazette*; and
+- (a) publish in the *Gazette* the Order in Council approving the statement; and
 - (b) publicly notify the statement and the report in whatever form he or she thinks appropriate and send a copy to every local authority; and
 - (c) provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations); and
 - (d) present a copy of the statement to the House of Representatives.
+
+(4) Orders in Council made under this section—
+
+- (a) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (c) are not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 <details><summary>Amendment history</summary>
 
@@ -4389,7 +4395,9 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - Section 52(1)(a): amended, on 19 April 2017, by [section 44(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 52(3)(a): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 52(4): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -16766,7 +16774,7 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 
 #### 224 Restrictions upon deposit of survey plan
 
-No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (iii)](#DLM231942) unless—
+No survey plan shall be deposited for the purposes of [section 11(1A)(b)(i)](#DLM231942) unless—
 
 - (a) *\[Repealed\]*
 - (b) where land shown on the survey plan will vest in the Crown or a territorial authority, there is endorsed on the survey plan or deposited with the Registrar-General of Land, written consent to the subdivision given by—
@@ -29800,6 +29808,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Statutes Amendment Act 2019 (2019 No 56): [sections 125–131](../2019/56-statutes-amendment-act-2019.md#LMS59078)
 
