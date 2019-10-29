@@ -9,9 +9,9 @@ assent: "2018-11-13"
 
 # Tribunals Powers and Procedures Legislation Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 13 November 2018
 
@@ -46,6 +46,7 @@ This Act is the Tribunals Powers and Procedures Legislation Act 2018.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 181(1), 182(1), 183(1), 187(2), 188, 191(1), 195(2), and 340(1) brought into force, on 1 May 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md#LMS154689) of the Tribunals Powers and Procedures Legislation Act Commencement Order 2019 (LI 2019/59).
+- Section 2(1): sections 6, 7, 11, 20, 24(7), (12), and (18), 27, 32, 33(1), 35 to 39, 40(2) to (5), 41, 44, 45, 47, 52 to 55, 56, 57, 62, 70, 77, 89(6), 95, 106(2) and (6), 109, 114(5) and (11), 119, 121(5), 125, 128, 135(4), 138, 140, 149, 152(6), 171(2), (4), (9), and (13), 178, 197 to 199, 204(2), 206, 207(2), 208, 209(2), 219, 233(2), 243, 248, 254(6), 258, 262, 266, 272, 273, 276(1) and (4), 277, 279 to 283, 288, 289, 299, 307(2), 309(10), 321, 324, 325, 328, 332, 337(4), 340(2), and 340(3) brought into force, on 29 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/224-tribunals-powers-and-procedures-legislation-act-commencement-order-no-2-2019.md#LMS255003) of the Tribunals Powers and Procedures Legislation Act Commencement Order (No 2) 2019 (LI 2019/224).
 
 </details>
 
@@ -6235,5 +6236,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tribunals Powers and Procedures Legislation Act Commencement Order (No 2) 2019](../../../secondary-legislation/pco-drafted/2019/224-tribunals-powers-and-procedures-legislation-act-commencement-order-no-2-2019.md#LMS254999) (LI 2019/224)
 
 [Tribunals Powers and Procedures Legislation Act Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md#LMS154685) (LI 2019/59)
