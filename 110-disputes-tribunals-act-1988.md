@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -133,6 +133,18 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Tribunal**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **work order**: amended, on 14 November 2018, by [section 26(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 2 **writing**: inserted, on 14 November 2018, by [section 26(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS275520"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS275963) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 29 October 2019, by [section 27](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374211) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -315,16 +327,42 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 </details>
 
+<a id="LMS275522"></a>
+
+#### 6D Delegation by Principal Disputes Referee
+
+(1) The Principal Disputes Referee may delegate any of his or her functions, duties, and powers to a Referee who holds the qualifications set out in [section 6A(2)](#DLM133624) and who the Principal Disputes Referee is satisfied has the necessary capability, skills, experience, and personal attributes to perform or exercise those functions, duties, and powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Principal Disputes Referee.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 8A](#DLM133633) for work undertaken in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 6D: inserted, on 29 October 2019, by [section 32](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374219) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM133630"></a>
 
 #### 7 Appointment of Referees
 
 (1) The Governor-General may, from time to time, by warrant under the Governor-General's hand, appoint qualified persons to be Referees for the purposes of this Act.
 
-(2) A person is qualified to be appointed or reappointed as a Referee only if—
+(2) A person is qualified to be appointed as a Referee only if that person—
 
-- (a) that person is capable, by reason of that person's personal attributes, knowledge, and experience, of performing the functions of a Referee; and
-- (b) that person has been recommended for appointment or reappointment, as the case may require, in accordance with [section 8](#DLM133632).
+- (a) holds a relevant qualification (for example, a qualification in law, mediation, or arbitration) or has had relevant training; and
+- (b) has the personal attributes, knowledge, and experience so as to be capable of performing the functions of a Referee; and
+- (c) has been recommended for appointment under [section 8](#DLM133632).
 
 (3) Subject to subsection (4), every person appointed as a Referee shall hold office for a term not exceeding 5 years and, subject to subsection (2), may, from time to time, be reappointed.
 
@@ -353,6 +391,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 <details><summary>Amendment history</summary>
 
+- Section 7(2): replaced, on 29 October 2019, by [section 33(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 7(3): amended, on 5 December 2013, by [section 4](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621307) of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
 - Section 7(6)(b): amended, on 14 November 2018, by [section 33(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -429,7 +468,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 10 Jurisdiction of Tribunal
 
-(1) Subject to this section and to [sections 11](#DLM133642) and [12](#DLM133647), the Tribunal shall have jurisdiction in respect of—
+(1) Subject to this section and to [section 11](#DLM133642), the Tribunal shall have jurisdiction in respect of—
 
 - (a) a claim founded on contract or quasi-contract; and
 - (b) a claim for a declaration that a person is not liable to another person in respect of a claim or demand, founded on contract or quasi-contract, made against that person by that other person; and
@@ -441,11 +480,11 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 (1A) The Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in [Part 1](#DLM134177) of Schedule 1 if—
 
 - (a) the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
-- (b) subject to [section 13](#DLM133648), the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
+- (b) the total amount sought in the proceedings does not exceed $30,000.
 
 (2) The Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in [Part 2](#DLM134178) of Schedule 1.
 
-(3) Subject to [section 13](#DLM133648), for the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
+(3) For the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $30,000, including,—
 
 - (a) where a claim is made for the recovery of property, the value of that property; and
 - (b) where a claim is made for a work order, the value of the work sought to be included in the order.
@@ -459,14 +498,16 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 <details><summary>Amendment history</summary>
 
 - Section 10 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(1): amended, on 29 October 2019, by [section 35(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(1A): inserted, on 19 December 2002, by [section 3(1)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 10(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 10(1A)(b): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(1A)(b): replaced, on 29 October 2019, by [section 35(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(2): amended, on 19 December 2002, by [section 3(2)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(3): amended, on 29 October 2019, by [section 35(3)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(3): amended, on 29 October 2019, by [section 35(3)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 10(3): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(5): substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -535,53 +576,31 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 12 Recovery of consequential loss
 
-(1) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), before 1 June 1991 shall, subject to subsection (2), be limited to the recovery of the property in question or, as the case may require, the cost of repairing or replacing the property, and shall not include any loss or damage of a consequential nature.
-
-(2) Notwithstanding anything in subsection (1), a claim to which that subsection applies may include—
-
-- (a) the loss of a no claims bonus:
-- (b) in the case of a claim in respect of the destruction or loss of, or any damage or injury to, any means of transportation, the reasonable cost of using an alternative means of transportation until the means of transportation that was destroyed, lost, damaged, or injured is replaced or, as the case may require, repaired or treated, where that cost is over and above the costs that would have been incurred if that destruction, loss, damage, or injury had not occurred.
-
-(3) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), on or after 1 June 1991 may include loss or damage of a consequential nature.
-
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 12(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12: repealed, on 29 October 2019, by [section 36](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374224) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM133648"></a>
 
 #### 13 Extension of jurisdiction by agreement between the parties
 
-(1) If, but for the amount or value of the subject matter claimed or in issue, a claim would be within the jurisdiction conferred by [section 10(1), (1A), or (2)](#DLM133638), and the parties, by memorandum signed by them or by their respective agents, agree that the Tribunal shall have jurisdiction to hear and determine the claim, the Tribunal shall, notwithstanding anything in subsection (3) of that section or in any other enactment, but subject to subsection (2) of this section, have jurisdiction to hear and determine the claim.
-
-(2) No agreement made pursuant to subsection (1) may confer jurisdiction on the Tribunal to hear and determine any claim where the total amount in respect of which an order of the Tribunal is sought exceeds $20,000, including,—
-
-- (a) where a claim is made for the recovery of any property, the value of that property; and
-- (b) where a claim is made for a work order, the value of the work sought to be included in that order.
-
-(3) An agreement may be made pursuant to subsection (1) either before a claim is lodged under [section 24](#DLM133667), or, where a claim has been so lodged, at any time before the Tribunal has approved an agreed settlement in respect of the claim or, as the case may require, determined the claim under [section 18](#DLM133656).
-
-(4) Where, in respect of any claim, the applicant has abandoned part of the claim under [section 14](#DLM133651), and the parties subsequently make an agreement pursuant to subsection (1), then, subject to subsection (2), the claim shall be heard and determined as if that abandonment had not been made.
-
-1947 No 16 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 13(1): amended, on 19 December 2002, by [section 5](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169829) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 13(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 13(2): amended, on 1 August 2009, by [section 5](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919612) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 13: repealed, on 29 October 2019, by [section 37](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374225) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM133651"></a>
 
 #### 14 Abandonment to bring claim within jurisdiction
 
-A person may abandon so much of a claim as exceeds $15,000 in order to bring the claim within the jurisdiction of the Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
+A person may abandon so much of a claim as exceeds $30,000 in order to bring the claim within the jurisdiction of the Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
 
 - (a) who is a party to that agreed settlement; or
 - (b) against whom the claim and the subsequent order are made.
@@ -590,8 +609,8 @@ A person may abandon so much of a claim as exceeds $15,000 in order to bring the
 
 <details><summary>Amendment history</summary>
 
+- Section 14: amended, on 29 October 2019, by [section 38](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374226) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 14: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 14: amended, on 1 August 2009, by [section 6](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919613) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -671,7 +690,7 @@ shall be of no effect.
 
 (3) Where the parties reach an agreed settlement, the Tribunal may approve the settlement, and the settlement shall then take effect as if it were an order of the Tribunal made under subsection (8), and shall be enforceable in accordance with [section 47](#DLM133698).
 
-(4) In approving an agreed settlement pursuant to subsection (3), the Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of [section 19](#DLM133657).
+(4) In approving an agreed settlement pursuant to subsection (3), the Tribunal is not bound by the monetary restrictions in [section 19(4) to (6)](#DLM133657).
 
 (4A) An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
@@ -698,7 +717,7 @@ the Tribunal shall proceed to determine the dispute.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 18(4): amended, on 29 October 2019, by [section 39](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374227) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 18(4A): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 18(4A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 18(4B): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
@@ -756,17 +775,17 @@ the Tribunal shall proceed to determine the dispute.
 
 (4) Subject to [section 20](#DLM133659), the Tribunal shall not make an order under this Act that exceeds any of the monetary restrictions specified in subsection (5), and any order that exceeds any such restriction shall be entirely of no effect.
 
-(5) Subject to subsection (7), the monetary restrictions that apply for the purposes of subsection (4) are as follows:
+(5) The monetary restrictions that apply for the purposes of subsection (4) are as follows:
 
-- (a) an order under subsection (1)(a) or under [section 47(3)(b)](#DLM133698) shall not require payment of money exceeding $15,000:
-- (b) a declaration under subsection (1)(b) shall not relate to a claim or demand exceeding $15,000:
-- (c) an order under subsection (1)(c) shall not relate to any property exceeding $15,000 in value:
-- (d) the work to be done or matters to be attended to under a work order shall not exceed $15,000 in value:
-- (e) an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $15,000.
+- (a) an order under subsection (1)(a) or under [section 47(3)(b)](#DLM133698) shall not require payment of money exceeding $30,000:
+- (b) a declaration under subsection (1)(b) shall not relate to a claim or demand exceeding $30,000:
+- (c) an order under subsection (1)(c) shall not relate to any property exceeding $30,000 in value:
+- (d) the work to be done or matters to be attended to under a work order shall not exceed $30,000 in value:
+- (e) an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $30,000.
 
-(6) Except as provided in subsection (3), and subject to subsection (7), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
+(6) Except as provided in subsection (3), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $30,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
-(7) Where, in respect of any claim, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](#DLM133648), subsections (5) and (6) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(7) *\[Repealed\]*
 
 (8) Nothing in subsection (1) shall restrict the making by the Tribunal of any order that it is authorised to make by any other enactment.
 
@@ -789,16 +808,16 @@ the Tribunal shall proceed to determine the dispute.
 - Section 19(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 19(5)(a): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(b): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(c): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(d): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(e): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5): amended, on 29 October 2019, by [section 40(2)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(a): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(b): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(c): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(d): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(e): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(6): amended, on 29 October 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(6): amended, on 29 October 2019, by [section 40(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 19(6): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 19(7): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(7): amended, on 1 August 2009, by [section 7(2)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): repealed, on 29 October 2019, by [section 40(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -816,7 +835,7 @@ the Tribunal shall proceed to determine the dispute.
 
 (3) Where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) in respect of a debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the amount ordered to be paid interest, calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, for the period between the date as from which interest became payable and the date of the making of the order.
 
-(4) The monetary restrictions provided for by [section 10(1A) and (3)](#DLM133638), [section 13(2)](#DLM133648), and subsections (4) to (7) of [section 19](#DLM133657) do not apply in respect of any interest claimed, payable, or ordered to be paid under this section.
+(4) The monetary restrictions provided for by [section 10(1A) and (3)](#DLM133638), and [section 19(4) to (6)](#DLM133657) do not apply in respect of any interest claimed, payable, or ordered to be paid under this section.
 
 (5) *\[Repealed\]*
 
@@ -829,6 +848,7 @@ the Tribunal shall proceed to determine the dispute.
 - Section 20(2)(a): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 20(3): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 20(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 20(4): amended, on 29 October 2019, by [section 41](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374229) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 20(4): amended, on 19 December 2002, by [section 6](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169830) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 20(5): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
@@ -919,9 +939,9 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 #### 24 Lodging of claims
 
-(1) Proceedings shall be commenced by the lodging of a claim in the prescribed form, together with the prescribed fee, with the appropriate office of the Tribunal.
+(1) Proceedings are commenced by the applicant lodging a claim in a form approved by the chief executive after consultation with the Principal Disputes Referee, together with the prescribed fee (if any), with any office of the Tribunal.
 
-(2) Subject to subsections (3) and (4), the appropriate office of the Tribunal for the purpose of subsection (1) is that which is nearest by the most practicable route to the place where the applicant resides.
+(2) The Tribunal or a Registrar may, subject to subsections (3) and (4), order that the hearing be held at the place nearest, or at any place near, to where the applicant resides or carries on business.
 
 (3) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), and the Tribunal is satisfied that the claim can be more conveniently or fairly heard in some other office of the Tribunal, the Tribunal may order that the proceedings be transferred to that other office.
 
@@ -931,8 +951,8 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 <details><summary>Amendment history</summary>
 
-- Section 24(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(1): replaced, on 29 October 2019, by [section 44](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374235) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24(2): replaced, on 29 October 2019, by [section 44](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374235) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -945,12 +965,12 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 (1) When a claim is lodged in accordance with [section 24](#DLM133667), a Registrar shall—
 
-- (a) fix a time and place of hearing and give notice of those details in the prescribed form to the applicant; and
-- (b) as soon as is reasonably practicable, give notice of the claim and of the time and place of hearing in the prescribed form to—
+- (a) fix a time and place of hearing and give notice of those details in a form approved by the chief executive after consultation with the Principal Disputes Referee to the applicant; and
+- (b) as soon as is reasonably practicable, give notice of the claim and of the time and place of hearing in a form approved by the chief executive after consultation with the Principal Disputes Referee to—
   - (i) the respondent; and
   - (ii) every other person who appears to the Registrar to have a sufficient connection with the proceedings on the claim in the capacity of an applicant or a respondent.
 
-(2) Where the Tribunal finds that a person who appears to it to have a sufficient connection with the proceedings on a claim in the capacity of an applicant or a respondent has not been given notice of the proceedings, it may direct the Registrar to give, and the Registrar shall give, to such person notice of the claim, and of the time and place for hearing.
+(2) Where the Tribunal finds that a person who appears to it to have a sufficient connection with the proceedings on a claim in the capacity of an applicant or a respondent has not been given notice of the proceedings, it may direct a Registrar to give, and the Registrar shall give, to such person notice of the claim, and of the time and place for hearing.
 
 (3) For the purposes of this section, a person has a sufficient connection with the proceedings on a claim if that person's presence as an applicant or a respondent is necessary to enable the Tribunal to effectually and completely determine the questions in dispute in the claim or to grant the relief that it considers to be due.
 
@@ -961,6 +981,9 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 25(1)(a): amended, on 29 October 2019, by [section 45(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374236) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 25(1)(b): amended, on 29 October 2019, by [section 45(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374236) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 25(2): amended, on 29 October 2019, by [section 45(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374236) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 25(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1061,7 +1084,7 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 
 (1) Where, in any proceedings lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which [section 28](#DLM133673) applies, the applicant may, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, lodge with the Tribunal an acknowledgement from the applicant's insurer that that insurer does not require notice of the proceedings under [section 25](#DLM133668).
 
-(2) Every acknowledgement lodged under subsection (1) shall be in the prescribed form, and shall be signed by the applicant and by the applicant's insurer.
+(2) Every acknowledgement lodged under subsection (1) must be in a form approved by the chief executive after consultation with the Principal Disputes Referee, and must be signed or authenticated by both the applicant and the applicant’s insurer.
 
 (3) Where, in any proceedings before the Tribunal, an acknowledgement from the applicant's insurer is lodged pursuant to subsection (1),—
 
@@ -1071,6 +1094,7 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 <details><summary>Amendment history</summary>
 
 - Section 29(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 29(2): replaced, on 29 October 2019, by [section 47](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374238) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 29(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 29(3)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -1487,7 +1511,7 @@ Subject to this Act and to any rules made under this Act and any practice notes 
 
 (2) Where application is made to the District Court for the issue of any process to enforce an order provided for by [section 19(3)](#DLM133657) (requiring a party to pay money to another as an alternative to compliance with a work order), a Registrar shall give notice of the application to the party against whom enforcement is sought.
 
-(3) If that party does not file in the court, within the period prescribed for so doing, a notice of objection in the prescribed form, the order may, after the expiry of that period, be enforced pursuant to subsection (1).
+(3) If that party does not file in the court, within the period prescribed for so doing, a notice of objection in a form approved by the chief executive after consultation with the Principal Disputes Referee, the order may, after the expiry of that period, be enforced pursuant to subsection (1).
 
 (4) The notice referred to in subsection (3) may only be given on the ground that it is the belief of the party that the order of the Tribunal has been fully complied with and that that party therefore disputes the entitlement of the applicant to enforce it.
 
@@ -1500,6 +1524,7 @@ Subject to this Act and to any rules made under this Act and any practice notes 
 - Section 45(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(2): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 45(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 45(3): amended, on 29 October 2019, by [section 52](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374244) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 45(5): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1513,7 +1538,7 @@ Subject to this Act and to any rules made under this Act and any practice notes 
 - (a) a party in whose favour a work order has been made considers that the work order has not been complied with by the other party; and
 - (b) that other party has not complied with the alternative money order provided for by [section 19(3)](#DLM133657),—
 
-the party in whose favour the work order was made may, instead of applying to the District Court for the issue of a process for enforcement pursuant to [section 45(1)](#DLM133696), lodge in the Tribunal a request in the prescribed form that the work order be enforced.
+the party in whose favour the work order was made may, instead of applying to the District Court for the issue of a process for enforcement pursuant to [section 45(1)](#DLM133696), lodge in the Tribunal a request in a form approved by the chief executive after consultation with the Principal Disputes Referee that the work order be enforced.
 
 (2) Subsequent proceedings shall be taken on a request for enforcement under subsection (1) and on a notice under [section 45(5)](#DLM133696) as if such request or notice were a claim lodged under [section 24](#DLM133667); and upon the hearing of the matter the Tribunal may—
 
@@ -1524,6 +1549,12 @@ the party in whose favour the work order was made may, instead of applying to th
 (3) After the expiration of 12 months from the date of a work order, it shall not be enforced without the leave of the Tribunal.
 
 1976 No 35 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1): amended, on 29 October 2019, by [section 53](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374245) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM133698"></a>
 
@@ -1536,7 +1567,7 @@ the party in whose favour the work order was made may, instead of applying to th
 - (a) a term of an agreed settlement approved by the Tribunal under [section 18(3)](#DLM133656) provides for a party to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the agreement; and
 - (b) a party who would benefit by the enforcement of that term considers that the term has not been complied with by the other party,—
 
-the party who would benefit by the enforcement of the term may lodge in the Tribunal a request in the prescribed form for that term to be enforced.
+the party who would benefit by the enforcement of the term may lodge in the Tribunal a request in a form approved by the chief executive after consultation with the Principal Disputes Referee for that term to be enforced.
 
 (3) Subsequent proceedings shall be taken on a request for enforcement under subsection (2) as if such request were a claim lodged under [section 24](#DLM133667); and upon the hearing of the matter the Tribunal may—
 
@@ -1546,6 +1577,7 @@ the party who would benefit by the enforcement of the term may lodge in the Trib
 <details><summary>Amendment history</summary>
 
 - Section 47(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(2): amended, on 29 October 2019, by [section 54](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374246) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 47(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1554,16 +1586,13 @@ the party who would benefit by the enforcement of the term may lodge in the Trib
 
 #### 48 No filing fee payable
 
-Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) of the District Court Act 2016, no filing fee shall be payable by a person who, pursuant to [section 45(1)](#DLM133696) or [section 47(1)](#DLM133698), seeks to enforce an order or a term of an agreed settlement, but any fee that would otherwise be payable therefor shall be recoverable from the opposite party for the credit of a Crown Bank Account.
-
-1976 No 35 s 31(6)
-
 <details><summary>Amendment history</summary>
 
-- Section 48: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 48: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 48: repealed, on 29 October 2019, by [section 55](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374247) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM134100"></a>
 
@@ -1573,7 +1602,9 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 
 #### 49 Rehearings
 
-(1) Subject to subsection (2), the Tribunal may, upon the application of a party to any proceedings, order the rehearing of a claim, to be had upon such terms as it thinks fit.
+(1) The Tribunal may order the rehearing of a claim following an application by a party, and may grant the application on any terms it thinks fit.
+
+(1A) In any case, the Tribunal may order only 1 rehearing unless the Tribunal considers that the interests of justice require more than 1 rehearing.
 
 (2) A rehearing may be ordered under subsection (1) only—
 
@@ -1592,14 +1623,19 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 
 (6) This Act shall apply to a rehearing in all respects as it applies to an original hearing.
 
-1976 No 35 s 33
+(7) On receipt of an application for a rehearing, the Tribunal may stay the implementation of the order, approval, or variation until the application is decided.
+
+1976 No 35 s 33; 1986 No 120 [s 105(4), (5)](../1986/120-residential-tenancies-act-1986.md#DLM95927)
 
 <details><summary>Amendment history</summary>
 
-- Section 49(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49(1): replaced, on 29 October 2019, by [section 56(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374248) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49(1A): inserted, on 29 October 2019, by [section 56(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374248) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 49(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 49(3): amended, on 24 October 2019, by [section 45](../2019/56-statutes-amendment-act-2019.md#LMS148912) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49(7): inserted, on 29 October 2019, by [section 56(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374248) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49 compare note: amended, on 29 October 2019, by [section 56(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374248) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1619,7 +1655,7 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 - (a) the Referee fails to have regard to any provision of any enactment that is brought to the attention of the Referee at the hearing; and
 - (b) as a result of that failure, the result of the proceedings is unfair to the appellant.
 
-(3) An appeal shall be brought by a party by the filing of a notice of appeal, in the prescribed form, in the District Court within 28 days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
+(3) An appeal shall be brought by a party by the filing of a notice of appeal, in a form approved by the chief executive after consultation with the Principal Disputes Referee, in the District Court within 20 working days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
 
 (4) As soon as practicable after such notice of appeal has been filed, a Registrar shall lodge a copy of the notice in the Tribunal's records relating to the proceedings.
 
@@ -1634,7 +1670,7 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 <details><summary>Amendment history</summary>
 
 - Section 50(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 50(3): amended, on 29 October 2019, by [section 57](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374249) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(5): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(6): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -2187,6 +2223,42 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 (4) Any form that was printed, before the commencement of this section, in the form prescribed by or under, and for the purposes of, the Small Claims Tribunals Act 1976 may be used for the purposes of this Act after the commencement of this section, and it shall not be necessary, merely because of any of the provisions of this Act, to alter any printed material in any such form.
 
+<a id="LMS275963"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS275520)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 29 October 2019, by [section 62](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374254) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS275973"></a>
+
+## Part 1 Provisions relating to Tribunals Powers and Procedures Legislation Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 29 October 2019, by [section 62](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374254) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS275972"></a>
+
+#### 1 Reappointment of some existing Referees
+
+(1) For the purpose of this clause, **commencement date** means the date on which [section 33(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 comes into force.
+
+(2) A person who holds the position of Referee immediately before the commencement date and who does not meet the qualification requirement in [section 7(2)(a)](#DLM133630) may be reappointed as a Referee under section 7 if he or she meets the requirements of section 7(2)(b) and (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 29 October 2019, by [section 62](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374254) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM134172"></a>
 
 ## Schedule 1 Powers and jurisdiction of Disputes Tribunal
@@ -2330,8 +2402,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Disputes Tribunals Amendment Act 2009](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919600) (2009 No 22)
-
 Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264)
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
@@ -2357,5 +2427,3 @@ Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
 Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
-
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
