@@ -9,9 +9,9 @@ assent: "2016-11-21"
 
 # Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 29 October 2019
 
 **Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
@@ -1484,6 +1484,27 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 > - (a) they are a confirmable instrument under section 47B of the Legislation Act 2012; and
 > - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 > - (c) the stated time is the applicable deadline under section 47C(1)(a) or (b) of that Act.
+
+(3) Subsection (4) consequentially amends the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(4) In Schedule 4, [Part 1](../2019/58-legislation-act-2019.md#DLM7298609), insert in its appropriate alphabetical order:
+
+|  |  |
+| --- | --- |
+| Copyright Act 1994 | 234(qa) and (qb) |
+
+OIC
+
+[Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)
+
+See s 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(3): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 43(4): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM6838234"></a>
 
@@ -3116,6 +3137,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/227-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-amendment.md#LMS118661) (LI 2018/227)
 
