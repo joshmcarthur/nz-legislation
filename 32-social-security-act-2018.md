@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 28 September 2018
 
@@ -6974,16 +6974,19 @@ This Act does not affect appeals under other enactments to the appeal authority 
 
 #### 403 How to begin, and procedure and powers for, appeal to authority
 
-The authority’s procedure, and the authority’s powers to deal with (for example, confirm, vary, revoke, or refer back to MSD for reconsideration) the decision appealed, on an appeal under this Act, are—
+(1) The authority’s procedure, and the authority’s powers to deal with (for example, confirm, vary, revoke, or refer back to MSD for reconsideration) the decision appealed, on an appeal under this Act, are—
 
 - (a) as provided by this Act (and especially by [sections 395 to 404](#DLM6783939) and [Schedule 8](#DLM6784949)) and regulations made under [section 451](#DLM6784024); and
 - (b) for matters not provided for by this Act or those regulations, or practice notes issued under [clause 10D](#LMS142003) of Schedule 8, as the authority may determine.
+
+(2) Forms for use in the authority may be approved by the chief executive of the Ministry of Justice after consulting the chairperson of the authority.
 
 1964 No 136 [ss 12K(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12M(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 403(b): amended, on 26 November 2018, by [section 307(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104707) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 403(1)(b): amended, on 26 November 2018, by [section 307(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104707) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 403(2): inserted, on 29 October 2019, by [section 307(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104707) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -8202,11 +8205,23 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 1964 No 136 [ss 61H(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61HA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-2020-07-01
+2021-07-01
 
-[Social Security (Rates of Benefits and Allowances) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
+[Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md)
 
-This Order deemed revoked on close of 30 June 2020 unless confirmed prior to that date.
+This Order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)
+
+unless earlier confirmed by an Act of Parliament this instrument is revoked on the close of 30 June 2021.
+
+2021-07-01
+
+[Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md)
+
+unless earlier confirmed by an Act of Parliament this instrument is revoked on the close of 30 June 2021.
 
 ### Repeals and revocations
 
@@ -11944,6 +11959,22 @@ The hearing of a matter or any part of it may be conducted by telephone, audiovi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 10D: inserted, on 26 November 2018, by [section 309(9)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278506"></a>
+
+#### 10E Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the authority and how to commence an appeal:
+- (b) any requirements that must be met for an appeal:
+- (c) guidelines on how and when parties may obtain information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10E: inserted, on 29 October 2019, by [section 309(10)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
