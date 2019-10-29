@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 1 March 2017
 
@@ -1750,20 +1750,31 @@ An order under [section 111](#DLM6844236) may be made by the court on its own mo
 (1) The Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) has jurisdiction to exercise the powers conferred by [sections 86 to 95](#DLM6844196) if—
 
 - (a) the occasion for the exercise of the power arises in the course of any proceeding properly before the Tribunal; and
-- (b) the total amount for which an order of the Tribunal is sought does not exceed $15,000.
+- (b) the total amount for which an order of the Tribunal is sought does not exceed $30,000.
 
 (2) An order of the Disputes Tribunal under [section 95](#DLM6844207) may not—
 
-- (a) require a person to pay an amount exceeding $15,000:
-- (b) declare that a person is not liable to any other person for an amount exceeding $15,000:
-- (c) vest any property that exceeds $15,000 in value in any person:
-- (d) direct the transfer, assignment, or delivery of possession of any property that exceeds $15,000 in value.
+- (a) require a person to pay an amount exceeding $30,000:
+- (b) declare that a person is not liable to any other person for an amount exceeding $30,000:
+- (c) vest any property that exceeds $30,000 in value in any person:
+- (d) direct the transfer, assignment, or delivery of possession of any property that exceeds $30,000 in value.
 
 (3) An order of the Disputes Tribunal that exceeds a restriction in subsection (2) is entirely of no effect.
 
-(4) Despite subsections (1)(b) and (2), if, in respect of a proceeding properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsections (1) and (2) must be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(4) *\[Repealed\]*
 
 1969 No 41 [s 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(2)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(2)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(2)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(2)(d): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(4): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Subpart to be code
 
@@ -4022,7 +4033,7 @@ A contract can be a contract for carriage at declared value risk only if—
 
 (4) The reference to **each unit of goods** in subsection (2) is to each unit of goods as accepted for carriage by the actual carrier or (if the carriage is undertaken by more than 1 carrier) the first actual carrier (whether or not the unit that is accepted is subsequently packed, repacked, or unpacked, or otherwise aggregated with or segregated from any other goods, at any stage of the carriage).
 
-1979 No 43 [ss 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), [8(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (13), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
+1979 No 43 [ss 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), [8(12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
 
 <a id="DLM6844567"></a>
 
@@ -4046,7 +4057,7 @@ A contract can be a contract for carriage at declared value risk only if—
 
 (3) This section applies despite any of the other provisions of this subpart.
 
-1979 No 43 [ss 8(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (13), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
+1979 No 43 [ss 8(12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
 
 ### Liability of actual carrier to contracting carrier
 
@@ -7653,7 +7664,7 @@ In [section 14F(3)(a)](../1994/166-tax-administration-act-1994.md#DLM6866174), r
 
 In [section 14F(7)](../1994/166-tax-administration-act-1994.md#DLM6866174), replace “Section 11 of the Electronic Transactions Act 2002” with “Section 214 of the Contract and Commercial Law Act 2017”.
 
-In [section 23(1)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM350716), replace “section 25 of the Electronic Transactions Act 2002” with “section 229 of the Contract and Commercial Law Act 2017”.
+In [section 23(1)(a)(ii)](../1994/166-tax-administration-act-1994.md#LMS185630), replace “section 25 of the Electronic Transactions Act 2002” with “section 229 of the Contract and Commercial Law Act 2017”.
 
 In [section 36(3)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM351127), replace “section 25 of the Electronic Transactions Act 2002” with “section 229 of the Contract and Commercial Law Act 2017”.
 
@@ -7777,6 +7788,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 8](../2019/56-statutes-amendment-act-2019.md#LMS58917)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
