@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 3 June 2005
 
@@ -1350,6 +1350,22 @@ A Tribunal may receive as evidence any statement, document, information, or matt
 <details><summary>Amendment history</summary>
 
 - Section 60A: inserted, on 14 November 2018, by [section 177](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374458) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS278510"></a>
+
+#### 60B Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Tribunals and how to commence a claim:
+- (b) any requirements that must be met for a claim:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 60B: inserted, on 29 October 2019, by [section 178](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374460) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
