@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 29 October 2019
 
 **Assent:** 8 December 1998
 
@@ -7845,7 +7845,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (9) Despite [section 104(3)(b)](#DLM435078), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
-1962 No 135 [s 38(2)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+1962 No 135 [s 38(2)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
@@ -9604,21 +9604,23 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
 (3) [Section 161(1)(a) and (2)](#DLM435195) do not apply to an ordinary rule made by Order in Council under subsection (1).
 
-(4) An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must be published as if the Minister had made the rule or the amendment to the rule.
+(4) An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must (despite [section 161(3)](#DLM435195)) be notified and made available in accordance with section 161(3) as if the Minister had made the rule or the amendment to the rule.
 
 (5) The Minister may amend or revoke an ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) as if the Minister had made the ordinary rule or the amendment to the ordinary rule under this Part.
 
-(6) An Order in Council made under subsection (1)—
+(6) An Order in Council under subsection (1)—
 
 - (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of that Act.
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (4), and [section 161(3)](#DLM435195) of this Act); and
+- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 1990 No 98 [s 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 152A: inserted, on 10 May 2011, by [section 81](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231264) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 152A(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 152A(4): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 152A(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -9862,7 +9864,10 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](#DLM2214226).
 
-(6) An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An ordinary rule (except for an ordinary rule made by an Order in Council under [section 152A(1)](#DLM3820364))—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 161(3)](#DLM435195) of this Act).
 
 (7) If a bylaw of a local authority is inconsistent with or repugnant to any ordinary rules in force in the same locality, the rules override the bylaws.
 
@@ -9874,7 +9879,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - Section 160(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 160(5): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 160(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 160(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -9894,7 +9899,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (b) give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 - (c) consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
 
-(3) Every ordinary rule must be notified in the *Gazette* and be made available for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
+(3) If an ordinary rule (except for an ordinary rule made by an Order in Council under [section 152A(1)](#DLM3820364)) is made under this Act,—
+
+- (a) notice of the making of the rule must be given in the *Gazette*; and
+- (b) the rule must be made available for purchase by members of the public at a reasonable price; and
+- (c) the notice must specify a place where the rule is available for inspection free of charge and for purchase.
 
 (4) *\[Repealed\]*
 
@@ -9903,7 +9912,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 161(2)(a): substituted, on 10 May 2011, by [section 83(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 161(3): amended, on 10 May 2011, by [section 83(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 161(3): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 161(4): repealed, on 10 May 2011, by [section 83(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -9920,7 +9929,10 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
 
-(4) An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An emergency rule—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
+- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 163(2) to (4)](#DLM435198) of this Act).
 
 1993 No 88 s 7
 
@@ -9930,7 +9942,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 162(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 162(2): amended, on 10 May 2011, by [section 84](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231268) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 162(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 162(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 162(4): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -10040,7 +10052,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (6) All material incorporated by reference under subsection (1) or (2) must be made available at the Agency for inspection by the public free of charge.
 
-(7) The [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule, or to an amendment to, or a replacement of, that material.
+
+(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 (8) *\[Repealed\]*
 
@@ -10053,7 +10067,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 165: substituted, on 10 May 2011, by [section 86](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231270) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 165(1)(b): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 165(1)(d): amended, on 17 December 2016, by [section 62](../2016/104-statutes-amendment-act-2016.md#DLM6623831) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 165(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 165(7): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 165(8): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 165(8): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 165(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
@@ -13408,6 +13423,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 38](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230337)
 
