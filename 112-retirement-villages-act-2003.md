@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 29 October 2019
 
 **Assent:** 30 October 2003
 
@@ -1768,11 +1768,11 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 
 (2) In the exercise of its jurisdiction under [section 82](#DLM220944), the Disputes Tribunal must not—
 
-- (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $15,000:
-- (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $15,000:
-- (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $15,000.
+- (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $30,000:
+- (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $30,000:
+- (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $30,000.
 
-(3) Despite subsection (2), if, in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsection (2) must be read as if every reference in that subsection to $15,000 were a reference to $20,000.
+(3) *\[Repealed\]*
 
 1986 No 5 [s 43(3), (4), (4A)](../1986/5-commerce-act-1986.md#DLM88405)
 
@@ -1785,11 +1785,10 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 - Section 83(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 83(2)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 83(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 83(2)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 83(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 83(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 83(2)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(2)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(2)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(3): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2886,6 +2885,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
@@ -2907,8 +2908,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 64–66](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3307543)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
-
-Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
 [Retirement Villages Amendment Act 2007](../2007/78-retirement-villages-amendment-act-2007.md#DLM968514) (2007 No 78)
 
