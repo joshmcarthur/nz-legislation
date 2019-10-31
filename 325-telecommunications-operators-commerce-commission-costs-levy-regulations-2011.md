@@ -10,7 +10,9 @@ gazetted: "2011-09-22"
 
 # Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/325/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/325/en/2019-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 October 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 19th day of September 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 11](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125757) of the Telecommunications Act 2001, His Excellency the Governor-General makes the following regulations, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011: revoked, on 31 October 2019, by [regulation 7](../2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md#LMS203183) of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019 (LI 2019/233).
+
+</details>
+
+Pursuant to [section 11](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125757) of the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in accordance with a recommendation of the Minister for Communications and Information Technology made in accordance with [section 13](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125759) of that Act.
@@ -97,12 +111,12 @@ where—
 
 (2) The amount of the Commission's costs for the financial year is the amount—
 
-- (a) identified in the Commission's audited financial statements for the financial year as the costs of the Commission for, or in connection with, the performance and exercise of its functions, powers, and duties under the [Act](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960); but
-- (b) that does not exceed the total amount appropriated for that financial year within Vote Communications for the non-departmental output class that authorises expenses to be incurred for, or in connection with, the Commission's performance and exercise of its functions, powers, and duties under the [Act](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960); and
+- (a) identified in the Commission's audited financial statements for the financial year as the costs of the Commission for, or in connection with, the performance and exercise of its functions, powers, and duties under the Act; but
+- (b) that does not exceed the total amount appropriated for that financial year within Vote Communications for the non-departmental output class that authorises expenses to be incurred for, or in connection with, the Commission's performance and exercise of its functions, powers, and duties under the Act; and
 - (c) that does not include—
   - (i) any costs of the Commission in relation to a determination or application for a determination that are met by the parties to the determination under [section 55](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126432) of the Act; and
   - (ii) any costs of the Commission in relation to a determination that are met by a TSO provider under [section 94A](../../../act/public/2001/103-telecommunications-act-2001.md#DLM127153) or [94B](../../../act/public/2001/103-telecommunications-act-2001.md#DLM3870194) of the Act; and
-  - (iii) costs of litigation incurred for, or in connection with, the Commission's performance and exercise of its functions, powers, and duties under the [Act](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960).
+  - (iii) costs of litigation incurred for, or in connection with, the Commission's performance and exercise of its functions, powers, and duties under the Act.
 
 <a id="DLM3996420"></a>
 
@@ -137,8 +151,24 @@ The main differences between these regulations and the 2002 regulations are as f
 - the Commission's actual costs are apportioned among telecommunications operators according to the proportion of their telecommunications revenues for the financial year, as determined by the Commission and set out in its final liability allocation determination in accordance with [section 88(a)](../../../act/public/2001/103-telecommunications-act-2001.md#DLM127116) of the Act, in relation to the sum of all telecommunications operators' telecommunications revenues set out under that provision:
 - telecommunications operators that were not trading in the financial year preceding the financial year for which the levy is calculated, or whose telecommunications revenue for that preceding financial year was less than the minimum telecommunications revenue (as defined in [section 80](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126879) of the Act), are not liable for payment of the levy and not included as telecommunications operators for the purpose of calculating the levy.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 September 2011.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019 (LI 2019/233): [regulation 7](../2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md#LMS203183)
