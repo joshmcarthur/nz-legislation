@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Building (Product Certification) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 1 November 2019
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 402(1)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 402(1)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -50,6 +50,11 @@ These regulations come into force on 30 October 2008.
 
 In these regulations, unless the context otherwise requires,—
 
+**accredited conformity assessment body** means a certifying body that is accredited to ISO/IEC 17021–1:2015 (Conformity assessment—Requirements for bodies providing audit and certification of management systems—Part 1: Requirements)—
+
+- (a) by the Joint Accreditation System of Australia and New Zealand; or
+- (b) by an equivalent overseas accreditation body that is recognised by the Joint Accreditation System of Australia and New Zealand in relation to ISO/IEC 17021–1:2015 under a mutual recognition agreement
+
 **Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)
 
 **Building Code** means the Building Code set out in [Schedule 1](../1992/150-building-regulations-1992.md#DLM162576) of the Building Regulations 1992 (SR 1992/150)
@@ -62,6 +67,24 @@ In these regulations, unless the context otherwise requires,—
 
 **mark of conformity** means a symbol, approved by the chief executive, that signifies that products marked with it or to which it is attached meet the criteria and standards specified in [regulation 10](#DLM1606428).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **accredited conformity assessment body**: inserted, on 1 November 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
+<a id="LMS268703"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS268727) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 November 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
 ### Criteria and standards for accreditation as product certification body
 
 <a id="DLM1606420"></a>
@@ -72,12 +95,22 @@ To meet the criteria and standards for accreditation as a product certification 
 
 <a id="DLM1606421"></a>
 
-#### 5 Compliance with ISO/IEC Guide 65:1996
+#### 5 Compliance with ISO/IEC 17065:2012 Conformity assessment
 
-A product certification body must comply with all relevant requirements under the following documents:
+(1) A product certification body must comply with all relevant requirements under ISO/IEC 17065:2012 (Conformity assessment—Requirements for bodies certifying products, processes and services).
 
-- (a) ISO/IEC Guide 65:1996 (E): General requirements for bodies operating product certification systems:
-- (b) IAF GD 5: 2006 Issue 2: IAF Guidance on the application of ISO/IEC Guide 65:1996.
+(2) However,—
+
+- (a) a product certification body that complies with regulation 7A need not comply with the requirements under clause 8 of ISO/IEC 17065:2012 (management system requirement); and
+- (b) a product certification body that complies with regulation 7B need not comply with—
+  - (i) the requirements under clause 6.2.1 of ISO/IEC 17065:2012 (internal resources); and
+  - (ii) the requirements under clause 6.2.2.1 of ISO/IEC 17065:2012 (external resources (outsourcing)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 November 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 <a id="DLM1606422"></a>
 
@@ -103,7 +136,13 @@ A product certification body must comply with all relevant requirements under th
 
 (3) The records must be maintained and retained throughout the duration of the certificate to which they relate, and must, after the revocation of the certificate, be retained for a further period of not less than 10 years.
 
-(4) This regulation does not limit clause 4.9.1 of ISO/IEC Guide 65:1996 (E): General requirements for bodies operating product certification systems.
+(4) This regulation does not limit clause 7.12 (records) of ISO/IEC 17065:2012 (Conformity assessment—Requirements for bodies certifying products, processes and services).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(4): amended, on 1 November 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 <a id="DLM1606424"></a>
 
@@ -124,9 +163,15 @@ A product certification body must comply with all relevant requirements under th
 
 #### 9 Fees
 
-(1) In respect of any matter specified in the first column of the [Schedule](#DLM1606435), the fee specified opposite that matter in the second column is payable by an applicant for accreditation as a product certification body or, as the case requires, by a product certification body to the product certification accreditation body.
+(1) In respect of any matter specified in the first column of [Schedule 1](#DLM1606435), the fee specified opposite that matter in the second column is payable by an applicant for accreditation as a product certification body or, as the case requires, by a product certification body to the product certification accreditation body.
 
 (2) The fees are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 November 2019, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 ### Criteria and standards for certification of building methods or products
 
@@ -137,15 +182,17 @@ A product certification body must comply with all relevant requirements under th
 To meet the criteria and standards for certification, a building method or product—
 
 - (a) must comply with—
-  - (i) all provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) in respect of which certification is sought in the application for certification:
-  - (ii) any relevant acceptable solution or verification method issued under [section 22](../../../act/public/2004/72-building-act-2004.md#DLM306347) of the Act:
-  - (iii) the relevant provisions of ISO/IEC Guide 65:1996 (E): General requirements for bodies operating product certification systems:
-  - (iv) IAF GD 5: 2006 Issue 2: IAF Guidance on the application of ISO/IEC Guide 65:1996; and
+  - (i) clause B2 (Durability) of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576); and
+  - (ii) the provisions of clauses F1 to F9 of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) that are relevant to the intended use of the building method or product; and
+  - (iii) all other provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) that are relevant to the intended use; and
+- (ab) must have been certified by a product certification body that—
+  - (i) complies with [regulation 5](#DLM1606421) in relation to the certification; and
 - (b) must be under the effective control of a person who is, or has applied to be, a certificate holder and who complies with [regulation 11](#DLM1606429) and, if applicable, [regulation 12](#DLM1606430).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(a)(ii): replaced, on 28 November 2013, by [section 75(4)](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+- Regulation 10(a): replaced, on 1 November 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+- Regulation 10(ab): inserted, on 1 November 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
 
 </details>
 
@@ -159,9 +206,15 @@ To meet the criteria and standards for certification, a building method or produ
 
 - (a) specify the procedures to be followed in respect of the building method or product and the resources to be applied to the building method or product; and
 - (b) specify the persons responsible for following those procedures and applying those resources; and
-- (c) be consistent with ISO 10005, Second Edition 2005-06-01: Quality management systems—Guidelines for quality plans.
+- (c) be consistent with ISO 10005:2018 (Quality management—Guidelines for quality plans).
 
 (3) The applicant must provide an assurance that the building method or product to be certified has been produced in accordance with the quality plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(c): amended, on 1 November 2019, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 <a id="DLM1606430"></a>
 
@@ -181,31 +234,40 @@ Every building method or product that is a tangible product or its packaging mus
 
 #### 14 Content of product certificates
 
-(1) Each product certificate must contain or be accompanied by the following information and conditions:
+(1) The body of each product certificate must contain all the information referred to in items 1 to 8 of [Schedule 2](#LMS268736) that is—
 
-- (a) a description of the certified building method or product, including its trade name, catalogue number, model identification, and indication of the different brand names that may be used:
-- (b) the purpose or use of the building method or product:
-- (c) a reference to the specific [Building Code](../1992/150-building-regulations-1992.md#DLM162576) provisions to which the certification applies:
-- (d) the certificate holder's full contact details:
-- (e) the conditions, which must include the conditions relating to notification set out in [regulation 15](#DLM1606434), and any limitations of certification:
-- (f) specific references to the title and edition of any publication of documentation relevant to the building method or product:
-- (g) a reference to the existence of any information that forms part of the certificate or the basis for certification:
-- (h) the mark of conformity:
-- (i) a unique identifier (eg, product certificate number):
-- (j) the name of the product certification accreditation body and its symbol or mark:
-- (k) date of issue:
-- (l) the following statement: “*This certificate is issued by an independent certification body accredited by the product certification accreditation body appointed by the Chief Executive of the Department of Building and Housing under the Building Act 2004. The Department of Building and Housing does not in any way warrant, guarantee, or represent that the building method or product the subject of this certificate conforms with the New Zealand Building Code, nor accept any liability arising out of the use of the building method or product. The Department of Building and Housing disclaims, to the extent permitted by law, all liability (including negligence) for claims of losses, expenses, damages, and costs arising as a result of the use of the building method(s) or product(s) referred to in this certificate.*”:
-- (m) a statement that the certificate may only be reproduced in its entirety.
+- (a) applicable; and
+- (b) not too lengthy, detailed, specific, technical, or complex to be included in the body.
 
-(2) Information of the kind described in subclause (1)(g) must be readily available on request.
+(2) The body must—
 
-(3) [Section 269(2)](../../../act/public/2004/72-building-act-2004.md#DLM308249) of the Act requires the certificate to state whether there are any matters that should be taken into account in the use or application of the building method or product, and if so, what those matters are.
+- (a) be headed “Key information” and contain sections in the same order, and using the same headings, as items 1 to 8 of [Schedule 2](#LMS268736); and
+- (b) be written in plain English; and
+- (c) contain the date of issue of the certificate.
+
+(3) The Schedule of the product certificate must contain—
+
+- (a) any information referred to in items 1 to 8 of [Schedule 2](#LMS268736) that is applicable and that is not included in the body; and
+- (b) all the supporting information referred to in items 9 to 14 of [Schedule 2](#LMS268736) that is applicable; and
+- (c) any other information that is needed to ensure that the certificate provides a good overview of the building method or product and of any conditions or limitations of use.
+
+(4) The Schedule must be headed “Schedule: Information that supports key information” and contain sections in the same order, and using the same headings, as items 9 to 14 of [Schedule 2](#LMS268736).
+
+(5) The sections of the product certificate must be numbered sequentially.
+
+(6) On request, a product certification body must make information and documents referred to in item 13 of [Schedule 2](#LMS268736) readily available to the chief executive or product certification accreditation body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 1 November 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 <a id="DLM1606434"></a>
 
 #### 15 Conditions relating to notification
 
-The conditions referred to in [regulation 14(1)(e)](#DLM1606433) are that—
+The conditions referred to in item 14 of [Schedule 2](#LMS268736) are that—
 
 - (a) the certificate holder notifies the product certification body in writing of any intended change to any of the following particulars:
   - (i) the name, address, or contact details of the certificate holder:
@@ -222,11 +284,64 @@ The conditions referred to in [regulation 14(1)(e)](#DLM1606433) are that—
   - (i) notifies all customers to whom the building method or product is regularly supplied; and
   - (ii) immediately ceases using the certificate, the mark of conformity, and any reference to the number of the certificate.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 1 November 2019, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
+<a id="LMS268727"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+r 3A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 November 2019, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
+<a id="LMS268726"></a>
+
+## Part 1 Provision relating to Building (Product Certification) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 November 2019, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
+<a id="LMS268725"></a>
+
+#### 1 Product certificates issued before 1 November 2019
+
+(1) Subclause (2) applies—
+
+- (a) to a current product certificate that was issued under [section 269](../../../act/public/2004/72-building-act-2004.md#DLM308249) of the Act before 1 November 2019; and
+- (b) until the date on which the product certification body must review the product certificate under [section 270](../../../act/public/2004/72-building-act-2004.md#DLM308250) of the Act.
+
+(2) The product certificate continues, until the start of the review, to have the same effect as if these regulations had not been amended by the [Building (Product Certification) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md).
+
+(3) However, the review must be conducted on the basis that these regulations were so amended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 November 2019, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
 <a id="DLM1606435"></a>
 
-## Schedule Fees payable by applicants for accreditation and product certification bodies
+## Schedule 1 Fees payable by applicants for accreditation and product certification bodies
 
 [r 9](#DLM1606426)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 schedule number: inserted, on 1 November 2019, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
 
 | **Matter** | **Fee** |
 | --- | --- |
@@ -239,9 +354,74 @@ The conditions referred to in [regulation 14(1)(e)](#DLM1606433) are that—
 | Travel, accommodation, and associated out of pocket expenses incurred for purposes of audit | Amount of reasonable expenses incurred |
 | Cancellation of meeting required for audit if cancelled 7 calendar days before meeting | $676 |
 
+<a id="LMS268736"></a>
+
+## Schedule 2 Content of product certificates
+
+[r 14](#DLM1606433)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 November 2019, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
+<a id="LMS268734"></a>
+
+##### **Key information**
+
+- (1) **Certificate holder details:**
+  - legal name
+  - trading name, or trading names, in New Zealand
+  - address for service in New Zealand
+  - email address and phone number in New Zealand
+  - Internet site
+- (2) **Product certification body details:**
+  - legal name
+  - trading name, or trading names, in New Zealand
+  - address for service in New Zealand
+  - email address and phone number in New Zealand
+  - Internet site
+  - Internet link to the publicly available information on the product certification body’s complaint process
+- (3) **Summary of description of building method or product**, including—
+  - the name or names of the building method or product in New Zealand (including the brand or brands used for marketing)
+  - the building method or product’s catalogue or model identification number or numbers or other unique identifiers that might be used by specifiers or suppliers to identify the building method or product
+  - in the case of a building method or product that is a tangible product, the product’s physical attributes
+  - as required by [section 269(2)](../../../act/public/2004/72-building-act-2004.md#DLM308249) of the Act, whether there are any matters that should be taken into account in the use or application of the building method or product, and if so, what those matters are
+- (4) **Summary of intended use of building method or product**,—
+  - as described in the building method or product’s manual and other instructional materials
+  - clearly stating the function or purpose of the building method or product
+- (5) **Building Code provisions**, listing the specific provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) with which the building method or product complies, and stating—
+  - for each provision under a heading of “Performance”, how the building method or product complies with the provision
+  - the building method or product’s specific contribution to compliance where used as part of a system
+  - any qualifications on the extent of compliance with the provision (including where the building method or product must be used as part of a system)
+- (6) **Conditions and limitations of use**, listing any conditions or limitations of conformity for each individual performance requirement the building method or product is compliant with, including the following:
+  - requirements for the building method or product’s use to be in accordance with the installation instructions and requirements against which the building method or product was assessed
+  - requirements for people with the qualifications and skills to install or use the building method or product
+  - known or demonstrated situations where the building method or product should not be used
+- (7) **Health and safety information**, including any health, safety, and well-being declarations associated with installation, maintenance, and use of the building method or product, and their specific editions and dates necessary to ensure the objective, functional, and performance requirements of clauses F1 to F9 of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) can be met
+- (8) **Signatures** of the following:
+  - the product certification body’s authorised representative
+  - the person or persons assigned by the product certification body to make the certification decision in accordance with clause 7.6.2 of ISO/IEC 17065:2012 (Conformity assessment—Requirements for bodies certifying products, processes and services)
+  - the certificate holder’s authorised representative
+
+<a id="LMS268735"></a>
+
+##### **Schedule: Information that supports key information**
+
+- (9) **Supporting information about description of building method or product**, including any of the information referred to in item 3 that could not be easily summarised in the key information
+- (10) **Supporting information about intended use of building method or product**, including any of the information referred to in item 4 that could not be easily summarised in the key information
+- (11) **Supporting information about conditions and limitations of use**, including any of the information referred to in item 6 that could not be easily summarised in the key information
+- (12) **Basis for certification**, including how the performance requirements in the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) were met
+- (13) **Supporting documentation for certification**, including—
+  - reference to any acceptable solutions, verification methods, New Zealand Standards, or other compliance pathways referenced against each individual performance requirement the building method or product is compliant with, and their specific version and date
+  - reference to documents describing tests and evaluations, along with their full and correct title, specific version and date, and the outcome of the test or evaluation, as relevant to the building method or product’s certification
+  - reference to any other documents relied on for certification, or used to prove compliance, including their full title, specific version, and date
+- (14) **Conditions relating to notification** set out in [regulation 15](#DLM1606434)
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 October 2008.
 
@@ -253,7 +433,7 @@ This is a reprint of the Building (Product Certification) Regulations 2008 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -261,4 +441,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Building Amendment Act 2013 (2013 No 100): [section 75(4)](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818957)
+[Building (Product Certification) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) (LI 2019/218)
