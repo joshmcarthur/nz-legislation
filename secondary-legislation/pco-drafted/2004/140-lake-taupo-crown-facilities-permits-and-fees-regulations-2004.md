@@ -1,5 +1,5 @@
 ---
-title: "Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004"
+title: "Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/140"
 number: "SR 2004/140"
 made: "2004-05-24"
@@ -8,11 +8,13 @@ gazetted: "2004-06-03"
 
 <a id="DLM259090"></a>
 
-# Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
+# Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 November 2019
+
+**Former title:** Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +30,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 650I(5) and (6)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Local Government Act 1974, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Regulations title: replaced, on 1 November 2019, by [regulation 4](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254136) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+Pursuant to [section 650I(5) and (6)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -36,7 +44,13 @@ Pursuant to [section 650I(5) and (6)](../../../act/public/1974/66-local-governme
 
 #### 1 Title
 
-These regulations are the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004.
+These regulations are the Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 1 November 2019, by [regulation 4](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254136) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
 
 <a id="DLM259095"></a>
 
@@ -44,13 +58,33 @@ These regulations are the Lake Taupo (Crown Facilities, Permits and Fees) Regula
 
 These regulations come into force on 1 July 2004.
 
+<a id="LMS279781"></a>
+
+#### 2A Application: Crown-owned facilities only
+
+These regulations apply only to—
+
+- (a) a berthing facility or ramp that is—
+  - (i) owned or operated by the Crown; and
+  - (ii) not subject to the jurisdiction of a local authority; and
+- (b) a mooring that is—
+  - (i) owned or operated by the Crown; and
+  - (ii) not subject to the jurisdiction of a local authority; and
+  - (iii) identified by the harbourmaster as a mooring that may be used only with the harbourmaster’s permission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 November 2019, by [regulation 5](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254138) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
 <a id="DLM259096"></a>
 
 #### 3 Interpretation
 
 In these regulations, unless the context otherwise requires,—
 
-**berthing facility** means a wharf, jetty, breastwork, or similar work owned by the Crown or administered by the Secretary
+**berthing facility** means a wharf, jetty, breastwork, or similar work
 
 **berthing permit** means a permit issued under [regulation 7](#DLM259528)
 
@@ -65,11 +99,9 @@ In these regulations, unless the context otherwise requires,—
 - (b) an aircraft as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (c) a hovercraft
 
-**Crown facility** means a maritime facility that is owned by the Crown or administered by the Secretary
-
 **enforcement officer** means a person appointed to be an enforcement officer for the lake under [Part 3A](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994
 
-**fee** means the fee for the relevant permit set out in [Schedule 1](#DLM259537)
+**fee** means the fee for the relevant permit or permission set out in [Schedule 1](#DLM259537)
 
 **harbourmaster** means a person appointed to be a harbourmaster for the lake under [Part 3A](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994
 
@@ -77,24 +109,21 @@ In these regulations, unless the context otherwise requires,—
 
 **lake** means—
 
-- (a) the waters of Lake Taupo; and
+- (a) the waters of Lake Taupō; and
 - (b) the navigable rivers and streams flowing into that lake; and
 - (c) the tailrace from the Tokaanu power station; and
-- (d) the waters of the Waikato River between Lake Taupo and the Huka Falls
+- (d) the waters of the Waikato River between Lake Taupō and the Huka Falls
 
 **mooring** means any weight or article placed in or on the foreshore or the bed of a waterway for the purpose of securing a vessel, raft, aircraft, or floating structure, and—
 
 - (a) includes any chain, wire, rope, buoy, or other device attached or connected to the weight; but
 - (b) excludes an anchor that is removed with the vessel, raft, aircraft, or floating structure when it leaves the site or anchorage
 
-**mooring permit** means a permit issued under [regulation 11A(2)](#DLM7352815)
+**mooring permission** means a permission granted under [regulation 11A](#DLM7352815) to use a mooring
 
 **other facilities** means maritime facilities or maritime works associated with berthing facilities, eg, sanitary pump stations and fueling facilities
 
-**ramp**, in relation to the lake, means any structure that is—
-
-- (a) provided for launching craft into the lake or taking craft out of the lake; and
-- (b) owned by the Crown or administered by the Secretary
+**ramp**, in relation to the lake, means any structure provided for launching craft into the lake or taking craft out of the lake
 
 **ramp permit** means a permit issued under [regulation 4](#DLM259525) for the use of a ramp to launch a craft into the lake or take it out of the lake
 
@@ -107,10 +136,29 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **berthing facility**: amended, on 1 November 2019, by [regulation 6(1)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Regulation 3 **Crown facility**: revoked, on 1 November 2019, by [regulation 6(2)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Regulation 3 **enforcement officer**: amended, on 23 October 2013, by [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Regulation 3 **fee**: amended, on 1 November 2019, by [regulation 6(3)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Regulation 3 **harbourmaster**: amended, on 23 October 2013, by [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Regulation 3 **lake** paragraph (a): amended, on 1 November 2019, by [regulation 6(4)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Regulation 3 **lake** paragraph (d): amended, on 1 November 2019, by [regulation 6(4)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Regulation 3 **mooring**: inserted, on 14 July 2017, by [regulation 4](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320108) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
-- Regulation 3 **mooring permit**: inserted, on 14 July 2017, by [regulation 4](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320108) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Regulation 3 **mooring permission**: inserted, on 1 November 2019, by [regulation 6(5)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Regulation 3 **mooring permit**: revoked, on 1 November 2019, by [regulation 6(2)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Regulation 3 **ramp**: replaced, on 1 November 2019, by [regulation 6(6)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254149) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+<a id="LMS279783"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS279851) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 November 2019, by [regulation 7](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254151) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
@@ -215,7 +263,7 @@ The harbourmaster may cancel a berthing permit if a condition of the berthing pe
 (1) If a berthing facility becomes unusable, the harbourmaster must,—
 
 - (a) if practicable, modify the berthing permit for that berthing facility, in accordance with [regulation 10(3)(b)](#DLM259531); or
-- (b) if the harbourmaster does not act under paragraph (a), refund a proportion of the fee paid that corresponds to the period that the berthing facility was unusable.
+- (b) *\[Revoked\]*
 
 (2) Subclause (1) does not apply unless a berthing facility is unusable for more than 30 consecutive days.
 
@@ -225,28 +273,29 @@ The harbourmaster may cancel a berthing permit if a condition of the berthing pe
 - (b) any action taken by the harbourmaster:
 - (c) the level of the lake.
 
-### Mooring permits
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(b): revoked, on 1 November 2019, by [regulation 8](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254152) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+### Use of moorings
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 14 July 2017, by [regulation 7](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320117) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Heading: replaced, on 1 November 2019, by [regulation 9](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254155) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
 <a id="DLM7352815"></a>
 
-#### 11A Requirement for mooring permit
+#### 11A Permission to use mooring
 
-(1) No person may place or maintain a mooring in the lake except under the authority of a mooring permit and in accordance with any conditions of the permit.
-
-(2) The harbourmaster may,—
-
-- (a) on application, issue a mooring permit set out in [Schedule 1](#DLM259537); and
-- (b) include in the mooring permit any conditions of mooring that are reasonably necessary to protect the mooring or to ensure maritime safety.
+A person must not use a mooring without obtaining permission from the harbourmaster.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11A: inserted, on 14 July 2017, by [regulation 7](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320117) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Regulation 11A: replaced, on 1 November 2019, by [regulation 9](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254155) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
@@ -254,15 +303,13 @@ The harbourmaster may cancel a berthing permit if a condition of the berthing pe
 
 #### 11B Transfer or modification of mooring permit
 
-(1) A mooring permit may not be transferred, assigned, or hired under any rule of law or equity.
-
-(2) A purported transfer, assignment, or hiring of a mooring permit is void.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11B: inserted, on 14 July 2017, by [regulation 7](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320117) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Regulation 11B: revoked, on 1 November 2019, by [regulation 9](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254155) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
+
+*\[Revoked\]*
 
 ### Term and validity
 
@@ -274,16 +321,20 @@ The harbourmaster may cancel a berthing permit if a condition of the berthing pe
 
 <a id="DLM259533"></a>
 
-#### 12 Term and validity of permits
+#### 12 Permits and permissions: validity, term, and fees
 
-A permit issued under these regulations is valid for the period set out in [Schedule 1](#DLM259537) for the relevant type of permit if the fee for the permit has been paid,—
+(1) Subject to this regulation, a ramp permit, berthing permit, or mooring permission is valid for the relevant period set out in [Schedule 1](#DLM259537).
 
-- (a) in the case of a ramp permit, to the harbourmaster or a person authorised to issue a permit under [regulation 5(b)](#DLM259526); and
-- (b) in the case of a berthing permit or mooring permit, to the harbourmaster.
+(2) A permit or permission for the commercial or private use of the relevant maritime facility is valid only if the relevant fee set out in [Schedule 1](#DLM259537) has been paid.
+
+(3) For the purposes of subclause (2),—
+
+- (a) the fee for a ramp permit must be paid to the harbourmaster or a person authorised to issue a permit under [regulation 5(b)](#DLM259526); and
+- (b) the fee for a berthing permit or a mooring permission must be paid to the harbourmaster.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12: replaced, on 14 July 2017, by [regulation 7](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320117) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Regulation 12: replaced, on 1 November 2019, by [regulation 10](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254157) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
@@ -330,23 +381,75 @@ Every person convicted of an offence under [regulation 13](#DLM259534) is liable
 
 (1) The fees for ramp permits, berthing permits, and mooring permits are set out in [Schedule 1](#DLM259537).
 
-(2) The prescribed fees are inclusive of goods and services tax.
+(2) The prescribed fees are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15(1): amended, on 14 July 2017, by [regulation 9](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320126) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Regulation 15(2): amended, on 1 November 2019, by [regulation 11](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254158) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+<a id="LMS279851"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS279783)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 November 2019, by [regulation 12](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254159) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+<a id="LMS279850"></a>
+
+## Part 1 Provisions relating to Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 November 2019, by [regulation 12](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254159) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+<a id="LMS279848"></a>
+
+#### 1 References to previous title
+
+Every reference in any enactment and in any document to the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004 must, unless the context otherwise provides, be read as a reference to the Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 November 2019, by [regulation 12](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254159) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+
+</details>
+
+<a id="LMS279849"></a>
+
+#### 2 Annual berthing permits at Tokaanu
+
+(1) This clause applies if a person—
+
+- (a) held an annual berthing permit (bow-in berthing) for the Tokaanu berthing facility for the 2018/2019 year; and
+- (b) holds an annual berthing permit (parallel berthing) for the Motuoapa berthing facility for the 2019/2020 year.
+
+(2) Despite the replacement of [Schedule 1](#DLM259537) of the principal regulations by [regulation 12](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254159) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019, the fee for the permit referred to in subclause (1)(b) is the same as the fee for the permit referred to in subclause (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 November 2019, by [regulation 12](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254159) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
 <a id="DLM259537"></a>
 
-## Schedule 1 Fees
+## Schedule 1 Fees for use of facilities
 
-[rr 5](#DLM259526), [7](#DLM259528), [11A](#DLM7352815), [12](#DLM259533), and [15](#DLM259536)
+[rr 5](#DLM259526), [7](#DLM259528), [12](#DLM259533), [15](#DLM259536)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 14 July 2017, by [regulation 10](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320127) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017 (LI 2017/153).
+- Schedule 1: replaced, on 1 November 2019, by [regulation 13](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254160) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 
 </details>
 
@@ -356,40 +459,44 @@ Every person convicted of an offence under [regulation 13](#DLM259534) is liable
 
 |  |  |  |
 | --- | --- | --- |
-| **Type** | **Period for which issued** | **Fee per craft ($)** |
-| Any ramp permit | up to 24 hours | 5 |
-|  | 2 weeks | 35 |
-|  | 1 year | 90 |
+| **Type of permit** | **Period for which issued** | **Fee per craft ($)** |
+| Any ramp permit | 24 hours or less | 5.22 |
+|  | 2 weeks | 37.39 |
+|  | 12 months | 95.65 |
 
 <a id="DLM7352834"></a>
 
 ##### Berthing permits
 
-| **Location of berth** |  | **Type** |  |  |  | **Period for which issued** |  | **Fee (from 14 July 2017) ($)** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Any Crown facility |  |  |  | Any type |  | 1 week |  | 100 |
-| Any Crown facility |  |  |  | Any type |  | 1 month |  | 200 |
-| Taupo and Nukuhau |  | (a) |  | parallel and more than 12.5 m in length |  | 1 year |  | 4,000 |
-|  | (b) |  | parallel and 12.5 m in length |  | 1 year |  | 3,500 |  |
-|  | (c) |  | parallel and less than 12.5 m in length |  | 1 year |  | 280 per m of berth length |  |
-|  |  | (d) |  | bow-in and 3 m or more in width (jetty included) |  | 1 year |  | 2,700 |
-|  |  | (e) |  | bow-in and 3 m or more in width (jetty not included) |  | 1 year |  | 2,300 |
-|  |  | (f) |  | bow-in and less than 3 m in width (jetty included) |  | 1 year |  | 1,800 |
-|  |  | (g) |  | bow-in and less than 3 m in width (jetty not included) |  | 1 year |  | 1,500 |
-| Motuoapa |  | (a) |  | parallel and more than 12.5 m in length |  | 1 year |  | 4,000 |
-|  |  | (b) |  | parallel and 12.5 m or less in length |  | 1 year |  | 280 per m of berth length |
-| Tokaanu |  | (a) |  | bow-in and 3 m or more in width (jetty included) |  | 1 year |  | 1,500 |
-|  |  | (b) |  | bow-in and less than 3 m in width (jetty included) |  | 1 year |  | 1,000 |
+| **Location of berth** | **Type of berthing** | **Period for which issued** | **Fee ($)** |
+| --- | --- | --- | --- |
+| *Short-term permits* |  |  |  |
+| Any berthing facility | any type | 24 hours or less | 34.78 |
+|  |  | 1 week | 173.91 |
+|  |  | 1 month | 347.83 |
+| *Annual permits* |  |  |  |
+| Motuoapa berthing facility | parallel, berth more than 12.5 m in length | 12 months | 4,243.48 |
+|  | parallel, berth 12.5 m or less in length | 12 months | 297.39 per m of berth length |
+| Nukuhau berthing facility | bow-in or stern-in, berth 3 m or more in width (access jetty included) | 12 months | 2,347.83 |
+|  | bow-in or stern-in, berth 3 m or more in width (access jetty not included) | 12 months | 2,000.00 |
+|  | bow-in or stern-in, berth less than 3 m in width (access jetty included) | 12 months | 1,565.22 |
+|  | bow-in or stern-in, berth less than 3 m in width (access jetty not included) | 12 months | 1,304.35 |
+| Taupō berthing facility | parallel, berth more than 12.5 m in length | 12 months | 4,243.48 |
+|  | parallel, berth 12.5 m in length | 12 months | 3,713.04 |
+|  | parallel, berth less than 12.5 m in length | 12 months | 297.39 per m of berth length |
+|  | bow-in or stern-in, berth 3 m or more in width (access jetty included) | 12 months | 2,864.34 |
+|  | bow-in or stern-in, berth 3 m or more in width (access jetty not included) | 12 months | 2,440.00 |
+|  | bow-in or stern-in, berth less than 3 m in width (access jetty included) | 12 months | 1,909.57 |
+|  | bow-in or stern-in, berth less than 3 m in width (access jetty not included) | 12 months | 1,591.30 |
 
 <a id="DLM7352836"></a>
 
-##### Mooring permits
+##### Mooring permission
 
-|  |  |  |
-| --- | --- | --- |
-| **Type** | **Period for which issued** | **Fee ($)** |
-| Any mooring permit | 1 month | 50 |
-|  | 1 year | 190 |
+|  |  |
+| --- | --- |
+| **Period for which permission granted** | **Fee ($)** |
+| 1 month | 53.04 |
 
 <a id="DLM259539"></a>
 
@@ -401,14 +508,14 @@ Every person convicted of an offence under [regulation 13](#DLM259534) is liable
 
 ### Form Application for berthing permit
 
-[Regulation 6](#DLM259527), Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
+[Regulation 6](#DLM259527), Lake Taupō (Crown Facilities, Permits and Fees) Regulations 2004
 
 |  |  |  |
 | --- | --- | --- |
 | (Before completing this form please read the notes at the end of the form) |  |  |
 | **To** | Department of Internal Affairs | Phone (07) 378 7176 |
 |  | PO Box 256 | Fax (07) 378 2718 |
-|  | Taupo |  |
+|  | Taupō |  |
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -432,13 +539,11 @@ Mobile: \_\_\_\_
 
 ###### Berth area applied for (only 1 area per application)
 
-(delete 2 that are not applicable):
+(delete if not applicable):
 
-Taupo
+Taupō
 
 Motuoapa
-
-Tokaanu
 
 ###### Intended use of craft (delete whichever is not applicable):
 
@@ -477,9 +582,9 @@ Date:  \_\_\_\_
 
 ###### Supporting documents checklist
 
-[Regulation 6](#DLM259527), Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
+[Regulation 6](#DLM259527), Lake Taupō (Crown Facilities, Permits and Fees) Regulations 2004
 
-Boating on Lake Taupo
+Boating on Lake Taupō
 
 |  |
 | --- |
@@ -540,10 +645,16 @@ Please retain and produce when requesting position on waiting list, etc.
 - 4 A berthing facility can only be applied for if the size and type of craft is stated on the application. A change to a craft of different dimensions renders this application invalid. A fresh application is required and a new fee is payable.
 - 5 Your acceptance is required immediately you are advised that a berthing facility has been allocated to you. The craft must be ready to occupy the berthing facility. If it is not, or if you decline the berthing facility offered, your application goes to the bottom of the list. If you request another berthing facility after being allocated one, you must make a fresh application and pay the appropriate fee.
 - 6 Once allocated, a berthing facility is not transferable. If you change or vary the ownership of the craft, you may have to vacate the existing berthing facility and make a fresh application for a berthing permit. However, this does not prevent a permit holder from planning to acquire a craft not suitable for the existing berthing facility or from applying for an additional berthing facility, while remaining in the existing berthing facility with the original craft until the application is decided.
-- 7 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): The particulars in this form that relate to individuals is personal information in terms of the Privacy Act 1993. This information is collected by the Lake Taupo harbourmaster so that your application for a berthing facility can be considered under the Lake Taupo (Crown Facilities, Permits, and Fees) Regulations 2004. You have the right to access and correct this personal information. The use of unique identifiers is necessary to ensure that your privacy is protected while allowing us to operate efficiently.
+- 7 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): The particulars in this form that relate to individuals is personal information in terms of the Privacy Act 1993. This information is collected by the Lake Taupō harbourmaster so that your application for a berthing facility can be considered under the Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004. You have the right to access and correct this personal information. The use of unique identifiers is necessary to ensure that your privacy is protected while allowing us to operate efficiently.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(a)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(b)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(c)(i)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(c)(ii)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(d)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
+- Schedule 2 form: amended, on 1 November 2019, by [regulation 14(e)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Schedule 2 form: amended, on 27 July 2012, by [regulation 5](../2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md#DLM4615700) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2012 (SR 2012/187).
 
 </details>
@@ -558,7 +669,7 @@ Date of notification in *Gazette*: 3 June 2004.
 
 ### 1 General
 
-This is a reprint of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Lake Taupō (Crown Facilities, Permits and Fees) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -569,6 +680,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254128) (LI 2019/217)
 
 [Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2017](../2017/153-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2017.md#DLM7320100) (LI 2017/153)
 
