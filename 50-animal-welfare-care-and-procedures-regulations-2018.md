@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2018-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2018
+**Version as at:** 1 November 2019
 
 Patsy Reddy, Governor-General
 
@@ -1283,31 +1283,17 @@ The infringement fee for an infringement offence against [section 36(3)](../../.
 
 #### 63 Consequential amendments to animal codes of welfare
 
-(1) *\[Revoked\]*
-
-(2) *\[Revoked\]*
-
-(3) Amend the instrument specified in [Part 3](#LMS23066) of Schedule 2 as set out in that schedule.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 63(1): revoked, on 1 May 2018, by [regulation 64(2)(a)](#LMS22938).
-- Regulation 63(2): revoked, on 1 November 2018, by [regulation 64(2)(b)](#LMS22938).
+- Regulation 63: revoked, on 1 November 2019, pursuant to [regulation 64(2)(c)](#LMS22938).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS22938"></a>
 
 #### 64 Revocations
-
-(1) *\[Revoked\]*
-
-(2) Revoke—
-
-- (a) subclause (1), [regulation 63(1)](#LMS22937), and [Part 1](#LMS22941) of Schedule 2 on 1 May 2018:
-- (b) [regulation 63(2)](#LMS22937) and [Part 2](#LMS23061) of Schedule 2 on 1 November 2018:
-- (c) [regulation 63(3)](#LMS22937) and the remainder of [Schedule 2](#LMS23067) on 1 November 2019:
-- (d) this subclause immediately after the revocation in paragraph (c) takes effect.
 
 2018-04-26
 
@@ -1335,9 +1321,11 @@ See section 64(2)(c), (d)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 64(1): revoked, on 1 May 2018, by regulation 64(2)(a).
+- Regulation 64: revoked, on 1 November 2019, pursuant to regulation 64(2)(d).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS22942"></a>
 
@@ -1356,6 +1344,12 @@ There are no transitional, savings, or related provisions relating to these regu
 ## Schedule 2 Consequential amendments to animal codes of welfare
 
 [r 63](#LMS22937)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: revoked, on 1 November 2019, pursuant to [regulation 64(2)(c)](#LMS22938).
+
+</details>
 
 <a id="LMS22947"></a>
 
@@ -1381,24 +1375,11 @@ There are no transitional, savings, or related provisions relating to these regu
 
 ### Part 3 Amendments that apply on and from 1 October 2019
 
-<a id="LMS23065"></a>
+<details><summary>Amendment history</summary>
 
-#### Animal Welfare (Painful Husbandry Procedures) Code of Welfare 2005
+- Schedule 2 Part 3: revoked, on 1 November 2019, by [regulation 64(2)(c)](#LMS22938).
 
-In section 1.8, insert in their appropriate alphabetical order:
-
-> |  |  |
-> | --- | --- |
-> | **Dehorn** | to remove the horn or part of the horn (including any regrowth after disbudding) from an animal by amputation. It does not include removal of the hard insensitive tip of the horn resulting in a blunt hard end or the removal of an ingrown horn (as described in regulation 38(4) of the Animal Welfare (Care and Procedures) Regulations 2018) within 3 cm of the point where the horn touches or breaks the surface of the skin or touches the eyelid or surface of the eye. |
-> | **Disbud** | to destroy, by any method, free-floating immature horn tissue. |
-
-After Minimum Standard No. 5(b)(iii), insert:
-
-> - (iv) a cattle beast must not be disbudded unless throughout the procedure the cattle beast is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
-
-After Minimum Standard No.5(c)(iii), insert:
-
-> - (iv) a cattle beast must not be dehorned unless throughout the procedure the cattle beast is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -1424,4 +1405,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Animal Welfare (Care and Procedures) Amendment Regulations 2018](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81959) (LI 2018/181)
 
-Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(2)(a), (b)](#LMS22938)
+Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(2)](#LMS22938)
