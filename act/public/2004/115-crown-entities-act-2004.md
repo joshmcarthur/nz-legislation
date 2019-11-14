@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 14 November 2019
 
 **Assent:** 21 December 2004
 
@@ -4218,6 +4218,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | --- | --- | --- | --- | --- | --- |
 | Broadcasting Standards Authority |  |  |  |  |  |
 | Children's Commissioner |  |  |  |  |  |
+| Climate Change Commission |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |
@@ -4238,6 +4239,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 - Schedule 1 Part 3 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 3 Electricity Authority: amended, on 1 July 2014, by [section 71](../2013/51-crown-entities-amendment-act-2013.md#DLM5327161) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -5020,6 +5022,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 12](../2019/56-statutes-amendment-act-2019.md#LMS58945)
 
