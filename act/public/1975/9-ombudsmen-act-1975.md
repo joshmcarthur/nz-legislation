@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 14 November 2019
 
 **Assent:** 26 June 1975
 
@@ -1092,6 +1092,8 @@ Children's Commissioner
 
 Civil Aviation Authority of New Zealand
 
+Climate Change Commission
+
 Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300)
@@ -1375,6 +1377,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Children's Commissioner: inserted, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 2 Coal Corporation of New Zealand Limited: repealed, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 1 Part 2 Commerce Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
@@ -1946,6 +1949,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 29](../2019/56-statutes-amendment-act-2019.md#LMS59037)
 
