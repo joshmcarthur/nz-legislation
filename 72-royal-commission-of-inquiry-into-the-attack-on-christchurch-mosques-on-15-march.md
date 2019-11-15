@@ -10,9 +10,9 @@ gazetted: "2019-04-08"
 
 # Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2019-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2019-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2019
+**Version as at:** 15 November 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -269,7 +269,7 @@ In conducting its inquiry, the inquiry is expected to consider evidence of—
 
 #### 11 Reporting
 
-(1) The inquiry must present its report, including its findings and recommendations, to the Governor-General, in writing, no later than 10 December 2019.
+(1) The inquiry must present its report, including its findings and recommendations, to the Governor-General, in writing, no later than 30 April 2020.
 
 (2) Having regard to the need to ensure that any steps to ensure public safety are taken without delay, once appointed the inquiry is directed to consider, with all possible urgency, whether it should make interim recommendations to the Governor-General, and, if so, when those interim recommendations might be made, and to present those recommendations to the Governor-General at any time before presenting its final report.
 
@@ -279,6 +279,12 @@ In conducting its inquiry, the inquiry is expected to consider evidence of—
 - (b) that are operationally sensitive, including any matter that relates to intelligence collection and production methods, or sources of information, that it should report to the Minister responsible for the intelligence and security agencies, or the Inspector-General of Intelligence and Security, or both; and
 
 if so, it should seek to report or report accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 11(1): amended, on 15 November 2019, by [clause 4](269-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS265475) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2019 (LI 2019/269).
+
+</details>
 
 In witness whereof We have caused this Our Commission to be issued and the Seal of New Zealand to be hereunto affixed at Wellington this 8th day of April 2019.
 
@@ -313,5 +319,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2019](269-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS265467) (LI 2019/269)
 
 [Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201390) (LI 2019/105)
