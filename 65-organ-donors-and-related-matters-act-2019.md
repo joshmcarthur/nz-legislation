@@ -1,0 +1,372 @@
+---
+title: "Organ Donors and Related Matters Act 2019"
+work: "act/public/2019/65"
+number: "2019 No 65"
+assent: "2019-11-16"
+---
+
+<a id="LMS166614"></a>
+
+# Organ Donors and Related Matters Act 2019
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/65/en/2019-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 16 November 2019
+
+**Commencement:** see section 2
+
+The Parliament of New Zealand enacts as follows:
+
+<a id="LMS166621"></a>
+
+#### 1 Title
+
+This Act is the Organ Donors and Related Matters Act 2019.
+
+<a id="LMS166622"></a>
+
+#### 2 Commencement
+
+(1) [Part 1](#LMS166644) comes into force on the day after the date on which this Act receives the Royal assent.
+
+(2) [Part 2](#LMS166647) comes into force on the earlier of—
+
+- (a) a date appointed by the Governor-General by Order in Council; and
+- (b) the date that is 2 years after the day on which this Act receives the Royal assent.
+
+<a id="LMS166644"></a>
+
+## Part 1 Amendments to Compensation for Live Organ Donors Act 2016
+
+<a id="LMS166623"></a>
+
+#### 3 Amendments to Compensation for Live Organ Donors Act 2016
+
+This Part amends the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824).
+
+2019-11-17
+
+[Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824)
+
+see section 2(1)
+
+<a id="LMS166628"></a>
+
+#### 4 Section 4 amended (Interpretation)
+
+In [section 4](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965006), insert in their appropriate alphabetical order:
+
+> **approved overseas organ exchange programme** means an overseas organ exchange programme listed in Schedule 5
+>
+> **reduced hours**, in relation to a qualifying donor, means the total hours of employment that the donor works over a week that are less than the donor’s usual hours
+>
+> **usual hours**, in relation to a qualifying donor, means—
+>
+> - (a) the donor’s hours of employment per week as specified in the donor’s employment agreement; or
+> - (b) if paragraph (a) does not apply to the donor, or the donor is a shareholder employee or is self-employed, the most common number of hours that the donor works each week as assessed over the 12-week period immediately before the application date
+
+<a id="LMS166629"></a>
+
+#### 5 Section 9 amended (Who are qualifying donors)
+
+After [section 9(2)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965042), insert:
+
+> (3) The criteria in subsection (1)(b) and (c) do not apply if the person—
+>
+> - (a) has donor surgery as part of an approved overseas organ exchange programme; and
+> - (b) complies with any conditions specified in Schedule 5 in respect of that programme.
+
+<a id="LMS166630"></a>
+
+#### 6 Section 10 amended (Qualifying donors entitled to earnings compensation for up to 12 weeks while recuperating)
+
+(1) In [section 10(1)(b)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965044), replace “his or her employment” with “employment, or, if the donor returns to employment on reduced hours, the date that the donor resumes employment on usual hours”.
+
+(2) After [section 10(4)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965044), insert:
+
+> (5) Subsection (6) applies if, within the 12 weeks after the date of the donor surgery, the donor—
+>
+> - (a) returns to employment on usual hours; and
+> - (b) is subsequently unable to continue working those hours because of the effects of the surgery; and
+> - (c) continues to work, but on reduced hours.
+>
+> (6) If this subsection applies, the Director-General must pay a qualifying donor earnings compensation for the period that the donor worked reduced hours within the 12 weeks after the date of the donor surgery.
+
+<a id="LMS224330"></a>
+
+#### 7 Section 17 amended (Decisions on applications)
+
+In [section 17(1)(b)(i)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965058), replace “of the conditions set out in section 9(1)” with “of the applicable criteria in section 9”.
+
+<a id="LMS234687"></a>
+
+#### 8 Section 18 amended (When Director-General may revoke or revise decisions)
+
+In [section 18(1)(a)(i)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965059), replace “of the conditions set out in section 9(1)” with “of the applicable criteria in section 9”.
+
+<a id="LMS166631"></a>
+
+#### 9 Section 29 amended (Regulations)
+
+(1) In [section 29(2)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965072), replace “the recommendation” with “a recommendation under subsection (1)”.
+
+(2) After [section 29(2)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965072), insert:
+
+> (3) The Governor-General may, by Order in Council made on the recommendation of the Minister of Health,—
+>
+> - (a) approve an overseas organ exchange programme by including it in Schedule 5; and
+> - (b) specify in Schedule 5 any conditions that a donor in that programme must comply with in order to be a qualifying donor; and
+> - (c) remove an approved overseas organ exchange programme from Schedule 5; and
+> - (d) amend or remove any conditions specified in Schedule 5; and
+> - (e) make minor amendments to Schedule 5.
+>
+> (4) Before recommending that an overseas organ exchange programme be approved under subsection (3)(a), the Minister must be satisfied, for each overseas country participating in the programme, that—
+>
+> - (a) the programme has been agreed between a central government agency of the overseas country and the New Zealand Ministry of Health; and
+> - (b) the overseas country has ratified—
+>   - (i) the United Nations Convention against Transnational Organized Crime; and
+>   - (ii) the Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children.
+>
+> (5) Before recommending an amendment under subsection (3)(a), (b), or (c), the Minister must consult any person or organisation that the Minister considers has an interest in, or will be representative of the interests of people likely to be substantially affected by, the proposed amendment.
+
+<a id="LMS166641"></a>
+
+#### 10 Schedule 1 amended
+
+In Schedule 1, after [clause 5](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM7028601), insert:
+
+> ## Part 2 Provisions relating to Act as amended by Organ Donors and Related Matters Act 2019
+>
+> #### 6 Interpretation
+>
+> In this Part,—
+>
+> **amendment Act** means the Organ Donors and Related Matters Act 2019
+>
+> **commencement date** means the date of commencement of Part 1 of the amendment Act
+>
+> **former section 10** means section 10 of this Act immediately before it was amended by the amendment Act
+>
+> **new section 10** means section 10 of this Act as amended by the amendment Act.
+>
+> #### 7 Application of new section 10 to previous qualifying donors
+>
+> (1) New section 10 applies to a person who,—
+>
+> - (a) before the commencement date, had received compensation under former section 10 as a qualifying donor; and
+> - (b) during the payment period,—
+>   - (i) returned to employment on reduced hours; or
+>   - (ii) after returning to employment on usual hours, worked reduced hours because of the effects of the surgery.
+>
+> (2) The person may apply to the Director-General for additional compensation under new section 10 for the period during which the person worked those reduced hours.
+>
+> (3) The person must provide the Director-General with any evidence that the Director-General reasonably requests for the purpose of ascertaining the matters referred to in subclause (1)(b).
+>
+> #### 8 Compensation for donor who had surgery as part of Australian and New Zealand Paired Kidney Exchange Program before commencement date
+>
+> (1) A person may, no later than 120 days after the commencement date, apply to be a qualifying donor if,—
+>
+> - (a) before the commencement date, the person had donor surgery as part of the Australian and New Zealand Paired Kidney Exchange Program; and
+> - (b) the person was registered with the New Zealand Kidney Exchange Programme at the time of the surgery.
+>
+> (2) This Act applies to the person with all necessary modifications, except that—
+>
+> - (a) section 16(2) and (3) does not apply; and
+> - (b) when making a decision under section 12(1), the Director-General must (instead of being satisfied of the criteria in section 12(1)(a) to (d)) be satisfied that—
+>   - (i) the donor had to forgo earnings during the period referred to in section 12(1) in order to undertake 1 or more activities in preparation for the surgery; and
+>   - (ii) the donor could not reasonably undertake the activities without taking leave from employment for that period; and
+>   - (iii) the activities were medically necessary for the surgery to be carried out; and
+> - (c) the Director-General may rely on a certificate of a medical practitioner when deciding whether an activity was medically necessary for the purpose of paragraph (b)(iii); and
+> - (d) any payment of earnings compensation under section 13(b) must be made no later than 60 days after the person receives notice that the person’s application for compensation is approved.
+
+<a id="LMS166643"></a>
+
+#### 11 Schedule 2 amended
+
+(1) In Schedule 2, [clause 2(b)](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965110), after “clause 3”, insert “or 3A”.
+
+(2) In Schedule 2, after [clause 3](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965111), insert:
+
+> #### 3A Discretion to decrease amount calculated
+>
+> (1) The Director-General may decrease the rate of earnings compensation for a qualifying donor if, during the payment period, the qualifying donor returns to employment on reduced hours.
+>
+> (2) In setting a rate under subclause (1), the Director-General must—
+>
+> - (a) take into account the additional earnings received by the qualifying donor as a result of the donor returning to employment on reduced hours; and
+> - (b) be satisfied that the qualifying donor’s earnings are the same—
+>   - (i) immediately before the start of the payment period; and
+>   - (ii) during the payment period; and
+> - (c) have regard to the evidence available of the donor’s earnings.
+
+<a id="LMS224063"></a>
+
+#### 12 New Schedule 5 inserted
+
+After [Schedule 4](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965162), insert the Schedule 5 set out in the [Schedule](#LMS224070) of this Act.
+
+<a id="LMS166647"></a>
+
+## Part 2 Amendments to New Zealand Public Health and Disability Act 2000
+
+<a id="LMS166645"></a>
+
+#### 13 Amendments to New Zealand Public Health and Disability Act 2000
+
+This Part amends the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+
+OIC LI 2020/192 2020-11-30
+
+[New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+May be brought into force by earlier by OIC (see section 2(2))
+
+<a id="LMS235133"></a>
+
+#### 14 Section 5 amended (Outline)
+
+Replace [section 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) with:
+
+> (6) A statutory entity called the New Zealand Blood and Organ Service (**NZBOS**) is established (sections 54 to 56 and 61 to 69 of Part 4 and Schedule 6). NZBOS’s functions include managing the donation, collection, processing, and supply of blood and controlled human substances, providing oversight and clinical governance of the organ donation system, and providing support to the transplantation system.
+
+<a id="LMS224114"></a>
+
+#### 15 Section 6 amended (Interpretation)
+
+(1) In [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace the definition of **NZBS** with:
+
+> **NZBOS** means the New Zealand Blood and Organ Service established by section 54
+
+(2) In [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), definition of **publicly-owned health and disability organisation**, replace “NZBS” with “NZBOS”.
+
+<a id="LMS224115"></a>
+
+#### 16 Section 54 replaced (NZBS)
+
+Replace [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) with:
+
+> #### 54 NZBOS
+>
+> (1) This section establishes the New Zealand Blood and Organ Service.
+>
+> (2) NZBOS is the same organisation that, immediately before the commencement of the Organ Donors and Related Matters Act 2019, was known as the New Zealand Blood Service.
+>
+> (3) NZBOS is owned by the Crown.
+>
+> (4) The Crown Entities Act 2004 applies to NZBOS except to the extent that this Act provides otherwise.
+
+<a id="LMS166646"></a>
+
+#### 17 Section 55 amended (Functions of NZBS)
+
+(1) In the heading to [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “**NZBS**” with “**NZBOS**”.
+
+(2) In [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS” in each place.
+
+(3) After [section 55(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), insert:
+
+> - (ba) to provide oversight and clinical governance of the organ donation system, to provide support to the transplantation system, and to manage any related or incidental matters, in accordance with its statement of intent (including the statement of forecast service performance) and (subject to section 65) any directions given under the Crown Entities Act 2004; and
+
+<a id="LMS224172"></a>
+
+#### 18 Section 56 amended (Membership of board)
+
+In [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+<a id="LMS224173"></a>
+
+#### 19 Section 60 amended (Interpretation)
+
+In [section 60(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+<a id="LMS224179"></a>
+
+#### 20 Section 65 amended (Restrictions on directions by Minister)
+
+(1) In [section 65(4) and (4A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+(2) In [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), before paragraph (b), insert:
+
+> - (a) NZBOS’s role in providing oversight and clinical governance of the organ donation system and in providing support to the transplantation system; or
+
+<a id="LMS224201"></a>
+
+#### 21 Section 66 amended (Pharmac, NZBS, and HPA to operate in financially responsible manner)
+
+In the heading to [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “**NZBS**” with “**NZBOS**”.
+
+<a id="LMS224174"></a>
+
+#### 22 Section 70 amended (Further provisions)
+
+In [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+<a id="LMS224175"></a>
+
+#### 23 Section 88 amended (Arrangements relating to payments)
+
+In [section 88(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+<a id="LMS237327"></a>
+
+#### 24 Section 102 amended (References to dissolved entities to be references to their successors)
+
+In [section 102(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+<a id="LMS224177"></a>
+
+#### 25 Schedule 6 amended
+
+(1) In the [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) heading, replace “**NZBS**” with “**NZBOS**”.
+
+(2) In Schedule 6, [clause 1(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+(3) In Schedule 6, [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “NZBS” with “NZBOS”.
+
+### Consequential amendment
+
+<a id="LMS254515"></a>
+
+#### 26 Health Sector (Transfers) Act 1993 amended
+
+(1) This section amends the [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914).
+
+(2) In [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922), definition of **publicly-owned health and disability organisation**, replace “NZBS” with “NZBOS”.
+
+OIC LI 2020/192 2020-11-30
+
+[Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914)
+
+May be brought into force by earlier by OIC (see section 2(2))
+
+<a id="LMS224070"></a>
+
+## Schedule New Schedule 5 inserted in Compensation for Live Organ Donors Act 2016
+
+[s 12](#LMS224063)
+
+> ## Schedule 5 Approved overseas organ exchange programmes
+>
+> s 29(3)
+>
+> | **Name of approved overseas organ exchange programme** | **Conditions (if any) that donor must comply with to be a qualifying donor** | **Date of approval** |
+> | --- | --- | --- |
+> | Australian and New Zealand Paired Kidney Exchange Program | The donor must be registered with the New Zealand Kidney Exchange Programme | Date of commencement of Part 1 of the Organ Donors and Related Matters Act 2019 |
+
+**Legislative history**
+
+2019-03-13 Introduction (Bill 117–1)
+
+2019-04-02 First reading and referral to Health Committee
+
+2019-09-16 Reported from Health Committee (Bill 117–2)
+
+2019-11-05 Second reading
+
+2019-11-06 Committee of the whole House
+
+2019-11-12 Third reading
+
+2019-11-16 Royal assent
+
+This Act is administered by the Ministry of Health.
