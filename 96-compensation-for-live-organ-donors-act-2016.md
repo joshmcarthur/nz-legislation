@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 17 November 2019
 
 **Assent:** 5 December 2016
 
@@ -61,6 +61,8 @@ In this Act, unless the context otherwise requires,—
 - (a) means the date on which an application under [Part 3](#DLM6965055) is made; and
 - (b) for the purposes of [Schedule 2](#DLM6965085), includes a more recent date determined by the Director-General under [section 18(2)](#DLM6965059)
 
+**approved overseas organ exchange programme** means an overseas organ exchange programme listed in [Schedule 5](#LMS284764)
+
 **collect**, in relation to a qualifying organ, means to remove or take that organ from a person
 
 **Director-General** means the Director-General of Health
@@ -98,7 +100,22 @@ In this Act, unless the context otherwise requires,—
 
 - (a) kidney:
 - (b) liver:
-- (c) any other type of human organ declared by regulations to be a qualifying organ.
+- (c) any other type of human organ declared by regulations to be a qualifying organ
+
+**reduced hours**, in relation to a qualifying donor, means the total hours of employment that the donor works over a week that are less than the donor’s usual hours
+
+**usual hours**, in relation to a qualifying donor, means—
+
+- (a) the donor’s hours of employment per week as specified in the donor’s employment agreement; or
+- (b) if paragraph (a) does not apply to the donor, or the donor is a shareholder employee or is self-employed, the most common number of hours that the donor works each week as assessed over the 12-week period immediately before the application date.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **approved overseas organ exchange programme**: inserted, on 17 November 2019, by [section 4](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166628) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 4 **reduced hours**: inserted, on 17 November 2019, by [section 4](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166628) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 4 **usual hours**: inserted, on 17 November 2019, by [section 4](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166628) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM6965035"></a>
 
@@ -164,6 +181,17 @@ This Act binds the Crown.
 
 (2) For the purposes of subsection (1)(d), the Director-General may assume the organ will be collected, implanted, and dealt with lawfully in the absence of information to the contrary.
 
+(3) The criteria in subsection (1)(b) and (c) do not apply if the person—
+
+- (a) has donor surgery as part of an approved overseas organ exchange programme; and
+- (b) complies with any conditions specified in [Schedule 5](#LMS284764) in respect of that programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): inserted, on 17 November 2019, by [section 5](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166629) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
 ### Entitlement to earnings compensation while recuperating
 
 <a id="DLM6965044"></a>
@@ -173,7 +201,7 @@ This Act binds the Crown.
 (1) The Director-General must pay a qualifying donor earnings compensation for a period that starts on the date of the donor surgery and ends immediately before the earlier of—
 
 - (a) the end date set by the Director-General; and
-- (b) the date that the donor returns to his or her employment.
+- (b) the date that the donor returns to employment, or, if the donor returns to employment on reduced hours, the date that the donor resumes employment on usual hours.
 
 (2) The Director-General—
 
@@ -186,6 +214,22 @@ This Act binds the Crown.
 
 - (a) set or extend an end date at any time before the end of 12 weeks after the date of the donor surgery (but *see* [section 20(2)(b)(i)](#DLM6965061)); and
 - (b) rely on the certificate of a medical practitioner when setting or extending an end date.
+
+(5) Subsection (6) applies if, within the 12 weeks after the date of the donor surgery, the donor—
+
+- (a) returns to employment on usual hours; and
+- (b) is subsequently unable to continue working those hours because of the effects of the surgery; and
+- (c) continues to work, but on reduced hours.
+
+(6) If this subsection applies, the Director-General must pay a qualifying donor earnings compensation for the period that the donor worked reduced hours within the 12 weeks after the date of the donor surgery.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(b): amended, on 17 November 2019, by [section 6(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166630) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 10(5): inserted, on 17 November 2019, by [section 6(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166630) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 10(6): inserted, on 17 November 2019, by [section 6(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166630) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM6965045"></a>
 
@@ -297,7 +341,7 @@ A person to whom [section 14](#DLM6965050) applies may appeal against a decision
 
 - (a) approve the application and set the rate of earnings compensation payable; or
 - (b) decline the application if,—
-  - (i) for an application to be a qualifying donor, the Director-General is not satisfied that all of the conditions set out in [section 9(1)](#DLM6965042) are met; or
+  - (i) for an application to be a qualifying donor, the Director-General is not satisfied that all of the applicable criteria in [section 9](#DLM6965042) are met; or
   - (ii) for an application for discretionary earnings compensation, the Director-General is not satisfied that all of the conditions set out in [section 12(1)](#DLM6965047) are met; or
   - (iii) for either kind of application,—
     - (A) the Director-General is not satisfied that the information provided for use in setting the rate of earnings compensation is accurate; or
@@ -308,6 +352,12 @@ A person to whom [section 14](#DLM6965050) applies may appeal against a decision
 - (a) 3 months after the date on which the applicant receives notice of the decision; or
 - (b) on a later date notified in writing to the applicant by the Director-General.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(b)(i): amended, on 17 November 2019, by [section 7](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224330) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
 <a id="DLM6965059"></a>
 
 #### 18 When Director-General may revoke or revise decisions
@@ -315,7 +365,7 @@ A person to whom [section 14](#DLM6965050) applies may appeal against a decision
 (1) Before the start of a payment period, the Director-General may do 1 or more of the following:
 
 - (a) revoke a decision to approve an application if,—
-  - (i) for an application to be a qualifying donor, the Director-General considers that 1 or more of the conditions set out in [section 9(1)](#DLM6965042) are no longer satisfied due to a change in the applicant’s circumstances since the application date; or
+  - (i) for an application to be a qualifying donor, the Director-General considers that 1 or more of the applicable criteria in [section 9](#DLM6965042) are no longer satisfied due to a change in the applicant’s circumstances since the application date; or
   - (ii) for an application for discretionary earnings compensation, the Director-General considers that 1 or more of the conditions set out in [section 12(1)](#DLM6965047) are no longer satisfied due to a change in the applicant’s circumstances since the application date:
 - (b) revise a decision on the rate of an applicant’s earnings compensation by substituting a new rate, if the Director-General considers that—
   - (i) the rate originally set is significantly different from the rate at which the applicant will actually forgo earnings during the payment period; and
@@ -330,6 +380,12 @@ A person to whom [section 14](#DLM6965050) applies may appeal against a decision
 (3) Before revoking or revising a decision, the Director-General must notify the applicant in writing of the proposed revocation or revision.
 
 (4) A revocation or a revision is a fresh decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(a)(i): amended, on 17 November 2019, by [section 8](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS234687) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM6965060"></a>
 
@@ -454,13 +510,39 @@ Except as provided by the [Accident Compensation Act 2001](../2001/49-injury-pre
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Health, make regulations declaring a type of human organ to be a qualifying organ for the purposes of this Act.
 
-(2) Before making the recommendation, the Minister—
+(2) Before making a recommendation under subsection (1), the Minister—
 
 - (a) must have regard to—
   - (i) the efficacy and safety of the procedures related to the collection and implantation of the organ; and
   - (ii) the anticipated benefit to recipients of the organ; and
   - (iii) the anticipated cost of providing earnings compensation to qualifying donors who donate the organ; and
 - (b) may have regard to any other matter that the Minister considers relevant.
+
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister of Health,—
+
+- (a) approve an overseas organ exchange programme by including it in [Schedule 5](#LMS284764); and
+- (b) specify in [Schedule 5](#LMS284764) any conditions that a donor in that programme must comply with in order to be a qualifying donor; and
+- (c) remove an approved overseas organ exchange programme from [Schedule 5](#LMS284764); and
+- (d) amend or remove any conditions specified in [Schedule 5](#LMS284764); and
+- (e) make minor amendments to [Schedule 5](#LMS284764).
+
+(4) Before recommending that an overseas organ exchange programme be approved under subsection (3)(a), the Minister must be satisfied, for each overseas country participating in the programme, that—
+
+- (a) the programme has been agreed between a central government agency of the overseas country and the New Zealand Ministry of Health; and
+- (b) the overseas country has ratified—
+  - (i) the United Nations Convention against Transnational Organized Crime; and
+  - (ii) the Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children.
+
+(5) Before recommending an amendment under subsection (3)(a), (b), or (c), the Minister must consult any person or organisation that the Minister considers has an interest in, or will be representative of the interests of people likely to be substantially affected by, the proposed amendment.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 17 November 2019, by [section 9(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166631) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 29(3): inserted, on 17 November 2019, by [section 9(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166631) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 29(4): inserted, on 17 November 2019, by [section 9(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166631) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 29(5): inserted, on 17 November 2019, by [section 9(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166631) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 ### Amendments
 
@@ -553,6 +635,82 @@ Before [section 7](49-district-court-act-2016.md#DLM6942275) of the District Cou
 - (a) references in this Act to the District Court must be read as references to a District Court; and
 - (b) references in this Act to the District Court Rules 2014 must be read as references to the [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
+<a id="LMS284748"></a>
+
+## Part 2 Provisions relating to Act as amended by Organ Donors and Related Matters Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 17 November 2019, by [section 10](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166641) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
+<a id="LMS284745"></a>
+
+#### 6 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Organ Donors and Related Matters Act 2019](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166614)
+
+**commencement date** means the date of commencement of [Part 1](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166644) of the amendment Act
+
+**former section 10** means [section 10](#DLM6965044) of this Act immediately before it was amended by the amendment Act
+
+**new section 10** means [section 10](#DLM6965044) of this Act as amended by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 17 November 2019, by [section 10](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166641) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
+<a id="LMS284746"></a>
+
+#### 7 Application of new section 10 to previous qualifying donors
+
+(1) New [section 10](#DLM6965044) applies to a person who,—
+
+- (a) before the commencement date, had received compensation under former [section 10](#DLM6965044) as a qualifying donor; and
+- (b) during the payment period,—
+  - (i) returned to employment on reduced hours; or
+  - (ii) after returning to employment on usual hours, worked reduced hours because of the effects of the surgery.
+
+(2) The person may apply to the Director-General for additional compensation under new [section 10](#DLM6965044) for the period during which the person worked those reduced hours.
+
+(3) The person must provide the Director-General with any evidence that the Director-General reasonably requests for the purpose of ascertaining the matters referred to in subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 17 November 2019, by [section 10](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166641) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
+<a id="LMS284747"></a>
+
+#### 8 Compensation for donor who had surgery as part of Australian and New Zealand Paired Kidney Exchange Program before commencement date
+
+(1) A person may, no later than 120 days after the commencement date, apply to be a qualifying donor if,—
+
+- (a) before the commencement date, the person had donor surgery as part of the Australian and New Zealand Paired Kidney Exchange Program; and
+- (b) the person was registered with the New Zealand Kidney Exchange Programme at the time of the surgery.
+
+(2) This Act applies to the person with all necessary modifications, except that—
+
+- (a) [section 16(2) and (3)](#DLM6965057) does not apply; and
+- (b) when making a decision under [section 12(1)](#DLM6965047), the Director-General must (instead of being satisfied of the criteria in section 12(1)(a) to (d)) be satisfied that—
+  - (i) the donor had to forgo earnings during the period referred to in [section 12(1)](#DLM6965047) in order to undertake 1 or more activities in preparation for the surgery; and
+  - (ii) the donor could not reasonably undertake the activities without taking leave from employment for that period; and
+  - (iii) the activities were medically necessary for the surgery to be carried out; and
+- (c) the Director-General may rely on a certificate of a medical practitioner when deciding whether an activity was medically necessary for the purpose of paragraph (b)(iii); and
+- (d) any payment of earnings compensation under [section 13(b)](#DLM6965048) must be made no later than 60 days after the person receives notice that the person’s application for compensation is approved.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 17 November 2019, by [section 10](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166641) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
 <a id="DLM6965085"></a>
 
 ## Schedule 2 Setting rate of earnings compensation
@@ -615,7 +773,13 @@ Before [section 7](49-district-court-act-2016.md#DLM6942275) of the District Cou
 The Director-General must set as the rate of earnings compensation for a qualifying donor—
 
 - (a) the donor’s weekly earnings calculated in accordance with [Part 2](#DLM6965112); or
-- (b) a rate of earnings compensation set under [clause 3](#DLM6965111).
+- (b) a rate of earnings compensation set under [clause 3](#DLM6965111) or [3A](#LMS284754).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(b): amended, on 17 November 2019, by [section 11(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166643) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM6965111"></a>
 
@@ -629,6 +793,26 @@ The Director-General must set as the rate of earnings compensation for a qualify
 
 - (a) the evidence available of the donor’s earnings; and
 - (b) the anticipated nature of the donor’s employment immediately before the start of the payment period.
+
+<a id="LMS284754"></a>
+
+#### 3A Discretion to decrease amount calculated
+
+(1) The Director-General may decrease the rate of earnings compensation for a qualifying donor if, during the payment period, the qualifying donor returns to employment on reduced hours.
+
+(2) In setting a rate under subclause (1), the Director-General must—
+
+- (a) take into account the additional earnings received by the qualifying donor as a result of the donor returning to employment on reduced hours; and
+- (b) be satisfied that the qualifying donor’s earnings are the same—
+  - (i) immediately before the start of the payment period; and
+  - (ii) during the payment period; and
+- (c) have regard to the evidence available of the donor’s earnings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3A: inserted, on 17 November 2019, by [section 11(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166643) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM6965112"></a>
 
@@ -1217,6 +1401,22 @@ After [section 14(1)(a)(i)](../2006/40-kiwisaver-act-2006.md#DLM379709), insert:
 
 > - (ia) section RD 5(1)(b)(iiib) (which relates to payments paid under the Compensation for Live Organ Donors Act 2016):
 
+<a id="LMS284764"></a>
+
+## Schedule 5 Approved overseas organ exchange programmes
+
+[s 29(3)](#DLM6965072)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 17 November 2019, by [section 12](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224063) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
+
+| **Name of approved overseas organ exchange programme** | **Conditions (if any) that donor must comply with to be a qualifying donor** | **Date of approval** |
+| --- | --- | --- |
+| Australian and New Zealand Paired Kidney Exchange Program | The donor must be registered with the New Zealand Kidney Exchange Programme | Date of commencement of [Part 1](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166644) of the Organ Donors and Related Matters Act 2019 |
+
 **Reprints notes**
 
 ### 1 General
@@ -1232,6 +1432,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Organ Donors and Related Matters Act 2019 (2019 No 65): [Part 1](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166644)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
