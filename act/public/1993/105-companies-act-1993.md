@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 17 November 2019
 
 **Assent:** 28 September 1993
 
@@ -1171,19 +1171,33 @@ A share is issued when the name of the holder is entered on the share register.
 
 (1) A dividend is a distribution other than a distribution to which [section 59](#DLM320181) or [section 76](#DLM320421) applies.
 
-(2) The board of a company must not authorise a dividend—
+(2) The board of a company must not authorise a differential dividend unless—
 
-- (a) in respect of some but not all the shares in a class; or
-- (b) that is of a greater value per share in respect of some shares of a class than it is in respect of other shares of that class—
+- (a) the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a portfolio tax rate entity, as a result of [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
+- (b) the company’s constitution provides for differential dividends as permitted by subsection (2A) and the dividend is authorised in accordance with the constitution.
 
-unless the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a portfolio tax rate entity, as a result of [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+(2A) The constitution of a company may provide for differential dividends in respect of the shares in a class of shares, which may be determined on any differential basis, but only if the differential basis is based on objective criteria and not on the exercise of a discretion by, or an opinion of, the board of the company.
+
+**Example**
+
+**Example**
+
+Company Z is an agricultural company whose class A shareholders are all current or former growers and suppliers to the company. The company’s constitution could confer on holders of class A shares a right to differential dividends based on whether or not they are currently growing and supplying produce to the company.
+
+The company’s constitution could not provide for dividends based on a discretionary criterion, such as whether a shareholder had adequately upheld the reputation of the company.
 
 (3) Notwithstanding subsection (2), a shareholder may waive his or her entitlement to receive a dividend by notice in writing to the company signed by or on behalf of the shareholder.
 
+(4) In this section, **differential dividend** means a dividend—
+
+- (a) in respect of some but not all the shares in a class; or
+- (b) that is of a greater value per share in respect of some shares of a class than it is in respect of other shares of that class.
+
 <details><summary>Amendment history</summary>
 
-- Section 53(2): amended, on 1 October 2007, by [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 53(2): amended, on 1 October 2007, by [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 53(2): replaced, on 17 November 2019, by [section 4(1)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
+- Section 53(2A): inserted, on 17 November 2019, by [section 4(1)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
+- Section 53(4): inserted, on 17 November 2019, by [section 4(2)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
 
 </details>
 
@@ -16305,6 +16319,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS31325) (2019 No 68)
+
 Statutes Amendment Act 2019 (2019 No 56): [Part 7](../2019/56-statutes-amendment-act-2019.md#LMS58913)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 1 subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
@@ -16396,10 +16412,6 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-act-2007.md#DLM969644), [370(2)](../2007/91-property-law-act-2007.md#DLM969650)
 
 [Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140) (2007 No 48)
-
-Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
-
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
 
 [Companies Amendment Act (No 2) 2006](../2006/62-companies-amendment-act-no-2-2006.md#DLM392144) (2006 No 62)
 
