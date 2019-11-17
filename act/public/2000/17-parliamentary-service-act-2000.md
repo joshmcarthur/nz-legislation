@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 17 November 2019
 
 **Assent:** 27 June 2000
 
@@ -1066,10 +1066,11 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 
 #### 8 Delegation of powers by Chief Executive
 
-(1) The Chief Executive may delegate to a specified employee, or to employees of a specified class, of the Parliamentary Service any function, duty, or power (other than this power of delegation) that the Chief Executive can exercise—
+(1) The Chief Executive may delegate any function, duty, or power the Chief Executive may exercise under an enactment or under a delegation made under an enactment, other than this power of delegation, to—
 
-- (a) under an enactment; or
-- (b) under a delegation made under an enactment.
+- (a) a specified employee, or a specified class of employees, of the Parliamentary Service; or
+- (b) the Clerk, Deputy Clerk, another specified officer, or a specified class of officers, of the House of Representatives; or
+- (c) a person working for the Parliamentary Service or the Clerk of the House of Representatives as a contractor or secondee.
 
 (2) A delegation must be in writing and signed by the Chief Executive.
 
@@ -1085,7 +1086,7 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
-- Schedule 1 clause 8(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 8(1): replaced, on 17 November 2019, by [section 6](../2019/69-parliamentary-agencies-delegations-legislation-act-2019.md#LMS234679) of the Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69).
 - Schedule 1 clause 8(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 8(3)(a): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
@@ -1586,6 +1587,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69): [Part 2](../2019/69-parliamentary-agencies-delegations-legislation-act-2019.md#LMS234680)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 30](../2019/56-statutes-amendment-act-2019.md#LMS148863)
 
