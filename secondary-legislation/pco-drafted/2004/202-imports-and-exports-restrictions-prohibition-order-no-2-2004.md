@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2019-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2018
+**Version as at:** 21 November 2019
 
 Dame Sian Elias, Administrator of the Government
 
@@ -475,6 +475,7 @@ Toxaphene
 | Fluoroacetamide |
 | HCH (mixed isomers) |
 | Heptachlor |
+| Hexabromocyclododecane (HBCD) |
 | Hexachlorobenzene |
 | Lindane |
 | Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds, and alkyloxyalkyl and aryl mercury compounds |
@@ -484,6 +485,7 @@ Toxaphene
 | Parathion |
 | Pentachlorophenol and its salts and esters |
 | Perfluorooctane sulfonic acid, perfluorooctane sulfonates, perfluorooctane sulfonamides, and perfluorooctane sulfonyls, including—<br>- perfluorooctane sulfonic acid<br>- potassium perfluorooctane sulfonate<br>- lithium perfluorooctane sulfonate<br>- ammonium perfluorooctane sulfonate<br>- diethanolammonium perfluorooctane sulfonate<br>- tetraethylammonium perfluorooctane sulfonate<br>- didecyldimethylammonium perfluorooctane sulfonate<br>- N-ethylperfluorooctane sulfonamide<br>- N-methylperfluorooctane sulfonamide<br>- N-ethyl-N-(2-hydroxyethyl) perfluorooctane sulfonamide<br>- N-(2-hydroxyethyl)-Nmethylperfluorooctane sulfonamide<br>- perfluorooctane sulfonyl fluoride |
+| Phorate |
 | Phosphamidon (soluble liquid formulations of the substance that exceed 1000 g active ingredient/ℓ) |
 | Polybrominated biphenyls (PBB) |
 | Polychlorinated biphenyls (PCB) |
@@ -499,6 +501,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 21 November 2019, by [clause 4](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254115) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019 (LI 2019/251).
 - Schedule 2: amended, on 18 December 2018, by [clause 7](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133876) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 
 </details>
@@ -923,6 +926,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254108) (LI 2019/251)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133864) (LI 2018/257)
 
