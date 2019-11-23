@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/137/en/2018-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/137/en/2019-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2018
+**Version as at:** 23 November 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+<details><summary>Amendment history</summary>
+
+- Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2009: revoked, on 23 November 2019, by clause 6 of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2019 (*Gazette* 2019-go5381).
+
+</details>
+
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -194,5 +200,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2019 (*Gazette* 2019-go5381)
 
 Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2018 (LI 2018/235): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/235-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md)
