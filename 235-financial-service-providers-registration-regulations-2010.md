@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers (Registration) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2019-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2019
+**Version as at:** 25 November 2019
 
 Anand Satyanand, Governor-General
 
@@ -192,6 +192,30 @@ If the applicant is not required to be a member of an approved dispute resolutio
 
 - Schedule 1 clause 7: amended, on 1 December 2014, by [regulation 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/337-financial-service-providers-registration-amendment-regulations-2014.md) of the Financial Service Providers (Registration) Amendment Regulations 2014 (LI 2014/337).
 - Schedule 1 clause 7(b): amended, on 1 December 2014, by [regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/337-financial-service-providers-registration-amendment-regulations-2014.md) of the Financial Service Providers (Registration) Amendment Regulations 2014 (LI 2014/337).
+
+</details>
+
+<a id="LMS285800"></a>
+
+#### 7A
+
+If the applicant holds, or intends to hold, a transitional licence issued under [clause 71](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189542) of Schedule 4 of the Financial Markets Conduct Act 2013, a statement confirming that fact.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7A: inserted, on 25 November 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/255-financial-service-providers-registration-amendment-regulations-no-2-2019.md) of the Financial Service Providers (Registration) Amendment Regulations (No 2) 2019 (LI 2019/255).
+
+</details>
+
+<a id="LMS285812"></a>
+
+#### 7B
+
+If the applicant is, or intends to be, authorised to provide a financial advice service as an authorised body under a transitional licence issued under [clause 71](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189542) of Schedule 4 of the Financial Markets Conduct Act 2013, a statement confirming that fact.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7B: inserted, on 25 November 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/255-financial-service-providers-registration-amendment-regulations-no-2-2019.md) of the Financial Service Providers (Registration) Amendment Regulations (No 2) 2019 (LI 2019/255).
 
 </details>
 
@@ -462,6 +486,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration) Amendment Regulations (No 2) 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/255-financial-service-providers-registration-amendment-regulations-no-2-2019.md) (LI 2019/255)
 
 [Financial Service Providers (Registration) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/170-financial-service-providers-registration-amendment-regulations-2019.md) (LI 2019/170)
 
