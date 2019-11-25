@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2019-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2019-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2019
+**Version as at:** 25 November 2019
 
 Jerry Mateparae, Governor-General
 
@@ -126,6 +126,17 @@ These regulations come into force on 1 April 2014.
 
 (5) For the purpose of applying the multiple application discount, the FMA is authorised to waive or refund, in respect of any person or class of persons, part of a fee that would otherwise be payable under these regulations.
 
+(6) This regulation does not apply if either or both of the applications are—
+
+- (a) an application for a transitional licence to be issued under [clause 71](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189542) of Schedule 4 of the Act; or
+- (b) an application to be licensed for the market service of acting as a provider of a financial advice service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(6): inserted, on 25 November 2019, by [regulation 4](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264577) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019 (LI 2019/253).
+
+</details>
+
 <a id="DLM6001561"></a>
 
 #### 7 Fees payable to FMA to be collected by Registrar
@@ -221,6 +232,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 | 5 | Application under [section 315](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091465) of the Act for a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
 | 6 | Application under [section 322](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091474) of the Act to vary the conditions of a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
 | 7 | Application under [section 330](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091484) of the Act for approval of a market rule or market rule change | On the hourly basis specified in [Part 2](#DLM6001512) |
+| 7A | Application under [section 395(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a transitional licence to be issued under [clause 71](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189542) of Schedule 4 of the Act | $465.75 plus a fee of $44.56 for each entity that is proposed in the application to be an authorised body under [clause 74](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189545) of Schedule 4 of the Act |
 | 8 | Application for entry of a foreign passport fund under [regulation 12(1)(a)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67806) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019 | On the hourly basis specified in [Part 2](#DLM6001512) |
 | \*Each fee specified for an application for a licence to cover a type of market service applies regardless of whether the application is for 1 market services licence for each type of market service or 1 or more market services licences that cover more than 1 type of market service. |  |  |
 | \*\*The specified number of hours, in each case where this appears, refers to total hours of work carried out by members and employees of the FMA. |  |  |
@@ -232,6 +244,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 - Schedule 1 Part 1 item 5: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 - Schedule 1 Part 1 item 6: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 - Schedule 1 Part 1 item 7: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+- Schedule 1 Part 1 item 7A: inserted, on 25 November 2019, by [regulation 5(2)](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264585) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019 (LI 2019/253).
 - Schedule 1 Part 1 item 8: inserted, on 14 June 2019, by [regulation 4](../2019/103-financial-markets-conduct-fees-amendment-regulations-2019.md#LMS195909) of the Financial Markets Conduct (Fees) Amendment Regulations 2019 (LI 2019/103).
 
 </details>
@@ -431,6 +444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264570): (LI 2019/253)
 
 [Financial Markets Conduct (Fees) Amendment Regulations 2019](../2019/103-financial-markets-conduct-fees-amendment-regulations-2019.md#LMS195901) (LI 2019/103)
 
