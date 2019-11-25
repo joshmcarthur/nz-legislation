@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2019-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 25 November 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011, Her Excellency the Administrator of the Government, acting on the recommendation of the Minister of Commerce and on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231004), Her Excellency the Administrator of the Government, acting on the recommendation of the Minister of Commerce and on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -108,7 +108,7 @@ In these regulations, unless the context otherwise requires,—
 
 **licensed market operator** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-**licensed NBDT** has the same meaning as in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922)of the Non-bank Deposit Takers Act 2013
+**licensed NBDT** has the same meaning as in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
 
 **life cycle stage** has the same meaning as in [regulation 5(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Financial Markets Conduct Regulations 2014
 
@@ -486,6 +486,33 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 
 (2) These regulations, as in force before 1 April 2014, continue to apply in relation to accounting periods that commence before that date as if the amendment regulations had not been made.
 
+### Provisions relating to Financial Markets Authority (Levies) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 25 November 2019, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/254-financial-markets-authority-levies-amendment-regulations-2019.md) of the Financial Markets Authority (Levies) Amendment Regulations 2019 (LI 2019/254).
+
+</details>
+
+<a id="LMS285855"></a>
+
+#### 3 Sole adviser practice not required to pay levy on registration under FSP Act
+
+(1) This clause applies to a body corporate (**A**) if,—
+
+- (a) on or before 28 September 2020, A makes an application; and
+- (b) A is relying on [regulation 6](../2010/423-financial-service-providers-exemptions-regulations-2010.md#DLM3362949) of the Financial Service Providers (Exemptions) Regulations 2010 at the time that it makes the application (or, if the application is made after that regulation is revoked, A relied on that regulation immediately before its revocation).
+
+(2) Making the application is not a leviable event under class 1 (and, accordingly, a levy is not payable for that application).
+
+(3) In this regulation, **application** means an application under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be registered as a provider of a financial advice service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 25 November 2019, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/254-financial-markets-authority-levies-amendment-regulations-2019.md) of the Financial Markets Authority (Levies) Amendment Regulations 2019 (LI 2019/254).
+
+</details>
+
 <a id="DLM4491364"></a>
 
 ## Schedule 2 Levies
@@ -516,7 +543,7 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 | 10 | Licensed market operators (other than those licensed under [section 317](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091467) of the Financial Markets Conduct Act 2013) | For the levy other than debt collection costs, giving a report on compliance to the FMA under [section 337](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091492) of the Financial Markets Conduct Act 2013<br>For debt collection costs, being issued with an invoice under [regulation 13](#DLM4491362) | FMA | $33,350 plus any debt collection costs incurred in relation to the person |
 | 11 | FMC reporting entity (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) | Lodging of financial statements (or group financial statements) and auditor’s reports under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Financial Markets Conduct Act 2013 | Registrar of Financial Service Providers | $55.20 |
 | 12 | Accredited bodies (as defined in [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011) | Making an annual confirmation under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011 | Registrar of Companies | $2,990 for each specified licence (as defined in [regulation 3](#DLM4491307)) |
-| 13 | Overseas auditors holding a specified licence (as defined in [regulation 3](#DLM4491307)) | Being issued with an invoice under [regulation 13](#DLM4491307) | FMA | $2,990 plus any debt collection costs incurred in relation to the person |
+| 13 | Overseas auditors holding a specified licence (as defined in [regulation 3](#DLM4491307)) | Being issued with an invoice under [regulation 13](#DLM4491362) | FMA | $2,990 plus any debt collection costs incurred in relation to the person |
 | 14 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made | $10.35 |
 | 15 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made | $10.35 |
 
@@ -550,6 +577,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Authority (Levies) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/254-financial-markets-authority-levies-amendment-regulations-2019.md) (LI 2019/254)
 
 [Financial Markets Authority (Levies) Amendment Regulations (No 2) 2017](../2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md#DLM7384300) (LI 2017/211)
 
