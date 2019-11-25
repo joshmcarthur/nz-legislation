@@ -10,7 +10,7 @@ gazetted: "2019-11-28"
 
 # Fisheries (Co-ordinates) Amendment Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/292/en/2019-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/292-fisheries-co-ordinates-amendment-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/292/en/2019-11-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -376,7 +376,7 @@ In each table in this schedule, the first column specifies the location of the a
 |  | 37°38.27′S and 176°10.14′E |  | 37°38.157′S and 176°10.230′E |  |
 |  | 37°28.25′S and 175°59.15′E |  | 37°28.144′S and 175°59.143′E |  |
 |  | 37°28.46′S and 175°59.12′E |  | 37°28.476′S and 175°59.175′E |  |
-| [15A(1)(b(i)](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105923) |  | 35°09.42′S and 174°07.70′E |  | 35°09.403′S and 174°07.584′E |
+| [15A(1)(b)(i)](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105923) |  | 35°09.42′S and 174°07.70′E |  | 35°09.403′S and 174°07.584′E |
 | [15A(1)(b)(ii)](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105923) |  | 30°11.51′S and 174°12.0′E |  | 35°11.404′S and 174°12.002′E |
 | [15A(1)(c)(i)](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105923) |  | 35°57.28′S and 174°41.89′E |  | 35°57.144′S and 174°41.815′E |
 |  | 35°56.78′S and 174°41.89′E |  | 35°56.638′S and 174°41.815′E |  |
@@ -632,7 +632,7 @@ In each table in this schedule, the first column specifies the location of the a
 | --- | --- | --- | --- | --- |
 | [Schedule](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973998), Part 2, description of Challenger South area |  | 41°07.90′S |  | 41°02.468′S |
 |  | 166°37.50′E |  | 166°24.757′E |  |
-| [Schedule](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973998), Part 2, description of Norfolk Deep area |  | 30°52.18′S and 173°00′E |  | 30°51.972′S and 173°00.362′E |
+| [Schedule](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973998), Part 2, description of Norfolk Deep area |  | 30°52.18′S 173°00′E |  | 30°51.972′S and 173°00.362′E |
 |  | 33°53.30′S 168°01′E |  | 33°52.633′S and 168°02.141′E |  |
 
 <a id="LMS276681"></a>
@@ -895,7 +895,7 @@ In each table in this schedule, the first column specifies the location of the a
 | [2(1)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM109263), definition of **Chatham Islands shellfish fishery**, paragraph (h) |  | 43°32.0′S |  | 43°31.933′S |
 |  | 43°46.3′S and 175°55.1′W |  | 43°46.178′S and 175°54.905′W |  |
 | [2(1)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM109263), definition of **male short-finned eel migration area** |  | 43°51.44′S and 172°22.25′E |  | 43°51.331′S and 172°22.278′E |
-|  | 43°51.374′S and 172°22.28′E |  | 43°51.282′S and 172°22.277′E |  |
+|  | 43°51.37′S and 172°22.28′E |  | 43°51.282′S and 172°22.277′E |  |
 | [3D(1)(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110335) |  | 43°44.30′S and 173°07.45′E |  | 43°44.212′S and 173°07.541′E |
 |  | 43°43.85′S and 173°07.0′E |  | 43°43.651′S and 173°07.203′E |  |
 | [3D(1)(b)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110335) |  | 43°53.98′S and 172°56.95′E |  | 43°53.792′S and 172°57.016′E |
@@ -909,10 +909,10 @@ In each table in this schedule, the first column specifies the location of the a
 | [3E(3)(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110338) |  | 42°48.78′S and 173°27.36′E |  | 42°48.756′S and 173°27.451′E |
 | [3E(3)(e)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110338) |  | 43°57.54′S and 172°15.41′E |  | 43°57.537′S and 172°15.574′E |
 | [4(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110341) |  | 43º35.20′S and 172º48.50′E |  | 43°35.243′S and 172°48.488′E |
-|  | 43º37.320′S |  | 43º37.326′S |  |
+|  | 43º37.32′S |  | 43º37.326′S |  |
 |  | 43º40.94′S and 173º05.27′E |  | 43º40.950′S and 173º05.247′E |  |
 | [4(d)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110341) |  | 43°50.4′S and 176°53.2′W |  | 43°50.325′S and 176°52.790′W |
-|  | 176°.0′W |  | 176°40.700′W |  |
+|  | 176°41.0′W |  | 176°40.700′W |  |
 |  | 43°46.3′S and 176°14.2′W |  | 43°46.200′S and 176°14.300′W |  |
 |  | 44°02.1′S |  | 44°02.000′S |  |
 | [4A](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110344) |  | 45°53.0′S and 171°02.2′E |  | 45°53.048′S and 171°02.130′E |
@@ -935,7 +935,7 @@ In each table in this schedule, the first column specifies the location of the a
 |  | 171°29.2′E |  | 171°29.075′E |  |
 | [5(1)(g)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110358) |  | 171°25.8′E |  | 171°25.522′E |
 |  | 171°23.4′E |  | 171°23.598′E |  |
-| [5(1)(h)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110358) |  | 44°16.3′S and 171°22.0813′E |  | 44°16.200′S and 171°21.970′E |
+| [5(1)(h)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110358) |  | 44°16.3′S and 171°22.0′E |  | 44°16.200′S and 171°21.970′E |
 |  | 171°19.9′E |  | 171°19.635′E |  |
 | [5(1)(i)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110358) |  | 171°09.0′E |  | 171°09.141′E |
 |  | 171°07.7′E |  | 171°07.968′E |  |
@@ -997,8 +997,7 @@ In each table in this schedule, the first column specifies the location of the a
 |  | 43°47.85′S and 176°41.15′W |  | 43°47.956′S and 176°41.120′W |  |
 |  | 43°47.89′S and 176°41.15′W |  | 43°47.898′S and 176°41.120′W |  |
 | [5B(g)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110368) |  | 43°47.22′S and 176°49.11′W |  | 43°47.206′S and 176°49.117′W |
-|  | on a bearing of 340° for 200 metres to a point at 43°47.10′S |  | on a bearing of 340° to a point at 43°47.095′S |  |
-|  | 43°47.10′S and 176°49.14′W |  | 43°47.095′S and 176°49.173′W |  |
+|  | on a bearing of 340° for 200 metres to a point at 43°47.10′S and 176°49.14′W |  | on a bearing of 340° to a point at 43°47.095′S and 176°49.173′W |  |
 |  | 43°46.56′S and 176°48.83′W |  | 43°46.748′S and 176°48.736′W |  |
 |  | 43°47.08′S and 176°48.80′W |  | 43°46.956′S and 176°48.631′W |  |
 | [5B(h)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110368) |  | 43°43.16′S and 176°38.15′W |  | 43°43.140′S and 176°38.120′W |
@@ -1028,19 +1027,19 @@ In each table in this schedule, the first column specifies the location of the a
 |  | 43°59.85′S and 176°39.39′W |  | 43°59.880′S and 176°39.414′W |  |
 |  | 43°59.45′S and 176°38.80′W |  | 43°59.490′S and 176°38.774′W |  |
 |  | 43°59.49′S and 176°38.74′W |  | 43°59.531′S and 176°38.726′W |  |
-| [10(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°37.3′S and 170°41.6′E |  | 45°37.157′S and 170°41.696′E |
+| [10(1)(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°37.3′S and 170°41.6′E |  | 45°37.157′S and 170°41.696′E |
 |  | 45°38.6′S and 170°40.4′E |  | 45°38.405′S and 170°40.475′E |  |
-| [10(b)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°40.6′S and 170°39′E |  | 45°40.238′S and 170°39.175′E |
+| [10(1)(b)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°40.6′S and 170°39′E |  | 45°40.238′S and 170°39.175′E |
 |  | Omini |  | Omimi |  |
 |  | 45°41.7′S and 170°36.7′E |  | 45°41.553′S and 170°36.934′E |  |
-| [10(c)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°45.4′S and 170°41.4′E |  | 45°45.361′S and 170°41.532′E |
+| [10(1)(c)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°45.4′S and 170°41.4′E |  | 45°45.361′S and 170°41.532′E |
 |  | 45°46.5′S and 170°43.6′E |  | 45°46.347′S and 170°43.694′E |  |
-| [10(d)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°53′S and 170°43.8′E |  | 45°52.858′S and 170°43.714′E |
-| [10(e)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°02.5′S and 170°13.2′E |  | 46°02.520′S and 170°12.913′E |
+| [10(1)(d)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 45°53′S and 170°43.8′E |  | 45°52.858′S and 170°43.714′E |
+| [10(1)(e)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°02.5′S and 170°13.2′E |  | 46°02.520′S and 170°12.913′E |
 |  | 170°12.3′E |  | 170°12.031′E |  |
-| [10(f)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°12.5′S and 170°03.5′E |  | 46°12.638′S and 170°03.728′E |
+| [10(1)(f)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°12.5′S and 170°03.5′E |  | 46°12.638′S and 170°03.728′E |
 |  | 46°13.6′S and 170°02′E |  | 46°13.636′S and 170°02.024′E |  |
-| [10(g)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°19.45′S and 169°53′E |  | 46°18.903′S and 169°53.487′E |
+| [10(1)(g)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110705) |  | 46°19.45′S and 169°53′E |  | 46°18.903′S and 169°53.487′E |
 |  | 46°22.3′S and 169°46.5′E |  | 46°22.477′S and 169°47.042′E |  |
 | [10A(1)(a)](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110707) |  | 44°16′S and 168°03′E |  | 44°15.526′S and 168°03.175′E |
 |  | 44°16′S and 162°13′E |  | 44°15.526′S and 162°13.237′E |  |
@@ -1143,7 +1142,7 @@ In each table in this schedule, the first column specifies the location of the a
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Betsy Island**, paragraph (b) |  | 47°07.78′S and 167°32.48′E |  | 47°07.791′S and 167°32.466′E |
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Betsy Island**, paragraph (c) |  | 47°07.86′S and 167°32.15′E |  | 47°07.864′S and 167°32.149′E |
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Eastern Putauhinu Island**, paragraph (b) |  | 47°12.88′S |  | 47°12.885′S |
-| [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Herekopare (Te Marama) Island**, paragraph (a) |  | 46°52.00′S and 168°13.43′E) |  | 46°52.003′S and 168°13.411′E |
+| [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Herekopare (Te Marama) Island**, paragraph (a) |  | 46°52.00′S and 168°13.43′E |  | 46°52.003′S and 168°13.411′E |
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Herekopare (Te Marama) Island**, paragraph (b) |  | 46°52.00′S and 168°13.37′E |  | 46°52.003′S and 168°13.364′E |
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Herekopare (Te Marama) Island**, paragraph (c) |  | 46°51.90′S and 168°13.49′E |  | 46°51.902′S and 168°13.472′E |
 | [Schedule 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM6533802), Part 1, definition of **Hinekuha**, paragraph (a) |  | 167°24.08′E |  | 167°24.058′E |
