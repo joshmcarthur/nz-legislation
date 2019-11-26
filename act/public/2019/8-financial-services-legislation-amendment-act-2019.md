@@ -9,9 +9,9 @@ assent: "2019-04-08"
 
 # Financial Services Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2019-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2019-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2019
+**Version as at:** 26 November 2019
 
 **Assent:** 8 April 2019
 
@@ -43,6 +43,12 @@ This Act is the Financial Services Legislation Amendment Act 2019.
 
 (4) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 95 and Schedule 3 (except clause 3(1)(b) and (c) of new Schedule 1AA) brought into force, on 26 November 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md#LMS285626) of the Financial Services Legislation Amendment Act Commencement Order (No 2) 2019 (LI 2019/283).
+
+</details>
+
 <a id="DLM7386316"></a>
 
 ## Part 1 Amendments to Financial Markets Conduct Act 2013
@@ -59,11 +65,11 @@ This Part amends the [Financial Markets Conduct Act 2013](../2013/69-financial-m
 
 See section 2(1)
 
-OIC 2019/252 2020-06-29
+OIC 2020/131 2021-03-15
 
 [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
-The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 29 June 2020.
+The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 15 March 2021.
 
 <a id="DLM7386319"></a>
 
@@ -1506,11 +1512,11 @@ This Part amends the Financial Service Providers (Registration and Dispute Resol
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-OIC 2019/252 2020-06-29
+OIC 2020/131 2021-03-15
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 29 June 2020.
+The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 15 March 2021.
 
 <a id="DLM7386548"></a>
 
@@ -2183,11 +2189,11 @@ Schedule 3 (except clause 3(1)(b) and (c) of new schedule 1AA)
 - (f) every other notice made under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 that is in force on the commencement of this section:
 - (g) [Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) (LI 2015/254).
 
-OIC 2019/252 2020-06-29
+OIC 2020/131 2021-03-15
 
 [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) [Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) [Financial Advisers (Disclosure) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) [Financial Advisers (Fees) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) [Financial Advisers (Personalised DIMS) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) [Financial Advisers (Australian Licensees) Exemption Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/238-financial-advisers-australian-licensees-exemption-notice-2011.md) [Financial Advisers (NZX Brokers—Client Money and Client Property) Exemption Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/298-financial-advisers-nzx-brokersclient-money-and-client-property-exemption-notice.md) [Financial Advisers (Non-NZX Brokers—Client Money) Exemption Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) [Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) [Financial Advisers (Personalised Digital Advice) Exemption Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) [Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md)
 
-The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 29 June 2020.
+The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 15 March 2021.
 
 <a id="DLM7386624"></a>
 
@@ -2195,11 +2201,11 @@ The remaining provisions of the Financial Services Legislation Amendment Act 201
 
 Amend the enactments specified in [Schedule 4](#DLM7386784) as set out in that schedule.
 
-OIC 2019/252 2020-06-29
+OIC 2020/131 2021-03-15
 
 [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)
 
-The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 29 June 2020.
+The remaining provisions of the Financial Services Legislation Amendment Act 2019 brought into force on 15 March 2021.
 
 <a id="DLM7386625"></a>
 
@@ -3608,5 +3614,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Services Legislation Amendment Act Commencement Order (No 2) 2019](../../../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md#LMS285622) (LI 2019/283)
 
 Trusts Act 2019 (2019 No 38): Part 9 [subpart 5](38-trusts-act-2019.md#LMS207682)
