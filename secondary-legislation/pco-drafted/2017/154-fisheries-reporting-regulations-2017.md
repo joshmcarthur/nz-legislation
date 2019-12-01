@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2019
+**Version as at:** 1 December 2019
 
 Patsy Reddy, Governor-General
 
@@ -492,18 +492,6 @@ SR 2001/188 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 15 Monthly harvest returns must be provided using return books
 
-(1) A person required to provide a monthly harvest return must—
-
-- (a) obtain a return book for the return from the chief executive; and
-- (b) record the required information—
-  - (i) in a legible and durable manner; and
-  - (ii) in accordance with any notes of the kind described in [regulation 16(2)(a)(ii)](#DLM7324159); and
-- (c) provide to the chief executive the top, or original, copy of the information recorded.
-
-(2) This regulation expires and is revoked on 1 December 2019.
-
-SR 2001/188 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
-
 2019-12-01
 
 [Fisheries (Reporting) Regulations 2017](#DLM7324100)
@@ -512,66 +500,47 @@ Regulations 15–18 revoke themselves on 1 December 2019 (see rr 15(2), 16(3), 1
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(2): inserted, on 10 January 2019, by [regulation 15](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140461) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 15: revoked, on 1 December 2019, by regulation 15(2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7324159"></a>
 
 #### 16 Chief executive must supply return books
 
-(1) The chief executive must ensure that return books in the form specified in a circular are available for monthly harvest returns and monthly harvest return amendments (*see* [regulation 38](#DLM7324195)).
-
-(2) The chief executive may, if the chief executive thinks fit,—
-
-- (a) include within, or make separately available with, a return book—
-  - (i) a copy or summary of any of the provisions of these regulations:
-  - (ii) explanatory notes explaining terms used in the form, or explaining or elaborating on the manner in which the return must be completed or provided:
-- (b) state in any language other than English, either in addition to or in replacement of the English version, any of the matters contained in—
-  - (i) the forms in a return book; or
-  - (ii) any material referred to in paragraph (a).
-
-(3) This regulation expires and is revoked on 1 December 2019.
-
-SR 2001/188 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 16(3): inserted, on 10 January 2019, by [regulation 16](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140462) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 16: revoked, on 1 December 2019, by regulation 16(3).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7324160"></a>
 
 #### 17 Return books must be retained
 
-(1) A permit holder must retain a return book for monthly harvest returns until the last form contained in the book is completed.
-
-(2) This regulation expires and is revoked on 1 December 2019.
-
-SR 2001/188 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2): inserted, on 10 January 2019, by [regulation 17](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140463) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 17: revoked, on 1 December 2019, by regulation 17(2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7324161"></a>
 
 #### 18 Chief executive may authorise monthly harvest returns to be sent to different places
 
-(1) The chief executive may, on request, authorise a person in writing to send 1 or more of the person’s monthly harvest returns to a place other than the place notified by the chief executive under [section 295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Act.
-
-(2) This regulation expires and is revoked on 1 December 2019.
-
-SR 2001/188 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 18(2): inserted, on 10 January 2019, by [regulation 18](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140464) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 18: revoked, on 1 December 2019, by regulation 18(2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7324162"></a>
 
@@ -2649,3 +2618,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Fisheries (Reporting) Amendment Regulations 2018](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140440) (LI 2018/259)
 
 [Fisheries (Transitional Reporting) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) (LI 2018/140)
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulations 15–18](#DLM7324158)
