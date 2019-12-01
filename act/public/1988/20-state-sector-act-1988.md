@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 December 2019
 
 **Assent:** 30 March 1988
 
@@ -3931,11 +3931,15 @@ The Treasury
 |  |  |
 | --- | --- |
 | **Departmental agency** | **Host department** |
+| Cancer Control Agency | Ministry of Health |
+| National Emergency Management Agency | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
 | Social Investment Agency | State Services Commission |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 1 December 2019, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/287-state-sector-cancer-control-agency-order-2019.md) of the State Sector (Cancer Control Agency) Order 2019 (LI 2019/287).
+- Schedule 1A: amended, on 1 December 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/274-state-sector-national-emergency-management-agency-order-2019.md#LMS283986) (and see [clause 4](../../../secondary-legislation/pco-drafted/2019/274-state-sector-national-emergency-management-agency-order-2019.md#LMS283987) for application) of the State Sector (National Emergency Management Agency) Order 2019 (LI 2019/274).
 - Schedule 1A: amended, on 1 January 2019, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/246-state-sector-office-for-maori-crown-relationste-arawhiti-order-2018.md) of the State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018 (LI 2018/246).
 - Schedule 1A: amended: on 1 July 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/67-state-sector-social-investment-agency-order-2017.md) of the State Sector (Social Investment Agency) Order 2017 (LI 2017/67).
 
@@ -4634,6 +4638,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[State Sector (Cancer Control Agency) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/287-state-sector-cancer-control-agency-order-2019.md) (LI 2019/287)
+
+[State Sector (National Emergency Management Agency) Order 2019](../../../secondary-legislation/pco-drafted/2019/274-state-sector-national-emergency-management-agency-order-2019.md#LMS283980) (LI 2019/274)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 42](../2019/56-statutes-amendment-act-2019.md#LMS59120)
 
