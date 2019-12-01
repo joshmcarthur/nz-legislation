@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 December 2019
 
 Michael Hardie Boys, Governor General
 
@@ -415,7 +415,7 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 - (a) every person who gives the Customs an inward cargo report under [section 14](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039205) of the Act:
 - (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
-  - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $60.
+  - (ii) in relation to any one importer's goods, no duty is payable or the goods have a Customs value equal to or less than $1,000.
 
 (2) The inward cargo transaction fee is,—
 
@@ -444,7 +444,7 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 13A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 13A(1)(a): amended, on 24 June 2014, by [regulation 9(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 13A(1)(b)(ii): amended, on 1 December 2019, by [regulation 4](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264666) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 13A(2)(a): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(2)(a): amended, on 22 February 2013, by [regulation 5(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 13A(2)(b): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
@@ -712,12 +712,11 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 #### 24A Import entry transaction fee
 
-(1) An import entry transaction fee of $29.26 must be paid by every person who—
+(1) An import entry transaction fee of $29.26 must be paid in relation to goods that have a Customs value of more than $1,000 by every person—
 
-- (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act:
-- (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $60 or more:
-- (c) lodges a document required by the chief executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
-- (d) gives security for goods that the chief executive is satisfied have been temporarily imported in accordance with [section 136(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Act.
+- (a) who makes (whether voluntarily or in compliance with the Act) an import entry for the goods under [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (b) in respect of whom a requirement under [regulation 25(1)(i)(iii)](#DLM220503) to lodge a document for the goods is complied with:
+- (c) who gives security for the goods because the chief executive is satisfied that the goods have been temporarily imported in accordance with [section 136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -750,11 +749,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
-- Regulation 24A(1): substituted, on 1 July 2010, by [regulation 4(1)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
-- Regulation 24A(1): amended, on 1 August 2013, by [regulation 6](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992405) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
-- Regulation 24A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 24A(1)(b): amended, on 1 October 2010, by [regulation 5](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167618) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
-- Regulation 24A(1)(d): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 24A(1): replaced, on 1 December 2019, by [regulation 5](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264667) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(4)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 24A(5)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -802,7 +797,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
-  - (iii) the importer complies with any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods:
+  - (iii) any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods is complied with:
 - (j) human remains being imported for burial or cremation, on condition that a bill of lading, air consignment note, or air waybill for the remains is presented to a Customs officer.
 
 (2) However, goods cease to be exempt under subclause (1) if any of the following occurs:
@@ -827,6 +822,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 25(1)(h)(iii): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 25(1)(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 25(1)(ha): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25(1)(i)(iii): replaced, on 1 December 2019, by [regulation 6](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264668) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 25(1)(j): inserted, on 1 October 2018, by [regulation 7(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 25(2): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 25(3): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -847,7 +843,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
     - (A) the passenger or crew member; and
     - (B) the passenger’s or crew member’s personal baggage or household or other effects; or
   - (ii) the exempt goods are lawfully removed from a Customs-controlled area:
-- (c) goods the total value of which is less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
+- (c) goods the total value of which is equal to or less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
 
 (1A) In subclause (1)(b),—
 
@@ -881,6 +877,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 26(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 26(1)(a): replaced, on 1 February 2013, by [regulation 5(1)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 26(1)(b): replaced, on 1 October 2018, by [regulation 8(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1)(c): amended, on 1 December 2019, by [regulation 7](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264669) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 26(1A): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 26(1B): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 26(1C): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -4635,29 +4632,34 @@ where—
 
 <a id="DLM221267"></a>
 
-#### 70 Minimum amount of duty collectable
+#### 70 Duty not collectable on goods worth $1,000 or less
 
-(1) The amount of duty below which duty need not be collected on any goods shall be $60.
+(1) Duty need not be collected on goods that have a Customs value equal to or less than $1,000.
 
-(2) The circumstances in which duty below $60 need not be collected are—
+(2) The circumstances in which duty on those goods need not be collected are—
 
-- (a) when goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
-- (b) when an entry for home consumption in respect of the importation of goods is made, or deemed to be made, or when no entry is required.
+- (a) when the goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
+- (b) when an entry for home consumption in respect of the importation of the goods is made, or deemed to be made, or when no entry is required.
 
 (3) Notwithstanding subclause (2), this regulation shall not apply to—
 
-- (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
-- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
+- (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of the Excise and Excise-equivalent Duties Table; or
+- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of the Excise and Excise-equivalent Duties Table; or
 - (a) any goods in respect of which a cause of forfeiture has arisen under the Act; or
 - (b) goods on which a determination under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 70(1): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
-- Regulation 70(2): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 70 heading: replaced, on 1 December 2019, by [regulation 8(1)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 70(1): replaced, on 1 December 2019, by [regulation 8(2)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 70(2): amended, on 1 December 2019, by [regulation 8(3)(a)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 70(2)(a): amended, on 1 December 2019, by [regulation 8(3)(b)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 70(2)(b): amended, on 1 December 2019, by [regulation 8(3)(c)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 70(3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
+- Regulation 70(3)(aa): amended, on 1 December 2019, by [regulation 8(4)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 70(3)(aa): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 70(3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
+- Regulation 70(3)(ab): amended, on 1 December 2019, by [regulation 8(5)](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264670) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 70(3)(ab): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 70(3)(b): amended, on 29 November 2017, by [section 26(2)](../../../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 
@@ -5581,6 +5583,28 @@ A licensee who holds an existing licence is deemed, for the purposes of [regulat
 (1) [Forms 2](#DLM221614) and [2B](#DLM221620), as amended by [regulation 16](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016, apply only in respect of new licences.
 
 (2) However, [regulations 9](#DLM220052) and [11B](#DLM220059) do not prevent the chief executive from revoking a procedure statement in an existing licence and imposing new terms, conditions, or restrictions otherwise than in a procedure statement.
+
+<a id="LMS289424"></a>
+
+## Part 2 Provision relating to Customs and Excise Amendment Regulations (No 2) 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 December 2019, by [regulation 9](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264671) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+
+</details>
+
+<a id="LMS289423"></a>
+
+#### 5 Application of new de minimis rules
+
+[Regulations 13A](#DLM220076), [24A](#DLM220500), [25](#DLM220503), [26](#DLM220504), and [70(1) and (2)](#DLM221267), as amended by the [Customs and Excise Amendment Regulations (No 2) 2019](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264659), apply only in respect of goods that are imported on or after 1 December 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 December 2019, by [regulation 9](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264671) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+
+</details>
 
 <a id="DLM221604"></a>
 
@@ -6700,6 +6724,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Customs and Excise Amendment Regulations (No 2) 2019](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264659) (LI 2019/250)
+
 [Customs and Excise Amendment Regulations 2019](../2019/45-customs-and-excise-amendment-regulations-2019.md#LMS124770) (LI 2019/45)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
@@ -6747,8 +6773,6 @@ Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.
 [Customs and Excise Amendment Regulations (No 3) 2010](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424500) (SR 2010/465)
 
 [Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369634) (SR 2010/430)
-
-[Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167610) (SR 2010/254)
 
 [Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055307) (SR 2010/192)
 
