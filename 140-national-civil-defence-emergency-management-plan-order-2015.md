@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 December 2019
 
 Jerry Mateparae, Governor-General
 
@@ -26,9 +26,9 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the Ministry of Civil Defence and Emergency Management.
+This order is administered by the National Emergency Management Agency.
 
-Pursuant to [sections 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, His Excellency the Governor-General makes the following order, acting—
+Pursuant to [sections 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Civil Defence made following compliance with [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act.
@@ -147,11 +147,11 @@ This plan—
 
 **Local Controller** means a Local Controller appointed under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**MCDEM** means the Ministry of Civil Defence and Emergency Management
-
 **National CDEM Strategy** means the National Civil Defence Emergency Management Strategy completed under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **NCMC** means the National Crisis Management Centre
+
+**NEMA** means the National Emergency Management Agency
 
 **New Zealand Police** means the instrument of the Crown continued in existence by [section 7(1)](../../../act/public/2008/72-policing-act-2008.md#DLM1102185) of the Policing Act 2008
 
@@ -188,6 +188,8 @@ This plan—
 - Schedule clause 2(1) **fire services**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Schedule clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 2(1) **MCDEM**: revoked, on 1 December 2019, by [clause 4(1)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 2(1) **NEMA**: inserted, on 1 December 2019, by [clause 4(2)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 2(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -389,7 +391,13 @@ For any emergency, other than a state of national emergency, the arrangements in
   - (i) an emergency of national significance; or
   - (ii) a state of local emergency declared under [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; or
   - (iii) any other emergency:
-- (b) a lead agency at the national level during an emergency where the MCDEM is not the lead agency (*see* Appendix 1).
+- (b) a lead agency at the national level during an emergency where the NEMA is not the lead agency (*see* Appendix 1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 12(b): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486665"></a>
 
@@ -442,12 +450,19 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 (3) The specific hazard, and its primary consequences to be managed in an emergency, determines which agency is the lead agency at the national level (lead agencies at the national and regional levels are listed in Appendix 1).
 
-(4) The MCDEM, when it is the lead agency, is to use the arrangements in this plan in a manner that is consistent with the functions carried out and powers exercised by the Director and the National Controller under the Act.
+(4) The NEMA, when it is the lead agency, is to use the arrangements in this plan in a manner that is consistent with the functions carried out and powers exercised by the Director and the National Controller under the Act.
 
-(5) A lead agency, other than the MCDEM,—
+(5) A lead agency, other than the NEMA,—
 
 - (a) is expected to co-ordinate the management of the emergency in accordance with its own emergency management plan and its statutory functions and powers; and
 - (b) may use the provisions of this plan in support of its management of the consequences of the emergency if required.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 14(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 14(5): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486667"></a>
 
@@ -455,20 +470,29 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 (1) Each support agency should develop and maintain capability and capacity to ensure that it is able to perform its role.
 
-(2) During the response to an emergency, when the MCDEM is the lead agency at the national level, each support agency is expected to—
+(2) During the response to an emergency, when the NEMA is the lead agency at the national level, each support agency is expected to—
 
-- (a) co-ordinate, directly or through established clusters, with the MCDEM to provide an integrated response; and
+- (a) co-ordinate, directly or through established clusters, with the NEMA to provide an integrated response; and
 - (b) provide a liaison officer to the NCMC to represent the relevant agency or cluster; and
 - (c) report to, and operate in accordance with the direction of, the National Controller; and
-- (d) manage its own response in support of the MCDEM.
+- (d) manage its own response in support of the NEMA.
 
 (3) Particular agencies may be asked to be represented at the ODESC system level, to report to the ODESC on their respective areas of responsibility, and to respond to strategic direction from the ODESC.
 
-(4) In an emergency managed at the national level by a lead agency other than the MCDEM, the MCDEM may act as a support agency to the lead agency and will—
+(4) In an emergency managed at the national level by a lead agency other than the NEMA, the NEMA may act as a support agency to the lead agency and will—
 
 - (a) provide a liaison officer to the lead agency to facilitate advice and information transfers and to manage requests for operational activities related to CDEM; and
 - (b) undertake any other functions and activities as agreed with the lead agency; and
 - (c) provide NCMC facilities support to the lead agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 15(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 15(2)(d): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 15(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486668"></a>
 
@@ -508,7 +532,7 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 - (a) during a state of national emergency, directs, controls, and co-ordinates, for the purposes of CDEM, the use of resources made available under this plan; and
 - (b) during an emergency of national significance, co-ordinates national resources to support the local response; and
-- (c) during an emergency managed by a lead agency other than the MCDEM, co-ordinates the CDEM activities in support of the response to that emergency.
+- (c) during an emergency managed by a lead agency other than the NEMA, co-ordinates the CDEM activities in support of the response to that emergency.
 
 (3) The National Controller ordinarily undertakes and exercises his or her functions and powers in an emergency from the NCMC.
 
@@ -523,6 +547,7 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 - Schedule clause 17(1)(a): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Schedule clause 17(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 17(2)(c): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 
 </details>
 
@@ -623,27 +648,46 @@ In addition to the specific roles and responsibilities of agencies in this Part 
 
 <a id="DLM6486675"></a>
 
-##### *Ministry of Civil Defence and Emergency Management*
+##### *National Emergency Management Agency*
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 December 2019, by [clause 4(3)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486424"></a>
 
 #### 21 Introduction
 
-(1) The MCDEM is the lead agency responsible for co-ordinating the management of emergencies resulting from various hazards (*see* Appendix 1), using the arrangements in this plan and the functions and powers of the Director and the National Controller under the Act.
+(1) The NEMA is the lead agency responsible for co-ordinating the management of emergencies resulting from various hazards (*see* Appendix 1), using the arrangements in this plan and the functions and powers of the Director and the National Controller under the Act.
 
-(2) The MCDEM may act as a support agency by co-ordinating the CDEM response to any emergency managed by another lead agency.
+(2) The NEMA may act as a support agency by co-ordinating the CDEM response to any emergency managed by another lead agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 21(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 21(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486676"></a>
 
 #### 22 Objective
 
-The objective of the MCDEM is to provide leadership, strategic guidance, national co-ordination, and the facilitation and promotion of various key activities across the 4 Rs to achieve the purpose of the Act.
+The objective of the NEMA is to provide leadership, strategic guidance, national co-ordination, and the facilitation and promotion of various key activities across the 4 Rs to achieve the purpose of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 22: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486677"></a>
 
 #### 23 Principles
 
-The principles underlying the role of the MCDEM are to—
+The principles underlying the role of the NEMA are to—
 
 - (a) provide leadership and strategic direction for CDEM; and
 - (b) provide co-ordination across a wide range of agencies and sectors, recognising that emergencies involve a multi-agency response; and
@@ -656,13 +700,19 @@ The principles underlying the role of the MCDEM are to—
   - (ii) to adapt to changing demands; and
 - (h) promote and support a means to enable a co-ordinated and holistic recovery from an emergency.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 23: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
+
 <a id="DLM6486678"></a>
 
-#### 24 Role of MCDEM during reduction and readiness
+#### 24 Role of NEMA during reduction and readiness
 
 (1) The functions of the Director under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act include carrying out reduction and readiness activities.
 
-(2) The MCDEM supports the Director in carrying out those activities and will—
+(2) The NEMA supports the Director in carrying out those activities and will—
 
 - (a) contribute to the development of research, policy, regulation, frameworks, and guidance that facilitate understanding risk and the 4 Rs; and
 - (b) promote and advocate reduction; and
@@ -677,17 +727,19 @@ The principles underlying the role of the MCDEM are to—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 24 heading: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 24(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 24(2)(j): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
 <a id="DLM6486679"></a>
 
-#### 25 Role of MCDEM during response and recovery
+#### 25 Role of NEMA during response and recovery
 
 (1) The functions under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act include carrying out response and recovery activities.
 
-(2) The MCDEM supports the Director, the National Controller, and the National Recovery Manager in carrying out those activities and will—
+(2) The NEMA supports the Director, the National Controller, and the National Recovery Manager in carrying out those activities and will—
 
 - (a) activate and co-ordinate national-level response and recovery activities from the NCMC or its recovery office; and
 - (b) support and co-ordinate CDEM Group response and recovery activities; and
@@ -697,6 +749,8 @@ The principles underlying the role of the MCDEM are to—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 25 heading: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 25(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 25(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -760,7 +814,7 @@ The principles underlying the role of CDEM Groups are to—
 
 - (a) within its group area; or
 - (b) within the group area of another CDEM Group; or
-- (c) being managed by a lead agency other than MCDEM.
+- (c) being managed by a lead agency other than NEMA.
 
 (5) Each CDEM Group is to give effect to the directions of—
 
@@ -770,6 +824,7 @@ The principles underlying the role of CDEM Groups are to—
 <details><summary>Amendment history</summary>
 
 - Schedule clause 29(3)(e): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 29(4)(c): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 29(5): replaced, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -1270,7 +1325,13 @@ The New Zealand Defence Force undertakes to do the following to ensure that it i
 - (a) manage business continuity plans at levels that are necessary to ensure that defence functions can continue during and after an emergency; and
 - (b) maintain contingency plans for response to an emergency; and
 - (c) conduct internal training and participate in exercises at the national level to maintain response proficiency; and
-- (d) participate in planning and training sessions with the MCDEM and CDEM Groups.
+- (d) participate in planning and training sessions with the NEMA and CDEM Groups.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 55(d): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486717"></a>
 
@@ -1337,12 +1398,19 @@ The principles underlying the role of lifeline utilities are to—
 
 (2) National lifeline utilities are to—
 
-- (a) work with the MCDEM to prearrange a means of national level sector co-ordination that best suits their sector (this usually entails establishing a single entity that takes responsibility for managing sector readiness, response, and recovery information, which in turn promotes co-ordinated activity); and
+- (a) work with the NEMA to prearrange a means of national level sector co-ordination that best suits their sector (this usually entails establishing a single entity that takes responsibility for managing sector readiness, response, and recovery information, which in turn promotes co-ordinated activity); and
 - (b) participate in testing of sector co-ordination entity arrangements.
 
-(3) The MCDEM is responsible for nominating and training National Lifeline Utility Co-ordinators to perform co-ordination functions during readiness, response, and recovery.
+(3) The NEMA is responsible for nominating and training National Lifeline Utility Co-ordinators to perform co-ordination functions during readiness, response, and recovery.
 
 (4) CDEM Groups are responsible for nominating and training CDEM Group Lifeline Utility Co-ordinators to perform co-ordination functions during readiness, response, and recovery, including establishing relationships and sector planning arrangements during reduction and readiness.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 60(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 60(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486723"></a>
 
@@ -1358,7 +1426,7 @@ The principles underlying the role of lifeline utilities are to—
 
 (3) Lifeline utilities are to co-ordinate at a regional level using established sector co-ordination entities.
 
-(4) The MCDEM has responsibility for co-ordinating across sectors at the national level, utilising the National Lifeline Utilities Co-ordinator to perform this function.
+(4) The NEMA has responsibility for co-ordinating across sectors at the national level, utilising the National Lifeline Utilities Co-ordinator to perform this function.
 
 (5) CDEM Groups are to utilise their CDEM Group Lifeline Utilities Co-ordinators to co-ordinate lifeline utilities at the local and regional level.
 
@@ -1368,6 +1436,12 @@ The principles underlying the role of lifeline utilities are to—
 - (b) link the lifeline utility co-ordination function at any ECC or its recovery office and the NCMC or its recovery office; and
 - (c) provide information and advice to the National Controller or the CDEM Group Controller, or the National Recovery Manager or the CDEM Group Recovery Manager, on the consequences of an emergency and response and recovery priorities; and
 - (d) provide information to lifeline utilities or sector co-ordination entities on CDEM priorities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 61(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486724"></a>
 
@@ -1393,9 +1467,9 @@ The principles underlying the role of lifeline utilities are to—
 
 (3) Agencies responsible for the co-ordination of welfare services sub-functions and relevant support agencies are covered in [clauses 67 to 75](#DLM6485878) of this plan.
 
-(4) The MCDEM is the agency responsible at the national level for the co-ordination across welfare services sub-functions, and it appoints a National Welfare Manager to fulfil this function.
+(4) The NEMA is the agency responsible at the national level for the co-ordination across welfare services sub-functions, and it appoints a National Welfare Manager to fulfil this function.
 
-(5) The MCDEM is responsible for the appointment of suitable and experienced personnel to be alternative National Welfare Managers and for ensuring that training is provided to enable them to co-ordinate the welfare services function during response and recovery.
+(5) The NEMA is responsible for the appointment of suitable and experienced personnel to be alternative National Welfare Managers and for ensuring that training is provided to enable them to co-ordinate the welfare services function during response and recovery.
 
 (6) Each CDEM Group is responsible for—
 
@@ -1404,6 +1478,13 @@ The principles underlying the role of lifeline utilities are to—
 - (c) the appointment of suitable and experienced personnel to be alternative CDEM Group Welfare Managers and to ensure that training is provided to enable them to co-ordinate the welfare services function during response and recovery.
 
 (7) Welfare services are delivered at the local level and co-ordinated and supported at the CDEM Group and national levels.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 62(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 62(5): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486726"></a>
 
@@ -1515,19 +1596,25 @@ The principles applying to the delivery of welfare services are to—
 
 (2) Registration information informs the needs assessment sub-function and can be used to support the inquiry sub-function.
 
-(3) At the national level, the MCDEM is the agency responsible for the provision of the CDEM welfare registration system for registering people who are affected by an emergency and who may require emergency welfare services.
+(3) At the national level, the NEMA is the agency responsible for the provision of the CDEM welfare registration system for registering people who are affected by an emergency and who may require emergency welfare services.
 
 (4) At the CDEM Group level, CDEM Groups are responsible for registering people who have been affected by an emergency and who may require emergency welfare services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 67(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486730"></a>
 
 #### 68 Needs assessment
 
-(1) At the national level, the MCDEM is the agency responsible for providing advice and co-ordinating the needs assessment sub-function.
+(1) At the national level, the NEMA is the agency responsible for providing advice and co-ordinating the needs assessment sub-function.
 
 (2) Needs assessment includes the provision of a system to assist with meeting immediate and ongoing welfare needs, and co-ordinating the actions required to meet those needs, in an integrated and flexible way.
 
-(3) At the national level, the MCDEM provides a system to facilitate the collection of data to inform the assessment of immediate and ongoing welfare needs.
+(3) At the national level, the NEMA provides a system to facilitate the collection of data to inform the assessment of immediate and ongoing welfare needs.
 
 (4) At the national level, support from the following agencies may be required to plan for and co-ordinate an integrated approach to needs assessment:
 
@@ -1568,6 +1655,13 @@ The principles applying to the delivery of welfare services are to—
 - (h) St John, to co-ordinate the provision of ambulance personnel to support the regional health response to welfare needs, in consultation with the Ministry of Health and DHBs; and
 - (i) Victim Support, to provide trained personnel to support community-based needs assessment and outreach.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 68(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 68(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
+
 <a id="DLM6486731"></a>
 
 #### 69 Inquiry
@@ -1578,7 +1672,7 @@ The principles applying to the delivery of welfare services are to—
 
 (3) At the national level, the following agencies are required to plan for and support the New Zealand Police to facilitate the inquiry process:
 
-- (a) the MCDEM, as the agency responsible for the provision of the CDEM welfare registration system; and
+- (a) the NEMA, as the agency responsible for the provision of the CDEM welfare registration system; and
 - (b) the Ministry of Education, as the agency responsible for providing enrolment information (when legally able to do so) to the New Zealand Police about the current location of children and their families who have been affected by an emergency; and
 - (c) the Ministry of Foreign Affairs and Trade, as the agency responsible for the provision of information about foreign nationals; and
 - (d) the Ministry of Health, via contracts with DHBs and primary care and ambulance services, as the agency responsible for patient registration; and
@@ -1589,6 +1683,12 @@ The principles applying to the delivery of welfare services are to—
 - (a) CDEM Groups, using the CDEM welfare registration system; and
 - (b) DHBs and primary care and ambulance services, to ensure that patient management systems are maintained and available for inquiry purposes using the National Health Index system (which allows interrogation and enables restricted information to be shared with agencies, such as the New Zealand Police, when requested); and
 - (c) the Ministry of Education, to provide (when legally able to do so) information to the New Zealand Police that will assist in identifying children and their families who have been affected by an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 69(3)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486732"></a>
 
@@ -1651,7 +1751,7 @@ The principles applying to the delivery of welfare services are to—
 
 #### 72 Household goods and services
 
-(1) At the national level, the MCDEM is the agency responsible for providing advice and co-ordinating the provision of household goods and services and other essential items (including food, water, groceries, medication, cooking fuel, clothing, bedding, sanitation, and pet food) to people who have been displaced or who are sheltering in place.
+(1) At the national level, the NEMA is the agency responsible for providing advice and co-ordinating the provision of household goods and services and other essential items (including food, water, groceries, medication, cooking fuel, clothing, bedding, sanitation, and pet food) to people who have been displaced or who are sheltering in place.
 
 (2) At the national level, the following is a selection of agencies that may be required to co-ordinate advice and assistance on the provision of specific services:
 
@@ -1674,6 +1774,12 @@ The principles applying to the delivery of welfare services are to—
 - (f) the New Zealand Red Cross, to support the distribution of household goods and services; and
 - (g) the Salvation Army, to support the distribution of household goods and services, especially food, clothing, and furnishings.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 72(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
+
 <a id="DLM6486735"></a>
 
 #### 73 Shelter and accommodation
@@ -1686,7 +1792,7 @@ The principles applying to the delivery of welfare services are to—
 - (b) emergency accommodation, provided to displaced people who cannot return to their homes for short periods, generally only a few days and not more than about 2 weeks; and
 - (c) temporary accommodation, provided to displaced people who cannot return to their homes for a prolonged period (generally several weeks, months, or, possibly, years).
 
-(3) At the national level, the MCDEM is the agency responsible for providing advice and co-ordinating the provision of shelter and emergency accommodation.
+(3) At the national level, the NEMA is the agency responsible for providing advice and co-ordinating the provision of shelter and emergency accommodation.
 
 (4) The Ministry of Business, Innovation, and Employment is the agency responsible for the co-ordination of the provision of temporary accommodation, in particular,—
 
@@ -1704,13 +1810,20 @@ The principles applying to the delivery of welfare services are to—
 - (c) the Ministry of Education, to link CDEM Groups with appropriate school boards of trustees for advice, information, and access to shelter or emergency accommodation options (buildings and landholdings); and
 - (d) the Ministry of Health, to link CDEM Groups or the Ministry of Business, Innovation, and Employment, or both, with DHBs for advice and information about managing any environmental health or communicable disease risks to public health associated with shelter, emergency accommodation, and temporary accommodation facilities; and
 - (e) the Ministry of Social Development, to determine eligibility for temporary accommodation for displaced persons; and
-- (f) the New Zealand Defence Force, to provide the MCDEM, CDEM Groups, and the Ministry of Business, Innovation, and Employment with advice, information, and access to shelter, emergency accommodation, and temporary accommodation options (buildings and landholdings) in accordance with [section 9](../../../act/public/1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990; and
+- (f) the New Zealand Defence Force, to provide the NEMA, CDEM Groups, and the Ministry of Business, Innovation, and Employment with advice, information, and access to shelter, emergency accommodation, and temporary accommodation options (buildings and landholdings) in accordance with [section 9](../../../act/public/1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990; and
 - (g) Te Puni Kōkiri national and regional offices, to provide—
   - (i) advice and assistance to CDEM Groups to link with marae that can assist with shelter and emergency accommodation and manaakitanga (care and support); and
   - (ii) advice to the Ministry of Social Development so that appropriate assessments of needs are undertaken for temporary accommodation for displaced Māori; and
   - (iii) advice and assistance to the Ministry of Business, Innovation, and Employment so that appropriate matching and placement case management for temporary accommodation for displaced Māori are undertaken; and
   - (iv) advice and assist the Ministry of Business, Innovation, and Employment to link with marae and appropriate marae trustees for advice, information, and access to marae temporary accommodation options (buildings and landholdings); and
 - (h) the Salvation Army, to provide CDEM Groups with advice, information, and access to Salvation Army shelter and emergency accommodation, and to support displaced people living in shelter or emergency accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 73(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 73(5)(f): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486737"></a>
 
@@ -1982,7 +2095,7 @@ Research is carried out at the national, CDEM Group, and local levels, and throu
 
 - (a) manages the GeoNet system for the detection of earthquakes, land movement, volcanic activity, and the potential for local-source tsunamis; and
 - (b) assesses the threat of tsunamis with the support of a multi-agency tsunami experts panel; and
-- (c) provides advice to the MCDEM on the issuing of national advisories and warnings about geological hazards; and
+- (c) provides advice to the NEMA on the issuing of national advisories and warnings about geological hazards; and
 - (d) provides scientific advice to the NCMC, agencies, and CDEM Groups as needed; and
 - (e) contributes to the management of public information on geological hazards and associated emergencies.
 
@@ -2007,6 +2120,12 @@ Research is carried out at the national, CDEM Group, and local levels, and throu
 
 - (a) integrate consistent and coherent scientific advice to agencies and CDEM Groups; and
 - (b) divert existing funding or allocate new funding to ensure that the appropriate technical resources in core physical and social science, engineering, and risk management are available nationally to support the needs of agencies and CDEM Groups.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 85(2)(c): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6485846"></a>
 
@@ -2239,13 +2358,19 @@ Each agency with roles and responsibilities under this plan should—
 
 (2) Mechanisms for the provision of capability development to persons in CDEM roles include—
 
-- (a) CDEM-focused or CDEM-related training and courses delivered by the MCDEM, CDEM Groups, local authorities, and education providers (for example, polytechnics, universities, or private training establishments); and
+- (a) CDEM-focused or CDEM-related training and courses delivered by the NEMA, CDEM Groups, local authorities, and education providers (for example, polytechnics, universities, or private training establishments); and
 - (b) on-the-job learning and assessment (for example, supervision, mentoring, and employer-sponsored visits or study nationally and internationally); and
 - (c) opportunities that support CDEM knowledge and performance (for example, standards-based delivery, planning sessions, internal communications, organisational training, exercises, and staff development programmes); and
 - (d) CDEM theme-based exchanges (for example, workshops, seminars, and conferences); and
 - (e) performance evaluations that are focused on assessing and improving development programmes (for example, debriefings, reviews, assessments, internal or external audits, and monitoring); and
 - (f) remote delivery and assessment through distance learning; and
 - (g) multi-agency collaboration (for example, joint planning for readiness, response, or recovery capability, cluster meetings, and national, CDEM Group, or local projects).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 102(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486770"></a>
 
@@ -2275,8 +2400,14 @@ Each agency with roles and responsibilities under this plan should—
   - (i) improve response and recovery at local, CDEM Group, and national levels; and
   - (ii) assess readiness; and
 - (b) is supplemented by regular agency and local exercises; and
-- (c) is co-ordinated by the MCDEM; and
+- (c) is co-ordinated by the NEMA; and
 - (d) is an element of the all-of-government National Exercise Programme (interagency) managed by the DPMC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 104(2)(c): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486773"></a>
 
@@ -2332,7 +2463,7 @@ The CDEM Monitoring and Evaluation Programme aims to—
   - (iv) tracking progress towards goals and objectives; and
 - (b) monitor its compliance with the Act.
 
-(2) The MCDEM is responsible for the monitoring and evaluation of—
+(2) The NEMA is responsible for the monitoring and evaluation of—
 
 - (a) the National CDEM Strategy; and
 - (b) this plan; and
@@ -2344,6 +2475,12 @@ The CDEM Monitoring and Evaluation Programme aims to—
 - (b) by reviewing, exercising, and testing arrangements of this plan; and
 - (c) by evaluating the response to, and recovery from, emergencies; and
 - (d) through the CDEM Monitoring and Evaluation Programme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 108(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486778"></a>
 
@@ -2370,8 +2507,14 @@ The national CDEM public education strategy provides overall direction for devel
 - (a) increase individual and community awareness of all hazards; and
 - (b) improve readiness for an emergency; and
 - (c) increase community awareness, understanding, and participation in CDEM; and
-- (d) define those programmes that are best co-ordinated and delivered at a national level by the MCDEM; and
+- (d) define those programmes that are best co-ordinated and delivered at a national level by the NEMA; and
 - (e) identify supporting strategies for programmes delivered by CDEM Groups and local authorities at the CDEM Group and local level.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 110(d): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486781"></a>
 
@@ -2501,9 +2644,15 @@ Response objectives include—
 
 - (a) the Meteorological Service of New Zealand Limited (severe weather); and
 - (b) GNS Science (earthquake, volcanic activity, and landslides); and
-- (c) the MCDEM (tsunamis).
+- (c) the NEMA (tsunamis).
 
 (2) Relevant government agencies, CDEM Groups, local authorities, and lifeline utilities are to maintain arrangements to receive and respond to hazard information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 119(1)(c): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486791"></a>
 
@@ -2511,18 +2660,26 @@ Response objectives include—
 
 (1) The national warning system is a 24/7 process for communicating hazard information to alert recipients to the need for readiness and possible response to a potential or an imminent threat that may result in an emergency.
 
-(2) The MCDEM is responsible for overseeing the maintenance and function of the national warning system.
+(2) The NEMA is responsible for overseeing the maintenance and function of the national warning system.
 
 (3) The standard operating procedure under this system specifies the principles underlying and methods of disseminating national warnings.
 
-(4) National warnings and advisories are provided by the MCDEM to CDEM Groups, local authorities, emergency services, agencies, lifeline utilities, and broadcasters.
+(4) National warnings and advisories are provided by the NEMA to CDEM Groups, local authorities, emergency services, agencies, lifeline utilities, and broadcasters.
 
 (5) CDEM Groups are responsible for—
 
 - (a) disseminating national warnings to local communities; and
 - (b) maintaining local warning systems.
 
-(6) If arrangements are made with the MCDEM, the national warning system can be used to issue national warnings about hazards for which warning arrangements are decided and maintained by other agencies.
+(6) If arrangements are made with the NEMA, the national warning system can be used to issue national warnings about hazards for which warning arrangements are decided and maintained by other agencies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 120(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 120(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 120(6): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486792"></a>
 
@@ -2534,7 +2691,13 @@ Response objectives include—
 
 (1) The NCMC is a facility established by the Government to enable the national co-ordination and management of the response to and recovery from emergencies.
 
-(2) The MCDEM is responsible for the management, development, and maintenance of the generic NCMC facilities and reports to the ODESC in this regard.
+(2) The NEMA is responsible for the management, development, and maintenance of the generic NCMC facilities and reports to the ODESC in this regard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 121(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486794"></a>
 
@@ -2557,9 +2720,9 @@ The principles underlying the maintenance, development, and use of the NCMC are 
 
 <a id="DLM6486447"></a>
 
-#### 124 MCDEM use of NCMC when lead agency
+#### 124 NEMA use of NCMC when lead agency
 
-(1) The MCDEM, when the lead agency, uses the NCMC to support the National Controller and to co-ordinate an all-of-government response.
+(1) The NEMA, when the lead agency, uses the NCMC to support the National Controller and to co-ordinate an all-of-government response.
 
 (2) The NCMC is used to—
 
@@ -2571,16 +2734,16 @@ The principles underlying the maintenance, development, and use of the NCMC are 
 
 (3) The nature of the emergency determines the model of activation (the NCMC may operate in any of the modes indicated in Appendix 2).
 
-(4) Activating the NCMC for an emergency when the MCDEM is the lead agency involves links with—
+(4) Activating the NCMC for an emergency when the NEMA is the lead agency involves links with—
 
 - (a) ECCs; and
 - (b) support agencies; and
 - (c) national lifeline utilities; and
 - (d) news media.
 
-(5) When the MCDEM is the lead agency, other agencies may perform the role of support agency and provide liaison officers to the NCMC to assist with co-ordination at the national level in accordance with agency roles and responsibilities as set out in this plan.
+(5) When the NEMA is the lead agency, other agencies may perform the role of support agency and provide liaison officers to the NCMC to assist with co-ordination at the national level in accordance with agency roles and responsibilities as set out in this plan.
 
-(6) When the MCDEM is the lead agency, support agencies for the NCMC may include—
+(6) When the NEMA is the lead agency, support agencies for the NCMC may include—
 
 - (a) GNS Science:
 - (b) the DPMC:
@@ -2599,6 +2762,11 @@ The principles underlying the maintenance, development, and use of the NCMC are 
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 124 heading: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 124(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 124(4): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 124(5): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 124(6): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 124(6)(l): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -2607,11 +2775,17 @@ The principles underlying the maintenance, development, and use of the NCMC are 
 
 #### 125 Use of NCMC by other lead agencies
 
-When a lead agency other than the MCDEM is using the NCMC to co-ordinate the response to an emergency, the MCDEM will—
+When a lead agency other than the NEMA is using the NCMC to co-ordinate the response to an emergency, the NEMA will—
 
 - (a) co-ordinate the CDEM response from an alternative location; and
 - (b) provide a liaison officer to the NCMC; and
 - (c) provide NCMC facilities to support the lead agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 125: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486797"></a>
 
@@ -2625,7 +2799,13 @@ When a lead agency other than the MCDEM is using the NCMC to co-ordinate the res
 
 (2) An appropriate and timely response requires efficient and effective information management.
 
-(3) The MCDEM maintains a national CDEM emergency management information system for that purpose.
+(3) The NEMA maintains a national CDEM emergency management information system for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 126(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486799"></a>
 
@@ -2713,10 +2893,10 @@ The principles underlying emergency public information management at the nationa
 
 #### 133 National roles
 
-(1) During an emergency where the MCDEM is the lead agency,—
+(1) During an emergency where the NEMA is the lead agency,—
 
 - (a) the Director or the National Controller will, as required, issue public information statements; and
-- (b) the MCDEM will—
+- (b) the NEMA will—
   - (i) activate a public information management function to monitor and co-ordinate public information; and
   - (ii) activate, as required, the memorandum of understanding with certain television and radio broadcasters for the broadcast of emergency announcements; and
 - (c) the Ministry of Social Development, in consultation with, or at the request of, the National Controller, may activate the government helpline to provide information on the services and assistance available to people affected by the emergency; and
@@ -2724,7 +2904,7 @@ The principles underlying emergency public information management at the nationa
 
 (2) The all-of-government communications group may include representatives from the following agencies:
 
-- (a) the MCDEM:
+- (a) the NEMA:
 - (b) the Ministry of Business, Innovation, and Employment:
 - (c) the Ministry of Foreign Affairs and Trade:
 - (d) the Ministry of Health:
@@ -2737,6 +2917,9 @@ The principles underlying emergency public information management at the nationa
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 133(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 133(1)(b): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 133(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 133(2)(i): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -2784,23 +2967,32 @@ The principles regarding logistics are to—
 - (a) maintain systems and processes to ensure adequate logistics capability to support their own operations; and
 - (b) co-operate with national level agencies for co-ordinated logistics planning.
 
-(2) During an emergency where the MCDEM is the lead agency,—
+(2) During an emergency where the NEMA is the lead agency,—
 
-- (a) the MCDEM—
+- (a) the NEMA—
   - (i) co-ordinates all-of-government logistics activities; and
   - (ii) co-ordinates the use of resources that the National Controller considers critical; and
   - (iii) facilitates international procurement; and
   - (iv) procures resources to support the CDEM response where appropriate; and
 - (b) CDEM Groups—
   - (i) co-ordinate the use of resources that the CDEM Group Controller or the Local Controller considers critical; and
-  - (ii) inform the MCDEM of these critical resources as soon as practicable; and
+  - (ii) inform the NEMA of these critical resources as soon as practicable; and
   - (iii) procure resources to support the CDEM response where appropriate; and
-  - (iv) may request the MCDEM to procure resources, when local capacity has been used; and
+  - (iv) may request the NEMA to procure resources, when local capacity has been used; and
 - (c) support agencies—
   - (i) procure resources to support their response where appropriate; and
   - (ii) inform the appropriate EOC or ECC or the NCMC of any critical or significant logistics-related activities; and
   - (iii) inform the lead agency and other support agencies of logistics capability and available stock holdings; and
   - (iv) participate in planning and co-ordination activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 137(2): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 137(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 137(2)(b)(ii): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 137(2)(b)(iv): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
 
 <a id="DLM6486812"></a>
 
@@ -2910,7 +3102,7 @@ The principles underlying international assistance are to—
 - (b) ensure that international assistance is based on requests made by the New Zealand Government or the acceptance of offers of assistance by the New Zealand Government; and
 - (c) maintain, through the Ministry of Foreign Affairs and Trade, effective lines of communication with foreign governments and international organisations on all aspects of an emergency via New Zealand's overseas posts and foreign diplomatic missions accredited to New Zealand; and
 - (d) understand that the ODESC may authorise the National Controller to provide daily situation reports to the international community; and
-- (e) ensure that requests for and offers of international assistance are co-ordinated by the National Controller through the international assistance function managed by the MCDEM; and
+- (e) ensure that requests for and offers of international assistance are co-ordinated by the National Controller through the international assistance function managed by the NEMA; and
 - (f) use the following links to the international community:
   - (i) existing lines of communication between the Ministry of Foreign Affairs and Trade and foreign governments and international organisations; and
   - (ii) New Zealand’s overseas diplomatic posts; and
@@ -2921,11 +3113,17 @@ The principles underlying international assistance are to—
 - (h) ensure that once an international resource has been requested, and the resource has been mobilised (even if a domestic resource becomes available), the international resource arrives in New Zealand; and
 - (i) ensure that the Ministry of Foreign Affairs and Trade (with the assistance of the New Zealand Red Cross, the New Zealand Police, the Ministry of Health, and the New Zealand Customs Service) keeps the international community informed of the safety and whereabouts of foreign nationals.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 146(e): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+
+</details>
+
 <a id="DLM6486823"></a>
 
 #### 147 National roles
 
-(1) During an emergency where the MCDEM is the lead agency, the Director or the National Controller may activate an international assistance function to work with relevant agencies to co-ordinate international assistance.
+(1) During an emergency where the NEMA is the lead agency, the Director or the National Controller may activate an international assistance function to work with relevant agencies to co-ordinate international assistance.
 
 (2) The international assistance function—
 
@@ -2935,7 +3133,7 @@ The principles underlying international assistance are to—
 - (d) when required, matches requests for international assistance with offers of assistance; and
 - (e) communicates through the appropriate channels requests for, and acceptance of, international assistance.
 
-(3) The international assistance function is co-ordinated by the MCDEM and includes representatives from the following agencies:
+(3) The international assistance function is co-ordinated by the NEMA and includes representatives from the following agencies:
 
 - (a) the DPMC:
 - (b) the Ministry of Foreign Affairs and Trade:
@@ -2949,6 +3147,8 @@ The principles underlying international assistance are to—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 147(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 147(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 147(3)(g): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -3279,9 +3479,9 @@ The following agencies are mandated through legislation or expertise to manage a
 
 | **Hazard** | **Lead agency at national level** | **Lead agency at local/regional level** | **Authority to manage response** |
 | --- | --- | --- | --- |
-| Geological (earthquakes, volcanic hazards, landslides, tsunamis)<br> | MCDEM | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
-| Meteorological (coastal hazards, coastal erosion, storm surges, large swells, floods, severe winds, snow)<br> | MCDEM | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
-| Infrastructure failure | MCDEM | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
+| Geological (earthquakes, volcanic hazards, landslides, tsunamis)<br> | NEMA | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
+| Meteorological (coastal hazards, coastal erosion, storm surges, large swells, floods, severe winds, snow)<br> | NEMA | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
+| Infrastructure failure | NEMA | CDEM Group | [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |
 | Drought (affecting rural sector) | Ministry for Primary Industries | Ministry for Primary Industries | Government policy |
 | Animal and plant pests and diseases (biosecurity) | Ministry for Primary Industries | Ministry for Primary Industries | [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)<br>[Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |
 | Food safety | Ministry for Primary Industries | Ministry for Primary Industries | [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)<br>[Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) |
@@ -3296,6 +3496,7 @@ The following agencies are mandated through legislation or expertise to manage a
 
 <details><summary>Amendment history</summary>
 
+- Schedule Appendix 1: amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule Appendix 1: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -3337,6 +3538,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[National Civil Defence Emergency Management Plan Amendment Order 2019](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284007) (LI 2019/277)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
