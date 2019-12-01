@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 1 December 2019
 
 **Assent:** 20 December 1994
 
@@ -20406,6 +20406,8 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
 - (e) knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
 - (f) knowingly issues 2 tax invoices (as defined in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) in respect of the same taxable supply; or
+- (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by [section 24BAB(3)](../1985/141-goods-and-services-tax-act-1985.md#LMS289896) of the Goods and Services Tax Act 1985; or
+- (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by [section 24BAC](../1985/141-goods-and-services-tax-act-1985.md#LMS289940) of the Goods and Services Tax Act 1985; or
 - (g) in relation to a recipient of a supply of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person.
 
 (2) No person may be convicted of an offence against subsection (1)(ac) for knowingly failing to provide information, including a self-certification, to another person or against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required to provide the information—
@@ -20458,6 +20460,8 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(1)(a): amended, on 29 August 2011, by [section 183](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389031) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143A(1)(ab): inserted, on 1 July 2014, by [section 175](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736263) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143A(1)(ac): inserted, on 1 July 2017, by [section 19(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 143A(1)(fb): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143A(1)(fc): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 143A(1)(g): inserted, on 1 October 2016, by [section 83](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786618) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(2): amended, on 1 July 2017, by [section 19(2)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -27520,13 +27524,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/21-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2019.md#LMS154958) (LI 2019/21)
-
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 23–37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110330)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [Part 2](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55457)
+
+[Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/21-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2019.md#LMS154958) (LI 2019/21)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
