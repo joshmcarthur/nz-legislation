@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2019-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 6 December 2019
 
 Silvia Cartwright, Governor-General
 
@@ -1652,7 +1652,7 @@ In [regulations 65B to 65D](#DLM5922409),—
 
 (1) A determination made under [regulation 65(2)](#DLM316211) or [65C(2)](#DLM5922410) in respect of a prisoner applies until the date on which the prisoner is first released from prison following the determination (excluding any temporary release from custody or temporary removal from prison under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act).
 
-(2) However, if the determination was made under [regulation 65C(2)](#DLM5922410) following an application for a review under [regulation 65B](#DLM5922409), the chief executive must revoke the determination if—
+(2) However, if the determination was made under [regulation 65C(2)(b)](#DLM5922410) following an application for a review under [regulation 65B](#DLM5922409), the chief executive must revoke the determination if—
 
 - (a) the prisoner supplies a copy of the prisoner's birth certificate and requests to be recognised in accordance with the sex (if male or female) recorded on the birth certificate; or
 - (b) the prisoner is charged with a serious sexual offence against a person of the same sex as the prisoner's nominated sex; or
@@ -1663,6 +1663,7 @@ In [regulations 65B to 65D](#DLM5922409),—
 <details><summary>Amendment history</summary>
 
 - Regulation 65E: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+- Regulation 65E(2): amended, on 6 December 2019, by [regulation 4](../2019/260-corrections-amendment-regulations-2019.md#LMS265501) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 
 </details>
 
@@ -2064,9 +2065,15 @@ SR 2000/81 r 108
 - (c) must ensure that a prisoner has access to a telephone at all reasonable times if an inspector or an ombudsman asks for that prisoner to be able to contact him or her by telephone:
 - (d) may allow prisoners to have reasonable access to a telephone at all reasonable times for the purpose of obtaining any type of legal advice or for any other purpose approved by the manager.
 
-(2) In subclause (1)(b), **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000.
+(2) In subclause (1)(b), **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142733) of the Legal Services Act 2011.
 
 SR 2000/81 r 109
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(2): amended, on 6 December 2019, by [regulation 5](../2019/260-corrections-amendment-regulations-2019.md#LMS265502) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
 
 <a id="DLM316237"></a>
 
@@ -2569,7 +2576,7 @@ SR 2000/81 rr 89, 112(3)
 - (a) unauthorised items must not be taken into the prison without authority; and
 - (b) a person entering the prison, that person's possessions, and that person's vehicle may be searched; and
 - (c) if a person requested to undergo a search of his or her person, possessions, or vehicle refuses to consent to that search, that person will be refused entry to the prison; and
-- (d) narcotic detection dogs or devices such as metal detectors may be used to assist in any search; and
+- (d) detection dogs or devices such as metal detectors may be used to assist in any search; and
 - (e) if an unauthorised item is found on a person, or in a person's possessions, or in a person's vehicle, that person may be arrested; and
 - (f) prescribed medicine constitutes a drug; and
 - (g) if there are reasonable grounds to suspect a person of possessing drugs (as defined under the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100)), he or she may be detained at the prison for up to 4 hours so that Police can attend to investigate the suspected possession of drugs.
@@ -2577,6 +2584,12 @@ SR 2000/81 rr 89, 112(3)
 (2) Every notice referred to in subclause (1) must set out the definition of unauthorised item in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Act.
 
 SR 2000/81 r 111
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111(1)(d): amended, on 6 December 2019, by [regulation 6](../2019/260-corrections-amendment-regulations-2019.md#LMS265503) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
 
 <a id="DLM316269"></a>
 
@@ -3363,7 +3376,7 @@ A designated collection officer who is required to take hair samples from a pris
 
 Before taking hair samples from a prisoner, the designated collection officer who is required to take the samples must—
 
-- (a) inform the prisoner verbally of the information contained in form 1A of Schedule 8; and
+- (a) inform the prisoner verbally of the information contained in [form 1A](#DLM4054904) of Schedule 8; and
 - (b) ask the prisoner to sign that form; and
 - (c) give a copy of that form to the prisoner.
 
@@ -4412,9 +4425,15 @@ SR 2000/81 r 137
 
 (3) Subclauses (1) and (2) are subject to the provisions of any other enactment.
 
-(4) In this regulation, **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000.
+(4) In this regulation, **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142733) of the Legal Services Act 2011.
 
 SR 2000/81 r 185
+
+<details><summary>Amendment history</summary>
+
+- Regulation 194(4): amended, on 6 December 2019, by [regulation 7](../2019/260-corrections-amendment-regulations-2019.md#LMS265504) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
 
 <a id="DLM317083"></a>
 
@@ -4990,8 +5009,8 @@ The mechanical restraints authorised for use by a staff member are—
 - (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
 - (ea) waist restraints used in conjunction with handcuffs:
-- (f) tie-down beds:
-- (g) wrist bed restraints:
+- (f) *\[Revoked\]*
+- (g) *\[Revoked\]*
 - (h) torso restraints:
 - (i) head protectors:
 - (j) spit hoods.
@@ -5004,6 +5023,8 @@ The mechanical restraints authorised for use by a staff member are—
 - Schedule 5 clause 3(d): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(e): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(ea): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 3(f): revoked, on 6 December 2019, by [regulation 8(1)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+- Schedule 5 clause 3(g): revoked, on 6 December 2019, by [regulation 8(1)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 - Schedule 5 clause 3(j): inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
 </details>
@@ -5012,11 +5033,13 @@ The mechanical restraints authorised for use by a staff member are—
 
 #### 4
 
-The mechanical restraints authorised for use by security officers are handcuffs described in [clause 3(a)](#DLM317532).
+The mechanical restraints authorised for use by security officers are the restraints described in [clause 3(a) and (ea)](#DLM317532).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 4: replaced, on 17 September 2017, by [regulation 21(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 4: amended, on 6 December 2019, by [regulation 8(2)(a)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+- Schedule 5 clause 4: amended, on 6 December 2019, by [regulation 8(2)(b)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 
 </details>
 
@@ -5024,11 +5047,11 @@ The mechanical restraints authorised for use by security officers are handcuffs 
 
 #### 5
 
-If a staff member is to use a mechanical restraint of a type specified in [clause 3(f) to (j)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
+If a staff member is to use a mechanical restraint of a type specified in [clause 3(h) to (j)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 5: amended, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Schedule 5 clause 5: amended, on 6 December 2019, by [regulation 8(3)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 
 </details>
 
@@ -5036,14 +5059,14 @@ If a staff member is to use a mechanical restraint of a type specified in [claus
 
 #### 6
 
-Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of a type specified in [clause 3(f) to (j)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
+Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of a type specified in [clause 3(h) to (j)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
 
 - (a) complete the form approved for the purpose by the chief executive; and
 - (b) inform the manager of a prison of the use.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 6: amended, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Schedule 5 clause 6: amended, on 6 December 2019, by [regulation 8(4)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 
 </details>
 
@@ -5075,30 +5098,49 @@ Where handcuffs, or waist restraints used in conjunction with handcuffs, are app
 
 ##### Tie-down beds
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 6 December 2019, by [regulation 8(5)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
+
 <a id="DLM317540"></a>
 
 #### 8
 
-Tie-down beds—
+<details><summary>Amendment history</summary>
 
-- (a) may only be used in conjunction with 1 or both of the following:
-  - (i) a wrist bed restraint:
-  - (ii) a torso restraint; and
-- (b) may only be used on medical advice.
+- Schedule 5 clause 8: revoked, on 6 December 2019, by [regulation 8(5)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317541"></a>
 
 ##### Wrist bed restraints
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 6 December 2019, by [regulation 8(5)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
+
 <a id="DLM317542"></a>
 
 #### 9
 
-Wrist bed restraints—
+<details><summary>Amendment history</summary>
 
-- (a) may be used only in conjunction with a tie-down bed; and
-- (b) may be used only on medical advice; and
-- (c) must not be used around the ankles of any prisoner, unless for medical reasons any other form of restraint would be impractical.
+- Schedule 5 clause 9: revoked, on 6 December 2019, by [regulation 8(5)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317543"></a>
 
@@ -5292,24 +5334,20 @@ In this schedule,—
 - (a) designed to be placed over a prisoner's face to prevent the prisoner from spitting at or biting a staff member; and
 - (b) made of an open-mesh fabric that allows the prisoner to see and to breathe
 
-**tie-down bed** means a mattress and base designed for use as a restraining device
-
-**torso restraint** means a soft belt restraint designed to—
-
-- (a) immobilise a person's arms or legs; or
-- (b) secure a person to a tie-down bed
+**torso restraint** means a soft-belt restraint designed to immobilise a person’s arms or legs
 
 **waist restraint** means a belt—
 
 - (a) designed to be worn around the prisoner's waist; and
-- (b) to which the prisoner's wrists are secured by handcuffs that are attached or fastened to the belt
-
-**wrist bed restraint** means a soft cuff restraint designed to secure a person's wrist to either side of a tie-down bed.
+- (b) to which the prisoner's wrists are secured by handcuffs that are attached or fastened to the belt.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 16 **spit hood**: inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Schedule 5 clause 16 **tie-down bed**: revoked, on 6 December 2019, by [regulation 8(6)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+- Schedule 5 clause 16 **torso restraint**: replaced, on 6 December 2019, by [regulation 8(7)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 - Schedule 5 clause 16 **waist restraint**: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 16 **wrist bed restraint**: revoked, on 6 December 2019, by [regulation 8(6)](../2019/260-corrections-amendment-regulations-2019.md#LMS265510) of the Corrections Amendment Regulations 2019 (LI 2019/260).
 
 </details>
 
@@ -6224,6 +6262,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Corrections Amendment Regulations 2019](../2019/260-corrections-amendment-regulations-2019.md#LMS265494) (LI 2019/260)
 
 Corrections Amendment Act 2019 (2019 No 57): [Part 2](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23186)
 
