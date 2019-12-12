@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2019-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2015
+**Version as at:** 12 December 2019
 
 Jerry Mateparae, Governor-General
 
@@ -642,7 +642,10 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 (2) The person may, on any day, possess the following daily limit or daily amount of paua (the **accumulation limit for paua**):
 
 - (a) 20 paua; or
-- (b) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 2.5 kg.
+- (b) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 2.5 kg; or
+- (c) if any of the paua is taken from quota management area PAU3 or PAU7,—
+  - (i) 10 paua; or
+  - (ii) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 1.25 kg.
 
 (3) A person contravenes this subclause if the person, on any day, possesses more than the accumulation limit for paua, but not more than 3 times that daily limit.
 
@@ -654,6 +657,12 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 - (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(c): inserted, on 12 December 2019, by [regulation 4](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276725) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
 
 <a id="DLM5789950"></a>
 
@@ -2615,7 +2624,7 @@ SR 1986/225 [r 6DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM5790062"></a>
 
-#### 121 Daily limits for paua and kina in East Otago taiapure
+#### 121 Daily limit for kina in East Otago taiapure
 
 (1) A person must not, on any day,—
 
@@ -2623,18 +2632,11 @@ SR 1986/225 [r 6DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) possess more than the daily limit for kina in the East Otago taiapure; or
 - (c) possess more than the daily limit for kina taken from within the East Otago taiapure.
 
-(2) A person must not, on any day,—
+(2) *\[Revoked\]*
 
-- (a) take more than 5 paua (the **daily limit for paua**) from the East Otago taiapure; or
-- (b) possess more than the daily limit for paua in the East Otago taiapure; or
-- (c) possess more than the daily limit for paua taken from within the East Otago taiapure.
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kina, but not more than 3 times that daily limit.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kina or the daily limit for paua, but not more than 3 times that daily limit.
-
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
-
-- (a) the daily limit for kina; or
-- (b) the daily limit for paua.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kina.
 
 (5) A person who contravenes—
 
@@ -2642,6 +2644,15 @@ SR 1986/225 [r 6DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/225 [rr 6DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 121 heading: amended, on 12 December 2019, by [regulation 5(1)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 121(2): revoked, on 12 December 2019, by [regulation 5(2)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 121(3): amended, on 12 December 2019, by [regulation 5(3)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 121(4): replaced, on 12 December 2019, by [regulation 5(4)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
 
 <a id="DLM5790065"></a>
 
@@ -2913,6 +2924,66 @@ SR 1986/225 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1986/225 [r 7B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<a id="LMS295432"></a>
+
+#### 129A Prohibition on taking or possessing paua from East Otago taiapure
+
+(1) A person must not—
+
+- (a) take any paua from the East Otago taiapure; or
+- (b) possess any paua in the East Otago taiapure; or
+- (c) possess any paua taken from within the East Otago taiapure.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129A: inserted, on 12 December 2019, by [regulation 6](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276730) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
+
+<a id="LMS295524"></a>
+
+#### 129B Restriction on possessing finfish in East Otago taiapure
+
+(1) A person must not possess any finfish in the East Otago taiapure unless it is in a whole or gutted state.
+
+(2) However, a person may possess finfish in that taiapure in another state if the finfish is to be immediately eaten on the fishing vessel from which it was taken.
+
+(3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(4) It is a defence to a charge of contravening subclause (1) if the defendant satisfies the court that the finfish to which the charge relates were taken outside the East Otago taiapure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129B: inserted, on 12 December 2019, by [regulation 6](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276730) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
+
+<a id="LMS295525"></a>
+
+#### 129C Prohibition on taking kelp from East Otago taiapure
+
+(1) A person must not take any of the following species of kelp from the East Otago taiapure:
+
+- (a) *Durvillaea antarctica*:
+- (b) *Durvillaea willana*:
+- (c) *Ecklonia radiata*:
+- (d) *Lessonia variegata*:
+- (e) *Macrocystis pyrifera*:
+- (f) *Marginariella boryana*:
+- (g) *Marginariella urvilliana*.
+
+(2) Subclause (1) does not apply to kelp that is unattached and cast ashore.
+
+(3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129C: inserted, on 12 December 2019, by [regulation 6](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276730) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
+
 <a id="DLM3630389"></a>
 
 #### 130 Prohibition on taking or possessing shellfish from Onawe Peninsula marine area
@@ -3002,18 +3073,23 @@ SR 1986/225 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM3630384"></a>
 
-#### 134 Restriction on using set net in East Otago taiapure
+#### 134 Prohibition on using set net in East Otago taiapure
 
-(1) A person using a set net in the East Otago taiapure must, at all times, remain in the immediate vicinity of the set net.
+(1) A person must not use a set net for fishing in the East Otago taiapure.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(3) Subclause (1) does not authorise the use of a set net in the area of—
-
-- (a) Clarence Point to Slope Point; or
-- (b) the waters listed in [regulation 138(1)](#DLM3630383).
+(3) *\[Revoked\]*
 
 SR 1986/225 [rr 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 134 heading: amended, on 12 December 2019, by [regulation 7(1)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276731) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 134(1): replaced, on 12 December 2019, by [regulation 7(2)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276731) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 134(3): revoked, on 12 December 2019, by [regulation 7(3)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276731) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
 
 <a id="DLM3630386"></a>
 
@@ -3640,9 +3716,20 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (2) [Schedule 1](../2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88657) of the Fisheries (Infringement Offences) Regulations 2001 (SR 2001/316) as far as it relates to the regulations specified in subclause (1)(a) to (f).
 
+(3) The following notices are revoked:
+
+- (a) Fisheries (Huriawa Peninsula Paua Harvest Closure) Notice 2016 (*Gazette* 2016-go5055):
+- (b) Fisheries (Mapoutahi Peninsula Paua Harvest Closure) Notice 2016 (*Gazette* 2016-go5067).
+
 2014-02-01
 
 [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) [Fisheries (Central Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) [Fisheries (Challenger Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) [Fisheries (South-East Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) [Fisheries (Infringement Offences) Regulations 2001](../2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88641)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 161(3): inserted, on 12 December 2019, by [regulation 8](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276732) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
 
 <a id="DLM5790113"></a>
 
@@ -3657,12 +3744,20 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 | Mussel | 50 |
 | Dredge oyster | 50 |
 | Pacific oyster or rock oyster | 250 |
-| Ordinary paua | 10 |
-| Yellowfoot paua | 10 |
+| Ordinary paua (except ordinary paua taken from PAU3 or PAU7) | 10 |
+| Ordinary paua taken from PAU3 or PAU7 | 5 |
+| Yellowfoot paua (except yellowfoot paua taken from PAU3 or PAU7) | 10 |
+| Yellowfoot paua taken from PAU3 or PAU7 | 5 |
 | Pipi | 150 |
 | Scallop | 20 |
 | Tuatua | 150 |
 | Any other shellfish (whether of the same or different species) | 50 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 12 December 2019, by [regulation 9](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276733) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+
+</details>
 
 <a id="DLM5790114"></a>
 
@@ -5438,8 +5533,8 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 119(2)](#DLM5790057) | Taking or possessing more than 2 times the daily limit for kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than the daily limit for shellfish in East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than 2 times the daily limit for shellfish in East Otago taiapure, but not more than 3 times that daily limit | 500 |
-| [r 121(3)](#DLM5790062) | Taking or possessing more than the daily limit for kina or paua in East Otago taiapure, but not more than 2 times that daily limit | 250 |
-| [r 121(3)](#DLM5790062) | Taking or possessing more than 2 times the daily limit for kina or paua in East Otago taiapure, but not more than 3 times that daily limit | 500 |
+| [r 121(3)](#DLM5790062) | Taking or possessing more than the daily limit for kina in East Otago taiapure, but not more than 2 times that daily limit | 250 |
+| [r 121(3)](#DLM5790062) | Taking or possessing more than 2 times the daily limit for kina in East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 122(2)](#DLM5790065) | Taking or possessing more than the daily limit for finfish in southern part of East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 122(2)](#DLM5790065) | Taking or possessing more than 2 times the daily limit for finfish in southern part of East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
@@ -5461,13 +5556,16 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 125A(2)](#DLM6241530) | Taking or possessing undersize sea perch from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 126(1)](#DLM5790075) | Using or possessing a set net with undersized net mesh | 250 |
 | [r 129](#DLM3630394) | Taking or possessing rock lobsters from Chatham Islands rock lobster fishery during closed season | 250 |
+| [r 129A(1)](#LMS295432) | Taking or possessing paua from, or possessing paua in, East Otago taiapure | 250 |
+| [r 129B(1)](#LMS295524) | Possessing finfish in the East Otago taiapure except in a whole or gutted state | 250 |
+| [r 129C(1)](#LMS295525) | Taking prohibited species of kelp from East Otago taiapure | 250 |
 | [r 130(1)](#DLM3630389) | Taking or possessing shellfish from Onawe Peninsula marine area | 250 |
 | [r 132(1)](#DLM3630388) | Taking or possessing sea horse from Akaroa Harbour taiapure | 250 |
 | [r 132A(1)](#DLM6241533) | Taking or possessing red moki from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 132B(1)](#DLM6241534) | Failing to cut off one-third of telson from spiny rock lobster taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 132B(2)](#DLM6241534) | Possessing spiny rock lobster without one-third of telson cut off taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 133(1)](#DLM3630381) | Using net with an undersized mesh to take finfish from Lake Ellesmere (Te Waihora) | 250 |
-| [r 134(1)](#DLM3630384) | Leaving set net unattended in East Otago taiapure | 250 |
+| [r 134(1)](#DLM3630384) | Using a set net in East Otago taiapure | 250 |
 | [r 135(1)](#DLM3630386) | Using net at or near Lake Ellesmere (Te Waihora) | 250 |
 | [r 136(1)](#DLM3630387) | Using a drag net in Akaroa Harbour or Lyttelton Harbour (Whakaraupo) | 250 |
 | [r 137(2)](#DLM5790081) | Using a set net (other than a flatfish set net) during the period beginning on 1 April in each year and ending with the close of 30 September in that year | 500 |
@@ -5477,6 +5575,9 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(1)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(2)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(3)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
 - Schedule 19 Part 5: amended, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 
 </details>
@@ -5797,6 +5898,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2019](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276718) (LI 2019/265)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2015](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645840) (LI 2015/269)
 
