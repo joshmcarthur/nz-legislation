@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2018-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2019-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 November 2018
+**Version as at:** 12 December 2019
 
 Paul Reeves, Governor-General
 
@@ -580,19 +580,13 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 <a id="DLM1092701"></a>
 
-#### 3F Unattended set nets in East Otago taiapure
+#### 3F Prohibition on set nets in East Otago taiapure
 
-(1) A commercial fisher who uses a set net in East Otago taiapure must, at all times, remain in the immediate vicinity of the set net.
-
-(1A) Subclause (1) does not authorise the use of a set net in any part of the East Otago taiapure that is within an area defined in [regulation 5AAC](#DLM1659917).
-
-(2) *\[Revoked\]*
+A commercial fisher must not use a set net for fishing in the East Otago taiapure.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3F: inserted, on 1 October 2007, by [regulation 4](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972123) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
-- Regulation 3F(1A): inserted, on 1 October 2008, by [regulation 8](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563915) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
-- Regulation 3F(2): revoked, on 1 October 2010, by [regulation 5](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188610) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/298).
+- Regulation 3F: replaced, on 12 December 2019, by [regulation 4](../2019/266-fisheries-south-east-area-commercial-fishing-amendment-regulations-2019.md#LMS276778) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2019 (LI 2019/266).
 
 </details>
 
@@ -1250,25 +1244,19 @@ are held in a container that bears a label that complies with subclause (2).
 
 <a id="DLM3296139"></a>
 
-#### 10BA East Otago taiapure: taking of paua prohibited in Huriawa Peninsula area for 2-year period
+#### 10BA Prohibition on taking or possessing paua from East Otago taiapure
 
-(1) No commercial fisher may, during the period 1 October 2010 to 30 September 2012 (both dates inclusive),—
+(1) No commercial fisher may—
 
-- (a) take any paua from the Huriawa Peninsula area; or
-- (b) possess any paua in the Huriawa Peninsula area; or
-- (c) possess any paua that has been taken from the Huriawa Peninsula area.
+- (a) take any paua from the East Otago taiapure; or
+- (b) possess any paua in the East Otago taiapure; or
+- (c) possess any paua that has been taken from the East Otago taiapure.
 
-(2) In this regulation, **Huriawa Peninsula area** means the area—
-
-- (a) commencing at a point on the mean high-water mark (at 45°38.44′S and 170°39.81′E); and
-- (b) then proceeding north-west to a point 50 m offshore (at 45°38.41′S and 170°39.80′E); and
-- (c) then proceeding generally east then west around the Huriawa Peninsula along a line every point of which is 50 m from the mean high-water mark to a point offshore that is 50 m south of the mean high-water mark (at 45°38.57′S and 170°39.78′E); and
-- (d) then proceeding north-west to a point (at 45°38.54′S and 170°39.77′E); and
-- (e) then proceeding generally east then west along the mean high-water mark around the Huriawa Peninsula to the point of commencement.
+(2) For the purpose of subclause (1), **paua** includes virgin paua (*Haliotis virginea*).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10BA: inserted, on 1 October 2010, by [regulation 6](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188611) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/298).
+- Regulation 10BA: replaced, on 12 December 2019, by [regulation 5](../2019/266-fisheries-south-east-area-commercial-fishing-amendment-regulations-2019.md#LMS276781) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2019 (LI 2019/266).
 
 </details>
 
@@ -1762,13 +1750,35 @@ No commercial fisher may—
 
 </details>
 
+<a id="LMS295367"></a>
+
+#### 11R Prohibition on taking kelp from East Otago taiapure
+
+(1) No commercial fisher may take any of the following species of kelp from the East Otago taiapure:
+
+- (a) *Durvillaea antarctica*:
+- (b) *Durvillaea willana*:
+- (c) *Ecklonia radiata*:
+- (d) *Lessonia variegata*:
+- (e) *Macrocystis pyrifera*:
+- (f) *Marginariella boryana*:
+- (g) *Marginariella urvilliana*.
+
+(2) Subclause (1) does not apply to kelp that is unattached and cast ashore.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11R: inserted, on 12 December 2019, by [regulation 6](../2019/266-fisheries-south-east-area-commercial-fishing-amendment-regulations-2019.md#LMS276783) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2019 (LI 2019/266).
+
+</details>
+
 <a id="DLM111048"></a>
 
 #### 12 Offences
 
 (1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F](#DLM1092701), [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), [7(1)(d)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and [7(1)(b)](#DLM110384), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1), (2), or (4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and [7(1)(b)](#DLM110384), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), [11Q](#DLM111046), or [11R](#LMS295367).
 
 <details><summary>Amendment history</summary>
 
@@ -1779,6 +1789,7 @@ No commercial fisher may—
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 20 November 2008, by [regulation 7](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
 - Regulation 12(1): amended, on 1 October 2007, by [regulation 6](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972127) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
+- Regulation 12(2): amended, on 12 December 2019, by [regulation 7](../2019/266-fisheries-south-east-area-commercial-fishing-amendment-regulations-2019.md#LMS276784) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2019 (LI 2019/266).
 - Regulation 12(2): amended, on 1 October 2013, by [regulation 8(4)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 12(2): amended, on 1 October 2013, by [regulation 8(5)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1825,6 +1836,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2019](../2019/266-fisheries-south-east-area-commercial-fishing-amendment-regulations-2019.md#LMS276770) (LI 2019/266)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2018](../2018/206-fisheries-south-east-area-commercial-fishing-amendment-regulations-2018.md#LMS99424) (LI 2018/206)
 
