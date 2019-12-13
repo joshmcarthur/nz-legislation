@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 13 December 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -119,7 +119,10 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (a) a location outside New Zealand where the tertiary provider delivers (or commissions another institution to deliver on its behalf) 1 or more of its recognised courses of study; and
 - (b) in relation to a provider that is not a university, a location approved for the purpose by the Tertiary Education Commission
 
-**parent**, in relation to a student, includes a step-parent and any person acting in place of a parent of that student
+**parent**, in relation to a student, includes—
+
+- (a) a step-parent of that student (other than a specified caregiver of that student); and
+- (b) a person acting in place of a parent of that student (other than a specified caregiver of that student)
 
 **parental home**, in relation to a student, means a home where the student is living with a parent
 
@@ -170,7 +173,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) does not include any amount received by way of any tax credit under—
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
-- (e) does not include income from work that is a pre-requisite to a course
+- (e) does not include income from work that is a pre-requisite to a course; and
+- (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989
 
 **predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -204,6 +208,13 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (i) a person who is legally married but who does not have a spouse (as that term is defined in this subclause); and
   - (ii) a person who is in a civil union but who does not have a partner (as that term is defined in this subclause)
 
+**specified caregiver**, in relation to a student, means a person who is, or is the spouse or civil union partner or de facto partner (as defined in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999) of, a caregiver or former caregiver of that student who—
+
+- (a) is receiving or has received, in respect of that student, a payment made under [section 363](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) (payment to person or organisation providing care) of the Oranga Tamariki Act 1989; or
+- (b) is providing or has provided, in respect of that student, a living arrangement under [section 386AAD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223417) (young persons entitled to live with caregiver up to age of 21 years) of that Act; or
+- (c) is receiving or has received, in respect of that student, an orphan’s benefit payable under [section 43](../../../act/public/2018/32-social-security-act-2018.md#LMS5959) of the Social Security Act 2018; or
+- (d) is receiving or has received, in respect of that student, an unsupported child’s benefit payable under [section 46](../../../act/public/2018/32-social-security-act-2018.md#LMS5963) of that Act
+
 **specified country** means a country specified in [Schedule 3A](#DLM7019752)
 
 **spousal or partner's income**, in relation to any student, means the personal income of the spouse or partner of that student which is derived in New Zealand and overseas, whether or not taxable; and—
@@ -232,7 +243,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) does not include any amount received by way of any tax credit under—
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
-- (e) does not include income from work that is a pre-requisite to a course
+- (e) does not include income from work that is a pre-requisite to a course; and
+- (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -292,11 +304,11 @@ SR 1991/295 r 2
 - Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **overseas campus or delivery site**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
-- Regulation 2(1) **parent**: amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 2(1) **parent**: replaced, on 13 December 2019, by [regulation 4(1)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **parental home**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(2)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 2(1) **parental income**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **parental income** paragraph (a): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **parental income** paragraph (b)(i): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
-- Regulation 2(1) **parental income**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **partner**: substituted, on 1 April 2007 (applying in respect of allowances payable on and after 1 April 2007), by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **partner**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(2)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **partner**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -318,6 +330,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (c)(vii): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Regulation 2(1) **personal income** paragraph (c)(viii): inserted, on 1 January 2019, by [regulation 4(2)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **personal income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(1)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
+- Regulation 2(1) **personal income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+- Regulation 2(1) **personal income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
@@ -325,6 +339,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **recognised programme** paragraph (a)(i): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(a)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised programme** paragraph (a)(ii): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(b)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **single**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **specified caregiver**: inserted, on 13 December 2019, by [regulation 4(3)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **specified country**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **spousal or partner's income**: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income**: amended, on 7 October 2004, by [regulation 3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
@@ -345,6 +360,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner’s income** paragraph (c)(vi): inserted, on 1 January 2019, by [regulation 4(3)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **spousal or partner's income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(2)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
+- Regulation 2(1) **spousal or partner’s income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+- Regulation 2(1) **spousal or partner’s income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -1723,6 +1740,32 @@ SR 1991/295 r 52
 
 (3) Subclause (2) applies even if the enrolment concerned was applied for or permitted, or both, before 1 January 2019.
 
+<a id="LMS297191"></a>
+
+## Part 4 Provision relating to Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 13 December 2019, by [regulation 5](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285563) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+
+</details>
+
+<a id="LMS297192"></a>
+
+#### 4 Amendments apply only to study starting on or after 1 January 2020
+
+(1) This clause applies to the amendments to these regulations made by [regulation 4](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019.
+
+(2) The amendments apply only to study starting on or after 1 January 2020.
+
+(3) Subclause (2) applies even if the enrolment concerned was applied for or permitted, or both, before 1 January 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 13 December 2019, by [regulation 5](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285563) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+
+</details>
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2156,6 +2199,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285548) (LI 2019/307)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
