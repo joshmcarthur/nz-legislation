@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2018-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2018
+**Version as at:** 14 December 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -67,6 +67,7 @@ These regulations come into force on 1 July 2012.
 **location information**—
 
 - (a) means the road address of a NAIT location; and
+- (ab) includes any Land Information New Zealand parcel information associated with the NAIT location; and
 - (b) includes any of the following that apply to the NAIT location:
   - (i) FarmsOnLine property identification number:
   - (ii) herd identification number that applies in accordance with the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012 at 2074 (or any other identification system that is approved in its place):
@@ -84,10 +85,11 @@ These regulations come into force on 1 July 2012.
 
 **zoo** has the same meaning as in the Animal Welfare (Zoos) Code of Welfare 2005.
 
-(2) In these regulations, the **Act** means the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) and **section** means a section of the [Act](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202), except when another Act is expressly mentioned.
+(2) In these regulations, the **Act** means the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) and **section** means a section of the Act, except when another Act is expressly mentioned.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **location information** paragraph (ab): inserted, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Regulation 3(1) **location information** paragraph (b)(ii): replaced, on 1 July 2013, by [regulation 4](../2013/204-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM5202613) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2013 (SR 2013/204).
 
 </details>
@@ -302,6 +304,32 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 
 </details>
 
+<a id="LMS298891"></a>
+
+#### 9A Declaration under section 32A of prescribed livestock under PICA’s charge
+
+(1) A PICA making a declaration under [section 32A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#LMS298358) must provide, in respect of each NAIT location or other location, the following information about prescribed livestock under the PICA’s charge:
+
+- (a) an estimate of the total number of prescribed livestock at the location as at 30 June; and
+- (b) a description of each species and subspecies (if applicable) of prescribed livestock at the location; and
+- (c) the number of prescribed livestock of each species or subspecies at the location.
+
+(2) For the purposes of [section 32A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#LMS298358), **prescribed livestock** means the following animals:
+
+- (a) alpacas:
+- (b) emus:
+- (c) goats:
+- (d) llamas:
+- (e) ostriches:
+- (f) pigs:
+- (g) sheep.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
 <a id="DLM4479841"></a>
 
 #### 10 Timing and other requirements authorised by section 33
@@ -323,13 +351,14 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 
 (5) A PICA who has provided information to the NAIT organisation must comply with [section 33(b)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430355) by informing the organisation of any change to the information within 30 days after the change occurs.
 
-(6) A PICA for a NAIT location must take all reasonable steps to ensure that information the PICA provides under [section 33(a)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430355) to the NAIT organisation electronically or orally by phone is accurate and correct at the time it is provided.
+(6) A PICA for a NAIT location or other location must take all reasonable steps to ensure that information the PICA provides under [section 33(a)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430355) to the NAIT organisation electronically or orally by phone is accurate and correct at the time it is provided.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10 heading: amended, on 10 January 2013, by [regulation 6(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
 - Regulation 10(4): replaced, on 10 January 2013, by [regulation 6(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
 - Regulation 10(6): inserted, on 10 January 2013, by [regulation 6(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 10(6): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
 </details>
 
@@ -355,7 +384,13 @@ A person who administers an animal identification system approved under [section
 
 *\[Revoked\]*
 
-### Sections 26 and 29 to 31
+### Sections 26 and 29 to 31A
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4479847"></a>
 
@@ -367,18 +402,36 @@ A transport operator or drover is exempt from the obligations in [sections 26](.
 
 #### 14 Organisers of school pet days
 
-The organiser of a school pet day at which NAIT animals are present is exempt from the obligations in [sections 26](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430335) and [29 to 31](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340).
+The organiser of a school pet day at which NAIT animals are present is exempt from the obligations in [sections 26](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430335) and [29 to 31A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340).
 
-### Sections 30 and 31
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
+### Sections 30 and 31A
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4479850"></a>
 
 #### 15 Calves dying at meat processing facilities
 
-The PICA for a calf is exempt from the obligations in [sections 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) and [31](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430345) if the calf—
+The PICA for a calf is exempt from the obligations in [sections 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) and [31A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#LMS298287) if the calf—
 
 - (a) is moved from the NAIT location where it is born to a meat processing facility; and
 - (b) stays at the facility until it dies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 ### Section 30
 
@@ -396,52 +449,45 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 <a id="DLM4479853"></a>
 
-#### 17 Impracticable to fit device
+#### 17 Exemption if unsafe to fit device
 
-**NAIT animals and times to which regulation applies**
+**NAIT animals to which regulation applies**
 
-(1) This regulation applies to NAIT animals as follows:
-
-- (a) subclauses (2) to (9) apply on and from 1 March 2013 to fallow deer of any age or gender; and
-- (b) subclauses (2) to (8) apply on and from 1 March 2013 to trophy stags; and
-- (c) subclauses (2) to (8) apply on and from 1 July 2015 to cattle; and
-- (d) subclauses (2) to (8) apply on and from 1 March 2016 to all deer.
+(1) This regulation applies to NAIT animals except for fallow deer.
 
 **Exemption**
 
-(2) A PICA is exempt from the obligations in [section 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) if the PICA decides that it is impracticable to fit a NAIT device to the animal.
+(2) A PICA is exempt from the obligations in [sections 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) and [31A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#LMS298287) if the PICA decides that it is unsafe for the PICA to fit a NAIT device to the animal.
 
-(2A) It is a condition of the exemption that, during the period of the exemption, an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device.
+(3) It is a condition of the exemption that, during the period of the exemption, an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device.
 
-**Animal movements to which regulation applies**
+**Animal movements to which this regulation applies**
 
-(3) This regulation applies to the following animal movements:
-
-- (a) movement of any NAIT animal to a place that is a meat processing facility, game estate, safari park, or zoo; and
-- (b) movement of a fallow deer to a place that is a meat processing facility, game estate, safari park, zoo, or other NAIT location.
+(4) This regulation applies to the movement of the animal to a place that is a meat processing facility, game estate, safari park, or zoo.
 
 **Condition on point of origin PICA**
 
-(4) It is a condition of the exemption that, when the animal is to be moved, the point of origin PICA—
+(5) It is a condition of the exemption that, when the animal is to be moved, the point of origin PICA—
 
-- (a) provide the information described in subclause (5) in a form supplied by the NAIT organisation; and
+- (a) provide the information described in subclause (6) in a form supplied by the NAIT organisation; and
 - (b) provide the form to—
   - (i) the NAIT organisation; and
   - (ii) the destination PICA at the place to which the animal is to be moved; and
-- (c) ensure that the completed form is received by the NAIT organisation and the destination PICA at least 48 hours before the movement starts.
+- (c) ensure that the completed form is received by the NAIT organisation and the destination PICA before the movement starts; and
+- (d) ensure that the animal is visibly identifiable before the movement starts.
 
-(5) The information is—
+(6) The information is—
 
 - (a) the point of origin PICA's NAIT number; and
 - (b) the destination PICA's—
   - (i) NAIT number, if the destination PICA is registered as a PICA; or
   - (ii) name, and information about the place to which the animal is being moved, if the destination PICA is not registered as a PICA; and
-- (c) the animal's approximate age, breed, and gender; and
+- (c) the animal's gender, breed, and approximate age; and
 - (d) the start date of the animal movement.
 
 **Condition on destination PICA who knows facts correct**
 
-(6) It is also a condition of the exemption that, when the animal has been moved and the destination PICA knows that the facts in the point of origin PICA's information are correct, the destination PICA—
+(7) It is also a condition of the exemption that, when the animal has been moved and the destination PICA knows that the facts in the point of origin PICA's information are correct, the destination PICA—
 
 - (a) confirm to the NAIT organisation that the facts are correct; and
 - (b) provide to the NAIT organisation the end date of the animal movement; and
@@ -449,13 +495,13 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 **Condition on destination PICA who does not know facts correct**
 
-(7) It is also a condition of the exemption that, when the animal has been moved and the destination PICA does not know that the facts in the point of origin PICA's information are correct, the destination PICA—
+(8) It is also a condition of the exemption that, when the animal has been moved and the destination PICA does not know that the facts in the point of origin PICA's information are correct, the destination PICA—
 
-- (a) provide the information described in subclause (8); and
+- (a) provide the information described in subclause (9); and
 - (b) provide it to the NAIT organisation; and
 - (c) provide it within 48 hours after the end of the day on which the movement ends.
 
-(8) The information is—
+(9) The information is—
 
 - (a) the destination PICA's—
   - (i) NAIT number, if the destination PICA is registered as a PICA; or
@@ -463,19 +509,94 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 - (b) the point of origin PICA's—
   - (i) NAIT number, if the point of origin PICA is registered as a PICA; or
   - (ii) name, and information about the place from which the animal has been moved, if the point of origin PICA is not registered as a PICA; and
-- (c) the animal's approximate age, breed, and gender; and
+- (c) the animal's gender, breed, and approximate age; and
 - (d) the end date of the animal movement.
 
-**Condition about fallow deer**
+**Review**
 
-(9) For fallow deer, it is also a condition of the exemption that the PICA provide the NAIT organisation at the end of each year in which the exemption applies with the number of fallow deer to which the exemption applies that are at the PICA's NAIT location.
+(10) The NAIT organisation must, as soon as practicable after the date that is 5 years after the [National Animal Identification and Tracing Amendment Act 2019](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230961) comes into force,—
+
+- (a) review the need for this exemption; and
+- (b) provide the Minister with a written report of the review and the NAIT organisation’s recommendations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2A): inserted, on 1 July 2015, by [regulation 4](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487679) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015 (LI 2015/131).
-- Regulation 17(3)(b): replaced, on 10 January 2013, by [regulation 7(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
-- Regulation 17(5)(c): replaced, on 10 January 2013, by [regulation 7(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
-- Regulation 17(8)(c): replaced, on 10 January 2013, by [regulation 7(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 17: replaced, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
+<a id="LMS299096"></a>
+
+#### 17A Exemption if impracticable to fit device
+
+**NAIT animals to which regulation applies**
+
+(1) This regulation applies to NAIT animals that are fallow deer.
+
+**Exemption**
+
+(2) A PICA is exempt from the obligations in [sections 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) and [31A](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#LMS298287) if the PICA decides that it is impracticable for the PICA to fit a NAIT device to the animal.
+
+(3) It is a condition of the exemption that an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device.
+
+**Animal movements to which this regulation applies**
+
+(4) This regulation applies to the movement of the animal to a place that is a meat processing facility, game estate, safari park, or zoo.
+
+**Condition on point of origin PICA**
+
+(5) It is a condition of the exemption that, when the animal is to be moved, the point of origin PICA—
+
+- (a) provide the information described in subclause (6) in a form supplied by the NAIT organisation; and
+- (b) provide the form to—
+  - (i) the NAIT organisation; and
+  - (ii) the destination PICA at the place to which the animal is to be moved; and
+- (c) ensure that the completed form is received by the NAIT organisation and the destination PICA before the movement starts; and
+- (d) ensure that the animal is visibly identifiable before the movement starts.
+
+(6) The information is—
+
+- (a) the point of origin PICA's NAIT number; and
+- (b) the destination PICA's—
+  - (i) NAIT number, if the destination PICA is registered as a PICA; or
+  - (ii) name, and information about the place to which the animal is being moved, if the destination PICA is not registered as a PICA; and
+- (c) the animal's gender, breed, and approximate age; and
+- (d) the start date of the animal movement.
+
+**Condition on destination PICA who knows facts correct**
+
+(7) It is also a condition of the exemption that, when the animal has been moved and the destination PICA knows that the facts in the point of origin PICA's information are correct, the destination PICA—
+
+- (a) confirm to the NAIT organisation that the facts are correct; and
+- (b) provide to the NAIT organisation the end date of the animal movement; and
+- (c) do the confirming and providing within 48 hours after the end of the day on which the movement ends.
+
+**Condition on destination PICA who does not know facts correct**
+
+(8) It is also a condition of the exemption that, when the animal has been moved and the destination PICA does not know that the facts in the point of origin PICA's information are correct, the destination PICA—
+
+- (a) provide the information described in subclause (9); and
+- (b) provide it to the NAIT organisation; and
+- (c) provide it within 48 hours after the end of the day on which the movement ends.
+
+(9) The information is—
+
+- (a) the destination PICA's—
+  - (i) NAIT number, if the destination PICA is registered as a PICA; or
+  - (ii) name, and information about the place to which the animal has been moved, if the destination PICA is not registered as a PICA; and
+- (b) the point of origin PICA's—
+  - (i) NAIT number, if the point of origin PICA is registered as a PICA; or
+  - (ii) name, and information about the place from which the animal has been moved, if the point of origin PICA is not registered as a PICA; and
+- (c) the animal's gender, breed, and approximate age; and
+- (d) the end date of the animal movement.
+
+**Condition on PICA to specify number of fallow deer at NAIT location**
+
+(10) It is a condition of the exemption that the PICA provide the NAIT organisation at the end of each year with the number of fallow deer that are at the PICA’s NAIT location.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
 </details>
 
@@ -495,9 +616,15 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 #### 19 New borns not at game estates, safari parks, or zoos
 
-(1) This regulation applies to a NAIT animal born at a NAIT location that is not a game estate, safari park, or zoo.
+(1) This regulation applies to a NAIT animal born at a NAIT location or other location that is not a game estate, safari park, or zoo.
 
 (2) The PICA for the animal is exempt from the obligations in [section 30(1)(a)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) for the period starting with the day of the animal's birth and ending on the 180th day after it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4479856"></a>
 
@@ -513,7 +640,7 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 #### 21 Point of origin PICAs also destination PICAs
 
-(1) Subclauses (2) and (3) apply to a point of origin PICA moving a NAIT animal from 1 NAIT location to another NAIT location, if the PICA is the PICA for both locations.
+(1) Subclauses (2) and (3) apply to a point of origin PICA moving a NAIT animal from a NAIT location or other location to another NAIT location or other location, if the PICA is the PICA for both locations.
 
 (2) The PICA is exempt from the obligations in [section 31(2)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430345) to make the following declarations:
 
@@ -561,6 +688,12 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
   - (iii) the Birth ID number or RFID number of the NAIT device for each of the NAIT animals being moved; and
   - (iv) the end date of the animal movement; and
 - (c) provide it to the NAIT organisation within 48 hours after the end of the day on which the animal movement ends.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): replaced, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4479859"></a>
 
@@ -663,6 +796,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015)
 
 National Animal Identification and Tracing Amendment Act 2018 (2018 No 26): [section 11](../../../act/public/2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72293)
 
