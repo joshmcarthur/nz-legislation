@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2019
+**Version as at:** 14 December 2019
 
 **Assent:** 21 December 2004
 
@@ -4266,13 +4266,14 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | --- | --- | --- | --- | --- | --- |
 | Crown Irrigation Investments Limited | ✓ |  |  |  |  |
 | Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| New Zealand Venture Investment Fund Limited | ✓ | ✓ | ✓ |  | ✓ |
+| New Zealand Venture Investment Fund Limited | ✓ | ✓ | ✓ |  |  |
 | Radio New Zealand Limited |  |  |  |  | ✓ |
 | Television New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2: amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 2: amended, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314106) of the Crown Entities (Crown Irrigation Investments Limited) Order 2013 (SR 2013/290).
 - Schedule 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540010) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
 
@@ -5022,6 +5023,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
