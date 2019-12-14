@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 14 December 2019
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -58,11 +58,18 @@ This Act is the New Zealand Superannuation and Retirement Income Act 2001.
 The purpose of this Act is—
 
 - (a) to continue current entitlements to New Zealand superannuation:
-- (b) to establish a New Zealand Superannuation Fund with sufficient resources to meet the present and future cost of New Zealand superannuation:
+- (b) to establish a New Zealand Superannuation Fund (the **Fund**) with sufficient resources to meet the present and future cost of New Zealand superannuation:
 - (c) to provide for Government contributions to the Fund:
-- (d) to establish a Crown entity to manage and administer the Fund called the Guardians of New Zealand Superannuation:
+- (d) to establish a Crown entity called the Guardians of New Zealand Superannuation, which will manage and administer the Fund and the Venture Capital Fund established under the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767):
 - (e) to establish a process for signalling political agreement on the parameters for New Zealand superannuation entitlements and funding:
 - (f) to bring together in one Act all of the provisions for each of those matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 14 December 2019, by [section 4(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294687) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 3(d): replaced, on 14 December 2019, by [section 4(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294687) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 <a id="DLM113932"></a>
 
@@ -173,7 +180,9 @@ The purpose of this Act is—
 **subsidiary**—
 
 - (a) means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
+- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013)
+
+**VCF** means the Venture Capital Fund established under [section 8](../2019/76-venture-capital-fund-act-2019.md#LMS210800) of the Venture Capital Fund Act 2019.
 
 (2) In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
@@ -184,6 +193,7 @@ The purpose of this Act is—
 - Section 5(1) **New Zealand superannuation** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1) **VCF**: inserted, on 14 December 2019, by [section 5](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294690) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section 5(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -404,7 +414,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 **CPI** means the consumers price index-all groups published by Statistics New Zealand
 
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
 
 (2) Subject to subsection (3), the rates of New Zealand superannuation stated in paragraphs (a), (b), and (c) of clause 1 and paragraph (b) of clause 2 of [Schedule 1](#DLM115004) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
@@ -1047,7 +1057,13 @@ A person being paid a benefit under [section 31](#DLM114270) is not entitled to 
 
 <a id="DLM114280"></a>
 
-## Part 2 New Zealand Superannuation Fund
+## Part 2 New Zealand Superannuation Fund and Guardians of New Zealand Superannuation
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 14 December 2019, by [section 6](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294691) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 <a id="DLM114281"></a>
 
@@ -1057,10 +1073,17 @@ This Part—
 
 - (a) establishes the New Zealand Superannuation Fund:
 - (b) provides for payments into and out of the Fund:
-- (c) establishes the Guardians of New Zealand Superannuation to manage and administer the Fund:
+- (c) establishes the Guardians of New Zealand Superannuation to manage and administer the Fund and the VCF:
 - (d) requires the Guardians to invest the Fund on a prudent, commercial basis:
 - (e) empowers the Minister to give directions to the Guardians regarding the Government’s expectations as to the Fund’s performance, and requires the Guardians to have regard to those directions:
-- (g) provides for other matters relating to the Fund and the Guardians.
+- (g) provides for other matters relating to the Fund, the VCF, and the Guardians.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(c): amended, on 14 December 2019, by [section 7(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294692) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 36(g): amended, on 14 December 2019, by [section 7(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294692) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 ### New Zealand Superannuation Fund
 
@@ -1139,6 +1162,25 @@ The Fund is the property of the Crown.
 - (d) to meet any capital withdrawal under [section 47](#DLM114807).
 
 (3) No payment may be made out of the Fund except in accordance with subsection (1) or subsection (2) and unless it has been authorised by the Guardians.
+
+<a id="LMS299063"></a>
+
+#### 41A Guardians may apportion obligations
+
+(1) This section applies if the Guardians reasonably consider that an expense or other obligation is related to the operation of both the Fund and the VCF.
+
+(2) The Guardians may apportion the obligation in the manner that the Guardians consider reasonable so as to determine—
+
+- (a) the part of the obligation that is to be met out of the Fund under [section 41(2)(b)](#DLM114291); and
+- (b) the part of the obligation that is to be met out of the VCF under [section 12(1)(b)](../2019/76-venture-capital-fund-act-2019.md#LMS210804) of the Venture Capital Fund Act 2019.
+
+(3) The part of the obligation determined in relation to the Fund or the VCF must be treated as an obligation that is directly related to the operation of the Fund or the VCF (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 14 December 2019, by [section 8](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294694) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 ### Required capital contributions to Fund
 
@@ -1284,21 +1326,25 @@ The Minister may pay any money into the Fund that is additional to that required
 
 #### 49A Saving of certain transactions
 
-(1) A failure by the Guardians to comply with any provision of this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not affect the validity or enforceability of any deed, agreement, right, or obligation that is entered into, obtained, or incurred by—
+(1) A failure by the Guardians to comply with any provision of this Act, the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767), or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not affect the validity or enforceability of any deed, agreement, right, or obligation that is entered into, obtained, or incurred by—
 
 - (a) the Guardians; or
 - (b) a Fund investment vehicle referred to in [section 59A](#DLM6636409); or
+- (ba) a VCF investment vehicle referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019; or
 - (c) a Crown entity subsidiary of the Guardians.
 
 (2) This section applies only to the extent that the deed, agreement, right, or obligation is entered into, obtained, or incurred for the purpose of performing the functions of the Guardians.
 
-(3) This section applies despite anything to the contrary in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or any other enactment or rule of law.
+(3) This section applies despite anything to the contrary in this Act, the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767), or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or any other enactment or rule of law.
 
 1986 No 124 [s 21](../1986/124-state-owned-enterprises-act-1986.md#DLM98065)
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 23 October 2015, by [section 5](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM6210201) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 49A(1): amended, on 14 December 2019, by [section 9(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 49A(1)(ba): inserted, on 14 December 2019, by [section 9(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 49A(3): amended, on 14 December 2019, by [section 9(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -1325,9 +1371,18 @@ The Minister may pay any money into the Fund that is additional to that required
 
 #### 51 Functions
 
-(1) The functions of the Guardians are to manage and administer the Fund in accordance with this Act.
+(1) The functions of the Guardians are to manage and administer—
+
+- (a) the Fund in accordance with this Act; and
+- (b) the VCF in accordance with the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767).
 
 (2) The Guardians are not a trustee, or a constructive trustee, in relation to the exercise of their functions or any other matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): replaced, on 14 December 2019, by [section 10](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294696) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 <a id="DLM114821"></a>
 
@@ -1651,13 +1706,14 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 - (d) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians’ expectations about the performance of the Fund that were set out in the statement of performance expectations relating to that financial year; and
 - (e) a statement of the investment policies, standards, and procedures for the Fund established by the Guardians under [section 60](#DLM114836); and
 - (f) a statement signed by the chairperson of the board and the chief executive of the Guardians (if any) certifying whether or not the investment policies, standards, and procedures for the Fund have been complied with throughout that financial year; and
-- (g) a schedule of the investment managers and custodians used by the Guardians during that financial year and the classes of investments for which each was responsible.
+- (g) a schedule of the investment managers and custodians used by the Guardians in relation to the Fund during that financial year and the classes of investments for which each was responsible.
 
 <details><summary>Amendment history</summary>
 
 - Section 68: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(d): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 68(g): amended, on 14 December 2019, by [section 11](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294697) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -1687,7 +1743,7 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 
 #### 71 Performance reviews
 
-(1) From time to time, there must be conducted a review of how effectively and efficiently the Guardians are performing their functions.
+(1) From time to time, there must be conducted a review of how effectively and efficiently the Guardians are performing their functions in relation to the Fund.
 
 (2) The first performance review must be conducted as soon as practicable after 1 July 2003.
 
@@ -1695,8 +1751,8 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 
 (4) The Minister must set the terms of reference for the review, which must include (without limitation) requirements that the reviewer form an opinion about—
 
-- (a) whether or not the investment policies, standards, and procedures, established by the Guardians are appropriate to the Fund; and
-- (b) whether or not the investment policies, standards, and procedures, established by the Guardians have been complied with in all material respects; and
+- (a) whether or not the investment policies, standards, and procedures, established by the Guardians in relation to the Fund are appropriate to the Fund; and
+- (b) whether or not the investment policies, standards, and procedures, established by the Guardians in relation to the Fund have been complied with in all material respects; and
 - (c) the investment performance of the Fund.
 
 (5) Every performance review must be conducted by an independent person appointed by the Minister.
@@ -1709,6 +1765,14 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 (7) The Minister must present a copy of the report to the House of Representatives as soon as practicable after receiving it.
 
 (8) The costs of conducting a performance review must be met out of money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1): amended, on 14 December 2019, by [section 12(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294698) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 71(4)(a): amended, on 14 December 2019, by [section 12(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294698) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 71(4)(b): amended, on 14 December 2019, by [section 12(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294698) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 <a id="DLM114859"></a>
 
@@ -1731,6 +1795,14 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Minister under subsection (2) or subsection (3), add names to, and omit names from, [Schedule 4](#DLM115453) in accordance with this section.
 
+(5) In this section, a reference to [Part 2](#DLM114280) is a reference to Part 2 to the extent that it relates to the Fund (rather than to the VCF).
+
+<details><summary>Amendment history</summary>
+
+- Section 72(5): inserted, on 14 December 2019, by [section 13](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294699) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
+
 <a id="DLM114862"></a>
 
 #### 73 Amendments to Act
@@ -1743,7 +1815,15 @@ The annual report of the Guardians prepared each financial year under [Part 4](.
 - (b) whether consultation has taken place with the Guardians (to the extent that the amendment relates to [Part 2](#DLM114280)):
 - (c) the results of the consultation.
 
+(2A) Subsection (2)(a) relates to amendments to [Part 2](#DLM114280) to the extent that the amendments relate to the Fund (rather than to the VCF).
+
 (3) If the House of Representatives resolves that the balance in the Fund should be allocated to individual retirement accounts for all eligible contributors, the Guardians must report to the Minister and the Minister of Social Services and Employment, within 12 months of the date of the resolution, on the best means of allocating that balance to residents aged 18 or more having regard to the income tax paid by those individuals since 1 July 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2A): inserted, on 14 December 2019, by [section 14](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294700) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 ### Amendments to other Acts
 
@@ -1817,7 +1897,7 @@ The Social Security (Disability Services) Regulations 1993 (SR 1993/250) are con
 
 #### 79 Transitional provision for existing New Zealand superannuation entitlements
 
-Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the Social Welfare (Transitional Provisions) Act 1990 or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under [Part 1](#DLM113985).
+Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under [Part 1](#DLM113985).
 
 1990 No 26 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
@@ -2097,7 +2177,7 @@ The following rates are before deduction of tax:
 | - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
 |  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $720.84 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
 |  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $682.86 a week, subject to Income Test 3 |
-| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994) is equal to $45.28 a week |
+| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $45.28 a week |
 | - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $40.10 per week |
 
 <details><summary>Amendment history</summary>
@@ -2745,16 +2825,21 @@ The board must delegate a deliberation or decision to a committee if the effect 
 
 #### 39 Additional persons to whom delegations can be made
 
-The board may delegate any of the functions or powers of the board or the entity to all or any of the following, despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004:
+(1) The board may, in relation to the Fund, delegate any of the functions or powers of the board or the entity to all or any of the following, despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004:
 
 - (a) a person appointed to undertake the investment of any part of the Fund under [section 62](#DLM114838):
 - (b) a custodian:
 - (c) a Fund investment vehicle that is formed or controlled under [section 59A](#DLM6636409).
 
+(2) The board may, in relation to the VCF, delegate any of the functions or powers of the board or the entity to all or any of the following, despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004:
+
+- (a) a person appointed to undertake the investment of any part of the VCF under [section 29](../2019/76-venture-capital-fund-act-2019.md#LMS210820) of the Venture Capital Fund Act 2019:
+- (b) a person appointed under [section 30](../2019/76-venture-capital-fund-act-2019.md#LMS210821) of the Venture Capital Fund Act 2019 to act as custodian of the VCF, or any part of the VCF:
+- (c) a VCF investment vehicle that is formed or controlled under [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 39: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 39(c): inserted, on 23 October 2015, by [section 9(1)](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708819) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Schedule 3 clause 39: replaced, on 14 December 2019, by [section 15](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294702) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -2976,7 +3061,13 @@ New Zealand National Party
 
 <a id="DLM115458"></a>
 
-### Part 2 Political parties that are in agreement with Part 2 of Act
+### Part 2 Political parties that are in agreement with Part 2 of Act (to extent that it relates to Fund)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 heading: amended, on 14 December 2019, by [section 16](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294703) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
 
 New Zealand Labour Party
 
@@ -3225,6 +3316,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Superannuation and Retirement Income Amendment Act 2019](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294679) (2019 No 77)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 27](../2019/56-statutes-amendment-act-2019.md#LMS59029)
 
