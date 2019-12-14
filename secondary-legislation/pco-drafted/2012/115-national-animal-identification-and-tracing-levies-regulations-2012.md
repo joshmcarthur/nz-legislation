@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/115/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/115/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 14 December 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 62](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) of the National Animal Identification and Tracing Act 2012, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 62](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) of the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -71,7 +71,7 @@ In these regulations,—
 
 - (a) a slaughter levy imposed under [regulation 5(1)](#DLM4499990):
 - (b) a tag levy imposed under [regulation 5(2)](#DLM4499990):
-- (c) an impracticable to tag levy imposed under [regulation 5(3)](#DLM4499990)
+- (c) an unsafe to tag levy imposed under [regulation 5(3)](#DLM4499990)
 
 **levy year** means a period of 12 months starting on 1 July and ending on 30 June
 
@@ -79,6 +79,12 @@ In these regulations,—
 
 - (a) owns an animal; and
 - (b) is in the business of farming livestock whether or not in conjunction with another business.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **levy** paragraph (c): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4500130"></a>
 
@@ -94,14 +100,16 @@ A reference in these regulations to the payment or recovery of a levy must be re
 
 (2) A tag levy is imposed on a buyer of a NAIT device for a cattle animal from a manufacturer or supplier of NAIT devices.
 
-(3) An impracticable to tag levy is imposed on an owner of an animal if—
+(3) An unsafe to tag levy is imposed on an owner of an animal if—
 
-- (a) the PICA for the animal (other than a fallow deer of any age or gender or a trophy stag) has decided under [regulation 17(2)](116-national-animal-identification-and-tracing-obligations-and-exemptions.md#DLM4479853) of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012 that it is impracticable to fit a NAIT device to the animal; and
+- (a) the PICA for the animal (other than a fallow deer of any age or gender or a trophy stag) has decided under [regulation 17(2)](116-national-animal-identification-and-tracing-obligations-and-exemptions.md#DLM4479853) of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012 that it is unsafe to fit a NAIT device to the animal; and
 - (b) the animal is slaughtered at a meat processing facility.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(3): replaced, on 1 July 2016, by [regulation 4](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830678) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
+- Regulation 5(3): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Regulation 5(3)(a): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
 </details>
 
@@ -115,26 +123,39 @@ A reference in these regulations to the payment or recovery of a levy must be re
 
 (2) A buyer described in [regulation 5(2)](#DLM4499990) is primarily responsible for paying the tag levy.
 
-(3) An owner described in [regulation 5(3)](#DLM4499990) is primarily responsible for paying the impracticable to tag levy.
+(3) An owner described in [regulation 5(3)](#DLM4499990) is primarily responsible for paying the unsafe to tag levy.
 
 (4) No person described in [regulation 5](#DLM4499990) is exempt from paying the applicable levy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4499998"></a>
 
 #### 7 Collection agent actually pays levies
 
-(1) A slaughter agent must pay the slaughter levy or the impracticable to tag levy to the Director-General.
+(1) A slaughter agent must pay the slaughter levy or the unsafe to tag levy to the Director-General.
 
 (2) A tag agent must pay the tag levy to the NAIT organisation.
 
 (3) A collection agent may charge a collection fee of not more than 0.25% of the levy payable (exclusive of GST) plus the GST payable on the fee by deducting the fee plus GST before paying the levy under subclause (1) or (2).
 
-(4) A slaughter agent that wishes to recover the slaughter levy or the impracticable to tag levy must,—
+(4) A slaughter agent that wishes to recover the slaughter levy or the unsafe to tag levy must,—
 
 - (a) if the slaughter agent buys the animal from its owner,—
   - (i) deduct the amount of the levy from the payment made to the owner for the animal; and
   - (ii) supply the owner with information about the amount of levy deducted; or
 - (b) if the slaughter agent slaughters the animal on its owner's behalf, recover the amount of the levy as a debt due from the owner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Regulation 7(4): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4500133"></a>
 
@@ -177,13 +198,14 @@ The NAIT organisation must calculate the amounts of levy payable using a funding
 
 (2) The maximum rate for the tag levy in a levy year is $1.35 (exclusive of GST) per NAIT device.
 
-(3) The maximum rate for the impracticable to tag levy for a cattle animal or deer is, for 1 July 2016 to 30 June 2019, $18.77 per cattle animal or deer (exclusive of GST).
+(3) The maximum rate for the unsafe to tag levy for a cattle animal or deer is, for 1 July 2016 to 30 June 2019, $18.77 per cattle animal or deer (exclusive of GST).
 
 (4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(3): replaced, on 1 July 2016, by [regulation 5](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830679) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
+- Regulation 10(3): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Regulation 10(4): revoked, on 1 July 2016, by [regulation 5](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830679) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
 
 </details>
@@ -212,9 +234,9 @@ The NAIT organisation must notify the actual rates—
 
 #### 13 When payable
 
-(1) The due date for payment of the slaughter levy or the impracticable to tag levy is the date on which the animal is slaughtered at the meat processing facility.
+(1) The due date for payment of the slaughter levy or the unsafe to tag levy is the date on which the animal is slaughtered at the meat processing facility.
 
-(2) The latest date for payment of the slaughter levy or the impracticable to tag levy is—
+(2) The latest date for payment of the slaughter levy or the unsafe to tag levy is—
 
 - (a) 18 days after a demand is made by the Director-General; or
 - (b) a date after the 18 days set by the Director-General.
@@ -222,6 +244,13 @@ The NAIT organisation must notify the actual rates—
 (3) The due date for payment of the tag levy is the date on which the NAIT device is bought.
 
 (4) The latest date for payment of the tag levy is 20 days after the end of the month in which the NAIT device is bought.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Regulation 13(2): amended, on 14 December 2019, by [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
 
 <a id="DLM4500141"></a>
 
@@ -297,12 +326,12 @@ The NAIT organisation must spend levies on performing functions under the [Natio
 (5) For the purposes of the Act,—
 
 - (a) an agreement under subclause (2) is an arbitration agreement; and
-- (b) if the parties do not agree under subclause (3), the arbitrator is appointed under [Schedule 1](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430573) of the Act; and
+- (b) if the parties do not agree under subclause (3), the arbitrator is appointed under [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Act; and
 - (c) whether appointed by the parties or under the Act, the arbitrator is an arbitral tribunal; and
 - (d) the arbitrator follows the procedures for an arbitral tribunal specified in the Act; and
 - (e) the costs of the arbitration, including the arbitrator's remuneration, are determined—
   - (i) by agreement between the parties; or
-  - (ii) if the parties do not agree, under [Schedule 2](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3752709) of the Act.
+  - (ii) if the parties do not agree, under [Schedule 2](../../../act/public/1996/99-arbitration-act-1996.md#DLM405762) of the Act.
 
 <a id="DLM4500149"></a>
 
@@ -344,6 +373,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): [section 27](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015)
 
 [National Animal Identification and Tracing (Levies) Amendment Regulations 2016](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830671) (LI 2016/97)
 
