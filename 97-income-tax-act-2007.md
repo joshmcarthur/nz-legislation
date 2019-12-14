@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2019
+**Version as at:** 14 December 2019
 
 **Assent:** 1 November 2007
 
@@ -10755,7 +10755,8 @@ exempt income
 - (b) State enterprises:
 - (c) Crown Research Institutes:
 - (d) a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001:
-- (e) a company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund).
+- (db) a VCF investment vehicle as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019:
+- (e) a company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund and VCF).
 
 **Exclusion: mixed-ownership enterprises**
 
@@ -10765,18 +10766,21 @@ exempt income
 
 (6) In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-amount, Crown Research Institute, exempt income, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee
+amount, Crown Research Institute, exempt income, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee, VCF
 
-2004 No 35 s [CW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s CW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CW 38(3): amended, on 30 June 2014, by [section 28](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735893) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 38(5)(d): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)(db): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5)(e): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)(e): amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section CW 38 list of defined terms **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -13318,6 +13322,8 @@ amount, arrangement, emissions unit, excepted financial arrangement, excluded in
 - (b) the Crown as owner of the New Zealand Superannuation Fund:
 - (bb) a Fund investment vehicle, as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
 - (bc) a company that is treated as being wholly owned by the Crown under[section HR 4B](#DLM4035400):
+- (bd) the Crown as owner of the VCF:
+- (be) a VCF investment vehicle, as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400):
 - (c) a life insurer.
 
 **Excluded income**
@@ -13344,7 +13350,7 @@ amount, arrangement, emissions unit, excepted financial arrangement, excluded in
 - (a) a fixed-rate share, within the meaning of paragraphs (a) to (d) of the definition of that term; or
 - (b) a share for which the amount payable on cancellation is no more than the available subscribed capital per share calculated under the slice rule.
 
-actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule
+actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF
 
 <details><summary>Amendment history</summary>
 
@@ -13352,6 +13358,8 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 - Section CX 55(1)(b): replaced, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)(bb): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)(bc): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)(bd): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section CX 55(1)(be): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CX 55(2)(a): amended, on 23 October 2015, by [section 5(2)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(3)(b)(ii): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 9(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786802) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CX 55(4): replaced, on 2 November 2012, by [section 17(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -13360,6 +13368,7 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 - Section CX 55 list of defined terms **non-participating redeemable share**: repealed, on 2 November 2012, by [section 17(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **pay**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **slice rule**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -71424,28 +71433,38 @@ income tax, Government Superannuation Fund, superannuation scheme, trust, truste
 
 <a id="DLM4035400"></a>
 
-#### HR 4B Activities relating to New Zealand Superannuation Fund
+#### HR 4B Activities relating to New Zealand Superannuation Fund and Venture Capital Fund
 
 **When this section applies**
 
-(1) This section applies to determine for this Act the rules that determine the amounts of income derived and expenditure incurred by the Crown as owner of the New Zealand Superannuation Fund (the **Fund**).
+(1) This section applies to determine for this Act the rules that determine the amounts of income derived and expenditure incurred by the Crown as owner of the New Zealand Superannuation Fund (the **Fund**) and the VCF.
 
-**Activities of the Crown relating to Fund**
+**Activities of the Crown relating to Fund or VCF**
 
-(2) Amounts of income derived and expenditure incurred by the Crown in activities relating to the Fund are determined as if the amounts were being derived or incurred by a company (the **Fund company**), other than a public authority, that was a special corporate entity wholly owned by the Minister of the Crown who was for the time being responsible for the administration of the New Zealand Superannuation and Retirement Income Act 2001, [Parts 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM114280) and [3](../2001/84-new-zealand-superannuation-act-2001.md#DLM114859).
+(2) Amounts of income derived and expenditure incurred by the Crown in activities relating to the Fund or the VCF are determined as if the amounts were being derived or incurred by a company (the **Fund/VCF company**), other than a public authority, that was a special corporate entity wholly owned by,—
 
-**Fund investment vehicles**
+- (a) in the case of the Fund, the Minister of the Crown who was for the time being responsible for the administration of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), [Parts 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM114280) and [3](../2001/84-new-zealand-superannuation-act-2001.md#DLM114859):
+- (b) in the case of the VCF, the Minister of the Crown who was for the time being responsible for the administration of the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767).
 
-(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund, to a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
+**Fund investment vehicles and VCF investment vehicles**
 
-- (a) the Crown were the Fund company; and
-- (b) interests in the Fund investment vehicle or company held by the Guardians were owned by the Crown as the Fund company.
+(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund and of the VCF, to a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, to a VCF investment vehicle as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
 
-amount, company, consolidation rules, continuity provisions, group of companies, income, public authority, special corporate entity
+- (a) the Crown were the Fund/VCF company; and
+- (b) interests in the Fund investment vehicle, VCF investment vehicle, or company held by the Guardians were owned by the Crown as the Fund/VCF company.
+
+amount, company, consolidation rules, continuity provisions, group of companies, income, public authority, special corporate entity, VCF
 
 <details><summary>Amendment history</summary>
 
 - Section HR 4B: replaced, on 23 October 2015, by [section 6](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509509) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section HR 4B heading: amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(1): amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(2) heading: replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(2): replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(3) heading: replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(3): replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B list of defined terms **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
 
@@ -109406,6 +109425,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) require the return of all amounts advanced to the other party, if the other party’s rights and obligations under the financial arrangement are expressed in a foreign currency:
 - (b) in the old financial arrangements rules, is defined in [section EZ 48](#DLM1516137) (Definitions)
 
+**VCF** means the Venture Capital Fund established under [section 8](../2019/76-venture-capital-fund-act-2019.md#LMS210800) of the Venture Capital Fund Act 2019
+
 **venture investment agreement** is defined in [section CW 13(6)](#DLM1513171) (Proceeds from share or option acquired under venture investment agreement)
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in [Schedule 2](../2004/115-crown-entities-act-2004.md#DLM331125) of the Crown Entities Act 2004
@@ -110735,6 +110756,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: amended, on 18 March 2019, by [section 278(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section YA 1 **veteran's pension**: replaced, on 17 July 2013, by [section 98(41)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -113689,6 +113711,18 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 </details>
 
+<a id="LMS298908"></a>
+
+#### 12 Taxable income: Venture Capital Fund
+
+The basic rate of income tax on each dollar of taxable income derived by the Crown through the VCF is the rate applying to companies set out in [clause 2](#DLM1523201).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 12: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
+
 <a id="DLM1523208"></a>
 
 ### Part B Low income amount
@@ -116100,7 +116134,9 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 - (2) A foreign PIE equivalent.
 - (3) A life insurer.
 - (4) The Crown as owner of the New Zealand Superannuation Fund.
+- (4BA) The Crown as owner of the VCF.
 - (4B) A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
+- (4BB) A VCF investment vehicle, as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (4C) A company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (5) The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 - (6) The Earthquake Commission.
@@ -116115,7 +116151,9 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 <details><summary>Amendment history</summary>
 
 - Schedule 29 part A item 4: replaced, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Schedule 29 part A item 4BA: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4B: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Schedule 29 part A item 4BB: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4C: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Schedule 29 part A item 7: replaced, on 18 March 2019, by [section 290(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 29 part A item 7B: inserted, on 18 March 2019, by [section 290(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -133388,6 +133426,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
 [Income Tax (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259359) (LI 2019/240)
 
