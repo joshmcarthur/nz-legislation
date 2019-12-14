@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Animal Products Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/207/en/2018-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/207/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2018
+**Version as at:** 14 December 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -322,7 +322,7 @@ Before making specifications of the kinds referred to in [regulations 5](#DLM957
 
 <details><summary>Amendment history</summary>
 
-- Part 1A: inserted, on 10 September 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/132-animal-products-amendment-regulations-2018.md) of the Animal Products Amendment Regulations 2018
+- Part 1A: inserted, on 10 September 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/132-animal-products-amendment-regulations-2018.md) of the Animal Products Amendment Regulations 2018 (LI 2018/132).
 
 </details>
 
@@ -458,6 +458,245 @@ Before making specifications of the kinds referred to in [regulations 5](#DLM957
 
 The Animal Products Regulations 1999 (SR 1999/345) are revoked.
 
+<a id="LMS298304"></a>
+
+## Schedule Forms
+
+[r 21A](#LMS82224)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 14 December 2019, by [section 28(2)](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS265107) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
+<a id="LMS298302"></a>
+
+### 1 Infringement notice
+
+[Section 125C](../../../act/public/1999/93-animal-products-act-1999.md#LMS19234) of the Animal Products Act 1999
+
+###### (Front page)
+
+Notice number:
+
+###### Details of person served
+
+Full name or company name:
+
+\*Date of birth:
+
+Trading name (if different to company name):
+
+Physical address:
+
+Post code:
+
+Business address (if different to physical address):
+
+Electronic address:
+
+|  |
+| --- |
+| \*Omit if the notice is served on a company. |
+
+###### Alleged infringement offence
+
+Date of offence:
+
+Time:
+
+Location:
+
+Fee payable to Director-General: $\[*amount*\]
+
+This is an infringement offence against \[*section or regulation number*\] of the \[*Act or regulation name*\].
+
+Charge text: \[*narrative of events*\]
+
+###### Issuing details
+
+Date served:
+
+Issuing inspector’s warrant number:
+
+Method infringement notice served by:
+
+###### Procedure for payment of infringement fee
+
+The infringement fee is payable within 28 days after \[*earliest date notice served personally or posted*\].
+
+The infringement fee is payable to the Director-General of the Ministry for Primary Industries by any of the following methods: \[*specify payment options*\]
+
+**Important**: Please read the information about infringement offences printed on the back of this notice.
+
+\[*Deposit slip is printed here*.\]
+
+###### (Back page)
+
+###### **Information about infringement offences**
+
+**Note**: If there is anything in these notes that you do not understand, you should consult a lawyer immediately.
+
+###### 1 **Payment of infringement fee**
+
+- If you pay the infringement fee for the alleged infringement offence within 28 days after the service of this notice, no further action in respect of the infringement offence will be taken. Payment should be made to the Director-General of the Ministry for Primary Industries in accordance with the instructions on the front page of this notice.
+
+###### 2 **Further action**
+
+- If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to \[*the prosecutor*\] at the address shown in the note at the end of this information within 28 days after the service of this notice.
+
+###### 3 **Defences**
+
+- You have a defence against any proceedings for the alleged infringement offence if you prove that the infringement fee has been paid to the Director-General of the Ministry for Primary Industries by one of the payment methods specified on the front of this notice within 28 days after the service of this notice. There may be additional defences available to you.
+- **Note**: Late payment, or payment by any other method, will not be a defence.
+
+###### 4 **Right to request hearing**
+
+- (1) You have the right to request a hearing. A request for a hearing must be made in writing, be signed by you, and be delivered to \[*the prosecutor*\] at the address shown in the note at the end of this information within 28 days after the service of this notice. If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
+- (2) If you deny liability for the offence, \[*the prosecutor*\] will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless \[*the prosecutor*\] decides not to commence court proceedings).
+- **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any fine.
+- (3) If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,—
+  - (a) admit the offence; and
+  - (b) set out the written submissions you wish the court to consider. \[*The prosecutor*\] will then file your letter with the court (unless \[*the prosecutor*\] decides not to commence court proceedings) and indicate if you wish to appear.
+- **Note**: Any costs will be imposed in addition to any fine.
+
+###### 5 **Consequences of taking no action**
+
+- If you do not pay the infringement fee and do not request a hearing within 28 days after the service of this notice, you will be served with a reminder notice (unless \[*the prosecutor*\] decides otherwise).
+- If you do not pay the infringement fee and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of the reminder notice, you will become liable to pay costs in addition to the infringement fee (unless \[*the prosecutor*\] decides not to commence court proceedings against you).
+
+###### 6 **Questions and other correspondence**
+
+- In any correspondence, please include—
+  - (a) the date of the infringement notice; and
+  - (b) the infringement notice number; and
+  - (c) the course of action you are taking in respect of the alleged offence; and
+  - (d) your full address for replies.
+- **Note**: All queries and all correspondence regarding this notice must be directed to \[*specify full address*\]. Further details of your rights and obligations are set out in [sections 125B to 125D](../../../act/public/1999/93-animal-products-act-1999.md#LMS19233) of the Animal Products Act 1999 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: inserted, on 14 December 2019, by [section 28(2)](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS265107) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
+<a id="LMS298303"></a>
+
+### 2 Reminder notice
+
+[Section 125C](../../../act/public/1999/93-animal-products-act-1999.md#LMS19234) of the Animal Products Act 1999
+
+###### (Front page)
+
+Notice number:
+
+###### Details of person served
+
+Full name or company name:
+
+\*Date of birth:
+
+Trading name (if different to company name):
+
+Physical address:
+
+Post code:
+
+Business address (if different to physical address):
+
+Electronic address:
+
+\*Driver licence:
+
+Other identification (if no driver licence):
+
+Telephone number:
+
+|  |
+| --- |
+| \*Omit if the notice is served on a company. |
+
+###### Alleged infringement offence details
+
+Date of offence:
+
+Time:
+
+Location:
+
+Fee payable to Director-General: $\[*amount*\]
+
+This is an infringement offence against \[*section or regulation number*\] of the \[*Act or regulation name*\].
+
+Charge text: \[*narrative of events*\]
+
+###### Service details (to be provided for filing in court)
+
+Date infringement notice served:
+
+Issuing inspector’s warrant number:
+
+Reminder notice served by \[*method of service*\] on \[*date of service*\].
+
+The last day for payment is \[*date*\], being 28 days from the date of service of the infringement notice recorded on this notice.
+
+###### Procedure for payment of infringement fee
+
+Infringement fees may be paid to the Director-General of the Ministry for Primary Industries by any of the following methods: \[*specify payment options*\]
+
+**Important**: Please read the information about infringement offences printed on the back of this notice.
+
+\[*Deposit slip is printed here*.\]
+
+###### (Back page)
+
+###### *Information about infringement offences*
+
+**Note**: If there is anything in these notes that you do not understand, you should consult a lawyer immediately.
+
+###### 1 **Payment of infringement fee**
+
+- If you pay the infringement fee for the alleged infringement offence within 28 days after the service of this notice, no further action in respect of the infringement offence will be taken. Payment should be made to the Director-General of the Ministry for Primary Industries in accordance with the instructions on the front page of this notice.
+
+###### 2 **Further action**
+
+- If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to \[*the prosecutor*\] at the address shown in the note at the end of this information within 28 days after the service of this notice.
+
+###### 3 **Defences**
+
+- You have a defence against any proceedings for the alleged infringement offence if you prove that the infringement fee has been paid to the Director-General of the Ministry for Primary Industries by one of the payment methods specified on the front of this notice within 28 days after the service of this notice. There may be additional defences available to you.
+- **Note**: Late payment, or payment by any other method, will not be a defence.
+
+###### 4 **Right to request hearing**
+
+- (1) You have the right to request a hearing. A request for a hearing must be made in writing, be signed by you, and be delivered to \[*the prosecutor*\] at the address shown in the note at the end of this information within 28 days after the service of this notice. If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
+- (2) If you deny liability for the offence, \[*the prosecutor*\] will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless \[*the prosecutor*\] decides not to commence court proceedings).
+- **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any fine.
+- (3) If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,—
+  - (a) admit the offence; and
+  - (b) set out the written submissions you wish the court to consider. \[*The prosecutor*\] will then file your letter with the court (unless \[*the prosecutor*\] decides not to commence court proceedings) and indicate if you wish to appear.
+- **Note**: Any costs will be imposed in addition to any fine.
+
+###### 5 **Consequences of taking no action**
+
+- If you do not pay the infringement fee and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of this notice, you will become liable to pay costs in addition to the infringement fee (unless \[*the prosecutor*\] decides not to commence court proceedings against you).
+
+###### 6 **Questions and other correspondence**
+
+- In any correspondence, please include—
+  - (a) the date of the infringement notice; and
+  - (b) the infringement notice number; and
+  - (c) the course of action you are taking in respect of the alleged offence; and
+  - (d) your full address for replies.
+- **Note**: All queries and all correspondence regarding this notice must be directed to \[*specify full address*\]. Further details of your rights and obligations are set out in [sections 125B to 125D](../../../act/public/1999/93-animal-products-act-1999.md#LMS19233) of the Animal Products Act 1999 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: inserted, on 14 December 2019, by [section 28(2)](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS265107) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+
+</details>
+
 Martin Bell,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -479,6 +718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): [section 28](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS265107)
 
 [Animal Products Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/132-animal-products-amendment-regulations-2018.md) (LI 2018/132)
 
