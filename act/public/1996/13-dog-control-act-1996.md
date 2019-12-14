@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2019
+**Version as at:** 14 December 2019
 
 **Assent:** 2 May 1996
 
@@ -137,21 +137,21 @@ but does not include any person who has seized or taken custody of the dog under
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **companion dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **companion dog**: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **disability assist dog**: replaced, on 21 March 2019, by [section 4](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49034) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2 **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **guide dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 **hearing ear dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **guide dog**: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **hearing ear dog**: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **Minister**: inserted, on 1 December 2003, by [section 3(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **owner**: amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 2 **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
-- Section 2 **register**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **register**: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **registration year**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **specified agency**: inserted, on 1 December 2003, by [section 3(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **stock** paragraph (b): amended, on 12 December 2012, by [section 4](../2012/100-dog-control-amendment-act-2012.md#DLM4989809) of the Dog Control Amendment Act 2012 (2012 No 100).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **veterinarian**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 **working dog** paragraph (a): substituted, on 28 June 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **veterinarian**: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **working dog** paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **working dog** paragraph (b)(i): amended, on 1 March 1998, pursuant to [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 2 **working dog** paragraph (b)(i): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2 **working dog** paragraph (b)(iv): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -335,16 +335,16 @@ All money received and retained by a territorial authority under this Act shall 
 
 - Section 10(1): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 10(2): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 10(2): amended, on 28 June 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 10(3)(ea): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 10(3)(eb): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(2): amended, on 28 June 2006, by section 29(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)(ea): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)(eb): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(4): substituted, on 1 December 2003, by [section 5(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 10(5)(a)(ii): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 10(5)(a)(iii): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 10(6): substituted, on 1 December 2003, by [section 5(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 10(6)(a): amended, on 28 June 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(6)(a): amended, on 28 June 2006, by section 29(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(8A): inserted, on 1 December 2003, by [section 5(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 10(10): added, on 28 June 2006, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(10): added, on 28 June 2006, by section 5(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -370,7 +370,7 @@ All money received and retained by a territorial authority under this Act shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 10AA: inserted, on 28 June 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10AA: inserted, on 28 June 2006, by section 6 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -467,9 +467,9 @@ All money received and retained by a territorial authority under this Act shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 14(3)(a): substituted, on 28 June 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(3)(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 14(3)(a): amended, on 1 October 2012, by [section 232(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136961) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 14(4): added, on 28 June 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(4): added, on 28 June 2006, by section 7(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 14(5): inserted, on 1 October 2012, by [section 232(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136961) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(6): inserted, on 1 October 2012, by [section 232(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136961) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -507,9 +507,9 @@ All money received and retained by a territorial authority under this Act shall 
 
 - Section 15: substituted, on 1 December 2003, by [section 7](../2003/119-dog-control-amendment-act-2003.md#DLM229340) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 15(3)(a): amended, on 7 July 2004, by [section 3(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303120) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 15(3)(b): substituted, on 28 June 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 15(3)(b): substituted, on 28 June 2006, by section 8(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 15(4): amended, on 7 July 2004, by [section 3(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303120) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 15(6): repealed, on 28 June 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 15(6): repealed, on 28 June 2006, by section 8(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -935,7 +935,7 @@ Every classification as a probationary owner and every disqualification under th
 
 - Section 30(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(1)(a)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 30(1)(b): amended, on 28 June 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 30(1)(b): amended, on 28 June 2006, by section 9 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 30(1)(d)(i): amended, on 1 December 2003, by [section 16(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229354) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 30(2): amended, on 7 July 2004, by [section 8(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303125) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 30(2)(a)(i): amended, on 1 December 2003, by [section 16(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229354) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -954,7 +954,7 @@ Every classification as a probationary owner and every disqualification under th
 
 <details><summary>Amendment history</summary>
 
-- Section 30AA: inserted, on 28 June 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 30AA: inserted, on 28 June 2006, by section 10 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1009,7 +1009,7 @@ Every classification as a probationary owner and every disqualification under th
 
 - Section 30A: inserted, on 1 December 2003, by [section 17](../2003/119-dog-control-amendment-act-2003.md#DLM229356) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 30A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 30A(5)(a): substituted, on 28 June 2006, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 30A(5)(a): substituted, on 28 June 2006, by section 11 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1079,7 +1079,7 @@ and may uphold or rescind the classification.
 <details><summary>Amendment history</summary>
 
 - Section 32: substituted, on 1 December 2003, by [section 19](../2003/119-dog-control-amendment-act-2003.md#DLM229364) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 32(1)(c): amended, on 28 June 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 32(1)(c): amended, on 28 June 2006, by section 29(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 32(1)(d): amended, on 7 July 2004, by [section 9(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 32(1)(e): amended, on 7 July 2004, by [section 9(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1097,7 +1097,7 @@ and may uphold or rescind the classification.
 
 <details><summary>Amendment history</summary>
 
-- Section 32A: inserted, on 28 June 2006, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 32A: inserted, on 28 June 2006, by section 12 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1150,8 +1150,8 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 - Section 33A: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 33A(3): amended, on 1 November 2004, by [section 10](../2004/61-dog-control-amendment-act-2004.md#DLM303127) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 33A(3)(c): amended, on 28 June 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 33A(3)(d): added, on 28 June 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33A(3)(c): amended, on 28 June 2006, by section 13 of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33A(3)(d): added, on 28 June 2006, by section 13 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1252,10 +1252,10 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 <details><summary>Amendment history</summary>
 
 - Section 33E: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 33E(1)(b): amended, on 28 June 2006, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 33E(2): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 33E(3): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 33E(4): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(1)(b): amended, on 28 June 2006, by section 29(4) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(2): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(3): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(4): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 33E(5): amended, on 7 July 2004, by [section 12](../2004/61-dog-control-amendment-act-2004.md#DLM303129) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -1270,7 +1270,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 33EA: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33EA: inserted, on 28 June 2006, by section 14 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1295,7 +1295,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 33EB: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33EB: inserted, on 28 June 2006, by section 14 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1314,7 +1314,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 33EC: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33EC: inserted, on 28 June 2006, by section 14 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 33EC(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1323,7 +1323,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Heading: inserted, on 28 June 2006, by section 14 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1343,7 +1343,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 33ED: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33ED: inserted, on 28 June 2006, by section 14 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1409,12 +1409,12 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 34(2)(a): amended, on 28 June 2006, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 34(2)(da): inserted, on 28 June 2006, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(a): amended, on 28 June 2006, by section 15(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(da): inserted, on 28 June 2006, by section 15(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 34(2)(ea): inserted, on 1 December 2003, by [section 22(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229375) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 34(2)(g): substituted, on 1 December 2003, by [section 22(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229375) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 34(2A): inserted, on 28 June 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 34(4): substituted, on 28 June 2006, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2A): inserted, on 28 June 2006, by section 15(3) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(4): substituted, on 28 June 2006, by section 15(4) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 34(6): substituted, on 7 July 2004, by [section 13](../2004/61-dog-control-amendment-act-2004.md#DLM303130) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -1462,7 +1462,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - Section 35(2): amended, on 7 July 2004, by [section 14(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 35(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 35(2)(e): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
-- Section 35(2)(f): amended, on 28 June 2006, by [section 29(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 35(2)(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 35(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5)(a): amended, on 1 January 2000, pursuant to [section 198](../1999/142-animal-welfare-act-1999.md#DLM51970) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(6): added, on 7 July 2004, by [section 14(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
@@ -1572,7 +1572,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1A): inserted, on 28 June 2006, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36(1A): inserted, on 28 June 2006, by section 16 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36(3): amended, on 7 July 2004, by [section 16](../2004/61-dog-control-amendment-act-2004.md#DLM303135) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -1627,15 +1627,15 @@ requests, for any lawful purpose, the name and address of the registered owner o
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 1 July 2006, by [section 24](../2003/119-dog-control-amendment-act-2003.md#DLM229379) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 36A(2A): inserted (with effect on 1 July 2006), on 28 June 2006, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(2A): inserted (with effect on 1 July 2006), on 28 June 2006, by section 17 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(3): substituted (with effect on 1 July 2006), on 7 July 2004, by [section 17(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(3A): inserted (with effect on 1 July 2006), on 7 July 2004, by [section 17(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by [section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)(a) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)(b) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(5): substituted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(5A): inserted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 36A(7): repealed (without coming into force), on 28 June 2006, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(7): repealed (without coming into force), on 28 June 2006, by section 18(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1687,7 +1687,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 28 June 2006, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 38: substituted, on 28 June 2006, by section 19 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1715,7 +1715,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 <details><summary>Amendment history</summary>
 
-- Section 40(2): amended, on 28 June 2006, by [section 29(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 40(2): amended, on 28 June 2006, by section 29(7) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -1742,7 +1742,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <details><summary>Amendment history</summary>
 
-- Section 41A: inserted, on 28 June 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 41A: inserted, on 28 June 2006, by section 20 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 41A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1777,7 +1777,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 - Section 42: substituted, on 1 December 2003, by [section 26](../2003/119-dog-control-amendment-act-2003.md#DLM229383) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 42(1): amended, on 28 June 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 42(1): amended, on 28 June 2006, by section 21 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 42(3): substituted, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 42(4): added, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
 
@@ -1856,7 +1856,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Section 48 heading: amended, on 28 June 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 48 heading: amended, on 28 June 2006, by section 22 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 48(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(3): amended, on 1 December 2003, by [section 28](../2003/119-dog-control-amendment-act-2003.md#DLM229386) of the Dog Control Amendment Act 2003 (2003 No 119).
 
@@ -2331,7 +2331,7 @@ may forthwith either seize or destroy that dog.
 
 - Section 64(1): substituted, on 1 December 2003, by [section 40(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 64(1)(b): amended, on 28 June 2006, by [section 29(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 64(1)(b): amended, on 28 June 2006, by section 29(8) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 64(6): added, on 1 December 2003, by [section 40(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 64(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2390,11 +2390,42 @@ may forthwith either seize or destroy that dog.
 <details><summary>Amendment history</summary>
 
 - Section 66(1): amended, on 1 December 2003, by [section 41(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 66(2)(c): amended, on 28 June 2006, by [section 29(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 66(2)(c): amended, on 28 June 2006, by section 29(9) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 66(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(4)(b): amended, on 7 July 2004, by [section 23](../2004/61-dog-control-amendment-act-2004.md#DLM303142) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 66(4)(h): amended, on 1 December 2003, by [section 41(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 66(6): added, on 1 December 2003, by [section 41(3)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Category 1 offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 December 2019, by [section 4](../2019/75-dog-control-category-1-offences-amendment-act-2019.md#LMS40363) of the Dog Control (Category 1 Offences) Amendment Act 2019 (2019 No 75).
+
+</details>
+
+<a id="LMS298384"></a>
+
+#### 66A Jurisdiction for category 1 offences
+
+(1) The District Court presided over by 2 or more Justices of the Peace has jurisdiction in respect of any category 1 offence under this Act.
+
+(2) Subsection (1) does not apply to the offences described in the following sections:
+
+- (a) [section 32(2)](#DLM374889):
+- (b) [section 57(2)](#DLM375410):
+- (c) [section 57A(2)](#DLM375413):
+- (d) [section 61(2)](#DLM375419):
+- (e) [section 62(4)](#DLM375420):
+- (f) [section 78(3)](#DLM375473).
+
+(3) In this section, **category 1 offence** has the same meaning as in [section 6(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360039) of the Criminal Procedure Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 14 December 2019, by [section 4](../2019/75-dog-control-category-1-offences-amendment-act-2019.md#LMS40363) of the Dog Control (Category 1 Offences) Amendment Act 2019 (2019 No 75).
 
 </details>
 
@@ -2456,8 +2487,8 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1): amended, on 28 June 2006, by [section 29(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 69(1): amended, on 28 June 2006, by [section 29(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(1): amended, on 28 June 2006, by section 29(10)(a) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(1): amended, on 28 June 2006, by section 29(10)(b) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 69(8): added, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 
 </details>
@@ -2488,7 +2519,7 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 
 - Section 69A: inserted, on 1 July 2006, by [section 24](../2004/61-dog-control-amendment-act-2004.md#DLM303143) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 69A(3): brought into force, on 7 July 2004, by[section 2(3)](../2004/61-dog-control-amendment-act-2004.md#DLM303119) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 69A(6): added (with effect on 1 July 2006), on 28 June 2006, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69A(6): added (with effect on 1 July 2006), on 28 June 2006, by section 23 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -2520,7 +2551,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 
 <details><summary>Amendment history</summary>
 
-- Section 70(1): amended, on 28 June 2006, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 70(1): amended, on 28 June 2006, by section 24 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 70(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2615,7 +2646,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 
 <details><summary>Amendment history</summary>
 
-- Section 71A: inserted, on 28 June 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 71A: inserted, on 28 June 2006, by section 25 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -2636,7 +2667,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 
 <details><summary>Amendment history</summary>
 
-- Section 71B: inserted, on 28 June 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 71B: inserted, on 28 June 2006, by section 25 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -2710,7 +2741,7 @@ No constable, dog control officer, dog ranger, territorial authority, or warrant
 
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, on 28 June 2006, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 75: substituted, on 28 June 2006, by section 26 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -2892,7 +2923,7 @@ The enactments specified in [Schedule 3](#DLM375497) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 28 June 2006, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Schedule 1: substituted, on 28 June 2006, by section 28 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
 
@@ -3153,7 +3184,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the [Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md).
+This Act is the Dog Control Amendment Act 2006.
 
 <a id="LMS119869"></a>
 
@@ -3190,6 +3221,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Dog Control (Category 1 Offences) Amendment Act 2019](../2019/75-dog-control-category-1-offences-amendment-act-2019.md#LMS40351) (2019 No 75)
+
 [Dog Control (Schedule 5) Order 2019](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210409) (LI 2019/145)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 1](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49039)
@@ -3216,7 +3249,7 @@ Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [se
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
-[Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) (2006 No 23)
+Dog Control Amendment Act 2006 (2006 No 23)
 
 [Dog Control Amendment Act 2004](../2004/61-dog-control-amendment-act-2004.md#DLM303114) (2004 No 61)
 
