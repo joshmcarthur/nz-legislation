@@ -10,9 +10,9 @@ gazetted: "2005-02-24"
 
 # Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/32/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/32/en/2019-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 16 December 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 114(1)](../../../act/public/2004/72-building-act-2004.md#DLM306879) and [402(1)(o), (p), and (zc)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building Issues, makes the following regulations.
+Pursuant to [sections 114(1)](../../../act/public/2004/72-building-act-2004.md#DLM306879) and [402(1)(o), (p), and (zc)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building Issues, makes the following regulations.
 
 **Regulations**
 
@@ -51,6 +51,18 @@ These regulations come into force on 31 March 2005.
 (1) In these regulations, **Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035).
 
 (2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meanings as they have in the Act.
+
+<a id="LMS297241"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS297295) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 16 December 2019, by [regulation 4](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264420) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019 (LI 2019/267).
+
+</details>
 
 ### Specified systems
 
@@ -252,7 +264,11 @@ After a time, the owner of B5 chooses to send the territorial authority an engin
 
 (1) For the purposes of [section 133AT(2)(c)](../../../act/public/2004/72-building-act-2004.md#DLM7333567) of the Act, an alteration of a building or a part of a building that is subject to an EPB notice is a **substantial alteration** if the territorial authority is satisfied that—
 
-(x + y) \> (z / 4)
+(x + y) \> (z ÷ 4)
+
+and
+
+(x + y) \> $150,000
 
 where—
 
@@ -307,6 +323,47 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 11: inserted, on 1 July 2017, by [regulation 8](../2017/136-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#DLM7297561) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2017 (LI 2017/136).
+- Regulation 11(1): amended, on 16 December 2019, by [regulation 5](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264422) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019 (LI 2019/267).
+
+</details>
+
+<a id="LMS297295"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS297241)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 16 December 2019, by [regulation 6](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264423) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019 (LI 2019/267).
+
+</details>
+
+<a id="LMS297294"></a>
+
+## Part 1 Provision relating to Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 16 December 2019, by [regulation 6](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264423) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019 (LI 2019/267).
+
+</details>
+
+<a id="LMS297293"></a>
+
+#### 1 Transitional provision relating to alteration of earthquake-prone buildings
+
+(1) In this clause,—
+
+**EPB application** means an application in relation to which [section 133AT](../../../act/public/2004/72-building-act-2004.md#DLM7333567) of the Act applies
+
+**relevant EPB consent** means a building consent for which an EPB application is made before 16 December 2019.
+
+(2) [Regulation 11](#DLM7325126), as in force immediately before 16 December 2019, continues to apply, as if the [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264412) had not been made, to the grant of a relevant EPB consent on or after 16 December 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 16 December 2019, by [regulation 6](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264423) of the Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019 (LI 2019/267).
 
 </details>
 
@@ -404,7 +461,7 @@ Emergency power systems for, or signs relating to, a system or feature specified
 
 #### 15
 
-Any or all of the following systems and features, so long as they form part of a building's means of escape from fire, and so long as those means also contain any or all of the systems or features specified in [clauses 1 to 6](#DLM313977), [9](#DLM313977), and [13](#DLM313977):
+Any or all of the following systems and features, so long as they form part of a building's means of escape from fire, and so long as those means also contain any or all of the systems or features specified in [clauses 1 to 6](#DLM1711300), [9](#DLM1711308), and [13](#DLM1711312):
 
 - (a) systems for communicating spoken information intended to facilitate evacuation; and
 - (b) final exits (as defined by clause A2 of the [building code](../1992/150-building-regulations-1992.md#DLM162576)); and
@@ -605,6 +662,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019](../2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#LMS264412) (LI 2019/267)
 
 [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2017](../2017/136-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#DLM7297541) (LI 2017/136)
 
