@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2019-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 17 December 2019
 
 **Assent:** 17 October 2002
 
@@ -1708,11 +1708,20 @@ A warrant issued under [section 78](#DLM150791) must—
 
 #### 83 Restriction on disclosure of information
 
-A person who receives information following a requirement to give information imposed under [section 60](#DLM150765), [76](#DLM150789), [91(2)](#DLM151405), or [94N(2)](#DLM7053591), or in the execution of a warrant issued under [section 78](#DLM150791), may use or disclose that information only for the purposes of this Act.
+(1) A person who receives information following a requirement to give information imposed under [section 60](#DLM150765), [76](#DLM150789), [91(2)](#DLM151405), or [94N(2)](#DLM7053591), or in the execution of a warrant issued under [section 78](#DLM150791), may use or disclose that information only for the purposes of this Act.
+
+(2) Despite subsection (1), the person may disclose to a responsible person information that—
+
+- (a) is relevant to the exercise of powers under [subpart 6B](../2004/72-building-act-2004.md#LMS297730) of Part 2 of the Building Act 2004 in an area for which a state of emergency has been declared or a notice of transition period has been given; and
+- (b) is to be used in connection with the exercise of those powers in that area.
+
+(3) In subsection (2), **responsible person** has the same meaning as in [section 133BB(1)](../2004/72-building-act-2004.md#LMS297693) of the Building Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced, at 9.59 pm on 29 November 2016, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 83(2): inserted, on 17 December 2019, by [section 30](../2019/27-building-amendment-act-2019.md#LMS73769) of the Building Amendment Act 2019 (2019 No 27).
+- Section 83(3): inserted, on 17 December 2019, by [section 30](../2019/27-building-amendment-act-2019.md#LMS73769) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -1725,14 +1734,34 @@ A person who receives information following a requirement to give information im
 - (a) a state of emergency is in force, or the Minister considers that an imminent threat of an emergency exists; and
 - (b) the Minister considers that, having regard to all the circumstances, it is expedient to exercise the power in subsection (2).
 
-(2) If this section applies, the Minister may direct the Director or any Civil Defence Emergency Management Group or person—
+(2) If subsection (1) applies, the Minister may direct the Director or any Civil Defence Emergency Management Group or person—
 
 - (a) to perform or exercise any of the functions, duties, or powers conferred on that person or Group under this Act; or
 - (b) to cease to perform or exercise any of the functions, duties, or powers conferred on that person or Group under this Act.
 
+(2A) Subsection (2B) applies if—
+
+- (a) an area is subject to—
+  - (i) a state of emergency; and
+  - (ii) a designation under [subpart 6B](../2004/72-building-act-2004.md#LMS297730) of Part 2 of the Building Act 2004; and
+- (b) a person who may exercise powers under this Act in relation to the state of emergency is the responsible person under that subpart (*see* [section 133BK](../2004/72-building-act-2004.md#LMS297709) of the Building Act 2004).
+
+(2B) The Minister may direct that responsible person—
+
+- (a) to exercise any of the powers conferred on the person under that subpart; or
+- (b) to cease to exercise any of those powers.
+
 (3) If, under this section, the Minister directs any Civil Defence Emergency Management Group or person to perform any function or duty or exercise any power, the Minister may direct that the function, duty, or power must be performed or exercised under the control and to the satisfaction of the Director.
 
 1983 No 46 s 73
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2): amended, on 17 December 2019, by [section 31(1)](../2019/27-building-amendment-act-2019.md#LMS73770) of the Building Amendment Act 2019 (2019 No 27).
+- Section 84(2A): inserted, on 17 December 2019, by [section 31(2)](../2019/27-building-amendment-act-2019.md#LMS73770) of the Building Amendment Act 2019 (2019 No 27).
+- Section 84(2B): inserted, on 17 December 2019, by [section 31(2)](../2019/27-building-amendment-act-2019.md#LMS73770) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM150798"></a>
 
@@ -2258,16 +2287,31 @@ A Recovery Manager may—
 
 (1) This section applies if the Minister considers that, having regard to all the circumstances, it is expedient to exercise the power in subsection (2).
 
-(2) If this section applies, the Minister may direct the Director or any Civil Defence Emergency Management Group or person—
+(2) If subsection (1) applies, the Minister may direct the Director or any Civil Defence Emergency Management Group or person—
 
 - (a) to perform any of the functions or duties or exercise any of the powers conferred on the Director, Group, or person under this Part; or
 - (b) to cease to perform any of the functions or duties or to exercise any of the powers conferred on the Director, Group, or person under this Part.
+
+(2A) Subsection (2B) applies if—
+
+- (a) an area is subject to—
+  - (i) a transition period; and
+  - (ii) a designation under [subpart 6B](../2004/72-building-act-2004.md#LMS297730) of Part 2 of the Building Act 2004; and
+- (b) a person who may exercise powers under this Act in relation to the transition period is the responsible person under that subpart (*see* [section 133BK](../2004/72-building-act-2004.md#LMS297709) of the Building Act 2004).
+
+(2B) The Minister may direct that responsible person—
+
+- (a) to exercise any of the powers conferred on the person under that subpart; or
+- (b) to cease to exercise any of those powers.
 
 (3) If the Minister directs a person or a Civil Defence Emergency Management Group under this section, the Minister may direct that the functions or duties be performed or the powers be exercised under the control and to the satisfaction of the Director.
 
 <details><summary>Amendment history</summary>
 
 - Section 94J: inserted, at 9.59 pm on 29 November 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 94J(2): amended, on 17 December 2019, by [section 32(1)](../2019/27-building-amendment-act-2019.md#LMS73771) of the Building Amendment Act 2019 (2019 No 27).
+- Section 94J(2A): inserted, on 17 December 2019, by [section 32(2)](../2019/27-building-amendment-act-2019.md#LMS73771) of the Building Amendment Act 2019 (2019 No 27).
+- Section 94J(2B): inserted, on 17 December 2019, by [section 32(2)](../2019/27-building-amendment-act-2019.md#LMS73771) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -2449,7 +2493,7 @@ A person commits an offence who intentionally fails to comply with a requirement
 
 #### 96 Withholding information or giving false or misleading information
 
-(1) A person commits an offence who, when required under section [76](#DLM150789), [91](#DLM151405), [94I(1)](#DLM7053586), or [94N](#DLM7053591) to provide information,—
+(1) A person commits an offence who, when required under [section 76](#DLM150789), [91](#DLM151405), [94I(1)](#DLM7053586), or [94N](#DLM7053591) to provide information,—
 
 - (a) intentionally fails or refuses to supply the information within the time specified in the request; or
 - (b) knowingly gives false information.
@@ -3307,6 +3351,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Building Amendment Act 2019 (2019 No 27): Part 2 [subpart 1](../2019/27-building-amendment-act-2019.md#LMS73772)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
