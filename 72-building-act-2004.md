@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2019-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 17 December 2019
 
 **Assent:** 24 August 2004
 
@@ -92,7 +92,10 @@ This Act has the following purposes:
 
 - (a) the Minister; and
 - (b) the chief executive; and
-- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, under [subpart 6A](#DLM7333519) of Part 2 (which relates to earthquake-prone buildings) or in relation to the grant of waivers or modifications of the building code or the adoption and review of policy on dangerous and insanitary buildings or dangerous dams).
+- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, under [subpart 6A](#DLM7333519) of Part 2 (which relates to earthquake-prone buildings) or in relation to the grant of waivers or modifications of the building code or the adoption and review of policy on dangerous and insanitary buildings or dangerous dams); and
+- (d) in [subpart 6B](#LMS297730) of Part 2,—
+  - (i) a person who may designate an area for the purposes of that subpart:
+  - (ii) a responsible person as defined in [section 133BB(1)](#LMS297693).
 
 (2) In achieving the purpose of this Act, a person to whom this section applies must take into account the following principles that are relevant to the performance of functions or duties imposed, or the exercise of powers conferred, on that person by this Act:
 
@@ -132,6 +135,7 @@ This Act has the following purposes:
 <details><summary>Amendment history</summary>
 
 - Section 4(1)(c): amended, on 1 July 2017, by [section 4](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717705) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 4(1)(d): inserted, on 17 December 2019, by [section 4](../2019/27-building-amendment-act-2019.md#LMS73635) of the Building Amendment Act 2019 (2019 No 27).
 - Section 4(2)(k): amended, on 15 March 2008, by [section 5](../2008/4-building-amendment-act-2008.md#DLM1149748) of the Building Amendment Act 2008 (2008 No 4).
 - Section 4(2)(q): inserted, on 13 March 2012, by [section 5](../2012/23-building-amendment-act-2012.md#DLM3387718) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -302,6 +306,8 @@ In this Act, unless the context otherwise requires,—
 
 **consideration**, in relation to estimated value, has the meaning given to it in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
+**constable** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **construct**, in relation to a building, includes to design, build, erect, prefabricate, and relocate the building
 
 **crest**, in relation to a dam, means the uppermost surface of a dam, not taking into account any camber allowed for settlement, or any curbs, parapets, guard rails, or other structures that are not part of the water-retaining structure; and for the avoidance of doubt, any freeboard is part of the water-retaining structure for the purposes of this definition
@@ -371,10 +377,15 @@ In this Act, unless the context otherwise requires,—
 
 **gasfitting** has the meaning given to it by [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
-**heritage building** means a building that is included on—
+**heritage building** means,—
 
-- (a) the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
-- (b) the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014
+- (a) in [subpart 6B](#LMS297730) of Part 2,—
+  - (i) a building that is included on the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
+  - (ii) a building that is included on the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014; or
+  - (iii) a place, or part of a place, that is subject to a heritage covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 and is registered under [section 41](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005556) of that Act; or
+  - (iv) a place, or part of a place, that is subject to a heritage order within the meaning of [section 187](../1991/69-resource-management-act-1991.md#DLM236705) of the Resource Management Act 1991; or
+  - (v) a place, or part of a place, that is included in a schedule of a district plan because of its heritage value:
+- (b) elsewhere in this Act, a building referred to in paragraph (a)(i) or (ii)
 
 **heritage dam** means a dam that is included on—
 
@@ -417,6 +428,8 @@ In this Act, unless the context otherwise requires,—
 **large dam** means a dam that has a height of 4 or more metres and holds 20 000 or more cubic metres volume of water or other fluid
 
 **licensed building practitioner** means a building practitioner whose name is, for the time being, entered in the register established and maintained under [section 298(1)](#DLM308616)
+
+**local authority** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **low potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having low potential impact
 
@@ -634,6 +647,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **classifiable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **compliance document**: repealed, on 28 November 2013 (but any compliance document so defined and in force immediately before this date continues in force according to its terms as an acceptable solution or a verification method or both, as the case may be), by [section 4(3)(a)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **consideration**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **constable**: inserted, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
 - Section 7 **crest**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **earthquake-prone building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -647,7 +661,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **EPB register**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Section 7 **heritage building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **heritage building**: replaced, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
 - Section 7 **heritage dam**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **high potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **high seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -655,6 +669,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **independently qualified person**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **independently qualified pool inspector**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **large dam**: replaced, on 28 November 2013, by [section 4(7)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **local authority**: inserted, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
 - Section 7 **low potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **low seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **medium potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
@@ -817,6 +832,9 @@ Under this Act, the chief executive—
 - (ca) has the functions set out in [section 168A](#DLM4357170) in relation to the implementation, administration, and review of this Act; and
 - (d) monitors and reports annually to the Minister in accordance with [section 169](#DLM307366); and
 - (da) monitors, in accordance with [section 169A](#DLM7333532), the application and effectiveness of [subpart 6A](#DLM7333519) of Part 2 (which relates to earthquake-prone buildings); and
+- (db) approves the methodology for the preparation of post-event assessments under [section 133BQ](#LMS297716); and
+- (dc) approves the form of notices, directions, signs, and post-event assessments for the purposes of [subpart 6B](#LMS297730) of Part 2; and
+- (dd) investigates building failures under [sections 207C to 207S](#LMS299288); and
 - (e) publishes guidance information on the requirements of this Act and the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (f) registers building consent authorities that have been accredited to allow them to perform functions under [Parts 2](#DLM306332) and [3](#DLM307363); and
 - (fa) accepts (and withdraws acceptance of) independently qualified pool inspectors for the purpose of [section 162D](#DLM7084103); and
@@ -849,6 +867,9 @@ Under this Act, the chief executive—
 - Section 11(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 11(ca): inserted, on 13 March 2012, by [section 9](../2012/23-building-amendment-act-2012.md#DLM3387766) of the Building Amendment Act 2012 (2012 No 23).
 - Section 11(da): inserted, on 1 July 2017, by [section 7(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717729) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 11(db): inserted, on 17 December 2019, by [section 6](../2019/27-building-amendment-act-2019.md#LMS73641) of the Building Amendment Act 2019 (2019 No 27).
+- Section 11(dc): inserted, on 17 December 2019, by [section 6](../2019/27-building-amendment-act-2019.md#LMS73641) of the Building Amendment Act 2019 (2019 No 27).
+- Section 11(dd): inserted, on 17 December 2019, by [section 6](../2019/27-building-amendment-act-2019.md#LMS73641) of the Building Amendment Act 2019 (2019 No 27).
 - Section 11(f): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 11(fa): inserted, on 1 January 2017, by [section 7(1)](../2016/71-building-pools-amendment-act-2016.md#DLM6817309) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 11(h): amended, on 14 April 2005, by [section 3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
@@ -890,7 +911,7 @@ Under this Act, the chief executive—
   - (i) they are altered; or
   - (ii) their use is changed; or
   - (iii) their specified intended life changes; and
-- (j) performs functions relating to dangerous, earthquake-prone, or insanitary buildings; and
+- (j) performs functions relating to dangerous, insanitary, or earthquake-prone buildings or buildings located in areas designated under [subpart 6B](#LMS297730) of Part 2; and
 - (ja) enforces duties or obligations under [section 162C](#DLM7084102) (residential pools must have means of restricting access); and
 - (k) carries out any other functions and duties specified in this Act; and
 - (l) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (k).
@@ -898,6 +919,7 @@ Under this Act, the chief executive—
 <details><summary>Amendment history</summary>
 
 - Section 12(2)(c): amended, on 30 May 2017, by [section 4](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972115) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 12(2)(j): replaced, on 17 December 2019, by [section 7](../2019/27-building-amendment-act-2019.md#LMS73642) of the Building Amendment Act 2019 (2019 No 27).
 - Section 12(2)(ja): inserted, on 1 January 2017, by [section 8](../2016/71-building-pools-amendment-act-2016.md#DLM6817310) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
@@ -1100,6 +1122,7 @@ A building consent authority is responsible for—
 - (l) for requirements that must be met when the use or intended life of a building changes:
 - (m) for access and facilities for persons with disabilities to and within buildings:
 - (n) for territorial authorities to perform functions relating to dangerous, earthquake-prone, or insanitary buildings:
+- (na) for territorial authorities and for persons performing functions under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to perform functions relating to managing buildings located in areas designated under [subpart 6B](#LMS297730):
 - (o) for regional authorities to perform functions relating to dams.
 
 (2) This section is intended only as a guide to the general scheme and effect of this Part.
@@ -1108,6 +1131,7 @@ A building consent authority is responsible for—
 
 - Section 15(1)(ba): inserted, on 1 February 2010, by [section 7(1)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
 - Section 15(1)(c): replaced, on 1 February 2010, by [section 7(2)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
+- Section 15(1)(na): inserted, on 17 December 2019, by [section 8](../2019/27-building-amendment-act-2019.md#LMS73643) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -1887,6 +1911,9 @@ If a project information memorandum contains information previously supplied to 
 - (c) any building work in respect of which a building consent cannot practicably be obtained in advance because the building work has to be carried out urgently—
   - (i) for the purpose of saving or protecting life or health or preventing serious damage to property; or
   - (ii) in order to ensure that a specified system in a building that is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building, is maintained in a safe condition or is made safe; or
+- (ca) any building work that is carried out under [section 133BS](#LMS297718) (which relates to buildings located in areas designated under [subpart 6B](#LMS297730)); or
+- (cb) any building work that is carried out under [section 133BV](#LMS297722) or [133BW](#LMS297723) (which relate to buildings located in areas designated under [subpart 6B](#LMS297730)); or
+- (cc) any building work that is carried out under the powers of investigation in [sections 207G to 207M](#LMS299295) (which relate to building failures); or
 - (d) any energy work that, under [section 43](#DLM306379), does not require a building consent; or
 - (e) any building work that a territorial authority is authorised to carry out under this Act.
 
@@ -1901,6 +1928,9 @@ If a project information memorandum contains information previously supplied to 
 <details><summary>Amendment history</summary>
 
 - Section 41(1)(b): replaced, on 28 November 2013, by [section 17(1)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
+- Section 41(1)(ca): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
+- Section 41(1)(cb): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
+- Section 41(1)(cc): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
 - Section 41(2): replaced, on 28 November 2013, by [section 17(2)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
@@ -1909,7 +1939,7 @@ If a project information memorandum contains information previously supplied to 
 
 #### 42 Owner must apply for certificate of acceptance if building work carried out urgently
 
-(1) If, in reliance on [section 41(1)(c)](#DLM306377), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under [section 96](#DLM306854).
+(1) If, in reliance on [section 41(1)(c) or (cb)](#DLM306377), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under [section 96](#DLM306854).
 
 (2) A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection (1).
 
@@ -1917,6 +1947,7 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 17 December 2019, by [section 10](../2019/27-building-amendment-act-2019.md#LMS73645) of the Building Amendment Act 2019 (2019 No 27).
 - Section 42(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4073,6 +4104,25 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 </details>
 
+<a id="LMS297635"></a>
+
+#### 123B Buildings in areas designated under subpart 6B
+
+(1) If a dangerous or insanitary building or a building adjacent to, or adjoining, a dangerous building is located in an area that has been designated under [subpart 6B](#LMS297730), this subpart does not apply to that building while the designation is in force.
+
+(2) Despite subsection (1), this subpart continues to apply to the building for the purposes of—
+
+- (a) an action taken in relation to the building under [section 124(2)(a) or (b)](#DLM307300) before the designation:
+- (b) a notice issued in relation to the building under [section 124(2)(c)](#DLM307300), or work carried out in accordance with the notice or under [section 126](#DLM307302), before the designation:
+- (c) a notice issued in relation to the building under [section 124(2)(d)](#DLM307300) before the designation:
+- (d) an action in relation to the building for which a warrant has been issued under [section 129(2)](#DLM307305) before the designation.
+
+<details><summary>Amendment history</summary>
+
+- Section 123B: inserted, on 17 December 2019, by [section 11](../2019/27-building-amendment-act-2019.md#LMS73647) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
 <a id="DLM307300"></a>
 
 #### 124 Dangerous, affected, or insanitary buildings: powers of territorial authority
@@ -5156,6 +5206,985 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 </details>
 
+<a id="LMS297730"></a>
+
+### Subpart 6B Special provisions for buildings affected by emergency
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6B: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297650"></a>
+
+#### 133BA Purpose of this subpart
+
+(1) The purpose of this subpart is to provide for the management of buildings located in an area that has been affected by an emergency.
+
+(2) This subpart applies to all buildings in an area that is designated under [section 133BC](#LMS297695).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BA: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297693"></a>
+
+#### 133BB Definitions
+
+(1) In this subpart, unless the context otherwise requires,—
+
+**CDEM Act** means the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+**critical infrastructure** means—
+
+- (a) a priority building; or
+- (b) a building or other infrastructure operated or used by a lifeline utility
+
+**defence area** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**designated area** means an area designated under [section 133BC](#LMS297695)
+
+**emergency** means a situation of a kind described in paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+
+**intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**lifeline utility** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
+
+**multi-unit residential building** means a residential building that—
+
+- (a) comprises 2 or more storeys; and
+- (b) either—
+  - (i) is a hostel, boardinghouse, or other specialised accommodation; or
+  - (ii) contains 3 or more household units
+
+**New Zealand Defence Force** has the same meaning as Defence Force in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**officer in charge**, in relation to a secured building, means,—
+
+- (a) for a building referred to in paragraph (a) of the definition of secured building, the officer in charge within the meaning of [regulation 2](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md#DLM136578) of the Defence Regulations 1990:
+- (b) for a building referred to in paragraph (b) of that definition, the person who is for the time being responsible for the security of the building
+
+**priority building** means a building of a kind described in paragraph (a), (b), (c), or (f) of the definition of priority building in [section 133AE(1)](#DLM7340930) that is located in a designated area
+
+**relevant CDEM decision-maker**, in relation to an area that is a designated area or is proposed to be a designated area,—
+
+- (a) means—
+  - (i) the Minister responsible for administration of the CDEM Act; or
+  - (ii) a person who is appointed or otherwise authorised under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act to declare a state of local emergency or give notice of a local transition period (as the case may be) for the area; and
+- (b) in [sections 133BG](#LMS297700) and [133BH](#LMS297701), also includes a person who, at the relevant time, is the successor in office of a person referred to in paragraph (a)(ii)
+
+**residential building** means a building that is used only or mainly for residential purposes
+
+**responsible person** means a person who is authorised by [section 133BJ](#LMS297704) or [133BK](#LMS297709) to exercise powers under this subpart
+
+**risk**, other than in [section 133BV](#LMS297722),—
+
+- (a) means a risk to—
+  - (i) persons, of injury or death; or
+  - (ii) buildings, of damage or of disruption to their use; or
+  - (iii) public thoroughfares, of disruption; or
+  - (iv) critical infrastructure, of damage or disruption to its operation or use; and
+- (b) includes a risk of any kind associated with a building that is insanitary within the meaning of [section 123](#DLM306898)
+
+**secured building** means—
+
+- (a) a building that—
+  - (i) is a defence area; or
+  - (ii) includes a part of a building that is a defence area; or
+  - (iii) is located on or in a defence area; or
+- (b) any other building or a part of any other building that is used by—
+  - (i) the New Zealand Defence Force; or
+  - (ii) an intelligence and security agency; or
+  - (iii) the Ministry of Foreign Affairs and Trade
+
+**simple-unit residential building** means a residential building other than a multi-unit residential building
+
+**state of emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+
+**transition period** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+
+**works**, in relation to a building, includes—
+
+- (a) demolition of the whole or a part of the building; and
+- (b) works on the land on which the building is situated.
+
+(2) A reference in this subpart to land on which a building is **situated** is a reference to—
+
+- (a) the land beneath the building; and
+- (b) any land surrounding the building that is used in connection with the use of the building.
+
+(3) A reference in [sections 133BJ to 133BZA](#LMS297704) to a **building** includes a reference to a part of a building, so that powers under those provisions may be exercised only in relation to a relevant part of a building rather than the whole building.
+
+(4) Subsection (3) does not limit or affect the way in which any other provision of this Act applies in relation to parts of buildings.
+
+(5) If 2 or more territorial authorities are required or authorised by this subpart to make a decision or to exercise powers in relation to a designated area, each authority must do so only in relation to that part of the designated area for which that authority is responsible.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BB: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+### Designation of areas for emergency management of buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297695"></a>
+
+#### 133BC Designation of areas to which this subpart applies
+
+(1) If a state of emergency or a transition period is in force for an area under the CDEM Act, a relevant CDEM decision-maker may designate the whole or a part of that area for the purposes of this subpart.
+
+(2) If an emergency arises and there is no state of emergency or transition period in force,—
+
+- (a) a territorial authority that is responsible for the whole or a part of the affected area may, with the approval of the Minister, designate the whole or any part of the affected area for the purposes of this subpart; or
+- (b) the Minister may, on the Minister’s own initiative, designate the whole or any part of the affected area for the purposes of this subpart.
+
+(3) For the purposes of subsection (2)(a), a territorial authority may request the Minister’s approval only for an area for which the authority is responsible, but 2 or more territorial authorities may make a joint request.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BC: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297697"></a>
+
+#### 133BD Decisions about designations (other than termination)
+
+(1) A person may only make a designation decision if satisfied that the proposed decision is—
+
+- (a) in the public interest; and
+- (b) necessary or desirable for the protection of—
+  - (i) persons, from injury or death; or
+  - (ii) buildings, from damage or disruption to their use; or
+  - (iii) public thoroughfares, from disruption; or
+  - (iv) critical infrastructure, from damage or disruption to its operation or use; or
+  - (v) persons or buildings, from the effects of the insanitary condition (if applicable) of a building in the relevant area.
+
+(2) A person making a designation decision must, to the extent that is practicable in the circumstances, have regard to the following matters:
+
+- (a) the scale and degree of the impact of the emergency and of its effects on buildings in the relevant area:
+- (b) the likelihood of a further emergency or any other relevant event occurring that could cause—
+  - (i) buildings in the relevant area to pose increased or additional risks; or
+  - (ii) land in the relevant area to pose a risk to a building:
+- (c) the principle that it is preferable that risks be managed, if possible, without the exercise or continued exercise of powers under this subpart.
+
+(3) A person making a decision to designate an area under [section 133BC(1)](#LMS297695) must notify the Minister of the proposed designation.
+
+(4) In this section, **designation decision** means a decision—
+
+- (a) to designate an area under [section 133BC](#LMS297695):
+- (b) to extend a designation under [section 133BH](#LMS297701):
+- (c) by the Minister, to approve a proposed designation under [section 133BC(2)(a)](#LMS297695) or approve a proposed extension of a designation under [section 133BH(1)(b) or (c)(ii)](#LMS297701):
+- (d) to extend, under [section 133BQ(9)](#LMS297716) or [133BW(9)](#LMS297723), the period during which certain powers may be exercised in a designated area:
+- (e) made after a review under [section 133BG](#LMS297700).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BD: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297698"></a>
+
+#### 133BE Public notice of designation
+
+(1) A person who designates an area under [section 133BC](#LMS297695) must, as soon as practicable, notify the public of the designation by publishing the designation on an Internet site that is publicly accessible free of charge.
+
+(2) If it is not practicable to comply with subsection (1), the person must publicly notify the designation by any other means that the person considers appropriate in the circumstances.
+
+(3) Notice under this section must—
+
+- (a) describe the designated area; and
+- (b) describe the relevant emergency; and
+- (c) specify the time at which and the date on which the designation decision was made.
+
+(4) A failure to comply with this section does not invalidate a designation.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BE: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297699"></a>
+
+#### 133BF Commencement and duration of designation
+
+(1) A designation comes into force at the time and on the date that the designation is made.
+
+(2) Subject to this section, a designation ends at the end of the day that is 3 years after the date on which it comes into force, unless extended or terminated sooner.
+
+(3) A designation that is extended under [section 133BH](#LMS297701) ends at the time and on the date specified in the public notification under [section 133BH(3)](#LMS297701).
+
+(4) A designation that is terminated ends at the time and on the date specified in the public notification under [section 133BI(4)](#LMS297702).
+
+(5) If a state of emergency or a transition period referred to in [section 133BC(1)](#LMS297695) ends before a designation made under that provision ends, the designation continues until it ends in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BF: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297700"></a>
+
+#### 133BG Periodic review of designation
+
+(1) A person described in subsection (2) must, at least every 90 days, review each designation under this subpart and, having regard to the matters set out in [section 133BD(1) and (2)](#LMS297697), decide whether the designation is still needed.
+
+(2) The persons are,—
+
+- (a) for a designation made under [section 133BC(1)](#LMS297695), while the state of emergency or transition period is in force, the relevant CDEM decision-maker who made the designation:
+- (b) for a designation made under [section 133BC(1)](#LMS297695), after the state of emergency or transition period ends, the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
+- (c) for a designation made under [section 133BC(2)(a)](#LMS297695), the territorial authority that is performing functions and duties and exercising powers under this subpart in relation to the designated area:
+- (d) for a designation made under [section 133BC(2)(b)](#LMS297695), the Minister.
+
+(3) A person who reviews a designation must notify the outcome of the review in accordance with [section 133BE](#LMS297698) (and that section applies to the notification as if a reference in that section to a designation were a reference to the outcome of the review).
+
+(4) Notification under subsection (3) must include details of any exercise of a power under the CDEM Act in accordance with [section 133BL(2)](#LMS297710).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BG: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297701"></a>
+
+#### 133BH Extension of designation
+
+(1) Before a designation ends under this subpart, its duration may be extended as follows:
+
+- (a) a designation made under [section 133BC(1)](#LMS297695) while the state of emergency or transition period is in force may be extended by—
+  - (i) the relevant CDEM decision-maker who made the designation; or
+  - (ii) another relevant CDEM decision-maker; or
+  - (iii) the Minister, on the Minister’s own initiative:
+- (b) a designation made under [section 133BC(1)](#LMS297695) after the state of emergency or transition period ends may, with the Minister’s approval, be extended by the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
+- (c) a designation made under [section 133BC(2)(a)](#LMS297695) may, if no state of emergency was declared and no transition period was notified after the designation was made, be extended by—
+  - (i) the Minister; or
+  - (ii) with the Minister’s approval, the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
+- (d) a designation made under [section 133BC(2)(a)](#LMS297695) may, if a state of emergency was declared or a transition period was notified after the designation was made, be extended by—
+  - (i) the Minister; or
+  - (ii) the relevant CDEM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
+  - (iii) another relevant CDEM decision-maker:
+- (e) a designation made under [section 133BC(2)(b)](#LMS297695) may, if no state of emergency was declared and no transition period was notified after the designation was made, be extended by the Minister:
+- (f) a designation made under [section 133BC(2)(b)](#LMS297695) may, if a state of emergency was declared or a transition period was notified after the designation was made, be extended by—
+  - (i) the Minister; or
+  - (ii) the relevant CDEM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
+  - (iii) another relevant CDEM decision-maker.
+
+(2) An extension of a designation—
+
+- (a) must be for no more than 3 years:
+- (b) may relate to the whole or a part of the designated area:
+- (c) may be made once only.
+
+(3) A person who extends a designation must—
+
+- (a) notify the extension in accordance with [section 133BE](#LMS297698) (and that section applies to the notification as if a reference in that section to a designation were a reference to the extension); and
+- (b) include in the notice the time and date to which the designation is extended.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BH: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297702"></a>
+
+#### 133BI Termination of designation
+
+(1) Before a designation ends under [section 133BF(2) or (3)](#LMS297699), it may be terminated by the persons who may extend the designation under [section 133BH(1)](#LMS297701) in the circumstances set out in that subsection.
+
+(2) A person must not terminate a designation unless the person is satisfied that the designation is no longer in the public interest.
+
+(3) A termination of a designation may relate to the whole or a part of the designated area.
+
+(4) A person who terminates a designation must notify the termination in accordance with [section 133BE](#LMS297698), and that section applies to the notification as if a reference in that section to a designation were a reference to the termination.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BI: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+### Management of buildings in designated areas
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297704"></a>
+
+#### 133BJ Responsible persons may exercise powers under this subpart
+
+(1) This section and [section 133BK](#LMS297709) set out who may exercise the powers under [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729) in a designated area.
+
+(2) If no state of emergency or transition period is in force at the same time as the designation, the powers may be exercised,—
+
+- (a) if the area was designated under [section 133BC(1)](#LMS297695), by the territorial authority that is responsible for the designated area:
+- (b) if the area was designated under [section 133BC(2)(a)](#LMS297695), by the territorial authority that made the designation:
+- (c) if the area was designated under [section 133BC(2)(b)](#LMS297695),—
+  - (i) by the Minister; or
+  - (ii) on direction by the Minister, by the territorial authority that is responsible for the designated area.
+
+(3) If a state of emergency or transition period is in force at the same time as the designation, the powers may be exercised by a person described in [section 133BK](#LMS297709).
+
+(4) The Minister may give directions to a territorial authority that is exercising powers under subsection (2).
+
+(5) A direction given by the Minister may—
+
+- (a) require a power to be exercised or not to be exercised; and
+- (b) relate to any or all powers under [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729); and
+- (c) relate to a specified building, a specified class of building, or all buildings in the designated area.
+
+(6) A territorial authority must comply with a direction.
+
+(7) The Minister may amend, revoke, or replace a direction at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BJ: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297709"></a>
+
+#### 133BK CDEM Act officers as responsible persons
+
+(1) This section sets out who may exercise powers under [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729) for the purposes of [section 133BJ(3)](#LMS297704).
+
+(2) The powers may be exercised as follows:
+
+- (a) the power under [section 133BQ](#LMS297716) (post-event assessments) may be exercised,—
+  - (i) during a state of emergency, by a Controller (or a person acting under the Controller’s authority):
+  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority):
+- (b) the power under [section 133BR](#LMS297717) (evacuation) may be exercised,—
+  - (i) during a state of emergency, by a Controller or a constable (or a person acting under that person’s authority):
+  - (ii) during a transition period, by a Recovery Manager or a constable (or a person acting under that person’s authority):
+- (c) the power under [section 133BS](#LMS297718) (measures to keep people at safe distance and protect building) or [section 133BT](#LMS297719) (notices and signs on buildings) may be exercised,—
+  - (i) during a state of emergency, by a Controller (or a person acting under the Controller’s authority):
+  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority):
+- (d) the power under [section 133BU](#LMS297720) (owner directed to give information) or [section 133BZA(3)(a)](#LMS297729) (bring forward due date for provision of assessment or information) may be exercised,—
+  - (i) during a state of emergency, by the Director or CDEM Group (or a person acting under the authority of the Director or Group):
+  - (ii) during a transition period, by the Director or CDEM Group (or a person acting under the authority of the Director or Group):
+- (e) the power under [section 133BV](#LMS297722) (urgent works to remove or reduce risks), [section 133BW](#LMS297723) (works to remove or reduce other risks), [section 133BX](#LMS297724) (works for long-term use or occupation of building), or [section 133BZA(3)(b)](#LMS297729) (bring forward deadline for completing seismic work) may be exercised,—
+  - (i) during a state of emergency, by the CDEM Group (or a person acting under the Group’s authority):
+  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority).
+
+(3) For the purposes of subsection (2),—
+
+- (a) a responsible person who is a Group Controller must comply with [section 28(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
+- (b) a responsible person who is a Local Controller must comply with [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
+- (c) a responsible person who is a Group Recovery Manager must comply with [section 30A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
+- (d) a responsible person who is a Local Recovery Manager must comply with [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act.
+
+(4) In this section,—
+
+**CDEM Group** means a Civil Defence and Emergency Management Group within the meaning of the CDEM Act
+
+**Controller, Director, Group Controller, Group Recovery Manager, Local Controller, Local Recovery Manager, and Recovery Manager** have the same meanings as in the CDEM Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BK: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297710"></a>
+
+#### 133BL Powers under this subpart take precedence over CDEM Act powers
+
+(1) A responsible person who is described in [section 133BK(2)](#LMS297709) must not exercise powers under the CDEM Act for the purpose of managing buildings in the designated area.
+
+(2) Subsection (1) does not apply if the responsible person believes that it is necessary or desirable to exercise a power under the CDEM Act to remove or reduce risks posed by the building that cannot be removed or reduced by exercising a power under any of [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BL: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297712"></a>
+
+#### 133BM Effect of previously issued CDEM Act notices
+
+(1) This section applies if—
+
+- (a) a state of emergency or transition period is in force for a part of the period during which a designation of an area under [section 133BC](#LMS297695) is in force; and
+- (b) the responsible person—
+  - (i) has exercised a power under the CDEM Act in the area before the area was designated; or
+  - (ii) exercises a power under the CDEM Act in the area in accordance with [section 133BL(2)](#LMS297710).
+
+(2) Before the state of emergency or transition period ends, the responsible person may determine that any equivalent CDEM Act notice that is issued or given in relation to a building in the area (whether or not a notice, direction, or other requirement is issued or given under this subpart in relation to the same building) should continue in force under this subpart.
+
+(3) If a determination is made under subsection (2), the equivalent CDEM Act notice must be treated as continuing in force under the corresponding provision of this subpart, subject to any conditions that the relevant responsible person considers necessary or desirable to remove or reduce risks posed by the relevant building.
+
+(4) In this section, **equivalent CDEM Act notice** means a notice, direction, or other requirement under the CDEM Act of a class that is substantially similar in effect to a class of notice, direction, or other requirement under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BM: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297713"></a>
+
+#### 133BN Principles for exercise of powers
+
+A responsible person exercising a power under any of [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729) in relation to a building must, to the extent that is practicable in the circumstances, have regard to the following principles:
+
+- (a) the paramount consideration in the exercise of those powers is the protection of human life and safety:
+- (b) actions taken should be proportionate to the risks being managed:
+- (c) actions should result in minimal restriction of the ability of an owner or occupier to continue to use and occupy property and any restriction of that ability should be for no longer than is reasonably necessary:
+- (d) decisions should be based on—
+  - (i) up-to-date information, including information about the possible occurrence of further emergencies or other relevant events and other changes in the type and severity of risks arising from an emergency:
+  - (ii) information about possible future events.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BN: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297714"></a>
+
+#### 133BO Power to enter building or land
+
+(1) A responsible person or a constable may enter a building or land for the purpose of exercising the power under [section 133BR](#LMS297717) (evacuation).
+
+(2) A responsible person may enter a building or land for the purpose of exercising a power under—
+
+- (a) [section 133BS](#LMS297718) (measures to keep people at safe distance and protect building); or
+- (b) [section 133BT](#LMS297719) (notices and signs on buildings); or
+- (c) [section 133BV](#LMS297722) (urgent works to remove or reduce risks); or
+- (d) [section 133BW](#LMS297723) (works to remove or reduce other risks); or
+- (e) [section 133BX](#LMS297724) (works for long-term use or occupation of building).
+
+(3) A person who is exercising a power of entry under this section must—
+
+- (a) carry proof of identity; and
+- (b) on request by the owner or occupier (including a request made at a later time),—
+  - (i) produce that proof of identity; or
+  - (ii) produce evidence or give a general explanation of the authority under which the person is acting and the power that the person is exercising.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BO: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297715"></a>
+
+#### 133BP Exercise of powers in secured buildings
+
+A responsible person who is exercising a power under any of [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729) in relation to a secured building must exercise that power in accordance with instructions given to the responsible person by the officer in charge of the building.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BP: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297716"></a>
+
+#### 133BQ Post-event assessments
+
+(1) A responsible person may inspect the exterior and interior of a building or any land in a designated area and prepare a post-event assessment of any risks posed by or to the building.
+
+(2) The post-event assessment must be prepared—
+
+- (a) in accordance with the methodology (if any) approved by the chief executive; and
+- (b) in writing and in the form (if any) approved by the chief executive.
+
+(3) If a responsible person has reasonable grounds for believing entry to be necessary for making the post-event assessment of a building, the responsible person may—
+
+- (a) enter a simple-unit residential building or a household unit within a simple-unit residential building only—
+  - (i) with the occupier’s consent; or
+  - (ii) in accordance with a warrant issued under this section:
+- (b) enter any other building, any land on which any building (including land under or around a simple-unit residential building) is situated, or any other land in the designated area, at any time after taking any steps that the responsible person considers reasonable in the circumstances to obtain the occupier’s consent to entry.
+
+(4) In entering and inspecting a building or land, or any household unit or other part of a building, a responsible person—
+
+- (a) may use any means that are reasonable in the circumstances; and
+- (b) must take all reasonable steps to ensure that minimal damage is caused to the building.
+
+(5) A responsible person who does not hold a warrant issued under this section must not enter a building in the presence of the occupier unless the responsible person has—
+
+- (a) told the occupier the reason for the proposed entry; and
+- (b) produced evidence of the person’s identity and authority to enter for inspection; and
+- (c) told the occupier that the occupier may consent, or refuse to consent, to the entry.
+
+(6) If a responsible person enters and inspects a building or land in the absence of the occupier, the responsible person must, before leaving, leave in the building a notice stating—
+
+- (a) the responsible person’s identity; and
+- (b) the date and time of entry; and
+- (c) the purpose of the entry.
+
+(7) A notice under subsection (6) must be in the form (if any) approved by the chief executive.
+
+(8) A responsible person must not enter and inspect a building or land under subsection (3)(b) after the day that is 6 months after the date on which the designation for the designated area comes into force, except—
+
+- (a) with the occupier’s consent to entry; or
+- (b) in accordance with a warrant issued under this section.
+
+(9) The period under subsection (8) may be extended—
+
+- (a) by—
+  - (i) the person who designated the area; or
+  - (ii) another person (if any) who can extend the designation of the area under [section 133BH](#LMS297701):
+- (b) by up to 3 months:
+- (c) once only.
+
+(10) The responsible person must apply for a warrant for the purpose of subsections (3)(a)(ii) and (8)(b) in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, which applies with any necessary modifications.
+
+(11) An issuing officer may, on application, issue a warrant to enter a building if the officer reasonably considers that entry is necessary to make a post-event assessment.
+
+(12) The warrant authorises the responsible person to enter and inspect the building or unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BQ: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297717"></a>
+
+#### 133BR Evacuation
+
+(1) A responsible person or a constable may direct the evacuation of a building in a designated area if satisfied that evacuation is necessary to prevent the death or injury of any person in the designated area.
+
+(2) A responsible person or a constable may give a direction under subsection (1) before exercising any other power under this subpart in relation to the building.
+
+(3) A person who intentionally fails, without reasonable excuse, to comply with a direction—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BR: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297718"></a>
+
+#### 133BS Measures to keep people at safe distance and protect building
+
+(1) A responsible person may put in place measures that the person considers reasonably necessary—
+
+- (a) to keep people at a safe distance from a building in a designated area; or
+- (b) to protect a building in the designated area from being damaged.
+
+(2) Measures may include—
+
+- (a) the installation of a hoarding or fence to prevent people from approaching the building; and
+- (b) measures that prevent or limit public access, with or without vehicles, to any road or other public place near the building; and
+- (c) measures intended to prevent the building or debris from the building harming people (for example, by the collapse of a roof or wall); and
+- (d) measures that allow limited access for a purpose that the responsible person considers appropriate.
+
+(3) If measures have been in place for more than 3 months,—
+
+- (a) the owner of the building is liable for the costs of continuing to take the measures after that period; and
+- (b) the responsible person may recover those costs from the owner; and
+- (c) the amount recoverable becomes a charge on the land on which the building is situated.
+
+(4) A person who approaches or enters a building after intentionally bypassing a measure put in place under this section—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+(5) A person who intentionally damages, alters, removes, or otherwise interferes with a measure put in place under this section, or who incites another person to do so,—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+(6) Subsections (4) and (5) do not apply to a person exercising a power under [section 133BV](#LMS297722) or [133BW](#LMS297723).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BS: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297719"></a>
+
+#### 133BT Notices and signs on buildings
+
+(1) A responsible person may place 1 or more signs or notices on or near a building in a designated area prohibiting or restricting the use of the building if—
+
+- (a) the responsible person believes that it is reasonably necessary to remove or reduce risks of injury or death; or
+- (b) an evacuation of the building has been directed under [section 133BR](#LMS297717).
+
+(2) A responsible person may place signs or notices on or near a building informing members of the public of the risks posed by the building.
+
+(3) A sign or notice under this section must—
+
+- (a) be in writing and in the form (if any) approved by the chief executive; and
+- (b) state—
+  - (i) the nature and extent of any damage to the building; and
+  - (ii) in the case of a sign or notice under subsection (1), whether, how, and to what extent the building can safely be used; and
+- (c) be visible to people approaching the building.
+
+(4) A person must not—
+
+- (a) intentionally occupy or use a building otherwise than in accordance with a sign or notice placed under subsection (1); or
+- (b) permit another person to do so.
+
+(5) A person who contravenes subsection (4)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000.
+
+(6) A person who intentionally damages, alters, removes, or otherwise interferes with a sign or notice placed under this section, or who incites another person to do so,—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+(7) A person other than a responsible person who intentionally places a sign or notice that is substantially the same in appearance as a sign or notice that may be placed under this section—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+(8) It is not an offence against subsection (7) if a person intentionally places a sign or notice that—
+
+- (a) prohibits the use of a building; or
+- (b) restricts the use of a building, or informs members of the public of the risks posed by the building, in a way that is consistent with any sign or notice placed under this section.
+
+(9) Subsections (4) and (6) do not apply to a person exercising a power under [section 133BV](#LMS297722) or [133BW](#LMS297723).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BT: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297720"></a>
+
+#### 133BU Owner directed to give information
+
+(1) A responsible person may direct the owner of a building or of any land in a designated area to give the responsible person information about the building or land if the responsible person believes that the further information is reasonably necessary to enable the responsible person to determine—
+
+- (a) the risks posed by the building and whether to exercise further powers under this subpart in relation to the building; or
+- (b) what works, if any, are needed to remove or reduce the risks.
+
+(2) The direction must—
+
+- (a) be in writing, in the form (if any) approved by the chief executive; and
+- (b) describe the information required, which may include a full structural assessment, a detailed engineering assessment of observed damage, or other technical assessment; and
+- (c) specify the time and date by which the information must be given (allowing a reasonable time for the conduct of any assessment required); and
+- (d) specify to whom the information must be given.
+
+(3) An owner of a building or land who is given a direction under this section must comply with the direction at that owner’s expense.
+
+(4) On receiving information under this section, the responsible person may, in accordance with subsection (2), direct the owner of the building or land to give further information that the responsible person believes is reasonably necessary to comply with the first direction.
+
+(5) The owner of a building or land who is given a direction under this section may appeal to the District Court on the grounds that the direction is unreasonable.
+
+(6) The provisions of [sections 209 to 211](#DLM307848) apply to an appeal under subsection (5)—
+
+- (a) subject to this section; and
+- (b) as if, in those provisions,—
+  - (i) a reference to a determination were a reference to a direction under this section; and
+  - (ii) a reference to the chief executive were a reference to the responsible person who gave the direction; and
+- (c) with any other necessary modifications.
+
+(7) An appeal under subsection (5)—
+
+- (a) must be commenced within 10 working days after the appellant receives notice of the direction; and
+- (b) is limited, in the relief that may be granted, to the reasonable costs of complying with the direction.
+
+(8) A person who intentionally fails to comply with a direction under this section—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BU: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297722"></a>
+
+#### 133BV Urgent works to remove or reduce risks
+
+(1) This section applies if a responsible person believes that works in relation to a building in a designated area—
+
+- (a) are reasonably necessary to remove or reduce risks posed by the building; and
+- (b) must be carried out without delay in order to remove or reduce those risks.
+
+(2) The responsible person may carry out those works.
+
+(3) The responsible person (if not the Minister) must obtain the approval of the Minister before carrying out works that involve the demolition of the whole or a part of a heritage building that is—
+
+- (a) identified as Category 1 or wāhi tūpuna in the list referred to in paragraph (a)(i) of the definition of heritage building in [section 7](#DLM306054); or
+- (b) referred to in paragraph (a)(ii) of that definition.
+
+(4) A responsible person who requests the approval of the Minister under subsection (3) must at the same time notify Heritage New Zealand Pouhere Taonga of the request.
+
+(5) The Minister must consult the Minister responsible for the administration of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) at least 24 hours before—
+
+- (a) giving an approval under subsection (3); or
+- (b) carrying out the works under subsection (1) (if the Minister is the responsible person).
+
+(6) The responsible person (if not the Minister) must consult Heritage New Zealand Pouhere Taonga at least 24 hours before carrying out any other works in relation to a heritage building.
+
+(7) If works are carried out under this section,—
+
+- (a) the owner of the building is liable for the costs of the works; and
+- (b) the responsible person may recover those costs from the owner; and
+- (c) the amount recoverable becomes a charge on the land on which the building is situated.
+
+(8) [Section 130](#DLM307306) applies—
+
+- (a) as if the responsible person’s decision to carry out works under this section were a warrant issued under [section 129(2)](#DLM307305); and
+- (b) as if a reference in [section 129(2)](#DLM307305) to the territorial authority were a reference to the responsible person; and
+- (c) with any other necessary modifications.
+
+(9) A failure by the Minister or the responsible person to consult or notify in accordance with subsection (4), (5), or (6) does not invalidate the Minister’s approval or the responsible person’s decision to carry out works.
+
+(10) In this section, **risk** means a risk to—
+
+- (a) persons, of injury or death; or
+- (b) critical infrastructure, of damage or disruption to its operation or use.
+
+**Example**
+
+**Example**
+
+A building that is not a heritage building has been damaged by an earthquake. The responsible person believes that, if works to prop and brace the walls of the building are not carried out without delay, the building might collapse and, because of the building’s location, cause death or injury. So this section applies and the responsible person may carry out the works.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BV: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297723"></a>
+
+#### 133BW Works to remove or reduce other risks
+
+(1) This section applies if—
+
+- (a) a responsible person believes that works in relation to a building in a designated area are reasonably necessary to remove or reduce risks posed by the building; and
+- (b) [section 133BV(1)(b)](#LMS297722) does not apply; and
+- (c) there will be ongoing disruption of a public thoroughfare or of the use of another building or of critical infrastructure because the responsible person has—
+  - (i) put in place measures under [section 133BS](#LMS297718) or placed 1 or more signs or notices under [section 133BT](#LMS297719); and
+  - (ii) decided that those measures, signs, or notices must remain in place until the works referred to in paragraph (a) are carried out.
+
+(2) The responsible person may—
+
+- (a) carry out those works; or
+- (b) direct the owner of the building to do so.
+
+(3) Before deciding to carry out works in relation to a building, or to direct that they be carried out, the responsible person must,—
+
+- (a) at least 10 working days before deciding, seek and consider the views of the following persons if it is reasonably practicable to do so:
+  - (i) the owner of the building:
+  - (ii) the occupiers of the building:
+  - (iii) owners and occupiers of other buildings, and owners and operators of critical infrastructure, whose use is disrupted by the measures put in place under [section 133BS](#LMS297718) or by the signs or notices placed under [section 133BT](#LMS297719):
+  - (iv) persons who have an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
+  - (v) persons who have an interest in that land that is protected by a caveat lodged and in force under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017:
+  - (vi) Heritage New Zealand Pouhere Taonga, if the building is a heritage building:
+  - (vii) a statutory authority, if the building is classified or registered by that authority; and
+- (b) consider alternative approaches to demolishing the building; and
+- (c) without limiting [section 133BN](#LMS297713), take into account the difference between the cost of carrying out the works and the likely impact, on neighbouring homes and businesses, of not carrying out the works.
+
+(4) A direction under subsection (2)(b) must—
+
+- (a) be in writing, in the form (if any) approved by the chief executive; and
+- (b) be given to the owner of the building, if practicable; and
+- (c) describe the intended outcome of the directed works; and
+- (d) state why the works are required; and
+- (e) specify when the works must be completed; and
+- (f) state that, if the works are carried out without a building consent, in reliance on [section 41(1)(cb)](#DLM306377), the owner must apply for a certificate of acceptance after completing the works, in accordance with [section 42](#DLM306378); and
+- (g) state that resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is not required for the works (*see* [section 133BY](#LMS297725)).
+
+(5) The owner of a building must carry out works that are directed under subsection (2)(b) at the owner’s expense.
+
+(6) If the owner does not carry out the works in accordance with the direction, the responsible person may do so.
+
+(7) If a responsible person carries out the works,—
+
+- (a) the owner of the building is liable for the costs of the works; and
+- (b) the responsible person may recover those costs from the owner; and
+- (c) the amount recoverable becomes a charge on the land on which the building is situated.
+
+(8) A responsible person must not carry out works under this section after the day that is 6 months after the date on which the designation for the designated area comes into force.
+
+(9) The period under subsection (8) may be extended—
+
+- (a) by—
+  - (i) the person who designated the area; or
+  - (ii) another person (if any) who can extend the designation of the area under [section 133BH](#LMS297701):
+- (b) by up to 3 months:
+- (c) once only.
+
+(10) A person who intentionally fails to comply with a direction under subsection (2)(b)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000.
+
+**Example**
+
+**Example**
+
+A building that is not a heritage building has been damaged by an earthquake. The responsible person believes that works to prop and brace the walls of the building are necessary to remove or reduce the risk of the building collapsing but need not be carried out immediately. In the meantime, the responsible person prohibits entry to the building and also an adjacent building by exercising powers under section 133BS or 133BT. Until the works are completed, use of the 2 buildings will be disrupted. So this section applies and the responsible person may carry out the works or direct the building owner to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BW: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297724"></a>
+
+#### 133BX Works for long-term use or occupation of building
+
+(1) This section applies if—
+
+- (a) a responsible person believes that works in relation to a building are reasonably necessary to remove or reduce risks posed by the building; and
+- (b) [sections 133BV(1)(b)](#LMS297722) and [133BW(1)(c)](#LMS297723) do not apply; and
+- (c) the responsible person believes that the works are reasonably necessary to make the building safe, sanitary, and otherwise suitable to be used or occupied by people on a long-term basis.
+
+(2) The responsible person may direct the owner of the building to carry out those works.
+
+(3) A direction to carry out works must—
+
+- (a) be in writing, in the form (if any) approved by the chief executive; and
+- (b) be given to the owner of the building, if practicable; and
+- (c) describe the intended outcome of the directed works; and
+- (d) state why the works are required; and
+- (e) specify when the works must be completed; and
+- (f) state whether a building consent is required for the works.
+
+(4) An owner of a building must carry out works directed under this section at the owner’s expense.
+
+(5) If the owner does not carry out the works in accordance with the direction, the responsible person may do so.
+
+(6) If a responsible person carries out the works,—
+
+- (a) the owner of the building is liable for the costs of the works; and
+- (b) the responsible person may recover those costs from the owner; and
+- (c) the amount recoverable becomes a charge on the land on which the building is situated.
+
+(7) If works directed for a simple-unit residential building are not carried out,—
+
+- (a) the building may be used or occupied or continue to be used or occupied; but
+- (b) the territorial authority that is responsible for the land on which the building is situated must include in a land information memorandum issued under [section 44A](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987 information concerning the direction and the failure to carry out the directed works.
+
+(8) If the responsible person is not the territorial authority referred to in subsection (7)(b), the person must notify that authority of the direction and the owner’s failure to carry out the directed works.
+
+(9) If works directed in relation to a commercial building or a multi-unit residential building are not carried out, the responsible person may continue to exercise powers under [section 133BS](#LMS297718) or [133BT](#LMS297719) in relation to the building.
+
+(10) A person who intentionally fails to comply with a direction under this section—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000.
+
+**Example**
+
+**Example**
+
+A building that is not a heritage building has been damaged by an earthquake. Urgent works are not required and re-entry to the building need not be prohibited. However, the responsible person believes that works on a damaged wall are necessary to make the building safe, sanitary, and otherwise suitable for long-term use or occupation. So this section applies and the responsible person may direct the building owner to carry out the works.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BX: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297725"></a>
+
+#### 133BY Resource consent not required for certain works
+
+Resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is not required for works that are carried out under [section 133BS](#LMS297718), [133BV](#LMS297722), or [133BW](#LMS297723).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BY: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+### Other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297728"></a>
+
+#### 133BZ Sharing of information
+
+(1) The Minister or a territorial authority may disclose relevant information to any person who is exercising powers under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), or [5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act in the same area, whether or not the designation is still in force.
+
+(2) In this section, **relevant information** means information that the Minister or territorial authority—
+
+- (a) holds in relation to the performance of functions or duties or the exercise of powers under this subpart; and
+- (b) considers may assist the proposed recipient of the information in the recipient’s performance of functions or duties or exercise of powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 133BZ: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS297729"></a>
+
+#### 133BZA Application of subparts 6, 6A, and 7 in designated areas
+
+(1) If a building to which [subpart 6](#DLM306894) applies is located in a designated area,—
+
+- (a) [subpart 6](#DLM306894) continues to apply in accordance with [section 123B](#LMS297635); and
+- (b) this subpart applies to the building and prevails in the event of any inconsistency in the operation of the provisions of the 2 subparts.
+
+(2) If an earthquake-prone building (*see* [section 133AB](#DLM7333573)) is located in a designated area,—
+
+- (a) both [subpart 6A](#DLM7333519) and this subpart apply to that building; and
+- (b) this subpart prevails in the event of any inconsistency in the operation of the provisions of the 2 subparts.
+
+(3) Despite subsection (2)(a), a responsible person may bring forward—
+
+- (a) a due date (including a due date that has been extended), for the provision of any assessment or information under [subpart 6A](#DLM7333519), if the responsible person believes that the imposition of the earlier due date is reasonably necessary to enable the person to determine the matters referred to in [section 133BU(1)](#LMS297720); or
+- (b) a deadline for completing seismic work under [section 133AM](#DLM7333546) (including a deadline that has been extended), if the responsible person believes that the imposition of the earlier deadline is reasonably necessary to remove or reduce risks of injury or death posed by the building.
+
+(4) If a dangerous dam (within the meaning of [section 153](#DLM307337)) is in a designated area,—
+
+- (a) [sections 153 to 162](#DLM307337) continue to apply in accordance with [section 153AA](#LMS299241); and
+- (b) this subpart applies to the dam and prevails in the event of any inconsistency in the operation of this subpart and [sections 153 to 162](#DLM307337).
+
+<details><summary>Amendment history</summary>
+
+- Section 133BZA: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
 <a id="DLM307312"></a>
 
 ### Subpart 7 Safety of dams
@@ -5319,8 +6348,15 @@ A person to whom [section 134](#DLM307314) applies who fails to classify the dam
 
 (2) The owner must comply with subsection (1) no later than,—
 
-- (a) if the dam was commissioned before the commencement of this Part, 3 months after the regulations prescribing the criteria and standards for dam safety come into force; or
-- (b) if the dam is commissioned after the commencement of this Part, 3 months after the date on which the dam was commissioned.
+- (a) if the dam is commissioned before the day on which regulations that prescribe criteria and standards for dam safety come into force, 3 months after those regulations come into force; or
+- (b) if the dam is commissioned on or after the day on which regulations that prescribe criteria and standards for dam safety come into force, 3 months after the dam is commissioned.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(2)(a): replaced, on 17 December 2019, by [section 13](../2019/27-building-amendment-act-2019.md#LMS158461) of the Building Amendment Act 2019 (2019 No 27).
+- Section 135(2)(b): replaced, on 17 December 2019, by [section 13](../2019/27-building-amendment-act-2019.md#LMS158461) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM5770100"></a>
 
@@ -5741,6 +6777,22 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 <details><summary>Amendment history</summary>
 
 - Section 153A: inserted, on 15 March 2008, by [section 32](../2008/4-building-amendment-act-2008.md#DLM1149798) of the Building Amendment Act 2008 (2008 No 4).
+
+</details>
+
+<a id="LMS299241"></a>
+
+#### 153AA Buildings in areas designated under subpart 6B
+
+If a building located in an area that has been designated under [subpart 6B](#LMS297730) is a dangerous dam, [sections 153 to 162](#DLM307337) continue to apply to the dam after the designation only for the purpose of—
+
+- (a) an action taken in relation to the dam under [section 154(1)(a) or (b)](#DLM307338) before the designation comes into force:
+- (b) a notice given in relation to the dam under [section 154(1)(c)](#DLM307338), or work carried out in accordance with the notice or under [section 156](#DLM307340), before the designation comes into force:
+- (c) an action taken in relation to the dam under a warrant issued under [section 157](#DLM307341).
+
+<details><summary>Amendment history</summary>
+
+- Section 153AA: inserted, on 17 December 2019, by [section 14](../2019/27-building-amendment-act-2019.md#LMS73730) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -6356,7 +7408,7 @@ The chief executive must, in performing his or her functions, consult with,—
   - (i) regional authorities:
   - (ii) owners of dams:
   - (iii) licensed building practitioners; and
-- (c) owners of buildings and members of the public in relation to the application of [subpart 6A](#DLM7333519) of Part 2.
+- (c) owners of buildings and members of the public in relation to the application of [subpart 6A](#DLM7333519) or [subpart 6B](#LMS297730) of Part 2.
 
 (2) Any information published by the chief executive under this section—
 
@@ -6367,6 +7419,7 @@ The chief executive must, in performing his or her functions, consult with,—
 
 - Section 175(1)(b)(iii): amended, on 1 July 2017, by [section 28(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 175(1)(c): inserted, on 1 July 2017, by [section 28(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 175(1)(c): amended, on 17 December 2019, by [section 15](../2019/27-building-amendment-act-2019.md#LMS73731) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -6395,6 +7448,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (c) the owner or, if there is more than 1 owner, any of the owners:
 - (d) the licensed building practitioner concerned with the relevant building work:
 - (da) any person to whom a notice to fix relating to the relevant building work has been issued under [section 164](#DLM307354):
+- (db) a responsible person (other than the Minister) under [subpart 6B](#LMS297730) of Part 2:
 - (e) if the matter for determination relates to—
   - (i) a provision in the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that has the purpose of protecting other property, the owner of the other property:
   - (ii) a dam, the regional authority:
@@ -6409,6 +7463,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - Section 176(c): replaced, on 13 March 2012, by [section 54(1)](../2012/23-building-amendment-act-2012.md#DLM3387885) of the Building Amendment Act 2012 (2012 No 23).
 - Section 176(da): inserted, on 13 March 2012, by [section 54(2)](../2012/23-building-amendment-act-2012.md#DLM3387885) of the Building Amendment Act 2012 (2012 No 23).
+- Section 176(db): inserted, on 17 December 2019, by [section 16](../2019/27-building-amendment-act-2019.md#LMS73732) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -6419,7 +7474,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 (1) A party may apply to the chief executive for a determination in relation to either or both of the following:
 
 - (a) whether particular matters comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
-- (b) the exercise, failure or refusal to exercise, or proposed or purported exercise by an authority in subsection (2), (3), or (4) of a power of decision to which this paragraph applies by virtue of that subsection.
+- (b) the exercise, failure or refusal to exercise, or proposed or purported exercise by an authority in subsection (2), (3), (4), or (4A) of a power of decision to which this paragraph applies by virtue of that subsection.
 
 (2) Subsection (1)(b) applies to any power of decision of a building consent authority in respect of all or any of the following:
 
@@ -6444,14 +7499,30 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (4) Subsection (1)(b) applies to any power of decision under this Act of a regional authority in respect of a dam.
 
+(4A) Subsection (1)(b) applies to any power of decision of a responsible person under—
+
+- (a) [section 133BS](#LMS297718) (measures to keep people at safe distance and protect building); or
+- (b) [section 133BT](#LMS297719) (notices and signs on buildings); or
+- (c) [section 133BW](#LMS297723) (works to remove or reduce other risks); or
+- (d) [section 133BX](#LMS297724) (works for long-term use or occupation of building).
+
 (5) Nothing in this section limits or affects [section 70(4)](#DLM306816) or [446(1)(c)](#DLM309332).
+
+(6) In subsection (4A), **responsible person** does not include—
+
+- (a) the Minister acting as responsible person under [section 133BJ(2)(c)(i)](#LMS297704); or
+- (b) a territorial authority acting on direction by the Minister under [section 133BJ(2)(c)(ii)](#LMS297704); or
+- (c) a territorial authority complying with a direction given by the Minister under [section 133BJ(4)](#LMS297704).
 
 <details><summary>Amendment history</summary>
 
 - Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
+- Section 177(1)(b): amended, on 17 December 2019, by [section 17(1)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
 - Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 177(3)(f): amended, on 1 July 2017, by [section 29(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 177(3)(fa): inserted, on 1 July 2017, by [section 29(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 177(4A): inserted, on 17 December 2019, by [section 17(2)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
+- Section 177(6): inserted, on 17 December 2019, by [section 17(3)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -6552,9 +7623,18 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (1) Until the chief executive makes a determination on a matter, any decision or exercise of a power by any person referred to in [section 177](#DLM307374) that relates to that matter is suspended unless and to the extent that the chief executive directs otherwise.
 
-(2) However, a requirement in a notice to fix issued under [section 164](#DLM307354) to cease building work for safety reasons remains in force until the determination is made.
+(2) However, the following decisions are not suspended until the determination is made:
+
+- (a) a requirement in a notice to fix issued under [section 164](#DLM307354) to cease building work for safety reasons:
+- (b) any decision under [section 133BS](#LMS297718) or [133BT](#LMS297719).
 
 1991 No 150 s 17(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 183(2): replaced, on 17 December 2019, by [section 18](../2019/27-building-amendment-act-2019.md#LMS73734) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM307382"></a>
 
@@ -6569,7 +7649,7 @@ The chief executive must, within 10 working days after the date on which he or s
 
 #### 185 When determination must be completed
 
-(1) If the chief executive decides to make a determination, he or she must, within the time required under subsection (2),—
+(1) If the chief executive decides to make a determination, he or she must, within the time required under this section,—
 
 - (a) make the determination; and
 - (b) give a copy of the determination to the parties concerned.
@@ -6579,12 +7659,38 @@ The chief executive must, within 10 working days after the date on which he or s
 - (a) 60 working days after the date on which the chief executive receives the application; or
 - (b) any further time that the chief executive and the parties may agree.
 
-(3) If the chief executive requires a party to provide documents under [section 186(3)(a)](#DLM307384), the period specified in subsection (2)(a) does not include the period that—
+(2A) Despite subsection (2), if an application for a determination relating to any power of decision of a responsible person under [section 133BS](#LMS297718), [133BT](#LMS297719), [133BW](#LMS297723), or [133BX](#LMS297724) is made within the period of 6 months after the date of the relevant designation under [section 133BC](#LMS297695), the time required is—
+
+- (a) 15 working days after the date on which the chief executive receives the application, unless paragraph (b) applies; or
+- (b) the time required under subsection (2), if the chief executive considers that further time is necessary because the subject-matter of the decision in relation to which the determination is to be made—
+  - (i) is complex; or
+  - (ii) is relevant to other buildings in the designated area.
+
+(2B) The chief executive must, before the expiry of the period in subsection (2A)(a),—
+
+- (a) decide whether subsection (2A)(b) applies; and
+- (b) if the chief executive decides that it does apply, notify the applicant for the determination of—
+  - (i) the time required under subsection (2); and
+  - (ii) the reasons for the chief executive’s decision.
+
+(2C) The period specified in subsection (2)(a) or (2A)(a) does not begin until the application for the determination has complied with the requirements of [section 178](#DLM307376).
+
+(3) If the chief executive requires a party to provide documents under [section 186(3)(a)](#DLM307384), the period specified in subsection (2)(a) or (2A)(a) does not include the period that—
 
 - (a) starts on the day on which the chief executive makes that requirement; and
 - (b) ends on the earlier of—
   - (i) the day on which the party complies with that requirement; or
   - (ii) the date specified by the chief executive as the date by which the party must provide those documents.
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1): amended, on 17 December 2019, by [section 19(1)](../2019/27-building-amendment-act-2019.md#LMS73735) of the Building Amendment Act 2019 (2019 No 27).
+- Section 185(2A): inserted, on 17 December 2019, by [section 19(2)](../2019/27-building-amendment-act-2019.md#LMS73735) of the Building Amendment Act 2019 (2019 No 27).
+- Section 185(2B): inserted, on 17 December 2019, by [section 19(2)](../2019/27-building-amendment-act-2019.md#LMS73735) of the Building Amendment Act 2019 (2019 No 27).
+- Section 185(2C): inserted, on 17 December 2019, by [section 19(2)](../2019/27-building-amendment-act-2019.md#LMS73735) of the Building Amendment Act 2019 (2019 No 27).
+- Section 185(3): amended, on 17 December 2019, by [section 19(3)](../2019/27-building-amendment-act-2019.md#LMS73735) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM307384"></a>
 
@@ -7122,6 +8228,390 @@ A person who fails to comply with a notice served on that person under [section 
 <details><summary>Amendment history</summary>
 
 - Section 207B: inserted, on 28 November 2013, by [section 53](../2013/100-building-amendment-act-2013.md#DLM4818935) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+### Powers of chief executive to investigate building failures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299288"></a>
+
+#### 207C Investigation of building failure
+
+(1) The chief executive may, on the chief executive’s own initiative, investigate a building failure if the chief executive reasonably considers that the following requirements are satisfied:
+
+- (a) any part of the building has failed in any way, in that it has not performed as expected having regard to the enactments or other legal requirements that applied to the design and construction of the building; and
+- (b) the failure resulted, or could have resulted, in a risk to any individual of serious injury or death.
+
+(2) The chief executive must investigate a building failure on the request of the Minister, but the Minister must not request an investigation unless the Minister reasonably considers that the requirements are satisfied.
+
+(3) The chief executive must, as soon as is reasonably practicable, give written notice to the building owner of the investigation of a building failure, but the notice need not be given before any powers of investigation are exercised.
+
+(4) A building failure may be investigated under this section more than once (for example, in 1 or more follow-up investigations after an earlier investigation ends).
+
+<details><summary>Amendment history</summary>
+
+- Section 207C: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299292"></a>
+
+#### 207D Powers of investigation: purpose and investigation site
+
+(1) In investigating a building failure under [section 207C](#LMS299288), the chief executive may exercise the powers in [sections 207G to 207M](#LMS299295) (the **powers of investigation**).
+
+(2) The powers may be exercised only to investigate the circumstances and causes of the building failure for the purpose of—
+
+- (a) learning from the building failure; and
+- (b) informing decisions about the performance of functions and duties and the exercise of powers under this Act; and
+- (c) informing decisions about any matters related to building to help prevent other building failures.
+
+(3) The powers may be exercised only in relation to the **investigation site**, which means—
+
+- (a) all or part of the building; and
+- (b) any of the following that the chief executive reasonably considers relevant to the building failure:
+  - (i) land under or around the building:
+  - (ii) any other building on that land.
+
+<details><summary>Amendment history</summary>
+
+- Section 207D: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299293"></a>
+
+#### 207E Limits to powers of investigation
+
+(1) The chief executive may exercise a power of investigation only if—
+
+- (a) it is reasonable in the circumstances to do so; and
+- (b) for the exercise of a power that has specific requirements, those requirements are satisfied.
+
+(2) A power of investigation may be exercised for no longer than is reasonable, and only in a way that is reasonable, in the circumstances.
+
+(3) However, a power of investigation may be exercised even if it damages the investigation site.
+
+(4) The chief executive must ensure that the investigation of a building failure does not interfere with any activity whose purpose is to preserve the life of, or prevent injury to, an individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 207E: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299294"></a>
+
+#### 207F Assistance with investigation
+
+(1) The chief executive may engage any suitable person to exercise 1 or more powers of investigation to assist the chief executive in the investigation of a building failure.
+
+(2) The person may exercise a power of investigation—
+
+- (a) in the same way as the chief executive; but
+- (b) subject to any conditions imposed by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 207F: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299295"></a>
+
+#### 207G Power to secure investigation site
+
+(1) The chief executive may, or any other person must if required by the chief executive,—
+
+- (a) restrict or prohibit access to all or part of the investigation site; and
+- (b) secure all or part of the investigation site.
+
+(2) The chief executive must, as soon as is reasonably practicable, give written notice of the exercise of any powers under this section by—
+
+- (a) displaying the notice at the investigation site; and
+- (b) to the extent practicable, giving the notice to the owners and occupiers of the investigation site.
+
+(3) However, the notice need not be displayed or given before samples, or other evidence, are taken from the investigation site.
+
+<details><summary>Amendment history</summary>
+
+- Section 207G: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299296"></a>
+
+#### 207H Power to enter investigation site
+
+(1) The chief executive may enter the investigation site, with or without equipment, if the chief executive reasonably considers that the investigation site contains evidence that may help determine the circumstances or causes of the building failure.
+
+(2) The chief executive must, as soon as is reasonably practicable, give written notice to the owners and occupiers of the investigation site of the exercise of the power of entry, but the notice need not be given before samples, or other evidence, are taken from the site.
+
+(3) Any person who enters the investigation site under the power of entry must, when first entering the site and on request at any other time, show the following to any occupier of the site:
+
+- (a) evidence of the person’s identity:
+- (b) the chief executive’s written authorisation to enter the site:
+- (c) if applicable, the warrant to enter a household unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 207H: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299297"></a>
+
+#### 207I Power to enter household unit
+
+(1) Despite [section 207H](#LMS299296), a person must not exercise the power of entry to enter a household unit that is being used as a household unit except—
+
+- (a) with the consent of an occupier who is at least 14 years of age; or
+- (b) in accordance with a warrant issued under this section.
+
+**Entry with consent**
+
+(2) The person must not enter with the occupier’s consent unless the person has—
+
+- (a) told the occupier the reason for the proposed entry; and
+- (b) told the occupier that the occupier may consent, or refuse to consent, to the entry.
+
+(3) The chief executive may enter the household unit, and exercise the other powers of investigation, only in accordance with the conditions of the occupier’s consent (if any).
+
+**Entry under warrant**
+
+(4) An issuing officer may, on application, issue a warrant to enter a household unit if the officer reasonably considers that the household unit contains evidence that may help determine the circumstances or causes of the building failure.
+
+(5) The chief executive must apply for the warrant in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, which applies with any necessary modifications.
+
+(6) The warrant authorises the chief executive to enter the household unit and exercise the other powers of investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 207I: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299298"></a>
+
+#### 207J Power to inspect and take samples and evidence
+
+(1) The chief executive may inspect, and take samples or other evidence from, the investigation site.
+
+(2) A sample or other evidence—
+
+- (a) may be taken from the building, or the land or other buildings, comprising the investigation site; or
+- (b) may be, or be taken from, any personal property at the investigation site, but only if the person taking it reasonably considers that the sample or evidence may help determine the circumstances or causes of the building failure.
+
+(3) The chief executive must, as soon as is reasonably practicable, give written notice to the affected owners and occupiers of the investigation site—
+
+- (a) describing what has been or is being taken; and
+- (b) explaining why it has been or is being taken; and
+- (c) specifying where it will be kept.
+
+(4) The chief executive must return a sample or other evidence to its owner if—
+
+- (a) the chief executive has not provided the evidence to an occupational body under [section 207O](#LMS299304); and
+- (b) the evidence is no longer required for the investigation; and
+- (c) it is practicable to do so.
+
+(5) The occupational body that has received a sample or other evidence under [section 207O](#LMS299304) must return the evidence to its owner if—
+
+- (a) the body no longer requires the evidence in performing its functions described in [section 207O(6)(b)](#LMS299304); and
+- (b) it is practicable to do so.
+
+(6) However, the chief executive or the occupational body need not return a sample or other evidence if the chief executive or body reasonably considers that the owner does not want it returned.
+
+(7) The chief executive or the occupational body may dispose of the sample or other evidence if—
+
+- (a) it is not required to be returned; or
+- (b) it is likely to be a risk to public health.
+
+(8) In addition, [sections 152](../2012/24-search-and-surveillance-act-2012.md#DLM2136864), [154](../2012/24-search-and-surveillance-act-2012.md#DLM2136866), [155](../2012/24-search-and-surveillance-act-2012.md#DLM2136867), and [159](../2012/24-search-and-surveillance-act-2012.md#DLM2136872) of the Search and Surveillance Act 2012 apply in relation to any sample or other evidence taken, with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 207J: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299299"></a>
+
+#### 207K Power to carry out works
+
+The chief executive may carry out any works at the investigation site that are necessary to enable the chief executive to exercise another power of investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 207K: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299300"></a>
+
+#### 207L Power to require assistance
+
+(1) The chief executive may require an owner or occupier of the investigation site to give reasonable assistance to enable the chief executive to exercise another power of investigation.
+
+(2) The owner or occupier must give the assistance required by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 207L: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299301"></a>
+
+#### 207M Power to require information or documents
+
+(1) The chief executive may require any person to provide any information or document that the chief executive reasonably considers may help determine the circumstances or causes of the building failure.
+
+(2) The chief executive must give written notice to the person that specifies—
+
+- (a) the information or document that must be provided; and
+- (b) how the information or document must be provided; and
+- (c) a reasonable deadline by which the information or document must be provided.
+
+(3) The person must provide the information or document as required by the notice.
+
+(4) The chief executive may copy or retain any information or document provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 207M: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299302"></a>
+
+#### 207N Restrictions on sharing evidence or information
+
+Any evidence or information collected in the investigation of a building failure under [section 207C](#LMS299288) must not be provided by any person to any other person unless—
+
+- (a) it is provided in exercising the powers of investigation; or
+- (b) it is provided with the consent of the persons to whom it relates; or
+- (c) it is provided to an occupational body under [section 207O](#LMS299304) or is provided because the occupational body is performing its functions described in [section 207O(6)(b)](#LMS299304); or
+- (d) it is provided in a report published under [section 207P](#LMS299305); or
+- (e) it is provided in accordance with another enactment; or
+- (f) it is already publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 207N: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299304"></a>
+
+#### 207O Sharing evidence or information with occupational bodies
+
+(1) This section applies to any evidence or information that—
+
+- (a) is collected in the investigation of a building failure under [section 207C](#LMS299288); and
+- (b) the chief executive reasonably considers is relevant to an occupational body’s functions described in subsection (6)(b).
+
+(2) The chief executive may provide the evidence or information to the occupational body.
+
+(3) The chief executive must, as soon as is reasonably practicable after providing the evidence or information, give a written notice to—
+
+- (a) any person to whom the evidence or information relates; and
+- (b) if the evidence was taken from the investigation site under [section 207J](#LMS299298), the affected owners and occupiers of the investigation site.
+
+(4) The notice must—
+
+- (a) describe what has been provided; and
+- (b) explain why it has been provided; and
+- (c) specify which occupational body it has been provided to.
+
+(5) However, the chief executive need not give a notice if the chief executive reasonably considers that it would prejudice an investigation by the occupational body.
+
+(6) In this section, **occupational body** means a body—
+
+- (a) that is established by or under an enactment; and
+- (b) that administers discipline for, or regulates, an occupation involved in the design, construction, or maintenance of any building or works on any building.
+
+<details><summary>Amendment history</summary>
+
+- Section 207O: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299305"></a>
+
+#### 207P Report with findings of investigation
+
+(1) The chief executive may, after investigating a building failure under [section 207C](#LMS299288), publish a report about building design or construction that contains—
+
+- (a) the findings of the investigation:
+- (b) recommendations about building design or construction that are based on the findings:
+- (c) any other matter related to building design or construction that arises from the investigation.
+
+(2) Before publishing any content that relates to an identifiable person, the chief executive must—
+
+- (a) provide the person with a copy of the content; and
+- (b) specify a reasonable deadline by which the person may comment on the content; and
+- (c) consider any comments received in that period and make any changes to the content that the chief executive considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 207P: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299306"></a>
+
+#### 207Q Offence to interfere with investigation site
+
+A person who intentionally interferes in any way with an investigation site without the chief executive’s permission or any other reasonable excuse—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $10,000; or
+  - (ii) in any other case, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 207Q: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299307"></a>
+
+#### 207R Offence to access investigation site despite restriction or prohibition
+
+A person who intentionally accesses an investigation site in breach of a restriction or prohibition imposed under [section 207G](#LMS299295) without the chief executive’s permission or any other reasonable excuse—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $10,000; or
+  - (ii) in any other case, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 207R: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299308"></a>
+
+#### 207S Offence to obstruct investigation or fail to provide information or document
+
+A person who wilfully obstructs, hinders, or resists the investigation of a building failure, or who wilfully fails to provide any information or document as required by [section 207M](#LMS299301),—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $10,000; or
+  - (ii) in any other case, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 207S: inserted, on 17 December 2019, by [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -10851,12 +12341,20 @@ The purpose of regulations prescribing information and documentation under [sect
 
 (1) A person commits an offence if the person intentionally fails to comply with a direction given by a person who is authorised to give the direction by this Act or by the regulations.
 
+(1A) This section does not apply to a failure to comply with a direction that is an offence under—
+
+- (a) [section 133BR(3)](#LMS297717):
+- (b) [section 133BU(8)](#LMS297720):
+- (c) [section 133BW(10)](#LMS297723):
+- (d) [section 133BX(10)](#LMS297724).
+
 (2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(g)
 
 <details><summary>Amendment history</summary>
 
+- Section 365(1A): inserted, on 17 December 2019, by [section 21](../2019/27-building-amendment-act-2019.md#LMS73758) of the Building Amendment Act 2019 (2019 No 27).
 - Section 365(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -10886,12 +12384,15 @@ The purpose of regulations prescribing information and documentation under [sect
 
 (1) A person commits an offence if the person wilfully obstructs, hinders, or resists a person in the execution of powers conferred on that person by this Act or by the regulations.
 
+(1A) This section does not apply to conduct that is an offence under [section 207S](#LMS299308).
+
 (2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(j)
 
 <details><summary>Amendment history</summary>
 
+- Section 367(1A): inserted, on 17 December 2019, by [section 22](../2019/27-building-amendment-act-2019.md#LMS73759) of the Building Amendment Act 2019 (2019 No 27).
 - Section 367(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -10907,12 +12408,15 @@ The purpose of regulations prescribing information and documentation under [sect
 - (a) wilfully removes or defaces any notice published under this Act; or
 - (b) incites another person to do so.
 
+(1A) This section does not apply to conduct that is an offence under [section 133BT(6)](#LMS297719).
+
 (2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(k)
 
 <details><summary>Amendment history</summary>
 
+- Section 368(1A): inserted, on 17 December 2019, by [section 23](../2019/27-building-amendment-act-2019.md#LMS73760) of the Building Amendment Act 2019 (2019 No 27).
 - Section 368(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -11126,12 +12630,14 @@ Any of the following persons may file a charging document for an offence against
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
+- (ca) a responsible person under [subpart 6B](#LMS297730) of Part 2, for offences under that subpart; or
 - (d) any person referred to in [section 176(g)](#DLM307373).
 
 <details><summary>Amendment history</summary>
 
 - Section 377 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 377: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 377(ca): inserted, on 17 December 2019, by [section 24](../2019/27-building-amendment-act-2019.md#LMS73761) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -11144,11 +12650,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
+- (ca) a responsible person under [subpart 6B](#LMS297730) of Part 2, for offences under that subpart; or
 - (d) any person referred to in [section 176(g)](#DLM307373).
 
 <details><summary>Amendment history</summary>
 
 - Section 378: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 378(ca): inserted, on 17 December 2019, by [section 25](../2019/27-building-amendment-act-2019.md#LMS73762) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
 
@@ -11360,13 +12868,25 @@ On an application under [section 381(1)](#DLM309033), the District Court may dir
 
 - (a) the chief executive; and
 - (b) any employee or agent of the chief executive; and
-- (c) any person engaged by the chief executive under [section 187](#DLM307385) to assist the chief executive in relation to an application for a determination: and
+- (c) any person engaged by the chief executive under [section 187](#DLM307385) to assist the chief executive in relation to an application for a determination; and
+- (ca) any person engaged by the chief executive under [section 207F](#LMS299294) to exercise a power of investigation to assist in the investigation of a building failure; and
+- (cb) a responsible person under [subpart 6B](#LMS297730) of Part 2 and any person engaged or authorised by a responsible person under that subpart to exercise a power under that subpart; and
+- (cc) a constable who exercises a power under [section 133BR](#LMS297717); and
 - (d) any member, employee, or agent of a territorial authority or regional authority; and
 - (e) any member of a committee appointed by the chief executive, a territorial authority, or a regional authority.
 
 (2) No civil proceedings may be brought against a person to whom this section applies for any act done or omitted to be done by that person in good faith under this Act.
 
 1991 No 150 s 89
+
+<details><summary>Amendment history</summary>
+
+- Section 390(1)(c): amended, on 17 December 2019, by [section 26(1)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
+- Section 390(1)(ca): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
+- Section 390(1)(cb): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
+- Section 390(1)(cc): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM309044"></a>
 
@@ -11729,7 +13249,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (wa) defining the meaning of classifiable dam:
 - (wb) defining the meaning of referable dam:
 - (wc) designating or describing an area or proximity to an area or feature for the purposes of [section 134A](#DLM5769556):
-- (x) specifying criteria and standards that a dam owner must apply in—
+- (x) prescribing criteria and standards that a dam owner must apply in—
   - (i) classifying dams; or
   - (ii) preparing a dam safety assurance programme:
 - (xa) prescribing disclosure information for the purposes of [section 362D(2)(a)](#DLM6371121) and the form of that disclosure information:
@@ -11774,6 +13294,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(wa): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(wb): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(wc): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(x): amended, on 17 December 2019, by [section 27](../2019/27-building-amendment-act-2019.md#LMS161914) of the Building Amendment Act 2019 (2019 No 27).
 - Section 402(1)(xa): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(xb): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(xc): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
@@ -12613,6 +14134,22 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 ### Transitional provisions relating to Building (Earthquake-prone Buildings) Amendment Act 2016
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: repealed, on 17 December 2019, by [section 28(1)](../2019/27-building-amendment-act-2019.md#LMS73765) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299588"></a>
+
+## Part 1 Provisions relating to Building (Earthquake-prone Buildings) Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: inserted, on 17 December 2019, by [section 28(1)](../2019/27-building-amendment-act-2019.md#LMS73765) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
 <a id="DLM7337106"></a>
 
 #### 1 Interpretation
@@ -12676,6 +14213,49 @@ In this schedule,—
 #### 4 Effect of certain references to parts of buildings
 
 The fact that provisions added to this Act by the amendment Act refer separately to buildings and parts of buildings does not limit or affect any other provision of this Act in terms of how that provision applies in respect of parts of buildings.
+
+<a id="LMS299601"></a>
+
+## Part 2 Provisions relating to Building Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 17 December 2019, by [section 28(2)](../2019/27-building-amendment-act-2019.md#LMS73765) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299603"></a>
+
+#### 5 Application of subpart 6B of Part 2 where emergency precedes commencement date
+
+(1) This clause applies if the whole or a part of an area that is designated under [section 133BC](#LMS297695) is—
+
+- (a) subject to a state of emergency or a transition period under the CDEM Act that was in force immediately before the commencement date (*see* [section 133BC(1)](#LMS297695)); or
+- (b) affected by an emergency, in relation to which no state of emergency has been declared and no transition period has been notified, that arose and was still affecting the area immediately before the commencement date (*see* [section 133BC(2)](#LMS297695)).
+
+(2) The provisions of [subpart 6B](#LMS297730) of Part 2 apply to the area on and after the commencement date as if the state of emergency had been declared, the transition period had been notified, or the emergency had arisen on or after that date.
+
+(3) In this clause, **commencement date** means the date on which [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 17 December 2019, by [section 28(2)](../2019/27-building-amendment-act-2019.md#LMS73765) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
+
+<a id="LMS299925"></a>
+
+#### 6 Investigation of existing building failure
+
+(1) The requirements in [section 207C(1)(a) and (b)](#LMS299288) may be satisfied even if the matters to which they relate (the building failure and resulting risk or potential risk) occurred before the commencement date.
+
+(2) In this clause, **commencement date** means the date on which [section 20](../2019/27-building-amendment-act-2019.md#LMS73757) of the Building Amendment Act 2019 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 17 December 2019, by [section 28(2)](../2019/27-building-amendment-act-2019.md#LMS73765) of the Building Amendment Act 2019 (2019 No 27).
+
+</details>
 
 <a id="DLM5770963"></a>
 
@@ -13937,6 +15517,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 3](../2019/56-statutes-amendment-act-2019.md#LMS58891)
+
+[Building Amendment Act 2019](../2019/27-building-amendment-act-2019.md#LMS73613) (2019 No 27)
 
 [Building (Exempt Building Work) Order 2019](../../../secondary-legislation/pco-drafted/2019/133-building-exempt-building-work-order-2019.md#LMS199188) (LI 2019/133)
 
