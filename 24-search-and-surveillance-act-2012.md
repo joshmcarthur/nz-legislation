@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2019-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2019
+**Version as at:** 17 December 2019
 
 **Assent:** 5 April 2012
 
@@ -6705,6 +6705,9 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [111(1)](../1993/95-biosecurity-act-1993.md#DLM316300) | Inspector or authorised person may obtain, and inspector, authorised person, or constable may execute, search warrant to search for evidence of offence against [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [118(1)](../1993/95-biosecurity-act-1993.md#DLM316318) | Person exercising power of search conferred by [section 111](../1993/95-biosecurity-act-1993.md#DLM316300) of Biosecurity Act 1993 may seize things | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [9](../1981/28-boxing-and-wrestling-act-1981.md#DLM44873) | Constable may obtain and execute search warrant to obtain evidence of offence against [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
+| [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | [133BQ](../2004/72-building-act-2004.md#LMS297716) | Responsible person may obtain and execute a warrant to enter a building to inspect the building and prepare a post-event assessment of risks posed by the building | [Subpart 3](#DLM2136781) |
+|  | [207I](../2004/72-building-act-2004.md#LMS299297) | Chief executive may obtain and execute a warrant to enter a household unit and exercise powers of investigation when investigating a building failure | [Subpart 3](#DLM2136781) |
+|  | [207J](../2004/72-building-act-2004.md#LMS299298) | Chief executive may take samples or other evidence from the investigation site when investigating a building failure | [Sections 152](#DLM2136864), [154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
 | [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) | [23](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388306) | Constable or appointed person may apply for search warrant | [Subparts 3](#DLM2136781) and [4](#DLM2136801) |
 | [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | [24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [5](#DLM2136842), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) | [98A(2)](../1986/5-commerce-act-1986.md#DLM89919) | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -6898,6 +6901,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 17 December 2019, by [section 34](../2019/27-building-amendment-act-2019.md#LMS73775) of the Building Amendment Act 2019 (2019 No 27).
 - Schedule: amended, on 14 December 2019, by [section 27](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(a)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(b)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -6948,6 +6952,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): [section 27](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [section 129](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159)
+
+Building Amendment Act 2019 (2019 No 27): [section 34](../2019/27-building-amendment-act-2019.md#LMS73775)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
