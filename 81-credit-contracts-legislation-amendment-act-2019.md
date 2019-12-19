@@ -9,7 +9,7 @@ assent: "2019-12-19"
 
 # Credit Contracts Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2019-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2019-12-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 19 December 2019
 
@@ -46,6 +46,24 @@ This Act is the Credit Contracts Legislation Amendment Act 2019.
 #### 3 Amendments to Credit Contracts and Consumer Finance Act 2003
 
 This Part amends the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
+
+2019-12-20
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+see section 2(1): Sections 16(1), 17(1), 18(1), 19, 22, 23, 28, 30 to 32, 34(2), 35, 38, 41 to 43, 46, 52, 53, and 54 come into force on the day after the date on which this Act receives the Royal assent.
+
+2020-06-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+see section 2(2): Sections 15, 25, and 55(1) and (3) come into force on 1 June 2020.
+
+2021-04-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
 
 <a id="LMS184174"></a>
 
@@ -1049,7 +1067,7 @@ Before [Part 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM
 >
 > (3) *See* section 106, which provides a defence to a claim for statutory damages under section 88.
 >
-> (4) *See* also section 107A(1)(v) (civil pecuniary penalties).
+> (4) *See* also section 107A(1)(a)(vi) (civil pecuniary penalties).
 >
 > (5) The liability of the director or manager is a joint and several liability with that of the creditor or any other person against whom an order under section 90 or 94 is made.
 >
@@ -1304,7 +1322,7 @@ After [section 131](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 >
 > 2013 No 69 s 531
 >
-> #### 131T Fees, changes, and costs in connection with this subpart
+> #### 131T Fees, charges, and costs in connection with this subpart
 >
 > (1) The Commission may refuse to perform or exercise a function, power, or duty until any fee, charge, or cost prescribed under section 138(1)(hb) is paid.
 >
@@ -1537,7 +1555,7 @@ After [section 137](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 
 #### 54 Schedule 1AA amended
 
-In [Schedule 1AA](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6150838), insert the cross-headings and clauses set out in Schedule 1 of this Act as the last provisions in Schedule 1AA and make all necessary consequential amendments.
+In [Schedule 1AA](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6150838), insert the cross-headings and clauses set out in [Schedule 1](#LMS184357) of this Act as the last provisions in Schedule 1AA and make all necessary consequential amendments.
 
 <a id="LMS184316"></a>
 
@@ -1593,6 +1611,12 @@ In [Schedule 1AA](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#D
 
 This subpart amends the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
+2021-04-01
+
+[Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
+
+May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+
 <a id="LMS184319"></a>
 
 #### 57 Section 36B amended (Meaning of layby sale agreement)
@@ -1616,6 +1640,12 @@ After [section 36C(2)](../1986/121-fair-trading-act-1986.md#DLM6156623), insert:
 #### 59 Amendments to Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 This subpart amends the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+
+2021-04-01
+
+[Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
 
 <a id="LMS184325"></a>
 
@@ -1727,6 +1757,12 @@ In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-disput
 >   - (ii) any conditions of certification:
 >   - (iii) whether the certification is suspended:
 > - (c) whether an exemption from certification applies.
+
+2021-04-01
+
+[Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md)
+
+May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
 
 <a id="LMS184343"></a>
 
@@ -1864,6 +1900,12 @@ In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-disput
 >
 > (2) For purposes of the definition of **credit provided** in section 45H(5) of the Act, the amount that must be excluded from the unpaid balance is the amount of the costs of borrowing within the meaning of section 45E of the Act that have accrued under the contract.
 
+2021-04-01
+
+[Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743)
+
+May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+
 <a id="LMS184357"></a>
 
 ## Schedule 1 Amendments to Schedule 1AA of Credit Contracts and Consumer Finance Act 2003
@@ -1979,7 +2021,7 @@ In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-disput
 >
 > (5) The amendments made by sections 36 to 42 of the 2019 Act apply in respect of existing agreements for breaches that occur after commencement.
 >
-> (6) The amendments made by section 48 (directors and senior managers may also be liable for statutory damages or compensation) apply, in respect of existing agreements, for breaches that occur after commencement of duties or obligations of the creditor that arise for performance after commencement or that continue to require performance after commencement.
+> (6) The amendments made by section 48 of the 2019 Act (directors and senior managers may also be liable for statutory damages or compensation) apply, in respect of existing agreements, for breaches that occur after commencement of duties or obligations of the creditor that arise for performance after commencement or that continue to require performance after commencement.
 >
 > (7) Section 131B (when person needs to be certified) of the principal Act (as inserted by section 50 of the 2019 Act) applies in respect of creditors or mobile traders who enter into a new credit contract, or agree a variation to an existing credit contract, after commencement.
 >
