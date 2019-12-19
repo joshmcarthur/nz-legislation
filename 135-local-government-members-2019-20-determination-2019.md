@@ -10,7 +10,13 @@ gazetted: "2019-06-20"
 
 # Local Government Members (2019/20) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/135/en/2019-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/135/en/2019-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and to [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A(1) and (5)](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2524,6 +2530,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 180,000 |
+| Deputy Chairperson | 104,873 |
+| Councillor (with no additional responsibilities) (12) | 71,599 |
 | Councillor (Minimum Allowable Remuneration) | 63,570 |
 
 <a id="LMS211851"></a>
@@ -2542,6 +2550,16 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 143,000 |
+| Deputy Chairperson | 67,656 |
+| Audit, Risk, and Investment Committee Chair and Catchment Operations Committee Deputy Chair | 67,656 |
+| Audit, Risk, and Investment Committee Deputy Chair | 50,116 |
+| Catchment Operations Committee Chair | 72,668 |
+| Environment Committee Chair | 65,150 |
+| Environment Committee Deputy Chair | 50,116 |
+| Passenger Transport Committee Chair | 65,150 |
+| Passenger Transport Committee Deputy Chair | 50,116 |
+| Manawatu River Users' Advisory Group Chair | 50,116 |
+| Councillor (with no additional responsibilities) (2) | 50,116 |
 | Councillor (Minimum Allowable Remuneration) | 45,373 |
 
 <a id="LMS211855"></a>
@@ -2551,6 +2569,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 126,500 |
+| Deputy Chairperson | 79,181 |
+| Councillor (with additional responsibilities) (7) | 71,681 |
 | Councillor (Minimum Allowable Remuneration) | 53,710 |
 
 <a id="LMS211857"></a>
@@ -2560,6 +2580,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 147,000 |
+| Deputy Chairperson | 83,598 |
+| Councillor (with no additional responsibilities) (10) | 62,000 |
 | Councillor (Minimum Allowable Remuneration) | 48,670 |
 
 <a id="LMS211859"></a>
@@ -2569,6 +2591,12 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 122,500 |
+| Deputy Chairperson and Regional Transport Committee Chair | 63,784 |
+| Chair, Strategy and Policy Committee | 54,672 |
+| Chair, Organisational Performance and Audit Committee | 54,672 |
+| Chair, Regulatory Committee | 54,672 |
+| Chair, Regional Services Committee | 54,672 |
+| Councillor (with no additional responsibilities) (6) | 45,560 |
 | Councillor (Minimum Allowable Remuneration) | 37,788 |
 
 <a id="LMS211861"></a>
@@ -2587,6 +2615,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 161,000 |
+| Deputy Chairperson | 86,228 |
+| Committee Chair (8) | 73,860 |
+| Councillor (with no additional responsibilities) (4) | 64,160 |
 | Councillor (Minimum Allowable Remuneration) | 58,640 |
 
 <a id="LMS211865"></a>
@@ -2596,6 +2627,15 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 174,000 |
+| Deputy Council Chairperson (with committee chairperson responsibilities) | 91,799 |
+| Chair, Environment Committee | 81,570 |
+| Chair, Transport and Infrastructure Committee | 81,570 |
+| Chair, Climate Committee | 81,570 |
+| Chair, Chief Executive Employment Review Committee | 81,570 |
+| Chair, Te Upoko Taiao - Natural Resources Plan Committee | 81,570 |
+| Chair, Hutt Valley Flood Management Subcommittee and Portfolio Leader | 81,570 |
+| Portfolio Leader, Sustainable Development | 78,515 |
+| Councillor (with no additional responsibilities) (4) | 65,430 |
 | Councillor (Minimum Allowable Remuneration) | 61,517 |
 
 <a id="LMS211867"></a>
@@ -2606,6 +2646,26 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | --- | --- |
 | Chairperson | 83,500 |
 | Councillor (Minimum Allowable Remuneration) | 35,733 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Canterbury Regional Council: amended (with effect on 25 October 2019), on 19 December 2019, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Canterbury Regional Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Manawatu–Wanganui Regional Council: amended (with effect on 6 November 2019), on 19 December 2019, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Manawatu–Wanganui Regional Council: amended (with effect on 20 October 2019), on 19 December 2019, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Northland Regional Council: amended (with effect on 20 November 2019), on 19 December 2019, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Northland Regional Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Otago Regional Council: amended (with effect on 24 October 2019), on 19 December 2019, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Otago Regional Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Southland Regional Council: amended (with effect on 30 October 2019), on 19 December 2019, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Southland Regional Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Waikato Regional Council: amended (with effect on 16 November 2019), on 19 December 2019, by [clause 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Waikato Regional Council: amended (with effect on 24 October 2019), on 19 December 2019, by [clause 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Waikato Regional Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Wellington Regional Council: amended (with effect on 21 November 2019), on 19 December 2019, by [clause 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 1 Wellington Regional Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+
+</details>
 
 <a id="LMS212263"></a>
 
@@ -2618,6 +2678,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 121,500 |
+| Deputy Mayor | 57,502 |
+| Standing Committee (5) | 43,000 |
+| Councillor (with no additional responsibilities) (3) | 35,118 |
 | Councillor (Minimum Allowable Remuneration) | 25,047 |
 
 <a id="LMS211870"></a>
@@ -2637,6 +2700,14 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | --- | --- |
 | **Office** | **Annual remuneration ($)** |
 | Mayor | 296,000 |
+| Deputy Mayor | 165,582 |
+| Chair of Committee of the Whole (4) | 138,912 |
+| Chair of Regulatory Committee | 138,912 |
+| Deputy Chair of Committee of the Whole (4) | 125,483 |
+| Chair of other Committee (2) | 123,245 |
+| Council-controlled Organisation Liaison Councillor (2) | 123,245 |
+| Deputy Chair of other Committee (5) | 117,650 |
+| Portfolio Lead | 113,174 |
 | Councillor (Minimum Allowable Remuneration) | 106,306 |
 
 <a id="LMS211874"></a>
@@ -2877,6 +2948,13 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 94,500 |
+| Deputy Mayor and Finance Risk and Audit Committee Chair | 41,740 |
+| Regulatory and Hearings Committee Chair | 28,740 |
+| Community, Environment and Services Committee Chair | 28,740 |
+| Community Grants Portfolio Holder | 24,740 |
+| Youth Development Portfolio Holder | 24,740 |
+| Punakaiki Area Portfolio Holder | 24,740 |
+| Councillor (with no additional responsibilities) (4) | 22,739 |
 | Councillor (Minimum Allowable Remuneration) | 19,273 |
 
 <a id="LMS211918"></a>
@@ -2895,6 +2973,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 83,500 |
+| Deputy Mayor | 45,000 |
+| Councillor (with no additional responsibilities) (7) | 25,047 |
 | Councillor (Minimum Allowable Remuneration) | 18,825 |
 
 <a id="LMS211924"></a>
@@ -2904,6 +2984,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 105,000 |
+| Deputy Mayor, Chair of Strategy and Wellbeing Committee, Lead Urban Councillor | 53,408 |
+| Chair of Finance and Infrastructure Committee and Member of Risk and Assurance Committee | 40,408 |
+| Lead Rural Councillor and Member of Risk and Assurance Committee | 33,408 |
+| Member of Risk and Assurance Committee (2) | 30,408 |
+| Councillor (with no additional responsibilities) (3) | 26,408 |
 | Councillor (Minimum Allowable Remuneration) | 23,940 |
 
 <a id="LMS211934"></a>
@@ -3066,6 +3151,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 166,500 |
+| Deputy Mayor | 90,790 |
+| Chairs (6) | 85,786 |
+| Councillor (with no additional responsibilities) (7) | 71,488 |
 | Councillor (Minimum Allowable Remuneration) | 59,555 |
 
 <a id="LMS211960"></a>
@@ -3174,6 +3262,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 98,500 |
+| Deputy Mayor | 35,429 |
+| Audit and Risk Committee Chair | 30,000 |
+| Capital Works Committee Chair | 30,000 |
+| Community and Strategy Committee Chair | 30,000 |
+| Councillor (with no additional responsibilities) (7) | 23,000 |
 | Councillor (Minimum Allowable Remuneration) | 18,477 |
 
 <a id="LMS211984"></a>
@@ -3192,6 +3285,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 102,000 |
+| Deputy Mayor also Portfolio Councillor for Three Waters | 40,800 |
+| Councillor—Portfolio Transport | 35,701 |
+| Councillor—Portfolio Spatial Development, Finance and Risk | 35,701 |
+| Councillor (with no additional responsibilities) (5) | 27,326 |
 | Councillor (Minimum Allowable Remuneration) | 22,219 |
 
 <a id="LMS211990"></a>
@@ -3201,6 +3298,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 174,500 |
+| Deputy Mayor | 112,497 |
+| Chair of Committee (7) | 101,700 |
+| Deputy Chair of Committee (4) | 92,500 |
 | Councillor (Minimum Allowable Remuneration) | 74,552 |
 
 <a id="LMS211994"></a>
@@ -3228,6 +3328,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 118,000 |
+| Deputy Mayor | 41,074 |
+| Ward Committee Chairperson (3) | 30,265 |
+| Emergency Management Committee Chairperson | 28,103 |
+| Portfolio Leader (4) | 25,941 |
+| “Councillor (with no additional responsibilities) (4)” | 21,618 |
 | Councillor (Minimum Allowable Remuneration) | 21,389 |
 
 <a id="LMS212000"></a>
@@ -3237,6 +3342,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 129,000 |
+| Deputy Mayor | 68,998 |
+| Deputy Chair Finance, Audit and Risk Subcommittee | 42,165 |
+| Chairperson, Community Funding and Recognition Committee | 45,998 |
+| Chairperson, Community Wellbeing Committee | 45,998 |
+| Councillor (with no additional responsibilities) (6) | 38,332 |
 | Councillor (Minimum Allowable Remuneration) | 28,156 |
 
 <a id="LMS211998"></a>
@@ -3255,6 +3365,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 102,500 |
+| Deputy Mayor | 32,865 |
+| Chair of Audit and Risk Committee | 28,170 |
+| Councillor (with no additional responsibilities) (8) | 23,475 |
 | Councillor (Minimum Allowable Remuneration) | 20,231 |
 
 <a id="LMS212002"></a>
@@ -3309,6 +3422,12 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 140,000 |
+| Deputy Mayor | 55,421 |
+| Finance and Policy Standing Committee Chairperson | 48,141 |
+| Community Services Standing Committee Chairperson | 48,141 |
+| Regulatory Services Standing Committee Chairperson | 48,141 |
+| Infrastructure Services Standing Committee Chairperson | 48,141 |
+| Councillor (with no additional responsibilities) (7) | 36,985 |
 | Councillor (Minimum Allowable Remuneration) | 34,155 |
 
 <a id="LMS212014"></a>
@@ -3345,6 +3464,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 138,500 |
+| Deputy Mayor | 60,000 |
+| Chair, Strategy and Operations | 55,000 |
+| Portfolio A Holder (4) | 50,610 |
+| Portfolio B Holder (4) | 45,056 |
 | Councillor (Minimum Allowable Remuneration) | 35,517 |
 
 <a id="LMS212022"></a>
@@ -3390,6 +3513,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 92,500 |
+| Deputy Mayor | 35,660 |
+| Chair of Regulatory and Services Committee | 31,840 |
+| Councillor (with no additional responsibilities) (6) | 25,472 |
 | Councillor (Minimum Allowable Remuneration) | 17,680 |
 
 <a id="LMS212040"></a>
@@ -3399,6 +3525,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 83,500 |
+| Deputy Mayor | 34,728 |
+| Engineering and Services Committee Chair | 34,728 |
+| Commercial and Economic Development Committee Chair | 34,728 |
+| Planning and Regulatory Committee Chair | 34,728 |
+| Councillor (with no additional responsibilities) (2) | 18,676 |
 | Councillor (Minimum Allowable Remuneration) | 18,676 |
 
 <a id="LMS212034"></a>
@@ -3444,6 +3575,14 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 141,000 |
+| Deputy Mayor | 57,467 |
+| Chairperson Standing Committee | 51,000 |
+| Chairperson Statutory/Joint Committee (2) | 46,000 |
+| Deputy Chairperson Standing Committee | 43,000 |
+| Deputy Chairperson Standing Committee and Chairperson Sub-Committee (2) | 45,000 |
+| Chairperson Sub-Committee (3) | 42,000 |
+| Chairperson of 2 or more Sub-Committees | 44,000 |
+| Councillor (with no additional responsibilities) (2) | 40,000 |
 | Councillor (Minimum Allowable Remuneration) | 36,680 |
 
 <a id="LMS212046"></a>
@@ -3453,6 +3592,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 122,000 |
+| Deputy Mayor | 44,587 |
+| Chair—Infrastructure and Services Committee | 44,587 |
+| Chair—Awards and Grants Committee | 39,442 |
+| Chair—Hearings Committee | 37,727 |
+| Councillor (with no additional responsibilities) (6) | 34,298 |
 | Councillor (Minimum Allowable Remuneration) | 28,073 |
 
 <a id="LMS212048"></a>
@@ -3462,6 +3606,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 123,000 |
+| Deputy Mayor | 39,392 |
+| Chair of Corporate and Operations Committee | 39,392 |
+| Councillor (with no additional responsibilities) (9) | 34,254 |
 | Councillor (Minimum Allowable Remuneration) | 27,066 |
 
 <a id="LMS212050"></a>
@@ -3471,6 +3618,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 145,500 |
+| Deputy Mayor and Chair of Standing Committee | 80,000 |
+| Chair of Standing Committee (3) | 61,000 |
+| Deputy Chair of Standing Committee (4) | 57,250 |
+| Portfolio Holder (4) | 53,274 |
 | Councillor (Minimum Allowable Remuneration) | 43,142 |
 
 <a id="LMS212052"></a>
@@ -3480,6 +3631,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 144,500 |
+| Deputy Mayor | 62,662 |
+| Chair of Infrastructure and Regional Transport Committees, Deputy Chair Environment Committee (Nelson Plan Lead) | 62,662 |
+| Committee Chair (4) | 52,144 |
+| Councillor (with no additional responsibilities) (6) | 44,900 |
 | Councillor (Minimum Allowable Remuneration) | 39,686 |
 
 <a id="LMS212062"></a>
@@ -3534,6 +3689,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 98,000 |
+| Deputy Mayor | 52,218 |
+| Cultural Ambassador/Coast Community Board Chair | 44,750 |
+| Councillor (with no additional responsibilities) (4) | 28,750 |
 | Councillor (Minimum Allowable Remuneration) | 21,393 |
 
 <a id="LMS212064"></a>
@@ -3579,6 +3737,15 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 152,500 |
+| Deputy Mayor, Chair—Economic Development Committee, Chair—Hearings Committee, and Chair—Chief Executive's Performance Review Panel | 80,524 |
+| Chair—Finance and Audit Committee | 54,134 |
+| Chair—Infrastructure Committee | 54,134 |
+| Chair—Planning and Strategy Committee | 54,134 |
+| Chair—Arts, Culture and Heritage Committee | 50,810 |
+| Chair—Community Development | 50,810 |
+| Chair—Environmental Sustainability Committee | 50,810 |
+| Chair—Play, Recreation and Sport Committee | 50,810 |
+| Councillor (with no additional responsibilities) (7) | 47,486 |
 | Councillor (Minimum Allowable Remuneration) | 43,067 |
 
 <a id="LMS212076"></a>
@@ -3588,6 +3755,11 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 145,000 |
+| Deputy Mayor | 70,500 |
+| Chair Te Puna Kōrero | 67,744 |
+| Chair Chief Executive’s Employment Committee | 54,500 |
+| Chair Grants, Awards, and Events Committee | 51,000 |
+| Councillor (with no additional responsibilities) (6) | 50,000 |
 | Councillor (Minimum Allowable Remuneration) | 38,621 |
 
 <a id="LMS212080"></a>
@@ -3597,6 +3769,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 128,000 |
+| Deputy Mayor | 48,316 |
+| Chair of Standing Committee (4) | 45,199 |
+| Councillor (with no additional responsibilities) (5) | 38,965 |
 | Councillor (Minimum Allowable Remuneration) | 32,428 |
 
 <a id="LMS212078"></a>
@@ -3615,6 +3790,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 107,000 |
+| Deputy Mayor and Chair of the Chief Executive Review Committee | 40,309 |
+| Committee Chair (2) | 28,812 |
+| Committee Deputy Chair (3) | 24,812 |
+| Councillor (with no additional responsibilities) (5) | 22,812 |
 | Councillor (Minimum Allowable Remuneration) | 20,268 |
 
 <a id="LMS212082"></a>
@@ -3669,6 +3848,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 109,500 |
+| Deputy Mayor | 37,792 |
+| Councillor (with no additional responsibilities) (10) | 25,712 |
 | Councillor (Minimum Allowable Remuneration) | 19,637 |
 
 <a id="LMS212094"></a>
@@ -3696,6 +3877,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 136,500 |
+| Deputy Mayor | 51,342 |
+| Councillor (with no additional responsibilities) (10) | 42,789 |
 | Councillor (Minimum Allowable Remuneration) | 34,613 |
 
 <a id="LMS212100"></a>
@@ -3759,6 +3942,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 120,500 |
+| Deputy Mayor (Chair Community and Assets Committee) | 46,787 |
+| Committee Chair A Corporate and Regulatory Committee | 39,704 |
+| Committee Chair B Grants | 37,225 |
+| Councillor (with no additional responsibilities) (7) | 33,028 |
 | Councillor (Minimum Allowable Remuneration) | 25,289 |
 
 <a id="LMS212114"></a>
@@ -3777,6 +3964,15 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 92,000 |
+| Deputy Mayor | 34,754 |
+| Chair of Finance, Audit, and Risk Committee | 27,521 |
+| Chair of Planning and Regulatory Committee | 25,575 |
+| Chair of Assets and Services Committee | 25,354 |
+| District Licensing Deputy Chair | 23,154 |
+| Martinborough Community Board and Waste Minimisation responsibilities | 26,032 |
+| Greytown Community Board and Water Management responsibilities | 27,943 |
+| Martinborough Community Board | 24,776 |
+| Wairarapa Policies and Road Safety Council | 27,254 |
 | Councillor (Minimum Allowable Remuneration) | 18,576 |
 
 <a id="LMS212118"></a>
@@ -3813,6 +4009,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 124,000 |
+| Deputy Mayor | 43,494 |
+| Committee Chairperson (2) | 37,752 |
+| Councillor (with no additional responsibilities) (9) | 30,810 |
 | Councillor (Minimum Allowable Remuneration) | 25,874 |
 
 <a id="LMS212126"></a>
@@ -3903,6 +4102,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 89,500 |
+| Deputy Mayor | 34,953 |
+| Chairperson Stratford Sport NZ Rural Travel Fund | 25,965 |
+| Chairperson Farm and Aerodrome Committee | 28,712 |
+| Councillor (with no additional responsibilities) (7) | 24,967 |
 | Councillor (Minimum Allowable Remuneration) | 18,626 |
 
 <a id="LMS212152"></a>
@@ -3966,6 +4169,13 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 134,000 |
+| Deputy Mayor | 47,597 |
+| Chair—Emergency Management Committee | 45,613 |
+| Chair—Taupo Reserves and Roading Committee | 45,613 |
+| Chair—Mangakino/Pouakani Representative Group | 45,613 |
+| Chair—Kinloch Representative Group | 43,630 |
+| Chair—Taupo East Rural Representative Group | 43,630 |
+| Councillor (with no additional responsibilities) (5) | 39,664 |
 | Councillor (Minimum Allowable Remuneration) | 34,747 |
 
 <a id="LMS212160"></a>
@@ -3984,6 +4194,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 166,500 |
+| Deputy Mayor | 139,563 |
+| Chairperson of Standing Committee (2) | 121,276 |
+| Deputy Chairperson of Standing Committee (4) | 108,763 |
+| Councillor (with no additional responsibilities) (3) | 96,251 |
 | Councillor (Minimum Allowable Remuneration) | 78,050 |
 
 <a id="LMS212176"></a>
@@ -4083,6 +4297,13 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 128,000 |
+| Deputy Mayor | 53,890 |
+| Chair, Policy Committee | 46,705 |
+| Chair, Finance and Performance Committee | 46,705 |
+| Chair, City Development Committee | 46,705 |
+| Chair, Risk and Assurance Committee | 43,112 |
+| Chair, Hutt Valley Services Committee | 43,112 |
+| Councillor (with no additional responsibilities) (4) | 35,927 |
 | Councillor (Minimum Allowable Remuneration) | 31,883 |
 
 <a id="LMS212198"></a>
@@ -4092,6 +4313,13 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 148,500 |
+| Deputy Mayor | 78,375 |
+| Chairperson (Infrastructure Committee) | 68,400 |
+| Chairperson (Strategy and Finance Committee) | 68,400 |
+| Chairperson (Policy and Regulatory Committee) | 68,400 |
+| Chairperson (Discretionary and Funding Committee) | 54,625 |
+| Chairperson (Proposed District Plan Subcommittee) | 58,780 |
+| Councillor (with no additional responsibilities) (7) | 47,500 |
 | Councillor (Minimum Allowable Remuneration) | 42,010 |
 
 <a id="LMS212188"></a>
@@ -4146,6 +4374,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 137,500 |
+| Deputy Mayor | 58,122 |
+| Councillor (with portfolio and committee chairing responsibilities) (9) | 47,814 |
 | Councillor (Minimum Allowable Remuneration) | 37,073 |
 
 <a id="LMS212200"></a>
@@ -4191,6 +4421,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 86,500 |
+| Deputy Mayor | 38,882 |
+| Councillor (with no additional responsibilities) (7) | 25,921 |
 | Councillor (Minimum Allowable Remuneration) | 19,024 |
 
 <a id="LMS212216"></a>
@@ -4200,6 +4432,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 135,500 |
+| Deputy Mayor | 43,335 |
+| Committee Chair (4) | 40,001 |
+| Councillor (with no additional responsibilities) (8) | 33,334 |
 | Councillor (Minimum Allowable Remuneration) | 31,534 |
 
 <a id="LMS212212"></a>
@@ -4218,7 +4453,7 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Chairperson | 18,132 |
-| Member | 9,006 |
+| Member | 9,066 |
 
 <a id="LMS212218"></a>
 
@@ -4227,6 +4462,8 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 101,000 |
+| Deputy Mayor | 40,000 |
+| Councillor (with no additional responsibilities) (5) | 36,718 |
 | Councillor (Minimum Allowable Remuneration) | 23,961 |
 
 <a id="LMS212224"></a>
@@ -4236,6 +4473,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 114,500 |
+| Deputy Mayor | 42,776 |
+| Main Committee Chair (2) | 36,000 |
+| Other Committee Chair (3) | 31,000 |
+| Deputy Chair (4) | 31,000 |
 | Councillor (Minimum Allowable Remuneration) | 24,125 |
 
 <a id="LMS212220"></a>
@@ -4272,6 +4513,9 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 180,500 |
+| Deputy Mayor and Chair of the Annual Plan/Long Term Plan Committee | 130,225 |
+| Chair, Strategy and Policy Committee (Committee of the Whole) | 120,227 |
+| Councillor (with no additional responsibilities) (12) | 111,225 |
 | Councillor (Minimum Allowable Remuneration) | 86,874 |
 
 <a id="LMS212228"></a>
@@ -4353,6 +4597,10 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 90,500 |
+| Deputy Mayor | 29,285 |
+| Chairperson Capital Projects and Tenders Committee | 37,255 |
+| Chairperson Planning and Regulatory Services Committee and Community Development Committee | 41,155 |
+| Councillor (with no additional responsibilities) (5) | 22,527 |
 | Councillor (Minimum Allowable Remuneration) | 18,725 |
 
 <a id="LMS212256"></a>
@@ -4407,6 +4655,13 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 141,000 |
+| Deputy Mayor | 49,883 |
+| Chairperson Strategy and Finance Committee | 46,046 |
+| Chairperson Infrastructure, Climate Change, and Emergency Management Committee | 46,046 |
+| Chairperson Property and Community Services Committee and Advisory Group Chair | 47,964 |
+| Advisory Group Chair (2) | 42,209 |
+| Deputy Chair (3) | 42,209 |
+| Councillor (with no additional responsibilities) (3) | 38,371 |
 | Councillor (Minimum Allowable Remuneration) | 32,910 |
 
 <a id="LMS212258"></a>
@@ -4427,6 +4682,102 @@ The [Local Government Members (2018/19) (Local Authorities) Determination 2018](
 | Mayor | 156,000 |
 | Councillor (Minimum Allowable Remuneration) | 48,871 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 Ashburton District Council: amended (with effect on 21 November 2019), on 19 December 2019, by [clause 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Ashburton District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Auckland Council: amended (with effect on 27 November 2019), on 19 December 2019, by [clause 4(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Buller District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Buller District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Carterton District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Carterton District Council: amended (with effect on 17 October 2019), on 19 December 2019, by [clause 4(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Central Hawke’s Bay District Council: amended (with effect on 15 November 2019), on 19 December 2019, by [clause 4(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Central Hawke’s Bay District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Dunedin City Council: amended (with effect on 26 October 2019), on 19 December 2019, by [clause 4(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Dunedin City Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Gore District Council: amended (with effect on 30 October 2019), on 19 December 2019, by [clause 4(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Gore District Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Grey District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Grey District Council: amended (with effect on 17 October 2019), on 19 December 2019, by [clause 4(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hamilton City Council: amended (with effect on 16 November 2019), on 19 December 2019, by [clause 4(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hamilton City Council: amended (with effect on 25 October 2019), on 19 December 2019, by [clause 4(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hauraki District Council: amended (with effect on 14 November 2019), on 19 December 2019, by [clause 4(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hauraki District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hauraki District Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Horowhenua District Council: amended (with effect on 14 November 2019), on 19 December 2019, by [clause 4(36)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Horowhenua District Council: amended (with effect on 17 October 2019), on 19 December 2019, by [clause 4(37)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hurunui District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(39)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hurunui District Council: amended (with effect on 25 October 2019), on 19 December 2019, by [clause 4(38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Hurunui District Council: amended (with effect on 17 October 2019), on 19 December 2019, by [clause 4(40)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Invercargill City Council: amended (with effect on 30 October 2019), on 19 December 2019, by [clause 4(41)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Invercargill City Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(42)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Kāpiti Coast District Council: amended (with effect on 8 November 2019), on 19 December 2019, by [clause 4(44)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Kāpiti Coast District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(43)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Kawerau District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(45)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Kawerau District Council: amended (with effect on 23 October 2019), on 19 December 2019, by [clause 4(46)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Mackenzie District Council: amended (with effect on 29 November 2019), on 19 December 2019, by [clause 4(47)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Mackenzie District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(48)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Marlborough District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(49)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Marlborough District Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(50)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Masterton District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(51)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Masterton District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(52)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Matamata–Piako District Council: amended (with effect on 14 November 2019), on 19 December 2019, by [clause 4(54)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Matamata–Piako District Council: amended (with effect on 7 November 2019), on 19 December 2019, by [clause 4(53)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Matamata–Piako District Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(55)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Napier City Council: amended (with effect on 20 November 2019), on 19 December 2019, by [clause 4(56)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Nelson City Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(57)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Nelson City Council: amended (with effect on 20 October 2019), on 19 December 2019, by [clause 4(58)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Ōpōtiki District Council: amended (with effect on 13 November 2019), on 19 December 2019, by [clause 4(59)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Ōpōtiki District Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(60)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Palmerston North City Council: amended (with effect on 14 November 2019), on 19 December 2019, by [clause 4(61)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Palmerston North City Council: amended (with effect on 20 October 2019), on 19 December 2019, by [clause 4(62)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Porirua City Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(63)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Porirua City Council: amended (with effect on 23 October 2019), on 19 December 2019, by [clause 4(64)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Queenstown–Lakes District Council: amended (with effect on 8 November 2019), on 19 December 2019, by [clause 4(65)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Queenstown–Lakes District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(66)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Rangitikei District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(67)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Rangitikei District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(68)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Ruapehu District Council: amended (with effect on 24 October 2019), on 19 December 2019, by [clause 4(69)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Ruapehu District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(70)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Selwyn District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(71)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Selwyn District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(72)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 South Waikato District Council: amended (with effect on 15 November 2019), on 19 December 2019, by [clause 4(73)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 South Waikato District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(74)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 South Wairarapa District Council: amended (with effect on 21 November 2019), on 19 December 2019, by [clause 4(75)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Southland District Council: amended (with effect on 2 November 2019), on 19 December 2019, by [clause 4(76)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Southland District Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(77)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Stratford District Council: amended (with effect on 13 November 2019), on 19 December 2019, by [clause 4(78)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Stratford District Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(79)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Taupō District Council: amended (with effect on 27 November 2019), on 19 December 2019, by [clause 4(81)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Taupō District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(80)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Taupō District Council: amended (with effect on 26 October 2019), on 19 December 2019, by [clause 4(82)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Tauranga City Council: amended (with effect on 6 November 2019), on 19 December 2019, by [clause 4(84)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Tauranga City Council: amended (with effect on 25 October 2019), on 19 December 2019, by [clause 4(83)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Tauranga City Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(85)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Upper Hutt City Council: amended (with effect on 7 November 2019), on 19 December 2019, by [clause 4(87)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Upper Hutt City Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(86)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Upper Hutt City Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(88)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waikato District Council: amended (with effect on 13 November 2019), on 19 December 2019, by [clause 4(90)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waikato District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(89)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waikato District Council: amended (with effect on 22 October 2019), on 19 December 2019, by [clause 4(91)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waimakariri District Council: amended (with effect on 26 October 2019), on 19 December 2019, by [clause 4(92)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waimate District Council: amended (with effect on 30 October 2019), on 19 December 2019, by [clause 4(93)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waimate District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(94)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waipa District Council: amended (with effect on 19 November 2019), on 19 December 2019, by [clause 4(95)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waipa District Council: amended (with effect on 23 October 2019), on 19 December 2019, by [clause 4(96)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waipa District Council, Te Awamutu Community Board: amended (with effect on 1 July 2019), on 19 December 2019, by [clause 4(97)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Wairoa District Council: amended (with effect on 1 November 2019), on 19 December 2019, by [clause 4(98)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Wairoa District Council: amended (with effect on 20 October 2019), on 19 December 2019, by [clause 4(99)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Waitaki District Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(100)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Wellington City Council: amended (with effect on 31 October 2019), on 19 December 2019, by [clause 4(101)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Wellington City Council: amended (with effect on 19 October 2019), on 19 December 2019, by [clause 4(102)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Westland District Council: amended (with effect on 25 October 2019), on 19 December 2019, by [clause 4(103)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Westland District Council: amended (with effect on 17 October 2019), on 19 December 2019, by [clause 4(104)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Whanganui District Council: amended (with effect on 20 November 2019), on 19 December 2019, by [clause 4(105)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+- Schedule 2 Part 2 Whanganui District Council: amended (with effect on 18 October 2019), on 19 December 2019, by [clause 4(106)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) of the Local Government Members (2019/20) Amendment Determination 2019 (LI 2019/318).
+
+</details>
+
 Dated at Wellington this 14th day of June 2019.
 
 Fran Wilde,<br>Chairperson.
@@ -4436,6 +4787,10 @@ Geoff Summers,<br>Member.
 <a id="LMS212269"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2019/20) Amendment Determination 2019**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -4585,6 +4940,28 @@ The table below sets out the local government governance remuneration pools for 
 
 However, if a council has delegated significant powers and functions to its community board(s) and as a consequence proposes an increase to the remuneration of community board members, the additional funds will come out of the council’s governance remuneration pool.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2019/20) Amendment Determination 2019**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2019.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Members (2019/20) Determination 2019 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2019/20) Amendment Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/318-local-government-members-2019-20-amendment-determination-2019.md) (LI 2019/318)
