@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2019-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2019
+**Version as at:** 20 December 2019
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -321,11 +321,6 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 (2B) For the avoidance of doubt, it is hereby declared that the Crown's liability to any retirement scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
-(2C) The Authority may not make a determination under subsection (1)(b) or (ba) on or after the commencement of the [Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75379) that changes—
-
-- (a) the maximum amount payable by way of superannuation subsidy in respect of a member of Parliament in the period from 1 July 2018 to 30 June 2019; or
-- (b) the contribution that the member must make to the retirement scheme in the period from 1 July 2018 to 30 June 2019 in order to be entitled to any of the subsidy.
-
 (2C) *\[Repealed\]*
 
 (3) Except as provided in this Act, where the remuneration due to any person is fixed under this Act, no amount in excess of the remuneration so fixed for the time being shall be granted to any person on account of that remuneration.
@@ -354,8 +349,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12(2AB): inserted, on 16 December 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2B): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 12(2C): inserted, on 29 September 2018, by [section 4](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75687) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
-- Section 12(2C): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(2C): repealed, on 20 December 2019, by [section 4](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219243) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
 
@@ -663,10 +657,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - (a) the requirements of the position concerned; and
 - (b) the conditions of service enjoyed by the persons whose remuneration is being determined and those enjoyed by the persons or members of the group of persons whose remuneration and conditions of employment are, in the opinion of the Authority, comparable with those of the persons or members of the group of persons whose remuneration is being determined.
 
-(3) This section—
-
-- (a) applies to the Authority when determining the allowances of members of Parliament under [section 12(1)(a)(i)](#DLM15697); but
-- (b) does not apply to the Authority when determining the salaries of members of Parliament under [section 12(1)(a)(i)](#DLM15697).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -675,7 +666,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - Section 18(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2)(b): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 18(3): inserted, on 20 March 2015, by [section 5](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412213) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 18(3): repealed, on 20 December 2019, by [section 5](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219248) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
 
@@ -694,15 +685,12 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 (4) To avoid doubt, the provisions of any other enactment relating to the setting of remuneration by the Authority must be read together with, and subject to, this section.
 
-(5) This section—
-
-- (a) applies to the Authority when determining the allowances of members of Parliament under [section 12(1)(a)(i)](#DLM15697); but
-- (b) does not apply to the Authority when determining the salaries of members of Parliament under [section 12(1)(a)(i)](#DLM15697).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 8 December 2009, by [section 4](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337711) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 18A(5): inserted, on 20 March 2015, by [section 6](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412214) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 18A(5): repealed, on 20 December 2019, by [section 6](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219300) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
 
@@ -710,47 +698,13 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 #### 18B Fixing salaries of members of Parliament
 
-(1) For the purpose of any determination under [section 12(1)(a)(i)](#DLM15697), the Authority must fix the salaries of members of Parliament in accordance with this section.
-
-(2) A salary rate for a 12-month period from 1 July to 30 June (the **relevant 12-month period**) must be fixed so that—
-
-S<sub>r</sub> + Su<sub>r</sub> = (S<sub>p</sub> + Su<sub>p</sub>) × (a ÷ b) − P<sub>r</sub>
-
-where—
-
-*S<sub>r</sub>* is the salary rate for the relevant 12-month period
-
-*Su<sub>r</sub>* is the amount of the superannuation subsidy that will be payable (in accordance with the determination made under [section 12(1)(b) and (ba)](#DLM15697)) in the relevant 12-month period
-
-*S<sub>p</sub>* is the salary rate for the 12-month period immediately before the relevant 12-month period (the **previous 12-month period**)
-
-*Su<sub>p</sub>* is the amount of the superannuation subsidy that was payable (in accordance with the determination made under [section 12(1)(b) and (ba)](#DLM15697)) in the previous 12-month period
-
-*a* is the average ordinary time weekly earnings for FTE employees in the public sector as determined by the Quarterly Employment Survey for each of the 4 quarters of the previous 12-month period, added together and divided by 4
-
-*b* is the average ordinary time weekly earnings for FTE employees in the public sector as determined by the Quarterly Employment Survey for each of the 4 quarters of the 12-month period immediately before the 12-month period referred to in item a, added together and divided by 4
-
-*P<sub>r</sub>* is the amount of any change in the personal benefit or potential personal benefit that the Authority is required to take into account under [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013.
-
-(3) In subsection (2),—
-
-**FTE** means full-time equivalent as used in the Quarterly Employment Survey, being a measure of hours of work per week
-
-**Quarterly Employment Survey** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
-
-(4) For the purposes of applying the formula in subsection (2), the number resulting from dividing variable a by variable b must be rounded up or down to 4 decimal places (with 0.00005 or greater being rounded up).
-
-(5) If the result of the calculation a ÷ b, as those variables are defined in subsection (2), is less than 1, the Authority must fix the rates of salaries for the relevant 12-month period as if the result of the calculation a ÷ b were equal to 1.
-
-(6) Nothing in subsection (5) limits [section 24](#DLM16194).
-
-(7) If the Authority is fixing a salary rate for the first time for a position for which there is no previous determination, the Authority must fix the rate consistently with a comparable position or positions for members of Parliament.
-
 <details><summary>Amendment history</summary>
 
-- Section 18B: inserted, on 20 March 2015, by [section 7](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412215) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 18B: repealed, on 20 December 2019, by [section 7](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219301) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM16167"></a>
 
@@ -770,13 +724,25 @@ where—
 - (b) to deal with any new matter that was not dealt with at the time of the making of the determination; or
 - (c) if the Authority is satisfied that in all the circumstances there are particular and special reasons that justify a period of less than the term specified in the determination.
 
-(5) Notwithstanding any term included in any determination, the Authority must review and issue a determination for each position that is subject to its jurisdiction,—
+(5) Notwithstanding any term included in any determination, the Authority must review, and issue a determination for, each position that is subject to its jurisdiction,—
 
-- (a) in the case of the salaries of members of Parliament, at intervals of not more than 12 months in respect of each period of 12 months ending on 30 June; and
-- (b) in the case of the allowances of members of Parliament, at intervals of not more than 3 years; and
-- (c) in any other case, at intervals of not more than 3 years.
+- (a) in the case of the salaries and allowances of members of Parliament, as set out in subsections (6) to (8); and
+- (b) in any other case, at intervals of not more than 3 years.
 
-(6) Despite subsection (5), no determination may be issued in respect of the salaries or allowances of members of Parliament for the period from 1 July 2018 to 30 June 2019.
+(6) The Authority must begin a review of the salaries and allowances of members of Parliament within 3 months from the return of the writ after a general election, based on the information that is available to the Authority at the time of its review.
+
+(7) After the review, the Authority must issue a determination that—
+
+- (a) is deemed to have come into force on the date of the day after polling day for that general election; and
+- (b) expires on polling day for the next general election; and
+- (c) specifies separately the salaries and allowances payable for each of the periods set out in subsection (8).
+
+(8) The determination under subsection (7) must set out the salaries and allowances of members of Parliament for the following periods:
+
+- (a) the period beginning on the day after polling day and ending on the next 30 June; and
+- (b) the period beginning on 1 July after the 30 June referred to in paragraph (a) and ending on the next 30 June; and
+- (c) the period beginning on 1 July after the 30 June referred to in paragraph (b) and ending on the next 30 June; and
+- (d) the period beginning on 1 July after the 30 June referred to in paragraph (c) and ending on polling day for the next general election.
 
 <details><summary>Amendment history</summary>
 
@@ -785,8 +751,10 @@ where—
 - Section 19(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)(c): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 19(5): replaced, on 20 March 2015, by [section 8](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412223) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 19(6): inserted, on 29 September 2018, by [section 5](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75388) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+- Section 19(5): replaced, on 20 December 2019, by [section 8](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219303) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(6): replaced, on 20 December 2019, by [section 8](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219303) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(7): inserted, on 20 December 2019, by [section 8](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219303) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(8): inserted, on 20 December 2019, by [section 8](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219303) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
 
@@ -1047,6 +1015,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 ## Part 1 Provisions relating to Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
+
 <a id="DLM6417124"></a>
 
 #### 1 Parliamentary Salaries and Allowances Determination 2015 has no effect in relation to salaries
@@ -1055,6 +1029,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 - (a) are deemed not to have come into force on the date specified in [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of that determination; and
 - (b) are revoked.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
 
 <a id="DLM6417125"></a>
 
@@ -1067,6 +1047,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 (2) For the purposes of [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination are deemed not to have been superseded by the Parliamentary Salaries and Allowances Determination 2015.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
+
 <a id="DLM6417127"></a>
 
 #### 3 No acts or omissions unlawful
@@ -1074,6 +1060,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 (1) No act done in accordance with the [Parliamentary Salaries and Allowances Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) (the **determination**) is unlawful solely because of the revocation of [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the determination.
 
 (2) No omission to act in accordance with any provision of the determination before the date of the revocation of [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the determination is unlawful.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
 
 <a id="DLM6417129"></a>
 
@@ -1086,6 +1078,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 (3) For the purposes of [section 18B(2)](#DLM6417108), the salary rates for the previous 12-month period (as defined in that section) are those in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the Parliamentary Salaries and Allowances Determination 2013.
 
 (4) To avoid doubt, the determination required by subclause (1) may be made before or after 30 June 2015 and with effect for the period described in subclause (1), despite the expiry date specified in [clause 2(1)(b)](#DLM6417125) and the requirement in [section 19(2)](#DLM16167) that a determination must continue in force at least until the close of its expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
 
 <a id="LMS94933"></a>
 
@@ -1102,6 +1100,76 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 #### 5 Parliamentary Salaries and Allowances Determination 2017 has effect for period 1 July 2018 to 30 June 2019
 
 The [Parliamentary Salaries and Allowances Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) continues to apply as if the expiry date specified in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) of the determination were 30 June 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 29 September 2018, by [section 6](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75389) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+
+</details>
+
+<a id="LMS301016"></a>
+
+## Part 3 Provisions relating to Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 20 December 2019, by [section 9](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224016) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+
+</details>
+
+<a id="LMS301012"></a>
+
+#### 6 Remuneration Authority to issue determination of salaries and allowances for period 1 July 2019 to polling date for next general election
+
+(1) As soon as practicable after the commencement of the [Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219198), the Authority must issue a determination of the salaries and allowances of members of Parliament for the whole of the period beginning on 1 July 2019 and ending on polling day for the next general election.
+
+(2) [Section 19(7) and (8)](#DLM16167) does not apply to the determination to be issued under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 20 December 2019, by [section 9](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224016) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+
+</details>
+
+<a id="LMS301013"></a>
+
+#### 7 Determination revoked
+
+Any determination of the salaries and allowances of members of Parliament that is in force on the commencement of the [Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS219198) is revoked, but must continue in force until it is superseded by the determination issued under [clause 6(1)](#LMS301012).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 20 December 2019, by [section 9](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224016) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+
+</details>
+
+<a id="LMS301014"></a>
+
+#### 8 Amounts paid to be reconciled
+
+(1) Subclause (2) applies if the determination issued under [clause 6(1)](#LMS301012) sets salaries or allowances, or both, for members of Parliament from 1 July 2019 that are different to the salaries and allowances paid to members of Parliament from that date under another determination.
+
+(2) If this subclause applies, the Parliamentary Service must reconcile the salaries and allowances paid to members of Parliament from 1 July 2019 against the salaries and allowances that would have been paid had the determination issued under [clause 6(1)](#LMS301012) been made on 1 July 2019, and any necessary adjustments must be made to pay the amount of any underpayment to affected members of Parliament and to recover the amount of any overpayment from affected members of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 20 December 2019, by [section 9](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224016) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+
+</details>
+
+<a id="LMS301015"></a>
+
+#### 9 Clause 6(1) prevails
+
+(1) [Clause 6(1)](#LMS301012) overrides [section 19(2)](#DLM16167).
+
+(2) [Sections 18A(3)](#DLM2645400) and [24(1)](#DLM16194) do not apply to a change in remuneration arising from a determination issued under [clause 6(1)](#LMS301012).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 20 December 2019, by [section 9](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224016) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+
+</details>
 
 <a id="DLM16430"></a>
 
@@ -1408,6 +1476,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 1](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224005)
 
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
