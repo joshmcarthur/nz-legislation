@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 18 December 1986
 
@@ -997,8 +997,6 @@ New Zealand Railways Corporation
 
 Quotable Value Limited
 
-Solid Energy New Zealand Limited
-
 Transpower New Zealand Limited
 
 <details><summary>Amendment history</summary>
@@ -1038,7 +1036,7 @@ Transpower New Zealand Limited
 - Schedule 1 The Radio Company Limited: repealed, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Schedule 1 Radio New Zealand Limited: repealed, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
 - Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 4 April 1989, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
-- Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Schedule 1 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by [section 4(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 4(1)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990 (1990 No 20).
 - Schedule 1 Television New Zealand Limited: repealed, on 28 February 2003, by [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021) of the Television New Zealand Act 2003 (2003 No 1).
 - Schedule 1 Terralink NZ Limited: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
@@ -1080,8 +1078,6 @@ New Zealand Post Limited
 
 Quotable Value Limited
 
-Solid Energy New Zealand Limited
-
 Transpower New Zealand Limited
 
 <details><summary>Amendment history</summary>
@@ -1119,7 +1115,7 @@ Transpower New Zealand Limited
 - Schedule 2 Quotable Value Limited: inserted, on 25 January 2005, by [section 4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Schedule 2 The Radio Company Limited: repealed, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Schedule 2 Radio New Zealand Limited: repealed, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
-- Schedule 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Schedule 2 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by [section 5(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 Telecom Corporation of New Zealand Limited: repealed, on 14 June 1990, by [section 4(3)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990 (1990 No 20).
 - Schedule 2 Television New Zealand Limited: repealed, on 28 February 2003, by [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021) of the Television New Zealand Act 2003 (2003 No 1).
 - Schedule 2 Terralink NZ Limited: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
@@ -1154,7 +1150,7 @@ For the purposes of [section 27C](#DLM98403), the following provisions of [Part 
 - (a) [section 23(1)(b)(iv)](../1981/35-public-works-act-1981.md#DLM45793):
 - (b) [section 23(3)](../1981/35-public-works-act-1981.md#DLM45793):
 - (c) [sections 24](../1981/35-public-works-act-1981.md#DLM45797) and [25](../1981/35-public-works-act-1981.md#DLM46009):
-- (d) [form B](../1981/35-public-works-act-1981.md#DLM48622) in Schedule 3.
+- (d) [form B](../1981/35-public-works-act-1981.md#DLM2983761) in Schedule 3.
 
 <a id="DLM3924962"></a>
 
@@ -1211,7 +1207,7 @@ For the purposes of [section 27C](#DLM98403), [Schedule 1](../1981/35-public-wor
 
 #### 6
 
-For the purposes of [section 27C](#DLM98403), [form A](../1981/35-public-works-act-1981.md#DLM48622) of Schedule 3 of the Public Works Act 1981 shall have effect as if—
+For the purposes of [section 27C](#DLM98403), [form A](../1981/35-public-works-act-1981.md#DLM48623) of Schedule 3 of the Public Works Act 1981 shall have effect as if—
 
 - (a) for the words “*or* \[*name of local authority*\] for the purpose of \[*insert name of public work mentioned in Proclamation or declaration*\]”, there were substituted the words “so that it can be returned to Maori ownership pursuant to a recommendation of the Waitangi Tribunal”:
 - (b) for the words “said work”, there were substituted the words “taking of the land mentioned in table A below”:
