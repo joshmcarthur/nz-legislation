@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 11 April 2011
 
@@ -180,6 +180,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - (b) by a patient or proposed patient in respect of proceedings under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (c) by a care recipient or proposed care recipient in respect of proceedings under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577); or
 - (ca) by a person who is a respondent to an application under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or who is subject to an order under that Act, in respect of an application under that Act; or
+- (cb) by a person who is a respondent to an application under the [Terrorism Suppression (Control Orders) Act 2019](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS258599), or who is subject to an order under that Act, in respect of an application under that Act; or
 - (d) in respect of proceedings under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (e) by a victim in respect of—
   - (i) an inquest held by a coroner for the purposes of [Part 3](../2006/38-coroners-act-2006.md#DLM377591) of the Coroners Act 2006; or
@@ -235,6 +236,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) **specified application** paragraph (cb): inserted, on 20 December 2019, by [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
 - Section 4(1) **specified application** paragraph (f)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **specified application** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **user charge**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
@@ -4129,6 +4131,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 23](../2019/56-statutes-amendment-act-2019.md#LMS59006)
 
