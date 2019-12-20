@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 18 November 2013
 
@@ -193,13 +193,13 @@ This Act binds the Crown.
 
 (4) Expenses may be incurred, without further appropriation than this section, to meet the salaries and allowances determined under this section and payments under [section 45(2) and (3)](#DLM4034619).
 
-(5) The Remuneration Authority may not make a determination under this section in respect of the salaries and allowances to be paid to members of Parliament for the period from 1 July 2018 to 30 June 2019.
+(5) *\[Repealed\]*
 
 1979 No 33 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 8(5): inserted, on 29 September 2018, by [section 8](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75408) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+- Section 8(5): repealed, on 20 December 2019, by [section 11](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224009) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 
 </details>
 
@@ -382,14 +382,14 @@ Despite anything in this Part, if a person receives a salary as head of mission 
   - (i) consult the Commissioner of Inland Revenue about the taxation consequences of that entitlement; and
   - (ii) assess the value of the benefit; and
   - (iii) include in the determination or direction a statement of the value assessed under subparagraph (ii); and
-- (b) when fixing salaries for a relevant 12-month period (as that term is defined in [section 18B(2)](../1977/110-higher-salaries-commission-act-1977.md#DLM6417108) of the Remuneration Authority Act 1977), the Remuneration Authority must take into account only the value of any change in personal benefit or potential personal benefit that has arisen because of a change in entitlements compared with entitlements included in the previous determination or direction; and
+- (b) the value must be taken into account by the Remuneration Authority in determining the salaries and allowances of the relevant members of Parliament or Ministers under [section 8](#DLM4034270); and
 - (c) the Remuneration Authority must include in its determination of the salaries and allowances under [section 8](#DLM4034270) a statement that sets out how it has taken values assessed under this subsection into account in determining salaries.
 
 <details><summary>Amendment history</summary>
 
 - Section 16(1)(c): replaced, on 20 March 2015, by [section 11(1)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
 - Section 16(2)(a)(iii): inserted, on 20 March 2015, by [section 11(2)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 16(2)(b): replaced, on 20 March 2015, by [section 11(3)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(b): replaced, on 20 December 2019, by [section 12](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224010) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
 - Section 16(2)(c): replaced, on 20 March 2015, by [section 11(3)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
 
 </details>
@@ -1559,9 +1559,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Statutes Amendment Act 2019 (2019 No 56): [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547)
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 2](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224006)
 
-Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37): [Part 2](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75394)
+Statutes Amendment Act 2019 (2019 No 56): [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 18](../2016/104-statutes-amendment-act-2016.md#DLM6623836)
 
