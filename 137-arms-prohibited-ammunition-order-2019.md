@@ -10,9 +10,9 @@ gazetted: "2019-06-20"
 
 # Arms (Prohibited Ammunition) Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/137/en/2019-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/137/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2019
+**Version as at:** 20 December 2019
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the New Zealand Police.
+This order is administered by the Ministry of Justice.
 
 This order is made under [section 74A(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)—
 
@@ -46,6 +46,12 @@ This order is the Arms (Prohibited Ammunition) Order 2019.
 #### 2 Commencement
 
 This order comes into force on 21 June 2019.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 20 December 2019, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) of the Subordinate Legislation Confirmation Act 2019 (2019 No 82).
+
+</details>
 
 <a id="LMS214864"></a>
 
@@ -99,5 +105,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation Confirmation Act 2019 (2019 No 82): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md)
 
 [Arms (Prohibited Ammunition) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/248-arms-prohibited-ammunition-amendment-order-2019.md) (LI 2019/248)
