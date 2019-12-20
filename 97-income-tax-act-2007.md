@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 1 November 2007
 
@@ -10240,7 +10240,7 @@ exempt income, pay
 
 An amount derived from an exempt ESS is exempt income.
 
-amount, exempt ESSexempt income
+amount, exempt ESS, exempt income
 
 <details><summary>Amendment history</summary>
 
@@ -10334,7 +10334,7 @@ amount, exempt ESSexempt income
   - (i) the cost of the shares to the employee:
   - (ii) the market value of the shares on the date the period of restriction ends.
 
-amount, arrangement, Commissioner, company, employee, employer, employment, exempt ESSgroup of companies, interest, loan, market value, normal retiring age, notice, pay, share, trustee, year
+amount, arrangement, Commissioner, company, employee, employer, employment, exempt ESS, group of companies, interest, loan, market value, normal retiring age, notice, pay, share, trustee, year
 
 <details><summary>Amendment history</summary>
 
@@ -33175,6 +33175,8 @@ accounting year, apply, business, Commissioner, date the deposit ends, deposit, 
 - Section EH 62: repealed, on 18 March 2019, by [section 169(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55497) (and see [section 169(11)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55497) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Thinning operations income equalisation scheme
 
@@ -67110,7 +67112,7 @@ deduction, depreciable intangible property, depreciable property, dispose, enter
 
 (7) [Section HG 4](#DLM1185062) overrides this section.
 
-deduction, disposal, entering partner, excepted financial arrangement, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership
+deduction, disposalentering partner, excepted financial arrangement, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership
 
 <details><summary>Amendment history</summary>
 
@@ -68731,7 +68733,7 @@ amount, company, director, imputation credit, income, investor, investor class, 
 - (a) is a unit trust; and
 - (b) has a trustee who is resident in New Zealand.
 
-amount, foreign investment zero-rate PIE, foreign- sourced amount, income, resident in New Zealand, trustee, unit trust
+amount, foreign investment zero-rate PIE, foreign-sourced amount, income, resident in New Zealand, trustee, unit trust
 
 <details><summary>Amendment history</summary>
 
@@ -79578,7 +79580,7 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 
 **in-work payment**
 
-**in-work tax credit** means the component of the abating WFF tax credit calculated using the formula in [section MD 10](#DLM1518492) (Calculation of in-work tax credit)
+**in-work tax credit** means the component of the abating WFF tax credit calculated using the formula in [section MD 10](#DLM1518534) (Calculation of in-work tax credit)
 
 **minimum family tax credit** means a tax credit under [section ME 1](#DLM1518564) (Minimum family tax credit)
 
@@ -82876,7 +82878,7 @@ contractor R&D consideration, employee, income year, R&D group, R&D material, sa
 
 (2) [Section 70C](../1994/166-tax-administration-act-1994.md#DLM6758515) of the Tax Administration Act 1994 applies for an R&D loss tax credit.
 
-basic tax rate, company, net loss, R&D expenditure, R&D labour expenditure, R&D loss tax credit, tax year
+basic tax rate, company, net loss, R&D expenditure, R&D labour expenditureR&D loss tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
@@ -107700,7 +107702,7 @@ In this Act, unless the context requires otherwise,—
 - (c) in providing to a person—
   - (i) a key aspect of rehabilitation referred to in [section 81(1)(b), (c), (e), or (g)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to attendant care, child care, home help, and training for independence) of that Act:
   - (ii) a key aspect of rehabilitation referred to in [section 81(1)(h)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of **transport for independence** in schedule 1, [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
-  - (iii) similar rehabilitation referred to in an earlier Act corresponding to that [Act](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+  - (iii) similar rehabilitation referred to in an earlier Act corresponding to that Act
 
 **petroleum** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -116884,8 +116886,6 @@ Quotable Value Limited
 
 Radio New Zealand Limited
 
-Solid Energy of New Zealand Limited
-
 Television New Zealand Limited
 
 Transpower New Zealand Limited
@@ -116894,14 +116894,16 @@ Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part A: amended, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 36 Part A: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
-- Schedule 36 Part A: amended, on 1 December 2015, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
-- Schedule 36 Part A: amended, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
-- Schedule 36 Part A: amended, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part A: amended, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part A: amended, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
+- Schedule 36 Part A Animal Control Products Limited: inserted, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 36 Part A Crown Forestry Management Limited: repealed, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
+- Schedule 36 Part A Genesis Energy Limited: repealed, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
+- Schedule 36 Part A Kordia Group Limited: inserted, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 36 Part A Meridian Energy Limited: repealed, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A Mighty River Power Limited: repealed, on 8 March 2013, by [section 10(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A Solid Energy of New Zealand Limited: repealed, on 20 December 2019, by [section 10(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A Terralink NZ Limited: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Schedule 36 Part A Timberlands West Coast Limited: repealed, on 1 December 2015, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 
 </details>
 
@@ -116925,9 +116927,9 @@ Mighty River Power Limited
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part B: amended, on 7 March 2014, by [section 11(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part B: amended, on 30 August 2013, by [section 11(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part B: amended, on 8 March 2013, by [section 11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part B Genesis Energy Limited: inserted, on 7 March 2014, by [section 11(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part B Meridian Energy Limited: inserted, on 30 August 2013, by [section 11(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part B Mighty River Power Limited: inserted, on 8 March 2013, by [section 11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 </details>
 
@@ -133547,7 +133549,7 @@ Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 201
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10(1), (2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327), [11(1), (2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327), [11](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328)
 
 Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 1](../2012/38-taxation-budget-measures-act-2012.md#DLM4482511)
 
