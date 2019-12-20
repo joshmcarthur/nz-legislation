@@ -10,9 +10,9 @@ gazetted: "2019-06-20"
 
 # Gambling (Problem Gambling Levy) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 20 December 2019
 
 Patsy Reddy, Governor-General
 
@@ -46,6 +46,12 @@ These regulations are the Gambling (Problem Gambling Levy) Regulations 2019.
 #### 2 Commencement
 
 These regulations come into force on 1 July 2019.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 20 December 2019, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) of the Subordinate Legislation Confirmation Act 2019 (2019 No 82).
+
+</details>
 
 <a id="LMS209154"></a>
 
@@ -219,5 +225,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation Confirmation Act 2019 (2019 No 82): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
