@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 17 December 1982
 
@@ -1636,8 +1636,6 @@ Reserve Bank of New Zealand
 
 Rugby World Cup Authority
 
-Solid Energy New Zealand Limited
-
 Survey Board of New Zealand
 
 Takeovers Panel
@@ -1800,7 +1798,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Sentencing Council: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 13 April 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
-- Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Schedule 1 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by [section 7(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326324) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Specialist Education Services Board: repealed, on 28 February 2002, by [section 94(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 State Forest Parks Advisory Committees: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
@@ -1950,6 +1948,8 @@ Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#D
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 7](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326324)
 
 Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
 
