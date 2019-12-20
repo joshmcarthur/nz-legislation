@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 20 December 2019
 
 **Assent:** 29 September 1989
 
@@ -16805,12 +16805,11 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 <a id="DLM185904"></a>
 
-## Part 18A International students
+## Part 18A Pastoral care of students
 
 <details><summary>Amendment history</summary>
 
-- Part 18A: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Part 18A heading: amended, on 12 December 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Part 18A: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
@@ -16820,69 +16819,92 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 In this Part, unless the context otherwise requires,—
 
-**code** means the code of practice established under [section 238F](#DLM185927)
+**code** means a code of practice issued under [section 238G](#DLM185929)
 
-**code administrator** means the person or agency appointed under [section 238FA(1)](#DLM6890479)
+**code administrator** means the person or agency appointed under [section 238H(1)](#DLM185931)
 
-**DRS** means the International Student Contract Dispute Resolution Scheme established by [section 238J](#DLM6890475)
+**domestic tertiary student** means an individual—
 
-**DRS operator** means the person or agency appointed under [section 238J(4)(a)](#DLM6890475)
+- (a) who is—
+  - (i) a New Zealand citizen; or
+  - (ii) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under [section 2(4)](#DLM175965); or
+  - (iii) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students; and
+- (b) who is a tertiary student enrolled at an institution or a registered establishment
 
-**DRS rules** means the rules prescribed under [section 238M](#DLM6890472)
+**DRS operator** means a person or an agency appointed under [section 238M(4)(a)](#DLM6890472)
 
-**international student**—
+**DRS rules** means the rules made under [section 238P](#LMS301076)
 
-- (a) has the meaning given by [section 2(1)](#DLM175965); and
-- (b) in relation to a provider, means an international student enrolled by the provider
+**international student** means an individual who is not a domestic student
 
-**provider** means a person or body that is—
+**provider** means a person or body that is,—
 
-- (a) a registered school; or
-- (b) an institution within the meaning of [section 159](#DLM182904); or
-- (c) a registered private training establishment registered under [section 233](#DLM185739); or
-- (d) an organisation that provides adult and community education that receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653)
+- (a) in respect of international students, a registered school, an institution, or a registered establishment; or
+- (b) in respect of domestic tertiary students, an institution or a registered establishment
 
-**signatory provider** means a provider that is a signatory to the code
+**serious harm**, in relation to a domestic tertiary student or an international student, means an event or circumstances that seriously and detrimentally affect the ongoing welfare of the student, including (but not limited to) physical injury, physical illness, or mental illness
 
-**student claimant**, in relation to a provider, means a person who—
+**signatory provider** means a provider that is a signatory to a code issued under [section 238G(1)(b) or (c)](#DLM185929)
 
-- (a) is an international student enrolled by the provider; or
-- (b) is a former international student enrolled by the provider; or
-- (c) intends to be, or is in the process of being, enrolled by the provider as an international student.
+**student accommodation** means premises that are exempt under [section 5B](../1986/120-residential-tenancies-act-1986.md#DLM3279734) of the Residential Tenancies Act 1986
+
+**student claimant**, in relation to a provider or signatory provider, means a person who—
+
+- (a) is a domestic tertiary student or an international student enrolled by the provider or signatory provider; or
+- (b) is a former domestic tertiary student or international student enrolled by the provider or signatory provider; or
+- (c) intends to be, or is in the process of being, enrolled by the provider or signatory provider as a domestic tertiary student or an international student
+
+**student contract dispute resolution scheme** or **DRS** means the student contract dispute resolution scheme established by [section 238M](#DLM6890472).
 
 <details><summary>Amendment history</summary>
 
-- Section 238D: replaced, on 1 July 2016, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238D: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+### Enrolment of international students
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
 <a id="DLM185924"></a>
 
-#### 238E Signatories to code may enrol persons as international students
+#### 238E Signatory providers may enrol persons as international students
 
-(1) A provider may enrol a person as an international student or continue to have an international student enrolled, so long as the provider is a signatory to the code.
+(1) A provider may enrol a person as an international student or continue to have an international student enrolled, as long as the provider is a signatory provider.
 
-(2) A provider must not enrol a person as an international student or continue to have an international student enrolled, or provide educational instruction for such a person, if—
+(2) A provider may not enrol a person as an international student or continue to have an international student enrolled, or provide educational instruction for the person, if the provider—
 
-- (a) the provider is not a signatory to the code; or
-- (b) the provider is removed as a signatory to the code under [section 238G](#DLM185929); or
-- (c) for any other reason provided in the code, the provider ceases to be a signatory to the code.
+- (a) is not a signatory provider; or
+- (b) is removed as a signatory provider under [section 238L](#DLM6891018); or
+- (c) ceases to be a signatory provider for any other reason provided in the code.
 
-(3) A provider that is subject to a sanction under [section 238G(1)](#DLM185929) may continue to have international students enrolled and may provide educational instruction to those students but only to the extent permitted by the sanction.
-
-(4) Until 1 July 2003, nothing in subsection (1) or subsection (2) applies to providers who enrol international students only on courses of less than 3 months' duration (as that term is defined in [section 232(4)](#DLM185736)).
+(3) A provider or signatory provider that is subject to a sanction under [section 238L(1)](#DLM6891018) may continue to have international students enrolled and may provide educational instruction to those students, but only to the extent permitted by the sanction.
 
 <details><summary>Amendment history</summary>
 
-- Section 238E: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 238E(3): replaced, on 1 July 2016, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238E(4): inserted, on 12 December 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238E: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
 <a id="DLM3983152"></a>
 
 #### 238EA Obligation on provider to enrol person as international student
+
+<details><summary>Amendment history</summary>
+
+- Section 238EA: repealed, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM185927"></a>
+
+#### 238F Providers must enrol persons as international students in certain circumstances
 
 A provider must enrol a person as an international student if the person is not a domestic student and the provider—
 
@@ -16891,56 +16913,7 @@ A provider must enrol a person as an international student if the person is not 
 
 <details><summary>Amendment history</summary>
 
-- Section 238EA: inserted, on 30 August 2011, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-
-</details>
-
-<a id="DLM185927"></a>
-
-#### 238F Code
-
-(1) The Minister may publish a code of practice that provides a framework for the pastoral care of international students.
-
-(1A) The purpose of the code is to support the Government’s objectives for international education by—
-
-- (a) requiring providers to take all reasonable steps to protect international students; and
-- (b) ensuring, so far as is possible, that international students have in New Zealand a positive experience that supports their educational achievement.
-
-(1B) The scope of the code is to prescribe, alongside other quality assurance prescribed by this Act,—
-
-- (a) outcomes sought from providers for their international students; and
-- (b) key processes required of providers to support the well-being, achievement, and rights of international students.
-
-(2) Without limiting subsections (1) to (1B), the code may include provisions for all or any of the following purposes:
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-- (f) *\[Repealed\]*
-- (g) despite everything in the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808), requiring providers to indemnify the administrator:
-- (h) providing for such other matters as are contemplated by or necessary for giving full effect to this Part and for its due administration.
-
-(3) The code of practice may make different provisions in relation to international students aged under 18 and in relation to international students aged 18 or over.
-
-(4) The code is binding on all parties who are signatories to the code.
-
-(5) The code is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-<details><summary>Amendment history</summary>
-
-- Section 238F: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 238F(1A): inserted, on 1 July 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(1B): inserted, on 1 July 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2): amended, on 1 July 2016, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(a): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(b): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(c): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(d): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(e): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(2)(f): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238F(5): replaced, on 1 July 2016, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
@@ -16948,45 +16921,206 @@ A provider must enrol a person as an international student if the person is not 
 
 #### 238FA Appointment of code administrator
 
-(1) The Minister may, by notice in the *Gazette*, appoint a person or an agency to be responsible for administering the code.
-
-(2) The functions of the code administrator are—
-
-- (a) to receive applications from providers seeking to become signatories to the code; and
-- (b) to assess those applications against—
-  - (i) the criteria stated in the code; and
-  - (ii) the purpose stated in [section 238F(1A)](#DLM185927) and the scope stated in section 238F(1B); and
-- (c) to allow or decline to allow applicants to become signatories to the code in accordance with its assessments; and
-- (d) to monitor and investigate the extent to which signatory providers comply with the code—
-  - (i) following a process prescribed by the code; and
-  - (ii) in close collaboration with education quality assurance authorities; and
-- (e) to issue to signatory providers notices under [section 238FB](#DLM6890459); and
-- (f) to impose on signatory providers sanctions for breaches of the code and failure to comply with notices under [section 238FB](#DLM6890459).
-
-(3) The code administrator may allow an applicant to become a signatory to the code unconditionally, or subject to any conditions stated in writing to the applicant at the time the code administrator informs the applicant that the applicant is allowed to become a signatory to the code.
-
 <details><summary>Amendment history</summary>
 
-- Section 238FA: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238FA: repealed, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6890459"></a>
 
 #### 238FB Code administrator may issue compliance notices
 
-(1) The code administrator may issue a compliance notice to a signatory provider requiring the signatory provider to do, or refrain from doing, a particular thing in relation to—
+<details><summary>Amendment history</summary>
 
-- (a) the signatory provider’s obligations as a signatory to the code; or
-- (b) the signatory provider’s conditions of approval as a signatory to the code.
+- Section 238FB: repealed, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
-(2) A notice under subsection (1) may specify the manner in which a thing must be undone or the manner in which the consequences of a thing must be rectified.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM6891011"></a>
+
+#### 238FC Signatory providers to comply with compliance notices
+
+<details><summary>Amendment history</summary>
+
+- Section 238FC: repealed, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+*\[Repealed\]*
+
+### Pastoral care of domestic and international students
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="DLM185929"></a>
+
+#### 238G Pastoral care codes of practice
+
+(1) The Minister may issue—
+
+- (a) a code that provides a framework for the pastoral care of domestic tertiary students:
+- (b) a code that provides a framework for the pastoral care of international students:
+- (c) a code that provides a framework for the pastoral care of domestic tertiary students and international students.
+
+(2) The purpose of a code—
+
+- (a) in respect of domestic tertiary students is to support the Government’s objectives for the education of domestic tertiary students by—
+  - (i) requiring providers to take all reasonable steps to maintain the well-being of domestic tertiary students; and
+  - (ii) ensuring, so far as is possible, that domestic tertiary students have a positive experience that supports their educational achievement:
+- (b) in respect of international students is to support the Government’s objectives for international education by—
+  - (i) requiring providers to take all reasonable steps to protect international students; and
+  - (ii) ensuring, so far as is possible, that international students have in New Zealand a positive experience that supports their educational achievement.
+
+(3) The scope of a code—
+
+- (a) in respect of domestic tertiary students is to prescribe, alongside other quality assurance prescribed by this Act,—
+  - (i) outcomes sought from providers for their domestic tertiary students; and
+  - (ii) key processes required of providers to support the well-being, achievement, and rights of domestic tertiary students:
+- (b) in respect of international students is to prescribe, alongside other quality assurance prescribed by this Act,—
+  - (i) outcomes sought from providers for their international students; and
+  - (ii) key processes required of providers to support the well-being, achievement, and rights of international students.
+
+(4) Without limiting subsections (1) to (3), a code may include provisions for 1 or more of the following purposes:
+
+- (a) despite anything in the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808), requiring providers to indemnify the code administrator:
+- (b) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
+
+(5) Before issuing a code, the Minister must consult—
+
+- (a) those parties that the Minister considers likely to be affected by the code, including representatives of students, parents, providers, signatory providers, and the staff of providers and signatory providers; and
+- (b) the Privacy Commissioner.
+
+(6) A code—
+
+- (a) in respect of domestic tertiary students is binding on all providers:
+- (b) in respect of international students is binding on all signatory providers.
+
+(7) A code—
+
+- (a) may make different provisions in relation to students under the age of 18 years and in relation to students aged 18 years or over:
+- (b) must be published on an Internet site maintained by or on behalf of the Ministry:
+- (c) is a disallowable instrument, but is not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2015 No 70 [s 191(4)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182)
+
+<details><summary>Amendment history</summary>
+
+- Section 238G: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="DLM185931"></a>
+
+#### 238H Code administrators
+
+(1) The Minister may, by notice in the *Gazette*, appoint a person or an agency to be responsible for—
+
+- (a) administering—
+  - (i) the code for domestic tertiary students:
+  - (ii) the code for international students:
+  - (iii) the code for domestic tertiary students and international students; and
+- (b) administering 2 or more of the codes.
+
+(2) When appointing a code administrator, the Minister must have regard to the knowledge, skills, or experience of the person or agency.
+
+(3) The functions of the code administrator are,—
+
+- (a) in the case of international students,—
+  - (i) to receive applications from providers seeking to become signatory providers; and
+  - (ii) to assess those applications against—
+    - (A) the criteria stated in a code; and
+    - (B) the purpose stated in [section 238G(2)](#DLM185929) and the scope stated in section 238G(3); and
+  - (iii) to allow or decline to allow applicants to become signatory providers in accordance with those assessments; and
+- (b) in the case of domestic tertiary students and international students,—
+  - (i) to monitor and investigate the extent to which providers comply with a code—
+    - (A) following a process prescribed by a code; and
+    - (B) in close collaboration with education quality assurance authorities; and
+  - (ii) to issue to providers notices under [section 238I](#DLM185935) or [238J](#DLM6890475); and
+  - (iii) to impose on providers sanctions for breaches of a code and failure to comply with notices under [section 238I](#DLM185935) or [238J](#DLM6890475).
+
+(4) A code administrator may allow an applicant to become a signatory provider unconditionally, or subject to any written conditions made known to the applicant at the time the code administrator informs the applicant that the applicant is allowed to become a signatory provider.
+
+(5) A code administrator may, in accordance with the requirements of the applicable code,—
+
+- (a) enter any student accommodation and inspect the premises and facilities:
+- (b) inspect, and make and remove copies of, any information relating to the management of the student accommodation:
+- (c) ask any person at any student accommodation to make or provide statements, in whatever form or manner is reasonable in the circumstances, about any matter relating to the safety of students who board at the student accommodation.
+
+(6) A code administrator may exercise the powers in subsection (5) only for the purposes of monitoring or investigating compliance with the relevant code.
+
+(7) A code administrator may not enter or inspect the room or sleeping area of a student accommodated at any student accommodation unless—
+
+- (a) the code administrator believes on reasonable grounds that the entry or inspection is necessary for the purposes specified in subsection (6); and
+- (b) the code administrator gives the student at least 24 hours’ written notice of the intended entry or inspection that explains the purpose of the entry or inspection; and
+- (c) the student consents to the entry or inspection, and the student is present during the entry or inspection if being present is a condition of the consent.
+
+(8) Subsection (7)(c) does not apply if obtaining the student’s consent is unreasonable in the circumstances.
+
+(9) A code administrator may, with the Minister’s prior written approval and subject to any conditions that the code administrator or the Minister thinks fit, delegate any or all of the functions, duties, and powers specified in this section to another person or agency (having regard to their knowledge, skills, or experience).
+
+<details><summary>Amendment history</summary>
+
+- Section 238H: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+### Compliance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="DLM185935"></a>
+
+#### 238I Quality improvement notices
+
+(1) A code administrator may issue a quality improvement notice to a provider that requires the provider to do, or refrain from doing, a particular thing in relation to the provider’s obligations under a code.
+
+(2) The notice must—
+
+- (a) set out any concerns the administrator has about the provider’s systems, practices, training, or procedures; and
+- (b) specify the time within which the provider is expected to address the administrator’s concerns (which must be a reasonable time, having regard to the nature and complexity of the action required); and
+- (c) specify the possible consequences of a failure to comply with a quality improvement notice.
+
+(3) The code administrator may publish the notice, or a summary of it, in a manner designed to give public notice of it.
+
+(4) The code administrator may, before the expiry of the time or period referred to in subsection (2)(b), extend the time or period, and in that case the time or period as extended becomes the time or period within or during which the notice must be complied with.
+
+1992 No 55 [s 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 238I: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="DLM6890475"></a>
+
+#### 238J Compliance notices
+
+(1) A code administrator may issue a compliance notice to a signatory provider that requires the signatory provider to do, or refrain from doing, a particular thing in relation to—
+
+- (a) the signatory provider’s obligations as a signatory to a code; or
+- (b) the signatory provider’s conditions of approval as a signatory to a code.
+
+(2) A notice under subsection (1) may specify the manner in which a thing must be done or the manner in which the consequences of a thing must be rectified.
 
 (3) The notice must be in writing and must—
 
 - (a) state the date on which it is issued; and
 - (b) if it requires the signatory provider to take any action, state a time on or before which, or a period within which, the signatory provider must take the action; and
-- (c) state the consequences or possible consequences of non-compliance with it.
+- (c) state the consequences or possible consequences of non-compliance with the notice.
 
 (4) The code administrator may publish the notice, or a summary of it, in a manner designed to give public notice of it.
 
@@ -16994,81 +17128,185 @@ A provider must enrol a person as an international student if the person is not 
 
 <details><summary>Amendment history</summary>
 
-- Section 238FB: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238J: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM6891011"></a>
+<a id="DLM6891016"></a>
 
-#### 238FC Signatory providers to comply with compliance notices
+#### 238K Providers and signatory providers to comply with notices
 
-(1) A signatory provider must comply with a notice under [section 238FB](#DLM6890459) (a **compliance notice**).
+(1) A provider must comply with a quality improvement notice issued under [section 238I](#DLM185935).
 
-(2) If, in the code administrator's opinion, the signatory provider does not comply with the compliance notice, the code administrator may (as the code administrator sees fit) impose sanctions against the signatory provider under [section 238G](#DLM185929).
+(2) A signatory provider must comply with a compliance notice issued under [section 238J](#DLM6890475).
 
-(3) The code administrator must not act under subsection (2) until the later of the following:
+(3) If, in a code administrator's opinion, a provider or signatory provider does not comply with the relevant notice, the code administrator may (as the code administrator sees fit) impose sanctions against the provider or signatory provider under [section 238L](#DLM6891018).
 
-- (a) 10 days after the date on which the compliance notice was issued:
-- (b) the expiry of any time or period of a kind referred to in [section 238FB(3)(b)](#DLM6890459).
+(4) The code administrator may not act under subsection (3) until the later of the following:
 
-(4) This section and [section 238FB](#DLM6890459) do not limit, or affect the generality of, [section 238G](#DLM185929).
+- (a) 10 working days after the date on which the quality improvement notice or compliance notice was issued:
+- (b) the expiry of any time or period of a kind referred to in [section 238I(2)(b)](#DLM185935) or [238J(3)(b)](#DLM6890475).
+
+(5) This section and [sections 238I](#DLM185935) and [238J](#DLM6890475) do not limit or affect [section 238L](#DLM6891018).
 
 <details><summary>Amendment history</summary>
 
-- Section 238FC: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238K: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM185929"></a>
+<a id="DLM6891018"></a>
 
-#### 238G Sanctions
+#### 238L Sanctions for breach of code
 
-(1) If satisfied that the signatory provider has breached the code or failed to comply with a notice under [section 238FB](#DLM6890459), the code administrator may—
+(1) If satisfied that a provider or signatory provider has breached the relevant code or failed to comply with a notice under [section 238I](#DLM185935) or [238J](#DLM6890475), a code administrator may,—
 
-- (a) impose limitations on the signatory provider’s power to enrol international students; or
-- (b) impose new, or amend or revoke any existing, conditions on the signatory provider’s approval as a code signatory.
+- (a) in the case of signatory providers, impose new, or amend or revoke any existing, conditions on the signatory provider’s approval as a signatory provider:
+- (b) in the case of providers and signatory providers, impose limitations on the provider’s or the signatory provider’s power to enrol students.
 
-(2) If satisfied that a signatory provider has not complied with a sanction imposed under subsection (1) or a notice under [section 238FB](#DLM6890459), the code administrator may remove the signatory provider as a signatory to the code.
+(2) If satisfied that a signatory provider has not complied with a sanction imposed under subsection (1) or a notice under [section 238I](#DLM185935) or [238J](#DLM6890475), a code administrator may remove the signatory provider as a signatory provider.
 
 <details><summary>Amendment history</summary>
 
-- Section 238G: replaced, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238L: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM185931"></a>
+### Dispute resolution
 
-#### 238H Export education levy
+<details><summary>Amendment history</summary>
 
-(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, make regulations imposing an export education levy on providers who receive tuition fees from international students enrolled with them.
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="DLM6890472"></a>
+
+#### 238M Student contract dispute resolution scheme established
+
+(1) This section establishes a student contract dispute resolution scheme (the **DRS**).
+
+(2) The purpose of the DRS is to resolve contractual and financial disputes between students (and former and prospective students) and providers or signatory providers.
+
+(3) Every provider or signatory provider that enrols, intends to enrol, or has enrolled students is subject to and must (in relation to any contractual or financial dispute with a student or a former or prospective student) comply with the rules of the DRS prescribed under [section 238P](#LMS301076).
+
+(4) The Minister—
+
+- (a) may, by notice in the *Gazette*, appoint 1 or more persons or agencies to be responsible for administering the DRS; and
+- (b) must take reasonable steps to ensure that there is at all times a person or an agency appointed to be responsible for administering the DRS; and
+- (c) may impose any conditions on the appointment that the Minister thinks fit.
+
+(5) A student claimant may lodge with the DRS operator for resolution under the DRS any contractual or financial dispute with a provider or signatory provider, but only if—
+
+- (a) the provider or signatory provider has been given an opportunity to resolve the dispute, but the student claimant is not satisfied with the process, or outcome, or both; or
+- (b) the provider or signatory provider—
+  - (i) has not tried to resolve the dispute; or
+  - (ii) has refused to try to do so.
+
+(6) However, a student may not lodge a dispute for resolution under subsection (5) later than 7 years after the date of the act or omission on which the dispute is based.
+
+(7) The resolution of a dispute is binding on all parties to the dispute if—
+
+- (a) it is the outcome of an adjudication of the dispute by or on behalf of the DRS operator; or
+- (b) it is produced by a mediation undertaken by or on behalf of the DRS operator whose outcome the parties to the dispute have agreed will be binding.
+
+(8) The DRS operator—
+
+- (a) may charge fees to a student claimant or the provider concerned, or both, according to the rules of the DRS prescribed under [section 238P](#LMS301076); but
+- (b) (despite those rules) may in its absolute discretion partially or completely exempt any person, or persons of a particular description, from the payment of fees.
+
+<details><summary>Amendment history</summary>
+
+- Section 238M: replaced, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS300996"></a>
+
+#### 238N Cap on amount to be paid
+
+In resolving any dispute, the DRS operator—
+
+- (a) may not require a provider or signatory provider to pay to a student claimant in relation to any particular claim any amount exceeding $200,000; but
+- (b) may charge the provider fees in addition to any amount required to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 238N: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS301003"></a>
+
+#### 238O District Court to enforce DRS
+
+(1) The District Court may,—
+
+- (a) on the application of a student claimant or the DRS operator, make an order requiring a provider or signatory provider to comply with the rules of the DRS or to give effect to any resolution that is binding under [section 238M(7)](#DLM6890472); or
+- (b) on the application of the provider or signatory provider or the DRS operator, make an order requiring a student claimant to give effect to any resolution that is binding under [section 238M(7)](#DLM6890472).
+
+(2) If an order (or part of an order) requiring the provider or signatory provider to comply with the resolution requires the provider or signatory provider to pay any sum of money to any person, that order (or part) may be enforced as if it were a judgment by the District Court for the payment of that sum of money to that person.
+
+(3) If the District Court is satisfied that the terms of the resolution of a dispute by the DRS operator are manifestly unreasonable, the court may modify the resolution before giving effect to it.
+
+(4) Subsection (3) overrides subsections (1) and (2) and [section 238M(7)](#DLM6890472).
+
+<details><summary>Amendment history</summary>
+
+- Section 238O: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS301076"></a>
+
+#### 238P Rules of student contract dispute resolution scheme
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make rules for the functioning and administration of the DRS.
+
+(2) Before recommending that an order be made, the Minister must consult any relevant bodies and sector representatives that the Minister thinks appropriate.
+
+(3) The rules may prescribe fees, or a means by which fees can be calculated or ascertained.
+
+<details><summary>Amendment history</summary>
+
+- Section 238P: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+### Export education levy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS301081"></a>
+
+#### 238Q Export education levy
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations imposing an export education levy on signatory providers who receive tuition fees from international students enrolled with them.
 
 (2) Without limiting subsection (1), regulations made under this section must—
 
-- (a) prescribe the amount, a method or methods for calculating the amount, or both, of export education levy payable by individual providers, and may prescribe different amounts, or different methods of calculating the amounts, payable by different classes of provider; and
+- (a) prescribe the amount or the method for calculating the amount (or both) of export education levy payable by individual signatory providers, and may prescribe different amounts, or different methods of calculating the amounts, payable by different classes of signatory provider; and
 - (b) prescribe when the levy, or any part of the levy, is payable; and
-- (c) designate the agency that will administer the levy and, if that agency is the Ministry, the regulations may authorise the Ministry to delegate all or specified aspects of the levy's collection and use to another body; and
-- (d) require that a provider supplies, on request by the agency responsible for the administration of the levy, information on student numbers or any other matter that is necessary to determine or verify the amount of levy payable by the provider.
-- (e) *\[Repealed\]*
+- (c) designate an agency to administer the levy and, if that agency is the Ministry, the regulations may authorise the Ministry to delegate all or specified aspects of the levy's collection and use to another body; and
+- (d) require a signatory provider to supply, on request by the agency responsible for the administration of the levy, information about student numbers or any other matter that is necessary to determine or verify the amount of levy payable by the signatory provider.
 
-(3) The Minister must consult with providers before recommending that regulations be made under subsection (1) that prescribe or amend an export education levy.
-
-(4) *\[Repealed\]*
+(3) Before recommending that an order be made, the Minister must consult signatory providers.
 
 <details><summary>Amendment history</summary>
 
-- Section 238H: replaced, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 238H(2)(b): amended, on 30 August 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 238H(2)(d): amended, on 20 May 2010, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 238H(2)(e): repealed, on 31 August 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
-- Section 238H(4): repealed, on 30 August 2011, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238Q: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM185935"></a>
+<a id="LMS301083"></a>
 
-#### 238I Purpose and administration of export education levy
+#### 238R How export education levy may be applied
 
-(1) The purposes to which the funds of the levy may be put are as follows:
+(1) Export education levy funds may be applied for the following purposes:
 
 - (a) the development, promotion, and quality assurance of the export education sector, which may include (without limitation)—
   - (i) professional and institutional development; and
@@ -17076,144 +17314,95 @@ A provider must enrol a person as an international student if the person is not 
   - (iii) implementation of scholarship schemes; and
   - (iv) research, and resource development; and
   - (v) support (financial or otherwise) of other bodies engaged in the development, promotion, or quality assurance of the export education sector:
-- (ab) the making of payments as set out in subsections (1A) and (1B):
-- (b) the administration and audit of the code:
-- (ba) the funding of the operation of the International Student Contract Dispute Resolution Scheme provided for by [section 238J](#DLM6890475):
-- (c) the general administration of the levy and associated purposes.
+- (b) the making of payments as set out in subsections (2) and (3):
+- (c) the administration and audit of the code in respect of international students:
+- (d) the funding of the cost of the operation of the DRS established by [section 238M](#DLM6890472) that is attributable to international students:
+- (e) the general administration of the levy and associated purposes.
 
-(1A) Subsection (1B) applies if—
+(2) Subsection (3) applies if—
 
 - (a) an international student is or was enrolled with a private training establishment or a private school for a course of study or training; and
-- (b) at the time of the student's enrolment the private training establishment held a current registration under [Part 18](#DLM185734), or the private school held a current registration under [section 35A](#DLM178265); and
+- (b) at the time of the international student's enrolment, the private training establishment held a current registration under [Part 18](#DLM185734), or the private school held a current registration under [section 35A](#DLM178265); and
 - (c) the private training establishment or private school has not, cannot, or will not provide, in whole or in part, the course of study or training.
 
-(1B) If this subsection applies, the funds of the levy may be used for any of the following:
+(3) If this subsection applies, the levy funds may be used for any of the following purposes:
 
 - (a) to make payment to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
   - (i) the private training establishment or private school has not refunded the tuition fees or other payment; and
   - (ii) the agency responsible for the administration of the levy approves the reimbursement of the student as necessary and appropriate in the circumstances:
-- (b) with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
+- (b) with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any other payment made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
   - (i) the private training establishment or private school had not refunded the tuition fees or other payment; and
   - (ii) the agency responsible for the administration of the levy approved the reimbursement of the student as necessary and appropriate in the circumstances:
 - (c) with the approval of the Minister, to reimburse, in whole or in part, the agency responsible for the administration of the levy, or any Crown entity, for—
   - (i) costs incurred by that agency or Crown entity in placing the student with an alternative provider; or
   - (ii) other costs incurred by that agency or Crown entity as a direct result of the private training establishment or private school not providing the course of study or training.
 
-(2) The funds of the levy must be kept in a separate bank account that is used only for the purposes of the levy.
+(4) Levy funds must be kept in a separate bank account that is used only for the purposes of the levy.
 
-(3) As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice; and the Minister must present a copy of the report to the House of Representatives.
+(5) As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice, and the Minister must present a copy of the report to the House of Representatives.
 
-(4) The amount of levy payable by a provider under regulations made under this section is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
-
-(5) No later than 1 March 2006, the Minister must—
-
-- (a) undertake, in consultation with providers, a review of the operation, administration, and effectiveness of the export education levy; and
-- (b) prepare a report on the findings of the review; and
-- (c) present a copy of the report to the House of Representatives.
+(6) The amount of levy payable by a provider under regulations made under this section is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
-- Section 238I: inserted, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 238I(1)(ab): inserted, on 31 August 2004, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
-- Section 238I(1)(ba): inserted, on 1 July 2016, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 238I(1A): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
-- Section 238I(1A)(a): amended, on 30 March 2018, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1A)(b): amended, on 30 March 2018, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1A)(c): amended, on 30 March 2018, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1B): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
-- Section 238I(1B)(a): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1B)(a)(i): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1B)(b): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1B)(b)(i): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 238I(1B)(c)(ii): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238R: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM6890475"></a>
-
-#### 238J International Student Contract Dispute Resolution Scheme
-
-(1) This section establishes the International Student Contract Dispute Resolution Scheme.
-
-(2) The purpose of the DRS is to resolve contractual and financial disputes between international students (and former and prospective international students) and providers.
-
-(3) Every provider that enrols, intends to enrol, or has enrolled international students is subject to and must (in relation to any contractual or financial dispute with an international student or a former or prospective international student) comply with the rules of the DRS prescribed under [section 238M](#DLM6890472).
-
-(4) The Minister—
-
-- (a) may, by notice in the *Gazette*, appoint a person or an agency to be responsible for administering the DRS; and
-- (b) must take reasonable steps to ensure that there is at all times a person appointed to be responsible for administering the DRS.
-
-(5) A student claimant may lodge with the DRS operator for resolution under the DRS any contractual or financial dispute with a provider, but only if—
-
-- (a) the provider has been given an opportunity to resolve the dispute, but the claimant is not satisfied with the process, the outcome, or both; or
-- (b) the provider has failed to, or has refused to, try to resolve the dispute.
-
-(6) The resolution of a dispute is binding on all parties to the dispute if—
-
-- (a) it is the outcome of an adjudication of the dispute by or on behalf of the DRS operator; or
-- (b) it is produced by a mediation undertaken by or on behalf of the DRS operator whose outcome the parties to the dispute have agreed will be binding.
-
-(7) The DRS operator—
-
-- (a) may charge fees to a student claimant, the provider concerned, or both, according to the rules of the DRS prescribed under [section 238M](#DLM6890472); but
-- (b) (notwithstanding those rules) may in its absolute discretion partially or completely exempt any person, or persons of a particular description, from the payment of fees.
+### Offences and penalties
 
 <details><summary>Amendment history</summary>
 
-- Section 238J: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Heading: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM6891016"></a>
+<a id="LMS301089"></a>
 
-#### 238K Cap of $200,000 on amount that can be required to be paid
+#### 238S Offence relating to breach of code resulting in serious harm to or death of students
 
-In resolving any dispute, the DRS operator—
+(1) A provider or signatory provider commits an offence if—
 
-- (a) must not require a provider to pay to a claimant in relation to any particular claim any amount exceeding $200,000; but
-- (b) may charge the provider fees in addition to any amount required to be paid.
+- (a) the provider or signatory provider, without reasonable excuse, breaches the applicable code; and
+- (b) the breach results in serious harm to or the death of 1 or more of its students.
+
+(2) A provider who commits an offence against this section is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 238K: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238S: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM6891018"></a>
+<a id="LMS301091"></a>
 
-#### 238L District Court to enforce DRS
+#### 238T Pecuniary penalty relating to breach of code
 
-(1) The District Court may,—
+(1) On the application of a code administrator, a court may order a provider or signatory provider to pay to the Crown any pecuniary penalty that the court determines to be appropriate if the court is satisfied that the provider or signatory provider has, without reasonable excuse, committed a serious breach of the applicable code.
 
-- (a) on the application of the student claimant or the DRS operator, make an order requiring a provider to comply with the rules of the DRS or to give effect to any resolution that is binding under [section 238J(6)](#DLM6890475); or
-- (b) on the application of the provider or the DRS operator, make an order requiring a claimant to give effect to any resolution that is binding under [section 238J(6)](#DLM6890475).
-
-(2) If an order (or part of an order) requiring the provider to comply with the resolution requires the provider to pay any sum of money to any person, that order (or part) may be enforced as if it were a judgment by the District Court for the payment of that sum of money to that person.
-
-(3) If the District Court is satisfied that the terms of the resolution of a dispute by the DRS operator are manifestly unreasonable, the court may modify the resolution before giving effect to it.
-
-(4) Subsection (3) overrides subsections (1) and (2) and [section 238J(6)](#DLM6890475).
+(2) The amount of any pecuniary penalty may not exceed $100,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 238L: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238T: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
-<a id="DLM6890472"></a>
+<a id="LMS301097"></a>
 
-#### 238M Rules of International Student Contract Dispute Resolution Scheme
+#### 238U Relationship between offences and penalties
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe rules for the functioning and administration of the DRS.
+(1) Once criminal proceedings against a provider or signatory provider for an offence under [section 238S](#LMS301089) are determined, a court may not order the provider or signatory provider to pay a pecuniary penalty under [section 238T](#LMS301091) in respect of the conduct, events, transactions, or other matters that were the subject of the criminal proceedings.
 
-(2) The Minister must not recommend the making of an order without consulting any relevant bodies and sector representatives he or she thinks appropriate.
+(2) Once civil proceedings against a provider or signatory provider for a pecuniary penalty under [section 238T](#LMS301091) are determined, the provider or signatory provider may not be convicted of an offence under [section 238S](#LMS301089) in respect of the conduct, events, transactions, or other matters that were the subject of the civil proceedings.
 
-(3) The rules may prescribe fees, or a means by which fees can be calculated or ascertained.
+(3) Any uncompleted proceedings for an order under this Act that a provider or signatory provider pay a pecuniary penalty must be stayed if criminal proceedings are started or have already been started against the provider or signatory provider for the same act or omission, or substantially the same act or omission, in respect of which the pecuniary penalty order is sought.
+
+1986 No 5 [s 79B](../1986/5-commerce-act-1986.md#DLM1687325)
 
 <details><summary>Amendment history</summary>
 
-- Section 238M: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238U: inserted, on 20 December 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 </details>
 
@@ -26351,6 +26540,69 @@ In this Part,—
 
 </details>
 
+<a id="LMS301208"></a>
+
+## Part 9 Provisions relating to Education (Pastoral Care) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 20 December 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS301212"></a>
+
+#### 26 Transitional provision relating to code for domestic tertiary students
+
+(1) This clause—
+
+- (a) applies to providers that enrol domestic tertiary students; and
+- (b) applies despite the provisions of [Part 18A](#DLM185904) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)).
+
+(2) The Minister may, on or after the commencement of this clause and before 1 January 2021, issue an interim code for domestic tertiary students.
+
+(3) An interim code issued under subclause (2) expires on 1 January 2021.
+
+(4) Despite anything in this Act (as amended by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)) or any other enactment, the Minister is not required to consult any interested or affected persons or bodies in respect of the content or issuing of an interim code.
+
+(5) Until an interim code is issued under subclause (2) or a code in respect of domestic tertiary students is issued under this Act (as amended by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)), the provisions in [Part 18A](#DLM185904), as they stood immediately before the commencement of this clause, continue to apply.
+
+(6) An interim code issued under subclause (2) is to be treated as a code issued under this Act (as amended by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)).
+
+(7) Despite subclause (6), an interim code is not subject to the DRS set out in—
+
+- (a) this Act as it stood immediately before the commencement of this clause; or
+- (b) [Part 18A](#DLM185904) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)).
+
+(8) Terms used in this clause and defined in [section 238D](#DLM185907) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)) have the same meanings as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 26: inserted, on 20 December 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
+<a id="LMS301213"></a>
+
+#### 27 Transitional provision relating to code in respect of international students
+
+(1) This clause—
+
+- (a) applies to signatory providers that enrol international students; and
+- (b) applies despite the provisions of [Part 18A](#DLM185904) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)).
+
+(2) [Part 18A](#DLM185904) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)) applies to any code in respect of international students issued under Part 18A (as it stood immediately before the commencement of this clause) as if the code were made under Part 18A (as substituted by the Education (Pastoral Care) Amendment Act 2019).
+
+(3) Despite subclause (2), [Part 18A](#DLM185904) (as it stood immediately before the commencement of this clause) continues to apply for the purposes of concluding any proceedings commenced before the commencement of this clause, and the fine and pecuniary penalty set out in [sections 238S](#LMS301089) and [238T](#LMS301091) are unavailable.
+
+(4) Terms used in this clause and defined in [section 238D](#DLM185907) (as substituted by the [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md)) have the same meanings as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27: inserted, on 20 December 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+</details>
+
 <a id="DLM187629"></a>
 
 ## Schedule 2 Administrative provisions applying to Board continued by section 37
@@ -29576,6 +29828,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) (2019 No 78)
+
 [Education (School Donations) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/52-education-school-donations-amendment-act-2019.md) (2019 No 52)
 
 Education Amendment Act 2019 (2019 No 18): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
@@ -29689,8 +29943,6 @@ State-Owned Enterprises Amendment Act 2004 (2004 No 116): [section 5](../2004/11
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-[Education (Export Education Levy) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) (2004 No 75)
 
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
