@@ -2,6 +2,7 @@
 title: "Double Taxation Relief (China) Amendment Order 1997"
 work: "secondary-legislation/pco-drafted/1997/309"
 number: "SR 1997/309"
+made: "1997-11-24"
 gazetted: "1997-11-27"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "1997-11-27"
 
 # Double Taxation Relief (China) Amendment Order 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/309/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/309/en/2019-12-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Inland Revenue Department.
+**Version as at:** 27 December 2019
 
-PURSUANT to section BH 1 of the Income Tax Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Double Taxation Relief (China) Amendment Order 1997: revoked, on 27 December 2019, pursuant to [clause 6](../2019/241-double-tax-agreements-china-order-2019.md#LMS203928) of the Double Tax Agreements (China) Order 2019 (LI 2019/241).
+
+</details>
+
+PURSUANT to section BH 1 of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
 
 <a id="DLM242296"></a>
 
@@ -27,7 +38,7 @@ PURSUANT to section BH 1 of the Income Tax Act 1994, His Excellency the Governor
 
 #### 2 Giving effect to Protocol to Convention
 
-(1) Clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/314-double-taxation-relief-china-order-1986.md) of the principal order is amended by omitting the words “the Schedule to”, and substituting the words “Schedule 1 and Schedule 2 of”.
+(1) Clause 2 of the principal order is amended by omitting the words “the Schedule to”, and substituting the words “Schedule 1 and Schedule 2 of”.
 
 (2) The principal order is amended—
 
@@ -35,11 +46,11 @@ PURSUANT to section BH 1 of the Income Tax Act 1994, His Excellency the Governor
 
   > ## Schedule 1
 
-- (b) By adding, as Schedule 2, the Schedule 2 set out in the [Schedule](#DLM242600) of this order.
+- (b) By adding, as Schedule 2, the Schedule 2 set out in the Schedule of this order.
 
 <a id="DLM242600"></a>
 
-## Schedule New Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/314-double-taxation-relief-china-order-1986.md) of principal order
+## Schedule New Schedule 2 of principal order
 
 > ## Schedule 2
 >
@@ -125,6 +136,20 @@ Clerk of the Executive Council.
 
 This order adds a Protocol to the 1986 New Zealand China Double Tax Convention. The aim of the Protocol is to prevent tax avoidance through the use of tax sparing. The Protocol applies to income derived on or after the first day of the month following the date on which it comes into force in accordance with Article 2 of the Protocol.
 
-Issued under the authority of the Acts and [Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 November 1997.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Double Taxation Relief (China) Amendment Order 1997 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Double Tax Agreements (China) Order 2019 (LI 2019/241): [clause 6](../2019/241-double-tax-agreements-china-order-2019.md#LMS203928)
