@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2019
+**Version as at:** 1 January 2020
 
 Patsy Reddy, Governor-General
 
@@ -615,12 +615,22 @@ SR 2004/268 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A childcare subsidy may be paid for a child only if the child is a dependent child—
 
 - (a) who is no older than 5 years and 28 days, and is not yet attending school; or
-- (b) who is 5 years old, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) may not be enrolled in that school until the term start date of the next term; or
+- (b) who is 5 years old, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) may be enrolled in that school not earlier than the child’s fifth birthday on a date that is a term start date or a mid-term start date; or
 - (c) who is under 6 years old, and for whom a child disability allowance is payable.
 
-(2) Eligibility under subclause (1)(b) ends on the term start date of that term.
+(2) Eligibility under subclause (1)(b) ends on the first term start date or mid-term start date to occur on or after the child’s fifth birthday.
+
+(3) In this regulation, **mid-term start date** and **term start date** have the meanings given in [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 SR 2004/268 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1)(b): amended, on 1 January 2020, by [regulation 4(1)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+- Regulation 30(2): replaced, on 1 January 2020, by [regulation 4(2)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+- Regulation 30(3): inserted, on 1 January 2020, by [regulation 4(2)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+
+</details>
 
 <a id="LMS96310"></a>
 
@@ -743,10 +753,16 @@ An OSCAR subsidy may be paid for a child only if the child—
 - (b) is participating in (or will participate in) 1 or more OSCAR programmes for a total of 3 or more hours a week; and
 - (c) is—
   - (i) at least 5, and under 14; or
-  - (ii) at least 4, and enrolled in and attending a school that has a cohort entry policy in place; or
+  - (ii) *\[Revoked\]*
   - (iii) 14 or older, and is a child for whom a child disability allowance is payable.
 
 SR 2004/268 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(c)(ii): revoked, on 1 January 2020, by [regulation 5](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274695) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+
+</details>
 
 <a id="LMS96319"></a>
 
@@ -5980,6 +5996,36 @@ The following regulations are revoked:
 
 SR 2004/268 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
 
+<a id="LMS302814"></a>
+
+## Part 2 Provision relating to Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 January 2020, by [regulation 6](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274696) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+
+</details>
+
+### Eligibility for payment of OSCAR subsidy of child who is at least 4 years old, and enrolled in and attending school that has cohort entry policy in place
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 January 2020, by [regulation 6](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274696) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+
+</details>
+
+<a id="LMS302815"></a>
+
+#### 2 Effect of revocation of regulation 38(c)(ii)
+
+The revocation of [regulation 38(c)(ii)](#LMS96318) on 1 January 2020 does not affect a child’s eligibility for payment of an OSCAR subsidy under that regulation as in force before that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 January 2020, by [regulation 6](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274696) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7268,6 +7314,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274685) (LI 2019/264)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
