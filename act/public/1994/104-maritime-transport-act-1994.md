@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 17 November 1994
 
@@ -10505,8 +10505,6 @@ In this Part, unless the context otherwise requires,—
 - (a) any substance specified as a harmful substance for the purposes of [section 225](#DLM337265) by the marine protection rules; and
 - (b) oil
 
-**insurance** means public liability insurance
-
 **marine agency** means the Authority, a regional council, or the operator of a port facility
 
 **marine structure** means an offshore installation, a pipeline, or any facility, site, structure, or thing used to transfer a harmful substance to or from a ship, or an offshore installation
@@ -10535,6 +10533,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 385A: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 385A **insurance**: repealed, on 1 January 2020, by [section 4](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212425) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 
 </details>
 
@@ -10692,19 +10691,47 @@ The person in charge of a regulated offshore installation must produce any certi
 
 <a id="DLM5693049"></a>
 
-#### 385J Rights of third parties against insurers of regulated offshore installations
+#### 385J Rights of third-party claimants against insurers of regulated offshore installations
 
-(1) Where the owner of a regulated offshore installation is alleged to have incurred liability under any of [sections 385B](#DLM5692713), [385C](#DLM5692716), and [385D](#DLM5692707), or all of those sections, as the case may be, proceedings to enforce a claim in respect of that liability may be brought against any person (in this section, the **insurer**) providing insurance or other financial security for the owner’s liability for pollution damage to which any certificate of insurance referred to in [section 385H](#DLM5692741) relates.
+(1) This section applies if the owner of a regulated offshore installation is alleged to have incurred liability to a person (a **claimant**) under any of the following sections:
 
-(2) In proceedings brought against the insurer under this section, it is a defence, in addition to any defence under this Act affecting the owner’s liability, for the insurer to prove that the discharge or escape of a harmful substance, or the dumping of waste or other matter, giving rise to liability resulted from the wilful misconduct of the owner of the regulated offshore installation, but the insurer is not entitled to invoke any other defence that the insurer might have been entitled to invoke in any proceedings brought against the insurer by that owner.
+- (a) [section 385B](#DLM5692713) (liability to the Crown and marine agencies for costs of cleaning up pollution):
+- (b) [section 385C](#DLM5692716) (liability for pollution damage from marine structures and operations):
+- (c) [section 385D](#DLM5692707) (liability for unattributable pollution damage from marine structures and operations).
 
-(3) Nothing in this section prejudices any claim, or the enforcement of any claim, by any person against the owner of a regulated offshore installation in respect of pollution damage.
+(2) The claimant may recover the insured amount of the liability from any person (in this section, the **insurer**) providing insurance or other financial security for the owner’s liability for pollution damage to which any certificate of insurance referred to in [section 385H](#DLM5692741) relates.
 
-1974 No 14 s 39; 1994 No 104 [s 366](#DLM338165)
+(3) The insured amount of the liability is the amount of indemnity (if any) payable under the terms of the contract of insurance or other financial security in respect of the owner’s liability to the claimant.
+
+(4) Proceedings may only be brought by a claimant against an insurer under this section with the leave of the court.
+
+(5) In proceedings brought by a claimant against an insurer under this section,—
+
+- (a) the insurer stands in the place of the owner as if the proceedings were proceedings to recover damages, compensation, or costs from the owner; and
+- (b) the parties have the same rights and liabilities, and the court has the same powers, as if the proceedings were proceedings brought against the insured person; and
+- (c) the insurer is entitled to rely on any defence or any other matter in answer to the claim or in reduction of its liability to the claimant—
+  - (i) that the insurer would have been entitled to rely on in a claim made by the owner under the terms of the contract of insurance or other financial security; or
+  - (ii) that the owner would have been entitled to rely on in proceedings brought by the claimant against the owner in respect of the liability.
+
+(6) However, despite subsections (3) and (5)(c)(i), the insurer is not entitled to rely on any defence arising from an act or omission by the owner that occurred after the event that gave rise to the liability (for example, a defence based on a failure by the owner to comply with a condition that the owner provide information or assistance to the insurer).
+
+(7) Nothing in this section—
+
+- (a) entitles a claimant to recover any amount from a re-insurer under a contract or arrangement for re-insurance:
+- (b) prejudices any claim, or the enforcement of any claim, by any person against the owner of a regulated offshore installation in respect of pollution damage.
+
+(8) Any payment made by the insurer to the claimant under this section in respect of the liability discharges, to the extent of the payment, the liability of the insurer to make a payment to the owner under the terms of the contract of insurance or other financial security in respect of the liability.
+
+(9) An insurer’s liability to a claimant under this section is not reduced, discharged, or otherwise affected by—
+
+- (a) any compromise or settlement between the insurer and the owner in respect of the liability; or
+- (b) any payment by the insurer to the owner in respect of the liability unless and to the extent that the amount of the payment is or has been paid by the owner to the claimant in respect of the liability.
+
+Civil Liability (Third Party Claims Against Insurers) Act 2017 (NSW) ss 4, 7, 9–11
 
 <details><summary>Amendment history</summary>
 
-- Section 385J: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 385J: replaced, on 1 January 2020, by [section 5](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212429) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 
 </details>
 
@@ -10767,7 +10794,12 @@ The owner and person in charge of a regulated offshore installation each commits
 
 (3) The requirements, standards, and application procedure for each marine protection document and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by the marine protection rules.
 
-(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741).
+(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance or other financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741).
+
+(4A) Without limiting subsection (4), the marine protection rules may—
+
+- (a) provide for the types of liability and the amount for which insurance or other financial security must be held for the purpose of [section 385H](#DLM5692741) (and may provide for different amounts for different types of liability); and
+- (b) set requirements and criteria for regulated offshore installations that must be satisfied in respect of insurance or other financial security for the costs of complying with a marine oil spill contingency plan in accordance with [section 313](#DLM337800).
 
 (5) Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
@@ -10778,7 +10810,9 @@ The owner and person in charge of a regulated offshore installation each commits
 <details><summary>Amendment history</summary>
 
 - Section 387(1)(d): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 387(4): amended, on 1 January 2020, by [section 6(1)](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212431) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 - Section 387(4): amended, on 1 October 2014, by [section 98](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644526) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 387(4A): inserted, on 1 January 2020, by [section 6(2)](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212431) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 - Section 387(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -12961,11 +12995,23 @@ Notwithstanding anything in [section 282](#DLM337658),—
 
 ## Part 1 Maritime Transport Amendment Act 2017
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 15 June 2018, by [section 27](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506127) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
 <a id="LMS52914"></a>
 
 #### 1 Interpretation
 
 In this Part, **commencement date** means the date on which [Part 2](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028266) of the Maritime Transport Amendment Act 2017 comes into force under [section 2(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028223) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 15 June 2018, by [section 27](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506127) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="LMS52915"></a>
 
@@ -12973,11 +13019,59 @@ In this Part, **commencement date** means the date on which [Part 2](../2017/48-
 
 The amendments made by [Part 2](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028266) of the Maritime Transport Amendment Act 2017 apply in relation to pollution damage only if that damage is caused by or results from an escape or a discharge of oil from a ship that occurs on or after the commencement date.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 15 June 2018, by [section 27](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506127) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
 <a id="LMS52916"></a>
 
 #### 3 References to Maritime Transport (Fund Convention) Levies Order 1996
 
 Every reference in any enactment or document to the Maritime Transport (Fund Convention) Levies Order 1996 must, unless the context otherwise requires, be read as a reference to the [Maritime Transport (International Oil Pollution Compensation Levies) Order 1996](../../../secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225065).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 15 June 2018, by [section 27](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506127) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="LMS302910"></a>
+
+## Part 2 Maritime Transport (Offshore Installations) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 January 2020, by [section 7](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212434) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
+
+</details>
+
+<a id="LMS302907"></a>
+
+#### 4 Old section 385J applies to existing proceedings
+
+[Section 385J](#DLM5693049) (as in force immediately before its replacement by the [Maritime Transport (Offshore Installations) Amendment Act 2019](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212410)) continues to apply to any proceedings brought under that section that are commenced before that Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 January 2020, by [section 7](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212434) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
+
+</details>
+
+<a id="LMS302909"></a>
+
+#### 5 Rules may provide for early expiry of certificates of insurance
+
+(1) For the purpose of implementing the [Maritime Transport (Offshore Installations) Amendment Act 2019](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212410) (the **amendment Act**), transitional provisions in rules made under [section 387(4) or (4A)(a)](#DLM338335) may have the effect that any certificate of insurance in force under [section 385H](#DLM5692741) (even if issued before the commencement date of the amendment Act or the relevant rule) will expire on a date earlier than the expiry date specified for the certificate by the Director when it was issued.
+
+(2) Nothing in subclause (1) limits the ability of rules made under this Act to provide for transitional matters.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 January 2020, by [section 7](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212434) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
+
+</details>
 
 <a id="DLM339228"></a>
 
@@ -15555,6 +15649,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Transport (Offshore Installations) Amendment Act 2019](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212410) (2019 No 80)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
