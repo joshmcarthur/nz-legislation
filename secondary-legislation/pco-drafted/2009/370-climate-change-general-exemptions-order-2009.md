@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2019-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2019
+**Version as at:** 1 January 2020
 
 Anand Satyanand, Governor-General
 
@@ -316,6 +316,18 @@ A person who carries out the activity of exporting from New Zealand live cattle,
 
 ### Exemption for part of activity
 
+<a id="LMS301638"></a>
+
+#### 12B Exemption for activity of importing coal in products that do not release carbon dioxide
+
+A person who is carrying out the activity of importing coal listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act is exempt as a participant in respect of the part of the activity that concerns the importing of coal contained in products that are imported for a use that does not release carbon dioxide through combustion or reductant reactions.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12B: inserted, on 1 January 2020, by [clause 4](../2019/235-climate-change-general-exemptions-amendment-order-2019.md#LMS256073) of the Climate Change (General Exemptions) Amendment Order 2019 (LI 2019/235).
+
+</details>
+
 <a id="DLM2534764"></a>
 
 #### 13 Exemption for activity of mining coal in form of peat
@@ -410,6 +422,18 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 <details><summary>Amendment history</summary>
 
 - Clause 17: inserted, on 1 January 2013, by [clause 5](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918608) of the Climate Change (General Exemptions) Amendment Order (No 2) 2012 (SR 2012/399).
+
+</details>
+
+<a id="LMS301671"></a>
+
+#### 17A Exemption for activity of importing hydrofluorocarbons or perfluorocarbons
+
+A person who carries out the activity of importing hydrofluorocarbons or perfluorocarbons listed in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 4 of Schedule 3 of the Act is exempt as a participant in respect of the activity if the hydrofluorocarbons or perfluorocarbons are sold to be used in servicing refrigeration systems of shipping containers that are intended to be exported.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, on 1 January 2020, by [clause 5](../2019/235-climate-change-general-exemptions-amendment-order-2019.md#LMS256075) of the Climate Change (General Exemptions) Amendment Order 2019 (LI 2019/235).
 
 </details>
 
@@ -539,6 +563,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Climate Change (General Exemptions) Amendment Order (No 2) 2019](../2019/278-climate-change-general-exemptions-amendment-order-no-2-2019.md#LMS278334) (LI 2019/278)
+
+[Climate Change (General Exemptions) Amendment Order 2019](../2019/235-climate-change-general-exemptions-amendment-order-2019.md#LMS256065) (LI 2019/235)
 
 [Climate Change (General Exemptions) Amendment Order 2018](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117508) (LI 2018/219)
 
