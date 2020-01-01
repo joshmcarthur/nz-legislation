@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 29 March 2018
 
@@ -11342,10 +11342,7 @@ where—
 
 *c* is the current rate.
 
-(5) If an order is made under this clause changing a rate of duty that applies to a tobacco product and the order comes into force on 1 January in 2019 or 2020, then, despite subclauses (1) and (4),—
-
-- (a) the new rate of duty is calculated by adding 10% of the current rate to the result achieved by applying the formula in subclause (4); and
-- (b) the order must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2018 or 2019.
+(5) *\[Repealed\]*
 
 (6) In this clause,—
 
@@ -11361,21 +11358,23 @@ where—
 
 1996 No 27 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 [clause 33(1)](#DLM7039977).
+
+</details>
+
 <a id="DLM7040046"></a>
 
 #### 22 Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2018 to 2020
 
-(1) This clause amends the Excise and Excise-equivalent Duties Table.
+<details><summary>Amendment history</summary>
 
-(2) A rate of duty specified in the Excise and Excise-equivalent Duties Table is amended by this clause only if the rate is one that—
+- Schedule 3 clause 22: repealed, on 1 January 2020 (but without affecting any amendments it makes on or before that date), by Schedule 1 [clause 33(2)](#DLM7039977).
 
-- (a) applies to a tobacco product (as defined in [clause 21(6)](#DLM7040040)); and
-- (b) is in force immediately before 1 January in 2019 or 2020; and
-- (c) is not changed on that date by an Order in Council made under [clause 21](#DLM7040040) to which clause 21(5) applies.
+</details>
 
-(3) The rate is on that date replaced with a new rate calculated by adding to the rate an amount equal to 10% of the rate.
-
-1996 No 27 [s 79AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+*\[Repealed\]*
 
 <a id="DLM7040047"></a>
 
@@ -15592,4 +15591,4 @@ Statutes Amendment Act 2018 (2018 No 27): [section 42](27-statutes-amendment-act
 
 [Customs and Excise Act 2018 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65216) (LI 2018/148)
 
-Customs and Excise Act 2018 (2018 No 4): Schedule 1 [clause 8(3)](#LMS11401)
+Customs and Excise Act 2018 (2018 No 4): Schedule 1 [clauses 8(3)](#LMS11401), [33](#DLM7039977)
