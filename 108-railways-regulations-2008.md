@@ -10,9 +10,9 @@ gazetted: "2008-04-24"
 
 # Railways Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/108/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/108/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 January 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [sections 59](../../../act/public/2005/37-railways-act-2005.md#DLM342639) and [60](../../../act/public/2005/37-railways-act-2005.md#DLM342640) of the Railways Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Railways Regulations 2008: revoked, on 1 January 2020, by [regulation 19](../2019/286-railways-regulations-2019.md#LMS283913) of the Railways Regulations 2019 (LI 2019/286).
+
+</details>
+
+Pursuant to [sections 59](../../../act/public/2005/37-railways-act-2005.md#DLM342639) and [60](../../../act/public/2005/37-railways-act-2005.md#DLM342640) of the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -66,7 +72,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 #### 5 Payment of fees
 
-The fees payable under [regulation 4(1)](#DLM1258308) or [(2)](#DLM1258308)—
+The fees payable under [regulation 4(1) or (2)](#DLM1258308)—
 
 - (a) are due on 30 June each year in respect of the following 12-month period; and
 - (b) must be paid by 4 equal instalments to be made on or before 20 July, 20 October, 20 January, and 20 April of that 12-month period.
@@ -142,7 +148,7 @@ A railway line is excluded from the definition of railway line in [section 4](..
 For the period 1 April 2008 to 31 March 2009,—
 
 - (a) the annual licence monitoring fee payable under [regulation 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) of the Transport Services Licensing Regulations 1989 is payable, on a pro rata basis, for the period 1 April 2008 to 30 June 2008; and
-- (b) the annual fees payable under [regulation 4(1)](#DLM1258308) or [(2)](#DLM1258308) of these regulations are payable, on a pro rata basis, for the period 1 July 2008 to 31 March 2009; and
+- (b) the annual fees payable under [regulation 4(1) or (2)](#DLM1258308) of these regulations are payable, on a pro rata basis, for the period 1 July 2008 to 31 March 2009; and
 - (c) with respect to any payment made under [regulation 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) of the Transport Services Licensing Regulations 1989, the Director must refund any payment that is not attributable to the period 1 April 2008 to 30 June 2008.
 
 <a id="DLM1258316"></a>
@@ -182,5 +188,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Railways Regulations 2019 (LI 2019/286): [regulation 19](../2019/286-railways-regulations-2019.md#LMS283913)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
