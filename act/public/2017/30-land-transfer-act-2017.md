@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 10 July 2017
 
@@ -1480,14 +1480,9 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 **exempt transfer** means a transfer of a specified estate in land that is specified as exempt from the requirements of [section 78](#DLM6635220) by regulations made under this Act
 
-**main home** means, for a person, the 1 dwelling—
-
-- (a) that is mainly used as a residence by the person (a **home**); and
-- (b) with which the person has the greatest connection, if they have more than 1 home
-
 **nominee** has the meaning given to it in [section YB 21(2)](../2007/97-income-tax-act-2007.md#DLM1523052) of the Income Tax Act 2007
 
-**offshore person** has the meaning given to it in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+**non-notifiable transfer** means a transfer specified in regulations made under this Act as a non-notifiable transfer
 
 **specified estate in land** means—
 
@@ -1508,19 +1503,18 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 - (a) [sections 78](#DLM6635220) and [79](#DLM6635221); and
 - (b) if applicable, [section 80](#DLM6635224).
 
-(2) For the purpose of this section and [sections 78 to 86](#DLM6635220), **non-notifiable transfer**—
-
-- (a) means,—
-  - (i) in relation to a transferee who is a natural person, the transfer of land that is intended to be used predominantly for a dwelling that will be the transferee’s main home:
-  - (ii) in relation to a transferor who is a natural person, the transfer of land that has been used predominantly, for most of the time the transferor owned the land, for a dwelling that was the transferor’s main home:
-  - (iii) any other transfer specified in regulations made under this Act as a non-notifiable transfer; but
-- (b) does not include—
-  - (i) a transfer described in paragraph (a)(i) if the transferee will own the land as a trustee:
-  - (ii) a transfer described in paragraph (a)(ii) if the transferor owned the land as a trustee:
-  - (iii) a transfer described in paragraph (a)(ii) if the transferor has relied on that paragraph at least 2 times within the 2 years immediately preceding the date of the transfer to claim that transfers were non-notifiable transfers:
-  - (iv) any transfer, in relation to a transferee or a transferor who is an offshore person.
+(2) *\[Repealed\]*
 
 1952 No 52 [s 156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1) **main home**: repealed, on 1 January 2020, by [section 131(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(1) **non-notifiable transfer**: inserted, on 1 January 2020, by [section 131(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(1) **offshore person**: repealed, on 1 January 2020, by [section 131(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(2): repealed, on 1 January 2020, by [section 131(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM6635220"></a>
 
@@ -1552,6 +1546,7 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 - (b) be dated on the date on which it was signed; and
 - (c) state the transferor or transferee’s full name; and
 - (d) state whether the transfer is of land that has a home on it; and
+- (da) if the land has a home on it, state whether the transfer is a main home transfer in relation to the transferor or transferee; and
 - (e) state whether the transferor or, as the case may be, the transferee, or a member of that person’s immediate family, is a New Zealand citizen or a holder of a resident visa, work visa, or student visa; and
 - (f) in the case of a transferee, if the transferee or a member of the transferee’s immediate family is a holder of a work visa or student visa, state whether the transferee or a member of the transferee’s immediate family intends living on the land; and
 - (g) either—
@@ -1576,11 +1571,32 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 (4) To avoid doubt, a transferor or transferee who does not have an IRD number must request one for the purpose of providing the information required by subsection (2)(a).
 
-(5) In this section, **IRD number** has the meaning given to tax file number by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+(5) In this section,—
 
-(6) For the purpose of subsection (1)(d), **home** means a dwelling mainly used as a residence.
+**home** means a dwelling mainly used as a residence
+
+**IRD number** has the meaning given to tax file number by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**main home transfer** means—
+
+- (a) in relation to a transferor, a transfer of land that has a home on it if the transferor—
+  - (i) is a natural person, is not acting in the capacity of the trustee of a trust, and has resided in the home for more than 50% of the period during which the transferor has been an owner of the land; or
+  - (ii) is a trustee of a trust a beneficiary of which is a natural person who has resided in the home for more than 50% of the period during which the land has been the property of that trust:
+- (b) in relation to a transferee, a transfer of land that has a home on it if the transferee—
+  - (i) is a natural person, is not acting in the capacity of the trustee of a trust, and intends to reside in the home; or
+  - (ii) is a trustee of a trust a beneficiary of which is a natural person who intends to reside in the home.
+
+(6) *\[Repealed\]*
 
 1952 No 52 [s 156C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1)(da): inserted, on 1 January 2020, by [section 132(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 79(5): replaced, on 1 January 2020, by [section 132(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 79(6): repealed, on 1 January 2020, by [section 132(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM6635224"></a>
 
@@ -4988,6 +5004,33 @@ Any charge that was, immediately before the commencement of this clause, registe
 #### 13 Application of Interpretation Act 1999
 
 Except as provided in [clauses 1 to 12](#DLM6731495) or in regulations made under [section 228](#DLM6962708), nothing in this schedule limits the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+
+<a id="LMS302005"></a>
+
+## Part 2 Provision relating to the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 January 2020, by [section 133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214490) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS302006"></a>
+
+#### 14 Six-month transitional period for existing agreements
+
+(1) The old regime continues to apply in relation to a transfer of land if—
+
+- (a) an agreement for the transfer of the land was entered into before 1 January 2020; and
+- (b) the instrument of transfer is lodged for registration on or before 1 July 2020.
+
+(2) In this section, **old regime** means this Act as in force immediately before 1 January 2020 (when [sections 130 to 133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214474) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 came into force).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 1 January 2020, by [section 133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214490) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM6731505"></a>
 
@@ -9674,6 +9717,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 131–133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
