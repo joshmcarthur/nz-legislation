@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2019
+**Version as at:** 1 January 2020
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -460,7 +460,8 @@ where—
   - (iii) contain synthetic greenhouse gases owing solely to the use of synthetic greenhouse gases to manufacture the goods (for example, insulation foam):
 - (e) any goods exported for personal, domestic, or household use or consumption by the person exporting the goods, if the person is an individual:
 - (f) any aircraft, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system that is integrated into or powered by aircraft exported by the person (other than aircraft referred to in paragraph (a)), is 100 tonnes or more in the year of export:
-- (g) any ship, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system integrated into or powered by ships exported by the person (other than ships referred to in paragraph (a)), is 100 tonnes or more in the year of export.
+- (g) any ship, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system integrated into or powered by ships exported by the person (other than ships referred to in paragraph (a)), is 100 tonnes or more in the year of export:
+- (h) the refrigeration system of a shipping container.
 - (h) *\[Revoked\]*
 
 (3) The threshold prescribed by subclause (1) does not apply to the export of hydrofluorocarbons that are contained in polyol if the hydrofluorocarbons are included in any information that a person is required to collect and record under [regulation 44I](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513346) or [44P](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513364) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
@@ -470,6 +471,7 @@ where—
 - Regulation 8: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 8(1)(b): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 8(1)(c): revoked, on 1 January 2013, by [regulation 4](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923707) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Regulation 8(2)(h): inserted, on 1 January 2020, by [regulation 4](../2019/236-climate-change-other-removal-activities-amendment-regulations-2019.md#LMS256051) of the Climate Change (Other Removal Activities) Amendment Regulations 2019 (LI 2019/236).
 - Regulation 8(2)(h): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 8(3): inserted, on 21 September 2017, by [regulation 11](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403967) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
@@ -1061,6 +1063,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Other Removal Activities) Amendment Regulations 2019](../2019/236-climate-change-other-removal-activities-amendment-regulations-2019.md#LMS256044) (LI 2019/236)
 
 Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [Part 1](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87473)
 
