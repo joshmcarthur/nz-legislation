@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 1 November 2007
 
@@ -11601,8 +11601,8 @@ air transport from New Zealand, amount, business, Commissioner, exempt income, i
 
 (1) An amount of income derived by a non-resident company from exploration and development activities in an offshore permit area is exempt income if it is derived in the period that—
 
-- (a) starts on 1 January 2015; and
-- (b) ends on 31 December 2019.
+- (a) starts on 1 January 2020; and
+- (b) ends on 31 December 2024.
 
 **Some definitions**
 
@@ -11627,8 +11627,8 @@ amount, exempt income, exploration and development activities, exploratory well,
 
 <details><summary>Amendment history</summary>
 
-- Section CW 57(1)(a): replaced, on 1 January 2015, by [section 34(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 57(1)(b): replaced, on 1 January 2015, by [section 34(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 57(1)(a): replaced, on 1 January 2020, by [section 51](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS199730) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section CW 57(1)(b): replaced, on 1 January 2020, by [section 51](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS199730) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 57(2) **exploration and development activities**: replaced, on 1 January 2015, by [section 34(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -27786,13 +27786,47 @@ bloodstock, broodmare, business, cost price, income year, prospective bloodstock
 
 **Meaning of national minimum price threshold**
 
-(5) **National minimum price threshold**, for a class of bloodstock and for the 2019 calendar year, means the national minimum price threshold set by [section EZ 6B](#LMS178849) (National minimum price threshold for 2019 calendar year) for bloodstock of the class.
+(5) **National minimum price threshold**, for a class of bloodstock and for a calendar year, means the national minimum price threshold set under [section EC 39C](#LMS304958) or by [section EZ 6B](#LMS178849) (National minimum price threshold for 2019 calendar year), as applicable, for bloodstock of the class for the calendar year.
 
 bloodstock, business, Commissioner, high-priced bloodstock, national minimum price threshold, New Zealand, premier yearling sale, prospective bloodstock breeder, stud-founding bloodstock
 
 <details><summary>Amendment history</summary>
 
 - Section EC 39B: inserted (with effect on 1 January 2019), on 18 March 2019, by [section 159(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145115) (and see [section 159(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145115) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EC 39B(5): replaced, on 1 January 2020, by [section 160](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145117) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS304958"></a>
+
+#### EC 39C Setting and publication of national minimum price threshold
+
+**Setting of national minimum price threshold**
+
+(1) The Commissioner must set a national minimum price threshold for each class of bloodstock set out in [schedule 18C](#LMS178899), column 2 (Breeds and classes of bloodstock). The national minimum price threshold for a calendar year (the **threshold year**) must be set at the amount given by,—
+
+- (a) for each class of the standardbred breed of horses,—
+  - (i) for each of the 3 calendar years immediately preceding the threshold year, calculating the value at the 97th percentile of sale prices for that class at the premier yearling sales in the calendar year; and
+  - (ii) dividing the sum of the 3 percentile values calculated in subparagraph (i) by 3; and
+  - (iii) rounding the amount calculated in subparagraph (ii) to the nearest multiple of $1,000, with the amount being rounded up if it ends in $500:
+- (b) for each class of the thoroughbred breed of horses,—
+  - (i) for each of the 3 calendar years immediately preceding the threshold year, calculating the value at the 95th percentile of sale prices for that class at the premier yearling sales in the calendar year; and
+  - (ii) dividing the sum of the 3 percentile values calculated in subparagraph (i) by 3; and
+  - (iii) rounding the amount calculated in subparagraph (ii) to the nearest multiple of $1,000, with the amount being rounded up if it ends in $500.
+
+**When national minimum price threshold must be set and published**
+
+(2) The Commissioner must set and publish the national minimum price threshold that applies for a calendar year before the first premier yearling sale in that calendar year is held.
+
+**Consequence of late setting and publication of national minimum price threshold**
+
+(3) This subsection applies when the Commissioner does not set and publish the national minimum price threshold that applies for a calendar year before the first premier yearling sale in that calendar year is held. For sales of bloodstock yearlings at the premier yearling sales that occur before the Commissioner has set and published the national minimum price threshold that applies for that calendar year, the national minimum price threshold for each class of bloodstock set out in [schedule 18C](#LMS178899), column 2 that has most recently been set under section EC 39C or by [section EZ 6B](#LMS178849) (National minimum price threshold for 2019 calendar year) is, for the purposes of [section EC 39B(2)](#LMS178791), treated as being the national minimum price threshold for the calendar year in which the sale occurs.
+
+bloodstock, Commissioner, national minimum price threshold, premier yearling sale
+
+<details><summary>Amendment history</summary>
+
+- Section EC 39C: inserted, on 1 January 2020, by [section 161(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145120) (and see [section 161(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145120) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
