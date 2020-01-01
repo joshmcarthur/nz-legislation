@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2019
+**Version as at:** 1 January 2020
 
 Michael Hardie Boys, Governor General
 
@@ -2203,70 +2203,15 @@ as if the reference in [regulation 45(1)(b)](#DLM220776) to 50% were a reference
 
 <a id="DLM220786"></a>
 
-#### 51A Interpretation
+#### 51A Originating goods
 
-In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,—
+(1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), particular goods are treated as the produce or manufacture of Singapore if the goods satisfy all applicable requirements set out in Chapter 3 and Annex 3.1 of the Singapore CEP Agreement.
 
-**factory or works** means the place in Singapore where the last process of manufacture of the goods was performed
-
-**factory or works cost**, in relation to goods manufactured in a factory or works, means expenditure—
-
-- (a) that either—
-  - (i) is incurred directly by the manufacturer in the production of the goods; or
-  - (ii) can reasonably be allocated to the production of the goods; and
-- (b) is determined in accordance with [regulation 51C](#DLM221111)
-
-**inner containers**—
-
-- (a) includes any container or containers into or on which goods are packed for export to New Zealand; but
-- (b) does not include a shipping container, pallet, or similar article carried by a ship or aircraft
-
-**last process of manufacture** does not include minimal processes, including pressing, labelling, ticketing, packaging, and preparation for sale
-
-**manufacturer**, in relation to any goods, means the person who undertakes the last process of manufacture of the goods
-
-**materials**—
-
-- (a) means all inputs into the manufacturing process (other than materials treated as overheads) used or consumed in the production of the finished goods, in the form in which they are received at the factory or works; and
-- (b) includes inner containers
-
-**other duties** includes goods and services tax, sales tax, anti-dumping duty, and countervailing duty
-
-**process of manufacture** includes quality control checking and testing procedures if those procedures are applied to goods or materials other than goods classified in the Tariff as textiles or textile articles, clothing, headwear, or footwear under any of the following Tariff headings, Tariff sub-headings, or Tariff items:
-
-- (aa) extract from subheading 3006.10 sterile absorbable surgical or dental yarn and sterile surgical or dental adhesion barriers, whether or not absorbable:
-- (a) 3926.20 and 3926.90.01:
-- (b) 4015.11, 4015.19, and 4015.90:
-- (c) 42.03:
-- (d) 43.03 and 43.04:
-- (e) 4818.50:
-- (f) 50.01 to 65.07:
-- (g) 70.19:
-- (h) 9404.21, 9404.29, 9404.30, and 9404.90:
-- (i) 9606.21, 9606.22, 9606.29, 9606.30, and 96.07
-
-**qualifying area content**, in relation to goods, means the items of expenditure specified in [regulation 51B(2)(a)](#DLM221109)
-
-**specified product** means any of the following products wholly produced or obtained in Singapore or New Zealand, as the case may be:
-
-- (a) mineral products extracted from its soil, waters, or seabed, or from beneath the seabed:
-- (b) vegetable products harvested or gathered there:
-- (c) live animals born and raised there:
-- (d) products obtained from live animals born and raised there:
-- (e) products obtained by hunting, fishing, or aquaculture conducted there:
-- (f) products of fishing and other marine products taken outside its waters by vessels registered or recorded there:
-- (g) products processed or made, on board factory ships registered or recorded there, exclusively from the products referred to in paragraph (f):
-- (h) products taken, as the case may be,—
-  - (i) by Singapore, or by a citizen or resident, or legal person, of Singapore, from the seabed or beneath the seabed outside its territorial waters if Singapore is lawfully entitled to exploit that seabed; or
-  - (ii) by New Zealand, or by a citizen or resident, or legal person, of New Zealand, from the seabed or beneath the seabed outside its territorial waters if New Zealand is lawfully entitled to exploit that seabed:
-- (i) waste and scrap resulting from production there and fit only for the recovery of raw materials:
-- (j) waste and scrap fit only for the recovery of raw materials derived from used articles collected there:
-- (k) goods or materials produced there exclusively from the products referred to in paragraphs (a) to (j).
+(2) In this regulation, **Singapore CEP Agreement** means the Agreement between Singapore and New Zealand on a Closer Economic Partnership done at Singapore on 14 November 2000 as amended by the Protocol to Amend the Agreement between Singapore and New Zealand on a Closer Economic Partnership done at Singapore on 17 May 2019.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51A: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
-- Regulation 51A **process of manufacture** paragraph (aa): inserted, on 1 January 2007, by [regulation 4](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414439) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Regulation 51A: replaced, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
 
 </details>
 
@@ -2274,149 +2219,49 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51B Singapore
 
-(1) The following classes of goods are, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), the produce or manufacture of Singapore, namely—
-
-- (a) goods that are wholly produced or obtained in Singapore and are specified products of that country:
-- (b) goods partly manufactured in Singapore, subject to the conditions in subclauses (2) and (3).
-
-(2) For the purposes of subclause (1)(b), the conditions are that the last process of manufacture of the goods was performed in Singapore and either—
-
-- (a) that, in respect of the goods and subject to [regulations 51D](#DLM221113) and [51E](#DLM221115), the expenditure on 1 or more of the following items is not less than 40% of the factory or works cost of the goods in their finished state:
-  - (i) qualifying materials (as defined in [regulation 51D](#DLM221113)); or
-  - (ii) labour and overheads (as defined in [regulation 51C(1)](#DLM221111)) incurred in either Singapore or New Zealand or both; or
-  - (iii) partly on those qualifying materials and partly on labour and overheads incurred in either Singapore or New Zealand or both; or
-- (b) that, in respect of goods that do not contain any qualifying area content and for which quality control checking and testing procedures performed in Singapore are the last process of manufacture, the expenditure on those procedures is not less than 50% of the factory or works cost of the goods calculated after completion of the process of manufacture.
-
-(3) In relation to goods that contain some qualifying area content, and for which quality control checking and testing procedures performed in Singapore are the last process of manufacture, expenditure on those procedures may only be included in the calculation under subclause (2)(a) if that expenditure is not less than 8% of the factory or works cost of the goods calculated after completion of the process of manufacture.
-
-(4) Subclause (1) applies only to—
-
-- (a) goods exported directly from Singapore to New Zealand without entering the commerce of another country; and
-- (b) goods that, after being exported from Singapore and before importation into New Zealand, enter the commerce of Australia only for the purposes of unloading and reloading.
-
-(5) For the purposes of subclause (1)(a), packing materials (including labels) and packing containers in which the goods are packed must be disregarded when determining whether or not the goods are wholly produced or obtained in Singapore.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51B: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51B: revoked, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221111"></a>
 
 #### 51C Calculation of factory or works cost
 
-(1) For the purposes of subclauses (2) and (3) of [regulation 51B](#DLM221109), the factory or works cost of any goods is the sum of the following items:
-
-- (a) subject to [regulation 51E](#DLM221115), the actual cost to the manufacturer of bringing materials into the factory or works,—
-  - (i) including any freight costs; but
-  - (ii) excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) labour costs incurred in connection with the manufacturing process, namely—
-  - (i) salaries and wages; and
-  - (ii) benefits, including productivity bonuses, company vehicles, employers' Central Provident Fund contributions, accident insurance or compensation, and dental and medical benefits; and
-  - (iii) other factory or works labour costs incurred in connection with the manufacturing process, including—
-    - (A) Skills Development Fund contributions:
-    - (B) Foreign Worker levies:
-    - (C) Workmen's Compensation Scheme contributions:
-    - (D) the management of the process of manufacturing:
-    - (E) the receipt of materials:
-    - (F) the handling and storage of materials and the goods within the factory or works:
-    - (G) supervision:
-    - (H) training:
-    - (I) quality control:
-    - (J) the packing of the goods into containers (including inner containers, and shipping and airfreight containers) within the factory or works:
-- (c) factory overhead expenses, being any of the following costs incurred in connection with the manufacturing process:
-  - (i) inspecting and testing materials and the goods:
-  - (ii) insuring real property, plant, equipment, and materials used in the production of the goods, insuring work in progress and finished goods, liability insurance, accident compensation, and insurance against consequential loss from accident to plant and equipment:
-  - (iii) dies, moulds, tooling, and the depreciation, maintenance, and repair of plant and equipment, whether or not those items originate in Singapore or New Zealand:
-  - (iv) interest payments for plant and equipment:
-  - (v) research, development, design, and engineering:
-  - (vi) rent, leasing, mortgage interest, depreciation on buildings, maintenance, repair, rates, and taxes in respect of real property used in the production of the goods:
-  - (vii) leasing of plant and equipment, whether or not those items originate in Singapore or New Zealand:
-  - (viii) materials and supplies not being directly incorporated into the manufactured goods, including energy, fuel, water, lighting, lubricants, and rags, whether or not those items originate in Singapore or New Zealand:
-  - (ix) storage of materials and the goods at the factory or works:
-  - (x) royalties or licences in respect of patented machines or processes used in the manufacture of the goods, or in respect of the right to manufacture the goods:
-  - (xi) subscriptions to standards institutions, and industry and research associations:
-  - (xii) factory security, the provision of medical care (including the provision of first-aid kits and medical supplies), cleaning services, cleaning materials and equipment, training materials, disposal of waste, safety and protective clothing and equipment, and the subsidisation of a factory cafeteria to the extent not covered by returns:
-  - (xiii) computer facilities allocated to the process of manufacture of the goods:
-  - (xiv) contracting out of part of the manufacturing process in Singapore or New Zealand:
-  - (xv) employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph (b).
-
-(2) In calculating the expenditure on an item of factory or works cost, none of the following may be included, except to the extent that they are specified in subclause (1):
-
-- (a) costs relating to the general expense of doing business, including the cost of providing executive, financial, sales, advertising, marketing, accounting, and legal services, or insurance:
-- (b) costs for telephone, mail, and other means of communication:
-- (c) the cost of shipping and airfreight containers:
-- (d) the cost of conveying, insuring, or shipping the goods after their manufacture is completed:
-- (e) royalty payments relating to a licensing agreement to distribute or sell the goods:
-- (f) rent, mortgage interest, depreciation on buildings, property insurance premiums, maintenance, repair, taxes, or rates in respect of real property used by personnel charged with administrative functions:
-- (g) international travel expenses, including fares and accommodation:
-- (h) manufacturer's profits, or the profit or remuneration of any trader, agent, broker, or other person dealing in the goods after their manufacture:
-- (i) any other costs or expenses incurred after the completion of the manufacture of the goods.
-
-(3) In calculating any item of cost included in subclause (1), a cost incurred by the manufacturer of the goods must be included once only in the calculation of the factory or works cost.
-
-(4) Depreciation of plant, equipment, and buildings must be calculated in accordance with generally accepted accounting principles, as applied by the manufacturer.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51C: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51C: revoked, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221113"></a>
 
 #### 51D Qualifying materials
 
-(1) For the purposes of [regulation 51B(2)(a)](#DLM221109), a material is a **qualifying material** if—
-
-- (a) it is wholly produced or obtained in Singapore or New Zealand and is a specified product; or
-- (b) it contains both—
-  - (i) qualifying area content of Singapore or New Zealand (or both); and
-  - (ii) content imported from any other country.
-
-(2) The total expenditure by the manufacturer on the materials referred to in subclause (1)(a) must be treated as expenditure on qualifying materials.
-
-(3) Expenditure by the manufacturer on the materials referred to in subclause (1)(b) must be treated as expenditure on qualifying materials in the following manner:
-
-- (a) 100% of the expenditure on that material must be treated as expenditure on qualifying materials if—
-  - (i) the material has or is deemed to have no less than 40% qualifying area content of Singapore or New Zealand (or both); and
-  - (ii) the last process of manufacture of the material takes place in Singapore or New Zealand:
-- (b) if the material has less than 40% qualifying area content of Singapore or New Zealand (or both), then the percentage of the expenditure on that material that may be treated as expenditure on qualifying materials is equal to the percentage of qualifying area content in the factory or works cost of that material:
-- (c) the cost of that material to the factory or works (excluding the cost of any material or processes not incurred in Singapore or New Zealand) must be treated as expenditure on qualifying materials if—
-  - (i) the material has or is deemed to have no less than 40% qualifying area content of Singapore or New Zealand (or both); and
-  - (ii) the last process of manufacture of the material does not take place in Singapore or New Zealand; and
-  - (iii) the material is subsequently received or acquired by a factory in Singapore.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51D: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51D: revoked, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221115"></a>
 
 #### 51E Special provisions for allocation of expenditure
 
-(1) For the purposes of [regulation 51C](#DLM221111), if a material has been supplied free of charge or at a reduced cost,—
-
-- (a) the amount to be determined as expenditure on that material must be determined—
-  - (i) in accordance with [clause 7(b)(iii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040114) of Schedule 4 of the Act; and
-  - (ii) by adding to the amount referred to in subparagraph (i) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer:
-- (b) the materials must be treated as if they had been purchased by the manufacturer.
-
-(2) If the chief executive is satisfied that the circumstances of a particular case so require, the chief executive may treat an earlier supply of material free of charge or at a reduced cost as if the materials had been purchased by the manufacturer.
-
-(3) The chief executive may exclude expenditure on any materials from the calculation of factory or works cost under [regulation 51C](#DLM221111) if the chief executive is satisfied that the materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods.
-
-(4) If the chief executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the chief executive may exclude from the calculation of the factory or works cost under [regulation 51C](#DLM221111) the amount determined by the chief executive to be the excess.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51E: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
-- Regulation 51E(1)(a)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51E: revoked, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
 
 </details>
+
+*\[Revoked\]*
 
 ### Provisions relating to Thailand
 
@@ -6723,6 +6568,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise Amendment Regulations (No 3) 2019](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281017) (LI 2019/311)
 
 [Customs and Excise Amendment Regulations (No 2) 2019](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264659) (LI 2019/250)
 
