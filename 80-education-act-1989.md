@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 29 September 1989
 
@@ -129,6 +129,8 @@ An Act to reform the administration of education
 - (b) in relation to a principal, means the board of the principal's school
 
 **Chief Review Officer** means the chief executive of the Education Review Office
+
+**cohort entry policy** means a policy that provides for a child who proposes to enrol in a State school or State integrated school to be assigned to a group of children and for all of the children in that group to be enrolled in the school on the same date, being a date that is determined in accordance with [section 5B](#DLM7364303)
 
 **composite school** has the same meaning as in [section 145(1)](#DLM182064)
 
@@ -251,6 +253,7 @@ An Act to reform the administration of education
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **assisted student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 2(1) **cohort entry policy**: inserted, on 1 January 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 2(1) **composite school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **contract of enrolment**: inserted, on 30 March 2018, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 2(1) **correspondence school**: replaced, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
@@ -547,26 +550,19 @@ The Minister may, by notice in the *Gazette*, exempt international students of a
 
 <a id="DLM177460"></a>
 
-#### 5 Restrictions on enrolment at primary school
+#### 5 Restrictions on primary school enrolment
 
-(1) The following persons must not be enrolled or continue to be enrolled at a primary school or in a class below form 3 at a composite school:
+The following persons may not be enrolled in or continue to be enrolled in a primary school or a class below form 3 at a composite school:
 
-- (a) a child under 5, unless subsection (2) applies:
-- (b) a child who turned 14 in a previous year:
+- (a) a child under the age of 5 years:
+- (b) a child who turned 14 years of age in a previous year:
 - (c) a child who, in the opinion of the Secretary,—
   - (i) has completed the work of form 2; or
   - (ii) has completed the work equivalent to form 2.
 
-(2) A child under 5 may be enrolled or continue to be enrolled at a primary school or in a class below form 3 at a composite school if—
-
-- (a) the school has adopted a cohort entry policy; and
-- (b) the child is enrolled or continues to be enrolled according to that policy.
-
-(3) A child under 5 who is enrolled under subsection (2) is entitled to free enrolment and free education in accordance with section 3.
-
 <details><summary>Amendment history</summary>
 
-- Section 5: replaced, on 3 July 2017, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 5: replaced, on 1 January 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -574,42 +570,39 @@ The Minister may, by notice in the *Gazette*, exempt international students of a
 
 #### 5A Cohort entry policy
 
-(1) A State school or State integrated school may adopt or revoke a cohort entry policy if the school consults and gives notice in accordance with [section 5C](#DLM7364304).
+(1) A State school or State integrated school may adopt or revoke a cohort entry policy after complying with the requirements in [section 5C](#DLM7364304).
 
 (2) A cohort entry policy must—
 
-- (a) apply to all children aged 4 or 5 who have not previously enrolled in a registered school or an enrolling community of online learning; and
-- (b) provide that a child may only be enrolled on a term start date determined in accordance with [section 5B](#DLM7364303).
-
-(3) Despite a school having a cohort entry policy in place, a child may be enrolled on a date that is later than the date determined under the policy if the later date—
-
-- (a) is a term start date; and
-- (b) otherwise complies with this Act.
-
-(4) In this section and [section 5B](#DLM7364303), a **term start date** for a school means, in relation to a term, the first day in that term that the school is open for instruction.
+- (a) apply to all children aged 5 who have not previously enrolled in a registered school; and
+- (b) provide that all such children may be enrolled only on a date determined in accordance with [section 5B](#DLM7364303).
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 3 July 2017, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 5A(1): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 5A: replaced, on 1 January 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
 <a id="DLM7364303"></a>
 
-#### 5B Determining term start dates under cohort entry policy
+#### 5B Dates for starting school under cohort entry policy
 
-(1) If a school has a cohort entry policy in place, the term start date on which a child may be enrolled in the school must be determined in accordance with this section.
+(1) This section applies to a school that has a cohort entry policy.
 
-(2) A child whose fifth birthday is on or after a mid-term and before the next mid-term, may not be enrolled until the term start date of that next term.
+(2) A child may be enrolled not earlier than the child’s fifth birthday on a date that is—
 
-(3) The Minister may, before 1 July in any year, prescribe the mid-term dates for the next year.
+- (a) a term start date:
+- (b) a mid-term start date.
 
-(4) If the Minister has not prescribed mid-term dates for a year, the same mid-term dates as the year before will apply.
+(3) In this section,—
+
+**mid-term date** means a date that is published as a mid-term date under [section 5D](#LMS199725)
+
+**term start date**, in relation to a school, means a date that is the first day of a term that the school is open for instruction.
 
 <details><summary>Amendment history</summary>
 
-- Section 5B: inserted, on 3 July 2017, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 5B: replaced, on 1 January 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -2016,7 +2009,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 (1) Except as provided in this Act, every student of a registered school who fits into either or both of the following categories is required to attend the school whenever it is open:
 
 - (a) a student who is required by [section 20](#DLM178225) to be enrolled at a registered school:
-- (b) a student who is aged 4 or 5 and is enrolled at a registered school.
+- (b) a student who is aged 5 and is enrolled at a registered school.
 
 (2) Every board shall take all reasonable steps to ensure that students who are required by subsection (1) to attend the school whenever it is open do so.
 
@@ -2025,7 +2018,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 - (a) it has been open for instruction for 4 hours or more; and
 - (b) the student has been present for 4 hours or more when it was open for instruction.
 
-(3A) Despite subsections (1) to (3), if a child is aged 4 or 5 and is enrolled at a registered school,—
+(3A) Despite subsections (1) to (3), if a child is aged 5 and is enrolled at a registered school,—
 
 - (a) the child’s parents, the principal, and the Secretary may agree a plan to help the transition of the child to school, depending on the particular needs of the child; and
 - (b) the child is required to attend school in accordance with the plan.
@@ -2049,8 +2042,10 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 25(1): replaced, on 3 July 2017, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 25(1)(b): amended, on 1 January 2020, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 25(2): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 25(3A): inserted, on 3 July 2017, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 25(3A): amended, on 1 January 2020, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 25(4): replaced, on 21 December 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 25(5): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(6): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
