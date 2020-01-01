@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 January 2020
 
 **Assent:** 17 August 1993
 
@@ -8864,7 +8864,7 @@ A promoter (including a corporation sole, a body corporate, and an unincorporate
 - (a) a constituency candidate:
 - (b) a list candidate:
 - (c) a party:
-- (d) an overseas person as defined in [section 207K](#DLM1868315):
+- (d) an overseas person as defined in [section 207(2)](#DLM310099):
 - (e) a person involved in the administration of—
   - (i) the affairs of a candidate in relation to the candidate's election campaign; or
   - (ii) the affairs of a party.
@@ -8874,6 +8874,7 @@ A promoter (including a corporation sole, a body corporate, and an unincorporate
 <details><summary>Amendment history</summary>
 
 - Section 204K: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204K(d): amended, on 1 January 2020, by [section 4](../2019/72-electoral-amendment-act-2019.md#LMS284944) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -10459,12 +10460,14 @@ Every person is guilty of—
 **candidate donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a candidate, or to any person on the candidate's behalf, for use in the candidate's campaign for election and—
 
 - (a) includes,—
-  - (i) where goods or services are provided to a candidate, or to any person on the candidate's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $300, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (i) where goods or services are provided by a New Zealand person to a candidate, or to any person on the candidate's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $300, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (ia) where goods or services are provided by an overseas person to a candidate, or to any person on the candidate’s behalf, under a contract or an arrangement at a value less than their reasonable market value, the latter being a value that exceeds $50, the amount of the difference between the former value and the reasonable market value of those goods and services; and
   - (ii) where goods or services are provided by a candidate under a contract or arrangement at a value that is more than their reasonable market value, the amount of the difference between that value and the reasonable market value of those goods or services; and
   - (iii) where credit is provided to a candidate on terms and conditions substantially more favourable than the commercial terms and conditions prevailing at the time for the same or similar credit, the value to the candidate of those more favourable terms and conditions; but
 - (b) excludes,—
   - (i) the labour of any person that is provided to a candidate free of charge by that person; and
-  - (ii) goods or services provided free of charge to a candidate, or to any person on the candidate's behalf, that have a reasonable market value of $300 or less
+  - (ii) goods or services provided by a New Zealand person free of charge to a candidate, or to any person on the candidate's behalf, that have a reasonable market value of $300 or less; and
+  - (iii) goods or services provided by an overseas person free of charge to a candidate, or to any person on the candidate’s behalf, that have a reasonable market value of $50 or less
 
 **contribution** means any thing (being money or the equivalent of money or goods or services or a combination of those things) that makes up a donation or is included in a donation or has been used to wholly or partly fund a donation, and that—
 
@@ -10483,15 +10486,27 @@ Every person is guilty of—
 
 **donor** means a person who makes a donation
 
+**New Zealand person** means a person who is not an overseas person
+
+**overseas person** means—
+
+- (a) an individual who—
+  - (i) resides outside New Zealand; and
+  - (ii) is not a New Zealand citizen or registered as an elector; or
+- (b) a body corporate incorporated outside New Zealand; or
+- (c) an unincorporated body that has its head office or principal place of business outside New Zealand
+
 **party donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a party, or to any person or body of persons on behalf of the party who are involved in the administration of the affairs of the party, and—
 
 - (a) includes,—
-  - (i) where goods or services are provided to a party, or to any person on the party's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $1,500, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (i) where goods or services are provided by a New Zealand person to a party, or to any person on the party's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $1,500, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (ia) where goods or services are provided by an overseas person to a party, or to any person on the party’s behalf, under a contract or an arrangement at a value less than their reasonable market value, the latter being a value that exceeds $50, the amount of the difference between the former value and the reasonable market value of those goods or services; and
   - (ii) where goods or services are provided by a party under a contract or arrangement at a value that is more than their reasonable market value, the amount of the difference between that value and the reasonable market value of those goods or services; and
   - (iii) where credit is provided to a party on terms and conditions substantially more favourable than the commercial terms and conditions prevailing at the time for the same or similar credit, the value to the party of those more favourable terms and conditions; but
 - (b) excludes—
   - (i) the labour of any person that is provided to a party free of charge by that person; and
-  - (ii) goods or services provided free of charge to a party, or to any person on the party's behalf, that have a reasonable market value of $1,500 or less; and
+  - (ii) goods or services provided by a New Zealand person free of charge to a party, or to any person on the party's behalf, that have a reasonable market value of $1,500 or less; and
+  - (iia) goods or services provided by an overseas person free of charge to a party, or to any person on the party’s behalf, that have a reasonable market value of $50 or less; and
   - (iii) any candidate donation that is included in a return made by a candidate under [section 209](#DLM310302)
 
 **receive**, in relation to a donation, means to get a donation that has been given or sent by—
@@ -10511,10 +10526,20 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 207: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207(2) **candidate donation** paragraph (a)(i): amended, on 1 January 2020, by [section 5(1)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **candidate donation** paragraph (a)(i): amended, on 1 January 2011, by [section 16(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **candidate donation** paragraph (a)(ia): inserted, on 1 January 2020, by [section 5(2)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **candidate donation** paragraph (b): substituted, on 1 January 2011, by [section 16(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **candidate donation** paragraph (b)(ii): amended, on 1 January 2020, by [section 5(3)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **candidate donation** paragraph (b)(iii): inserted, on 1 January 2020, by [section 5(4)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **New Zealand person**: inserted, on 1 January 2020, by [section 5(5)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **overseas person**: inserted, on 1 January 2020, by [section 5(5)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **party donation** paragraph (a)(i): amended, on 1 January 2020, by [section 5(6)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **party donation** paragraph (a)(i): amended, on 1 January 2011, by [section 16(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **party donation** paragraph (a)(ia): inserted, on 1 January 2020, by [section 5(7)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **party donation** paragraph (b)(ii): substituted, on 1 January 2011, by [section 16(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **party donation** paragraph (b)(ii): amended, on 1 January 2020, by [section 5(8)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **party donation** paragraph (b)(iia): inserted, on 1 January 2020, by [section 5(9)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **party donation** paragraph (b)(iii): added, on 1 January 2011, by [section 16(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
@@ -10562,13 +10587,18 @@ All references to an amount or value of a donation or contribution are inclusive
 (2) If this section applies to a donation, the donor must, at the time of making the donation, disclose—
 
 - (a) the fact that the donation is funded from contributions; and
-- (b) the following information about any contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds $1,500 in sum or value:
-  - (i) the name of the contributor; and
-  - (ii) the address of the contributor; and
-  - (iii) whether the contributor is an overseas person within the meaning of [section 207K](#DLM1868315); and
-  - (iv) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
-- (c) the total of all of the amounts disclosed under paragraph (b)(iv) in relation to the donation; and
+- (b) the details specified in subsection (3) in respect of any contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds—
+  - (i) $1,500 in sum or value in the case of a contributor who is a New Zealand person; or
+  - (ii) $50 in sum or value in the case of a contributor who is an overseas person; and
+- (c) the total of all of the amounts disclosed under paragraph (b) in relation to the donation; and
 - (d) the total of all of the other contributions made in relation to the donation.
+
+(3) The details referred to in subsection (2)(b) are—
+
+- (a) the name of the contributor; and
+- (b) the address of the contributor; and
+- (c) whether the contributor is an overseas person; and
+- (d) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions.
 
 (3) *\[Repealed\]*
 
@@ -10585,6 +10615,9 @@ All references to an amount or value of a donation or contribution are inclusive
 - Section 207C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 207C(1): amended, on 1 January 2011, by [section 18(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207C(2): replaced, on 25 March 2014, by [section 34](../2014/8-electoral-amendment-act-2014.md#DLM5559811) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 207C(2)(b): replaced, on 1 January 2020, by [section 6(1)](../2019/72-electoral-amendment-act-2019.md#LMS284958) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207C(2)(c): amended, on 1 January 2020, by [section 6(2)](../2019/72-electoral-amendment-act-2019.md#LMS284958) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207C(3): inserted, on 1 January 2020, by [section 6(3)](../2019/72-electoral-amendment-act-2019.md#LMS284958) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207C(3): repealed, on 25 March 2014, by [section 34](../2014/8-electoral-amendment-act-2014.md#DLM5559811) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -10675,24 +10708,31 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 <a id="DLM1868313"></a>
 
-#### 207I Anonymous donation may not exceed $1,500
+#### 207I Anonymous donations
 
-(1) If an anonymous candidate donation exceeding $1,500 is received by a candidate, the candidate must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,500.
+(1) If an anonymous candidate donation is received by a candidate, the candidate must, within 20 working days, pay to the Electoral Commission—
 
-(2) If an anonymous party donation exceeding $1,500 is received by a party secretary, the party secretary must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,500.
+- (a) the amount of the donation, or its value, less $50, if—
+  - (i) the candidate believes or has reasonable grounds to suspect the donor is an overseas person; and
+  - (ii) the donation exceeds $50; or
+- (b) the amount of the donation, or its value, less $1,500, if—
+  - (i) the candidate does not have reasonable grounds to suspect the donor is an overseas person; and
+  - (ii) the donation exceeds $1,500.
+
+(2) If an anonymous party donation is received by a party secretary, the party secretary must, within 20 working days, pay to the Electoral Commission—
+
+- (a) the amount of the donation, or its value, less $50, if—
+  - (i) the party secretary believes or has reasonable grounds to suspect the donor is an overseas person; and
+  - (ii) the donation exceeds $50; or
+- (b) the amount of the donation, or its value, less $1,500, if—
+  - (i) the party secretary does not have reasonable grounds to suspect the donor is an overseas person; and
+  - (ii) the donation exceeds $1,500.
 
 (3) All amounts received by the Electoral Commission under this section must be paid into a Crown Bank Account.
 
-2007 No 111 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 207I: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 207I heading: amended, on 1 January 2011, by [section 20(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 207I(1): amended, on 1 January 2011, by [section 20(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 207I(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 207I(2): amended, on 1 January 2011, by [section 20(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 207I(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 207I: replaced, on 1 January 2020, by [section 7](../2019/72-electoral-amendment-act-2019.md#LMS284960) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -10715,34 +10755,45 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 </details>
 
+<a id="LMS301741"></a>
+
+#### 207JA Duty to ascertain whether donation from overseas person
+
+(1) A candidate or party secretary who receives a donation (not being an anonymous donation) that exceeds $50 must take all reasonable steps in the circumstances to ascertain whether—
+
+- (a) the donation was made by or on behalf of an overseas person; or
+- (b) any contribution to the donation was made by or on behalf of an overseas person.
+
+(2) If a candidate or party secretary ascertains that a donation or contribution to a donation was made by an overseas person, or that there are reasonable grounds to suspect that the donation or contribution was made by an overseas person, the candidate or party secretary must comply with [section 207K](#DLM1868315).
+
+<details><summary>Amendment history</summary>
+
+- Section 207JA: inserted, on 1 January 2020, by [section 8](../2019/72-electoral-amendment-act-2019.md#LMS285796) of the Electoral Amendment Act 2019 (2019 No 72).
+
+</details>
+
 <a id="DLM1868315"></a>
 
-#### 207K Overseas donation or contribution may not exceed $1,500
+#### 207K Overseas donation or contribution may not exceed $50
 
-(1) For the purposes of this section, **overseas person** means—
+(1) *\[Repealed\]*
 
-- (a) an individual who—
-  - (i) resides outside New Zealand; and
-  - (ii) is not a New Zealand citizen or registered as an elector; or
-- (b) a body corporate incorporated outside New Zealand; or
-- (c) an unincorporated body that has its head office or principal place of business outside New Zealand.
+(2) If a candidate receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign exceeds $50, the candidate must, within 20 working days of receipt of the donation,—
 
-(2) If a candidate receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign exceeds $1,500, the candidate must, within 20 working days of receipt of the donation,—
+- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $50; or
+- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $50 to the Electoral Commission.
 
-- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $1,500; or
-- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $1,500 to the Electoral Commission.
+(2A) If a party secretary receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the same year ending 31 December exceeds $50, the party secretary must, within 20 working days of receipt of the donation,—
 
-(2A) If a party secretary receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the same year ending 31 December exceeds $1,500, the party secretary must, within 20 working days of receipt of the donation,—
+- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $50; or
+- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $50 to the Electoral Commission.
 
-- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $1,500; or
-- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $1,500 to the Electoral Commission.
-
-(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $1,500 made by or on behalf of an overseas person or any contributions made by or on behalf of the same overseas person that when aggregated exceed $1,500, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
+(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $50 made by or on behalf of an overseas person or any contributions made by or on behalf of the same overseas person that when aggregated exceed $50, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
 
 - (a) give back to the donor the amount of the donation, or its value; or
 - (b) if this is not possible, pay the amount of the donation, or its value, to the Electoral Commission.
 
-(4) All amounts received by the Electoral Commission under subsection (2) or (3) must be paid into a Crown Bank Account.
+(4) All amounts received by the Electoral Commission under subsection (2), (2A), or (3) must be paid into a Crown Bank Account.
 
 2007 No 111 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10750,11 +10801,20 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 - Section 207K: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 207K heading: substituted, on 1 January 2011, by [section 21(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K heading: amended, on 1 January 2020, by [section 9(1)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(1): repealed, on 1 January 2020, by [section 9(2)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207K(2): substituted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(2): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(2)(a): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(2)(b): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207K(2A): inserted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(2A): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(2A)(a): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(2A)(b): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207K(3): amended, on 1 January 2020, by [section 9(3)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207K(3): amended, on 25 March 2014, by [section 35](../2014/8-electoral-amendment-act-2014.md#DLM5559812) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 207K(3): amended, on 1 January 2011, by [section 21(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207K(3)(b): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 207K(4): amended, on 1 January 2020, by [section 9(4)](../2019/72-electoral-amendment-act-2019.md#LMS284961) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207K(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -10763,18 +10823,26 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 #### 207L Offence relating to contravention of section 207K
 
-(1) A person who enters into an agreement, arrangement, or understanding with any other person that has the effect of circumventing [section 207K(2)](#DLM1868315) or (3) is guilty of—
+(1) A person who enters into an agreement, arrangement, or understanding with any other person that has the effect of circumventing [section 207K(2), (2A), or (3)](#DLM1868315) is guilty of—
 
 - (a) a corrupt practice if the circumvention is wilful; or
 - (b) an illegal practice in any other case.
 
-(2) A candidate or party secretary who contravenes [section 207K(2) or (3)](#DLM1868315) is guilty of an illegal practice.
+(2) A candidate or party secretary who contravenes [section 207K(2), (2A), or (3)](#DLM1868315) is guilty of an illegal practice.
+
+(3) It is a defence to a charge under subsection (2) if the candidate or party secretary proves that he or she took all reasonable steps in the circumstances to ascertain that—
+
+- (a) a donation exceeding $50, or a contribution exceeding $50 to a donation, was not made by or on behalf of an overseas person; or
+- (b) there were no reasonable grounds to suspect that a donation exceeding $50, or a contribution exceeding $50 to a donation, was made by or on behalf of an overseas person.
 
 2007 No 111 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207L: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207L(1): amended, on 1 January 2020, by [section 10(1)](../2019/72-electoral-amendment-act-2019.md#LMS284962) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207L(2): amended, on 1 January 2020, by [section 10(1)](../2019/72-electoral-amendment-act-2019.md#LMS284962) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207L(3): inserted, on 1 January 2020, by [section 10(2)](../2019/72-electoral-amendment-act-2019.md#LMS284962) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -10886,18 +10954,19 @@ In this subpart, unless the context otherwise requires,—
 
 #### 208A Method of making donation protected from disclosure
 
-(1) This section applies to any person who intends to make a donation in excess of $1,500 to a party while preventing the disclosure of the person's identity to—
+(1) This section applies to any New Zealand person who intends to make a donation in excess of $1,500 to a party while preventing the disclosure of the person's identity to—
 
 - (a) the party concerned; and
 - (b) the public generally.
 
 (2) A person to whom this section applies may send a donation in excess of $1,500 by way of a cheque, cash, or a bank draft to the Electoral Commission.
 
-(3) A donation under subsection (2) must be accompanied by a statement identifying—
+(3) A donation under subsection (2) must be accompanied by a statement specifying—
 
 - (a) the name of the party that is to receive the donation; and
 - (b) the full name and address of the donor; and
-- (c) if the donation made by the donor includes or comprises contributions from others, the name and address of every person who has contributed in excess of $1,500.
+- (c) whether the donor is a New Zealand person; and
+- (d) the matters set out in paragraphs (a) to (c) in respect of every person who has contributed in excess of $1,500 to the donation, if the donation made by the donor includes or comprises contributions from others.
 
 (4) The Electoral Commission may request the donor to provide any further information the Commission considers necessary to confirm the identity of the donor or other details provided by the donor, and the donor must take all reasonable steps to comply with such a request as soon as is practicable.
 
@@ -10906,9 +10975,10 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 208A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 208A(1): amended, on 1 January 2020, by [section 11(1)](../2019/72-electoral-amendment-act-2019.md#LMS284963) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 208A(1): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 208A(2): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 208A(3)(c): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 208A(3): replaced, on 1 January 2020, by [section 11(2)](../2019/72-electoral-amendment-act-2019.md#LMS284963) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -10959,10 +11029,11 @@ The Electoral Commission—
 
 (1) The Electoral Commission, on receiving a donation under [section 208A(2)](#DLM1868328), must pay it to the secretary of the party for whom it is intended, unless—
 
-- (a) the requirements of [section 208A(3)](#DLM1868328) or (4) have not been complied with; or
-- (b) payment of the donation would contravene a maximum amount referred to in [section 208B](#DLM1868329).
+- (a) the requirements of [section 208A(3) or (4)](#DLM1868328) have not been complied with; or
+- (b) payment of the donation would contravene a maximum amount referred to in [section 208B](#DLM1868329); or
+- (c) the Electoral Commission believes or has reasonable grounds to believe that the donation is made by an overseas person, or includes or comprises contributions from an overseas person.
 
-(2) If subsection (1)(a) applies, the Electoral Commission must,—
+(2) If subsection (1)(a) or (c) applies, the Electoral Commission must,—
 
 - (a) if the name and contact details of the donor are known or can be readily ascertained, return the donation to the donor:
 - (b) in any other case, pay the donation into a Crown Bank Account.
@@ -10977,6 +11048,8 @@ The Electoral Commission—
 <details><summary>Amendment history</summary>
 
 - Section 208D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 208D(1)(c): inserted, on 1 January 2020, by [section 12(1)](../2019/72-electoral-amendment-act-2019.md#LMS284964) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 208D(2): amended, on 1 January 2020, by [section 12(2)](../2019/72-electoral-amendment-act-2019.md#LMS284964) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -11074,10 +11147,12 @@ The Electoral Commission—
 (1) A candidate must, at the same time as filing a return of election expenses under [section 205K](#DLM1867453), file with the Electoral Commission a return setting out—
 
 - (a) the details specified in subsection (2) in respect of every candidate donation (other than a donation of the kind referred to in paragraphs (c) and (d)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,500 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds $1,500 in sum or value; and
-- (c) the details specified in subsection (4) in respect of every anonymous candidate donation received by him or her exceeding $1,500; and
-- (d) the details specified in subsection (5) in respect of every candidate donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign, exceeds $1,500; and
-- (e) the details specified in subsection (5A) in respect of every contribution to a candidate donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $1,500.
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds $1,500 in sum or value; and
+- (c) the details specified in subsection (4) in respect of every anonymous candidate donation received by him or her—
+  - (i) exceeding $50, in any case where the candidate believes or has reasonable grounds to suspect the donor is an overseas person; or
+  - (ii) exceeding $1,500, in any other case; and
+- (d) the details specified in subsection (5) in respect of every candidate donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign, exceeds $50; and
+- (e) the details specified in subsection (5A) in respect of every contribution to a candidate donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $50.
 
 (2) The details referred to in subsection (1)(a) are—
 
@@ -11125,9 +11200,12 @@ The Electoral Commission—
 - Section 209(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 209(1)(a): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(1)(b): replaced, on 25 March 2014, by [section 36(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 209(1)(c): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(b): amended, on 1 January 2020, by [section 13(1)](../2019/72-electoral-amendment-act-2019.md#LMS284965) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 209(1)(c): replaced, on 1 January 2020, by [section 13(2)](../2019/72-electoral-amendment-act-2019.md#LMS284965) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 209(1)(d): substituted, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(d): amended, on 1 January 2020, by [section 13(3)](../2019/72-electoral-amendment-act-2019.md#LMS284965) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 209(1)(e): added, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(e): amended, on 1 January 2020, by [section 13(3)](../2019/72-electoral-amendment-act-2019.md#LMS284965) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 209(1)(e): amended, on 25 March 2014, by [section 36(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 209(2)(c): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(2)(d): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -11252,10 +11330,12 @@ If a candidate considers that there is no relevant information to disclose under
 (1) A party secretary must file with the Electoral Commission, for each year, a return of party donations setting out—
 
 - (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $15,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $15,000 in sum or value; and
-- (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her exceeding $1,500; and
-- (d) the details specified in subsection (5) in respect of every party donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the year, exceeds $1,500; and
-- (da) the details specified in subsection (5A) in respect of every contribution to a party donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $1,500; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $15,000 in sum or value; and
+- (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her—
+  - (i) exceeding $50, in any case where the party secretary believes or has reasonable grounds to suspect the donor is an overseas person; or
+  - (ii) exceeding $1,500, in any other case; and
+- (d) the details specified in subsection (5) in respect of every party donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the year, exceeds $50; and
+- (da) the details specified in subsection (5A) in respect of every contribution to a party donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $50; and
 - (e) the details specified in subsection (6) in respect of every payment of donations received from the Electoral Commission under [section 208D](#DLM1868332); and
 - (f) the details specified in subsection (6A) in respect of all other party donations received by him or her.
 
@@ -11304,7 +11384,7 @@ If a candidate considers that there is no relevant information to disclose under
 (6A) The details referred to in subsection (1)(f) are—
 
 - (a) the number of anonymous party donations received of an amount not exceeding $1,500, and the total amount of all such donations:
-- (b) the number of overseas party donations received of an amount not exceeding $1,500, and the total amount of all such donations:
+- (b) *\[Repealed\]*
 - (c) the number of all party donations received of an amount exceeding $1,500 but not exceeding $5,000, and the total amount of all such donations:
 - (d) the number of all party donations received of an amount exceeding $5,000 but not exceeding $15,000, and the total amount of all such donations.
 
@@ -11326,9 +11406,12 @@ If a candidate considers that there is no relevant information to disclose under
 - Section 210(1): amended, on 25 March 2014, by [section 38(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(1)(a): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(b): replaced, on 25 March 2014, by [section 38(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 210(1)(c): amended, on 1 January 2011, by [section 27(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(b): amended, on 1 January 2020, by [section 14(1)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 210(1)(c): replaced, on 1 January 2020, by [section 14(2)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(d): substituted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(d): amended, on 1 January 2020, by [section 14(3)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(da): inserted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(da): amended, on 1 January 2020, by [section 14(3)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(da): amended, on 25 March 2014, by [section 38(3)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(1)(e): amended, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(f): added, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -11339,6 +11422,7 @@ If a candidate considers that there is no relevant information to disclose under
 - Section 210(5A): inserted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(5A)(c): amended, on 25 March 2014, by [section 38(5)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(6A): inserted, on 1 January 2011, by [section 27(7)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(6A)(b): repealed, on 1 January 2020, by [section 14(4)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(7): replaced, on 25 March 2014, by [section 38(6)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(9): inserted, on 25 March 2014, by [section 38(7)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 
@@ -12086,21 +12170,32 @@ Where any person knowingly provides money for any purpose which is contrary to t
 
 #### 221A Electoral advertisements
 
-(1) Subject to subsection (2), no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election (not being an election advertisement as defined in [section 3A](#DLM3486918)) unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person’s place of residence or business.
+(1) A person must not publish or cause or permit to be published in any medium, or broadcast or cause or permit to be broadcast in any medium, any advertisement relating to an election (not being an election advertisement as defined in [section 3A](#DLM3486918)) unless the advertisement includes a statement specifying—
 
-(2) Subsection (1) shall not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, by the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
+- (a) the true name of the person for whom or at whose direction it is published or broadcast; and
+- (b) the address of that person’s place of residence or business.
+
+(2) Subsection (1) does not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, in any medium, by the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
 
 (3) Every person is guilty of an illegal practice who wilfully contravenes any provision of subsection (1).
 
-(4) Nothing in this section shall restrict the publication of any news or comments relating to an election in a newspaper or other periodical or in a radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
+(4) Nothing in this section—
+
+- (a) restricts the publication or broadcast in any medium of any news or comments relating to an election made in a newspaper or periodical or by a broadcaster (as that term is defined in [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989); or
+- (b) applies to the editorial content of a publication on a news media Internet site; or
+- (c) applies to any publication on the Internet, or other electronic medium, of personal political views by an individual who does not make or receive a payment in respect of the publication of those views.
+
+(5) In this section, **medium** includes the Internet or any other electronic medium.
 
 <details><summary>Amendment history</summary>
 
 - Section 221A: inserted, on 6 December 1995, by [section 82](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371012) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 221A(1): amended, on 1 January 2011, by [section 31](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3069608) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 221A(1): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 221A(1): replaced, on 1 January 2020, by [section 17(1)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 221A(2): amended, on 1 January 2020, by [section 17(2)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 221A(2): amended, on 1 July 2012, by [section 52(15)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 221A(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 221A(4): replaced, on 1 January 2020, by [section 17(3)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 221A(5): inserted, on 1 January 2020, by [section 17(3)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -14628,6 +14723,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Act 2019](../2019/72-electoral-amendment-act-2019.md#LMS284935) (2019 No 72)
 
 [Electoral (Expenditure Limit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) (LI 2019/114)
 
