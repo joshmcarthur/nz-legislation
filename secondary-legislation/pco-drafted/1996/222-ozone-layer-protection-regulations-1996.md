@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2019-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 February 2019
+**Version as at:** 1 January 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -988,7 +988,8 @@ The only exemptions that may be granted by the EPA in respect of the importation
 - (b) for bulk CFC, halon, carbon tetrachloride, methyl chloroform, or HBFC that is to be used in the manufacture of aerosols or fire extinguishers for a use determined by the Parties to the Montreal Protocol to be an essential use and that use is necessary for human health or safety:
 - (c) for HCFC that is to be used in the manufacture of aerosols that are to be used only for a use that is necessary for human health or safety:
 - (d) for any bulk recycled substance that is not an HFC, or any bulk controlled substance that is not a halon or an HFC, that is to be used only in the servicing of fire extinguishers in circumstances where the substance cannot be obtained from supplies in New Zealand and where the servicing is required either because the fire extinguisher was used in a fire or as a result of a loss of halon that was outside the control of the applicant:
-- (e) for any bulk controlled substance, other than an HFC, that is to be used only for a use determined by the Parties to the Montreal Protocol to be an essential use or a critical use.
+- (e) for any bulk controlled substance, other than an HFC, that is to be used only for a use determined by the Parties to the Montreal Protocol to be an essential use or a critical use:
+- (f) for a bulk HFC that is to be used only for a use determined by the Parties to the Montreal Protocol to be an exempted use.
 
 <details><summary>Amendment history</summary>
 
@@ -998,6 +999,7 @@ The only exemptions that may be granted by the EPA in respect of the importation
 - Regulation 29(e): amended, on 18 February 2019, by [regulation 16(2)(a)](../2018/255-ozone-layer-protection-amendment-regulations-2018.md#LMS119840) of the Ozone Layer Protection Amendment Regulations 2018 (LI 2018/255).
 - Regulation 29(e): amended, on 18 February 2019, by [regulation 16(2)(b)](../2018/255-ozone-layer-protection-amendment-regulations-2018.md#LMS119840) of the Ozone Layer Protection Amendment Regulations 2018 (LI 2018/255).
 - Regulation 29(e): amended, on 14 January 2005, by [regulation 3](../2004/434-ozone-layer-protection-amendment-regulations-2004.md#DLM304156) of the Ozone Layer Protection Amendment Regulations 2004 (SR 2004/434).
+- Regulation 29(f): inserted, on 1 January 2020, by [regulation 16(3)](../2018/255-ozone-layer-protection-amendment-regulations-2018.md#LMS119840) of the Ozone Layer Protection Amendment Regulations 2018 (LI 2018/255).
 
 </details>
 
@@ -1005,11 +1007,14 @@ The only exemptions that may be granted by the EPA in respect of the importation
 
 #### 30 Exemptions for manufacture of bulk controlled substances
 
-The only exemptions that may be granted by the EPA in respect of the manufacture of any bulk controlled substance are for small quantities of less than 1 kilogram necessary for laboratory and analytical use and where this use is determined by the Parties to the Montreal Protocol to be a legitimate laboratory and analytical use.
+The only exemptions that may be granted by the EPA in respect of the manufacture of any bulk controlled substance are as follows:
+
+- (a) for quantities of less than 1 kilogram of a substance, other than an HFC, that is necessary for a use that has been determined by the Parties to the Montreal Protocol to be a legitimate laboratory and analytical use:
+- (b) for a bulk HFC that is to be used only for a use determined by the Parties to the Montreal Protocol to be an exempted use.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 30: replaced, on 1 January 2020, by [regulation 17](../2018/255-ozone-layer-protection-amendment-regulations-2018.md#LMS119841) of the Ozone Layer Protection Amendment Regulations 2018 (LI 2018/255).
 
 </details>
 
