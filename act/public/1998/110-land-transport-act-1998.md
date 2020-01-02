@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 2 January 2020
 
 **Assent:** 8 December 1998
 
@@ -7447,6 +7447,95 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 </details>
 
+<a id="LMS303019"></a>
+
+## Part 7A Immobilising devices applied to parked motor vehicles
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 2 January 2020, by [section 4](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174618) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+</details>
+
+<a id="LMS303021"></a>
+
+#### 98C Interpretation
+
+In this Part,—
+
+**immobilising device** means a wheel clamp or other device that is intended to immobilise a motor vehicle or restrict or impede its movement
+
+**operator** means a person who has control over an immobilising device
+
+**parking place** means a place on a road on which a person is able to park their motor vehicle
+
+**prescribed amount** means the amount prescribed in regulations made under [section 167(1)(md)](#DLM435407), but if no regulations are made, the prescribed amount is $100 (inclusive of GST).
+
+<details><summary>Amendment history</summary>
+
+- Section 98C: inserted, on 2 January 2020, by [section 4](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174618) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+</details>
+
+<a id="LMS303024"></a>
+
+#### 98D Immobilising devices applied to parked motor vehicles
+
+(1) This section applies if an operator applies an immobilising device to a motor vehicle parked in a parking place, unless—
+
+- (a) the parking place is on a road under the control of an enforcement authority who may issue infringement notices for parking offences under this Act; or
+- (b) the operator’s actions are authorised by or under an enactment.
+
+(2) The operator—
+
+- (a) must not require the person in charge of the motor vehicle to pay a fee (relating to the removal of the immobilising device or any other matter) that exceeds the prescribed amount; and
+- (b) may require the fee to be paid before the immobilising device is removed; and
+- (c) must, when requested by the person in charge of the motor vehicle, remove, or arrange for the removal of, the immobilising device—
+  - (i) as soon as is reasonably practicable after the fee is paid; or
+  - (ii) if there is no fee, at the direction of the person in charge of the motor vehicle.
+
+(3) The operator must be reasonably available to respond to a request by the person in charge of the motor vehicle relating to the removal of the immobilising device.
+
+(4) A person who contravenes subsection (2)(a) or (c) commits an offence and is liable on conviction to a fine not exceeding $3,000, in the case of an individual, or $15,000, in the case of a body corporate.
+
+(5) If the operator fails to comply with subsection (2)(c) or fails to comply with subsection (3) after the person in charge of the motor vehicle has made reasonable efforts to contact the operator, the person in charge of the motor vehicle—
+
+- (a) may remove or arrange for the removal of the immobilising device from the motor vehicle; and
+- (b) is not under any civil or criminal liability for the removal if it causes as little damage to the immobilising device as is reasonably possible.
+
+(6) This section does not of itself authorise an operator to apply an immobilising device to a motor vehicle parked in a parking place.
+
+<details><summary>Amendment history</summary>
+
+- Section 98D: inserted, on 2 January 2020, by [section 4](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174618) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+</details>
+
+<a id="LMS303026"></a>
+
+#### 98E Enforcement of section 98D and related matters
+
+(1) For the purpose of enforcing [section 98D](#LMS303024), and without limiting [section 113](#DLM435099), an enforcement officer may remain in a parking place to—
+
+- (a) direct an operator to remove an immobilising device from a motor vehicle within a specified time; and
+- (b) remove an immobilising device from a motor vehicle or arrange for its removal.
+
+(2) A person may enter and remain in a parking place for the purpose of removing an immobilising device from a motor vehicle if an enforcement officer or the person in charge of the motor vehicle has arranged in accordance with this section or [section 98D](#LMS303024) for the person to remove the device.
+
+(3) In considering whether an operator has complied with [section 98D(3)](#LMS303024) and without limiting the generality of that section, regard must be had to any criteria prescribed in regulations.
+
+(4) To avoid doubt, [section 98D(4)](#LMS303024) does not prevent a matter from being brought before the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 for the exercise of that tribunal’s jurisdiction under that Act.
+
+(5) In any proceedings before a Disputes Tribunal where an operator claims an amount in respect of a dispute to which [section 98D](#LMS303024) applies, no more than the prescribed amount may be claimed.
+
+(6) Nothing in subsection (5) affects proceedings before a Disputes Tribunal relating to any damage caused to an immobilising device as a result of its removal from a motor vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 98E: inserted, on 2 January 2020, by [section 4](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174618) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+</details>
+
 <a id="DLM435049"></a>
 
 ## Part 8 Mitigation of penalties and rights of appeal
@@ -8255,11 +8344,17 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 #### 116 Enforcement of directions
 
-(1) An enforcement officer may arrest without warrant a person whom the officer has good cause to suspect has failed to comply with a direction given under [section 113](#DLM435099) or [section 115](#DLM435107).
+(1) An enforcement officer may arrest without warrant a person whom the officer has good cause to suspect has failed to comply with a direction given under [section 98E](#LMS303026), [113](#DLM435099), or [115](#DLM435107).
 
 (2) A person charged with an offence of contravening a prohibition imposed under [section 115(3)](#DLM435107) does not commit an offence unless the court is satisfied that the enforcement officer had reasonable grounds for believing that in all the circumstances the prohibition was necessary in the interests of the safety of the driver or person in charge of the vehicle or of any other person or of the public.
 
 1962 No 135 [s 68B(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(1): amended, on 2 January 2020, by [section 5](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174619) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+</details>
 
 <a id="DLM435111"></a>
 
@@ -10168,6 +10263,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (ma) exempting any service or class or category of service from being a transport service for the purposes of [Part 4A](#DLM434587) and [Part 6A](#DLM434857):
 - (mb) exempting any vehicle or class or category of vehicle from being a transport service vehicle for the purposes of Part 4A and Part 6A:
 - (mc) specifying that a substance, preparation, mixture, or article is not a qualifying drug for the purposes of this Act:
+- (md) prescribing, for the purpose of [section 98D(2)(a)](#LMS303024), the maximum amount that may be charged by an operator:
+- (me) prescribing criteria for the purpose of considering whether an operator has complied with [section 98D(3)](#LMS303024):
 - (n) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -10196,6 +10293,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by [section 25](../2009/17-land-transport-amendment-act-2009.md#DLM2014949) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by [section 34](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475709) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(1)(md): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+- Section 167(1)(me): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(2)(a)(ii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -13423,6 +13522,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Wheel Clamping) Amendment Act 2019](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174597) (2019 No 70)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
