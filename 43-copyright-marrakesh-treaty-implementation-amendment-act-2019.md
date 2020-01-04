@@ -9,11 +9,19 @@ assent: "2019-08-12"
 
 # Copyright (Marrakesh Treaty Implementation) Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/43/en/2019-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/43/en/2020-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 January 2020
 
 **Assent:** 12 August 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ This Act is the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019.
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council.
 
 (2) That date must be the date on which the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled, done at Marrakesh on 27 June 2013, enters into force for New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 4 January 2020, by [clause 2](../../../secondary-legislation/pco-drafted/2019/276-copyright-marrakesh-treaty-implementation-amendment-act-2019-commencement-order.md#LMS278439) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 Commencement Order 2019 (LI 2019/276).
+
+</details>
 
 <a id="LMS110856"></a>
 
@@ -207,20 +221,20 @@ Revoke [regulation 5](../../../secondary-legislation/pco-drafted/1995/146-copyri
 >
 > A copy or an adaptation made or communicated by a prescribed body before the commencement date in compliance with the conditions of the former section 69 is to be treated on and after the commencement date as an accessible format copy that was made or provided in compliance with sections 69A and 69B.
 
-**Legislative history**
+**Reprints notes**
 
-2018-11-01 Introduction (Bill 109–1)
+### 1 General
 
-2018-11-08 First reading and referral to Economic Development, Science and Innovation Committee
+This is a reprint of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-05-08 Reported from Economic Development, Science and Innovation Committee (Bill 109–2)
+### 2 Legal status
 
-2019-07-30 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-08-06 Committee of the whole House
+### 3 Editorial and format changes
 
-2019-08-07 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-08-12 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+[Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/276-copyright-marrakesh-treaty-implementation-amendment-act-2019-commencement-order.md#LMS278435) (LI 2019/276)
