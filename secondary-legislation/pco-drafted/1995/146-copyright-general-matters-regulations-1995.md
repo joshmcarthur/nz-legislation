@@ -10,9 +10,9 @@ gazetted: "1995-07-13"
 
 # Copyright (General Matters) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2020-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2018
+**Version as at:** 4 January 2020
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 234](../../../act/public/1994/143-copyright-act-1994.md#DLM347113) of the Copyright Act 1994, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 234](../../../act/public/1994/143-copyright-act-1994.md#DLM347113) of the [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md#DLM345633), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -78,29 +78,13 @@ The following classes of library are prescribed classes of libraries for the pur
 
 #### 5 Prescribed bodies for purposes of section 69 of Act
 
-The following bodies are hereby declared to be prescribed bodies for the purposes of [section 69](../../../act/public/1994/143-copyright-act-1994.md#DLM346211) of the Act:
-
-- (aaa) Blind and Low Vision Education Network NZ:
-- (a) Elevate Christian Disability Trust:
-- (ab) *\[Revoked\]*
-- (b) New Zealand Radio for the Print Disabled Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
-- (c) the Royal New Zealand Foundation of the Blind Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
-- (ca) Te Aho o Te Kura Pounamu:
-- (d) the University of Auckland constituted under the [University of Auckland Act 1961](../../../act/public/1961/50-university-of-auckland-act-1961.md#DLM334955).
-- (e) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5(aaa): inserted, on 5 April 2018, by [regulation 4(1)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
-- Regulation 5(a): replaced, on 5 April 2018, by [regulation 4(2)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
-- Regulation 5(ab): revoked, on 5 April 2018, by [regulation 4(3)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
-- Regulation 5(b): substituted, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
-- Regulation 5(c): replaced, on 30 August 2016, by [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610) of the Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)).
-- Regulation 5(ca): inserted, on 5 April 2018, by [regulation 4(4)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
-- Regulation 5(d) : added, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
-- Regulation 5(e): revoked, on 5 April 2018, by [regulation 4(5)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
+- Regulation 5: revoked, on 4 January 2020, by [section 10](../../../act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110888) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM201699"></a>
 
@@ -812,9 +796,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Copyright (General Matters) Amendment Regulations 2018](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11748) (LI 2018/37)
-
-Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)): [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610)
+Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43): [Part 2](../../../act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110889)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
@@ -827,5 +809,3 @@ Public Records Act 2005 (2005 No 40): [section 67(2)](../../../act/public/2005/4
 [Copyright (General Matters) Amendment Regulations 2003](../2003/162-copyright-general-matters-amendment-regulations-2003.md#DLM197761) (SR 2003/162)
 
 [Copyright (General Matters) Amendment Regulations 1998](../1998/281-copyright-general-matters-amendment-regulations-1998.md#DLM260897) (SR 1998/281)
-
-Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251)
