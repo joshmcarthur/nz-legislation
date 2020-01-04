@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 4 January 2020
 
 **Assent:** 15 December 1994
 
@@ -39,6 +39,8 @@ An Act to consolidate and amend the law relating to copyright
 
 (1) In this Act, unless the context otherwise requires,—
 
+**accessible format copy** means a copy of a published literary, dramatic, musical, or artistic work, or a part of the work, in an alternative manner or form that gives persons who have a print disability access to the work
+
 **adaptation**,—
 
 - (a) in relation to a literary or dramatic work, includes—
@@ -65,12 +67,19 @@ An Act to consolidate and amend the law relating to copyright
 - (a) by or with the licence of the copyright owner; or
 - (b) pursuant to [section 62](#DLM346202)
 
+**authorised entity** means—
+
+- (a) an entity of a type set out in [section 69(1)](#DLM346211); and
+- (b) in relation to the import into and export from New Zealand of accessible format copies, includes an entity authorised or recognised by the government of the relevant Marrakesh Treaty country as an authorised entity for the purposes of the Treaty
+
 **building** includes—
 
 - (a) any fixed structure; and
 - (b) a part of a building or fixed structure
 
 **business** includes a trade or profession
+
+**charitable entity** has the meaning given in [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005
 
 **chief executive**,—
 
@@ -235,6 +244,8 @@ and for the purpose of this definition a **scheme** includes anything in the nat
 - (a) a table or compilation; and
 - (b) a computer program
 
+**Marrakesh Treaty country** means a Contracting Party to the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled, done at Marrakesh on 27 June 2013
+
 **material time**,—
 
 - (a) in relation to a literary, dramatic, musical, or artistic work, means,—
@@ -275,6 +286,11 @@ and for the purpose of this definition a **scheme** includes anything in the nat
 
 - (a) to which [section 230](#DLM347104) applies; or
 - (b) that is declared by Order in Council made under [section 232](#DLM347106) to be a foreign country to which any provision of this Act applies; and, with respect to the application of any provision of this Act to such a country, the provision shall be read subject to the terms of that Order in Council
+
+**print disability**, in relation to a person,—
+
+- (a) means an impairment that prevents the person from enjoying a printed copyright work to the same degree as a person who does not have that impairment; but
+- (b) excludes an impairment of visual function that can be improved, by the use of corrective lenses, to a level that is normally acceptable for reading without a special level or kind of light
 
 **proceedings** includes a counterclaim; and references to the plaintiff and to the defendant in proceedings shall be construed accordingly
 
@@ -351,8 +367,11 @@ regardless of the medium on which the recording is made or the method by which t
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **accessible format copy**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **Archives New Zealand**: inserted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 2(1) **authorised entity**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **broadcast**: repealed, on 31 October 2008, by [section 4(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **charitable entity**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **chief executive**: inserted, on 7 October 2011, by [section 4](../2011/72-copyright-amendment-act-2011.md#DLM3987407) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 2(1) **CMI** or **copyright management information**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **communicate**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -369,6 +388,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **government department** paragraph (e): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **infringing copy**: inserted, on 19 May 1998, by [section 3](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426047) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 - Section 2(1) **Internet service provider**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **Marrakesh Treaty country**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **material time** paragraph (c): substituted, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **material time** paragraph (d): substituted, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **material time** paragraph (e): repealed, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -378,6 +398,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **Office of Parliament** paragraph (c): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 2(1) **Office of Parliament** paragraph (d): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **performance** paragraph (b): amended, on 31 October 2008, by [section 4(6)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **print disability**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **regulations**: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **TPM** or **technological protection measure**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM circumvention device**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -2029,30 +2050,109 @@ Copyright, Designs and Patents Act 1988 s 58 (UK)
 
 <a id="DLM346211"></a>
 
-#### 69 Provision of Braille copies of literary or dramatic works
+#### 69 Authorised entity types
 
-(1) A body prescribed by regulations made under this Act may, if the conditions contained in subsection (2) are complied with, make or communicate copies or adaptations of published literary or dramatic works for the purpose of providing persons who have a print disability with copies that are in Braille or otherwise modified for their special needs, without infringing copyright in those literary or dramatic works.
+(1) An entity that is 1 or more of the following may undertake the activities set out in [section 69A](#LMS303111):
 
-(2) The conditions referred to in subsection (1) are—
+- (a) an educational establishment:
+- (b) an educational resource supplier:
+- (c) a prescribed library within the meaning given in [section 50(1)](#DLM345976):
+- (d) a charitable entity that has a purpose consistent with making accessible format copies available to persons who have a print disability.
 
-- (a) that the prescribed body has made reasonable efforts to obtain a copy of the complete work, in Braille or otherwise modified as required by the person or persons to whom it is to be provided, within a reasonable time at an ordinary commercial price, but has been unable to do so; and
-- (b) that the copies are provided only to persons having a print disability; and
-- (c) that, where any body makes a copy or adaptation of a published literary or dramatic work under this section, the body shall, as soon as is reasonably practicable, take all reasonable steps to notify the owner of the copyright in the work of the making of the copy or adaptation; and
-- (d) that, where any person to whom a copy is provided is required to pay for the copy, the payment required is no higher than a sum consisting of the total cost of the production of the copy and a reasonable contribution to the general expenses of the prescribed body.
-
-(3) A body shall not be prescribed for the purposes of subsection (1) if it is established or conducted for profit.
-
-(4) For the purposes of this section, a person has a **print disability** if he or she—
-
-- (a) is blind; or
-- (b) suffers severe impairment of his or her sight; or
-- (c) is unable to hold or manipulate books; or
-- (d) is unable to focus or move his or her eyes; or
-- (e) suffers a handicap with respect to visual perception.
+(2) Before beginning activities under [section 69A](#LMS303111) for the first time, an authorised entity must give notice to the Ministry that it intends to do so.
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1): amended, on 31 October 2008, by [section 40](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122601) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 69: replaced, on 4 January 2020, by [section 5](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110875) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303111"></a>
+
+#### 69A Accessible format copy activities by authorised entity
+
+(1) An authorised entity does not infringe copyright in the relevant work if the entity acts in accordance with this section.
+
+(2) An authorised entity may make an accessible format copy if the entity—
+
+- (a) has taken all reasonable steps to notify the owner of the copyright in the work of its intention to make an accessible format copy; and
+- (b) is making the copy to provide it only to persons who have a print disability, persons acting on their behalf, or other authorised entities; and
+- (c) ensures that the copy respects the integrity of the original work, as far as is reasonably possible and taking into account changes needed to make the work accessible in the alternative format.
+
+(3) An authorised entity (**A**) may import into New Zealand an accessible format copy from an authorised entity (**B**) in another Marrakesh Treaty country if A—
+
+- (a) has taken all reasonable steps to notify the owner of the copyright in the work of its intention to make an accessible format copy; and
+- (b) is importing the copy to provide it only to persons who have a print disability, persons acting on their behalf, or other authorised entities; and
+- (c) has taken all reasonable steps to ensure that the copy respects the integrity of the original work, as far as is reasonably possible and taking into account changes needed to make the work accessible in the alternative format.
+
+(4) An authorised entity may do 1 or more of the following:
+
+- (a) export from New Zealand an accessible format copy to an authorised entity, or a person who has a print disability, in another Marrakesh Treaty country:
+- (b) reproduce copies—
+  - (i) made or imported into New Zealand under this section; or
+  - (ii) provided to the entity under [section 69B(2)(c)](#LMS303127):
+- (c) provide, by communication or otherwise, accessible format copies made or imported under this section or provided to the entity under [section 69B(2)(c)](#LMS303127) to—
+  - (i) persons in New Zealand who have a print disability or persons acting on their behalf; and
+  - (ii) other authorised entities in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 4 January 2020, by [section 5](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110875) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303127"></a>
+
+#### 69B Accessible format copy activities by person who is not authorised entity
+
+(1) A person who is not an authorised entity does not infringe copyright in the relevant work if he or she—
+
+- (a) has a print disability or is acting on behalf of someone who has a print disability; and
+- (b) intends the accessible format copy to be only for the use of the person who has a print disability; and
+- (c) acts in accordance with subsection (2).
+
+(2) The person may do 1 or more of the following:
+
+- (a) make an accessible format copy that respects the integrity of the original work, as far as is reasonably possible and taking into account changes needed to make the work accessible in the alternative format:
+- (b) import into New Zealand an accessible format copy from an authorised entity in another Marrakesh Treaty country:
+- (c) provide the accessible format copy that he or she made or imported under paragraph (a) or (b) to an authorised entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 69B: inserted, on 4 January 2020, by [section 5](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110875) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303128"></a>
+
+#### 69C Duties of authorised entity in regard to records and fees
+
+(1) An authorised entity must—
+
+- (a) make and keep a record of a work of which it has—
+  - (i) made, provided, reproduced, imported, or exported an accessible format copy under [section 69A](#LMS303111); or
+  - (ii) received an accessible format copy under [section 69B(2)(c)](#LMS303127); and
+- (b) permit the copyright owner to inspect the record—
+  - (i) during normal office hours; or
+  - (ii) at any reasonable time, if the entity does not have office hours.
+
+(2) An authorised entity may charge a fee for providing an accessible format copy to a person, but the fee must not be higher than the sum of the cost to the entity of making, providing, reproducing, importing, or exporting the copy (as applicable) and a reasonable contribution to the general expenses of the entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 69C: inserted, on 4 January 2020, by [section 5](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110875) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303129"></a>
+
+#### 69D Ministry must publish list of authorised entities on Internet site
+
+The Ministry must publish on its Internet site a list of authorised entities that have given notice under [section 69(2)](#DLM346211).
+
+<details><summary>Amendment history</summary>
+
+- Section 69D: inserted, on 4 January 2020, by [section 5](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110875) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 
 </details>
 
@@ -2827,7 +2927,7 @@ it shall be treated as an infringing copy—
 - (k) [section 56](#DLM345989) (which relates to copying by librarians or archivists of certain unpublished works):
 - (l) [sections 56A to 56C](#DLM1704632) (which relate to access to and copying of works in digital format):
 - (m) [section 58](#DLM345992) (which relates to copying by the Parliamentary Library for members of Parliament):
-- (n) [section 69](#DLM346211) (which relates to the provision of Braille copies of literary or dramatic works):
+- (n) [sections 69A](#LMS303111) and [69B](#LMS303127) (which relate to accessible format copies):
 - (o) [section 80A](#DLM1704652) (which relates to the decompilation of computer programs):
 - (p) [section 80B](#DLM1704654) (which relates to copying or adapting computer programs if necessary for lawful use):
 - (q) [section 81A](#DLM1704667) (which relates to copying sound recordings for private and domestic use):
@@ -2847,6 +2947,7 @@ Copyright, Designs and Patents Act 1988 ss 32(5), 35(3), 36(5) (UK)
 <details><summary>Amendment history</summary>
 
 - Section 93(2): substituted, on 31 October 2008, by [section 54](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122659) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 93(2)(n): replaced, on 4 January 2020, by [section 6](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110876) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 
 </details>
 
@@ -9441,7 +9542,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) prescribing a body as a judicial body for the purposes of this Act:
 - (b) prescribing classes of libraries for the purposes of [section 50](#DLM345976):
 - (c) prescribing institutions for the purposes of [section 117](#DLM346280):
-- (d) prescribing bodies for the purposes of [section 69](#DLM346211) or [section 72](#DLM346214) or [section 89](#DLM346235) or [section 90](#DLM346236) or [section 185](#DLM346842) or [section 190](#DLM346848) or [section 191](#DLM346849):
+- (d) prescribing bodies for the purposes of [section 72](#DLM346214), [89](#DLM346235), [90](#DLM346236), [185](#DLM346842), [190](#DLM346848), or [191](#DLM346849):
 - (e) prescribing classes of communication works for the purposes of [section 90](#DLM346236) or [section 191](#DLM346849):
 - (ea) prescribing the form of a notice of infringement for the purposes of [section 92D](#DLM1705000):
 - (eb) prescribing the form, content, procedures, requirements, and any other matters relating to infringement notices:
@@ -9489,6 +9590,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 234(d): replaced, on 4 January 2020, by [section 7](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110877) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 234(e): amended, on 31 October 2008, by [section 96(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 234(ea): inserted, on 31 October 2008, by [section 96(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 234(eb): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
@@ -10347,6 +10449,48 @@ In this subpart, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS303123"></a>
+
+## Part 3 Provisions relating to Copyright (Marrakesh Treaty Implementation) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 4 January 2020, by [section 8](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110885) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303121"></a>
+
+#### 51 Interpretation
+
+In this Part,—
+
+**commencement date** means the date on which this Part comes into force
+
+**former section 69** means section 69 as in force immediately before the commencement date
+
+**prescribed body** means a body declared in regulation 5 to be a prescribed body for the purposes of former section 69
+
+**regulation 5** means regulation 5 of the Copyright (General Matters) Regulations 1995 as in force immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 51: inserted, on 4 January 2020, by [section 8](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110885) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
+<a id="LMS303122"></a>
+
+#### 52 Braille or otherwise modified copies made under former section 69 treated as if made under Act as amended
+
+A copy or an adaptation made or communicated by a prescribed body before the commencement date in compliance with the conditions of the former section 69 is to be treated on and after the commencement date as an accessible format copy that was made or provided in compliance with [sections 69A](#LMS303111) and [69B](#LMS303127).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 52: inserted, on 4 January 2020, by [section 8](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110885) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+
+</details>
+
 <a id="DLM347405"></a>
 
 ## Schedule 2 Enactments amended
@@ -10524,6 +10668,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43): [Part 1](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110886)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 2](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374138)
 
