@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 9 January 2020
 
 Anand Satyanand, Governor-General
 
@@ -110,7 +110,11 @@ In these regulations, unless the context otherwise requires,—
 
 **recognised qualification** means,—
 
-- (a) in relation to a licensed service that is teacher led, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+- (a) in relation to a licensed service that is teacher led and the requirement under [regulation 44(1)(a)](#DLM1412611) and item 1 of [Schedule 1](#DLM1412635) that a person responsible for a licensed service must hold a recognised qualification,—
+  - (i) for a person responsible at a licensed centre that is teacher led, a primary or early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+  - (ii) for a person responsible at a licensed hospital-based education and care service, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+  - (iii) for a person responsible at a licensed home-based education and care service, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+- (ab) in relation to a licensed service recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) and the requirement under regulation 44(1)(a) and item 2 of [Schedule 1](#DLM1412635) that 50% of required staff must hold a recognised qualification, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
 - (b) in relation to any other licensed service or any other licensed service of a kind specified by the Secretary, a qualification held by an adult providing education and care as part of that service which is recognised by the Secretary as a qualification for this purpose by notice in the *Gazette*
 
 **Secretary** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
@@ -128,7 +132,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **person responsible** paragraph (b): amended, on 1 July 2011, by [regulation 4(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **person responsible** paragraph (b)(i): amended, on 1 July 2011, by [regulation 4(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **person responsible** paragraph (b)(ii): amended, on 1 July 2011, by [regulation 4(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
-- Regulation 3 **recognised qualification** paragraph (a): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Regulation 3 **recognised qualification** paragraph (a): replaced, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
+- Regulation 3 **recognised qualification** paragraph (ab): inserted, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
 - Regulation 3 **supervisor**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -625,7 +630,7 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25: substituted, on 24 September 2009, by [regulation 4(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284419) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
+- Regulation 25: substituted, on 24 September 2009, by [regulation 4(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284426) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
 
 </details>
 
@@ -1007,7 +1012,8 @@ This subpart applies to each licensed service provider.
 
 - (a) 1 member of the required staff of a teacher led early childhood service who is enrolled in a course of study that, if passed, will result in the award of a recognised qualification within 12 months may be counted as holding a recognised qualification:
 - (b) a person who holds a recognised qualification and is rostered to work at more than 1 early childhood service may be counted as a member of the required staff at no more than 2 early childhood services to which the qualification requirements apply:
-- (c) if the application of Schedule 1 results in a number of required staff who must hold a recognised qualification that is less than a whole number, the number must be rounded up to the next whole number.
+- (c) if the application of Schedule 1 results in a number of required staff who must hold a recognised qualification that is less than a whole number, the number must be rounded up to the next whole number:
+- (d) a person responsible may be counted for the 50% requirement if they hold an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes.
 
 (4) In this regulation and in [Schedule 1](#DLM1412635),—
 
@@ -1027,6 +1033,7 @@ This subpart applies to each licensed service provider.
 <details><summary>Amendment history</summary>
 
 - Regulation 44(1)(d): substituted, on 1 July 2011, by [regulation 13](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773542) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 44(3)(d): inserted, on 9 January 2020, by [regulation 5](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288082) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
 - Regulation 44(4) **excluded service** paragraph (b): revoked, on 1 February 2009, by [regulation 22](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808325) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1302,10 +1309,11 @@ The service provider for a licensed hospital-based education and care service mu
 | --- | --- |
 | **Service** | **Requirement** |
 | All services | Person responsible must hold recognised qualification |
-| All services recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) | 50% of required staff (including person responsible) must hold recognised qualification |
+| All services recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) | 50% of required staff must hold recognised qualification |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 9 January 2020, by [regulation 6](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288083) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
 - Schedule 1: amended, on 1 February 2009, by [regulation 26](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808330) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1524,7 +1532,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
+[Education (Early Childhood Services) Amendment Regulations 2019](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288074) (LI 2019/306)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
