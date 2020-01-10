@@ -10,7 +10,21 @@ gazetted: "2018-11-07"
 
 # Fisheries (Seabird Mitigation Measures—Surface Longlines) Circular 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/213/en/2018-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/213-fisheries-seabird-mitigation-measuressurface-longlines-circular-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/213/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 January 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This circular is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Seabird Mitigation Measures—Surface Longlines) Circular 2018: revoked, on 10 January 2020, by clause 10 of the Fisheries (Seabird Mitigation Measures—Surface Longlines) Circular 2019 (*Gazette* 2019-go5782).
+
+</details>
 
 This circular is issued by the Manager, Offshore Fisheries Team, of the Ministry for Primary Industries under [regulation 58A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78013) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406), after complying with the requirements of regulation 58A(2) of those regulations.
 
@@ -180,4 +194,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 7 November 2018.
 
-This circular is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Seabird Mitigation Measures—Surface Longlines) Circular 2018 that incorporates all the amendments to that circular as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Fisheries (Seabird Mitigation Measures—Surface Longlines) Circular 2019 (*Gazette* 2019-go5782): clause 10
