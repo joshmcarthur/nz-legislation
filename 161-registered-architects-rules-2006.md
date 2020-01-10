@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 10 January 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 67](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344071) of the Registered Architects Act 2005, the New Zealand Registered Architects' Board makes the following rules.
+Pursuant to [section 67](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344071) of the [Registered Architects Act 2005](../../../act/public/2005/38-registered-architects-act-2005.md#DLM343165), the New Zealand Registered Architects' Board makes the following rules.
 
 **Rules**
 
@@ -65,7 +65,7 @@ These rules come into force on 1 July 2006.
 
 **evaluator** means an evaluator appointed under [Part 5](#DLM388975)
 
-**investigating committee** means an investigating committee appointed under [Part 5](#DLM388975)
+**investigating panel** means an investigating panel appointed under [Part 5](#DLM388975)
 
 **meeting method** means meeting—
 
@@ -101,6 +101,8 @@ These rules come into force on 1 July 2006.
 - Rule 3(1) **building code**: inserted, on 1 July 2015, by [rule 4(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **complaints officer**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **disciplinary committee**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 3(1) **investigating committee**: revoked, on 10 January 2020, by [rule 4(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292387) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 3(1) **investigating panel**: inserted, on 10 January 2020, by [rule 4(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292387) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 - Rule 3(1) **practice area**: inserted, on 1 July 2015, by [rule 4(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
@@ -227,7 +229,7 @@ An applicant, other than an applicant to whom [rule 10](#DLM388480) applies, mus
 - (a) evidence of the following (if applicable):
   - (i) academic and other relevant qualifications; and
   - (ii) current registration on other registered architect registers; and
-  - (iia) previous registration as a registered architect or as an architect in New Zealand under the [Act](../../../act/public/2005/38-registered-architects-act-2005.md#DLM343165) or the Architects Act 1963; and
+  - (iia) previous registration as a registered architect or as an architect in New Zealand under the Act or the Architects Act 1963; and
   - (iii) results from other relevant competency assessments; and
   - (iv) professional development activities undertaken; and
 - (b) a chronological summary of the applicant's work history and other practical experience (including a description of previous employment positions and architectural activities) prior to, and subsequent to, completing his or her academic or other relevant qualifications; and
@@ -1115,7 +1117,7 @@ A registered architect who owns, manages, or controls a practice must ensure tha
 
 (2) If subclause (1) applies, the Board may—
 
-- (a) decide whether or not to refer the matter to an investigating committee in accordance with [rules 61 to 64](#DLM388955) (other than notifying the complainant under [rule 64(1)(a) and (c))](#DLM388958) as if it were a complaint; or
+- (a) decide whether or not to refer the matter to an investigating panel in accordance with [rules 61 to 64](#DLM388955) (other than notifying the complainant under [rule 64(1)(a) and (c))](#DLM388958) as if it were a complaint; or
 - (b) if a complaint on the matter has already been made, continue to inquire into the matter even if the complaint is subsequently withdrawn.
 
 (3) A reference in these rules to the person complained about must be read, in the case of an inquiry, as a reference to the person who is the subject of the inquiry.
@@ -1123,6 +1125,7 @@ A registered architect who owns, manages, or controls a practice must ensure tha
 <details><summary>Amendment history</summary>
 
 - Rule 60: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 60(2)(a): amended, on 10 January 2020, by [rule 5](../2019/317-registered-architects-amendment-rules-2019.md#LMS292388) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1136,24 +1139,26 @@ A registered architect who owns, manages, or controls a practice must ensure tha
 
 <a id="DLM388955"></a>
 
-#### 61 Board must decide whether to refer complaint to investigating committee
+#### 61 Board must decide whether to refer complaint to investigating panel
 
 The Board must, as soon as practicable after receiving a complaint,—
 
-- (a) refer the complaint to an investigating committee; or
+- (a) refer the complaint to an investigating panel; or
 - (b) dismiss the complaint on a ground in [rule 62](#DLM388956).
 
 <details><summary>Amendment history</summary>
 
 - Rule 61: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 61 heading: amended, on 10 January 2020, by [rule 6(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292389) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 61(a): amended, on 10 January 2020, by [rule 6(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292389) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388956"></a>
 
-#### 62 Grounds for not referring complaint to investigating committee
+#### 62 Grounds for not referring complaint to investigating panel
 
-The Board may dismiss a complaint without referring it to an investigating committee if—
+The Board may dismiss a complaint without referring it to an investigating panel if—
 
 - (a) the Board has received a prior complaint on the same subject matter and has already dealt with, or is dealing with, that prior complaint under these rules; or
 - (b) the Board considers that it does not have jurisdiction to determine the complaint under the Act or these rules.
@@ -1161,12 +1166,14 @@ The Board may dismiss a complaint without referring it to an investigating commi
 <details><summary>Amendment history</summary>
 
 - Rule 62: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 62 heading: amended, on 10 January 2020, by [rule 7(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292390) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 62: amended, on 10 January 2020, by [rule 7(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292390) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388957"></a>
 
-#### 63 Way in which decision on whether to refer complaint to investigating committee must be made
+#### 63 Way in which decision on whether to refer complaint to investigating panel must be made
 
 The Board’s decision under [rule 61](#DLM388955) must be made in the following way:
 
@@ -1177,6 +1184,7 @@ The Board’s decision under [rule 61](#DLM388955) must be made in the following
 <details><summary>Amendment history</summary>
 
 - Rule 63: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 63 heading: amended, on 10 January 2020, by [rule 8](../2019/317-registered-architects-amendment-rules-2019.md#LMS292391) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1187,9 +1195,9 @@ The Board’s decision under [rule 61](#DLM388955) must be made in the following
 (1) The Board must—
 
 - (a) notify the complainant and the person complained about of the decision under [rule 61](#DLM388955) and the reasons for that decision; and
-- (b) if that decision is to refer the complaint to an investigating committee,—
-  - (i) appoint that committee under [rule 90](#DLM388990) and refer the complaint to that committee; and
-  - (ii) give the person complained about an opportunity to respond to that committee (*see* [rule 65](#DLM388960)); and
+- (b) if that decision is to refer the complaint to an investigating panel,—
+  - (i) appoint that panel under [rule 90](#DLM388990) and refer the complaint to that panel; and
+  - (ii) give the person complained about an opportunity to respond to that panel (*see* [rule 65](#DLM388960)); and
 - (c) if that decision is to dismiss the complaint, notify the person complained about of the general nature of the complaint.
 
 (2) Subclause (1) does not require the Board to notify the person complained about if the Board considers that it has no jurisdiction to determine the complaint.
@@ -1197,6 +1205,9 @@ The Board’s decision under [rule 61](#DLM388955) must be made in the following
 <details><summary>Amendment history</summary>
 
 - Rule 64: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 64(1)(b): amended, on 10 January 2020, by [rule 9(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292392) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 64(1)(b)(i): amended, on 10 January 2020, by [rule 9(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292392) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 64(1)(b)(ii): amended, on 10 January 2020, by [rule 9(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292392) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1204,60 +1215,144 @@ The Board’s decision under [rule 61](#DLM388955) must be made in the following
 
 #### 65 Board must give person complained about opportunity to respond
 
-As soon as practicable after deciding to refer a complaint or an inquiry to an investigating committee, the Board must—
+As soon as practicable after deciding to refer a complaint or an inquiry to an investigating panel, the Board must—
 
 - (a) send details of the complaint or inquiry to the person complained about; and
-- (b) invite him or her to make a written submission on the matter to the investigating committee within a specified period (which must be at least 20 working days); and
-- (c) advise him or her that this may be the only opportunity to respond on the matter before (and if the matter proceeds to) a disciplinary hearing.
+- (b) invite the person complained about to make a written submission on the matter to the investigating panel within a specified period (which must be at least 20 working days); and
+- (c) advise the person complained about that this may be the only opportunity to respond on the matter before the Board determines the matter.
 
 <details><summary>Amendment history</summary>
 
 - Rule 65: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 65: amended, on 10 January 2020, by [rule 10(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292393) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 65(b): amended, on 10 January 2020, by [rule 10(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292393) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 65(b): amended, on 10 January 2020, by [rule 10(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292393) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 65(c): replaced, on 10 January 2020, by [rule 10(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292393) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
-### Investigating committee
+### Investigating panel
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Heading: replaced, on 10 January 2020, by [rule 11](../2019/317-registered-architects-amendment-rules-2019.md#LMS292395) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388961"></a>
 
-#### 66 Investigating committee must investigate and report on complaint or inquiry
+#### 66 Investigating panel must investigate and report on complaint or inquiry
 
-(1) An investigating committee must, as soon as practicable after receiving a complaint or an inquiry,—
+(1) An investigating panel must, as soon as practicable after receiving a complaint or an inquiry,—
 
 - (a) investigate and prepare a written report on the matter; and
 - (b) provide that report to the Board.
 
-(2) An investigating committee may include in its report on a complaint or an inquiry a recommendation to the Board to refer the matter to a disciplinary hearing or to dismiss the matter on a ground in [rule 69](#DLM388964).
+(2) An investigating panel may include in its report on a complaint or an inquiry a recommendation to the Board to—
+
+- (a) decide there are grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (b) decide there are no grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (c) dismiss the matter on a ground in [rule 69](#DLM388964).
+
+(3) An investigating panel must send a copy of its report to the complainant and the person complained about.
+
+(4) When sending a copy of the report to the person complained about, the panel must advise that person in writing of the right to request a disciplinary hearing and the date by which the request must be made (*see* [rule 67A](#LMS304015)).
 
 <details><summary>Amendment history</summary>
 
 - Rule 66: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 66 heading: amended, on 10 January 2020, by [rule 12(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292396) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 66(1): amended, on 10 January 2020, by [rule 12(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292396) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 66(2): replaced, on 10 January 2020, by [rule 12(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292396) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 66(3): inserted, on 10 January 2020, by [rule 12(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292396) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 66(4): inserted, on 10 January 2020, by [rule 12(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292396) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388962"></a>
 
-#### 67 Powers of investigating committee
+#### 67 Powers of investigating panel
 
-An investigating committee may—
+An investigating panel may—
 
 - (a) make, or appoint a person to make, any preliminary inquiries it considers necessary:
-- (b) engage counsel to advise the committee on matters of law, procedure, and evidence:
-- (c) request the person complained about or the complainant to provide to the committee, within a specified period of at least 20 working days that the committee thinks fit, any document, thing, or information that is in the possession or control of the person and that, in the opinion of the committee, is relevant to the investigation:
+- (b) engage counsel to advise the panel on matters of law, procedure, and evidence:
+- (c) request the person complained about or the complainant to provide to the panel, within a specified period of at least 20 working days that the panel thinks fit, any document, thing, or information that is in the possession or control of the person and that, in the opinion of the panel, is relevant to the investigation:
 - (d) take copies of any documents provided to it:
-- (e) receive any evidence that the committee thinks fit:
+- (da) request the person complained about or the complainant to attend a meeting of the panel, at that person’s own cost, on at least 20 working days’ notice:
+- (e) receive any evidence that the panel thinks fit:
 - (f) if satisfied it is in a position to do so, prepare its report on the papers:
-- (g) on the application of the person complained about, extend the period of time under [rule 65(b)](#DLM388960) for making a written submission (at the committee’s sole discretion, to be exercised reasonably).
+- (g) on the application of the person complained about, extend the period of time under [rule 65(b)](#DLM388960) for making a written submission (at the panel’s sole discretion, to be exercised reasonably).
 
 <details><summary>Amendment history</summary>
 
 - Rule 67: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 67 heading: amended, on 10 January 2020, by [rule 13(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67: amended, on 10 January 2020, by [rule 13(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67(b): amended, on 10 January 2020, by [rule 13(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67(c): amended, on 10 January 2020, by [rule 13(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67(da): inserted, on 10 January 2020, by [rule 13(4)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67(e): amended, on 10 January 2020, by [rule 13(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 67(g): amended, on 10 January 2020, by [rule 13(5)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292397) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+### Right to request disciplinary hearing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 January 2020, by [rule 14](../2019/317-registered-architects-amendment-rules-2019.md#LMS292403) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304015"></a>
+
+#### 67A Person complained about may request disciplinary hearing
+
+(1) The person complained about may request a disciplinary hearing at any time within the required period.
+
+(2) The request must be made to the Board in writing.
+
+(3) The **required period** is the period—
+
+- (a) starting on the day on which the person complained about receives a copy of the investigating panel’s report under [rule 66](#DLM388961); and
+- (b) ending on the day that is 20 working days after the date of the Board’s notice under [rule 71](#DLM388966).
+
+<details><summary>Amendment history</summary>
+
+- Rule 67A: inserted, on 10 January 2020, by [rule 14](../2019/317-registered-architects-amendment-rules-2019.md#LMS292403) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304017"></a>
+
+#### 67B Effect of request for disciplinary hearing
+
+(1) If the Board receives a request for a disciplinary hearing within the required period,—
+
+- (a) the Board must refer the matter to a disciplinary hearing in accordance with [rule 72](#DLM388968); and
+- (b) any decision in relation to the matter made by the Board under [rule 68](#DLM388963) is treated as if it had not been made; and
+- (c) if the Board has not yet made a decision under [rule 68](#DLM388963), rule 68 ceases to apply.
+
+(2) This rule is subject to [rule 67C](#LMS304019).
+
+<details><summary>Amendment history</summary>
+
+- Rule 67B: inserted, on 10 January 2020, by [rule 14](../2019/317-registered-architects-amendment-rules-2019.md#LMS292403) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304019"></a>
+
+#### 67C Board may refuse request for disciplinary hearing if decision reversed
+
+(1) The Board may reverse its decision under [rule 68(1)(a)](#DLM388963) in accordance with [rule 71A](#DLM7516603), despite [rule 67B(1)(b)](#LMS304017).
+
+(2) A request for a disciplinary hearing may be refused if the Board reverses its decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 67C: inserted, on 10 January 2020, by [rule 14](../2019/317-registered-architects-amendment-rules-2019.md#LMS292403) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1271,38 +1366,39 @@ An investigating committee may—
 
 <a id="DLM388963"></a>
 
-#### 68 Board must consider report and decide whether to refer complaint or inquiry to disciplinary hearing
+#### 68 Board must consider report and determine complaint
 
-The Board must, as soon as practicable after receiving an investigating committee’s report on a complaint or an inquiry, consider the report and—
+(1) The Board must consider the investigating panel’s report and, as soon as practicable after receiving the report,—
 
-- (a) refer the matter to a disciplinary hearing; or
-- (b) dismiss the matter on a ground in [rule 69](#DLM388964).
+- (a) decide there are grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (b) decide there are no grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (c) dismiss the matter on a ground in [rule 69](#DLM388964).
+
+(2) Despite subclause (1), the Board may delay making a decision until the outcome is known of any other legal proceedings that may affect its decision.
 
 <details><summary>Amendment history</summary>
 
-- Rule 68: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 68: replaced, on 10 January 2020, by [rule 15](../2019/317-registered-architects-amendment-rules-2019.md#LMS292406) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388964"></a>
 
-#### 69 Grounds for not referring complaint or inquiry to disciplinary hearing
+#### 69 Grounds on which complaint or inquiry may be dismissed
 
-The Board may dismiss a complaint or an inquiry without referring it to a disciplinary hearing if—
+The Board may dismiss a complaint or an inquiry if—
 
-- (a) there is no applicable ground of discipline under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
-- (ab) there is no real prospect of the Board, at a disciplinary hearing, being satisfied that there are grounds under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act for disciplining the person complained about; or
+- (a) there is no applicable basis for discipline under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
 - (b) the subject matter is trivial; or
 - (c) the matter is insufficiently grave to warrant further investigation; or
 - (d) the complaint is frivolous or vexatious or is not made in good faith; or
 - (e) the complainant does not wish action to be taken or continued; or
 - (f) the complainant does not have a sufficient personal interest in the subject matter of the complaint; or
-- (g) a disciplinary hearing is no longer practicable or desirable given the time that has elapsed since the matter giving rise to the complaint or inquiry arose.
+- (g) it is no longer practicable or desirable to determine the matter given the time that has elapsed since the matter giving rise to the complaint or inquiry arose.
 
 <details><summary>Amendment history</summary>
 
-- Rule 69: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
-- Rule 69(ab): inserted, on 15 December 2017, by [rule 6](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511128) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+- Rule 69: replaced, on 10 January 2020, by [rule 15](../2019/317-registered-architects-amendment-rules-2019.md#LMS292406) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1310,28 +1406,25 @@ The Board may dismiss a complaint or an inquiry without referring it to a discip
 
 #### 70 Way in which decision on whether to refer complaint or inquiry to disciplinary hearing must be made
 
-The Board must make its decision under [rule 68](#DLM388963) as soon as practicable, but may delay making its decision until the outcome is known of any other legal proceedings that may affect its decision.
-
 <details><summary>Amendment history</summary>
 
-- Rule 70: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 70: revoked, on 10 January 2020, by [rule 16](../2019/317-registered-architects-amendment-rules-2019.md#LMS292407) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM388966"></a>
 
-#### 71 Board must notify and implement decision
+#### 71 Board must notify decision
 
-(1) The Board must—
+(1) The Board must notify the complainant, the person complained about, and the panel of the decision or dismissal under [rule 68](#DLM388963) and the reasons for the decision or dismissal.
 
-- (a) notify the complainant and the person complained about of the decision under [rule 68](#DLM388963) and the reasons for the decision; and
-- (b) send a copy of the investigating committee’s report to the complainant and the person complained about.
-
-(2) If the decision under [rule 68](#DLM388963) is to refer the matter to a disciplinary hearing, the Board must, as soon as practicable after that decision is made, set the date, time, and place for that hearing.
+(2) If the Board decides under [rule 68(1)(a)](#DLM388963) that there are grounds for disciplining the person complained about, the notice to the person complained about must include a reminder about that person’s right to request a disciplinary hearing and the date by which the request must be made.
 
 <details><summary>Amendment history</summary>
 
-- Rule 71: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 71: replaced, on 10 January 2020, by [rule 17](../2019/317-registered-architects-amendment-rules-2019.md#LMS292409) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1339,18 +1432,105 @@ The Board must make its decision under [rule 68](#DLM388963) as soon as practica
 
 #### 71A Board may reverse decision in certain circumstances
 
-(1) The Board may reverse its decision under [rule 68(a)](#DLM388963) to refer a matter to a disciplinary hearing at any time before the hearing starts.
+(1) The Board may reverse its decision under [rule 68(1)(a)](#DLM388963) at any time before it makes a penalty determination under [rule 71E](#LMS304132).
 
-(2) The Board may reverse its decision only if the Board is satisfied that,—
+(2) The Board may reverse its decision only if the Board is satisfied that—
 
-- (a) after the Board made its decision under [rule 68](#DLM388963),—
-  - (i) evidence became available to the Board that was not available to it when it made its decision; or
+- (a) after the Board made its decision under [rule 68(1)(a)](#DLM388963)—
+  - (i) evidence became available to the Board that was not available when it made its decision; or
   - (ii) circumstances relevant to the decision changed; and
-- (b) had that evidence been available, or had the new circumstances existed, at the time the Board made its decision, the Board would have been justified in dismissing the matter on a ground in [rule 69](#DLM388964) (as in force at the time of the Board’s decision).
+- (b) had that evidence been available, or had the new circumstances existed, at the time the Board made its decision, the Board would have been justified in making a decision under [rule 68(1)(b)](#DLM388963) or dismissing the matter under rule 68(1)(c) (each as in force at the time of the Board’s decision).
+
+(3) If the Board reverses its decision, it must notify the complainant, the person complained about, and the panel of the reversal and the reasons for the reversal.
 
 <details><summary>Amendment history</summary>
 
-- Rule 71A: inserted, on 15 December 2017, by [rule 7](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511129) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+- Rule 71A: replaced, on 10 January 2020, by [rule 18](../2019/317-registered-architects-amendment-rules-2019.md#LMS292411) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+### Determination of penalty
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304082"></a>
+
+#### 71B Application of rules 71C to 71F
+
+(1) [Rules 71C to 71F](#LMS304084) apply if the Board decides under [rule 68(1)(a)](#DLM388963) that there are grounds for disciplining the person complained about.
+
+(2) However, if a request for a disciplinary hearing is received within the required period, [rule 67B](#LMS304017) applies instead.
+
+<details><summary>Amendment history</summary>
+
+- Rule 71B: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304084"></a>
+
+#### 71C Investigating panel report on penalty
+
+The investigating panel must, as soon as practicable after receiving notice under [rule 71](#DLM388966), provide a report to the Board with the panel’s recommendations on—
+
+- (a) what penalty (if any) to impose under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act; and
+- (b) whether the Board should use its power under [section 26(4)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to order that the person complained about must pay costs and expenses of, and incidental to, the inquiry by the Board; and
+- (c) whether the Board should use its power under [section 26(5)(b)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to publicly notify any action taken.
+
+<details><summary>Amendment history</summary>
+
+- Rule 71C: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304130"></a>
+
+#### 71D Board must invite submissions on penalty
+
+(1) The Board must, before making a decision under [rule 71E](#LMS304132), invite the person complained about and the complainant to make a written submission to the Board, within a specified period (which must be at least 20 working days), setting out their opinion on—
+
+- (a) any penalty under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act that the Board should or should not impose, and the reasons why; and
+- (b) the use of the Board’s power under [section 26(4)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to order that the person complained about must pay costs and expenses of, and incidental to, the inquiry by the Board; and
+- (c) the use of the Board’s power under [section 26(5)(b)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to publicly notify any action taken.
+
+(2) At the same time as it invites submissions, the Board must provide a copy of the investigating panel’s report under [rule 71C](#LMS304084) to the complainant and the person complained about.
+
+<details><summary>Amendment history</summary>
+
+- Rule 71D: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304132"></a>
+
+#### 71E Board must consider report and determine penalty
+
+The Board must consider the investigating panel’s report under [rule 71C](#LMS304084) and, as soon as practicable after receiving the report, decide what penalty (if any) to impose under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 71E: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
+<a id="LMS304145"></a>
+
+#### 71F Board must notify and implement decision
+
+(1) The Board must, as soon as practicable after making a decision under [rule 71E](#LMS304132),—
+
+- (a) notify the complainant and the person complained about of the Board’s decision; and
+- (b) implement any part of a decision that requires actions by the Board.
+
+(2) However, the Board must not implement an action taken under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act until the expiry of a period of at least 20 working days after notifying the person complained about of the Board’s decision under [rule 71E](#LMS304132).
+
+<details><summary>Amendment history</summary>
+
+- Rule 71F: inserted, on 10 January 2020, by [rule 19](../2019/317-registered-architects-amendment-rules-2019.md#LMS292418) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1366,14 +1546,18 @@ The Board must make its decision under [rule 68](#DLM388963) as soon as practica
 
 #### 72 Board must determine complaint or inquiry referred to disciplinary hearing
 
-The Board must, as soon as practicable after a complaint or an inquiry is referred to a disciplinary hearing, hold that hearing and decide—
+(1) The Board must, as soon as practicable after receiving a request for a disciplinary hearing under [rule 67A](#LMS304015), hold that hearing and decide—
 
 - (a) whether or not there are grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; and
 - (b) if so, what penalty (if any) to impose under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act.
 
+(2) But *see* [rule 67C](#LMS304019) (which allows a request for a disciplinary hearing to be refused if the Board’s decision is reversed).
+
 <details><summary>Amendment history</summary>
 
 - Rule 72: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 72(1): amended, on 10 January 2020, by [rule 20(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292419) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 72(2): inserted, on 10 January 2020, by [rule 20(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292419) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1443,7 +1627,7 @@ The Board must, as soon as practicable after a complaint or an inquiry is referr
 
 (1) The Board’s decision under [rule 72(a)](#DLM388968) must be made in the following way:
 
-- (a) the Board must first consider the investigating committee’s report and the relevant facts and evidence presented at or to the disciplinary hearing; and
+- (a) the Board must first consider the investigating panel’s reports and the relevant facts and evidence presented at or to the disciplinary hearing; and
 - (b) the Board must make its decision as soon as practicable, but may delay making the decision until the outcome is known of any other legal proceedings that may affect that decision.
 
 (2) If the Board’s decision under [rule 72(a)](#DLM388968) is to be resolved at a meeting of the Board,—
@@ -1454,6 +1638,7 @@ The Board must, as soon as practicable after a complaint or an inquiry is referr
 <details><summary>Amendment history</summary>
 
 - Rule 76: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 76(1)(a): amended, on 10 January 2020, by [rule 21](../2019/317-registered-architects-amendment-rules-2019.md#LMS292420) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1507,7 +1692,7 @@ The Board must, before making a decision under [rule 72(b)](#DLM388968), invite 
 - (c) competency assessment reviewers appointed under [rule 86](#DLM388985):
 - (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
-- (f) investigating committees appointed under [rule 90](#DLM388990).
+- (f) investigating panels appointed under [rule 90](#DLM388990).
 - (g) *\[Revoked\]*
 
 (2) This rule does not limit [clause 33](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344347) of Schedule 1 of the Act.
@@ -1516,6 +1701,7 @@ The Board must, before making a decision under [rule 72(b)](#DLM388968), invite 
 
 - Rule 79(1)(d): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 79(1)(e): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 79(1)(f): amended, on 10 January 2020, by [rule 22](../2019/317-registered-architects-amendment-rules-2019.md#LMS292421) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 - Rule 79(1)(g): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
 </details>
@@ -1635,51 +1821,59 @@ The fact that the rules give a function, duty, or power to a person does not pre
 
 *\[Revoked\]*
 
-### Investigating committees
+### Investigating panels
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 May 2015, by [rule 12](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482000) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Heading: replaced, on 10 January 2020, by [rule 23](../2019/317-registered-architects-amendment-rules-2019.md#LMS292423) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM388990"></a>
 
-#### 90 Appointment of investigating committee
+#### 90 Appointment of investigating panel
 
-(1) The Board may appoint, for a particular case or class of cases, an investigating committee consisting of 3 or more persons, of whom at least—
+(1) The Board may appoint, for a particular case or class of cases, an investigating panel consisting of 3 or more persons, of whom—
 
-- (a) 1 person is a registered architect; and
-- (b) 1 person is not a registered architect (and is acting as a representative of consumer interests); and
-- (c) 2 persons are Board members; and
-- (d) 1 person is not a Board member.
+- (a) at least 1 person is a registered architect; and
+- (b) at least 1 person is not a registered architect (and is acting as a representative of consumer interests); and
+- (c) no more than 2 persons are Board members.
 
-(2) The Board, in appointing a person to an investigating committee for a case or class of cases, must have regard to—
+(2) The Board, in appointing a person to an investigating panel for a case or class of cases, must have regard to—
 
 - (a) the extent of the person’s experience in, and knowledge of, architecture and the building industry; and
 - (b) the extent of the person’s experience in competency assessments; and
 - (c) the extent of the person’s experience in hearing complaints relating to architecture or other professions; and
 - (d) any other qualifications or experience that the Board considers relevant to the case or class of cases.
 
-(3) In appointing a person to an investigating committee for a case or class of cases, the Board must endeavour to select a person who does not have a conflict of interest in relation to the case or class of cases.
+(3) In appointing a person to an investigating panel for a case or class of cases, the Board must endeavour to select a person who does not have a conflict of interest in relation to the case or class of cases.
 
 <details><summary>Amendment history</summary>
 
 - Rule 90: replaced, on 29 May 2015, by [rule 13](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482002) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 90 heading: amended, on 10 January 2020, by [rule 24(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292424) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90(1): replaced, on 10 January 2020, by [rule 24(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292424) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90(2): amended, on 10 January 2020, by [rule 24(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292424) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90(3): amended, on 10 January 2020, by [rule 24(4)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292424) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
 <a id="DLM6496375"></a>
 
-#### 90A Procedures of investigating committee
+#### 90A Procedures of investigating panel
 
-(1) A decision of an investigating committee is made if it is agreed to by a majority of the members of the committee.
+(1) A decision of an investigating panel is made if it is agreed to by a majority of the members of the panel.
 
-(2) However, if the members of an investigating committee are equally divided in opinion on whether to include a recommendation, under [rule 66(2)](#DLM388961), that the Board dismiss the matter on a ground in [rule 69](#DLM388964), the decision of those members agreeing to include that recommendation is the decision of the committee.
+(2) However, if the members of an investigating panel are equally divided in opinion on whether to include a recommendation, under [rule 66(2)](#DLM388961), that the Board dismiss the matter on a ground in [rule 69](#DLM388964), the decision of those members agreeing to include that recommendation is the decision of the panel.
 
 <details><summary>Amendment history</summary>
 
 - Rule 90A: inserted, on 29 May 2015, by [rule 14](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482004) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 90A heading: amended, on 10 January 2020, by [rule 25(1)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292425) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90A(1): amended, on 10 January 2020, by [rule 25(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292425) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90A(1): amended, on 10 January 2020, by [rule 25(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292425) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90A(2): amended, on 10 January 2020, by [rule 25(2)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292425) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+- Rule 90A(2): amended, on 10 January 2020, by [rule 25(3)](../2019/317-registered-architects-amendment-rules-2019.md#LMS292425) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
 
 </details>
 
@@ -1848,6 +2042,26 @@ SR 2013/150 [r 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5
 
 </details>
 
+<a id="LMS304361"></a>
+
+#### 4 Provisions relating to Registered Architects Amendment Rules 2019
+
+**Interpretation**
+
+(1) In this clause, **2019 amendment rules** means the [Registered Architects Amendment Rules 2019](../2019/317-registered-architects-amendment-rules-2019.md#LMS292377).
+
+**Complaints and inquiries**
+
+(2) These rules, as in force immediately before the commencement of the 2019 amendment rules, continue to apply, and the rules as amended by the 2019 amendment rules do not apply, to every complaint received and inquiry commenced by the Board before the commencement of the 2019 amendment rules, and not considered or determined before that commencement.
+
+(3) These rules, as amended by the 2019 amendment rules, apply to every complaint received and inquiry commenced on or after the commencement of the 2019 amendment rules, regardless of whether the matter that is the subject of the complaint or inquiry occurred before, on, or after that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 10 January 2020, by [rule 26](../2019/317-registered-architects-amendment-rules-2019.md#LMS292428) of the Registered Architects Amendment Rules 2019 (LI 2019/317).
+
+</details>
+
 <a id="DLM388998"></a>
 
 ## Schedule 1 Information that must be contained in form for assessments
@@ -1930,6 +2144,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Registered Architects Amendment Rules 2019](../2019/317-registered-architects-amendment-rules-2019.md#LMS292377) (LI 2019/317)
 
 [Registered Architects Amendment Rules 2017](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511100) (LI 2017/297)
 
