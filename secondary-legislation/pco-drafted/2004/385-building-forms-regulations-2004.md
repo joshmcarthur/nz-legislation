@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 10 January 2020
 
 Silvia Cartwright, Governor-General
 
@@ -62,9 +62,16 @@ These regulations are the Building (Forms) Regulations 2004.
 
 <a id="DLM296483"></a>
 
-#### 4 Form of agreement between residential property developer and purchaser
+#### 4 Form of agreement between commercial on-seller and purchaser
 
-An agreement between a residential property developer and a purchaser of a household unit under [section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Act (which relates to a transfer without a code compliance certificate) must be in [form 1](#DLM1904104).
+An agreement between a commercial on-seller and a purchaser of a household unit under [section 362V(2)](../../../act/public/2004/72-building-act-2004.md#DLM6371151) of the Act (which relates to a transfer without a code compliance certificate) must be in [form 1](#DLM1904104).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 10 January 2020, by [regulation 4(1)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288895) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Regulation 4: amended, on 10 January 2020, by [regulation 4(2)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288895) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+
+</details>
 
 <a id="DLM296484"></a>
 
@@ -85,15 +92,17 @@ The forms specified in the first column of the following table must be used in r
 | [10](#DLM1904113) | [105](../../../act/public/2004/72-building-act-2004.md#DLM306866) | Compliance schedule statement |
 | [11](#DLM1904114) | [106](../../../act/public/2004/72-building-act-2004.md#DLM306867) | Application for amendment to compliance schedule |
 | [12](#DLM1904115) | [108](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Warrant of fitness |
-| [12A](#DLM1904116) | 108 | Certificate of compliance with inspection, maintenance, and reporting procedures |
+| [12A](#DLM1904116) | [108](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Certificate of compliance with inspection, maintenance, and reporting procedures |
 | [13](#DLM1904117) | [164](../../../act/public/2004/72-building-act-2004.md#DLM307354), [165](../../../act/public/2004/72-building-act-2004.md#DLM307355) | Notice to fix |
 | [14](#DLM1904118) | [178](../../../act/public/2004/72-building-act-2004.md#DLM307376) | Application for determination |
+| [14A](#LMS304574) | [178](../../../act/public/2004/72-building-act-2004.md#DLM307376) | Application for determination: decision relating to building affected by emergency |
 | [15](#DLM1904119) | [363A(1)](../../../act/public/2004/72-building-act-2004.md#DLM309001) | Application for certificate for public use |
-| [16](#DLM1904120) | 363A(3) | Certificate for public use |
+| [16](#DLM1904120) | [363A(3)](../../../act/public/2004/72-building-act-2004.md#DLM309001) | Certificate for public use |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5 table item 12A: inserted, on 31 March 2005, by [regulation 3](../2005/31-building-forms-amendment-regulations-2005.md#DLM313957) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Regulation 5 table item 14A: inserted, on 10 January 2020, by [regulation 5](../2019/309-building-forms-amendment-regulations-2019.md#LMS288897) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Regulation 5 table item 15: added, on 21 July 2005, by [regulation 3](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334360) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 - Regulation 5 table item 16: added, on 21 July 2005, by [regulation 3](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334360) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 
@@ -141,19 +150,25 @@ The forms specified in the first column of the following table must be used in r
 
 <a id="DLM1904103"></a>
 
-###### Part 1 Agreement between residential property developer and purchaser
+###### Part 1 Agreement between commercial on-seller and purchaser
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 10 January 2020, by [regulation 6(1)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+
+</details>
 
 <a id="DLM1904104"></a>
 
-### 1 Agreement between residential property developer and purchaser
+### 1 Agreement between commercial on-seller and purchaser
 
-[Section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007), Building Act 2004
+[Section 362V(2)](../../../act/public/2004/72-building-act-2004.md#DLM6371151), Building Act 2004
 
 |  |
 | --- |
 |  |
 |  |
-| **Information for purchasers**<br>- (1) Signing this form is optional.<br>- (2) You should take independent legal advice before signing this form.<br>- (3) Before signing this form, you should consider—<br>- (a) the effect that the absence of a code compliance certificate for the household unit may have on you; for example,—<br>- (i) will you be able to insure the household unit?<br>- (ii) will you be able to draw down mortgage finance for the purchase of the household unit?<br>- (iii) will you be able to sell the household unit?<br>- (b) whether you (instead of the developer) will have to pay a development contribution to obtain the code compliance certificate; and<br>- (c) the extent of the work required to obtain the code compliance certificate.<br>- (4) If you sign this form, then you must apply for a code compliance certificate for the household unit as soon as practicable after all building work to be carried out under the building consent for the household has been completed. |
+| **Information for purchasers**<br>- (1) Signing this form is optional.<br>- (2) You should take independent legal advice before signing this form.<br>- (3) Before signing this form, you should consider—<br>- (a) the effect that the absence of a code compliance certificate for the household unit may have on you; for example,—<br>- (i) will you be able to insure the household unit?<br>- (ii) will you be able to draw down mortgage finance for the purchase of the household unit?<br>- (iii) will you be able to sell the household unit?<br>- (b) whether you (instead of the commercial on-seller) will have to pay a development contribution to obtain the code compliance certificate; and<br>- (c) the extent of the work required to obtain the code compliance certificate.<br>- (4) If you sign this form, then you must apply for a code compliance certificate for the household unit as soon as practicable after all building work to be carried out under the building consent for the household has been completed. |
 |  |
 |  |
 
@@ -163,7 +178,7 @@ This agreement is made between—
 
 \[*insert full name and address*\]
 
-(**residential property developer**)
+(**commercial on-seller**)
 
 and
 
@@ -173,26 +188,26 @@ and
 
 (together the **parties**)
 
-The residential property developer and the purchaser have entered or intend to enter into a contract for the sale and purchase of \[*insert street address of household unit*\] (**household unit**) dated \[*insert date of contract, if any*\] (**contract**).
+The commercial on-seller and the purchaser have entered or intend to enter into a contract for the sale and purchase of \[*insert street address of household unit*\] (**household unit**) dated \[*insert date of contract, if any*\] (**contract**).
 
 ###### Background
 
 As at the date of this agreement, a building consent has been granted in relation to the household unit but a code compliance certificate has not been issued.
 
-[Section 364(1)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Building Act 2004 (**Act**) provides that a residential property developer commits an offence if that developer completes a sale of the household unit or allows the purchaser into possession of the household unit before a code compliance certificate has been issued for the household unit, unless the parties enter into an agreement in accordance with section 364(2) of the Act.
+[Section 362V(1)](../../../act/public/2004/72-building-act-2004.md#DLM6371151) of the Building Act 2004 (**Act**) provides that a commercial on-seller commits an offence if that commercial on-seller completes a sale of the household unit or allows the purchaser into possession of the household unit before a code compliance certificate has been issued for the household unit, unless the parties enter into an agreement in accordance with section 362V(2) of the Act.
 
-The parties wish to enter into this agreement under [section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Act to enable the residential property developer to complete a sale of the household unit or to allow the purchaser of the household unit to enter into possession of the household unit before a code compliance certificate has been issued in relation to the household unit.
+The parties wish to enter into this agreement under [section 362V(2)](../../../act/public/2004/72-building-act-2004.md#DLM6371151) of the Act to enable the commercial on-seller to complete a sale of the household unit or to allow the purchaser of the household unit to enter into possession of the household unit before a code compliance certificate has been issued in relation to the household unit.
 
 ###### Agreement
 
-- (1) In consideration of entering into the contract, the parties agree that the residential property developer may, before a code compliance certificate has been issued in relation to the household unit,—
+- (1) In consideration of entering into the contract, the parties agree that the commercial on-seller may, before a code compliance certificate has been issued in relation to the household unit,—
   - (\*(a) complete the sale of the household unit:
   - (\*(b) allow the purchaser to enter into possession of the household unit.
 - (2) If there is any conflict between this agreement and the contract, the provisions of this agreement prevail.
 
 |  |  |  |
 | --- | --- | --- |
-| Signed by the residential<br>property developer in the<br>presence of | ) <br>)<br>) | \_\_\_\_ <br>Signature of residential<br>property developer |
+| Signed by the commercial<br>on-seller in the<br>presence of | ) <br>)<br>) | \_\_\_\_ <br>Signature of commercial<br>on-seller |
 | \_\_\_\_ |  |  |
 | Witness signature |  |  |
 | \_\_\_\_ |  |  |
@@ -215,6 +230,10 @@ The parties wish to enter into this agreement under [section 364(2)](../../../ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(c)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(d)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Schedule Part 1 form 1: amended, on 21 July 2005, by [regulation 4](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334362) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 
 </details>
@@ -1876,16 +1895,6 @@ Mailing address:
 
 Phone number:
 
-Landline:
-
-Mobile:
-
-Daytime:
-
-After hours:
-
-Facsimile number:
-
 Email address:
 
 The applicant is:
@@ -1963,15 +1972,11 @@ I apply for a determination in relation to the following matter/s: \[*include, f
 
 The following applications have been made and are related to this application \[*give date of application and name of applicant*\]
 
-###### Hearing
-
-†I request that the chief executive hold a hearing on this application so that I may speak and present evidence.
-
-†I wish to give written/spoken evidence in te reo Māori.
-
 ###### Attachments
 
 The following documents are attached to this application: \[*list plans, specifications, other documents, and correspondence provided in support of this application*\]
+
+†I wish to give written/spoken evidence in te reo Māori.
 
 Signed by the applicant:
 
@@ -1987,8 +1992,130 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(4)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Schedule Part 2 form 14: amended, on 21 July 2005, by [regulation 6](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334365) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 - Schedule Part 2 form 14: amended, on 31 March 2005, by [regulation 4(6)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="LMS304574"></a>
+
+### 14A Application for determination: decision relating to building affected by emergency
+
+[Section 178](../../../act/public/2004/72-building-act-2004.md#DLM307376), Building Act 2004
+
+###### Applicant
+
+Name: \[*include preferred form of address, eg, Mr, Ms, Dr, if an individual*\]
+
+\*Contact person:
+
+Mailing address:
+
+Phone number:
+
+Email address:
+
+The applicant is:
+
+†The owner of the building
+
+†The territorial authority of the district in which the building is located
+
+†The building consent authority responsible for consenting to the building work
+
+†The licensed building practitioner concerned with the relevant building work
+
+†The owner of other property (as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004) affected by the building work \[*include details of the property so affected: street address and legal description and the provision of the building code that requires the property to be protected*\]
+
+†The regional authority of the region in which the dam is located
+
+†A person who has a direct interest in the matter for determination if that matter relates to the provision of access and facilities for persons with disabilities \[*state the nature of the direct interest*\]
+
+†A person or organisation who or that has a right or obligation under any other Act to give written notice to a territorial authority about Building Act matters \[*state details of the relevant right or obligation*\]
+
+†A responsible person (as defined in [section 133BB](../../../act/public/2004/72-building-act-2004.md#LMS297693) of the Building Act 2004, but not including the people specified in [section 177(6)](../../../act/public/2004/72-building-act-2004.md#DLM307374) of that Act)
+
+###### Other parties
+
+The other parties to this application are \[*state names and mailing addresses*\]:
+
+†The owner of the building
+
+†The territorial authority of the district in which the building is located
+
+†The building consent authority responsible for consenting to the building work
+
+†The licensed building practitioner concerned with the relevant building work
+
+†The regional authority of the region in which the dam is located
+
+†A person or organisation who or that has a right or obligation under any other Act to give written notice to a territorial authority about Building Act matters \[*give details of the relevant right or obligation*\]
+
+†A responsible person (as defined in [section 133BB](../../../act/public/2004/72-building-act-2004.md#LMS297693) of the Building Act 2004, but not including the people specified in [section 177(6)](../../../act/public/2004/72-building-act-2004.md#DLM307374) of that Act)
+
+Copies of this application have been sent to all the above-named parties.
+
+###### The †building/†dam
+
+Street address: \[*for structures that do not have a street address, state the nearest street intersection and the distance and direction from that intersection*\]
+
+Legal description of land where †building/†dam is located: \[*state legal description as at the date of application and, if the land is proposed to be subdivided, include details of relevant lot numbers and subdivision consent*\]
+
+†Building/†Dam name:
+
+Description of †building/†dam: \[*describe the building or dam, including, for example, its use, size, construction type, number of occupants*\]
+
+Current state of †building/†dam: \[*describe the state of the building, including, for example, how it has been affected by the emergency*\]
+
+Year first constructed:
+
+###### Matter for determination
+
+I apply for a determination in relation to the decision of the responsible person—
+
+- (†(a) to put in place measures to keep people at a safe distance or protect the †building/†dam under [section 133BS](../../../act/public/2004/72-building-act-2004.md#LMS297718) of the Building Act 2004:
+- (†(b) to place a sign or notice on a †building/†dam under [section 133BT](../../../act/public/2004/72-building-act-2004.md#LMS297719) of the Building Act 2004:
+- (†(c) to †carry out/†direct work in relation to a †building/†dam under [section 133BW](../../../act/public/2004/72-building-act-2004.md#LMS297723) of the Building Act 2004:
+- (†(d) to direct works in relation to a †building/†dam under [section 133BX](../../../act/public/2004/72-building-act-2004.md#LMS297724) of the Building Act 2004:
+- (†(e) not to exercise a power referred to in any of paragraphs (a) to (d).
+
+Key details relevant to decision: \[*for each decision, give all details relevant to the decision (include dates and times of key events). If the responsible person gave reasons for the decision, state the reasons. If no reasons were given, state that no reasons were given.*\]
+
+Reasons for application: \[*for each decision, set out the reasons the decision did not comply with the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) or was otherwise wrong*\]
+
+###### †Related applications
+
+The following applications have been made and are related to this application \[*give date of application and name of applicant*\]
+
+###### Attachments
+
+The following documents are attached to this application:
+
+- (†(a) a copy of the †sign/†notice/†direction/†other document that was †placed/†given/†provided by the responsible person in relation to the decision:
+- (†(b) \[*list plans, specifications, other documents, and correspondence provided in support of this application*\].
+
+†I wish to give written/spoken evidence in te reo Māori.
+
+Signed by the applicant:
+
+‡Name and position (print):
+
+Date:
+
+|  |
+| --- |
+| \*Delete if the applicant is an individual.<br>†Delete if inapplicable. |
+
+|  |
+| --- |
+| ‡Only required if applicant is not an individual and application is signed by an authorised officer or agent of the applicant. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 14A: inserted, on 10 January 2020, by [regulation 6(5)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 
 </details>
 
@@ -2190,6 +2317,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Forms) Amendment Regulations 2019](../2019/309-building-forms-amendment-regulations-2019.md#LMS288888) (LI 2019/309)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
