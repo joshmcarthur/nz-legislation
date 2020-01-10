@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2019
+**Version as at:** 10 January 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -362,6 +362,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6 to 10 omissions | — | — | 300 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 11 or more omissions | — | — | 500 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person fails to produce logbook | — | — | 500 | — |
+| [98D(2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#LMS303024) | Operator requiring person in charge of motor vehicle to pay fee that exceeds prescribed amount | — | — | 1,000 | 5,000 |
+| [98D(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#LMS303024) | Operator failing to remove or arrange for removal of immobilising device in accordance with [section 98D(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#LMS303024) | — | — | 1,000 | 5,000 |
 | [128E(5)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3812421) | Failure to release vehicle towed away, in certain circumstances | — | — | 280 | — |
 | *Land Transport Management Act 2003:* |  |  |  |  |  |
 | [54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) | Person fails or refuses to pay toll | — | — | 40 | 40 |
@@ -901,6 +903,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 January 2020, by [regulation 4](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286190) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019 (LI 2019/303).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(1)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(2)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(3)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
@@ -2294,6 +2297,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286183) (LI 2019/303)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2019](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136686) (LI 2019/74)
 
