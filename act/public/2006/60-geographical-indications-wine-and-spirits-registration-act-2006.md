@@ -9,9 +9,9 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2017
+**Version as at:** 13 January 2020
 
 **Assent:** 21 November 2006
 
@@ -47,7 +47,7 @@ Commences the remaining provisions of this Act that have not earlier been brough
 
 <details><summary>Amendment history</summary>
 
-- Section 2(3): the remainder of this Act brought into force, on 27 July 2017, by the [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291048) (LI 2017/145).
+- Section 2(3): the remainder of this Act brought into force, on 27 July 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291053) of the Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017 (LI 2017/145).
 - Section 2(1): section 62 brought into force, on 14 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136) of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
 - Section 2(3): inserted, on 26 November 2016, by [section 4](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641920) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 
@@ -212,6 +212,14 @@ This Act binds the Crown.
 (2) A **New Zealand registered geographical indication** is a New Zealand geographical indication that has been registered under [section 8](#DLM390824).
 
 (3) A **foreign registered geographical indication** is a foreign geographical indication that has been registered under [section 8](#DLM390824).
+
+(4) However, this section is subject to [section 47D](#DLM7051606).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): inserted, on 13 January 2020, by [section 41](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85606) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Registration
 
@@ -849,7 +857,8 @@ The Registrar may register a geographical indication with conditions as the Regi
 - (b) its boundaries, unless it is a foreign registered geographical indication (including a foreign registered geographical indication in Part 3 of the register); and
 - (c) any conditions that relate to it; and
 - (ca) the name and address of the registrant; and
-- (d) the date of registration (except in the case of an enduring New Zealand geographical indication).
+- (d) the date of registration (except in the case of an enduring New Zealand geographical indication); and
+- (e) if the geographical indication’s status is registered-past expiry date (as defined in [section 47D](#DLM7051606)), a statement to that effect.
 
 (4) The register may be kept in any manner that the Registrar thinks fit, including, either wholly or partly, by means of a device or facility—
 
@@ -864,6 +873,8 @@ The Registrar may register a geographical indication with conditions as the Regi
 - Section 42(3)(b): amended, on 26 November 2016, by [section 24(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 42(3)(ca): inserted, on 26 November 2016, by [section 24(3)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 42(3)(d): replaced, on 26 November 2016, by [section 24(4)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 42(3)(d): amended, on 13 January 2020, by [section 42(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85607) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 42(3)(e): inserted, on 13 January 2020, by [section 42(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85607) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -905,12 +916,13 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 (3) The Registrar may refuse an application for removal that in the Registrar's opinion is vexatious or frivolous.
 
-(4) The Registrar must remove a registered geographical indication from the register on its expiry.
+(4) The Registrar must remove a registered geographical indication from the register when required to do so under [section 47C(2)](#DLM7051604).
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(d): amended, on 26 November 2016, by [section 26(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641958) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 45(4): inserted, on 26 November 2016, by [section 26(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641958) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45(4): amended, on 13 January 2020, by [section 43](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85608) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -918,7 +930,7 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 #### 45A Notice of proposed removal
 
-(1) If the Registrar proposes on his or her own initiative to remove a registered geographical indication from the register, the Registrar must—
+(1) If the Registrar proposes on his or her own initiative to remove a registered geographical indication from the register under [section 45(1)](#DLM390872), the Registrar must—
 
 - (a) notify the registrant of the grounds of the proposed removal; and
 - (b) give public notice of the proposed removal.
@@ -933,6 +945,7 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, on 26 November 2016, by [section 27](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959109) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45A(1): amended, on 13 January 2020, by [section 44](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85609) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1070,15 +1083,18 @@ If the Registrar gives notice of the proposed alteration of a registered geograp
 
 #### 47A Renewal of registration
 
-(1) The Registrar must renew the registration of a geographical indication on an application by an interested person that is made in accordance with any prescribed requirements.
+(1) On application by an interested person, the Registrar must renew the registration of a registered geographical indication.
 
-(2) The registration of a geographical indication may be renewed for a further period of 10 years.
+(2) An application for renewal must be made to the Registrar—
 
-2002 No 49 [s 58](../2002/49-trade-marks-act-2002.md#DLM164629)
+- (a) not more than 12 months before, and not more than 6 months after, the date on which the registration expires (the **expiry date**); and
+- (b) in the prescribed manner.
+
+(3) The renewed registration is effective for a period of 10 years commencing on the expiry date.
 
 <details><summary>Amendment history</summary>
 
-- Section 47A: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 47A: replaced, on 13 January 2020, by [section 45](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85612) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1086,7 +1102,7 @@ If the Registrar gives notice of the proposed alteration of a registered geograp
 
 #### 47B Notice of pending expiration of registration of geographical indication
 
-(1) If no interested person has made an application under [section 47A](#DLM7051601) within a prescribed period before the registration of a geographical indication expires, the Registrar must—
+(1) If no application to renew the registration of a geographical indication has been made, the Registrar must—
 
 - (a) give notice in writing of the pending expiration of the geographical indication—
   - (i) to the registrant; and
@@ -1095,40 +1111,42 @@ If the Registrar gives notice of the proposed alteration of a registered geograp
 
 (2) A notice under subsection (1) must—
 
+- (aaa) be given at least the prescribed period before the registration’s expiry date; and
 - (a) be in the prescribed form (if any); and
 - (b) at a minimum, state—
   - (i) the date on which the registration of the geographical indication will expire; and
-  - (ii) any conditions as to the payment of fees on which a renewal of registration may be obtained; and
-  - (iii) that, if the conditions referred to in subparagraph (ii) have not been complied with, the geographical indication will be removed from the register.
+  - (ii) any conditions as to the payment of fees (including the amount of any renewal fee) on which a renewal of registration may be obtained; and
+  - (iii) that,—
+    - (A) if the registration is not renewed before its expiry date, the register will be changed to record that the geographical indication’s status is registered-past expiry date; and
+    - (B) if the registration has still not been renewed 6 months after the expiry date, the geographical indication will be removed from the register.
 
 2002 No 49 [s 59](../2002/49-trade-marks-act-2002.md#DLM164630)
 
 <details><summary>Amendment history</summary>
 
 - Section 47B: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 47B(1): amended, on 13 January 2020, by [section 46(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85613) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 47B(2)(aaa): inserted, on 13 January 2020, by [section 46(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85613) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 47B(2)(b)(ii): amended, on 13 January 2020, by [section 46(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85613) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 47B(2)(b)(iii): replaced, on 13 January 2020, by [section 46(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85613) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
 <a id="DLM7051604"></a>
 
-#### 47C Status of geographical indication or trade mark removed from respective register for non-payment of renewal fee
+#### 47C Procedure if registration not renewed
 
-(1) A geographical indication or trade mark that has been removed from its respective register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered geographical indication or registered trade mark when determining the registrability of a later geographical indication application.
+(1) If the registration of a geographical indication is not renewed before its expiry date, the Registrar must record on the register that its status is registered-past expiry date (until the registration is renewed or it is removed from the register).
 
-(2) Subsection (1) does not apply if the Registrar is satisfied that,—
+(2) The Registrar must remove the geographical indication from the register if—
 
-- (a) in the case of a trade mark that has been removed from its register,—
-  - (i) there has been no genuine use of the trade mark during the 2 years immediately before its removal; or
-  - (ii) no deception or confusion would be likely to arise from the use of the geographical indication that is the subject of the application by reason of any previous use of the trade mark:
-- (b) in the case of a geographical indication that has been removed from its register,—
-  - (i) in the case of a foreign geographical indication, it is not, or has ceased to be, protected in its country of origin; or
-  - (ii) the geographical indication has fallen into disuse in its country of origin.
-
-2002 No 49 [s 60](../2002/49-trade-marks-act-2002.md#DLM164631)
+- (a) notice has been given under [section 47B](#DLM7051603); and
+- (b) 6 months have elapsed since the registration’s expiry date; and
+- (c) the registration has not been renewed.
 
 <details><summary>Amendment history</summary>
 
-- Section 47C: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 47C: replaced, on 13 January 2020, by [section 47](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85617) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1136,23 +1154,32 @@ If the Registrar gives notice of the proposed alteration of a registered geograp
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Heading: repealed, on 13 January 2020, by [section 47](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85617) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
 <a id="DLM7051606"></a>
 
-#### 47D Registrar may restore expired geographical indication to register
+#### 47D Effect of registered-past expiry date status
 
-(1) This section applies if a geographical indication has expired and been removed from the register in accordance with [section 45(4)](#DLM390872) within the previous 12 months.
+(1) A geographical indication has the status of **registered-past expiry date** if—
 
-(2) The Registrar may restore an expired geographical indication to the register in accordance with any prescribed requirements.
+- (a) the geographical indication’s registration expiry date (referred to in [section 47A](#DLM7051601)) has passed; but
+- (b) the geographical indication has not yet been removed from the register.
 
-(3) A geographical indication that is restored to the register is taken to have continued in existence as if it had not been removed from the register.
+(2) While the geographical indication’s status is registered-past expiry date, the geographical indication—
+
+- (a) is not a registered geographical indication for the purposes of [sections 21 to 24](#DLM390840); but
+- (b) is a registered geographical indication for all other purposes.
+
+(3) If the geographical indication’s registration is renewed before it is removed from the register under [section 47C(2)](#DLM7051604),—
+
+- (a) the renewed registration takes effect from the expiry date (*see* [section 47A(3)](#DLM7051601)); and
+- (b) the geographical indication is taken to have remained a registered geographical indication for all purposes from that date as if its status had not changed.
 
 <details><summary>Amendment history</summary>
 
-- Section 47D: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 47D: replaced, on 13 January 2020, by [section 47](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85617) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1587,6 +1614,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 41–47](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85606)
 
 [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291048) (LI 2017/145)
 
