@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 10 July 1987
 
@@ -101,7 +101,7 @@ The purpose of this Act is to—
 - (c) for an employee who does not meet the 6-month employment test, there is no entitlement under this Act to partner’s leave; and
 - (d) for a self-employed person, as much partner’s leave as the person wishes to take.
 
-(5) It is also possible, in certain circumstances, for a primary carer to transfer their entitlements to their spouse or partner (*see* [section 71E](#DLM121559)) or for the spouse or partner of a primary carer to succeed to a primary carer’s entitlements (*see* [section 72B](#DLM121778)).
+(5) It is also possible, in certain circumstances, for a primary carer to transfer their entitlements to their spouse or partner (*see* [section 71E](#DLM121559)), for the spouse or partner of a primary carer to succeed to a primary carer’s entitlements (*see* [section 72B](#DLM121778)), or for the spouse or partner of a primary carer to become the primary carer of a child (*see* [section 7(1)(b)(iii)](#DLM120458)).
 
 **Administrative matters**
 
@@ -118,6 +118,8 @@ The purpose of this Act is to—
 - Section 1B(3)(b)(iii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(3)(c)(ii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(3)(d)(ii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(5): amended, on 13 January 2020, by [section 13(a)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83694) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 1B(5): amended, on 13 January 2020, by [section 13(b)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83694) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -568,6 +570,10 @@ An employee shall not be entitled to parental leave in respect of a child by vir
 - (b) the spouse or partner of the biological mother, only if—
   - (i) the spouse or partner has succeeded under [section 72B](#DLM121778) to all or part of the biological mother’s entitlement to a parental leave payment; or
   - (ii) the biological mother has transferred all or part of her entitlement to a parental leave payment to that spouse or partner under [section 71E](#DLM121559) (in which case the spouse or partner is the primary carer for the period of time in relation to which the entitlement is transferred); or
+  - (iii) neither subparagraph (i) nor (ii) applies and all of the following are true:
+    - (A) the child is under 1 year of age; and
+    - (B) the spouse or partner, because of the death of the biological mother or for any other reason, has taken permanent primary responsibility for the care, development, and upbringing of the child to the exclusion of the biological mother; and
+    - (C) at the time the spouse or partner took that permanent primary responsibility, the biological mother either had not applied for, or did not qualify to apply for, a parental leave payment:
 - (c) a person, other than the biological mother or her spouse or partner, who takes permanent primary responsibility for the care, development, and upbringing of a child who is under the age of 6 years (and if there is more than 1 such person, the person nominated in accordance with subsection (2)).
 
   **Example**
@@ -592,6 +598,7 @@ An employee shall not be entitled to parental leave in respect of a child by vir
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 1 April 2016, by [section 16](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553770) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 7(1)(b)(iii): inserted, on 13 January 2020, by [section 14](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83695) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -609,9 +616,12 @@ An employee shall not be entitled to parental leave in respect of a child by vir
 - (a) parental leave under this Act; or
 - (b) a period of leave in the nature of parental leave under any Act other than this Act or under any employment agreement.
 
+(3) Subsection (2) does not apply to an employee who is a primary carer under [section 7(1)(b)(iii)](#DLM120458).
+
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 April 2016, by [section 16](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553770) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 8(3): inserted, on 13 January 2020, by [section 15](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83696) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -655,6 +665,7 @@ the female employee shall be entitled to take at least 16 weeks of her primary c
 Primary carer leave begins,—
 
 - (a) in the case of a child born to the employee, on the date of confinement; or
+- (aa) in the case of an employee who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), on the date, within a reasonable period after the date on which the employee becomes the primary carer in respect of the child, that the employee and the employer agree upon; or
 - (b) in any other case, on the date on which the employee becomes the primary carer in respect of the child; or
 - (c) on such earlier date—
   - (i) as is determined in accordance with [section 11](#DLM120476) or [section 12](#DLM120477) or [section 13](#DLM120478); or
@@ -667,6 +678,7 @@ Primary carer leave begins,—
 - Section 10 heading: amended, on 1 April 2016, by [section 18(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553776) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 10: amended, on 1 April 2016, by [section 18(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553776) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 10(a): replaced, on 1 April 2016, by [section 18(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553776) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 10(aa): inserted, on 13 January 2020, by [section 16](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83697) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 10(b): replaced, on 1 April 2016, by [section 18(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553776) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
 </details>
@@ -1154,11 +1166,13 @@ The object of this Part is to—
 (3) The request must be made,—
 
 - (a) in the case of an employee who wishes to take negotiated carer leave in respect of a child to be born to the employee or to the employee’s spouse or partner, at least 3 months before the expected date of delivery; or
+- (aa) in the case of an employee who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), within a reasonable period after the employee becomes the primary carer in respect of the child; or
 - (b) in any other case, at least 14 days prior to the date on which the employee intends to become the primary carer in respect of the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 30B: inserted, on 1 April 2016, by [section 34](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553806) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 30B(3)(aa): inserted, on 13 January 2020, by [section 17](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83698) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -1350,6 +1364,8 @@ An employer must deal with a request for negotiated carer leave as soon as possi
   - (i) a certificate or a copy of a certificate from a medical practitioner or a midwife certifying that the woman named in the certificate is pregnant and stating the expected date of delivery; and
   - (ii) a written assurance from the woman named in the medical certificate that the employee is her spouse or partner and that the employee intends to assume care of the child to be born to her.
 
+(4) Despite subsection (3), in the case of an employee who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), the notice under subsection (1) must be given within a reasonable period after the employee becomes the primary carer in respect of the child.
+
 1980 No 162 s 14(1), (3)
 
 <details><summary>Amendment history</summary>
@@ -1364,6 +1380,7 @@ An employer must deal with a request for negotiated carer leave as soon as possi
 - Section 31(3)(c)(i): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 31(3)(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 31(3)(c)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(4): inserted, on 13 January 2020, by [section 18](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83699) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -1458,9 +1475,17 @@ If an employee, or his or her spouse or partner, intends to be the primary carer
 
 (2) Where an employer receives a notice that is an incomplete notice that employer shall, within 21 days after the date of the receipt by the employer of the additional information, documentation, or assurance specified in the notice given under [section 34(2)](#DLM120686), give to the employee a notice complying with subsection (1) of this section.
 
+(2A) In the case of an employee who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), the employer must give notice under subsections (1) and (2) within a reasonable period, but not later than within the period provided for in those subsections.
+
 (3) Where any employee receives a notice given under subsection (1) or under subsection (1) (as applied by subsection (2)) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in [Part 7](#DLM121031).
 
 1980 No 162 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2A): inserted, on 13 January 2020, by [section 19](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83700) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+
+</details>
 
 <a id="DLM120689"></a>
 
@@ -2595,11 +2620,14 @@ In this Part, a self-employed person is not to be treated as having returned to 
 - (a) the person has previously received parental leave payments in respect of that child; or
 - (b) the person’s spouse or partner has previously received parental leave payments in respect of that child (unless the person’s entitlement arises from a transfer under [section 71E](#DLM121559) or by succession under [section 72B](#DLM121778)).
 
+(2A) Subsection (2) does not apply to a person who is a primary carer under [section 7(1)(b)(iii)](#DLM120458).
+
 (3) This section is subject to [sections 71F to 71IA](#DLM121568) (restrictions on parental leave payments and making an application for payment).
 
 <details><summary>Amendment history</summary>
 
 - Section 71D: replaced, on 1 April 2016, by [section 58](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553861) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71D(2A): inserted, on 13 January 2020, by [section 20](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83701) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -2806,6 +2834,11 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - (c) specify the matters, and be accompanied by the documents, prescribed in regulations; and
 - (d) state whether or not the person wishes to transfer all or part of the entitlement under [section 71E](#DLM121559).
 
+(2A) In the case of an employee or a self-employed person who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), subsection (2)(a) does not apply, and the application must be made before, or within a reasonable period after, the earliest of the following:
+
+- (a) the date on which the person returns to work; or
+- (b) the date that is the first anniversary of the date on which the person became the primary carer in respect of the child.
+
 (3) An employer must comply with any provision in the regulations that requires the employer to specify matters in, or attach documents to, or sign, an application under this section.
 
 (4) This section is subject to [section 71IA](#DLM121589).
@@ -2817,6 +2850,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71I(2)(a): replaced, on 1 April 2016, by [section 63(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553870) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71I(2)(d): amended, on 1 April 2016, by [section 63(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553870) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71I(2)(d): amended, on 1 July 2006, by [section 30(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I(2A): inserted, on 13 January 2020, by [section 21](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83702) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 71I(4): added, on 1 July 2006, by [section 30(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -2904,11 +2938,17 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - (a) the date the person commences parental leave; and
 - (b) the original expected date of delivery, had the child not been born prematurely.
 
+(4) Despite subsections (1) to (3), in the case of a person who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), the parental leave payment period begins,—
+
+- (a) if the person is an employee who takes a period of paid leave at the start of his or her parental leave period, on the day after the date on which that period of paid leave ends, if the person so elects; and
+- (b) otherwise, on the date that the person designates, which must be on, or within a reasonable period after, the date on which the person becomes the primary carer in respect of the child.
+
 <details><summary>Amendment history</summary>
 
 - Section 71K: replaced, on 1 April 2016, by [section 66](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553873) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71K(2): replaced, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 - Section 71K(3): inserted, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71K(4): inserted, on 13 January 2020, by [section 22](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83703) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -3988,6 +4028,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): [Part 3](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83704)
 
 [Parental Leave and Employment Protection Amendment Act 2017](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480802) (2017 No 45)
 
