@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 13 January 2020
 
 **Assent:** 13 March 2008
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Limited Partnerships Act 2008 brought into force, on 2 May 2008, by the [Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92).
+- Section 2: Limited Partnerships Act 2008 brought into force, on 2 May 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218605) of the Limited Partnerships Act 2008 Commencement Order 2008 (SR 2008/92).
 
 </details>
 
@@ -166,17 +166,17 @@ A limited partnership is formed only on its registration and continues in existe
 
 - (a) a general partner who is a natural person who—
   - (i) lives in New Zealand; or
-  - (ii) lives in an enforcement country and is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+  - (ii) lives in an enforcement country and is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (b) a general partner that is a limited partnership and that has 1 or more general partners who are natural persons who—
   - (i) live in New Zealand; or
-  - (ii) live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+  - (ii) live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (c) a general partner that is a partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) and that has 1 or more partners who are natural persons who—
   - (i) live in New Zealand; or
-  - (ii) live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+  - (ii) live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (d) a general partner that is a company:
 - (e) a general partner that is an overseas company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and that has 1 or more directors who are natural persons who—
   - (i) live in New Zealand; or
-  - (ii) live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country.
+  - (ii) live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (5) Every natural person who is a general partner, or who is a director, partner, or general partner of a general partner, must be qualified under [section 19A](#DLM6251328).
 
@@ -184,6 +184,10 @@ A limited partnership is formed only on its registration and continues in existe
 
 - Section 8(3): amended, on 1 September 2014, by [section 5(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156117) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 8(4): inserted, on 1 September 2014, by [section 5(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156117) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 8(4)(a)(ii): replaced, on 13 January 2020, by [section 100(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)(b)(ii): replaced, on 13 January 2020, by [section 100(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)(c)(ii): replaced, on 13 January 2020, by [section 100(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)(e)(ii): replaced, on 13 January 2020, by [section 100(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 8(5): inserted, on 1 September 2014, by [section 5(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156117) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 </details>
@@ -355,6 +359,8 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 - (b) a person who is an undischarged bankrupt:
 - (c) a person who is subject to an order made under the Companies Act 1955 that continues to have effect prohibiting him or her from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
 - (d) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), [385](../1993/105-companies-act-1993.md#DLM323259), or [385AA](../1993/105-companies-act-1993.md#DLM6463614) of the Companies Act 1993:
+- (da) a person who is prohibited from being a director of a company under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
+- (db) a person who is prohibited from directly or indirectly being concerned, or taking part, in the management of a company under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
 - (e) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](#DLM6252154), [103B](#DLM6252156), [103D](#DLM6252159), or [103E](#DLM6252161) of this Act:
 - (f) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
 - (g) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
@@ -370,6 +376,8 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 September 2014, by [section 7](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156119) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 19A(2)(da): inserted, on 13 January 2020, by [section 101](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85709) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 19A(2)(db): inserted, on 13 January 2020, by [section 101](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85709) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 19A(2)(f): amended, on 29 May 2015, by [section 8](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156123) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 </details>
@@ -774,7 +782,7 @@ Subject to the partnership agreement, a limited partner does not owe the limited
 - (d) in relation to every natural person who is a proposed general partner or who is a director, partner, or general partner of a proposed general partner, state—
   - (i) his or her full name and date and place of birth; and
   - (ii) his or her residential address; and
-  - (iii) if the residential address is in an enforcement country, whether the natural person is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
+  - (iii) *\[Repealed\]*
 - (da) in relation to every proposed general partner who is not a natural person, state the general partner's name and address; and
 - (e) contain a list of the full names, residential addresses, and dates and places of birth of the proposed limited partners who are natural persons; and
 - (ea) contain a list of the names and addresses of the proposed limited partners who are not natural persons; and
@@ -783,12 +791,19 @@ Subject to the partnership agreement, a limited partner does not owe the limited
 
 (2) For the purposes of subsection (1)(c), the consent of a person may be given by that person’s agent authorised to do so in writing.
 
+(3) If the requirement under [section 8(4)](#DLM1139140) is to be met by virtue of paragraph (a)(ii), (b)(ii), (c)(ii), or (e)(ii) of that section, the application must—
+
+- (a) confirm that at least 1 of the natural persons referred to in that paragraph is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
+- (b) include the prescribed information in relation to that directorship.
+
 <details><summary>Amendment history</summary>
 
 - Section 52(1)(d): replaced, on 1 September 2014, by [section 9(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156124) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 52(1)(d)(iii): repealed, on 13 January 2020, by [section 102(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85710) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 52(1)(da): inserted, on 1 September 2014, by [section 9(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156124) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 52(1)(e): replaced, on 1 September 2014, by [section 9(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156124) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 52(1)(ea): inserted, on 1 September 2014, by [section 9(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156124) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 52(3): inserted, on 13 January 2020, by [section 102(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85710) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2155,7 +2170,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 
 #### 101 Restoration to register of limited partnerships
 
-[Sections 328](../1993/105-companies-act-1993.md#DLM322855) (except section 328(3)(a)) and [329](../1993/105-companies-act-1993.md#DLM322857) of the Companies Act 1993 apply, with all necessary modifications, to a limited partnership as if references to—
+[Sections 328](../1993/105-companies-act-1993.md#DLM322855) and [329](../1993/105-companies-act-1993.md#DLM322857) of the Companies Act 1993 apply, with all necessary modifications, to a limited partnership as if references to—
 
 - (a) a company were references to a limited partnership:
 - (b) a director were references to a general partner:
@@ -2163,6 +2178,12 @@ On notification of the completion of the liquidation of a limited partnership, t
 - (d) the New Zealand register were references to the register of limited partnerships:
 - (e) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or regulations made under that Act were references to this Act or regulations made under this Act:
 - (f) [section 318(1)(d)](../1993/105-companies-act-1993.md#DLM322827) of the Companies Act 1993 were references to [section 98(2)](#DLM1139262) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 101: amended, on 13 January 2020, by [section 103](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85711) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM1139268"></a>
 
@@ -2626,7 +2647,7 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 (3) [Section 257](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 applies to the liquidation of an overseas limited partnership, but instead of making the statement required by section 257(1)(a)(ii)(C), the liquidator must state that the overseas limited partnership has ceased to carry on business in New Zealand and is ready to be removed from the register established under [section 54(1)(b)](#DLM1139209).
 
-(4) Nothing in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM320499) as applied to overseas limited partnerships by this section excludes the right of a creditor of an overseas limited partnership to which a liquidator has been appointed—
+(4) Nothing in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) as applied to overseas limited partnerships by this section excludes the right of a creditor of an overseas limited partnership to which a liquidator has been appointed—
 
 - (a) to bring proceedings outside New Zealand against the overseas limited partnership or its general partners in relation to a debt not claimed in the liquidation, or to the balance of a debt remaining unpaid after the completion of the liquidation; or
 - (b) to bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of the liquidation.
@@ -2847,7 +2868,7 @@ The information is—
 - (l) the full name, address, and date and place of birth of every limited partner who is a natural person and who has ceased to be a limited partner since the last annual return:
 - (la) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013):
 - (lb) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4702406) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
-- (lc) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092455), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
+- (lc) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 - (m) the name and address of every limited partner who is not a natural person and who has ceased to be a limited partner since the last annual return:
 - (n) any other prescribed information.
 
@@ -2865,9 +2886,13 @@ The information is—
 
 see section 2
 
+<a id="LMS166461"></a>
+
 #### 1 Title
 
 This Act is the [Limited Partnerships Amendment Act 2014](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156101).
+
+<a id="LMS166462"></a>
 
 #### 2 Commencement
 
@@ -2882,10 +2907,12 @@ This Act is the [Limited Partnerships Amendment Act 2014](../2014/47-limited-par
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251).
-- Section 2(2): sections 8, 17, and 31 brought into force, on 29 May 2015, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md#DLM6465609) (LI 2015/118).
+- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204205) of the Limited Partnerships Amendment Act 2014 Commencement Order 2014 (LI 2014/251).
+- Section 2(2): sections 8, 17, and 31 brought into force, on 29 May 2015, by [clause 2](../../../secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md#DLM6465614) of the Limited Partnerships Amendment Act 2014 Commencement Order 2015 (LI 2015/118).
 
 </details>
+
+<a id="LMS166463"></a>
 
 ## Part 1 One or more general partners to live in New Zealand and other measures
 
@@ -2934,6 +2961,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 100–103](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
