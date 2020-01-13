@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 12 March 1988
 
@@ -3190,7 +3190,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 - (a) take possession of all of the property of the person and demand, receive, and recover possession of it from any person holding it, with further power—
   - (i) to institute or defend in the manager's own name or in the name of the person subject to a property order any action, suit, or other proceeding (either civil or criminal) concerning the property of the person and to suffer judgment to go by default; or to consent to any judgment, decree, or order in the action, suit, or proceeding on such terms as the manager thinks fit:
-  - (ii) to take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under [subpart 3](../2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
+  - (ii) to take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a debt repayment order in respect of any such person under [subpart 3](../2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or debt repayment order:
   - (iii) in the name and on behalf of the person subject to a property order, to lodge a caveat under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a notice of claim under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976:
   - (iv) to compromise or otherwise settle any claims or demands made by or against the person subject to a property order, or by or against the manager of the estate, on such terms as the manager thinks fit and on such evidence as the manager considers sufficient; and to submit such claims or demands to arbitration; and to do all acts and things necessary to render any such compromise or arbitration effectual:
   - (v) to give directions or consents with reference to the share or interest of the person subject to a property order in or under any trust, settlement, will, or intestacy:
@@ -3265,6 +3265,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(a)(ii): amended, on 13 January 2019, by [section 97](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Schedule 1 clause 1(a)(ii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 1 clause 1(a)(iii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 1 clause 1(a)(iii): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
@@ -3457,6 +3458,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 10](../2018/50-courts-matters-act-2018.md#DLM7371871)
 
