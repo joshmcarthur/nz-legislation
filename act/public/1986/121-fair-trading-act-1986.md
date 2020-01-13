@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 17 December 1986
 
@@ -1179,9 +1179,9 @@ and it must be presumed for the purposes of this section, unless the contrary is
 
 #### 30 Compliance with product safety standards
 
-(1) If a product safety standard in respect of goods relates to a matter specified in [section 29(1)](#DLM96964), a person must not supply, or offer to supply, or advertise to supply those goods unless that person complies with that product safety standard.
+(1) If a product safety standard in respect of goods relates to a matter specified in [section 29(1)](#DLM96964), a person must not supply, or offer to supply, or advertise to supply those goods unless that product safety standard is complied with in respect of those goods.
 
-(2) If 2 or more product safety standards in respect of goods relate to a matter specified in [section 29(1)](#DLM96964), a person must not supply, or offer to supply, or advertise to supply those goods unless that person complies with one of those product safety standards.
+(2) If 2 or more product safety standards in respect of goods relate to a matter specified in [section 29(1)](#DLM96964), a person must not supply, or offer to supply, or advertise to supply those goods unless one of those product safety standards is complied with in respect of those goods.
 
 (3) Nothing in subsection (1) or subsection (2) applies to goods that are intended for use outside New Zealand if there is applied to the goods—
 
@@ -1198,6 +1198,8 @@ and it must be presumed for the purposes of this section, unless the contrary is
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 28 July 1997, by [section 4](../1997/43-fair-trading-amendment-act-1997.md#DLM410343) of the Fair Trading Amendment Act 1997 (1997 No 43).
+- Section 30(1): amended, on 13 January 2020, by [section 37(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85600) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 30(2): amended, on 13 January 2020, by [section 37(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85600) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -4198,6 +4200,7 @@ This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 6 to 9, 10, 11, 13, 35, 37 to 39, 41, 42(1) to (3), 43 to 47, 49, 52, 53, 58, and 61(2) to (10), 42(4) (other than as far as it relates to new subsection (1A)), sections 62, 64, 65, 66(1), 67 to 69, 70(1), (4), and (6), and 71, 150 (but only for the purpose of the items that are coming into force under paragraph (f)), certain items in the Schedule brought into force, on 1 April 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945616) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
+- Section 2(2): the remaining provisions that have not earlier been brought into force, except the amendment in Part 1 of the Schedule repealing section 3(1)(h) to (i) of the Financial Transactions Reporting Act 1996, brought into force, on 1 December 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
 
 </details>
 
@@ -4230,6 +4233,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 5](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85601)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
