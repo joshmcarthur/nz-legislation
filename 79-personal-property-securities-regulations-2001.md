@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2019
+**Version as at:** 13 January 2020
 
 Silvia Cartwright, Governor-General
 
@@ -264,7 +264,13 @@ The register may be searched by reference to the New Zealand Business Number of 
 
 #### 15 Search relating to debtor organisation
 
-If a search is made by reference to the name and address of a person acting on behalf of a debtor that is an organisation, the name of the organisation must also be entered.
+<details><summary>Amendment history</summary>
+
+- Regulation 15: revoked, on 13 January 2020, by [section 110](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85719) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM26050"></a>
 
@@ -909,6 +915,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 110](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85719)
 
 [Personal Property Securities Amendment Regulations 2019](../2019/169-personal-property-securities-amendment-regulations-2019.md#LMS230645) (LI 2019/169)
 
