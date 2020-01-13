@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 19 August 2000
 
@@ -8641,7 +8641,7 @@ Each member of the Authority must, before entering on the exercise of any of his
 
 (2) There is to be paid to each member of the Authority, in respect of time spent travelling in the exercise of the Authority's functions, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and the provisions of that Act apply accordingly as if the member were a member of a statutory board and the travelling were in the service of a statutory board.
 
-(3) In the case of the Chief of the Authority, the rate of salary and the allowances determined may be higher than those for the other members of the Authority.
+(3) In the case of the Chief of the Authority or of a member of the Authority to whom a delegation has been made under [section 166B](#DLM6408468), the rate of salary and the allowances determined may be higher than those for the other members of the Authority.
 
 (4) Nothing in subsection (1) prevents in an appropriate case payment to a member of the Authority of a salary and allowances on a per diem basis.
 
@@ -8651,6 +8651,7 @@ Each member of the Authority must, before entering on the exercise of any of his
 
 - Section 171(1)(a): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 171(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 171(3): amended, on 13 January 2020, by [section 4](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83679) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -10466,16 +10467,48 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 </details>
 
+<a id="LMS304766"></a>
+
+#### 229A Investigating question of employment
+
+(1) For the purpose of performing the Labour Inspector’s functions and duties under any Act specified in [section 223(1)](#DLM61444), a Labour Inspector may, subject to [sections 229(5), (5A), and (6)](#DLM61457) and [230 to 233](#DLM61461), also exercise any of the powers under section 229 to investigate whether—
+
+- (a) any place is a workplace; or
+- (b) any person performing work is an employee (as distinct, for example, from an independent contractor or a volunteer); or
+- (c) any person for whom work is being performed is an employer.
+
+(2) In relation to the exercise of those powers in such an investigation, [section 229](#DLM61457) is to be read with any appropriate modifications, including that—
+
+- (a) the power of entry under [section 229(1)(a)](#DLM61457) applies with respect to any premises where the Labour Inspector has reasonable grounds to believe work is being performed; and
+- (b) the power to interview under [section 229(1)(b)](#DLM61457) applies with respect to any person present in such premises; and
+- (c) **employee**, except in the reference in [section 229(1)(a)](#DLM61457) to any other employee of the department, includes any person who performs work; and
+- (d) **employer** includes any person for whom work is performed; and
+- (e) the powers under [section 229(1)(c) and (d)](#DLM61457) apply with respect to any record or document that the Labour Inspector reasonably believes may assist in determining a matter referred to in subsection (1)(a) to (c).
+
+(3) Every person for whom work is performed and who, without reasonable cause, fails to comply with any requirement made of that person under [section 229(1)(c) or (d)](#DLM61457) as modified by subsection (2)(e) is liable, in an action brought by a Labour Inspector, to a penalty under this Act imposed by the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 229A: inserted, on 13 January 2020, by [section 5](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83681) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+
+</details>
+
 <a id="DLM61461"></a>
 
 #### 230 Entry of dwellinghouses
 
-No Labour Inspector may, under [section 229](#DLM61457), enter in or be on any dwellinghouse unless he or she either—
+No Labour Inspector may, under [section 229](#DLM61457) or [229A](#LMS304766), enter in or be on any dwellinghouse unless he or she either—
 
 - (a) has the consent of an occupier of that dwellinghouse; or
 - (b) is authorised to do so by a warrant issued under [section 231](#DLM61462).
 
 1992 No 96 [s 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 230: amended, on 13 January 2020, by [section 6](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83682) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+
+</details>
 
 <a id="DLM61462"></a>
 
@@ -10483,12 +10516,19 @@ No Labour Inspector may, under [section 229](#DLM61457), enter in or be on any d
 
 A Judge who, on application made on oath, is satisfied that there is reasonable ground for believing that a dwellinghouse—
 
-- (a) is a place in which any person is employed; or
-- (b) is the only practicable means through which a place in which any person is employed may be entered,—
+- (a) is a place in which any person is employed or is the only practicable means through which such a place may be entered; or
+- (b) in any case to which [section 229A](#LMS304766) applies, is a place in which any person performs work or is the only practicable means through which such a place may be entered,—
 
 may issue a warrant authorising a Labour Inspector named in it to enter that dwellinghouse or any part of that dwellinghouse that is, or is the only practicable means through which the Inspector may enter, a place where any person is employed.
 
 1992 No 96 [s 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 231(a): replaced, on 13 January 2020, by [section 7](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83683) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 231(b): replaced, on 13 January 2020, by [section 7](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83683) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+
+</details>
 
 <a id="DLM61463"></a>
 
@@ -10521,11 +10561,11 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 
 #### 233 Obligations of Labour Inspectors
 
-(1) In entering any premises under the authority of [section 229(1)(a)](#DLM61457) or under the authority of a warrant issued under [section 231](#DLM61462), a Labour Inspector is bound by any existing reasonable safety and health procedures and requirements applying at the premises and, to the extent that such procedures or requirements reasonably limit or prohibit the entry of persons other than employees to particular parts of the premises, may not enter such parts.
+(1) In entering any premises under the authority of [section 229(1)(a)](#DLM61457) or [229A](#LMS304766) or under the authority of a warrant issued under [section 231](#DLM61462), a Labour Inspector is bound by any existing reasonable safety and health procedures and requirements applying at the premises and, to the extent that such procedures or requirements reasonably limit or prohibit the entry of persons other than employees to particular parts of the premises, may not enter such parts.
 
-(2) Every Labour Inspector who enters any premises under the authority of [section 229(1)(a)](#DLM61457) or under the authority of a warrant issued under [section 231](#DLM61462) must, on first entering those premises, and, if requested, at any subsequent time, produce to the employer or a representative of the employer that person's warrant under [section 223(2)](#DLM61444) or the warrant issued under section 231, as the case may require.
+(2) Every Labour Inspector who enters any premises under the authority of [section 229(1)(a)](#DLM61457) or [229A](#LMS304766) or under the authority of a warrant issued under [section 231](#DLM61462) must, on first entering those premises, and, if requested, at any subsequent time, produce to the employer or a representative of the employer that person's warrant under [section 223(2)](#DLM61444) or the warrant issued under section 231, as the case may require.
 
-(3) Where a Labour Inspector enters any premises under the authority of [section 229(1)(a)](#DLM61457) or under the authority of a warrant issued under [section 231](#DLM61462) and is unable, despite reasonable efforts, to find at those premises the employer or any representative of the employer, that Labour Inspector must, after the entry and inspection and before leaving those premises, leave at those premises a written notice addressed to the employer.
+(3) Where a Labour Inspector enters any premises under the authority of [section 229(1)(a)](#DLM61457) or [229A](#LMS304766) or under the authority of a warrant issued under [section 231](#DLM61462) and is unable, despite reasonable efforts, to find at those premises the employer or any representative of the employer, that Labour Inspector must, after the entry and inspection and before leaving those premises, leave at those premises a written notice addressed to the employer.
 
 (4) That written notice must state—
 
@@ -10540,6 +10580,9 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 
 <details><summary>Amendment history</summary>
 
+- Section 233(1): amended, on 13 January 2020, by [section 8](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83684) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 233(2): amended, on 13 January 2020, by [section 8](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83684) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 233(3): amended, on 13 January 2020, by [section 8](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83684) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 233(5): repealed, on 1 April 2016, by [section 33](../2016/9-employment-relations-amendment-act-2016.md#DLM6774222) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
@@ -10548,13 +10591,14 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 
 #### 233A Obligation of Labour Inspector and department not to disclose information
 
-(1) Neither a Labour Inspector who inspects, or is supplied with a copy of, a document under [section 229](#DLM61457) nor the department may disclose to any person any information obtained as a result of the inspection of the document or the supply of the copy, unless the disclosure is for the purposes of an Act specified in [section 223(1)](#DLM61444).
+(1) Neither a Labour Inspector who inspects, or is supplied with a copy of, a document under [section 229](#DLM61457) or [229A](#LMS304766) nor the department may disclose to any person any information obtained as a result of the inspection of the document or the supply of the copy, unless the disclosure is for the purposes of an Act specified in [section 223(1)](#DLM61444).
 
 (2) This section applies subject to [section 233B](#DLM6803807).
 
 <details><summary>Amendment history</summary>
 
 - Section 233A: inserted, on 1 April 2016, by [section 34](../2016/9-employment-relations-amendment-act-2016.md#DLM6774223) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 233A(1): amended, on 13 January 2020, by [section 9](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83685) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
 </details>
 
@@ -13687,6 +13731,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 1](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83686)
 
 [Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110) (2018 No 53)
 
