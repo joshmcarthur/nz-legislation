@@ -10,9 +10,9 @@ gazetted: "2007-11-01"
 
 # Insolvency (Personal Insolvency) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 13 January 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 441](../../../act/public/2006/55-insolvency-act-2006.md#DLM387846) of the Insolvency Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 441](../../../act/public/2006/55-insolvency-act-2006.md#DLM387846) of the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -94,12 +94,12 @@ This Part lists those documents for which these regulations prescribe the conten
 - (k) form of postal vote (*see* [regulation 34](#DLM981375) and [form 3](#DLM981427) of the Schedule):
 - (l) trustee's summary of receipts and payments (*see* [regulation 37(2)](#DLM981380) and [form 4](#DLM981429) of the Schedule):
 
-**Documents relating to summary instalment orders**
+**Documents relating to debt repayment orders**
 
-- (m) application for summary instalment order (*see* [regulation 44](#DLM981388)):
-- (n) notice of application for summary instalment order (*see* [regulation 45](#DLM981389)):
+- (m) application for debt repayment order (*see* [regulation 44](#DLM981388)):
+- (n) notice of application for debt repayment order (*see* [regulation 45](#DLM981389)):
 - (o) creditor's claim form (*see* [regulation 48(2)](#DLM981393)):
-- (p) application to vary or discharge summary instalment order (*see* [regulation 57(1)](#DLM981402)):
+- (p) application to vary or discharge debt repayment order (*see* [regulation 57(1)](#DLM981402)):
 
 **Documents relating to no asset procedure**
 
@@ -112,6 +112,10 @@ This Part lists those documents for which these regulations prescribe the conten
 - Regulation 5(2)(a): amended, on 24 March 2016, by [regulation 4(1)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 5(2)(j): amended, on 24 March 2016, by [regulation 4(2)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 5(2)(k): amended, on 24 March 2016, by [regulation 4(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 5(2)(m) heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 5(2)(m): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 5(2)(n): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 5(2)(p): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Regulation 5(2)(r): amended, on 24 March 2016, by [regulation 4(4)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 
 </details>
@@ -633,13 +637,19 @@ The court may, on the application of the insolvent or any creditor, remove a tru
 
 <a id="DLM981387"></a>
 
-## Part 5 Summary instalment orders
+## Part 5 Debt repayment orders
+
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981388"></a>
 
-#### 44 Application for summary instalment order
+#### 44 Application for debt repayment order
 
-(1) An application for a summary instalment order under [section 341](../../../act/public/2006/55-insolvency-act-2006.md#DLM387585) must be—
+(1) An application for a debt repayment order under [section 341](../../../act/public/2006/55-insolvency-act-2006.md#DLM387585) must be—
 
 - (a) signed by the person making the application; and
 - (b) dated.
@@ -672,11 +682,18 @@ The court may, on the application of the insolvent or any creditor, remove a tru
 
 (5) The fee that is payable for making the application is $100 inclusive of goods and services tax.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 44 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 44(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM981389"></a>
 
 #### 45 Notice of application for order
 
-(1) The applicant for a summary instalment order must, as soon as practicable, notify the following persons that an application for a summary instalment order has been made:
+(1) The applicant for a debt repayment order must, as soon as practicable, notify the following persons that an application for a debt repayment order has been made:
 
 - (a) the debtor, unless the debtor is the applicant; and
 - (b) each known creditor.
@@ -690,6 +707,12 @@ The court may, on the application of the insolvent or any creditor, remove a tru
   - (iv) the name of the proposed supervisor; and
 - (b) state that the debtor and the creditors have the right to make representations opposing or supporting the order to the Assignee in writing within 10 working days after the date of the notice.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 45(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM981390"></a>
 
 #### 46 Time for debtor or creditor to make representations to Assignee
@@ -698,9 +721,16 @@ For the purposes of [section 343(2)](../../../act/public/2006/55-insolvency-act-
 
 <a id="DLM981391"></a>
 
-#### 47 Time for sending notice of summary instalment order
+#### 47 Time for sending notice of debt repayment order
 
-For the purposes of [section 353](../../../act/public/2006/55-insolvency-act-2006.md#DLM387598), the supervisor must send the notice of the summary instalment order within 15 working days of the order being made.
+For the purposes of [section 353](../../../act/public/2006/55-insolvency-act-2006.md#DLM387598), the supervisor must send the notice of the debt repayment order within 15 working days of the order being made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 47: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Creditors' claims
 
@@ -708,7 +738,7 @@ For the purposes of [section 353](../../../act/public/2006/55-insolvency-act-200
 
 #### 48 Creditor must submit claim form
 
-(1) A creditor who wishes to make a claim must submit a claim form to the supervisor within 15 working days after receiving notice that the summary instalment order has been made.
+(1) A creditor who wishes to make a claim must submit a claim form to the supervisor within 15 working days after receiving notice that the debt repayment order has been made.
 
 (2) The claim form must comply with [regulation 12](#DLM981347).
 
@@ -716,15 +746,22 @@ For the purposes of [section 353](../../../act/public/2006/55-insolvency-act-200
 
 (4) A creditor whose claim has been admitted may, at any reasonable time, inspect,—
 
-- (a) if the debtor applied for the summary instalment order, the debtor's application; and
+- (a) if the debtor applied for the debt repayment order, the debtor's application; and
 - (b) the debtor's statement of affairs; and
 - (c) the claim form of any other creditor.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 48(4)(a): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM981394"></a>
 
-#### 49 Late claim in respect of debt incurred before summary instalment order
+#### 49 Late claim in respect of debt incurred before debt repayment order
 
-(1) This regulation applies if, after a summary instalment order has been made, a person (**A**) claims that the debtor has incurred a debt before the order was made.
+(1) This regulation applies if, after a debt repayment order has been made, a person (**A**) claims that the debtor has incurred a debt before the order was made.
 
 (2) The supervisor may accept A's late claim for the debt and in that event the debt is included in the administration of the debtor's estate.
 
@@ -732,17 +769,31 @@ For the purposes of [section 353](../../../act/public/2006/55-insolvency-act-200
 
 (4) A creditor whose claim is admitted late under this regulation is entitled to be paid a dividend from the date of the order, but this regulation must not affect the distribution of any dividend declared before the date on which the claim is admitted.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 49 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 49(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM981395"></a>
 
-#### 50 Claim in respect of debt incurred after summary instalment order made
+#### 50 Claim in respect of debt incurred after debt repayment order made
 
-(1) This regulation applies if, after a summary instalment order has been made, a person (**A**) becomes a creditor of the debtor.
+(1) This regulation applies if, after a debt repayment order has been made, a person (**A**) becomes a creditor of the debtor.
 
 (2) A may submit a claim form to the supervisor in respect of the debt and the supervisor may accept the claim.
 
 (3) If the supervisor accepts the claim, A may be included as a creditor in the administration of the debtor's estate, but must not be paid a dividend under the order until all creditors included in the administration as creditors before the making of the order have been paid.
 
 (4) If the claim is not accepted, A may apply to the Assignee under [regulation 53](#DLM981398).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 50(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981396"></a>
 
@@ -796,18 +847,31 @@ A direction by a supervisor to the debtor's employer to pay all or part of the d
 
 #### 56 Notice of default under order
 
-The supervisor must as soon as practicable notify in writing the Assignee and each creditor of a default by the debtor under a summary instalment order.
+The supervisor must as soon as practicable notify in writing the Assignee and each creditor of a default by the debtor under a debt repayment order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981402"></a>
 
-#### 57 Variation or discharge of summary instalment order
+#### 57 Variation or discharge of debt repayment order
 
-(1) An application under [section 350](../../../act/public/2006/55-insolvency-act-2006.md#DLM387594) to vary or discharge a summary instalment order must—
+(1) An application under [section 350](../../../act/public/2006/55-insolvency-act-2006.md#DLM387594) to vary or discharge a debt repayment order must—
 
 - (a) be in writing; and
 - (b) state the reasons why the order should be varied or discharged.
 
 (2) The applicant must send a copy of the application to every person who will be adversely affected by the variation or discharge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 57(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981403"></a>
 
@@ -845,15 +909,21 @@ The supervisor must perform diligently and competently the duties of a superviso
 
 #### 61 Supervisor must provide Assignee with statement of receipts and payments after discharge of order
 
-(1) Within 20 working days after the discharge of the summary instalment order, the supervisor must provide the Assignee with a statement of receipts and payments.
+(1) Within 20 working days after the discharge of the debt repayment order, the supervisor must provide the Assignee with a statement of receipts and payments.
 
 (2) This regulation does not apply if the supervisor has used the Assignee's trust account for receipts and payments under the order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981408"></a>
 
 #### 62 Money received by supervisor
 
-(1) For the purposes of [section 351](../../../act/public/2006/55-insolvency-act-2006.md#DLM387595), instalments paid to the supervisor under a summary instalment order must be paid into—
+(1) For the purposes of [section 351](../../../act/public/2006/55-insolvency-act-2006.md#DLM387595), instalments paid to the supervisor under a debt repayment order must be paid into—
 
 - (a) the Assignee's trust account; or
 - (b) a bank account in the names of the debtor, the supervisor, and any other person that the supervisor thinks appropriate.
@@ -862,11 +932,17 @@ The supervisor must perform diligently and competently the duties of a superviso
 
 (3) If the supervisor elects not to use the Assignee's trust account for payments to the supervisor, the supervisor must personally bear the cost of the fees and other expenses incurred in maintaining the bank account that is used for the purpose.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 62(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM981409"></a>
 
 #### 63 Payments to creditors
 
-(1) Unless the order provides otherwise, payments to creditors must be made as follows while the summary instalment order is operative:
+(1) Unless the order provides otherwise, payments to creditors must be made as follows while the debt repayment order is operative:
 
 - (a) every 4 months, if the order is made before 24 March 2016:
 - (b) every 6 months, in any other case.
@@ -878,6 +954,7 @@ The supervisor must perform diligently and competently the duties of a superviso
 <details><summary>Amendment history</summary>
 
 - Regulation 63(1): replaced, on 24 March 2016, by [regulation 7](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736416) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 63(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -967,10 +1044,11 @@ The Assignee may refuse access to a public register maintained under [section 62
 
 #### 70 Additional information in public registers
 
-In addition to the information specified in [section 449(1)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the year and month of birth of the person who is or has been bankrupt or who is subject to a current summary instalment order or currently admitted to the no asset procedure.
+In addition to the information specified in [section 449(1)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the year and month of birth of the person who is or has been bankrupt or who is subject to a current debt repayment order or currently admitted to the no asset procedure.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 70: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Regulation 70: amended, on 24 March 2016, by [regulation 8](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736418) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 
 </details>
@@ -998,12 +1076,18 @@ In addition to the information specified in [section 449(1)](../../../act/public
 
 (1) This regulation applies when a person (**A**) must file, lodge, or submit a document or notice with or to the Assignee.
 
-(2) In the case of an application under [section 49](../../../act/public/2006/55-insolvency-act-2006.md#DLM385930) (debtor's application for automatic adjudication), [341](../../../act/public/2006/55-insolvency-act-2006.md#DLM387585) (application for a summary instalment order), or [362](../../../act/public/2006/55-insolvency-act-2006.md#DLM387710) (application for admission to no asset procedure), A must either—
+(2) In the case of an application under [section 49](../../../act/public/2006/55-insolvency-act-2006.md#DLM385930) (debtor's application for automatic adjudication), [341](../../../act/public/2006/55-insolvency-act-2006.md#DLM387585) (application for a debt repayment order), or [362](../../../act/public/2006/55-insolvency-act-2006.md#DLM387710) (application for admission to no asset procedure), A must either—
 
 - (a) complete the application online at the website of the Insolvency and Trustee Service, except that A must also sign and return the printed version of the application generated by the Insolvency and Trustee Service website; or
 - (b) print off a blank application form from the Insolvency and Trustee Service website, and take or post that form after completion to the Assignee.
 
 (3) In all other cases, A must take, fax, or post the document or notice to the Assignee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(2): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM981421"></a>
 
@@ -1126,6 +1210,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 122](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971835)
 
