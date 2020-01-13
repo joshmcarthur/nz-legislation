@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2018
+**Version as at:** 13 January 2020
 
 **Former title:** Takeovers Code Approval Order 2000
 
@@ -205,7 +205,10 @@ This code comes into force on 1 July 2001.
 
 **Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
 
-**code company** has the meaning given to it in [rule 3A](#DLM4721704)
+**code company**—
+
+- (a) has the meaning given to it in [rule 3A](#DLM4721704); and
+- (b) includes, for the purpose set out in [rule 3AB](#LMS305549), a company for the time being treated as a code company under that rule
 
 **company** has the same meaning as in [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
@@ -364,7 +367,7 @@ This code comes into force on 1 July 2001.
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 3(1) **code company**: replaced, on 31 August 2012, by [section 8(1)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Schedule rule 3(1) **code company**: replaced, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Schedule rule 3(1) **custodian**: inserted, on 1 June 2013, by [regulation 4(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **custodian**: amended, on 1 December 2014, by [regulation 4(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **derivative**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
@@ -421,23 +424,58 @@ This code comes into force on 1 July 2001.
 
 #### 3A Meaning of code company
 
-(1) **Code company** means a company that—
+(1) **Code company** means a company—
 
-- (a) is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
-- (b) was within paragraph (a) at any time during the period of 12 months before a date or the occurrence of an event referred to in this code; or
-- (c) has 50 or more shareholders and 50 or more share parcels.
+- (a) that is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
+- (b) that was within paragraph (a) at any time during the period of 12 months before a date or the occurrence of an event referred to in this code; or
+- (c) that—
+  - (i) has 50 or more shareholders and 50 or more share parcels; and
+  - (ii) is at least medium-sized.
 
-(2) However, if, as a result of a transaction or an event regulated under this code, a company that previously satisfied subclause (1)(c) ceases to have 50 or more shareholders and 50 or more share parcels, that company continues to be a code company for the purposes of [Part 7](#DLM10548).
+(2) *\[Revoked\]*
 
 (3) In this rule, **shareholder** means a shareholder holding a financial product that confers a voting right.
+
+(3A) In this rule, a company is **at least medium-sized** if—
+
+- (a) the company has completed 1 or more accounting periods and either or both of the following is true:
+  - (i) on the last day of the company’s most recently completed accounting period, the total assets of the company and its subsidiaries (if any) are at least $30 million:
+  - (ii) in the most recently completed accounting period, the total revenue of the company and its subsidiaries (if any) is at least $15 million; or
+- (b) the company has not completed its first accounting period and on the last day of the most recently completed month the total assets of the company and its subsidiaries (if any) are at least $30 million.
 
 (4) The definition of **code company** in this rule specifies the period of time to be specified by the code for the purposes of the definition of code company in the Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 3A: inserted, on 31 August 2012, by [section 9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Schedule rule 3A(1): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Schedule rule 3A(1)(a): replaced, on 1 December 2014, by [regulation 5(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288579) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3A(1)(a): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3A(1)(b): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3A(1)(c): replaced, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3A(2): revoked, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Schedule rule 3A(3): amended, on 1 December 2014, by [regulation 5(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288579) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3A(3A): inserted, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305549"></a>
+
+#### 3AB Extended meaning of code company for purpose of completing code-regulated transactions
+
+(1) This rule applies if a company ceases to be a code company within the meaning of [rule 3A(1)](#DLM4721704) as the result of, or during, a transaction or an event regulated under this code.
+
+(2) The company continues to be treated as a code company for the purpose of completing the transaction or event until the transaction or event is complete and all requirements of the code in relation to the transaction or event have been complied with.
+
+(3) For the purposes of subclause (2), if, as a result of the transaction or event, a person becomes a dominant owner in the company, **completing the transaction or event** includes applying the compulsory acquisition rules in [Part 7](#DLM10548) (and the transaction or event is not complete until those rules are applied).
+
+(4) Subclause (2) does not prevent the company from again becoming a code company under [rule 3A(1)](#DLM4721704).
+
+(5) In this rule, **dominant owner**, in relation to a company, means a person who becomes the holder or controller, or 2 or more persons acting jointly or in concert who become the holders or controllers, of 90% or more of the voting rights in the company (whether by reason of acceptances of an offer or otherwise).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3AB: inserted, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -3755,6 +3793,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743)
 
 [Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866) (LI 2018/183)
 
