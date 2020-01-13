@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 28 September 1993
 
@@ -3565,6 +3565,8 @@ A company must have 1 or more directors (*see* [section 10(d)](#DLM320108)).
 
 - (a) a person who is under 18 years of age:
 - (b) a person who is an undischarged bankrupt:
+- (baa) a person who is prohibited from being a director of a company under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
+- (bab) a person who is prohibited from directly or indirectly being concerned, or taking part, in the management of a company under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
 - (ba) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
@@ -3589,6 +3591,8 @@ A company must have 1 or more directors (*see* [section 10(d)](#DLM320108)).
 
 <details><summary>Amendment history</summary>
 
+- Section 151(2)(baa): inserted, on 13 January 2020, by [section 6](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85575) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 151(2)(bab): inserted, on 13 January 2020, by [section 6](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85575) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 151(2)(ba): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(c): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(d): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
@@ -13858,29 +13862,13 @@ The Registrar must remove a note of warning inserted under [section 366A](#DLM64
 
 #### 367 Application of Official Information Act 1982 and Privacy Act 1993
 
-(1) This section applies to—
-
-- (a) the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act; and
-- (b) the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act; and
-- (c) the Registrar; and
-- (d) a Deputy Registrar; and
-- (e) a District Registrar; and
-- (f) an Assistant Registrar.
-
-(2) Notwithstanding the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a person to whom this section applies may refuse to disclose a document, information, or report in his or her possession obtained in making, or acquired as a result of, an inspection under [section 365](#DLM323213), until the purpose for which the inspection is carried out has been satisfied.
-
-(3) Notwithstanding the Official Information Act 1982, where a person requests disclosure of whether an inspection under [section 365](#DLM323213) is being, or is proposed to be, or has been carried out, as the case may be, no person to whom this section applies is required to disclose that information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) unless—
-
-- (a) the disclosure of that information would not be likely to prejudice the commercial position of any person; and
-- (b) there is no other good reason for withholding that information under that Act.
-
-1955 No 63 s 9AA; 1988 No 236 s 2
-
 <details><summary>Amendment history</summary>
 
-- Section 367(1): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 367: repealed, on 13 January 2020, by [section 7](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6461841"></a>
 
@@ -13904,11 +13892,13 @@ The Registrar must remove a note of warning inserted under [section 366A](#DLM64
 
 #### 368 Appeals from decisions under section 367
 
-(1) A person who is aggrieved by a refusal to disclose a document, information, or report under [section 367](#DLM323222) may appeal to the court within 15 working days after being notified of that refusal, or within such further time as the court may allow.
+<details><summary>Amendment history</summary>
 
-(2) On hearing the appeal, the court may confirm the refusal, or give such directions, or make such determination in the matter as the court thinks fit.
+- Section 368: repealed, on 13 January 2020, by [section 8](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85578) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
-1955 No 63 s 9BA
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM323225"></a>
 
@@ -14386,8 +14376,10 @@ Any person who, not being incorporated with limited liability, whether alone or 
 
 (1) Where—
 
-- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months); or
-- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961,—
+- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), including an offence under [section 138A](#DLM6183100); or
+- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (ba) a person has been convicted of an offence under [section 143A(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356691) or [143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
+- (bb) a person has been convicted of an offence under [section 148](../1994/166-tax-administration-act-1994.md#DLM356930) of the Tax Administration Act 1994 of aiding, abetting, inciting, or conspiring with another person to commit an offence against [section 143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of that Act,—
 - (c) *\[Repealed\]*
 
 that person shall not, during the period of 5 years after the conviction or the judgment, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company, unless that person first obtains the leave of the court which may be given on such terms and conditions as the court thinks fit.
@@ -14403,6 +14395,10 @@ that person shall not, during the period of 5 years after the conviction or the 
 <details><summary>Amendment history</summary>
 
 - Section 382(1)(a): replaced, on 1 May 2015, by [section 53](../2014/46-companies-amendment-act-2014.md#DLM6144152) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 382(1)(a): amended, on 13 January 2020, by [section 9(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85579) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 382(1)(b): amended, on 13 January 2020, by [section 9(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85579) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 382(1)(ba): inserted, on 13 January 2020, by [section 9(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85579) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 382(1)(bb): inserted, on 13 January 2020, by [section 9(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85579) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 382(1)(c): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -14413,8 +14409,10 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 (1) Where—
 
-- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), including an offence under [section 138A](#DLM6183100), or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
+- (ba) a person has been convicted of an offence under [section 143A(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356691) or [143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
+- (bb) a person has been convicted of an offence under [section 148](../1994/166-tax-administration-act-1994.md#DLM356930) of the Tax Administration Act 1994 of aiding, abetting, inciting, or conspiring with another person to commit an offence against [section 143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of that Act; or
 - (c) a person has, while a director of a company and whether convicted or not,—
   - (i) persistently failed to comply with this Act, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
   - (ii) been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
@@ -14457,6 +14455,9 @@ the court may make an order that the person must not, without the leave of the c
 
 - Section 383(1): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(a): replaced, on 1 May 2015, by [section 54](../2014/46-companies-amendment-act-2014.md#DLM6144153) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 383(1)(a): amended, on 13 January 2020, by [section 10(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 383(1)(ba): inserted, on 13 January 2020, by [section 10(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 383(1)(bb): inserted, on 13 January 2020, by [section 10(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(c)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
@@ -14910,7 +14911,8 @@ A document, other than a document in any legal proceedings, may be served on a d
 - (c) delivered in such manner as the court directs; or
 - (d) delivered in accordance with an agreement made with the body corporate; or
 - (e) posted to the address of the principal office of the body corporate or delivered to a box at a document exchange which the body corporate is using at the time; or
-- (f) sent by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal office or principal place of business of the body corporate.
+- (f) sent by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal office or principal place of business of the body corporate; or
+- (g) sent by email to an electronic address used by the body corporate.
 
 (3A) Despite subsections (1) to (3), a shareholder or creditor may notify the company—
 
@@ -14930,6 +14932,8 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 
 <details><summary>Amendment history</summary>
 
+- Section 391(3)(f): amended, on 13 January 2020, by [section 11(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85581) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 391(3)(g): inserted, on 13 January 2020, by [section 11(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85581) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 391(3A): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 391(3B): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 391(3C): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
@@ -15359,14 +15363,18 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 (5) The constitution of a company may provide that a proxy is not effective unless it is produced by a specified time before the start of a meeting if the time specified is not earlier than 48 hours before the start of the meeting.
 
-(6) For the purposes of subclause (5), the constitution may provide for different matters for different kinds of proxies (for example, a different specified time for the production of a proxy by electronic means).
+(5A) However, if a time is specified in the constitution of a company under subclause (5) but the notice of the meeting provides that a proxy may be produced by a later time (being a time before the start of the meeting), a proxy produced by that later time is still effective.
+
+(6) For the purposes of subclauses (5) and (5A), the constitution or the notice may provide for different matters for different kinds of proxies (for example, a different specified time for the production of a proxy by electronic means).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 6(3): amended, on 31 August 2012, by [section 11(4)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Schedule 1 clause 6(3): amended, on 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 - Schedule 1 clause 6(3A): inserted, on 31 August 2012, by [section 11(5)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Schedule 1 clause 6(5A): inserted, on 13 January 2020, by [section 12(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85582) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Schedule 1 clause 6(6): inserted, on 30 May 2017, by [section 36(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971683) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 6(6): amended, on 13 January 2020, by [section 12(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85582) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -15386,8 +15394,8 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 (4A) Despite subclause (4),—
 
-- (a) the constitution of a company may specify a time by which postal votes that are cast using electronic means must reach the person who is authorised to receive and count postal votes at the meeting; and
-- (b) that time may be less than 48 hours before the start of the meeting.
+- (a) the constitution of a company, or the notice of the meeting, may specify a time (being a time less than 48 hours before the start of the meeting) by which postal votes that are cast using electronic means must reach the person who is authorised to receive and count postal votes at the meeting; and
+- (b) such postal votes must reach that person by the specified time (or, if different times are specified in the constitution and the notice, the later of those times).
 
 (5) It is the duty of a person authorised to receive and count postal votes at a meeting—
 
@@ -15410,7 +15418,7 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 7(1A): inserted, on 31 August 2012, by [section 11(6)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
-- Schedule 1 clause 7(4A): inserted, on 30 May 2017, by [section 36(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971683) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 7(4A): replaced, on 13 January 2020, by [section 12(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85582) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -16320,6 +16328,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS31325) (2019 No 68)
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 2](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85583)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 7](../2019/56-statutes-amendment-act-2019.md#LMS58913)
 
