@@ -2,24 +2,24 @@
 title: "Continental Shelf Act 1964"
 work: "act/public/1964/28"
 number: "1964 No 28"
-assent: "1964-11-03"
+assent: "1964-11-02"
 ---
 
 <a id="DLM351638"></a>
 
 # Continental Shelf Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 13 January 2020
 
 **Assent:** 3 November 1964
 
 **Commencement:** 3 November 1964
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -105,14 +105,14 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 (1) No person shall prospect or mine for, or carry on any operations for the recovery of, minerals in the seabed or subsoil of the continental shelf except in pursuance of a licence issued under this section.
 
-(2) The Minister of Energy may from time to time, on application in that behalf, grant to any person a licence authorising the licensee to prospect and mine for, and carry on operations for the recovery of, minerals or of minerals of any specified kinds in any specified area of the continental shelf.
+(2) The Minister of Energy and Resources may from time to time, on application in that behalf, grant to any person a licence authorising the licensee to prospect and mine for, and carry on operations for the recovery of, minerals or of minerals of any specified kinds in any specified area of the continental shelf.
 
 (3) Subject to [section 5A](#DLM351675), every licence granted under this section shall be subject to such conditions as the Minister, when granting the licence, thinks fit to impose in the circumstances of each particular case, including, but without limiting the generality of the foregoing provisions of this section, conditions requiring the licensee—
 
 - (a) to comply with such conditions as to safety as are specified in the licence, and for this purpose the Minister may require the licensee to comply with all or any of the provisions as to safety of the Mining Act 1926 or the Coal Mines Act 1925 or of any regulations under either of those Acts, with such modifications as the Minister considers necessary:
 - (b) to pay to the Crown in respect of minerals recovered by the licensee from the continental shelf such royalties as are specified in the licence.
 
-(4) The grant of a licence under this section shall in every case be in the absolute discretion of the Minister of Energy.
+(4) The grant of a licence under this section shall in every case be in the absolute discretion of the Minister of Energy and Resources.
 
 (5) Any number of licences under this section may be granted to the same person.
 
@@ -122,12 +122,14 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 (8) No licence may be granted under this section after the commencement of [section 5AA](#DLM5236113), regardless of whether an application for the licence is made before that date. Instead, clause 5 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of the Crown Minerals Act 1991 applies to the application as if it were an application described in subclause (1) of that clause.
 
-(9) A person granted a licence to prospect for minerals under this section before the commencement of [section 5AA](#DLM5236113) may apply for a subsequent exploration or mining permit in accordance with [section 32](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991 as if the licence to prospect were a prospecting permit or exploration permit granted under that Act by operation of section 5AA.
+(9) A person granted a licence to prospect for minerals under this section before the commencement of [section 5AA](#DLM5236113) may apply for a subsequent exploration or mining permit in accordance with [section 32](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991 as if the licence to prospect were a prospecting permit or exploration permit granted under that Act by operation of section 5AA.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(2): amended, on 13 January 2020, by [section 14](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85585) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5(2): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 5(3): amended, on 1 August 1996, by section 3 of the Continental Shelf Amendment Act 1996 (1996 No 71).
+- Section 5(4): amended, on 13 January 2020, by [section 14](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85585) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5(4): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 5(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(8): inserted, on 24 May 2013, by [section 5](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138008) of the Continental Shelf Amendment Act 2013 (2013 No 16).
@@ -158,22 +160,27 @@ From the commencement of this section, the [Crown Minerals Act 1991](../1991/70-
 (1) This section applies to—
 
 - (a) every licence granted under [section 5](#DLM351671) in respect of the exploitation of the non-living resources of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured; and
-- (b) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 in respect of the exploration or prospecting for or the mining of petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured; and
-- (c) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991, in respect of the exploration or prospecting for, or the mining of, minerals other than petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured.
+- (b) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 in respect of the exploration for or the mining of petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured; and
+- (c) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991, in respect of the exploration for or the mining of minerals other than petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured.
 
-(2) The Minister of Energy shall impose in every licence to which this section applies the condition that the licensee pay to the Crown royalties at the rate specified in the licence.
+(2) The Minister of Energy and Resources shall impose in every licence to which this section applies the condition that the licensee pay to the Crown royalties at the rate specified in the licence.
 
-(3) The Minister of Transport shall impose in every permit to which this section applies the condition that the holder of the permit pay to the Crown royalties at the rate specified in the permit.
+(3) The Minister of Energy and Resources shall impose in every permit to which this section applies the condition that the holder of the permit pay to the Crown royalties at the rate specified in the permit.
 
-(4) In specifying the rate of royalties for the purposes of subsection (2) or subsection (3), the relevant Minister shall have regard to New Zealand's rights and obligations under article 82 of the Convention.
+(4) In specifying the rate of royalties for the purposes of subsection (2) or subsection (3), the Minister shall have regard to New Zealand's rights and obligations under article 82 of the Convention.
 
 (5) The Crown shall make all payments or contributions in kind required to be made to the Authority from time to time under the terms of article 82 of the Convention.
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 August 1996, by section 4 of the Continental Shelf Amendment Act 1996 (1996 No 71).
+- Section 5A(1)(b): amended, on 13 January 2020, by [section 15(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85586) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5A(1)(b): amended, on 24 May 2013, by [section 7(1)](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138011) of the Continental Shelf Amendment Act 2013 (2013 No 16).
+- Section 5A(1)(c): amended, on 13 January 2020, by [section 15(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85586) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5A(1)(c): inserted, on 24 May 2013, by [section 7(2)](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138011) of the Continental Shelf Amendment Act 2013 (2013 No 16).
+- Section 5A(2): amended, on 13 January 2020, by [section 15(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85586) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 5A(3): amended, on 13 January 2020, by [section 15(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85586) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 5A(4): amended, on 13 January 2020, by [section 15(5)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85586) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -272,11 +279,12 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 (2) In the application of this Act to the Cook Islands—
 
 - (a) every reference to New Zealand shall be read as a reference to the Cook Islands:
-- (b) every reference in [section 5](#DLM351671) to the Minister of Energy shall be read as a reference to the Council of State of the Cook Islands or the Cabinet of Ministers of Niue, as the case may require:
+- (b) every reference in [section 5](#DLM351671) to the Minister of Energy and Resources shall be read as a reference to the Council of State of the Cook Islands or the Cabinet of Ministers of Niue, as the case may require:
 - (c) the powers conferred on the Governor-General in Council may be exercised by the Legislative Assembly of the Cook Islands or the Niue Assembly, as the case may require, by Ordinance.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(2)(b): amended, on 13 January 2020, by [section 16](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 9(2)(b): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 9(2)(b): amended, at 11 pm on 19 October 1974, pursuant to [section 2(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/43-niue-amendment-act-1974.md) of the Niue Amendment Act 1974 (1974 No 43).
 - Section 9(2)(b): amended, at 10.30 pm on 4 August 1965, pursuant to [section 57(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) of the Cook Islands Amendment Act 1964 (1964 No 70).
@@ -284,50 +292,23 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Continental Shelf Act 1964 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 3](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85588)
 
 [Continental Shelf Amendment Act 2013](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138003) (2013 No 16)
 
