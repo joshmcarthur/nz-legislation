@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 13 January 2020
 
 **Assent:** 4 December 2002
 
@@ -223,7 +223,7 @@ In this Act,—
 
 **registered geographical indication** has the same meaning as in [section 7(1)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390819) of the Geographical Indications (Wine and Spirits) Registration Act 2006
 
-**registered trade mark** means a trade mark that is on the register
+**registered trade mark** means, subject to [section 60](#DLM164631), a trade mark that is on the register
 
 **regulations** means, except in [sections 54 to 56](#DLM164622), [63](#DLM164636), [79](#DLM164661), and [80](#DLM164662), regulations in force under this Act
 
@@ -300,6 +300,7 @@ In this Act,—
 - Section 5(1) **protected geographical indication**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **protected international trade mark (New Zealand)**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **registered geographical indication**: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 5(1) **registered trade mark**: amended, on 13 January 2020, by [section 123](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85747) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5(1) **series of trade marks**: replaced, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **specified goods**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **trade mark** paragraph (b): replaced, on 16 September 2011, by [section 4(10)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -338,6 +339,18 @@ In this Act, unless the context otherwise requires, every reference to—
 (3) The use of the whole of a registered trade mark is also a use of any registered component part of a trade mark registered in the name of the same owner.
 
 1953 No 66 s 2(3)
+
+<a id="LMS304824"></a>
+
+#### 7A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS304903) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 13 January 2020, by [section 124](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85749) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM164443"></a>
 
@@ -434,6 +447,18 @@ Subject to [section 100](#DLM164697), the rights referred to in [section 10](#DL
 - (b) all prescribed fees, if any, must be paid in respect of the application:
 - (c) the Commissioner must be satisfied that there are no absolute or relative grounds set out in this Part that would prevent the registration of the trade mark.
 
+<a id="LMS304826"></a>
+
+#### 13A Trade mark not registrable if related certification trade mark owned
+
+If a person owns a certification trade mark in respect of goods or services, a trade mark in respect of goods or services of the kind certified must not be registered in the name of that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 13 January 2020, by [section 125](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85751) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM164455"></a>
 
 #### 14 Additional provisions that relate to registrability of certification trade marks
@@ -441,7 +466,13 @@ Subject to [section 100](#DLM164697), the rights referred to in [section 10](#DL
 A certification trade mark in respect of goods or services—
 
 - (a) may be registered in the name, as owner, of the person who certifies the goods or services; but
-- (b) may not be registered in the name of a person who carries on a trade in goods or in services of the kind certified.
+- (b) may not be registered in the name of a person who owns a trade mark in respect of, or otherwise carries on trade in, goods or in services of the kind certified.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(b): amended, on 13 January 2020, by [section 126](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85752) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM164456"></a>
 
@@ -988,16 +1019,16 @@ On the registration of a trade mark, the Commissioner must—
 
 <a id="DLM164620"></a>
 
-#### 53 Reissuing certificate of registration
+#### 53 Replacement of certificate of registration
 
-The Commissioner may issue a further certificate of registration if—
+The Commissioner must issue a new certificate of registration to replace an existing certificate if—
 
-- (a) an application for a further certificate of registration has been made in the prescribed manner; and
+- (a) an application for a new certificate of registration has been made in the prescribed manner; and
 - (b) the prescribed fee, if any, has been paid.
 
 <details><summary>Amendment history</summary>
 
-- Section 53: replaced, on 16 September 2011, by [section 6](../2011/71-trade-marks-amendment-act-2011.md#DLM2290038) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 53: replaced, on 13 January 2020, by [section 127](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85754) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1074,54 +1105,75 @@ The registration of a trade mark may be renewed in accordance with [section 59](
 
 <a id="DLM164630"></a>
 
-#### 59 Notice of pending expiration of registration of trade mark
+#### 59 Procedure for renewal of registration
 
-(1) The Commissioner must, on an application made by the owner of a registered trade mark in the prescribed manner and within the prescribed time, renew the registration of the trade mark from the date that the registration expires.
+(1) On application by the owner of a registered trade mark, the Commissioner must renew the registration of the trade mark from the date on which the registration expires (the **expiry date**).
 
-(2) Before the registration of a trade mark expires and if an owner has not made an application under subsection (1), the Commissioner must, in the prescribed manner, send to the owner a notice of the—
+(2) An application for renewal must be made to the Commissioner—
 
-- (a) date on which the registration of the trade mark will expire; and
-- (b) conditions as to the payment of fees or otherwise on which a renewal of registration may be obtained; and
-- (c) removal of the registration, subject to any conditions specified by the Commissioner as to the trade mark's restoration to the register if, at the expiration of the period of 10 years, the conditions referred to in paragraph (b) have not been complied with.
+- (a) not more than 12 months before, and not more than 6 months after, the expiry date; and
+- (b) in the prescribed manner.
 
-(3) The Commissioner must remove the trade mark from the register, subject to any conditions specified by the Commissioner as to the trade mark's restoration to the register, if, at the expiration of the period of 10 years,—
+(3) If the owner has not applied for renewal, the Commissioner must send to the owner a notice setting out—
 
-- (a) notification of the date of expiry has been sent under subsection (2)(a); and
-- (b) the conditions referred to in subsection (2)(b) have not been complied with.
+- (a) the date on which the registration of the trade mark will expire; and
+- (b) the conditions (as to the payment of fees or otherwise) on which the registration will be renewed (the **renewal conditions**); and
+- (c) that,—
+  - (i) if the registration is not renewed before the expiry date, the register will be changed to record that the trade mark’s status is registered-past expiry date; and
+  - (ii) if the registration has still not been renewed 6 months after the expiry date, the trade mark will be removed from the register.
 
-1953 No 66 s 29(3)
+(4) The notice must be sent in the prescribed manner before the expiry date.
+
+(5) If the registration of a trade mark is not renewed before its expiry date, the Commissioner must record on the register that its status is registered-past expiry date (until the registration is renewed or it is removed from the register).
+
+(6) The Commissioner must remove the trade mark from the register if—
+
+- (a) notice has been sent under subsection (3); and
+- (b) 6 months have elapsed since the expiry date; and
+- (c) the renewal conditions have not been met.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: replaced, on 13 January 2020, by [section 128](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85760) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM164631"></a>
 
-#### 60 Status of trade mark removed from register for non-payment of renewal fee
+#### 60 Effect of registered-past expiry date status
 
-(1) A trade mark that has been removed from the register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered trade mark when determining the registrability of a later application.
+(1) A trade mark has the status of **registered-past expiry date** if—
 
-(2) Subsection (1) does not apply if the Commissioner is satisfied either that—
+- (a) the trade mark’s registration expiry date (referred to in [section 59](#DLM164630)) has passed; but
+- (b) the trade mark has not yet been removed from the register.
 
-- (a) there has been no genuine use of the trade mark that has been removed during the 2 years immediately before its removal; or
-- (b) no deception or confusion would be likely to arise from the use of the trade mark that is the subject of the application by reason of any previous use of the trade mark that has been removed.
+(2) While the trade mark’s status is registered-past expiry date, the trade mark—
 
-1953 No 66 s 29(4)
+- (a) is not a registered trade mark for the purposes of [subparts 1 to 3](#DLM164675) of Part 4; but
+- (b) is a registered trade mark for all other purposes.
+
+(3) If the trade mark’s registration is renewed before it is removed from the register under [section 59(6)](#DLM164630),—
+
+- (a) the renewed registration takes effect from the expiry date (*see* [section 59(1)](#DLM164630)); and
+- (b) the trade mark is taken to have remained a registered trade mark for all purposes from that date as if its status had not changed.
+
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 13 January 2020, by [section 128](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85760) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM7389425"></a>
 
 #### 60A Status of geographical indication removed from register for non-payment of renewal fee
 
-(1) A geographical indication that has been removed from the register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered geographical indication when determining the registrability of a later trade mark application.
-
-(2) Subsection (1) does not apply if the Commissioner is satisfied that, in the case of a foreign geographical indication,—
-
-- (a) the geographical indication is not, or has ceased to be, protected in its country of origin; or
-- (b) the geographical indication has fallen into disuse in its country of origin.
-
-2006 No 60 [s 47C](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051604)
-
 <details><summary>Amendment history</summary>
 
-- Section 60A: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 60A: repealed, on 13 January 2020, by [section 128](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85760) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
+
+*\[Repealed\]*
 
 ### Voluntary cancellation of registration of trade mark
 
@@ -1174,17 +1226,23 @@ The Commissioner may, on the application of an aggrieved person or on the Commis
 
 #### 65 Application for revocation of registration of trade mark
 
-(1) An aggrieved person may apply to the Commissioner or the court for the revocation of the registration of a trade mark.
+(1) An aggrieved person may apply to the Commissioner or the court for the revocation of the registration of a trade mark on any of the grounds set out in [section 66](#DLM164640).
 
 (2) The Commissioner or the court may refuse any application for the revocation of the registration of a trade mark that is vexatious.
 
 Trade Marks Act 1998 s 22(6) (Singapore)
 
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 13 January 2020, by [section 129](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85761) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM164640"></a>
 
 #### 66 Grounds for revoking registration of trade mark
 
-(1) The registration of a trade mark may be revoked on any of the following grounds:
+(1) The grounds for revoking the registration of a trade mark are as follows:
 
 - (a) that at no time during a continuous period of 3 years or more was the trade mark put to genuine use in the course of trade in New Zealand, by the owner for the time being, in relation to goods or services in respect of which it is registered:
 - (b) *\[Repealed\]*
@@ -1197,9 +1255,9 @@ Trade Marks Act 1998 s 22(6) (Singapore)
 
 (1A) For the purposes of subsection (1)(a), **continuous period** means a period that commences from a date after the actual date of registration and continues uninterrupted up to the date 1 month before the application for revocation.
 
-(2) However, despite subsection (1), a trade mark may not be revoked for its non-use if its non-use is due to special circumstances that are outside the control of the owner of the trade mark.
+(2) However, there are not grounds for revoking the registration of a trade mark for its non-use if its non-use is due to special circumstances that are outside the control of the owner of the trade mark.
 
-(3) The registration of a trade mark must not be revoked on the ground in subsection (1)(a) if that use is commenced or resumed after the expiry of the 3-year period and before the application for revocation is made.
+(3) Subsection (1)(a) does not apply if the owner commences or resumes genuine use of the trade mark in the course of trade in New Zealand after the expiry of the 3-year period and before the application for revocation is made.
 
 (4) Any commencement or resumption of use referred to in subsection (3) after the expiry of the 3-year period but within the period of 1 month before the making of the application for revocation must be disregarded unless preparation for the commencement or resumption began before the owner became aware that the application may be made.
 
@@ -1207,11 +1265,12 @@ Trade Marks Act 1998 s 22(6) (Singapore)
 
 <details><summary>Amendment history</summary>
 
+- Section 66(1): amended, on 13 January 2020, by [section 130(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85762) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 66(1)(a): replaced, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 66(1)(b): repealed, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 66(1A): inserted, on 16 September 2011, by [section 7(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 66(3): amended, on 16 September 2011, by [section 7(3)(a)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 66(3): amended, on 16 September 2011, by [section 7(3)(b)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(2): amended, on 13 January 2020, by [section 130(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85762) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 66(3): replaced, on 13 January 2020, by [section 130(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85762) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1235,7 +1294,10 @@ If an owner or a licensee intends to oppose an application for the revocation of
 
 #### 68 Revocation of registration of trade mark
 
-(1) If grounds for revocation exist in respect of only some of the goods or services in respect of which the trade mark is registered, revocation relates only to those goods or services.
+(1) If the Commissioner or the court is satisfied that grounds for revocation of the registration of the trade mark exist, the Commissioner or the court must,—
+
+- (a) if the grounds exist in respect of all of the goods or services in respect of which the trade mark is registered, revoke the registration of the trade mark; or
+- (b) if the grounds exist in respect of only some of the goods or services in respect of which the trade mark is registered, revoke the registration of the trade mark in so far as it relates to those goods or services.
 
 (2) If the registration of a trade mark is revoked to any extent, the rights of the owner, to that extent, cease on—
 
@@ -1243,6 +1305,12 @@ If an owner or a licensee intends to oppose an application for the revocation of
 - (b) if the Commissioner or the court is satisfied that the grounds for revocation of the registration of the trade mark existed at an earlier date, that date.
 
 Trade Marks Act 1998 s 22(7), (8) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): replaced, on 13 January 2020, by [section 131](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85763) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Disclaimer of use of trade mark
 
@@ -3976,13 +4044,20 @@ In an action or proceeding relating to a trade mark or trade name, the court or 
 
 <a id="DLM165201"></a>
 
-#### 167 Security for costs
+#### 167 Commissioner or court may require security for costs
 
-(1) If a party to any legal proceedings under this Act does not reside, and does not carry on business, in New Zealand, the Commissioner or the court, as the case may be, may require the person to give security for the costs of the proceedings.
+(1) The Commissioner or the court, as the case may be, may require a party to legal proceedings under this Act to give security for the costs of the proceedings if satisfied that—
 
-(2) If the person does not comply with subsection (1), the Commissioner or the court may treat the proceedings as abandoned by the person and determine the matter accordingly.
+- (a) the party does not reside, and does not carry on business, in New Zealand; or
+- (b) there is reason to believe that the party will be unable to pay the costs of the other party if unsuccessful in the proceedings.
 
-1953 No 66 s 62(2)
+(2) If the party does not give the security required, the Commissioner or the court may treat the proceedings as abandoned by the party and determine the matter accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 167: replaced, on 13 January 2020, by [section 132](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85765) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM165202"></a>
 
@@ -4213,6 +4288,7 @@ The register must contain the following:
 
 - (a) all registered trade marks with the names and addresses of their owners:
 - (b) the actual date of registration, the deemed date of registration, and the date of application in New Zealand:
+- (ba) if the trade mark’s status is registered-past expiry date (as defined in [section 60](#DLM164631)), a statement to that effect:
 - (c) assignments and transmissions:
 - (d) memoranda referred to in [section 78(c)](#DLM164659):
 - (e) disclaimers:
@@ -4224,6 +4300,7 @@ The register must contain the following:
 <details><summary>Amendment history</summary>
 
 - Section 182(b): replaced, on 15 December 2005, by [section 15](../2005/116-trade-marks-amendment-act-2005.md#DLM362649) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 182(ba): inserted, on 13 January 2020, by [section 133](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85766) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 182(d): replaced, on 16 September 2011, by [section 25](../2011/71-trade-marks-amendment-act-2011.md#DLM2290126) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
@@ -4363,20 +4440,13 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 #### 191 Declarations, etc, on behalf of certain persons
 
-(1) Any of the relevant persons described in subsection (2) may make a declaration and do anything required or permitted by or under this Act in the name and on behalf of a person who is not 18 years or over or is incapable of making a declaration or doing that thing.
+<details><summary>Amendment history</summary>
 
-(2) The relevant persons referred to in subsection (1) are—
+- Section 191: repealed, on 13 January 2020, by [section 134](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85767) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
-- (a) the person's guardian:
-- (b) the person's statutory administrator, if any:
-- (c) a person appointed by the court who has jurisdiction in respect of the person's property.
+</details>
 
-(3) An appointment may be made by the court for the purposes of this section on the application of—
-
-- (a) any person acting on behalf of a person who is not 18 years or over or is incapable of making a declaration or doing anything required or permitted by or under this Act; or
-- (b) any other person interested in the making of the declaration or the doing of the thing.
-
-1953 No 66 s 77
+*\[Repealed\]*
 
 ### Substitution
 
@@ -4629,7 +4699,7 @@ For the purpose of giving effect to an international agreement or arrangement to
 
 #### 201 Acts amended
 
-The Acts specified in the [Schedule](#DLM165269) are amended in the manner indicated in that schedule.
+The Acts specified in [Schedule 1](#DLM165269) are amended in the manner indicated in that schedule.
 
 ### Transitional and savings provisions
 
@@ -4734,9 +4804,59 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 1953 No 66 s 84(1), (3)
 
+<a id="LMS304903"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 7A](#LMS304824)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 January 2020, by [section 135](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85768) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS304902"></a>
+
+## Part 1 Provision relating to Regulatory Systems (Economic Development) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 13 January 2020, by [section 135](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85768) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS304901"></a>
+
+#### 1 Restoration provisions continued for trade marks removed before commencement date
+
+(1) Despite their replacement or revocation by the Amendment Act, the restoration provisions continue to apply in relation to a trade mark that, before the commencement date, was removed from the register for non-payment of the renewal fee.
+
+(2) This clause is repealed at the close of the day that is 1 year after the commencement date.
+
+(3) In this clause,—
+
+**Amendment Act** means the [Regulatory Systems (Economic Development) Amendment Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548)
+
+**commencement date** means the date on which [section 128](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85760) of the Amendment Act comes into force
+
+**restoration provisions** means sections 59 and 60 of this Act and regulation 134 of the Trade Marks Regulations 2003 as in force immediately before the commencement date.
+
+2021-01-13
+
+[Trade Marks Act 2002](#DLM164239)
+
+See clause 1(2) above for the repeal of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 January 2020, by [section 135](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85768) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM165269"></a>
 
-## Schedule Acts amended
+## Schedule 1 Acts amended
 
 [s 201](#DLM165256)
 
@@ -4845,6 +4965,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 13](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85770)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
