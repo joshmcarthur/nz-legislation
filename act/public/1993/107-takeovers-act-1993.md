@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 13 January 2020
 
 **Assent:** 28 September 1993
 
@@ -53,7 +53,12 @@ Title
 
 (1) In this Act, unless the context otherwise requires,—
 
-**code company** has the meaning given to it in [section 2A](#DLM4721602)
+**accounting period** has the same meaning as in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**code company**—
+
+- (a) has the meaning given to it in [section 2A](#DLM4721602); and
+- (b) includes, for the purpose set out in [section 2AB](#LMS305341), a company for the time being treated as a code company under that section
 
 **company** has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
@@ -103,6 +108,8 @@ Title
 
 **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the [Companies Act 1993](105-companies-act-1993.md#DLM319569)
 
+**subsidiary** has the same meaning as in [sections 5 to 8](105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+
 **takeovers code** means the regulations made under [section 19](#DLM325852)
 
 **voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
@@ -125,7 +132,8 @@ Title
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **code company**: replaced, on 31 August 2012, by [section 4](../2012/68-takeovers-amendment-act-2012.md#DLM4444807) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Section 2(1) **accounting period**: inserted, on 13 January 2020, by [section 116(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85734) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2(1) **code company**: replaced, on 13 January 2020, by [section 116(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85734) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2(1) **company**: replaced, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **court**: replaced, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **director**: replaced, on 3 July 2014, by [section 31(2)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
@@ -149,6 +157,7 @@ Title
 - Section 2(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **specified company**: repealed, on 7 July 2010, by [section 4(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **stock exchange**: repealed, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) **subsidiary**: inserted, on 13 January 2020, by [section 116(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85734) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2(1) **takeovers code**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **voting right**: inserted, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **voting right** paragraph (a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -161,21 +170,60 @@ Title
 
 #### 2A Meaning of code company
 
-(1) **Code company** means a company that—
+(1) **Code company** means a company—
 
-- (a) is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
-- (b) was within paragraph (a) at any time during a period specified in the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
-- (c) has 50 or more shareholders and 50 or more share parcels.
+- (a) that is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
+- (b) that was within paragraph (a) at any time during a period specified in the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
+- (c) that—
+  - (i) has 50 or more shareholders and 50 or more share parcels; and
+  - (ii) is at least medium-sized.
 
-(2) However, if, as a result of a transaction or an event regulated under the code, a company that previously satisfied subsection (1)(c) ceases to have 50 or more shareholders and 50 or more share parcels, that company continues to be a code company for the purposes of [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code.
+(2) *\[Repealed\]*
 
 (3) In this section, **shareholder** means a shareholder holding a financial product that confers a voting right.
+
+(4) In this section, a company is **at least medium-sized** if—
+
+- (a) the company has completed 1 or more accounting periods and either or both of the following are true:
+  - (i) on the last day of the company’s most recently completed accounting period, the total assets of the company and its subsidiaries (if any) are at least $30 million:
+  - (ii) in the most recently completed accounting period, the total revenue of the company and its subsidiaries (if any) is at least $15 million; or
+- (b) the company has not completed its first accounting period and on the last day of the most recently completed month the total assets of the company and its subsidiaries (if any) are at least $30 million.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 31 August 2012, by [section 5](../2012/68-takeovers-amendment-act-2012.md#DLM4444810) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Section 2A(1): amended, on 13 January 2020, by [section 117(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(1)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2A(1)(a): amended, on 13 January 2020, by [section 117(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2A(1)(b): amended, on 13 January 2020, by [section 117(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2A(1)(c): replaced, on 13 January 2020, by [section 117(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2A(2): repealed, on 13 January 2020, by [section 117(5)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2A(4): inserted, on 13 January 2020, by [section 117(6)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305341"></a>
+
+#### 2AB Extended meaning of code company for purpose of completing code-regulated transactions
+
+(1) This section applies if a company ceases to be a code company within the meaning of [section 2A(1)](#DLM4721602) as the result of, or during, a transaction or an event regulated under the takeovers code.
+
+(2) The company continues to be treated as a code company for the purpose of completing the transaction or event, until the transaction or event is complete and all requirements of the code in relation to the transaction or event have been complied with.
+
+(3) For the purposes of subsection (2), if, as a result of the transaction or event, a person becomes a dominant owner in the company, **completing the transaction or event** includes applying the compulsory acquisition rules in [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code (and the transaction or event is not complete until those rules are applied).
+
+(4) Subsection (2) does not prevent the company from again becoming a code company under [section 2A(1)](#DLM4721602).
+
+(5) In this section,—
+
+- (a) **dominant owner**, in relation to a company, means a person who becomes the holder or controller, or 2 or more persons acting jointly or in concert who become the holders or controllers, of 90% or more of the voting rights in the company (whether by reason of acceptances of an offer or otherwise):
+- (b) words or expressions used in the definition of dominant owner have the same meanings as they have in the takeovers code:
+- (c) a reference to rules in [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code includes any other rules that, with or without modification, replace or correspond to those rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AB: inserted, on 13 January 2020, by [section 118](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85740) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -3023,6 +3071,12 @@ If the amount to be reimbursed is agreed, the amount is recoverable as a debt du
 
 ## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 March 2017, by [section 133](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971863) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7205343"></a>
 
 #### 1 Application of sections 47 to 53
@@ -3030,6 +3084,49 @@ If the amount to be reimbursed is agreed, the amount is recoverable as a debt du
 (1) [Sections 47 to 53](#DLM326763) apply in relation to an offer or a takeover notice only if the takeover notice is received by the target company on or after the date on which this clause comes into force (and rule 49 of the takeovers code continues to apply in any other case accordingly).
 
 (2) In this clause, **offer**, **takeover notice**, and **target company** have the same meanings as in the takeovers code.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 March 2017, by [section 133](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971863) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="LMS305366"></a>
+
+## Part 2 Provision relating to Regulatory Systems (Economic Development) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 13 January 2020, by [section 119](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85741) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305365"></a>
+
+#### 2 Existing transactions unaffected
+
+(1) This Act, the takeovers code, and any relevant exemptions from the takeovers code, as in force immediately before commencement, continue to apply to every transaction and event regulated under the code (or that would be regulated under the code but for an exemption) that has started but is not completed before commencement (an **existing transaction**), until the existing transaction is complete and all requirements of the code and any exemptions (as relevant) have been complied with.
+
+(2) In particular, a company that, because it is not at least medium-sized, ceases to be a code company on commencement continues to be a treated as a code company for the purpose of completing existing transactions (if any).
+
+(3) For the purposes of this clause, if, as a result of an existing transaction, a person becomes a dominant owner in the company, **completing existing transactions** includes applying the compulsory acquisition rules in [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code (and the existing transaction is not complete until those rules are applied).
+
+(4) Subclause (2)—
+
+- (a) does not limit subclause (1); and
+- (b) does not prevent the company from again becoming a code company.
+
+(5) In this clause,—
+
+**commencement** means commencement of [Part 12](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85744) of the Regulatory Systems (Economic Development) Amendment Act 2019
+
+**dominant owner**, in relation to a company, means a person who becomes the holder or controller, or 2 or more persons acting jointly or in concert who become the holders or controllers, of 90% or more of the voting rights in the company (whether by reason of acceptances of an offer or otherwise); and words or expressions used in the definition of dominant owner have the same meanings as they have in the takeovers code.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 January 2020, by [section 119](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85741) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM326773"></a>
 
@@ -3180,15 +3277,21 @@ If the amount to be reimbursed is agreed, the amount is recoverable as a debt du
 
 see section 2
 
+<a id="LMS161976"></a>
+
 #### 1 Title
 
 (1) This Act is the [Takeovers Amendment Act 2002](../2002/45-takeovers-amendment-act-2002.md#DLM162660).
 
 (2) In this Act, the Takeovers Act 1993 is called “the principal Act”.
 
+<a id="LMS161977"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 December 2002.
+
+<a id="LMS161978"></a>
 
 #### 39 Transitional provision relating to existing takeovers code
 
@@ -3205,9 +3308,13 @@ This Act comes into force on 1 December 2002.
 
 see section 2
 
+<a id="LMS161979"></a>
+
 #### 1 Title
 
 This Act is the [Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-act-2006.md#DLM384516).
+
+<a id="LMS161980"></a>
 
 #### 2 Commencement
 
@@ -3229,6 +3336,8 @@ This Act is the [Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-ac
 
 ### Transitional provisions
 
+<a id="LMS161982"></a>
+
 #### 31 Transitional provision for acquisitions made or committed to before commencement of this section
 
 No amendment made by this Act requires a person to comply with the principal Act or the code—
@@ -3242,6 +3351,8 @@ No amendment made by this Act requires a person to comply with the principal Act
 - Section 31(b): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
 
 </details>
+
+<a id="LMS161983"></a>
 
 #### 32 Transitional provision for existing offences and contraventions
 
@@ -3269,6 +3380,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 12](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85744)
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 12](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971840)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -3295,10 +3408,10 @@ Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://gith
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
-Takeovers Amendment Act 2002 (2002 No 45)
+[Takeovers Amendment Act 2002](../2002/45-takeovers-amendment-act-2002.md#DLM162660) (2002 No 45)
 
 Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
-Takeovers Amendment Act 2001 (2001 No 30)
+[Takeovers Amendment Act 2001](../2001/30-takeovers-amendment-act-2001.md#DLM91707) (2001 No 30)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
