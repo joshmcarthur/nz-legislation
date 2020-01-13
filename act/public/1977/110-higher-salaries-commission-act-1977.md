@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 13 January 2020
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1233,7 +1233,7 @@ The Chief Community Magistrate
 
 The Chief of Defence Force
 
-The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under [section 166](../2000/24-employment-relations-act-2000.md#DLM60949) of the Employment Relations Act 2000)
+The Chief of the Employment Relations Authority, members of the Employment Relations Authority to whom a delegation has been made under [section 166B](../2000/24-employment-relations-act-2000.md#DLM6408468) of the Employment Relations Act 2000, and other members of the Employment Relations Authority
 
 The Chief Executive of the Parliamentary Service
 
@@ -1308,6 +1308,7 @@ The State Services Commissioner and other Commissioners of the State Services Co
 <details><summary>Amendment history</summary>
 
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 13 January 2020, by [section 10(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83688) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Schedule 4: amended, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 4: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -1328,7 +1329,6 @@ The State Services Commissioner and other Commissioners of the State Services Co
 - Schedule 4: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Schedule 4: amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Schedule 4: amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Schedule 4: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Schedule 4: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Schedule 4: amended, on 3 July 1998, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
 - Schedule 4: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
@@ -1479,6 +1479,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 1](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224005)
 
+Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 2](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83689)
+
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
 Statutes Amendment Act 2019 (2019 No 56): [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547)
@@ -1542,8 +1544,6 @@ Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicl
 Human Rights Amendment Act 2001 (2001 No 96): [sections 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579), [71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581)
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
-
-Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
 
 Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
