@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 30 October 2003
 
@@ -63,6 +63,18 @@ The purpose of this Act is—
   - (iv) to introduce requirements and procedures necessary to give effect to the regulatory and monitoring regime referred to in subparagraph (ii):
   - (v) to provide an environment of security and protection of rights for residents of retirement villages:
   - (vi) to confer on the Registrar of Retirement Villages and the Retirement Commissioner powers, functions, and duties relating to this Act.
+
+<a id="LMS304575"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS304588) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 13 January 2020, by [section 6](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86369) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+
+</details>
 
 <a id="DLM220372"></a>
 
@@ -1655,7 +1667,7 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $15,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
-(3) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 13](#DLM220841), [16](#DLM220845), [26](#DLM220862), [70(2)](#DLM220930), [92(2)](#DLM220959), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2) and (3)](#DLM220969) and is liable on conviction,—
+(3) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 13](#DLM220841), [16](#DLM220845), [70(2)](#DLM220930), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2) and (3)](#DLM220969) and is liable on conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -1674,6 +1686,8 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 
 - Section 79(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(3): amended, on 13 January 2020, by [section 7(1)](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86370) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+- Section 79(3): amended, on 13 January 2020, by [section 7(2)](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86370) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
 - Section 79(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -2276,6 +2290,40 @@ If a deed of participation relating to the supervision of a retirement village t
 #### 110 Amendment to Securities Act 1978
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)*.
+
+<a id="LMS304588"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#LMS304575)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 January 2020, by [section 8](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86371) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+
+</details>
+
+<a id="LMS304587"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Housing) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 13 January 2020, by [section 8](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86371) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+
+</details>
+
+<a id="LMS304586"></a>
+
+#### 1 Application of amendments to section 79 (Contraventions of certain provisions an offence)
+
+The amendments made by [section 7](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86370) of the Regulatory Systems (Housing) Amendment Act 2019 do not apply to offences committed before the date on which that section commenced.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 January 2020, by [section 8](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86371) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+
+</details>
 
 <a id="DLM220982"></a>
 
@@ -2884,6 +2932,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64): [Part 2](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86372)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
