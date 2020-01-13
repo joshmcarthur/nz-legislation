@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 13 January 2020
 
 **Assent:** 17 September 1965
 
@@ -3627,16 +3627,16 @@ Building Societies Act 1962 s 110 (UK)
 
 #### 124 Compulsory cancellation or suspension of registration
 
-(1) Subject to the provisions of this section, the Registrar, with the approval of the Minister, may cancel or suspend the registration of a society if he or she is satisfied—
+(1) Subject to the provisions of this section, the Registrar may cancel or suspend the registration of a society if he or she is satisfied—
 
 - (a) that a certificate of incorporation has been obtained for the society by fraud or mistake; or
 - (b) that the society exists for an illegal purpose; or
-- (c) that the society has wilfully, and after notice from the Registrar, contravened any of the provisions of this Act; or
+- (c) that the society has, after notice from the Registrar, contravened any of the provisions of this Act; or
 - (d) that the society has ceased to exist.
 
 (2) Any cancellation or suspension of registration under this section shall be effected in writing signed by the Registrar.
 
-(3) Where the registration of a society is suspended under this section, the period of suspension shall in the first instance be a period not exceeding 3 months, but may, with the approval of the Minister, be extended from time to time by not more than 3 months at a time.
+(3) Where the registration of a society is suspended under this section, the period of suspension shall in the first instance be a period not exceeding 3 months, but may be extended from time to time by not more than 3 months at a time.
 
 (4) Before cancelling or suspending the registration of a society under this section, the Registrar shall give to the society not less than 2 months' notice in writing, specifying briefly the grounds of the proposed cancellation or suspension.
 
@@ -3650,6 +3650,9 @@ Building Societies Act 1962 s 113 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 124(1): amended, on 13 January 2020, by [section 4(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85572) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 124(1)(c): amended, on 13 January 2020, by [section 4(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85572) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 124(3): amended, on 13 January 2020, by [section 4(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85572) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 124(6): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 124(7): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
@@ -4215,30 +4218,6 @@ Every society which was an approved society for the purposes of section 57A of t
 
 Any regulations made under the principal Act that are in force immediately before the commencement of this Act, not being regulations referred to in Schedule 2, shall continue in full force and effect after the commencement of this Act, with such modifications as may be necessary, except in so far as they contain any provisions that are inconsistent with the principal Act (as amended by this Act).
 
-**Building Societies Amendment Act 1993**
-
-1993-09-28
-
-see section 1(2)
-
-An Act to amend the Building Societies Act 1965
-
-<a id="LMS118739"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Building Societies Amendment Act 1993](../1993/111-building-societies-amendment-act-1993.md#DLM327410), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
-
-(2) This Act shall come into force on 1 July 1994.
-
-<a id="LMS118740"></a>
-
-#### 9 Transitional provisions applying to winding up of societies
-
-(1) Nothing in section 8 of this Act applies to or affects the winding up of a society commenced before the commencement of this Act or anything done by or in relation to a society under Part 6 of the Companies Act 1955 before the commencement of this Act, and sections 118, 119, and 120 of the principal Act and Part 6 of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in relation thereto as if this Act had not been passed.
-
-(2) In the liquidation of a society under Part 16 of the Companies Act 1993, nothing in any of sections 292 to 299 of that Act shall apply in relation to any transaction entered into by a society, or any matter that arose, before the commencement of this Act, but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in respect of that transaction or matter as if this Act had not been passed.
-
 **Building Societies Amendment Act 2007**
 
 2007-09-19
@@ -4284,6 +4263,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 1](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85573)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
