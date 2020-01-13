@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 13 January 2020
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -2762,7 +2762,7 @@ The functions of the agency include the following:
 
 (3) A rent calculated by reference to benefit levels is the sum of—
 
-- (a) the prescribed proportion of the rate (before reduction on account of income) of jobseeker support stated in clause 1(a) to (f) of [Part 1](../2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Social Security Act 2018 that would be appropriate if the tenant were a beneficiary; and
+- (a) the prescribed proportion of the rate (before reduction on account of income) of jobseeker support stated in clause 1(b) to (j) of [Part 1](../2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Social Security Act 2018 that would be appropriate if the tenant were a beneficiary; and
 - (b) if any of the applicable persons is eligible to receive family tax credits under subparts MA to MF and MZ of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the prescribed proportion of the lesser of—
   - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under those subparts; and
   - (ii) a prescribed amount (or an amount calculated by a prescribed means).
@@ -4399,18 +4399,22 @@ The authority must, as soon as practicable after receiving an application for re
 
 #### 172 Register of community housing providers
 
-The authority must establish and maintain a register of community housing providers that includes the following information about each registered provider:
+(1) The authority must establish and maintain a register of community housing providers that includes the following information about each registered provider:
 
 - (a) the current (and any former) full name and address and incorporation details (if applicable) of the provider; and
 - (b) the full names and addresses and appointment details of the current (and former) members of its governing body (if applicable); and
-- (c) the full details of any land in respect of which the provider is or was a registered owner, or over which it holds or has held a lease, tenancy agreement, or licence of more than 3 years' duration, or at which it provides or has provided community housing services to the public; and
+- (c) in the case of a registered provider who obtains a class of registration that qualifies that provider as being eligible to receive Crown grants or assets of the Crown or a Crown entity, the full details of any land in respect of which the provider is or was a registered owner, or over which it holds or has held a lease, tenancy agreement, or licence of more than 3 years' duration, or at which it provides or has provided community housing services to the public; and
 - (d) its registration details as a registered community housing provider; and
 - (e) any prescribed information or documents.
 
+(2) Subsection (1)(b) does not require the authority to include on the register information about a person whose membership on a provider’s governing body ended before the provider became a registered community housing provider, but the authority has discretion to include that information.
+
 <details><summary>Amendment history</summary>
 
-- Section 172: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 172(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 172(1): inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 172(1)(c): amended, on 13 January 2020, by [section 4(1)](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86365) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+- Section 172(1)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 172(2): inserted, on 13 January 2020, by [section 4(2)](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86365) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
 
 </details>
 
@@ -5751,6 +5755,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64): [Part 1](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86366)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134), [32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135)
 
