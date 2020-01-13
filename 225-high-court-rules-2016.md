@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 13 January 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -14352,11 +14352,17 @@ If it is proved to the court’s satisfaction that the debtor has absconded or t
 (1) A copy of the creditor’s application and the summons to the debtor must be served personally on the trustee or supervisor, as the case may be,—
 
 - (a) if the act of bankruptcy alleged is that the debtor has made a disposition of all or substantially all of the debtor’s property to a trustee for the benefit of all or any of the debtor’s creditors; or
-- (b) if, at the time of the filing of the application, a proposal under [subpart 2](../../../act/public/2006/55-insolvency-act-2006.md#DLM387562) of Part 5 of the Act has been approved by the court or a summary instalment order has been made under [subpart 3](../../../act/public/2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Act.
+- (b) if, at the time of the filing of the application, a proposal under [subpart 2](../../../act/public/2006/55-insolvency-act-2006.md#DLM387562) of Part 5 of the Act has been approved by the court or a debt repayment order has been made under [subpart 3](../../../act/public/2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Act.
 
 (2) The documents set out in subclause (1) must be served at least 10 working days before the hearing of the creditor’s application.
 
 1908 No 89 Schedule 2 r 835
+
+<details><summary>Amendment history</summary>
+
+- Rule 24.17(1)(b): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM6952658"></a>
 
@@ -20675,7 +20681,7 @@ Signature:
 ###### This document notifies you that—
 
 - (1) The party giving notice, \[*name of party giving notice*\], requires you to answer the interrogatories set out in paragraph 5 of this notice.
-- (2) The requirement to answer interrogatories is made under [rule 8.1](#DLM6951717) of the High Court Rules. The interrogatories relate to matters in question in this proceeding between you and the party giving notice.
+- (2) The requirement to answer interrogatories is made under [rule 8.34](#DLM6951797) of the High Court Rules. The interrogatories relate to matters in question in this proceeding between you and the party giving notice.
 - (3) You must answer the interrogatories within a period of \[*specify number*\] working days. (The period starts on the first working day after you are served with the notice.)
 - (4) *Include this paragraph if verification is required, otherwise omit.*
 
@@ -26368,6 +26374,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
 
 [High Court Amendment Rules 2019](../2019/150-high-court-amendment-rules-2019.md#LMS214576) (LI 2019/150)
 
