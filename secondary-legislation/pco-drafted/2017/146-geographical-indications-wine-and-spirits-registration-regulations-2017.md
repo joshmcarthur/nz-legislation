@@ -10,7 +10,9 @@ gazetted: "2017-06-29"
 
 # Geographical Indications (Wine and Spirits) Registration Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/146/en/2017-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/146/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 January 2020
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 26th day of June 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 57](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390887) of the Geographical Indications (Wine and Spirits) Registration Act 2006 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [section 57](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390887) of the [Geographical Indications (Wine and Spirits) Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -49,9 +57,7 @@ These regulations come into force on 27 July 2017.
 - (a) this Part defines terms used in these regulations:
 - (b) [Part 2](#DLM7292101) contains mandatory provisions for an application to register a geographical indication, and provisions relating to withdrawing or amending an application:
 - (c) [Part 3](#DLM7292103) contains procedural provisions for dealing with an application to register a geographical indication:
-- (d) [Part 4](#DLM7292105) contains provisions relating to—
-  - (i) renewing the registration of a geographical indication; and
-  - (ii) restoring an expired geographical indication to the register:
+- (d) [Part 4](#DLM7292105) contains provisions relating to renewing the registration of a geographical indication:
 - (e) [Part 5](#DLM7292107) contains provisions relating to removing a registered geographical indication from the register as follows:
   - (i) [subpart 1](#DLM7292109) relates to the Registrar proposing to remove a registered geographical indication:
   - (ii) [subpart 2](#DLM7292111) relates to an application to remove a registered geographical indication:
@@ -69,6 +75,12 @@ These regulations come into force on 27 July 2017.
 - (k) [Part 11](#DLM7292137) contains provisions relating to fees.
 
 (2) This regulation is intended only as a guide to the general scheme and effect of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1)(d): replaced, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM7292880"></a>
 
@@ -566,34 +578,33 @@ The Registrar must register a geographical indication if the Registrar has accep
 
 <a id="DLM7292105"></a>
 
-## Part 4 Renewal and restoration of geographical indication
+## Part 4 Renewal of geographical indication
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: amended, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Renewal
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM7293134"></a>
 
 #### 36 Notice of expiry
 
-(1) This regulation applies if, 2 months before the date on which the registration of a geographical indication is due to expire, no interested person has made an application that complies with [regulation 37](#DLM7292419) to renew the registration of the geographical indication.
+<details><summary>Amendment history</summary>
 
-(2) The Registrar must send a notice to the last known postal or email address of—
+- Regulation 36: revoked, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
-- (a) the registrant; and
-- (b) each of the producer representatives.
+</details>
 
-(3) In addition to the matters specified in [section 47B(2)(b)](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051603) of the Act, the notice must state—
-
-- (a) that the registration will expire if it is not renewed; and
-- (b) the last day on which it can be renewed; and
-- (c) the amount of the renewal fee.
-
-(4) In this regulation,—
-
-**notice** means the notice that the Registrar must give under [section 47B(1)(a)](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051603) of the Act
-
-**producer representatives** means other persons and organisations that the Registrar considers are representative of the producers of the wine or spirits to which the geographical indication relates.
-
-SR 2003/187 [r 132](../2003/187-trade-marks-regulations-2003.md#DLM202398)
+*\[Revoked\]*
 
 <a id="DLM7292419"></a>
 
@@ -602,24 +613,38 @@ SR 2003/187 [r 132](../2003/187-trade-marks-regulations-2003.md#DLM202398)
 An application under [section 47A](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051601) of the Act to renew the registration of a geographical indication must—
 
 - (a) specify the registration number of the geographical indication to which the application relates; and
-- (b) be filed with the Registrar before the date on which the geographical indication is due to expire, but not earlier than 1 year before that date; and
+- (b) *\[Revoked\]*
 - (c) be accompanied by the prescribed fee.
 
 SR 2003/187 [r 133](../2003/187-trade-marks-regulations-2003.md#DLM202399)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 37(b): revoked, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 ### Restoration
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM7292838"></a>
 
-#### 38 Application to restore expired geographical indication to register
+#### 38 Notice of pending expiry
 
-(1) The Registrar may, under [section 47D](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051606) of the Act, restore an expired geographical indication to the register on an application by an interested person.
+(1) For the purposes of [section 47B(2)(aaa)](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051603) of the Act, the prescribed period is 2 months before the registration’s expiry date.
 
-(2) An application must—
+(2) A notice for the purposes of [section 47B(1)(a)](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051603) of the Act must be sent to the last known postal or email address of each person or organisation referred to in that paragraph.
 
-- (a) specify the former registration number of the expired geographical indication to which the application relates; and
-- (b) be filed with the Registrar not later than 12 months after the date on which the registration of the geographical indication expired; and
-- (c) be accompanied by the prescribed fee.
+<details><summary>Amendment history</summary>
+
+- Regulation 38: replaced, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM7292107"></a>
 
@@ -1153,7 +1178,7 @@ Each of the following persons must, at the time when the person first gives any 
 - (c) an agent:
 - (d) a party to a proceeding under the Act or these regulations.
 
-SR 2003/187 [r 13](../2003/187-trade-marks-regulations-2003.md#DLM202384)
+SR 2003/187 [r 13](../2003/187-trade-marks-regulations-2003.md#DLM201927)
 
 <a id="DLM7293185"></a>
 
@@ -1164,7 +1189,7 @@ A person must, at the time when the person first gives any information or a docu
 - (a) receiving documents related to proceedings; and
 - (b) receiving general correspondence.
 
-SR 2003/187 [r 15](../2003/187-trade-marks-regulations-2003.md#DLM202808)
+SR 2003/187 [r 15](../2003/187-trade-marks-regulations-2003.md#DLM201929)
 
 <a id="DLM7293186"></a>
 
@@ -1708,54 +1733,37 @@ Until the [Contract and Commercial Law Act 2017](../../../act/public/2017/5-cont
 | [6](#DLM7292827) | Application to register a geographical indication | 5,000 |
 | [28](#DLM7292175) | Notice of opposition to an application to register a geographical indication | 700 |
 | [37](#DLM7292419) | First application to renew registration of a geographical indication | 2,000 |
-| 37 | Second and subsequent applications to renew registration of a geographical indication | 500 |
-| [38](#DLM7292838) | Application to restore to the register an expired geographical indication that has not been renewed | 2,000 |
-| [38](#DLM7292838) | Application to restore to the register an expired geographical indication that has been renewed at least once | 500 |
+| [37](#DLM7292419) | Second and subsequent applications to renew registration of a geographical indication | 500 |
 | [41](#DLM7292830) | Application to remove a geographical indication from the register | 1,000 |
 | [49](#DLM7292832) | Application to alter a registered geographical indication or the conditions or boundaries relating to it | 1,000 |
 | [93](#DLM7292835) | Request to be heard at a hearing | 1,700 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 13 January 2020, by [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM7293236"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 27 July 2017, contain the operational and technical provisions that enable the various steps and procedures set out in the [Geographical Indications (Wine and Spirits) Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) (the **Act**) to operate in practice. These regulations also prescribe fees for various matters that are payable under the Act or these regulations.
-
-The Act itself comes into force on 27 July 2017 in accordance with the [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291048).
-
-These regulations prescribe procedural provisions and related matters in connection with the following:
-
-- an application to register a geographical indication:
-- opposition to an application to register a geographical indication:
-- an application to renew the registration of a geographical indication:
-- an application to restore a geographical indication to the register:
-- the removal of a geographical indication from the register:
-- the alteration of a registered geographical indication.
-
-These regulations also contain general provisions in relation to the following:
-
-- documents:
-- addresses:
-- agents:
-- management of proceedings:
-- procedure for hearings:
-- payment of fees.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/business/intellectual-property/geographical-indications/implementation-geographical-indications-wines-spirits-registration-act-2006
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 June 2017.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Geographical Indications (Wine and Spirits) Registration Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 48](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85618)
