@@ -9,9 +9,9 @@ assent: "1987-02-21"
 
 # Plant Variety Rights Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 13 January 2020
 
 **Assent:** 21 February 1987
 
@@ -35,7 +35,7 @@ An Act to consolidate and amend the law relating to the granting of proprietary 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 16 June 1988, by the [Plant Variety Rights (Commencement) Order 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) (SR 1988/111).
+- Section 1(2): this Act brought into force, on 16 June 1988, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) of the Plant Variety Rights (Commencement) Order 1988 (SR 1988/111).
 
 </details>
 
@@ -142,7 +142,7 @@ This Act shall bind the Crown.
   - (ii) a technical questionnaire, supplied by the Commissioner and completed by the applicant, in respect of the botanical taxon to which the subject of the application belongs; and
   - (iii) where required by regulations made under [section 38](#DLM101098), colour photographs of material of the variety to which the application relates; and
 - (b) be completed and signed by or on behalf of the applicant; and
-- (c) nominate an address for service in relation to that application (being an address within New Zealand); and
+- (c) nominate an address for service in relation to that application (being an address within New Zealand or Australia); and
 - (d) be accompanied by the prescribed application fee.
 
 (2) Within the prescribed period after making an application, the applicant shall give to the Commissioner—
@@ -175,6 +175,7 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 5(1): substituted, on 2 September 1996, by section 2(1) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
+- Section 5(1)(c): amended, on 13 January 2020, by [section 112](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85722) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5(2)(a): amended, on 2 September 1996, by section 2(2) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
 
 </details>
@@ -787,12 +788,19 @@ Where any person has appealed against any decision of the Commissioner, the oper
 (1) Where any notice has to be given or any document has to be served under this Act, it may be given or served by—
 
 - (a) delivering it to the person to whom it has to be given or on whom it has to be served; or
-- (b) leaving it at the usual or last known place of abode or address for service in New Zealand of that person; or
-- (c) sending it by post in a registered letter addressed to that person at that person's usual or last known place of abode or address for service in New Zealand.
+- (b) leaving it at the usual or last known place of abode or address for service in New Zealand or Australia of that person; or
+- (c) sending it by post in a registered letter addressed to that person at that person's usual or last known place of abode or address for service in New Zealand or Australia.
 
 (2) Where a notice or document is sent by post in the manner described in subsection (1)(c), it shall be deemed to have been given or served at the time at which the letter would have been delivered in the ordinary course of post.
 
 1973 No 37 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(b): amended, on 13 January 2020, by [section 113](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85723) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 35(1)(c): amended, on 13 January 2020, by [section 113](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85723) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM101096"></a>
 
@@ -949,6 +957,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 112](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85722), [113](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85723)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
