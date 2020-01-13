@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 13 October 2003
 
@@ -96,7 +96,7 @@ In this Act,—
 - (ab) [Part 1A](#DLM6501301) contains provisions relating to lenders' responsibilities, including provisions for the development of a Responsible Lending Code and requirements to make publicly available standard form contract terms and information about the costs of borrowing:
 - (b) [Part 2](#DLM212746) contains provisions relating to consumer credit contracts, including provisions relating to when a credit contract is a consumer credit contract, when a lease of goods is to be treated as a consumer credit contract (instead of a consumer lease), disclosure, interest charges, fees, payments, and changes to consumer credit contracts on the grounds of unforeseen hardship:
 - (c) [Part 3](#DLM213124) contains provisions relating to consumer leases, credit-related insurance, repayment waivers, extended warranties, and buy-back transactions of land:
-- (ca) [Part 3A](#DLM6501334) contains provisions relating to repossession of consumer goods under credit contracts:
+- (ca) [Part 3A](#DLM6501334) contains provisions relating to repossession of consumer goods under consumer credit contracts:
 - (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, and certain provisions concerning the Commerce Commission:
 - (e) [Part 5](#DLM213506) contains provisions relating to the reopening of oppressive credit contracts, consumer leases, and buy-back transactions of land:
 - (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to contracting out, regulations, consequential amendments, and transitional arrangements.
@@ -105,6 +105,7 @@ In this Act,—
 
 - Section 4(ab): inserted, on 6 June 2015, by [section 5(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): inserted, on 6 June 2015, by [section 5(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4(ca): amended, on 13 January 2020, by [section 18](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -159,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 **consumer lease** has the meaning set out in [section 60](#DLM213126)
 
-**costs of borrowing**, in relation to a consumer credit contract or a credit contract to which [Part 3A](#DLM6501334) applies, means any or all of the following costs:
+**costs of borrowing**, in relation to a consumer credit contract, means any or all of the following costs:
 
 - (a) a credit fee:
 - (b) a default fee:
@@ -348,6 +349,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **buy-back fees**: amended, on 6 June 2015, by [section 6(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **consumer goods**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **costs of borrowing**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 5 **costs of borrowing**: amended, on 13 January 2020, by [section 19](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207585) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5 **costs of the buy-back transaction**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **costs of the lease**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **credit fees**: replaced, on 6 June 2015, by [section 6(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -532,7 +534,7 @@ This Act binds the Crown.
 
 **agreement** means—
 
-- (a) a consumer credit contract or a credit contract to which [Part 3A](#DLM6501334) applies:
+- (a) a consumer credit contract:
 - (b) a buy-back transaction
 
 **borrower** means any person who has entered into, or is seeking to enter into, an agreement with a lender
@@ -541,13 +543,10 @@ This Act binds the Crown.
 
 **lender** means—
 
-- (a) a creditor under a consumer credit contract or a credit contract to which [Part 3A](#DLM6501334) applies:
+- (a) a creditor under a consumer credit contract:
 - (b) a transferee under a buy-back transaction
 
-**relevant guarantee** means a guarantee given, or proposed to be given, in respect of—
-
-- (a) a consumer credit contract; or
-- (b) a credit contract to which [Part 3A](#DLM6501334) applies
+**relevant guarantee** means a guarantee given, or proposed to be given, in respect of a consumer credit contract
 
 **relevant insurance contract** means, in relation to a lender, a credit-related insurance contract entered into, or to be entered into, by a borrower if—
 
@@ -570,6 +569,9 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9B: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9B(1) **agreement** paragraph (a): amended, on 13 January 2020, by [section 20(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9B(1) **lender** paragraph (a): amended, on 13 January 2020, by [section 20(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9B(1) **relevant guarantee**: replaced, on 13 January 2020, by [section 20(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -590,9 +592,9 @@ This Act binds the Crown.
 (2) The lender responsibility principles are that every lender must, at all times,—
 
 - (a) exercise the care, diligence, and skill of a responsible lender—
-  - (i) in any advertisement for providing credit or finance under an agreement; and
-  - (ii) before entering into an agreement to provide credit or finance and before taking a relevant guarantee; and
-  - (iii) in all subsequent dealings with a borrower in relation to an agreement or a guarantor in relation to a relevant guarantee; and
+  - (i) in any advertisement for providing credit or finance under an agreement or for providing credit-related insurance under a relevant insurance contract; and
+  - (ii) before entering into an agreement to provide credit or finance or a relevant insurance contract and before taking a relevant guarantee; and
+  - (iii) in all subsequent dealings with a borrower in relation to an agreement or a relevant insurance contract or a guarantor in relation to a relevant guarantee; and
 - (b) comply with all the lender responsibilities specified in subsections (3), (4), and (5).
 
 (3) The lender responsibilities are that a lender must, in relation to an agreement with a borrower,—
@@ -649,6 +651,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9C: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9C(2)(a): replaced, on 13 January 2020, by [section 21](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85590) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -834,13 +837,13 @@ This Act binds the Crown.
 
 #### 9K Publication of costs of borrowing
 
-(1) Every creditor must ensure that information about all the costs of borrowing in relation to every class of credit contract offered by that creditor is publicly available in accordance with this section.
+(1) Every creditor must ensure that information about all the costs of borrowing in relation to every class of consumer credit contract offered by that creditor is publicly available in accordance with this section.
 
-(2) In this section, **credit contract** means a consumer credit contract or credit contract to which [Part 3A](#DLM6501334) applies.
+(2) *\[Repealed\]*
 
 (3) For the purposes of subsection (1),—
 
-- (a) if the creditor has an Internet site, the creditor must display prominently and clearly on that site the creditor's credit fees, default fees, and annual rates of interest (and default interest charge rates) in relation to every class of credit contract referred to in subsection (1); and
+- (a) if the creditor has an Internet site, the creditor must display prominently and clearly on that site the creditor's credit fees, default fees, and annual rates of interest (and default interest charge rates) in relation to every class of consumer credit contract offered by that creditor; and
 - (b) if the creditor operates from business premises that are accessible to the public, the creditor must display prominently and clearly on those premises a notice that a copy of the information about those credit fees, default fees, and rates is available on request (free of charge).
 
 (4) The creditor must, immediately after receiving the request of any person, supply a copy of the information referred to in subsection (1), free of charge, to that person (regardless of whether subsection (3) applies).
@@ -855,6 +858,9 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9K: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9K(1): amended, on 13 January 2020, by [section 22(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207593) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9K(2): repealed, on 13 January 2020, by [section 22(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207593) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9K(3)(a): amended, on 13 January 2020, by [section 22(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207593) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2589,11 +2595,12 @@ Nothing in this subpart limits any provision in [Part 2](#DLM212746).
 
 <a id="DLM6501334"></a>
 
-## Part 3A Repossession of consumer goods under credit contract
+## Part 3A Repossession of consumer goods under consumer credit contract
 
 <details><summary>Amendment history</summary>
 
 - Part 3A: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Part 3A heading: amended, on 13 January 2020, by [section 23](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210426) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2611,7 +2618,7 @@ Nothing in this subpart limits any provision in [Part 2](#DLM212746).
 
 #### 83A Outline of Part
 
-This Part sets out—
+This Part sets out, in relation to a consumer credit contract,—
 
 - (a) the rules that apply—
   - (i) before a creditor or creditor’s agent may repossess consumer goods (which includes repossessing keys or other access devices in relation to consumer goods); and
@@ -2623,34 +2630,40 @@ This Part sets out—
 <details><summary>Amendment history</summary>
 
 - Section 83A: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83A: amended, on 13 January 2020, by [section 24](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210453) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
 <a id="DLM6501337"></a>
 
-#### 83B References to credit contracts include security agreements
+#### 83B References to consumer credit contracts include security agreements
 
 (1) This section applies, unless the context otherwise requires, for the purposes of—
 
 - (a) this Part; and
-- (b) [Part 1A](#DLM6501301) (to the extent that it relates to credit contracts to which this Part applies); and
+- (b) [Part 1A](#DLM6501301) (to the extent that it relates to consumer credit contracts to which this Part applies); and
 - (c) any other provision of this Act that relates to—
   - (i) the enforcement, application, or effect of this Part (for example, the definition of repossession in [section 5](#DLM211520)); or
   - (ii) the enforcement, application, or effect of [Part 1A](#DLM6501301) (to the extent referred to in paragraph (b)).
 
-(2) If a security interest in consumer goods is or may be taken in connection with a credit contract,—
+(2) If a security interest in consumer goods is or may be taken in connection with a consumer credit contract,—
 
-- (a) the contract or arrangement that creates or provides for the security interest is to be treated as forming part of the credit contract; and
+- (a) the contract or arrangement that creates or provides for the security interest is to be treated as forming part of the consumer credit contract; and
 - (b) references to a creditor must be treated as including the secured party within the meaning of [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999; and
 - (c) references to a debtor must be treated as including the debtor within the meaning of [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999.
 
-(3) Subsection (2) applies even if a party to the contract or arrangement referred to in subsection (2)(a) is not a party to the credit contract (for example, a guarantor who has given a security interest over consumer goods to secure the guarantor’s obligations under a guarantee that was given in respect of the credit contract).
+(3) Subsection (2) applies even if a party to the contract or arrangement referred to in subsection (2)(a) is not a party to the consumer credit contract (for example, a guarantor who has given a security interest over consumer goods to secure the guarantor’s obligations under a guarantee that was given in respect of the consumer credit contract).
 
 (4) This Part applies whether or not a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) in respect of the security interest.
 
 <details><summary>Amendment history</summary>
 
 - Section 83B: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83B heading: amended, on 13 January 2020, by [section 25(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210478) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83B(1)(b): amended, on 13 January 2020, by [section 25(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210478) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83B(2): amended, on 13 January 2020, by [section 25(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210478) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83B(2)(a): amended, on 13 January 2020, by [section 25(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210478) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83B(3): amended, on 13 January 2020, by [section 25(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS210478) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2658,14 +2671,14 @@ This Part sets out—
 
 #### 83C Application of Part
 
-(1) This Part applies where a credit contract provides that a creditor has a right to do 1 or more of the following:
+(1) This Part applies where a consumer credit contract provides that a creditor has a right to do 1 or more of the following:
 
 - (a) repossess consumer goods over which there is a security interest:
 - (b) enter premises, or enter premises when an occupier is not present, for—
   - (i) the purpose of repossessing consumer goods over which there is a security interest; or
   - (ii) any other purpose in connection with consumer goods over which there is a security interest.
 
-(2) If a credit contract creates or provides for a security interest in both consumer goods and other goods, this Part applies only in relation to the consumer goods.
+(2) If a consumer credit contract creates or provides for a security interest in both consumer goods and other goods, this Part applies only in relation to the consumer goods.
 
 (3) Subsection (1) does not limit [subparts 3](#DLM6501355) and [6](#DLM6501407).
 
@@ -2674,6 +2687,8 @@ This Part sets out—
 <details><summary>Amendment history</summary>
 
 - Section 83C: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83C(1): amended, on 13 January 2020, by [section 26](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207537) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83C(2): amended, on 13 January 2020, by [section 26](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207537) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2919,14 +2934,14 @@ This Part sets out—
 
 #### 83L Use of disabling device
 
-(1) This section applies where a credit contract provides that the creditor—
+(1) This section applies where a consumer credit contract provides that the creditor—
 
 - (a) has a security interest over consumer goods to which a disabling device is connected; and
 - (b) has a right to activate the disabling device.
 
 (2) Neither a creditor nor a creditor's agent may activate a disabling device unless—
 
-- (a) there has been a breach of the credit contract by the debtor that is sufficient, according to the terms of the contract, to give rise to the creditor’s right to activate the disabling device; and
+- (a) there has been a breach of the consumer credit contract by the debtor that is sufficient, according to the terms of the contract, to give rise to the creditor’s right to activate the disabling device; and
 - (b) the creditor or the creditor's agent has given the debtor reasonable notice, in advance of the activation,—
   - (i) that the disabling device is to be activated; and
   - (ii) about what action the debtor may take to prevent the disabling device being activated.
@@ -2938,18 +2953,22 @@ This Part sets out—
 - (a) the debtor is prevented from using the consumer goods; or
 - (b) the debtor's use of the consumer goods is limited; or
 - (c) the creditor is able to locate the consumer goods; or
-- (d) the creditor is able to achieve any other similar outcome that is of a direct or indirect benefit to the creditor in relation to the relevant credit contract
+- (d) the creditor is able to achieve any other similar outcome that is of a direct or indirect benefit to the creditor in relation to the relevant consumer credit contract
 
 **disabling device** means a device that is attached to consumer goods, the functions of which, when activated, include 1 or more of the following:
 
 - (a) preventing the consumer goods from being used:
 - (b) limiting the debtor's use of the consumer goods:
 - (c) enabling the creditor to locate the consumer goods:
-- (d) achieving any other similar outcome that is of direct or indirect benefit to the creditor in relation to the relevant credit contract.
+- (d) achieving any other similar outcome that is of direct or indirect benefit to the creditor in relation to the relevant consumer credit contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 83L: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83L(1): amended, on 13 January 2020, by [section 27](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213860) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83L(2)(a): amended, on 13 January 2020, by [section 27](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213860) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83L(3) **activated** paragraph (d): amended, on 13 January 2020, by [section 27](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213860) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83L(3) **disabling device** paragraph (d): amended, on 13 January 2020, by [section 27](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213860) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2957,15 +2976,18 @@ This Part sets out—
 
 #### 83M Connection or use of disabling device in connection with certain goods prohibited
 
-(1) A credit contract may not provide for the connection of a disabling device to, or the use of a disabling device in connection with, a consumer good described in [section 83ZN(1)(a)](#DLM6501408) or prescribed for the purposes of [section 83ZN(1)(c)](#DLM6501408).
+(1) A consumer credit contract may not provide for the connection of a disabling device to, or the use of a disabling device in connection with, a consumer good described in [section 83ZN(1)(a)](#DLM6501408) or prescribed for the purposes of [section 83ZN(1)(c)](#DLM6501408).
 
-(2) A provision of a credit contract that contravenes subsection (1) is of no effect to the extent of the contravention.
+(2) A provision of a consumer credit contract that contravenes subsection (1) is of no effect to the extent of the contravention.
 
-(3) Every creditor under a credit contract must ensure that the contract does not contravene this section.
+(3) Every creditor under a consumer credit contract must ensure that the contract does not contravene this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 83M: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83M(1): amended, on 13 January 2020, by [section 28](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213868) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83M(2): amended, on 13 January 2020, by [section 28](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213868) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83M(3): amended, on 13 January 2020, by [section 28](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213868) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -3598,9 +3620,9 @@ The persons referred to in [section 83ZJ](#DLM6501403) are entitled to recover t
 
 <a id="DLM6501408"></a>
 
-#### 83ZN Credit contract may not provide for security interest over certain consumer goods
+#### 83ZN Consumer credit contract may not provide for security interest over certain consumer goods
 
-(1) A credit contract may not provide for a security interest over—
+(1) A consumer credit contract may not provide for a security interest over—
 
 - (a) consumer goods of the following kind:
   - (i) beds and bedding:
@@ -3617,13 +3639,16 @@ The persons referred to in [section 83ZJ](#DLM6501403) are entitled to recover t
 
 (2) Subsection (1)(a) and (c) do not prevent the consumer goods referred to in those paragraphs from being subject to a purchase money security interest.
 
-(3) Every creditor under a credit contract must ensure that the contract does not contravene this section.
+(3) Every creditor under a consumer credit contract must ensure that the contract does not contravene this section.
 
 (4) Nothing in this section prevents a security interest over a good specified in subsection (1)(a)(i) to (vi) that is not a consumer good (for example, a bed that is part of the inventory of a retailer).
 
 <details><summary>Amendment history</summary>
 
 - Section 83ZN: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83ZN heading: amended, on 13 January 2020, by [section 29(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213876) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83ZN(1): amended, on 13 January 2020, by [section 29(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213876) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 83ZN(3): amended, on 13 January 2020, by [section 29(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213876) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -3631,11 +3656,12 @@ The persons referred to in [section 83ZJ](#DLM6501403) are entitled to recover t
 
 #### 83ZO Contravening provision of no effect
 
-A provision of a credit contract that contravenes [section 83ZN](#DLM6501408) is of no effect to the extent of the contravention.
+A provision of a consumer credit contract that contravenes [section 83ZN](#DLM6501408) is of no effect to the extent of the contravention.
 
 <details><summary>Amendment history</summary>
 
 - Section 83ZO: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83ZO: amended, on 13 January 2020, by [section 30](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS213888) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -4262,7 +4288,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (1) If a creditor who is required to be registered under [Part 2](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 is not registered under that Act,—
 
-- (a) neither the creditor nor any other person may, in relation to a credit contract to which the creditor is a party,—
+- (a) neither the creditor nor any other person may, in relation to a consumer credit contract to which the creditor is a party,—
   - (i) enforce any right in relation to the costs of borrowing; or
   - (ii) require the debtor or any other person to make a full prepayment or a part prepayment on the basis of a failure by the debtor or other person to pay the costs of borrowing; and
 - (b) neither the debtor nor any other person is liable for the costs of borrowing under such a contract in relation to any period during which the creditor is unregistered.
@@ -4274,7 +4300,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - (a) if the creditor has given written notice to the debtor, containing the information specified in subsection (5); and
 - (b) in relation to the costs of borrowing directly attributable to periods after such notice has been given to the debtor.
 
-(4) Subsection (3) is subject to any other provision of this Act that prohibits enforcement of the credit contract.
+(4) Subsection (3) is subject to any other provision of this Act that prohibits enforcement of the consumer credit contract.
 
 (5) The notice required under subsection (3)(a) must clearly inform the debtor—
 
@@ -4287,6 +4313,8 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 <details><summary>Amendment history</summary>
 
 - Section 99B: inserted, on 6 June 2015, by [section 65](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109164) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 99B(1)(a): amended, on 13 January 2020, by [section 31(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85593) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 99B(4): amended, on 13 January 2020, by [section 31(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85593) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -4401,6 +4429,13 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (4) Every lender who is subject to [section 9J](#DLM6501328) commits an offence if the lender breaches section 9J(4).
 
+(4A) Every creditor who is subject to [section 9K](#DLM6501329) commits an offence if the creditor breaches section 9K(4).
+
+(4B) Every creditor who is subject to [section 9K](#DLM6501329) commits an offence if both of the following apply:
+
+- (a) a paragraph in regulations prescribed under this Act requires particular information to be contained in the information made publicly available:
+- (b) the creditor breaches [section 9K(6)(a)](#DLM6501329) by failing to make any information publicly available for the purposes of that paragraph.
+
 (5) Every creditor who is subject to [Part 3A](#DLM6501334) commits an offence if both of the following apply:
 
 - (a) a paragraph in [Schedule 3A](#DLM6504236) requires information to be contained in the repossession warning notice that is to be served for the purposes of [section 83G](#DLM6501345); and
@@ -4434,6 +4469,8 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 <details><summary>Amendment history</summary>
 
 - Section 102A: inserted, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 102A(4A): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 102A(4B): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -4441,7 +4478,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 #### 103 Other offences
 
-(1) Every creditor, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of [sections 17 to 74](#DLM212757), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), and [83ZN](#DLM6501408) commits an offence and is liable on conviction,—
+(1) Every creditor, lender, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of sections [9J](#DLM6501328), [9K](#DLM6501329), [17 to 74](#DLM212757), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), and [83ZN](#DLM6501408) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $600,000.
@@ -4463,6 +4500,8 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 103(1): amended, on 13 January 2020, by [section 33(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 103(1): amended, on 13 January 2020, by [section 33(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -5628,11 +5667,14 @@ In this schedule,—
 
 **2014 Act** means the [Credit Contracts and Consumer Finance Amendment Act 2014](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146302)
 
-**principal Act** means the [Credit Contracts and Consumer Finance Act 2003](#DLM211511).
+**principal Act** means the [Credit Contracts and Consumer Finance Act 2003](#DLM211511)
+
+**Regulatory Systems Act 2019** means the [Regulatory Systems (Economic Development) Amendment Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 7 June 2014, by [section 79](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109202) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule 1AA clause 1 **Regulatory Systems Act 2019**: inserted, on 13 January 2020, by [section 34(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -5658,7 +5700,7 @@ In this schedule,—
 
 #### 3 Application of amendments to existing agreements
 
-(1) Except as provided for in subclauses (2) and (3),—
+(1) Except as provided for in subclauses (2) and (3) and in [clause 4](#LMS304913),—
 
 - (a) the amendments to the principal Act in the 2014 Act do not apply to existing agreements; and
 - (b) the principal Act and the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), as in force immediately before the commencement of this clause, continue to apply for the purposes of those agreements.
@@ -5676,7 +5718,7 @@ In this schedule,—
 
 (3) If a provision of the principal Act as amended or inserted by the 2014 Act applies in relation to an existing agreement under subclause (2), [sections 93](#DLM213172) and [96](#DLM213176) of the principal Act (as amended by [sections 59](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) and [63](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the 2014 Act) apply to a breach of that provision in relation to the existing agreement if the breach occurs on or after the commencement of this clause.
 
-(4) In this clause, **existing agreement** means any credit contract, security agreement, lease, buy-back transaction, or other contract or arrangement—
+(4) In this clause and in [clause 4](#LMS304913), **existing agreement** means any credit contract, security agreement, lease, buy-back transaction, or other contract or arrangement—
 
 - (a) to which the principal Act or the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) (as in force before this clause came into force) applies; and
 - (b) that was entered into before this clause came into force.
@@ -5685,6 +5727,65 @@ In this schedule,—
 
 - Schedule 1AA clause 3: brought into force, on 6 June 2015, by [section 79](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109202) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1AA clause 3: inserted, on 7 June 2014, by [section 79](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109202) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule 1AA clause 3(1): amended, on 13 January 2020, by [section 34(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule 1AA clause 3(4): amended, on 13 January 2020, by [section 34(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+### Regulatory Systems (Economic Development) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2020, by [section 34(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS304913"></a>
+
+#### 4 Creditor may, by notice to debtors, apply Part 3A to existing agreements
+
+(1) [Part 3A](#DLM6501334) applies to the existing agreements described in this clause.
+
+(2) The existing agreements are those agreements—
+
+- (a) to which Part 3A (as in force immediately before the commencement of the [Regulatory Systems Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548)) would have applied if the agreements had been entered into on or after the date on which [Part 3A](#DLM6501334) came into force; and
+- (b) in respect of which neither a creditor nor a debtor has taken any action (such as issuing a pre-possession notice) under the principal Act or the Credit (Repossession) Act 1997, as in force immediately before the commencement of [Part 3A](#DLM6501334); and
+- (c) in respect of which any creditor under the agreement has given notice to every debtor under the agreement—
+  - (i) stating that [Part 3A](#DLM6501334) will apply to the agreement; and
+  - (ii) specifying the date on which [Part 3A](#DLM6501334) begins to apply to the agreement (which must be at least 5 working days after the last notice is given); and
+  - (iii) summarising the rights and obligations of the creditors and the debtors under [Part 3A](#DLM6501334).
+
+(3) [Part 3A](#DLM6501334) applies to an existing agreement on and from the date referred to in subclause (2)(c)(ii) as if that agreement were a consumer credit contract.
+
+(4) On and from the date on which [Part 3A](#DLM6501334) begins to apply to an existing agreement, the Credit (Repossession) Act 1997 (as in force immediately before the commencement of Part 3A) ceases to apply for the purposes of the agreement.
+
+(5) [Section 83ZQ](#DLM6501412) applies to the giving and receiving of a notice under subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 13 January 2020, by [section 34(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS304914"></a>
+
+#### 5 Application of Part 3A and related provisions to existing credit contracts
+
+(1) This clause applies to a credit contract if,—
+
+- (a) immediately before the [Regulatory Systems Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548) came into force, Part 3A applied to the contract; but
+- (b) the contract is not a consumer credit contract.
+
+(2) The following provisions continue to apply to the contract as if that contract were a consumer credit contract:
+
+- (a) [section 5](#DLM211520), definition of costs of borrowing:
+- (b) [section 9B](#DLM6501304), definitions of agreement, lender, and relevant guarantee:
+- (c) [section 9K](#DLM6501329):
+- (d) [Part 3A](#DLM6501334).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 13 January 2020, by [section 34(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85596) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -6438,6 +6539,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [Part 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184317)
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 4](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85598)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
