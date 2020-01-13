@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2019-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2019
+**Version as at:** 13 January 2020
 
 Silvia Cartwright, Governor-General
 
@@ -718,19 +718,13 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 #### 18A Exemption from enforcement prohibition
 
-A credit contract is exempt from the application of [section 99B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503343) of the Act (enforcement prohibited if creditor unregistered) if—
-
-- (a) the contract is not a consumer credit contract; and
-- (b) the debtor is—
-  - (i) a body corporate; or
-  - (ii) the Crown, a Crown entity, or a local authority (as those terms are defined in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989); and
-- (c) there are 2 or more creditors under the contract.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 18A: inserted, on 28 August 2015, by [regulation 4](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541210) of the Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015 (LI 2015/181).
+- Regulation 18A: revoked, on 13 January 2020, by [section 35](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85597) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6744302"></a>
 
@@ -1044,6 +1038,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 35](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85597)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2019](../2019/53-credit-contracts-and-consumer-finance-amendment-regulations-2019.md#LMS163297) (LI 2019/53)
 
