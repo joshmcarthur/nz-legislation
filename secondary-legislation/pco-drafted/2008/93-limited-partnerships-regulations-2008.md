@@ -3,16 +3,16 @@ title: "Limited Partnerships Regulations 2008"
 work: "secondary-legislation/pco-drafted/2008/93"
 number: "SR 2008/93"
 made: "2008-03-31"
-gazetted: "2008-04-01"
+gazetted: "2008-04-03"
 ---
 
 <a id="DLM1218500"></a>
 
 # Limited Partnerships Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/93/en/2018-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/93/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2018
+**Version as at:** 13 January 2020
 
 Anand Satyanand, Governor-General
 
@@ -106,12 +106,12 @@ An application for the registration of a limited partnership must take the form 
 - (b) the address of its registered office:
 - (c) its address for service:
 - (d) the details of the proposed partners:
-- (da) in relation to every proposed general partner who is an individual and who resides in an enforcement country,—
-  - (i) whether the individual is the director of any company registered (except as the equivalent of an overseas company) in that country; and
-  - (ii) if so, that company’s—
+- (da) if [section 52(3)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139206) of the Act applies, in relation to the proposed general partner, or the director, partner, or general partner of the proposed general partner, who is a natural person and who lives in an enforcement country,—
+  - (i) whether the person is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); and
+  - (ii) if so, that body corporate’s—
     - (A) registered name; and
     - (B) registration number or other unique identifier; and
-    - (C) registered office or, if there is no registered office required by law, the company’s address for service:
+    - (C) registered office or, if there is no registered office required by law, the body corporate’s address for service:
 - (db) for every proposed general partner that is a company, limited partnership, or partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md), the full name, date and place of birth, and residential address of every director, general partner, or partner of that company, limited partnership, or partnership:
 - (dc) for every individual referred to in paragraph (db) who resides in an enforcement country,—
   - (i) whether the individual is the director of any company registered (except as the equivalent of an overseas company) in that country; and
@@ -125,7 +125,7 @@ An application for the registration of a limited partnership must take the form 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(d): amended, on 7 December 2018, by [regulation 5](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129076) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
-- Regulation 4(da): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
+- Regulation 4(da): replaced, on 13 January 2020, by [section 104](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85712) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Regulation 4(db): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
 - Regulation 4(dc): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
 
@@ -376,6 +376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 104](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85712)
 
 [Limited Partnerships Amendment Regulations 2018](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129060) (LI 2018/250)
 
