@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 17 December 2003
 
@@ -2110,8 +2110,8 @@ An employee—
 
 (1) An employer who fails to comply with any of the provisions listed in subsection (2), and every person who is involved in the failure to comply, is liable,—
 
-- (a) if the employer is an individual, to a penalty not exceeding $10,000:
-- (b) if the employer is a company or other body corporate, to a penalty not exceeding $20,000.
+- (a) if the employer or the person who is involved in the failure to comply is an individual, to a penalty not exceeding $10,000:
+- (b) if the employer or the person who is involved in the failure to comply is a company or other body corporate, to a penalty not exceeding $20,000.
 
 (2) The provisions are—
 
@@ -2131,7 +2131,9 @@ An employee—
 <details><summary>Amendment history</summary>
 
 - Section 75(1): amended, on 1 April 2016, by [section 5(1)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 75(1)(a): amended, on 13 January 2020, by [section 11(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83691) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 75(1)(a): amended, on 1 April 2011, by [section 15(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 75(1)(b): amended, on 13 January 2020, by [section 11(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83691) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 75(1)(b): amended, on 1 April 2011, by [section 15(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(2)(ba): inserted, on 1 April 2011, by [section 15(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(2)(da): inserted, on 1 April 2019, by [section 33](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50993) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
@@ -2814,6 +2816,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): [Part 2](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83692)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
