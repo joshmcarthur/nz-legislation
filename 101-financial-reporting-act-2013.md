@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2019-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 3 December 2013
 
@@ -409,9 +409,28 @@ Except as expressly provided otherwise in this or another Act, the Board must ac
 - (a) have general or specific application:
 - (b) differ according to differences in time or circumstance.
 
-(2) Auditing and assurance standards may (without limitation) include professional and ethical standards that govern the professional conduct of persons who are appointed or engaged to carry out audits or other assurance engagements.
+(2) Auditing and assurance standards may (without limitation) include—
+
+- (a) professional and ethical standards that govern the professional conduct of audit or assurance practitioners:
+- (b) standards for related services.
+
+(3) In this section,—
+
+**audit or assurance practitioner** means a person who is appointed or engaged to carry out audits or other assurance engagements
+
+**related services** means services to perform—
+
+- (a) agreed-upon procedures; or
+- (b) other non-assurance work that may ordinarily be carried out by an audit or assurance practitioner.
 
 1993 No 106 [s 29(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): replaced, on 13 January 2020, by [section 39](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85603) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 20(3): inserted, on 13 January 2020, by [section 39](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85603) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Provisions relating to making of and status of standards and authoritative notices
 
@@ -1839,6 +1858,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 6](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85604)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 57](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223529)
 
