@@ -9,15 +9,15 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 13 January 2020
 
 **Assent:** 16 March 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -754,7 +754,7 @@ Nothing in [section 20](#DLM102580) and [section 21](#DLM102582) shall apply to 
 - (fa) issue a certificate of accuracy in respect of any weight, measure, or weighing or measuring instrument, or cancel any such certificate:
 - (g) examine, weigh, measure, or count, or cause to be weighed, measured, or counted, any goods kept, displayed, offered, or exposed for sale:
 - (h) require the production for examination by that Inspector, and take copies of, any book, record, contract, invoice, note, or other document in the possession of any person relating to—
-  - (i) any goods kept, displayed, offered, or exposed for sale; or
+  - (i) any goods sold, or currently kept, displayed, offered, or exposed for sale; or
   - (ii) any weights, measures, or weighing or measuring instruments used for trade:
 - (i) require any person by whom any goods are carried for delivery pursuant to or in connection with a contract of sale to state the name and address of—
   - (i) that person; and
@@ -786,6 +786,7 @@ Nothing in [section 20](#DLM102580) and [section 21](#DLM102582) shall apply to 
 
 - Section 28(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 28(1)(fa): inserted, on 1 July 1991, by section 11 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 28(1)(h)(i): replaced, on 13 January 2020, by [section 138](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85772) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 28(3): amended, on 1 October 2012, by [section 322(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137113) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 28(3): amended, on 1 October 2012, by [section 322(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137113) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 28(7): inserted, on 1 October 2012, by [section 322(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137113) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -1107,11 +1108,13 @@ Every person commits an offence who—
 - (fa) being an accredited person, except as permitted by or under this Act, stamps with a mark of verification, or issues a certificate of accuracy in respect of, any weight, measure, or weighing or measuring instrument; or
 - (g) except as permitted by or under this Act, alters, defaces, or obliterates any stamp or mark lawfully impressed on any weight, measure, or weighing or measuring instrument under this Act; or
 - (h) alters or tampers with any stamped or marked weight, measure, or weighing or measuring instrument so as to cause it to weigh or measure falsely or unjustly; or
-- (i) uses, sells, or offers or exposes for sale any weight, measure, or weighing or measuring instrument that—
+- (i) uses, sells, leases, or offers or exposes for sale or lease any weight, measure, or weighing or measuring instrument that—
   - (i) contains any forged or unauthorised mark or stamp; or
   - (ii) has been altered or tampered with after it has been stamped or marked under this Act; or
-- (j) for the purposes of use for trade, makes or sells any weight, measure, or weighing or measuring instrument that is incorrect or that does not comply with this Act or with any regulations made under this Act; or
-- (k) without lawful excuse increases or diminishes any stamped weight or measure, or uses, sells, or offers or exposes for sale any stamped weight or measure that has been increased or diminished; or
+- (j) for the purposes of use for trade, makes, sells, or leases any weight, measure, or weighing or measuring instrument that is incorrect or that does not comply with this Act or with any regulations made under this Act; or
+- (k) without lawful excuse—
+  - (i) increases or diminishes any stamped weight or measure; or
+  - (ii) uses, sells, leases, or offers or exposes for sale or lease any stamped weight or measure that has been increased or diminished; or
 - (l) inserts in any weight, measure, or weighing or measuring instrument any stamp or mark that has been removed from any other weight, measure, or weighing or measuring instrument.
 
 1925 No 26 s 33(1); 1968 No 118 s 2; 1981 No 25 s 61(1)(a)–(c)
@@ -1121,6 +1124,9 @@ Every person commits an offence who—
 - Section 32(aa): inserted, on 1 July 1991, by section 14(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32(f): amended, on 1 July 1991, by section 14(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32(fa): inserted, on 1 July 1991, by section 14(3) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 32(i): amended, on 13 January 2020, by [section 139(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85773) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 32(j): amended, on 13 January 2020, by [section 139(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85773) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 32(k): replaced, on 13 January 2020, by [section 139(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85773) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -1786,6 +1792,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 14](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85774)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
