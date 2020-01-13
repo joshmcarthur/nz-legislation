@@ -10,15 +10,21 @@ gazetted: "2016-12-08"
 
 # Takeovers Code (Small Code Companies) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/298/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/298/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2018
+**Version as at:** 13 January 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Small Code Companies) Exemption Notice 2016: revoked, on 13 January 2020, by [section 120](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85742) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 Pursuant to [sections 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) and [45A](../../../act/public/1993/107-takeovers-act-1993.md#DLM5539106) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel, being satisfied of the matters set out in section 45(6) of that Act, gives the following notice.
 
@@ -214,5 +220,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 120](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85742)
 
 Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210): [clause 14](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226)
