@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 14 October 1999
 
@@ -3068,7 +3068,7 @@ Personal Property Security Act 1993 s 42(7) (New Brunswick)
 
 #### 139 Personal property securities register
 
-(1) The Registrar must ensure that a register of personal property security interests known as the personal property securities register is kept in New Zealand.
+(1) The Registrar must keep a register of personal property security interests known as the personal property securities register.
 
 (2) The register is to be—
 
@@ -3080,6 +3080,12 @@ Personal Property Security Act 1993 s 42(7) (New Brunswick)
 
 Personal Property Security Act 1993 s 42(1) (New Brunswick)
 
+<details><summary>Amendment history</summary>
+
+- Section 139(1): replaced, on 13 January 2020, by [section 106](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85715) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM47157"></a>
 
 #### 140 Contents of register
@@ -3089,7 +3095,10 @@ The register contains the following data:
 - (a) if the debtor is an individual, the debtor's name, address, and date of birth or, if the debtor is an organisation,—
   - (i) the name and address of the organisation; and
   - (ii) the name or job title, and contact details, of the person acting on its behalf:
-- (b) if the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
+- (b) if the debtor is an organisation that is incorporated,—
+  - (i) if it is incorporated in New Zealand, the unique number assigned to it on its incorporation; or
+  - (ii) if it is registered under [Part 18](../1993/105-companies-act-1993.md#DLM322860) of the Companies Act 1993 or [Part 3](../2008/1-limited-partnerships-act-2008.md#DLM1139271) of the Limited Partnerships Act 2008, the unique number assigned to it on its registration under that Act; or
+  - (iii) in any other case, the unique number (if any) assigned to it on its incorporation in its place of incorporation:
 - (c) if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
   - (i) the name and address of the organisation; and
   - (ii) the name or job title, and contact details, of the person acting on its behalf:
@@ -3100,6 +3109,7 @@ The register contains the following data:
 <details><summary>Amendment history</summary>
 
 - Section 140(a): substituted, on 20 September 2007, by [section 4(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968455) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 140(b): replaced, on 13 January 2020, by [section 107](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85716) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 140(c): substituted, on 20 September 2007, by [section 4(2)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968455) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 140(d): amended, on 15 April 2004, by [section 19](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244566) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 
@@ -3125,7 +3135,7 @@ Personal Property Security Act 1993 s 43(1) (New Brunswick)
   - (i) the name and address of the organisation; and
   - (ii) the name or job title, and contact details, of the person acting on its behalf:
 - (b) *\[Repealed\]*
-- (c) if the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
+- (c) if the debtor is an organisation that is incorporated, its unique incorporation or registration number referred to in [section 140(b)](#DLM47157):
 - (d) if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
   - (i) the name and address of the organisation; and
   - (ii) the name or job title, and contact details, of the person acting on its behalf:
@@ -3139,6 +3149,7 @@ Personal Property Security Act 1993 s 43(1) (New Brunswick)
 
 - Section 142(1)(a): substituted, on 20 September 2007, by [section 5(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 142(1)(b): repealed, on 20 September 2007, by [section 5(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)(c): replaced, on 13 January 2020, by [section 108](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85717) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 142(1)(d): substituted, on 20 September 2007, by [section 5(2)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 142(1)(e): amended, on 15 April 2004, by [section 20(1)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244567) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 142(2): added, on 15 April 2004, by [section 20(2)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244567) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
@@ -3561,16 +3572,18 @@ A person may search the register, and obtain a printed search result, in accorda
 The register may be searched only by reference to the following criteria:
 
 - (a) the name of the debtor:
-- (b) the name and address of the debtor or, if the debtor is an organisation, the name and address of the organisation and the name or job title, and contact details, of the person acting on its behalf:
-- (c) the name and date of birth of the debtor:
-- (d) if the debtor is a company, the unique number assigned to the company by the Registrar of Companies on the registration of the company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (b) the name and address of the debtor:
+- (c) if the debtor is an individual, the name and date of birth of the debtor:
+- (d) if the debtor is an organisation that is incorporated, its unique incorporation or registration number referred to in [section 140(b)](#DLM47157):
 - (e) if collateral is required by this Act or by the regulations to be described by serial number in a financing statement, the serial number of the collateral:
 - (f) the registration number assigned to the registration under [section 144](#DLM47165):
 - (g) any other criteria specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 172(b): substituted, on 20 September 2007, by [section 6](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968457) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 172(b): replaced, on 13 January 2020, by [section 109](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85718) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 172(c): replaced, on 13 January 2020, by [section 109](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85718) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 172(d): replaced, on 13 January 2020, by [section 109](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85718) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 172(e): amended, on 15 April 2004, by [section 24](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244575) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 
 </details>
@@ -4506,6 +4519,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 10](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85720)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 4](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158581)
 
