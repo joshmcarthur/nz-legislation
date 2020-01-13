@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 13 January 2020
 
 **Assent:** 7 November 2006
 
@@ -74,7 +74,7 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 **court** means the High Court
 
-**current summary instalment order** has the meaning set out in [section 355](#DLM387700)
+**current debt repayment order** has the meaning set out in [section 355](#DLM387700)
 
 **document** means a document in any form; and includes—
 
@@ -82,6 +82,12 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 - (b) information recorded or stored by means of a tape recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
 - (c) a book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced
+
+**excluded debt**, in relation to a debt repayment order or the no asset procedure, means—
+
+- (a) any amount payable under a maintenance order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722); and
+- (b) any amount payable under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
+- (c) any student loan balance
 
 **goods** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
@@ -131,6 +137,9 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 - Section 3 **audio link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 3 **audiovisual link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 3 **current debt repayment order**: inserted, on 13 January 2020, by [section 50(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 3 **current summary instalment order**: repealed, on 13 January 2020, by [section 50(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 3 **excluded debt**: inserted, on 13 January 2020, by [section 50(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 3 **student loan balance**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -177,7 +186,7 @@ This Act binds the Crown.
 
 - (a) be adjudicated bankrupt:
 - (b) make a proposal to its creditors:
-- (c) be the subject of a summary instalment order under this Act:
+- (c) be the subject of a debt repayment order under this Act:
 - (d) be admitted to the no asset procedure.
 
 (2) However,—
@@ -189,6 +198,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(c): amended, on 13 January 2020, by [section 51](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85627) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 6(2): inserted, on 1 March 2017, by [section 4](../2016/64-insolvency-amendment-act-2016.md#DLM6944608) of the Insolvency Amendment Act 2016 (2016 No 64).
 
 </details>
@@ -220,10 +230,16 @@ This Act binds the Crown.
 (1) A debtor who is insolvent may have an alternative to bankruptcy, such as—
 
 - (a) making a proposal to creditors (*see* [subpart 2](#DLM387562) of Part 5); or
-- (b) paying creditors in instalments under a summary instalment order (*see* [subpart 3](#DLM387583) of Part 5); or
+- (b) paying creditors in instalments under a debt repayment order (*see* [subpart 3](#DLM387583) of Part 5); or
 - (c) entry to the no asset procedure (*see* [subpart 4](#DLM387707) of Part 5).
 
 (2) This section is intended only as a guide to the alternatives to bankruptcy.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(b): amended, on 13 January 2020, by [section 52](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85628) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM385868"></a>
 
@@ -659,7 +675,7 @@ If a creditor's application for adjudication relates to more than 1 debtor, the 
 
 - (a) has made a disposition of all, or substantially all, of the debtor's property to a trustee for the benefit of all or any of the debtor's creditors; or
 - (b) has made a proposal under [Part 5](#DLM387545); or
-- (c) has applied for a summary instalment order under [Part 5](#DLM387545).
+- (c) has applied for a debt repayment order under [Part 5](#DLM387545).
 
 (2) The debtor or the trustee or any creditor may apply for an order under this section.
 
@@ -674,6 +690,12 @@ If a creditor's application for adjudication relates to more than 1 debtor, the 
 (4) This section does not limit the powers of the court under [section 37](#DLM385915).
 
 1967 No 54 [s 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(c): amended, on 13 January 2020, by [section 53](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85629) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM385920"></a>
 
@@ -946,9 +968,17 @@ The court may order that the Assignee must not advertise the adjudication if the
 
 #### 67 Bankrupt must file statement of affairs with Assignee
 
-After adjudication, the bankrupt must file with the Assignee a statement of the bankrupt's affairs in the prescribed form, unless the bankrupt has already filed a statement under [section 46](#DLM385927).
+(1) After adjudication, the bankrupt must file with the Assignee a statement of the bankrupt's affairs in the prescribed form, unless the bankrupt has already filed a statement under [section 46](#DLM385927).
+
+(2) The Assignee may reject a statement of affairs that in the Assignee’s opinion is incorrect or incomplete.
 
 1967 No 54 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): inserted, on 13 January 2020, by [section 54](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85630) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM385958"></a>
 
@@ -2128,12 +2158,19 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 (1) An undischarged bankrupt must not, without the consent of the Assignee or the court, either directly or indirectly,—
 
 - (a) enter into, carry on, or take part in the management or control of any business:
-- (b) be employed by a relative of the bankrupt:
-- (c) be employed by a company, trust, trustee, or incorporated society that is owned, managed, or controlled by a relative of the bankrupt.
+- (b) be employed by, or work without reward for, a relative of the bankrupt:
+- (c) be employed by, or work without reward for, a company, trust, trustee, or incorporated society that is owned, managed, or controlled by a relative of the bankrupt.
 
 (2) Nothing in this section restricts [section 151](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993.
 
 1967 No 54 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 149(1)(b): amended, on 13 January 2020, by [section 55(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85631) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 149(1)(c): amended, on 13 January 2020, by [section 55(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85631) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM386480"></a>
 
@@ -2290,25 +2327,21 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 
 #### 158 Bankrupt may retain certain assets
 
-(1) The bankrupt may choose and retain as the bankrupt's own property certain assets up to a maximum value.
+(1) The bankrupt may retain as the bankrupt’s own property the following assets:
 
-(2) In this section, and in [section 159](#DLM386498), **maximum value** means the maximum value of the assets specified in subsection (3) that the bankrupt may retain.
+- (a) the bankrupt’s necessary tools of trade:
+- (b) necessary household furniture and effects, including clothing, for the bankrupt and the bankrupt’s relatives and dependants:
+- (c) a motor vehicle (up to a maximum value of $6,500).
 
-(3) The assets and their maximum value are—
+(2) For the purposes of subsection (1)(c), the value of a motor vehicle is the value that the Assignee in the Assignee’s discretion places on it.
 
-- (a) the bankrupt's necessary tools of trade—the maximum value is fixed in the Assignee's discretion:
-- (b) necessary household furniture and effects, including clothing, for the bankrupt and his or her relatives and dependants—the maximum value is fixed in the Assignee's discretion:
-- (c) motor vehicle—$6,000.
+(3) The fact that the value of the motor vehicle is less than the maximum value specified in subsection (1)(c) does not give the bankrupt rights in relation to other assets in the bankrupt’s estate.
 
-(4) For the purposes of this section, the value of an asset is the value that the Assignee in his or her discretion places on it.
-
-(5) The Governor-General may, by Order in Council, amend subsection (3)(c) by increasing the maximum value, to take account of any rise in the all groups index number of the Consumer Price Index.
-
-1967 No 54 [s 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+(4) The Governor-General may, by Order in Council, amend subsection (1)(c) by increasing the maximum value to take account of any rise in the all groups index number of the New Zealand Consumers Price Index.
 
 <details><summary>Amendment history</summary>
 
-- Section 158(3)(c): amended, on 24 March 2016 (applying only to persons adjudicated bankrupt under [section 10(2)](#DLM385872) on or after that date), by [clause 3(1)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+- Section 158: replaced, on 13 January 2020, by [section 56](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85633) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2316,33 +2349,53 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 
 #### 159 Bankrupt may retain certain assets with consent of creditors
 
-The bankrupt may retain necessary tools of trade and necessary household furniture and effects that are worth more than the maximum value, if the creditors consent by an ordinary resolution.
+<details><summary>Amendment history</summary>
 
-1967 No 54 [s 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+- Section 159: repealed, on 13 January 2020, by [section 56](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85633) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM386499"></a>
 
 #### 160 Retention of assets does not affect rights under charge or hire purchase agreement
 
-The retention of an asset by the bankrupt under [section 158](#DLM386496) or [159](#DLM386498) does not affect any rights under a valid charge or hire purchase agreement in respect of the asset.
+The retention of an asset by the bankrupt under [section 158](#DLM386496) does not affect any rights under a valid charge or hire purchase agreement in respect of the asset.
 
 1967 No 54 [s 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 160: amended, on 13 January 2020, by [section 57](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85634) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM386900"></a>
 
 #### 161 Retention provisions do not confer rights to other assets
 
-The fact that the net value of the assets that the bankrupt retains is less than the maximum values specified in [section 158](#DLM386496) does not give the bankrupt rights in relation to other assets in the bankrupt's estate.
+<details><summary>Amendment history</summary>
 
-1967 No 54 [s 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+- Section 161: repealed, on 13 January 2020, by [section 58](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85635) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM386901"></a>
 
 #### 162 Relative or dependant may exercise bankrupt's right to retain assets
 
-If the bankrupt has died, a relative or dependant of the bankrupt, who has been approved by the Assignee or the court for this purpose, may exercise the right to retain assets under [section 158](#DLM386496) or [159](#DLM386498) for the benefit of the bankrupt's relatives and dependants.
+If the bankrupt has died, a relative or dependant of the bankrupt, who has been approved by the Assignee or the court for this purpose, may exercise the right to retain assets under [section 158](#DLM386496) for the benefit of the bankrupt's relatives and dependants.
 
 1967 No 54 [s 52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 162: amended, on 13 January 2020, by [section 59](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85636) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM386902"></a>
 
@@ -2356,7 +2409,7 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 #### 164 Assignee may allow bankrupt to retain money
 
-(1) The Assignee may allow the bankrupt to retain, for the immediate maintenance of the bankrupt and his or her relatives and dependants, any money up to a maximum of $1,200 that the bankrupt has in the bankrupt's possession or in a bank account at the time of adjudication.
+(1) The Assignee may allow the bankrupt to retain, for the immediate maintenance of the bankrupt and his or her relatives and dependants, any money up to a maximum of $1,300 that the bankrupt has in the bankrupt's possession or in a bank account at the time of adjudication.
 
 (2) The Governor-General may, by Order in Council, amend subsection (1) by increasing the maximum amount that the Assignee may allow the bankrupt to retain, to take account of any rise in the Consumer Price Index.
 
@@ -2364,7 +2417,7 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 <details><summary>Amendment history</summary>
 
-- Section 164(1): amended, on 24 March 2016 (applying only to persons adjudicated bankrupt under [section 10(2)](#DLM385872) on or after that date), by [clause 3(2)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+- Section 164(1): amended, on 13 January 2020, by [section 60](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS209318) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -2376,12 +2429,15 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 <a id="DLM386906"></a>
 
-#### 165 Assignee may summon bankrupt and others to be examined
+#### 165 Assignee may require bankrupt and others to be examined or provide information or assistance
 
 (1) The Assignee may at any time, before or after a bankrupt's discharge,—
 
 - (a) summon any of the persons listed in subsection (2) to appear before the Assignee, another Assignee, or a District Court Judge to be examined on oath in relation to the bankrupt's property, conduct, or dealings; and
-- (b) require that person to produce and surrender to the Assignee or District Court Judge before whom that person appears any document in that person's possession or control that relates to the bankrupt's property, conduct, or dealings.
+- (b) require that person to do any 1 or more of the following:
+  - (i) produce and surrender to the Assignee or District Court Judge before whom that person appears any document in that person’s possession or control that relates to the bankrupt’s property, conduct, or dealings:
+  - (ii) provide the Assignee with any information that the Assignee requests about the bankrupt’s property, conduct, or dealings:
+  - (iii) assist the Assignee, to the best of the person’s ability, to carry out the Assignee’s functions and duties under this Act in respect of the bankrupt.
 
 (1A) A person who is summoned by the Assignee for examination may appear before the Assignee by audio link or audiovisual link if the Assignee and the person agree.
 
@@ -2400,6 +2456,8 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 <details><summary>Amendment history</summary>
 
+- Section 165 heading: replaced, on 13 January 2020, by [section 61(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85637) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 165(1)(b): replaced, on 13 January 2020, by [section 61(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85637) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 165(1A): inserted, on 16 December 2017, by [section 72](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962231) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
@@ -2469,9 +2527,15 @@ A creditor or his or her lawyer may at any reasonable time inspect the record of
 
 #### 171 Assignee may obtain documents
 
-In addition to the power contained in [section 165(1)(b)](#DLM386906), the Assignee may, by notice in writing, require the bankrupt, the bankrupt's spouse, or any other person to deliver to the Assignee any document relating to the bankrupt's property, conduct, or dealings in that person's possession or under that person's control.
+In addition to the power contained in [section 165(1)(b)(i)](#DLM386906), the Assignee may, by notice in writing, require the bankrupt, the bankrupt's spouse, or any other person to deliver to the Assignee any document relating to the bankrupt's property, conduct, or dealings in that person's possession or under that person's control.
 
 1967 No 54 [s 68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171: amended, on 13 January 2020, by [section 62](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85638) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM386914"></a>
 
@@ -2566,10 +2630,19 @@ Before the public examination of the bankrupt, the Assignee must file in the cou
 
 (2) The record of the examination must be—
 
-- (a) read over to, and signed by, the bankrupt; and
+- (a) signed by the bankrupt; and
 - (b) available for inspection by any creditor or that creditor's lawyer at all reasonable times.
 
+(3) The court may, if the bankrupt requests, require that the record of the examination be read over to the bankrupt before the bankrupt signs it.
+
 1967 No 54 [s 69(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 178(2)(a): replaced, on 13 January 2020, by [section 63(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85639) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 178(3): inserted, on 13 January 2020, by [section 63(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85639) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM386923"></a>
 
@@ -2779,12 +2852,19 @@ The Assignee may recover money paid by a bankrupt, whether before or after adjud
 
 <a id="DLM386948"></a>
 
-#### 193 Extension of 2 years and 6 months periods
+#### 193 Extension of 5 years, 2 years, and 6 months periods
 
-A reference in this subpart to **2 years** or to **6 months** means 2 years or 6 months (as the case may be) extended as follows:
+A reference in this subpart to **5 years** or to **2 years** or to **6 months** means 5 years or 2 years or 6 months (as the case may be) extended as follows:
 
 - (a) in the case of adjudication on a creditor's application, extended by the period between the time when the application was served on the bankrupt and the time of adjudication:
 - (b) in the case of adjudication on the bankrupt's own application, while a creditor's application is awaiting a hearing, extended by the period between the time when the creditor's application was served on the bankrupt and the time of adjudication.
+
+<details><summary>Amendment history</summary>
+
+- Section 193 heading: amended, on 13 January 2020, by [section 64(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85645) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 193: amended, on 13 January 2020, by [section 64(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85645) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 ### Insolvent transactions
 
@@ -4190,13 +4270,19 @@ If a person (**A**) is a partner of a firm and is adjudicated bankrupt, any cred
 
 #### 282 Definition of undistributed money
 
-In [sections 283 to 289](#DLM387510), **undistributed money** means any money that—
+In [sections 283 to 289](#DLM387510), **undistributed money** means either of the following:
 
-- (a) was received by the Assignee by the realisation of the property of the bankrupt; and
-- (b) remains after the Assignee deducts the costs of obtaining his or her release under [sections 408 to 410](#DLM387783), if applicable; and
-- (c) is required to be paid to any person under [sections 274 to 281](#DLM387286), but is not able to be distributed for any reason.
+- (a) any money that—
+  - (i) was received by the Assignee by the realisation of the property of the bankrupt; and
+  - (ii) remains after the Assignee deducts the costs of obtaining the Assignee’s release under [sections 408 to 410](#DLM387783), if applicable; and
+  - (iii) is required to be paid to any person under [sections 274 to 281](#DLM387286), but is not able to be distributed for any reason:
+- (b) any money that is required to be distributed under [section 358(1)](#DLM387703), but is not able to be distributed for any reason.
 
-1967 No 54 [s 134(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+<details><summary>Amendment history</summary>
+
+- Section 282: replaced, on 13 January 2020, by [section 65](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85658) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387510"></a>
 
@@ -4241,12 +4327,18 @@ The Assignee must pay any undistributed money to Public Trust.
 
 Undistributed money held in the bankruptcy surplus account may be used as follows:
 
-- (a) for distribution, in relation to the bankruptcy from which the undistributed money came, to any person who remains to be paid as set out in [section 282(c)](#DLM387508); and
+- (a) for distribution to any person who remains to be paid,—
+  - (i) in the case of a bankruptcy, as set out in [section 282(a)(iii)](#DLM387508):
+  - (ii) in the case of a debt repayment order, as set out in [section 358(1)](#DLM387703); and
 - (b) for the purposes of this Act, to the extent and in the manner allowed by this Act; and
-- (c) subject to [section 287](#DLM387514), to replace, to the extent of the deficiency, any money misappropriated by an Assignee or any person employed under the provisions of this Act (other than under [sections 325 to 360](#DLM387563)); and
+- (c) subject to [section 287](#DLM387514), to replace, to the extent of the deficiency, any money misappropriated by an Assignee or any person employed under the provisions of this Act (other than [subpart 2](#DLM387562) of Part 5); and
 - (d) subject to [section 288](#DLM387515), to meet the costs of court proceedings, obtaining legal advice, or employing an accountant or other experts in circumstances where the creditors of a bankrupt are unable to pay those costs, or it would be unfair or inequitable that they should do so.
 
-1967 No 54 [s 134(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+<details><summary>Amendment history</summary>
+
+- Section 286: replaced, on 13 January 2020, by [section 66](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85660) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387514"></a>
 
@@ -4303,6 +4395,18 @@ Public Trust may pay undistributed money out of the bankruptcy surplus account u
 - (c) the bankrupt is undischarged from an earlier bankruptcy.
 
 1967 No 54 [s 107(1), (2), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<a id="LMS305131"></a>
+
+#### 290A Automatic discharge of bankrupts who die before filing statement of affairs
+
+If a bankrupt dies before filing a statement of affairs, the bankrupt is automatically discharged from bankruptcy 3 years after the bankrupt’s death.
+
+<details><summary>Amendment history</summary>
+
+- Section 290A: inserted, on 13 January 2020, by [section 67](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85662) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387521"></a>
 
@@ -4613,7 +4717,13 @@ If the court has refused a bankrupt a discharge or discharged the bankrupt but s
 
 <a id="DLM387545"></a>
 
-## Part 5 Compositions, proposals, summary instalment orders, and no asset procedure
+## Part 5 Compositions, proposals, debt repayment orders, and no asset procedure
+
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: amended, on 13 January 2020, by [section 68](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85663) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387546"></a>
 
@@ -5074,35 +5184,51 @@ After the court has approved the proposal, the insolvent must do everything that
 
 <a id="DLM387583"></a>
 
-### Subpart 3 Summary instalment orders
+### Subpart 3 Debt repayment orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: replaced, on 13 January 2020, by [section 69](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85665) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387584"></a>
 
-#### 340 Summary instalment order
+#### 340 Debt repayment order
 
-A summary instalment order is an order by the Assignee that the debtor pay his or her debts—
+A debt repayment order is an order by the Assignee that the debtor pay their debts—
 
 - (a) in instalments or otherwise; and
 - (b) in full or to the extent that the Assignee considers practicable in the circumstances of the case.
 
-1967 No 54 [s 146(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+<details><summary>Amendment history</summary>
+
+- Section 340: replaced, on 13 January 2020, by [section 70](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85667) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387585"></a>
 
 #### 341 Who may apply for order
 
-The Assignee may make a summary instalment order on the application of—
+The Assignee may make a debt repayment order on the application of—
 
 - (a) the debtor; or
 - (b) a creditor, with the debtor's consent.
 
 1967 No 54 [s 146(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 341: amended, on 13 January 2020, by [section 71](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85668) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387586"></a>
 
 #### 342 Form of application
 
-(1) An application for a summary instalment order must be in the prescribed form.
+(1) An application for a debt repayment order must be in the prescribed form.
 
 (2) An application by the debtor—
 
@@ -5126,29 +5252,34 @@ The Assignee may make a summary instalment order on the application of—
 
 1967 No 54 [s 146(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 342(1): amended, on 13 January 2020, by [section 72](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85669) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387587"></a>
 
-#### 343 Assignee may make summary instalment order
+#### 343 Assignee may make debt repayment order
 
-(1) The Assignee may make a summary instalment order if the Assignee is satisfied that—
+(1) The Assignee may make a debt repayment order if the Assignee is satisfied that—
 
-- (a) the debtor's total unsecured debts (excluding any student loan balance) that would be provable in the debtor's bankruptcy are not more than $47,000; and
-- (b) the debtor is unable immediately to pay those debts.
+- (a) the debtor’s total unsecured debts (apart from any excluded debt) that would be provable in the debtor’s bankruptcy are not more than $50,000; and
+- (b) the debtor is unable immediately to pay those debts; and
+- (c) the order relates only to those debts.
 
 (2) Before making the order, the Assignee must allow the debtor or a creditor to make representations, if the debtor or creditor wants to do so.
 
-(3) A summary instalment order is not invalid if the total amount of the debts proved is more than the amount specified in subsection (1)(a), but in that case—
+(3) A debt repayment order is not invalid if the total amount of the debts proved is more than the amount specified in subsection (1)(a), but in that case—
 
 - (a) the supervisor appointed under [section 345](#DLM387589) may refer the matter to the Assignee; and
 - (b) the Assignee may, if the Assignee thinks appropriate, cancel the order.
 
-(4) The amount in subsection (1)(a) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumer Price Index.
-
-1967 No 54 [s 146(4), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+(4) The amount in subsection (1)(a) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the New Zealand Consumers Price Index.
 
 <details><summary>Amendment history</summary>
 
-- Section 343(1)(a): amended, on 24 March 2016, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+- Section 343: replaced, on 13 January 2020, by [section 73](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85671) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -5170,7 +5301,7 @@ In addition to an order for the payment of the debts in instalments, the Assigne
 
 #### 345 Appointment of supervisor
 
-(1) A summary instalment order must appoint a suitable and willing person to supervise compliance by the debtor with the terms of the order.
+(1) A debt repayment order must appoint a suitable and willing person to supervise compliance by the debtor with the terms of the order.
 
 (2) The Assignee may dispense with the appointment of a supervisor if the Assignee thinks it appropriate, and in that case—
 
@@ -5181,15 +5312,27 @@ In addition to an order for the payment of the debts in instalments, the Assigne
 
 1967 No 54 [s 146(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 345(1): amended, on 13 January 2020, by [section 74](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85672) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387590"></a>
 
 #### 346 Role of supervisor
 
-(1) The supervisor must supervise the debtor's compliance with the term's of the summary instalment order and any other orders made under [section 344](#DLM387588).
+(1) The supervisor must supervise the debtor's compliance with the terms of the debt repayment order and any other orders made under [section 344](#DLM387588).
 
 (2) The supervisor may charge the debtor remuneration for carrying out his or her duties as supervisor at the amount or rates fixed or prescribed under subsection (3).
 
 (3) The Governor-General may, by Order in Council, make regulations that fix or prescribe the amount or rates of remuneration chargeable under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 346(1): amended, on 13 January 2020, by [section 75](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85673) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387591"></a>
 
@@ -5218,24 +5361,31 @@ The Assignee may—
 
 #### 349 Period of instalments
 
-The payment of instalments under a summary instalment order may be spread over a period of—
+The payment of instalments under a debt repayment order may be spread over a period of—
 
 - (a) up to 3 years; or
 - (b) up to 5 years, if justified by special circumstances.
 
 1967 No 54 [s 146(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 349: amended, on 13 January 2020, by [section 76](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85674) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387594"></a>
 
 #### 350 Variation or cancellation of order by Assignee on application from debtor, creditor, or supervisor
 
-The debtor or any creditor or the supervisor may at any time apply to the Assignee to vary or cancel a summary instalment order, and the Assignee may make an order as the Assignee thinks appropriate.
+The debtor or any creditor or the supervisor may at any time apply to the Assignee to vary or cancel a debt repayment order, and the Assignee may make an order as the Assignee thinks appropriate.
 
 1967 No 54 [s 146(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 350 heading: amended, on 30 May 2017, by [section 112(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 350: amended, on 13 January 2020, by [section 77](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85675) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 350: amended, on 30 May 2017, by [section 112(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -5244,15 +5394,15 @@ The debtor or any creditor or the supervisor may at any time apply to the Assign
 
 #### 350A Cancellation of order by Assignee without application
 
-The Assignee may (without an application from any person) cancel a summary instalment order if satisfied that the debtor—
+The Assignee may (without an application from any person) cancel a debt repayment order if satisfied that the debtor—
 
 - (a) is in default under the order; or
-- (b) is able immediately to pay the debtor’s unsecured debts (excluding any student loan balance); or
+- (b) is able immediately to pay the debtor’s unsecured debts (apart from any excluded debt); or
 - (c) cannot be located.
 
 <details><summary>Amendment history</summary>
 
-- Section 350A: inserted, on 30 May 2017, by [section 113](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971826) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 350A: replaced, on 13 January 2020, by [section 78](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85677) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -5260,21 +5410,27 @@ The Assignee may (without an application from any person) cancel a summary insta
 
 #### 351 Effect of order
 
-All instalments payable under a summary instalment order must be paid in the prescribed manner.
+All instalments payable under a debt repayment order must be paid in the prescribed manner.
 
 1967 No 54 [s 146(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 351: amended, on 13 January 2020, by [section 79](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85678) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387596"></a>
 
 #### 352 Proceedings against debtor
 
-(1) In this section, **proceeding** means any proceeding against the person or property of the debtor in respect of a debt that has been—
+(1) In this section, **proceeding** means any proceeding against the person or property of the debtor in respect of a debt (other than an excluded debt) that has been—
 
-- (a) shown in the debtor's application for the summary instalment order; or
-- (b) included in the summary instalment order; or
+- (a) shown in the debtor's application for the debt repayment order; or
+- (b) included in the debt repayment order; or
 - (c) notified to the supervisor.
 
-(2) After the summary instalment order has been made, a person must not begin or continue a proceeding unless—
+(2) After the debt repayment order has been made, a person must not begin or continue a proceeding unless—
 
 - (a) the Assignee gives permission for a creditor to begin or continue the proceeding (in which case the Assignee may impose any conditions that the Assignee thinks appropriate); or
 - (b) the debtor is in default under the order or the order has been cancelled.
@@ -5288,6 +5444,10 @@ All instalments payable under a summary instalment order must be paid in the pre
 
 <details><summary>Amendment history</summary>
 
+- Section 352(1): amended, on 13 January 2020, by [section 80(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85679) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 352(1)(a): amended, on 13 January 2020, by [section 80(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85679) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 352(1)(b): amended, on 13 January 2020, by [section 80(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85679) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 352(2): amended, on 13 January 2020, by [section 80(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85679) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 352(2)(b): amended, on 30 May 2017, by [section 114](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971828) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 352(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -5295,9 +5455,9 @@ All instalments payable under a summary instalment order must be paid in the pre
 
 <a id="DLM387598"></a>
 
-#### 353 Supervisor must give notice of summary instalment order to creditors
+#### 353 Supervisor must give notice of debt repayment order to creditors
 
-The supervisor must send a notice of the summary instalment order to every creditor—
+The supervisor must send a notice of the debt repayment order to every creditor—
 
 - (a) known to the supervisor; or
 - (b) whose name is shown on the debtor's application for the order; or
@@ -5305,22 +5465,38 @@ The supervisor must send a notice of the summary instalment order to every credi
 
 1967 No 54 [s 147(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 353 heading: amended, on 13 January 2020, by [section 81(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85680) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 353: amended, on 13 January 2020, by [section 81(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85680) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387599"></a>
 
-#### 354 Public register of debtors subject to current summary instalment order
+#### 354 Public register of debtors subject to current debt repayment order
 
-(1) The Assignee must maintain a public register of persons who are subject to a current summary instalment order.
+(1) The Assignee must maintain a public register of persons who are subject to a current debt repayment order.
 
 (2) The register must be maintained in accordance with [subpart 5](#DLM387858) of Part 7.
 
+<details><summary>Amendment history</summary>
+
+- Section 354 heading: amended, on 13 January 2020, by [section 82(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85681) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 354(1): amended, on 13 January 2020, by [section 82(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85681) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387700"></a>
 
-#### 355 Meaning of current summary instalment order
+#### 355 Meaning of current debt repayment order
 
-A summary instalment order is not current if it has been cancelled or all the instalments required to be paid under the order have been paid in accordance with the order.
+A debt repayment order is not current if it has been cancelled or all the instalments required to be paid under the order have been paid in accordance with the order.
 
 <details><summary>Amendment history</summary>
 
+- Section 355 heading: amended, on 13 January 2020, by [section 83(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85682) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 355: amended, on 13 January 2020, by [section 83(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85682) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 355: amended, on 30 May 2017, by [section 115](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971829) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -5329,7 +5505,7 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 #### 356 Creditor's claim
 
-(1) A creditor who has proved his or her debt to the satisfaction of the supervisor is entitled to be included as a creditor in the administration of the debtor's estate under the summary instalment order for the amount of the debt.
+(1) A creditor who has proved his or her debt to the satisfaction of the supervisor is entitled to be included as a creditor in the administration of the debtor's estate under the debt repayment order for the amount of the debt.
 
 (2) A creditor may object to the supervisor's acceptance or rejection of any creditor's claim by applying to the Assignee.
 
@@ -5342,11 +5518,17 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 1967 No 54 [s 147(b)–(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 356(1): amended, on 13 January 2020, by [section 84](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85683) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387702"></a>
 
 #### 357 Payment of debtor's earnings to supervisor
 
-(1) This section applies if the supervisor, under a power given by a summary instalment order made by the Assignee, directs the debtor's employer to pay the debtor's earnings, or part of them, to the supervisor.
+(1) This section applies if the supervisor, under a power given by a debt repayment order made by the Assignee, directs the debtor's employer to pay the debtor's earnings, or part of them, to the supervisor.
 
 (2) The amounts that the employer must pay to the supervisor are recoverable as a debt from the employer, and the supervisor's receipt is a complete discharge to the employer for the debt.
 
@@ -5357,26 +5539,84 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 1967 No 54 [s 146(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 357(1): amended, on 13 January 2020, by [section 85](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85684) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM387703"></a>
 
 #### 358 Distribution of money paid by debtor
 
-(1) The supervisor must distribute the money paid by the debtor under the summary instalment order in the following order:
+(1) The supervisor must distribute the money paid by the debtor under the debt repayment order in the following order:
 
-- (a) first, payment of the costs of administration (including the supervisor's remuneration) in accordance with the prescribed scale:
-- (b) secondly, the Assignee's costs and fees:
+- (a) first, payment of the costs of administration (including the supervisor’s remuneration) in accordance with the prescribed scale:
+- (b) secondly, the Assignee’s costs and fees:
 - (c) thirdly, payment of the debts in accordance with the order:
 - (d) fourthly, payment of any surplus to the debtor.
 
-(2) The debtor is discharged from the unsecured debts to which the order relates if the supervisor pays, from the money received under the order, the amounts in subsection (1)(a) to (d) in full.
+(2) For the treatment of money that is not able to be distributed, *see* [sections 282 to 289](#DLM387508).
 
-1967 No 54 [s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+<details><summary>Amendment history</summary>
+
+- Section 358: replaced, on 13 January 2020, by [section 86](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85688) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305560"></a>
+
+#### 358A Discharge of debtor after distribution made
+
+The debtor is discharged from the unsecured debts to which the debt repayment order relates if the supervisor pays in full, from the money received under the order, the amounts in [section 358(1)(a) to (d)](#DLM387703).
+
+<details><summary>Amendment history</summary>
+
+- Section 358A: inserted, on 13 January 2020, by [section 86](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85688) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305562"></a>
+
+#### 358B Effect of discharge
+
+(1) On discharge under [section 358A](#LMS305560), the unsecured debts to which the debtor’s debt repayment order relates are cancelled, and the debtor is not liable to pay any part of the debts, including any penalties and interest that may have accrued.
+
+(2) However, subsection (1) does not apply to—
+
+- (a) any debt or liability incurred by fraud or fraudulent breach of trust to which the debtor was a party:
+- (b) any debt or liability for which the debtor has obtained forbearance through fraud to which the debtor was a party.
+
+(3) The debts and liabilities referred to in subsection (2) become again enforceable on discharge under [section 358A](#LMS305560), and the debtor is liable to pay any penalties and interest that may have accrued.
+
+<details><summary>Amendment history</summary>
+
+- Section 358B: inserted, on 13 January 2020, by [section 86](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85688) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305648"></a>
+
+#### 358C Discharge does not release partners and others
+
+A discharge under [section 358A](#LMS305560) does not release any person who, at the date of discharge, was—
+
+- (a) a business partner of the discharged debtor; or
+- (b) a co-trustee with the discharged debtor; or
+- (c) jointly bound or had made any contract with the discharged debtor; or
+- (d) a guarantor or in the nature of a guarantor of the discharged debtor.
+
+<details><summary>Amendment history</summary>
+
+- Section 358C: inserted, on 13 January 2020, by [section 86](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85688) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387704"></a>
 
 #### 359 Default by debtor
 
-(1) A debtor who defaults in paying any sum due under a summary instalment order is presumed, unless the contrary is proved, to have—
+(1) A debtor who defaults in paying any sum due under a debt repayment order is presumed, unless the contrary is proved, to have—
 
 - (a) been able to pay the sum from the date of the order; and
 - (b) refused or neglected to pay it.
@@ -5392,6 +5632,7 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 <details><summary>Amendment history</summary>
 
+- Section 359(1): amended, on 13 January 2020, by [section 87](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85689) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 359(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -5402,7 +5643,7 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 (1) A person (**A**) commits an offence if—
 
-- (a) A is a debtor in respect of whom a summary instalment order has been made; and
+- (a) A is a debtor in respect of whom a debt repayment order has been made; and
 - (b) before all creditors have been paid all amounts to which they are entitled under the order, A,—
   - (i) alone or jointly with another person, obtains for the time being credit of $1,000 or more; or
   - (ii) incurs liability for the time being to any person of $1,000 or more for the purpose of obtaining credit for another person; or
@@ -5410,8 +5651,8 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 (2) It is a defence if A proves,—
 
-- (a) in a case to which subsection (1)(b)(i) applies, that before obtaining the credit of $1,000 A informed the person giving the credit that A was affected by a summary instalment order:
-- (b) in a case to which subsection (1)(b)(ii) applies, that before A incurred the liability of $1,000 the person giving the credit was informed that A was affected by a summary instalment order.
+- (a) in a case to which subsection (1)(b)(i) applies, that before obtaining the credit of $1,000 A informed the person giving the credit that A was affected by a debt repayment order:
+- (b) in a case to which subsection (1)(b)(ii) applies, that before A incurred the liability of $1,000 the person giving the credit was informed that A was affected by a debt repayment order.
 
 (3) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $5,000 or both.
 
@@ -5421,6 +5662,9 @@ A summary instalment order is not current if it has been cancelled or all the in
 
 <details><summary>Amendment history</summary>
 
+- Section 360(1)(a): amended, on 13 January 2020, by [section 88](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85690) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 360(2)(a): amended, on 13 January 2020, by [section 88](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85690) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 360(2)(b): amended, on 13 January 2020, by [section 88](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85690) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 360(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 360(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -5460,17 +5704,23 @@ This subpart sets out a procedure for dealing with a debtor who has no realisabl
 - (a) the debtor has no realisable assets; and
 - (b) the debtor has not previously been admitted to the no asset procedure; and
 - (c) the debtor has not previously been adjudicated bankrupt; and
-- (d) the debtor has total debts (excluding any student loan balance) that are not less than $1,000 and not more than $47,000; and
-- (e) under a prescribed means test, the debtor does not have the means of repaying any amount towards those debts.
+- (d) the debtor has total debts (apart from any excluded debt) that are not less than $1,000 and not more than $50,000; and
+- (e) under a prescribed means test, the debtor does not have the means of repaying any amount towards those debts; and
+- (f) the outcome for any creditor would not be materially better if the debtor were adjudicated bankrupt.
 
-(2) In this section, **realisable assets** does not include the assets that a bankrupt is allowed to retain under [section 158](#DLM386496), but does include any assets (for example, gifted assets) that might be recoverable by the Assignee if the debtor were adjudicated bankrupt on the date of application for entry to the no asset procedure and if the irregular transaction provisions in [subpart 7](#DLM386946) of Part 3 applied.
+(2) In this section, **realisable assets**—
+
+- (a) excludes the assets that a bankrupt is allowed to retain under [section 158](#DLM386496); but
+- (b) includes any assets (for example, gifted assets) that might be recoverable by the Assignee if the debtor were adjudicated bankrupt on the date of application for entry to the no asset procedure and if the irregular transaction provisions in [subpart 7](#DLM386946) of Part 3 applied.
 
 (3) The amounts in subsection (1)(d) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumer Price Index.
 
 <details><summary>Amendment history</summary>
 
-- Section 363(1)(d): amended, on 24 March 2016, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
-- Section 363(2): amended, on 17 November 2009, by [section 7](../2009/52-insolvency-amendment-act-2009.md#DLM2098101) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 363(1)(d): replaced, on 13 January 2020, by [section 89(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 363(1)(e): amended, on 13 January 2020, by [section 89(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 363(1)(f): inserted, on 13 January 2020, by [section 89(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 363(2): replaced, on 13 January 2020, by [section 89(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -5625,9 +5875,23 @@ A debtor's participation in the no asset procedure terminates when—
 
 #### 374 Assignee may apply for preservation order
 
-(1) If the Assignee terminates a debtor's participation in the no asset procedure on the ground that the debtor has concealed assets or misled the Assignee, the court on the application of the Assignee may make an order for the preservation of the debtor's assets pending an application for the debtor's adjudication.
+(1) This section applies if—
 
-(2) The court may make an order under subsection (1) on the terms and conditions that it sees fit.
+- (a) the Assignee intends to terminate, or has terminated, a debtor’s participation in the no asset procedure on the ground that the debtor concealed assets or misled the Assignee; or
+- (b) the Assignee or a creditor intends, under [section 377C](#LMS305705), to apply for a reversal of the cancellation of a debtor’s debts on the ground that the debtor concealed assets or misled the Assignee.
+
+(2) The court may, on the application of the Assignee, make an order for the preservation of the debtor’s assets pending an application for the debtor’s adjudication.
+
+(3) The order—
+
+- (a) may be on the terms and conditions that the court thinks fit; and
+- (b) is effective, unless the court states otherwise, from the time that the order is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 374: replaced, on 13 January 2020, by [section 90](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85694) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387729"></a>
 
@@ -5721,6 +5985,53 @@ A discharge under [section 377](#DLM387731) does not release any person who, at 
 <details><summary>Amendment history</summary>
 
 - Section 377B: inserted, on 17 November 2009, by [section 11](../2009/52-insolvency-amendment-act-2009.md#DLM2098103) of the Insolvency Amendment Act 2009 (2009 No 52).
+
+</details>
+
+<a id="LMS305705"></a>
+
+#### 377C Court may reverse cancellation of debtor’s debts
+
+(1) The court may, on the application of the Assignee or a creditor, reverse the cancellation under [section 377A](#DLM2551924) of a debtor’s debts.
+
+(2) The cancellation of debts may be reversed at any time before 2 years after the date of the cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Section 377C: inserted, on 13 January 2020, by [section 91](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85698) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305723"></a>
+
+#### 377D Grounds for reversing cancellation of debts
+
+(1) The court may reverse a cancellation under [section 377A](#DLM2551924) of a debtor’s debts if—
+
+- (a) the debtor has been given notice of the application for cancellation (including the grounds relied on by the applicant); and
+- (b) the court is satisfied that facts have been established that—
+  - (i) were not known to the Assignee before the debtor was discharged from the no asset procedure; and
+  - (ii) had the Assignee known of them, would have justified the Assignee in terminating the debtor’s participation in the no asset procedure under [section 373(1)(a)](#DLM387727).
+
+(2) The court must not reverse the cancellation of debts if the applicant is a creditor and the facts relied on by the applicant were known to the applicant at the time the debtor was discharged.
+
+<details><summary>Amendment history</summary>
+
+- Section 377D: inserted, on 13 January 2020, by [section 91](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85698) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305726"></a>
+
+#### 377E Effect of reversal of cancellation of debts
+
+(1) If the court reverses a cancellation under [section 377A](#DLM2551924) of a debtor’s debts, the debts that were cancelled under section 377A(1) become again enforceable, and the debtor is liable to pay any penalties and interest that may have accrued during the debtor’s participation in the procedure or after the debtor was discharged.
+
+(2) However, the reversal does not prejudice or affect the validity of any contract, sale, disposition, or payment made or anything done by the debtor before the cancellation was reversed.
+
+<details><summary>Amendment history</summary>
+
+- Section 377E: inserted, on 13 January 2020, by [section 91](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85698) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -6745,7 +7056,7 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 - (o) prescribing the steps that must be taken by the bankrupt under [section 141](#DLM386468) in relation to the bankrupt's property and the distribution of the proceeds to the creditors:
 - (p) regulating the payment by the Assignee of money into the Assignee's bank account under [section 220(1)](#DLM386990):
 - (q) prescribing the time for giving a notice of opposition under [section 297](#DLM387529):
-- (r) prescribing how instalments under a summary instalment order must be paid:
+- (r) prescribing how instalments under a debt repayment order must be paid:
 - (s) providing for the conduct of creditors' meetings under [subparts 1](#DLM387546) and [2](#DLM387562) of Part 5:
 - (t) prescribing the criteria for the means test under [section 363(1)(e)](#DLM387711):
 - (u) prescribing reasons for refusal by the Assignee under [section 447(2)](#DLM387860) of access to a public register:
@@ -6761,6 +7072,7 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 <details><summary>Amendment history</summary>
 
 - Section 441(1)(i): repealed, on 30 May 2017, by [section 119](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971833) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 441(1)(r): amended, on 13 January 2020, by [section 92](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85699) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -6904,7 +7216,7 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 
 (2) A public register maintained under [section 354](#DLM387599) has—
 
-- (a) the purpose of providing information about persons subject to a current summary instalment order; and
+- (a) the purpose of providing information about persons subject to a current debt repayment order; and
 - (b) the further purposes set out in subsection (4).
 
 (3) A public register maintained under [section 368](#DLM387717) has—
@@ -6916,11 +7228,13 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 
 - (a) facilitate the compliance, audit, and other supporting and administrative functions of the Assignee, Ministry, the courts, or any other person under this Act or any other enactment; and
 - (b) facilitate the enforcement functions and the exercise of the powers of the Assignee, Ministry, the courts, or any other person under this Act or any other enactment; and
-- (c) provide statistical information and information for research purposes in relation to bankruptcy, summary instalment orders, and the no asset procedure.
+- (c) provide statistical information and information for research purposes in relation to bankruptcy, debt repayment orders, and the no asset procedure.
 
 <details><summary>Amendment history</summary>
 
+- Section 448(2)(a): amended, on 13 January 2020, by [section 93](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85700) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 448(3)(a): amended, on 17 November 2009, by [section 12](../2009/52-insolvency-amendment-act-2009.md#DLM1832107) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 448(4)(c): amended, on 13 January 2020, by [section 93](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85700) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 </details>
 
@@ -6928,15 +7242,17 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 
 #### 449 General information that must be held in public registers
 
-(1) The public registers must contain the following information in respect of a person (**P**) who is or has been bankrupt, or who is subject to a current summary instalment order, or who is currently admitted to the no asset procedure, or who has been discharged from that procedure under [section 377](#DLM387731):
+(1) The public registers must contain the following information in respect of a person (**P**) who is or has been bankrupt, or who is subject to a current debt repayment order, or who is currently admitted to the no asset procedure, or who has been discharged from that procedure under [section 377](#DLM387731):
 
 - (a) P's full name:
-- (b) whether P is currently bankrupt, or has been discharged from bankruptcy, or is subject to a current summary instalment order, or is currently admitted to the no asset procedure, or has been discharged from the no asset procedure under [section 377](#DLM387731), as the case may be:
-- (c) the bankruptcy, summary instalment order, or no asset procedure number, as the case may be:
-- (d) P's address as contained in P's statement of affairs, or application for adjudication, or application for a summary instalment order, or application for admission to the no asset procedure or, if P has notified the Assignee of a change of address, that address, or in the case of adjudication on a creditor's application, P's address contained in that application:
+- (ab) any other name (including any alias or trading name) used by P and known to the Assignee:
+- (b) whether P is currently bankrupt, or has been discharged from bankruptcy, or is subject to a current debt repayment order, or is currently admitted to the no asset procedure, or has been discharged from the no asset procedure under [section 377](#DLM387731), as the case may be:
+- (c) the bankruptcy, debt repayment order, or no asset procedure number, as the case may be:
+- (d) P's address as contained in P's statement of affairs, or application for adjudication, or application for a debt repayment order, or application for admission to the no asset procedure or, if P has notified the Assignee of a change of address, that address, or in the case of adjudication on a creditor's application, P's address contained in that application:
 - (e) P's occupation and current employment status, if known:
 - (f) in the case of an adjudication by the court, which court, and the time and date of the adjudication:
 - (g) in the case of an automatic adjudication, a statement that P was automatically adjudicated bankrupt under [section 47](#DLM385928), and the time and date of the adjudication:
+- (ga) if a debt repayment order is made in respect of P, the date of the debt repayment order:
 - (h) if P is admitted to the no asset procedure, the date of admission:
 - (ha) if P is discharged from the no asset procedure under [section 377](#DLM387731), the date when P was so discharged:
 - (i) if P is a discharged bankrupt, the date, type, and conditions (if any) of discharge:
@@ -6944,7 +7260,7 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 - (k) if the court has refused to discharge P from bankruptcy, that information:
 - (l) if the court has suspended P's discharge from bankruptcy, that information:
 - (m) the place of the office of the Assignee dealing with P's bankruptcy or admission to the no asset procedure and that office's contact number for enquiries:
-- (n) in the case of a person subject to a current summary instalment order, the full name and business postal address of the supervisor:
+- (n) in the case of a person subject to a current debt repayment order, the full name and electronic address of the supervisor:
 - (o) any other prescribed information or documents.
 
 (2) Subject to [sections 447(2)](#DLM387860) and [451(1)](#DLM387866), the information listed in subsection (1) must be available to any member of the public.
@@ -6965,9 +7281,17 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 
 <details><summary>Amendment history</summary>
 
+- Section 449(1): amended, on 13 January 2020, by [section 94(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 449(1): amended, on 17 November 2009, by [section 13(1)](../2009/52-insolvency-amendment-act-2009.md#DLM1832109) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 449(1)(ab): inserted, on 13 January 2020, by [section 94(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 449(1)(b): amended, on 13 January 2020, by [section 94(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 449(1)(b): amended, on 17 November 2009, by [section 13(2)](../2009/52-insolvency-amendment-act-2009.md#DLM1832109) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 449(1)(c): amended, on 13 January 2020, by [section 94(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 449(1)(d): amended, on 13 January 2020, by [section 94(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 449(1)(ga): inserted, on 13 January 2020, by [section 94(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 449(1)(ha): inserted, on 17 November 2009, by [section 13(3)](../2009/52-insolvency-amendment-act-2009.md#DLM1832109) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 449(1)(n): amended, on 13 January 2020, by [section 94(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 449(1)(n): amended, on 13 January 2020, by [section 94(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85701) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 449(3): amended, on 17 November 2009, by [section 13(4)](../2009/52-insolvency-amendment-act-2009.md#DLM1832109) of the Insolvency Amendment Act 2009 (2009 No 52).
 - Section 449(4A): inserted, on 17 November 2009, by [section 13(5)](../2009/52-insolvency-amendment-act-2009.md#DLM1832109) of the Insolvency Amendment Act 2009 (2009 No 52).
 
@@ -7024,18 +7348,18 @@ A person may only search the public registers in accordance with this Act or reg
 
 (1) The public registers may be searched only by reference to the following criteria:
 
-- (a) the bankruptcy number, summary instalment order, or no asset procedure number:
+- (a) the bankruptcy number, debt repayment order, or no asset procedure number:
 - (b) the name, or any part of the name of a person:
 - (c) the name of a court:
 - (d) insolvency status:
-- (e) the date of adjudication, summary instalment order, admission to the no asset procedure, or discharge, by reference to a range of dates:
+- (e) the date of adjudication, debt repayment order, admission to the no asset procedure, or discharge, by reference to a range of dates:
 - (f) any combination of the criteria in paragraphs (a) to (e):
 - (g) any other prescribed criteria.
 
 (2) In subsection (1)(d), **insolvency status** means that a person (**P**)—
 
 - (a) is currently bankrupt; or
-- (b) is subject to a current summary instalment order; or
+- (b) is subject to a current debt repayment order; or
 - (c) is currently admitted to the no asset procedure; or
 - (d) is a discharged bankrupt; or
 - (da) is discharged from the no asset procedure under [section 377](#DLM387731); or
@@ -7046,6 +7370,9 @@ A person may only search the public registers in accordance with this Act or reg
 
 <details><summary>Amendment history</summary>
 
+- Section 453(1)(a): amended, on 13 January 2020, by [section 95](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85702) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 453(1)(e): amended, on 13 January 2020, by [section 95](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85702) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 453(2)(b): amended, on 13 January 2020, by [section 95](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85702) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 453(2)(da): inserted, on 17 November 2009, by [section 15(1)](../2009/52-insolvency-amendment-act-2009.md#DLM1832111) of the Insolvency Amendment Act 2009 (2009 No 52).
 - Section 453(2)(g): amended, on 17 November 2009, by [section 15(2)](../2009/52-insolvency-amendment-act-2009.md#DLM1832111) of the Insolvency Amendment Act 2009 (2009 No 52).
 - Section 453(2)(h): added, on 17 November 2009, by [section 15(2)](../2009/52-insolvency-amendment-act-2009.md#DLM1832111) of the Insolvency Amendment Act 2009 (2009 No 52).
@@ -7059,14 +7386,16 @@ A person may only search the public registers in accordance with this Act or reg
 The public registers may be searched—
 
 - (a) by any individual, or by any person with the consent of that individual, for the purpose of searching for information about that individual:
-- (b) by any person for the purpose of ascertaining whether another person is bankrupt, is a discharged bankrupt, is subject to a current summary instalment order, is currently admitted to the no asset procedure, or is discharged from that procedure under [section 377](#DLM387731):
-- (c) by any person for any purpose related to the bankruptcy of a person, the making of a current summary instalment order in respect of a person, or the admission of a person to the no asset procedure:
+- (b) by any person for the purpose of ascertaining whether another person is bankrupt, is a discharged bankrupt, is subject to a current debt repayment order, is currently admitted to the no asset procedure, or is discharged from that procedure under [section 377](#DLM387731):
+- (c) by any person for any purpose related to the bankruptcy of a person, the making of a current debt repayment order in respect of a person, or the admission of a person to the no asset procedure:
 - (d) by any person for any of the purposes set out in [section 448(4)(a) or (b)](#DLM387861):
 - (e) by any person for the purpose of ascertaining whether [section 449A](#DLM2551950) applies to another person.
 
 <details><summary>Amendment history</summary>
 
+- Section 454(b): amended, on 13 January 2020, by [section 96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85703) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 454(b): amended, on 17 November 2009, by [section 16(1)](../2009/52-insolvency-amendment-act-2009.md#DLM1832113) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Section 454(c): amended, on 13 January 2020, by [section 96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85703) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 454(e): added, on 17 November 2009, by [section 16(2)](../2009/52-insolvency-amendment-act-2009.md#DLM1832113) of the Insolvency Amendment Act 2009 (2009 No 52).
 
 </details>
@@ -7108,6 +7437,12 @@ The Crown and the Assignee cannot be sued for any act or omission in relation to
 
 ## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7203310"></a>
 
 #### 1 Assignee’s final statement of receipts and payments
@@ -7116,6 +7451,12 @@ The amendments made by [sections 109](../2017/12-regulatory-systems-commercial-m
 
 - (a) apply whether the bankruptcy commenced before or after the commencement of those sections; but
 - (b) do not apply if the final statement of receipts and payments was prepared before the commencement of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM7203311"></a>
 
@@ -7126,6 +7467,12 @@ The amendments made by [sections 109](../2017/12-regulatory-systems-commercial-m
 - (a) applies to a bilateral netting agreement whether made before or after the commencement of [section 258(2) and (3)](#DLM387264); but
 - (b) does not apply if the bankruptcy commenced before the commencement of [section 258(2) and (3)](#DLM387264).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7203312"></a>
 
 #### 3 Summary instalment orders: termination of supervisor’s appointment
@@ -7135,17 +7482,35 @@ The amendments made by [sections 109](../2017/12-regulatory-systems-commercial-m
 - (a) applies to a supervisor’s appointment whether made before or after the commencement of [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of that Act; but
 - (b) [section 348(a)(ii)](#DLM387592) applies only to offences committed after the commencement of [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of that Act.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7203313"></a>
 
 #### 4 Summary instalment orders: cancellation of orders
 
 The amendments made by [sections 112 to 115](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 apply to a summary instalment order whether made before or after the commencement of those sections.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7203314"></a>
 
 #### 5 No asset procedure
 
 The amendments made by [sections 116](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971830) and [117](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971831) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 apply only in cases where the debtor applies for entry to the no asset procedure after the commencement of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM7203315"></a>
 
@@ -7156,11 +7521,309 @@ The amendments made by [section 118](../2017/12-regulatory-systems-commercial-ma
 - (a) whether the bankruptcy commenced before or after the commencement of that section; and
 - (b) if the bankruptcy commenced before the commencement of that section, even if the filing of the final statement of accounts and statement of financial position was advertised before the commencement of that section.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM7203316"></a>
 
 #### 7 Assignee’s general powers
 
 The amendment made by [section 121](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971834) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 applies only to bankruptcies that commence after the commencement of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="LMS305747"></a>
+
+## Part 2 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305749"></a>
+
+#### 8 Interpretation
+
+(1) In this Part,—
+
+**Amendment Act** means the [Regulatory Systems (Economic Development) Amendment Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548)
+
+**commencement date** means the date on which [Part 8](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85706) of the Amendment Act comes into force
+
+**summary instalment order** means a summary instalment order (as defined in former section 340) that was made under former section 343.
+
+(2) In this Part,—
+
+- (a) a reference to a **section** (for example, **section 158**) is a reference to that section as in force on and from the commencement date; and
+- (b) a reference to a **former section** (for example, former section 158) is a reference to that section as in force immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305751"></a>
+
+#### 9 Application of section 67(2) to statement of affairs filed before commencement date
+
+[Section 67(2)](#DLM385957) does not apply in relation to a statement of affairs filed with the Assignee before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305753"></a>
+
+#### 10 Application of section 149
+
+[Section 149](#DLM386479) applies to undischarged bankrupts—
+
+- (a) whether they were adjudicated bankrupt before, on, or after the commencement date; and
+- (b) whether the relevant work began before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305755"></a>
+
+#### 11 Former sections 158 and 159 apply if person adjudicated bankrupt before commencement date
+
+If a person is adjudicated bankrupt before the commencement date,—
+
+- (a) [section 158](#DLM386496) does not apply to the person; and
+- (b) former sections 158(1) to (4), 159, 160, 161, and 162 continue to apply to the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305757"></a>
+
+#### 12 First Order in Council under section 158(4) after commencement date
+
+The first Order in Council made under [section 158(4)](#DLM386496) after the commencement date may take into account any rise in the all groups index number of the New Zealand Consumers Price Index that occurred on or after 1 July 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305759"></a>
+
+#### 13 Former section 164 applies if person adjudicated bankrupt before commencement date
+
+If a person is adjudicated bankrupt before the commencement date,—
+
+- (a) [section 164](#DLM386903) does not apply to the person; and
+- (b) former section 164 continues to apply to the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305761"></a>
+
+#### 14 Application of section 165(1)(b)
+
+[Section 165(1)(b)](#DLM386906) applies whether the bankrupt to whom the requirement relates was adjudicated bankrupt before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305763"></a>
+
+#### 15 Former section 178 applies to public examination started before commencement date
+
+[Section 178](#DLM386922) does not apply, and former section 178 continues to apply, to a public examination of a bankrupt that started before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305765"></a>
+
+#### 16 Application of section 193 if gift or contribution made before commencement date
+
+(1) For the purposes of [section 205](#DLM386965),—
+
+- (a) [section 193](#DLM386948) does not apply in relation to a gift made by a bankrupt before the commencement date; and
+- (b) former section 193 continues to apply in relation to the gift.
+
+(2) For the purposes of [section 213](#DLM386979),—
+
+- (a) [section 193](#DLM386948) does not apply in relation to a contribution made by a bankrupt before the commencement date; and
+- (b) former section 193 continues to apply in relation to the contribution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305769"></a>
+
+#### 17 Application of section 290A to bankrupt who died before commencement date
+
+(1) [Section 290A](#LMS305131) applies to a bankrupt who dies after the date that is 3 years before the commencement date.
+
+(2) A bankrupt is automatically discharged from bankruptcy on the commencement date if the bankrupt died—
+
+- (a) on or after 3 December 2007 but before or on the date that is 3 years before the commencement date; and
+- (b) before filing a statement of affairs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+### Summary instalment orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305775"></a>
+
+#### 18 Debt repayment order includes summary instalment order
+
+On and from the commencement date, a reference in this Act, any other enactment, or any instrument or document to a **debt repayment order** includes a summary instalment order unless—
+
+- (a) this Part provides otherwise; or
+- (b) the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305778"></a>
+
+#### 19 Outstanding applications for summary instalment orders
+
+(1) An application made under former section 342 for a summary instalment order must, on and from the commencement date, be treated as an application for a debt repayment order.
+
+(2) Subclause (1) applies unless the Assignee has, before the commencement date, made a summary instalment order (or, as the case may be, declined to make the order) in response to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305781"></a>
+
+#### 20 Former section 350A continues to apply to summary instalment orders
+
+[Section 350A](#DLM7277723) does not apply, and former section 350A continues to apply, to summary instalment orders.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305783"></a>
+
+#### 21 Former section 352 continues to apply to summary instalment orders
+
+[Section 352](#DLM387596) does not apply, and former section 352 continues to apply, to a debtor in respect of whom a summary instalment order was made before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305801"></a>
+
+#### 22 Section 358B(2) and (3) applies if debtor discharged on or after commencement
+
+[Section 358B(2) and (3)](#LMS305562) applies in relation to the discharge of a debtor from a debt repayment order only if the discharge occurs on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+### No asset procedure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305805"></a>
+
+#### 23 Former section 363 continues to apply if application made before commencement date
+
+[Section 363](#DLM387711) does not apply, and former section 363 continues to apply, in relation to a debtor who applied for entry to the no asset procedure before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305808"></a>
+
+#### 24 Court may not reverse cancellation of debts if discharge occurred before commencement date
+
+(1) The court may not exercise its powers under [sections 377C to 377E](#LMS305705) in relation to the debts of a person who was discharged from the no asset procedure before the commencement date.
+
+(2) The court may not exercise its powers under [section 374](#DLM387728) on the ground in section 374(1)(b) in relation to the assets of a person who was discharged from the no asset procedure before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+<a id="LMS305810"></a>
+
+#### 25 Application of section 449
+
+(1) [Section 449(1)(ab)](#DLM387862) applies in respect of a person (**P**) who is or has been bankrupt (whether P was adjudicated bankrupt before, on, or after the commencement date and whether the bankruptcy was first entered on the public register before, on, or after the commencement date).
+
+(2) [Section 449(1)(ga)](#DLM387862) applies in respect of a person who is subject to a current debt repayment order (whether the order was made before, on, or after the commencement date and whether the order was first entered on the public register before, on, or after the commencement date).
+
+(3) [Section 449(1)(n)](#DLM387862) applies in respect of a person who is subject to a current debt repayment order (whether the order was made before, on, or after the commencement date and whether the order was first entered on the public register before, on, or after the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM387876"></a>
 
@@ -7825,6 +8488,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 50–96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626), [98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705)
+
 Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) (as amended by [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109) (2019 No 5))
@@ -7835,7 +8500,7 @@ Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 9](../2017
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
 
 [Insolvency Amendment Act 2016](../2016/64-insolvency-amendment-act-2016.md#DLM6944602) (2016 No 64)
 
@@ -7844,8 +8509,6 @@ Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
-
-[Insolvency (CPI Adjustments) Amendment Order 2016](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735821) (LI 2016/33)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
