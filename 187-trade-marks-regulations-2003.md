@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2018
+**Version as at:** 13 January 2020
 
 Silvia Cartwright, Governor-General
 
@@ -2422,18 +2422,27 @@ If the Commissioner allows an application for division of registration, the part
 
 #### 132 Notice of expiry
 
-(1) In this regulation, **notice** means the notice that the Commissioner must send to the owner of a trade mark under [section 59(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164630) of the Act.
+(1) In this regulation, **notice** means the notice that the Commissioner must send to the owner of a trade mark under [section 59(3)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164630) of the Act.
 
 (2) The Commissioner must send the notice—
 
 - (a) to the owner's address for service:
 - (b) not later than 2 months before the expiry of registration.
 
-(3) In addition to the matters specified in [section 59(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164630) of the Act, the notice must state the following:
+(3) In addition to the matters specified in [section 59(3)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164630) of the Act, the notice must state the following:
 
-- (a) registration will expire if it is not renewed:
-- (b) the last day when it can be renewed:
+- (a) *\[Revoked\]*
+- (b) the last day when the registration can be renewed:
 - (c) the amount of the renewal fee, and how and where it may be paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 132(1): amended, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 132(3): amended, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 132(3)(a): revoked, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 132(3)(b): amended, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
 
 <a id="DLM202399"></a>
 
@@ -2442,7 +2451,7 @@ If the Commissioner allows an application for division of registration, the part
 (1) An application for the renewal of the registration of a trade mark must be—
 
 - (a) in writing; and
-- (b) filed with the Commissioner before the date of expiry, but not earlier than 1 year before that date; and
+- (b) *\[Revoked\]*
 - (c) accompanied by the prescribed fee.
 
 (2) The application must contain the following information:
@@ -2452,19 +2461,30 @@ If the Commissioner allows an application for division of registration, the part
 
 <details><summary>Amendment history</summary>
 
+- Regulation 133(1)(b): revoked, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Regulation 133(2): replaced, on 10 December 2012, by [regulation 48](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860379) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
 
 ### Restoration to register
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
 <a id="DLM202801"></a>
 
 #### 134 Commissioner may specify conditions for restoration to register
 
-(1) For restoration of a trade mark to the register, the owner of the trade mark must, within 12 months after it has been removed from the register, comply with any conditions specified by the Commissioner under [section 59(2)(c)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164630) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) The Commissioner must not extend the period of 12 months referred to in subclause (1).
+- Regulation 134: revoked, on 13 January 2020, by [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+
+</details>
+
+*\[Revoked\]*
 
 ### Alteration of register
 
@@ -3684,6 +3704,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769)
 
 Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35): [Part 1](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11805)
 
