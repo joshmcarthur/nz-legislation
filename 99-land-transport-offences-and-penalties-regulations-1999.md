@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2020
+**Version as at:** 17 January 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -748,6 +748,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
+| 4.7 | Responsibilities in relation to declarations | 2,000 | 2,000 | — | — |
 | *Operator Licensing 2017 (81001):* |  |  |  |  |  |
 | 2.4 | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 2,000 | 500 | 1,000 |
 | 2.5(2) | Failure to display current transport service licence card | 2,000 | 10,000 | 400 | 2,000 |
@@ -903,6 +904,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 17 January 2020, by [regulation 4](../2019/302-land-transport-offences-and-penalties-amendment-regulations-no-2-2019.md#LMS286348) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2019 (LI 2019/302).
 - Schedule 1: amended, on 10 January 2020, by [regulation 4](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286190) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019 (LI 2019/303).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(1)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(2)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
@@ -977,7 +979,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 ## Schedule 1A Scale of penalties for certain breaches of overloading provisions of Land Transport (Road User) Rule 2004 (61001) and Land Transport Rule: Vehicle Dimensions and Mass 2016 (41001)
 
-[rr 2](#DLM280114), [3](#DLM280128), [4](#DLM280135), [Schedule 1](#DLM280113)
+[rr 2](#DLM280114), [3](#DLM280128), [4](#DLM280135), [Schedule 1](#DLM280158)
 
 <details><summary>Amendment history</summary>
 
@@ -1143,7 +1145,7 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 ## Schedule 1B Scale of infringement fees for certain breaches of parking, speeding, and overloading provisions of Land Transport (Road User) Rule 2004 (61001) and Land Transport Rule: Vehicle Dimensions and Mass 2016 (41001)
 
-[rr 2](#DLM280114), [4](#DLM280135), [Schedule 1](#DLM280113)
+[rr 2](#DLM280114), [4](#DLM280135), [Schedule 1](#DLM280158)
 
 <details><summary>Amendment history</summary>
 
@@ -1365,8 +1367,8 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 | **Enactment** |  | **Section or regulation** |  | **General description of offence** | **Number of demerit points** |
 | --- | --- | --- | --- | --- | --- |
-| 1. The Land Transport Act 1998 |  | 16B(a) |  | Using in a motor vehicle equipment that interferes with operation of speed measuring device | 25 |
-|  |  | 16B(b) |  | Possessing in a motor vehicle equipment that is designed to interfere with operation of speed measuring device | 25 |
+| 1. The Land Transport Act 1998 |  | [16B(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820235) |  | Using in a motor vehicle equipment that interferes with operation of speed measuring device | 25 |
+|  |  | [16B(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820235) |  | Possessing in a motor vehicle equipment that is designed to interfere with operation of speed measuring device | 25 |
 |  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |  |
 |  | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Person fails to produce zero alcohol licence | 25 |  |
 |  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |  |
@@ -1387,7 +1389,7 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 | 1A. Land Transport (Driver Licensing) Rule 1999 (91001) |  | [16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
 |  | [16(1)(b), (c)(i), or (d)(i)(B)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) |  | Failure to display L plate as required | 25 |  |
 |  |  | [19H(3)](100-land-transport-driver-licensing-rule-1999.md#DLM4786454) |  | Drives in breach of conditions applying to stage 2 of accelerated licensing process | 35 |
-|  |  | 19K(3) |  | Drives in breach of conditions applying to stage 3 of accelerated licensing process | 35 |
+|  |  | [19K(3)](100-land-transport-driver-licensing-rule-1999.md#DLM4786458) |  | Drives in breach of conditions applying to stage 3 of accelerated licensing process | 35 |
 | 2. Land Transport (Road User) Rule 2004 (61001) |  | [2.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to drive as near as practicable to the left of the roadway | 20 |
 |  | [2.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to allow impeded traffic to pass | 20 |  |
 |  |  | [2.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) |  | Unsafe passing | 35 |
@@ -2299,6 +2301,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286183) (LI 2019/303)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2019](../2019/302-land-transport-offences-and-penalties-amendment-regulations-no-2-2019.md#LMS286341) (LI 2019/302)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2019](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136686) (LI 2019/74)
 
