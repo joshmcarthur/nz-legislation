@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 17 January 2020
 
 **Assent:** 24 December 2002
 
@@ -10644,8 +10644,8 @@ The relevant amendments do not apply to a local government reorganisation for wh
 | Napier City Council | Local Government (Hawke's Bay Region) Reorganisation Order 1989, *Gazette* 1989, p 2334 |
 | Nelson City Council | Local Government (Nelson–Marlborough Region) Reorganisation Order 1989, *Gazette* 1989, p 2375 |
 | New Plymouth District Council | Local Government (Taranaki Region) Reorganisation Order 1989, *Gazette* 1989, p 2445 |
-| Opotiki District Council | Local Government (Bay of Plenty Region) Reorganisation Order 1989, *Gazette* 1989, p 2275 |
-| Otorohanga District Council | Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, p 2460 |
+| Ōpōtiki District Council | Local Government (Bay of Plenty Region) Reorganisation Order 1989, *Gazette* 1989, p 2275 |
+| Ōtorohanga District Council | Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, p 2460 |
 | Palmerston North City Council | Local Government (Manawatu-Wanganui Region) Reorganisation Order 1989, *Gazette* 1989, p 2351 |
 | Porirua City Council | Local Government (Wellington Region) Reorganisation Order 1989, *Gazette* 1989, p 2491 |
 | Queenstown-Lakes District Council | Local Government (Otago Region) Reorganisation Order 1989, *Gazette* 1989, p 2408 |
@@ -10681,6 +10681,8 @@ The relevant amendments do not apply to a local government reorganisation for wh
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, on 17 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md#LMS291899) of the Local Government (Ōpōtiki District Council) Order 2019 (LI 2019/331).
+- Schedule 2 Part 2: amended, on 17 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md#LMS291884) of the Local Government (Ōtorohanga District Council) Order 2019 (LI 2019/330).
 - Schedule 2 Part 2: amended, on 1 December 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md#DLM6645231) of the Local Government (Whanganui District Council) Order 2015 (LI 2015/275).
 - Schedule 2 Part 2: amended, on 12 December 2012, by [section 4](../2012/107-local-government-act-2002-amendment-act-no-2-2012.md#DLM4990310) of the Local Government Act 2002 Amendment Act (No 2) 2012 (2012 No 107).
 - Schedule 2 Part 2: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -20744,6 +20746,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Ōpōtiki District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md#LMS291894) (LI 2019/331)
+
+[Local Government (Ōtorohanga District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md#LMS291879) (LI 2019/330)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [Part 1](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868113)
 
