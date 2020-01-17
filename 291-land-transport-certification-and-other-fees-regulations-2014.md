@@ -10,9 +10,9 @@ gazetted: "2014-09-04"
 
 # Land Transport (Certification and Other Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 17 January 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the Land Transport Act 1998, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -167,9 +167,29 @@ A vehicle inspector or inspecting organisation must pay to the Agency, in respec
 
 #### 11 Fees payable for purposes of Land Transport Rule: Frontal Impact 2001
 
-(1) The fee payable for the identification of a vehicle as an immigrant's vehicle under paragraph 3 of Schedule 1 of Land Transport Rule: Frontal Impact 2001 is $160.
+(1) The fee payable for an application for the identification of a vehicle as an immigrant's vehicle under paragraph 3 of Schedule 1 of Land Transport Rule: Frontal Impact 2001 is $160.
 
 (2) The fee payable for an application to obtain a special interest vehicle permit under paragraph 3 of Schedule 2 of Land Transport Rule: Frontal Impact 2001 is $160.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 17 January 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/304-land-transport-certification-and-other-fees-amendment-regulations-2019.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2019 (LI 2019/304).
+
+</details>
+
+<a id="LMS305524"></a>
+
+#### 11A Fees payable for purposes of Land Transport Rule: Light-vehicle Brakes 2002
+
+(1) The fee payable for an application for the identification of a vehicle as an immigrant’s vehicle under paragraph 2 of Schedule 1 of Land Transport Rule: Light-vehicle Brakes 2002 is $160.
+
+(2) The fee payable for an application to obtain a special interest motorcycle permit under paragraph 2 of Schedule 2 of Land Transport Rule: Light-vehicle Brakes 2002 is $160.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 17 January 2020, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/304-land-transport-certification-and-other-fees-amendment-regulations-2019.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2019 (LI 2019/304).
+
+</details>
 
 <a id="DLM6235742"></a>
 
@@ -269,4 +289,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Land Transport (Certification and Other Fees) Amendment Regulations 2016 (LI 2016/278)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md)
+[Land Transport (Certification and Other Fees) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/304-land-transport-certification-and-other-fees-amendment-regulations-2019.md) (LI 2019/304)
+
+[Land Transport (Certification and Other Fees) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md) (LI 2016/278)
