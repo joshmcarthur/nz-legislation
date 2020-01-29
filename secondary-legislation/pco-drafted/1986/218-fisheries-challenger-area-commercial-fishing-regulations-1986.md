@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 29 January 2020
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -58,11 +58,11 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **Challenger Fisheries Management Area** means all that area of New Zealand fisheries waters enclosed by a line that—
 
-- (a) commences on the mean high-water mark of the west coast of the South Island at the westernmost point of Awarua Point (at 44°15.60′S and 168°03.10′E); and
-- (b) then proceeds west along the line of this latitude to the exclusive economic zone boundary (longitude 162°12.90′E); and
-- (c) then proceeds in a generally north-easterly direction along the exclusive economic zone boundary to the easternmost point of the exclusive economic zone boundary nearest (at 37°35.60′S and 170°05.70′E); and
+- (a) commences on the mean high-water mark of the west coast of the South Island at the westernmost point of Awarua Point (at 44°15.526′S and 168°03.175′E); and
+- (b) then proceeds west along the line of this latitude to the exclusive economic zone boundary (longitude 162°13.237′E); and
+- (c) then proceeds in a generally north-easterly direction along the exclusive economic zone boundary to the easternmost point of the exclusive economic zone boundary nearest (at 37°35.191′S and 170°04.447′E); and
 - (d) then proceeds in a generally south-easterly direction directly to a point (at 40°32.00′S and 174°20.00′E); and
-- (e) then proceeds in a generally southerly direction directly to the Brothers Island light (at 41°06.20′S and 174°26.50′E); and
+- (e) then proceeds in a generally southerly direction directly to the Brothers Island light (at 41°06.199′S and 174°26.502′E); and
 - (f) then proceeds in a generally southerly direction directly to a point (at 42°10.00′S and 174°42.00′E); and
 - (g) then proceeds west along the 42°10.00′S line of latitude to the mean high-water mark of the South Island near Clarence Point (longitude 173°56.50′E); and
 - (h) then proceeds along the mean high-water mark of the South Island in a generally northerly, westerly, and south-westerly direction to the point of commencement
@@ -218,6 +218,10 @@ but does not include a Danish seine net
 - Regulation 2(1) **butterfly tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **catseye**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **Challenger Fisheries Management Area**: substituted, on 1 October 2008, by [regulation 4(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563507) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2(1) **cockle**: substituted, on 1 October 2002, by [regulation 3](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156364) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 2(1) **commercial fisher**: inserted, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -318,18 +322,18 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 (1) No commercial fisher shall use a box or teichi net in the following waters:
 
-- (a) *Port Underwood*: the waters of Port Underwood lying inside a straight line drawn from Robertson Point (at 41°21.02′S and 174°07.26′E) to the southern tip of Robin Hood Bay (at 41°21.90′S and 174°04.60′E):
+- (a) *Port Underwood*: the waters of Port Underwood lying inside a straight line drawn from Robertson Point (at 41°21.02′S and 174°07.265′E) to the southern tip of Robin Hood Bay (at 41°21.806′S and 174°04.590′E):
 - (b) *Queen Charlotte Sound*: the waters lying inside a straight line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside a line drawn from East Head (at 41°12.60′S and 174°19.40′E) to West Head at the entrance to Tory Channel (at 41°12.79′S and 174°18.92′E):
-- (c) *Pelorus Sound*: the waters lying inside a straight line drawn from Paparoa Head (at 40°54.63′S and 174°01.34′E) to Alligator Head (at 40°58.20′S and 174°09.40′E):
-- (d) *Admiralty Bay*: the waters of Admiralty Bay lying inside a straight line drawn from Collinet Point (at 40°55.42′S and 173°50.59′E) to Clay Point (at 40°53.33′S and 173°58.71′E):
+- (c) *Pelorus Sound*: the waters lying inside a straight line drawn from Paparoa Head (at 40°54.63′S and 174°01.34′E) to Alligator Head (at 40°58.108′S and 174°09.317′E):
+- (d) *Admiralty Bay*: the waters of Admiralty Bay lying inside a straight line drawn from Collinet Point (at 40°55.379′S and 173°50.656′E) to Clay Point (at 40°53.303′S and 173°58.743′E):
 - (e) *Catherines Cove*: the waters of Catherines Cove lying inside a straight line drawn from the south-western point of D'Urville Peninsula (at 40°52.65′S and 173°53.76′E) to Reef Point (at 40°52.52′S and 173°52.71′E):
-- (f) *Port Hardy*: the waters of Port Hardy lying inside a straight line drawn from Nile Head (at 40°43.70′S and 173°52.25′E) to Cape Stephens (at 40°41.57′S and 173°57.21′E):
+- (f) *Port Hardy*: the waters of Port Hardy lying inside a straight line drawn from Nile Head (at 40°43.70′S and 173°52.25′E) to Cape Stephens (at 40°41.548′S and 173°57.082′E):
 - (g) *Greville Harbour*: the waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two Bay Point at the northern entrance of the harbour (at 40°48.90′S and 173°47.65′E):
-- (h) *Manuwhakapakapa Harbour*: the waters of Manuwhakapakapa Harbour lying inside a straight line drawn from Sauvage Point (at 40°56.47′S and 173°46.32′E) to Okarewa Point (at 40°53.72′S and 173°46.30′E):
-- (i) *Croisilles Harbour*: the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.20′S and 173°35.60′E) to the outermost point of Motuanauru Island (at 41°02.50′S and 173°38.40′E) to the outermost point of Otuhaereroa Island (at 41°02.30′S and 173°39.60′E) to Kokaho Point (at 41°02.18′S and 173°40.33′E):
-- (j) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the eastern tip of Rabbit Island (at 41°17.10′S and 173°11.70′E) to the southernmost tip of Boulder Bank (at 41°15.80′S and 173°15.50′E):
-- (k) *Wainui Bay*: the waters of Wainui Bay lying inside a straight line drawn from Abel Tasman Point (at 40°48.10′S and 172°55.30′E) to Taupo Point (at 40°47.36′S and 172°57.24′E):
-- (l) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′E to a point on the east headland at 40°34.46′S and 172°33.05′E.
+- (h) *Manuwhakapakapa Harbour*: the waters of Manuwhakapakapa Harbour lying inside a straight line drawn from Sauvage Point (at 40°56.47′S and 173°46.32′E) to Okarewa Point (at 40°53.702′S and 173°46.258′E):
+- (i) *Croisilles Harbour*: the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.104′S and 173°35.670′E) to the outermost point of Motuanauru Island (at 41°02.368′S and 173°38.439′E) to the outermost point of Otuhaereroa Island (at 41°02.209′S and 173°39.577′E) to Kokaho Point (at 41°02.207′S and 173°40.296′E):
+- (j) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.069′S and 173°06.445′E) to the eastern tip of Rabbit Island (at 41°17.058′S and 173°11.760′E) to the southernmost tip of Boulder Bank (at 41°15.780′S and 173°15.616′E):
+- (k) *Wainui Bay*: the waters of Wainui Bay lying inside a straight line drawn from Abel Tasman Point (at 40°48.015′S and 172°55.305′E) to Taupo Point (at 40°47.36′S and 172°57.24′E):
+- (l) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°34.932′S and 172°32.059′E to a point on the east headland at 40°34.331′S and 172°33.007′E.
 
 (1A) A commercial fisher must not use set nets of a total length exceeding 1 000 m in the waters referred to in subclause (1)(c) to (l).
 
@@ -340,23 +344,32 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 - Regulation 2B: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2B(1): amended, on 1 October 2008, by [regulation 5(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2B(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(a): amended, on 1 October 2008, by [regulation 5(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 30 October 1993, by regulation 2(a) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
+- Regulation 2B(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(c): amended, on 1 October 2008, by [regulation 5(4)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(c): amended, on 30 October 1993, by regulation 2(b) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2B(1)(d): substituted, on 1 April 1995, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1995/34).
+- Regulation 2B(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(d): amended, on 1 October 2008, by [regulation 5(5)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(e): amended, on 1 October 2008, by [regulation 5(6)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(f): amended, on 1 October 2008, by [regulation 5(7)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(g): amended, on 1 October 2008, by [regulation 5(8)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(g): amended, on 1 October 2008, by [regulation 5(8)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(h): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(h): amended, on 1 October 2008, by [regulation 5(9)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(i): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(i): amended, on 1 October 2008, by [regulation 5(10)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(j): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(j): amended, on 1 October 2008, by [regulation 5(11)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(k): amended, on 1 October 2008, by [regulation 5(12)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1)(l): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2B(1)(l): amended, on 1 October 2008, by [regulation 5(13)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1A): inserted, on 1 October 2008, by [regulation 5(14)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -405,10 +418,10 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 (1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
 
 - (a) commences at the mean high-water mark at Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (b) then proceeds due east 4 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 42°10.00′S and 174°01.74′E); and
-- (c) then proceeds in a northerly direction in a line 4 nautical miles from the mean high-water mark to a point on the Challenger Fisheries Management Area boundary (at 41°11.37′S and 174°27.76′E); and
-- (d) then proceeds in a straight line to a point on the Challenger Fisheries Management Area boundary (at 41°01.85′S and 174°25.67′E); and
-- (e) then proceeds in a line 4 nautical miles from the mean high-water mark to a point 4 nautical miles due north of Cape Jackson light (at 40°55.62′S and 174°18.80′E); and
+- (b) then proceeds due east 4 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 42°10.00′S and 174°01.775′E); and
+- (c) then proceeds in a northerly direction in a line 4 nautical miles from the mean high-water mark to a point on the Challenger Fisheries Management Area boundary (at 41°11.364′S and 174°27.748′E); and
+- (d) then proceeds in a straight line to a point on the Challenger Fisheries Management Area boundary (at 41°01.842′S and 174°25.671′E); and
+- (e) then proceeds in a line 4 nautical miles from the mean high-water mark to a point 4 nautical miles due north of Cape Jackson light (at 40°55.606′S and 174°18.80′E); and
 - (f) then proceeds due south to Cape Jackson light (at 40°59.70′S and 174°18.80′E); and
 - (g) then proceeds in a southerly direction along the mean high-water mark to the west bank of the Wairau River (at 41°30.02′S and 174°03.65′E); and
 - (h) then proceeds in a straight line to the east bank of the Wairau River (at 41°30.05′S and 174°03.72′E); and
@@ -454,8 +467,12 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - Regulation 2BC: inserted, on 1 October 2008, by [regulation 6](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563514) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2BC(1)(b): substituted, on 20 November 2008, by [regulation 4(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BC(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BC(1)(c): substituted, on 20 November 2008, by [regulation 4(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BC(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BC(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BC(1)(e): substituted, on 20 November 2008, by [regulation 4(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BC(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BC(2): amended, on 1 June 2009, by [regulation 4(a)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939307) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 - Regulation 2BC(2): amended, on 1 June 2009, by [regulation 4(b)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939307) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 - Regulation 2BC(3): inserted, on 3 January 2013, by [regulation 4](../2012/351-fisheries-challenger-area-commercial-fishing-amendment-regulations-2012.md#DLM4362614) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/351).
@@ -469,9 +486,9 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 (1) A commercial fisher must not, during the period commencing on 1 December in each year and ending on 28 February in the next year (both days inclusive), use a set net for fishing in the waters lying within an area bounded by a line that—
 
-- (a) extends from Farewell Spit Lighthouse (at 40°32.70′S and 173°00.50′E); and
-- (b) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Whanganui Inlet east headland (at 40°34.46′S and 172°33.05′E); and
-- (c) then proceeds in a straight line to the Whanganui Inlet west headland (at 40°35.00′S and 172°32.00′E); and
+- (a) extends from Farewell Spit Lighthouse (at 40°32.765′S and 173°00.564′E); and
+- (b) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Whanganui Inlet east headland (at 40°34.331′S and 172°33.007′E); and
+- (c) then proceeds in a straight line to the Whanganui Inlet west headland (at 40°34.932′S and 172°32.059′E); and
 - (d) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Little Wanganui east head (at 41°23.46′S and 172°03.63′E); and
 - (e) then proceeds in a straight line to the Little Wanganui west head (at 41°23.46′S and 172°03.19′E); and
 - (f) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Mokihinui River (at 41°31.18′S and 171°56.31′E); and
@@ -483,15 +500,15 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - (l) then follows a line in a generally southerly direction by the mean high-water mark to the east bank of the Waitakere/Nile River (at 41°53.81′S and 171°26.71′E); and
 - (m) then proceeds in a straight line to the Waitakere/Nile River west bank (at 41°53.81′S and 171°26.62′E); and
 - (n) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Grey River (at 42°26.32′S and 171°11.49′E); and
-- (o) then proceeds in a straight line to the south bank of the Grey River (at 42°26.39′S and 171°11.38′E); and
-- (p) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Hokitika River (at 42°43.22′S and 170°57.10′E); and
-- (q) then proceeds in a straight line to the south bank of the Hokitika River (at 42°43.31′S and 170°56.91′E); and
-- (r) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Kakapotahi River (at 42°57.26′S and 170°39.74′E); and
-- (s) then proceeds in a straight line to the Kakapotahi River south bank (at 42°57.40′S and 170°39.53′E); and
-- (t) then follows a line in a generally southerly direction by the mean high-water mark to the westernmost point of Awarua Point (at 44°15.60′S and 168°03.10′E); and
-- (u) then proceeds due west 2 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 44°15.60′S and 168°00.26′E); and
-- (v) then proceeds in a northerly direction in a line 2 nautical miles from the mean high-water mark to a point 2 nautical miles north of Farewell Spit Lighthouse (at 40°30.26′S and 173°00.50′E); and
-- (w) then proceeds due south to Farewell Spit Lighthouse to the point of commencement (at 40°32.70′S and 173°00.50′E).
+- (o) then proceeds in a straight line to the south bank of the Grey River (at 42°26.393′S and 171°11.385′E); and
+- (p) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Hokitika River (at 42°43.261′S and 170°57.193′E); and
+- (q) then proceeds in a straight line to the south bank of the Hokitika River (at 42°43.481′S and 170°56.873′E); and
+- (r) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Kakapotahi River (at 42°57.511′S and 170°39.515′E); and
+- (s) then proceeds in a straight line to the Kakapotahi River south bank (at 42°57.685′S and 170°39.183′E); and
+- (t) then follows a line in a generally southerly direction by the mean high-water mark to the westernmost point of Awarua Point (at 44°15.526′S and 168°03.175′E); and
+- (u) then proceeds due west 2 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 44°15.526′S and 168°00.390′E); and
+- (v) then proceeds in a northerly direction in a line 2 nautical miles from the mean high-water mark to a point 2 nautical miles north of Farewell Spit Lighthouse (at 40°30.175′S and 173°00.564′E); and
+- (w) then proceeds due south to Farewell Spit Lighthouse to the point of commencement (at 40°32.765′S and 173°00.564′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific coordinates are provided.
 
@@ -499,17 +516,29 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - Regulation 2BD: inserted, on 1 October 2008, by [regulation 6](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563514) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2BD(1): amended, on 20 November 2008, by [regulation 5(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BD(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BD(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(j): substituted, on 20 November 2008, by [regulation 5(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(k): substituted, on 20 November 2008, by [regulation 5(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(l): substituted, on 20 November 2008, by [regulation 5(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(m): substituted, on 20 November 2008, by [regulation 5(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(n): substituted, on 20 November 2008, by [regulation 5(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(o): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(p): substituted, on 20 November 2008, by [regulation 5(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(p): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(q): substituted, on 20 November 2008, by [regulation 5(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(q): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BD(1)(r): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BD(1)(s): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(t): substituted, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(t): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(u): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(u): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(v): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(v): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(w): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(w): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -517,7 +546,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2C Finfishing prohibited in inner Queen Charlotte Sound
 
-(1) Except as provided in subclauses (2) and (3), no commercial fisher shall take finfish from the waters of inner Queen Charlotte Sound lying inside a straight line drawn from Dieffenbach Point (at 41°14.00′S and 174°08.70′E) to West Head at the easternmost entrance to Ruakaka Bay (at 41°12.93′S and 174°08.63′E).
+(1) Except as provided in subclauses (2) and (3), no commercial fisher shall take finfish from the waters of inner Queen Charlotte Sound lying inside a straight line drawn from Dieffenbach Point (at 41°13.907′S and 174°08.779′E) to West Head at the easternmost entrance to Ruakaka Bay (at 41°12.946′S and 174°08.613′E).
 
 (2) Any commercial fisher may take finfish from such waters only during the period commencing on 1 April in each year and ending on 30 September in that year and by using a set net having a mesh size not less than 25 mm and not more than 50 mm, if the entire bottom length of the net is in direct contact with the seabed.
 
@@ -528,6 +557,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 <details><summary>Amendment history</summary>
 
 - Regulation 2C: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2C(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2C(1): amended, on 1 October 2008, by [regulation 7(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563517) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2C(1): amended, on 1 October 2008, by [regulation 7(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563517) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2C(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -542,13 +572,14 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2D Finfishing prohibited in Croisilles Harbour
 
-(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.20′S and 173°35.60′E) to the outermost point of Motuanauru Island (at 41°02.50′S and 173°38.40′E), to the outermost point of Otuhaereroa Island (at 41°02.30′S and 173°39.60′E), to Kokaho Point (at 41°02.18′S and 173°40.33′E).
+(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.104′S and 173°35.670′E) to the outermost point of Motuanauru Island (at 41°02.368′S and 173°38.439′E), to the outermost point of Otuhaereroa Island (at 41°02.209′S and 173°39.577′E), to Kokaho Point (at 41°02.207′S and 173°40.296′E).
 
 (2) Any commercial fisher may take finfish from such waters by using a set net that is not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2D: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2D(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2D(1): amended, on 1 October 2008, by [regulation 8](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563518) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2D(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2D(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -580,14 +611,14 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2E Certain fishing prohibited in Pelorus Sound
 
-(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E), to Sheep Point (at 41°01.20′S and 173°48.80′E).
+(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Cregoe Point (at 41°03.156′S and 173°49.936′E) to Camel Point (at 41°01.934′S and 173°48.643′E), to Sheep Point (at 41°01.083′S and 173°48.809′E).
 
 (2) Any commercial fisher may take finfish from such waters by using—
 
 - (a) the method of longlining; or
 - (b) a set net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
-(3) Except as provided in subclause (4), but without limiting subclause (1), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-aputa Point (at 41°04.70′S and 173°58.50′E).
+(3) Except as provided in subclause (4), but without limiting subclause (1), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Tawero Point (at 41°03.685′S and 173°57.023′E) to Opani-aputa Point (at 41°04.602′S and 173°58.502′E).
 
 (4) Any commercial fisher may take finfish from the waters referred to in subclause (3) by using a set net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
@@ -596,18 +627,20 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - (a) during the period commencing on the day on which this subclause comes into force and ending with the close of 31 March 1997; or
 - (b) during any period, after 31 March 1997, commencing on 1 October in any year and ending with the close of 31 March in the next year.
 
-(6) For the purposes of subclause (5), the waters of Keneperu Sound are the waters lying inside a straight line running from Koutuwai Point (at 41°12.53′S and 173°52.38′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.30′S and 173°51.70′E).
+(6) For the purposes of subclause (5), the waters of Keneperu Sound are the waters lying inside a straight line running from Koutuwai Point (at 41°12.570′S and 173°52.328′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.155′S and 173°51.743′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2E: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2E heading: amended, on 30 October 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
+- Regulation 2E(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2E(1): amended, on 1 October 2008, by [regulation 9(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2E(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2E(1): amended, on 7 November 1996, by regulation 2(1)(b) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(1): amended, on 30 October 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2E(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2E(3): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E(3): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2E(3): amended, on 1 October 2008, by [regulation 9(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2E(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2E(4): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
@@ -615,6 +648,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - Regulation 2E(5): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(5): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2E(6): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E(6): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2E(6): amended, on 20 November 2008, by [regulation 7](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689410) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2E(6): amended, on 1 October 2008, by [regulation 9(3)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 
@@ -642,7 +676,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 3A Prohibitions relating to other parts of Queen Charlotte Sound
 
-(1) No commercial fisher shall use for fishing or be in possession of a drag net at any time in those waters inside a line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside East Head (at 41°12.60′S and 174°19.40′E) to West Head (at 41°12.79′S and 174°18.92′E) at the entrance to Tory Channel, and seaward of a straight line drawn from Dieffenbach Point (at 41°14.00′S and 174°08.70′E) to West Head, at the easternmost entrance to Ruakaka Bay (at 41°12.93′S and 174°08.63′E), if—
+(1) No commercial fisher shall use for fishing or be in possession of a drag net at any time in those waters inside a line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside East Head (at 41°12.60′S and 174°19.40′E) to West Head (at 41°12.79′S and 174°18.92′E) at the entrance to Tory Channel, and seaward of a straight line drawn from Dieffenbach Point (at 41°13.907′S and 174°08.779′E) to West Head, at the easternmost entrance to Ruakaka Bay (at 41°12.946′S and 174°08.613′E), if—
 
 - (a) the length of the net, excluding any attached warps, rope, chain or material, exceeds 165 m; or
 - (b) the total length of the net exceeds 200 m; or
@@ -654,6 +688,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - Regulation 3A: substituted, on 30 September 1993, by regulation 4(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 3A heading: amended, on 30 October 1993, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
+- Regulation 3A(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -671,8 +706,8 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 (1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
 
 - (a) extends from Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (b) then proceeds due east 2 nautical miles to a point (at 42°10.00′S and 173°59.06′E); and
-- (c) then proceeds in a northerly direction 2 nautical miles from the mean high-water mark to a point north-west of Cape Koamaru (at 41°03.53′S and 174°21.56′E); and
+- (b) then proceeds due east 2 nautical miles to a point (at 42°10.00′S and 173°59.068′E); and
+- (c) then proceeds in a northerly direction 2 nautical miles from the mean high-water mark to a point north-west of Cape Koamaru (at 41°03.533′S and 174°21.575′E); and
 - (d) then proceeds south-east to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and
 - (e) then proceeds south along the mean high-water mark to the east head of Tory Channel (at 42°12.60′S and 174°19.40′E); and
 - (f) then proceeds in a straight line to the west head of Tory Channel (at 41°12.79′S and 174°18.92′E); and
@@ -688,7 +723,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - (a) extends from Cape Jackson light (at 40°59.70′S and 174°18.80′E); and
 - (b) then proceeds to a point 2 nautical miles due north of Cape Jackson light (at 40°57.61′S and 174°18.80′E); and
-- (c) then proceeds in an easterly direction 2 nautical miles from the mean high-water mark to a point 2 nautical miles south-east of Cape Jackson light (at 41°02.35′S and 174°20.75′E); and
+- (c) then proceeds in an easterly direction 2 nautical miles from the mean high-water mark to a point 2 nautical miles south-east of Cape Jackson light (at 41°02.346′S and 174°20.716′E); and
 - (d) then proceeds in a line north-west to the point of commencement at Cape Jackson light (at 40°59.70′S and 174°18.80′E).
 
 (2) For the purposes of the areas defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of those areas if they extend seawards or as the outer boundary of those areas if they extend landwards, except in the case of any rivers where specific coordinates are provided.
@@ -699,7 +734,9 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - Regulation 4: substituted, on 1 October 2008, by [regulation 12](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563522) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 4(1): amended, on 20 November 2008, by [regulation 9(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(1)(c): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(1)(d): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 4(1)(i): substituted, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 4(1)(j): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
@@ -707,6 +744,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - Regulation 4(1)(l): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 4(1)(m): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 4(1A): inserted, on 20 November 2008, by [regulation 9(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1A)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(2): amended, on 1 June 2009, by [regulation 5(a)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 - Regulation 4(2): amended, on 1 June 2009, by [regulation 5(b)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 
@@ -716,10 +754,11 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 5 Trawling prohibited at certain times in Golden Bay
 
-No commercial fisher shall use a trawl net at any time during the period commencing with 1 November in any year and expiring with 30 April in the following year in Golden Bay inside straight lines drawn from Pakawau Bridge (at 40°35.20′S and 172°41.10′E) to the southernmost point of the southernmost island of the Tata Islands (at 40°48.31′S and 172°54.65′E); then in a straight line to the boat ramp at Tata Beach (at 40°48.70′S and 172°54.80′E).
+No commercial fisher shall use a trawl net at any time during the period commencing with 1 November in any year and expiring with 30 April in the following year in Golden Bay inside straight lines drawn from Pakawau Bridge (at 40°35.035′S and 172°41.139′E) to the southernmost point of the southernmost island of the Tata Islands (at 40°48.327′S and 172°54.647′E); then in a straight line to the boat ramp at Tata Beach (at 40°48.685′S and 172°54.876′E).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -746,8 +785,8 @@ No commercial fisher shall use a trawl net at any time during the period commenc
 No commercial fisher shall use a trawl net or surrounding net in the following waters:
 
 - (a) *Greville Harbour*: the waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two-Bay Point on the northern entrance to the harbour (at 40°48.90′S and 173°47.65′E):
-- (b) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the easternmost tip of Rabbit Island (at 41°17.10′S and 173°11.70′E) to the southernmost tip of Boulder Bank (at 41°15.80′S and 173°15.50′E):
-- (c) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′S, to a point on the headland at 40°34.46′S and 172°33.05′S.
+- (b) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.069′S and 173°06.445′E) to the easternmost tip of Rabbit Island (at 41°17.058′S and 173°11.760′E) to the southernmost tip of Boulder Bank (at 41°15.780′S and 173°15.616′E):
+- (c) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°34.932′S and 172°32.059′E, to a point on the headland at 40°34.331′S and 172°33.007′E.
 
 <details><summary>Amendment history</summary>
 
@@ -755,7 +794,9 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 - Regulation 6A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 6A(a): amended, on 1 October 2008, by [regulation 14(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 6A(a): amended, on 1 October 2008, by [regulation 14(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 6A(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 6A(b): amended, on 1 October 2008, by [regulation 14(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 6A(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 6A(c): amended, on 1 October 2008, by [regulation 14(3)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 6A(c): amended, on 1 October 2008, by [regulation 14(3)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 
@@ -767,7 +808,7 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 (1) Except as provided in subclause (2), no commercial fisher shall use a trawl net at any time in those waters lying inside straight lines drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and from the east head of Tory Channel (at 41°12.60′S and 174°19.40′E) to the west head of Tory Channel (at 41°12.79′S and 174°18.92′E).
 
-(2) Any commercial fisher may use a trawl net in those waters lying inside a straight line drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E); but outside straight lines drawn from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E) to Sheep Point (at 41°01.07′S and 173°48.84′E); and outside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-Aputa Point (at 41°04.70′S and 173°58.50′E), during the period commencing with 1 April in any year and expiring with 31 August in the same year, if—
+(2) Any commercial fisher may use a trawl net in those waters lying inside a straight line drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E); but outside straight lines drawn from Cregoe Point (at 41°03.156′S and 173°49.936′E) to Camel Point (at 41°01.934′S and 173°48.643′E) to Sheep Point (at 41°01.083′S and 173°48.809′E); and outside a straight line drawn from Tawero Point (at 41°03.685′S and 173°57.023′E) to Opani-Aputa Point (at 41°04.602′S and 173°58.502′E), during the period commencing with 1 April in any year and expiring with 31 August in the same year, if—
 
 - (a) *\[Revoked\]*
 - (b) pair trawling is not carried out; and
@@ -781,6 +822,7 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 - Regulation 7(1): amended, on 1 October 2008, by [regulation 15(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 7(1): amended, on 30 October 1993, by regulation 6 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
+- Regulation 7(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 15(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 15(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 15(2)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -797,9 +839,9 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 No commercial fisher shall use any New Zealand fishing vessel over 46 m in overall length for trawling at any time—
 
-- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42°10′S; then in an easterly direction to a point 42°10′S and 174°34′E; then proceeding in a generally north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Challenger Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement:
-- (b) in those waters enclosed by a line commencing at a point 43°45.5′S and 168°37.35′E; then proceeding directly in a northerly direction to a point 43°32.5′S and 168°37.35′E; then proceeding in a north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to a point 41°44.9′S and 170°53.6′E; then proceeding directly in an easterly direction to a point 41°44.9′S and 171°10.9′E; then proceeding in a southerly direction along the outer limits of the territorial sea to the point of commencement:
-- (c) in those waters enclosed by a line commencing at a point 40°19.4′S and 173°00.5′E; then proceeding directly in a south-easterly direction to a point 40°27.8′S and 174°00′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
+- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42°10′S; then in an easterly direction to a point 42°10′S and 174°33.846′E; then proceeding in a generally north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Challenger Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement:
+- (b) in those waters enclosed by a line commencing at a point 43°45.150′S and 168°37.35′E; then proceeding directly in a northerly direction to a point 43°29.305′S and 168°37.35′E; then proceeding in a north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to a point 41°44.9′S and 170°53.506′E; then proceeding directly in an easterly direction to a point 41°44.9′S and 171°10.916′E; then proceeding in a southerly direction along the outer limits of the territorial sea to the point of commencement:
+- (c) in those waters enclosed by a line commencing at a point 40°19.437′S and 173°00.875′E; then proceeding directly in a south-easterly direction to a point 40°27.645′S and 174°00′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -807,6 +849,9 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 7A heading: substituted, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 7A: amended, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
+- Regulation 7A(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 7A(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 7A(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -814,12 +859,13 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 #### 8 Pair trawling restricted in Tasman Bay
 
-(1) No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125 mm within those waters of Tasman Bay lying inside a straight line drawn from the north-westernmost point of Pepin Island (at 41°08.50′S and 173°24.80′E) to the easternmost extremity of Jules Point (at 40°58.58′S and 173°04.11′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.43′S and 173°02.88′E), during the period commencing with 1 October in any year and expiring with the last day of February in the following year.
+(1) No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125 mm within those waters of Tasman Bay lying inside a straight line drawn from the north-westernmost point of Pepin Island (at 41°08.335′S and 173°24.741′E) to the easternmost extremity of Jules Point (at 40°58.583′S and 173°04.131′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.435′S and 173°02.899′E), during the period commencing with 1 October in any year and expiring with the last day of February in the following year.
 
 (2) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 8(1): amended, on 1 October 2008, by [regulation 16(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 8(1): amended, on 1 October 2008, by [regulation 16(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 8(1): amended, on 1 October 2008, by [regulation 16(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -833,11 +879,12 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 #### 8A Trawling in Port Underwood by vessels longer than 20 m prohibited
 
-No commercial fisher shall at any time use any New Zealand fishing vessel over 20 m in overall length for trawling in the waters of Port Underwood bounded by a straight line drawn from Robertson Point (at 41°21.15′S and 174°07.40′E) to the southern tip of Robin Hood Bay (at 41°21.90′S and 174°04.60′E).
+No commercial fisher shall at any time use any New Zealand fishing vessel over 20 m in overall length for trawling in the waters of Port Underwood bounded by a straight line drawn from Robertson Point (at 41°21.020′S and 174°07.265′E) to the southern tip of Robin Hood Bay (at 41°21.806′S and 174°04.590′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 30 September 1993, by regulation 6 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 8A: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 8A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -846,10 +893,11 @@ No commercial fisher shall at any time use any New Zealand fishing vessel over 2
 
 #### 9 Fishing prohibited in Double Cove, Queen Charlotte Sound
 
-No commercial fisher shall take any fish from those waters of Queen Charlotte Sound lying inside a straight line drawn from Nohokouau Point (at 41°14.36′S and 174°00.52′E) to the southernmost point of the peninsula (at 41°14.42′S and 174°01.47′E) lying between Double Cove and Torea Bay.
+No commercial fisher shall take any fish from those waters of Queen Charlotte Sound lying inside a straight line drawn from Nohokouau Point (at 41°14.385′S and 174°00.558′E) to the southernmost point of the peninsula (at 41°14.443′S and 174°01.472′E) lying between Double Cove and Torea Bay.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 9: amended, on 1 October 2008, by [regulation 17(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563528) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9: amended, on 1 October 2008, by [regulation 17(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563528) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -860,13 +908,14 @@ No commercial fisher shall take any fish from those waters of Queen Charlotte So
 
 #### 9A Taking of shellfish and kina prohibited in certain parts of Queen Charlotte Sound
 
-(1) No commercial fisher shall take any shellfish or be in possession of any shellfish taken from the waters of Onauku Bay, Queen Charlotte Sound, lying inside a line drawn from the mean high-water mark of the point of Ngakuta Bay (at 41°08.50′S and 174°21.50′E) and running due east to the mean high-water mark on the opposite shore (at 41°08.50′S and 174°22.40′E).
+(1) No commercial fisher shall take any shellfish or be in possession of any shellfish taken from the waters of Onauku Bay, Queen Charlotte Sound, lying inside a line drawn from the mean high-water mark of the point of Ngakuta Bay (at 41°08.50′S and 174°21.193′E) and running due east to the mean high-water mark on the opposite shore (at 41°08.50′S and 174°22.40′E).
 
 (2) No commercial fisher shall take any kina or be in possession of any kina taken from the waters lying inside a straight line drawn from the northern extremity of Opani-Aputa Point (at 41°04.70′S and 173°58.50′E) to the southern extremity of Whakamawahi Point (at 41°03.35′S and 173°58.34′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 1 November 1989, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 9A(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 9A(1): amended, on 1 October 2008, by [regulation 18(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9A(1): amended, on 1 October 2008, by [regulation 18(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9A(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -880,10 +929,11 @@ No commercial fisher shall take any fish from those waters of Queen Charlotte So
 
 #### 10 Fishing restrictions in Separation Point fisheries area
 
-No commercial fisher shall use a trawl net, Danish seine net, or dredge in those waters of Golden Bay and Tasman Bay enclosed by a line drawn from a point at 40°49.00′S and 173°01.00′E on a true compass bearing of 076° to a point at 40°47.70′S and 173°07.70′E; then on an arc at a radius of 6 nautical miles from Separation Point light (at 40°47.00′S and 172°59.90′E) to a point at 40°41.00′S and 172°59.50′E; then on a true compass bearing of 195° to a point at 40°47.40′S and 172°57.30′E; then along the line of the mean low-water mark to the point of commencement.
+No commercial fisher shall use a trawl net, Danish seine net, or dredge in those waters of Golden Bay and Tasman Bay enclosed by a line drawn from a point at 40°48.892′S and 173°00.942′E on a true compass bearing of 076° to a point at 40°47.603′S and 173°07.740′E; then on an arc at a radius of 6 nautical miles from Separation Point light (at 40°46.920′S and 172°59.891′E) to a point at 40°40.919′S and 172°59.580′E; then on a true compass bearing of 195° to a point at 40°47.357′S and 172°57.315′E; then along the line of the mean low-water mark to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 10: amended, on 1 October 2008, by [regulation 19(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563530) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 10: amended, on 1 October 2008, by [regulation 19(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563530) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 10: amended, on 1 October 2008, by [regulation 19(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563530) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -905,22 +955,22 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 **Hautai** means that area of New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the westernmost point of Awarua Point (at 44°15.52′S and 168°03.18′E); then
+- (a) commencing at a point on the mean high-water mark on the westernmost point of Awarua Point (at 44°15.526′S and 168°03.175′E); then
 - (b) proceeding in a straight line in a westerly direction to a point offshore (at 44°15.40′S and 168°00.07′E); then
 - (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 44°07.14′S and 168°06.59′E); then
 - (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark approximately 900 metres to the south-east of the Gorge River hut (at 44°11.35′S and 168°11.12′E); then
 - (e) proceeding in a generally south-westerly direction along the mean high-water mark to a point on the southern coast of Longridge Point (at 44°12.284′S and 168°09.154′E); then
 - (f) proceeding in a straight line in a north-westerly direction to a point offshore (at 44°12.006′S and 168°08.510′E); then
 - (g) proceeding in a straight line in a south-westerly direction to a point offshore (at 44°14.119′S and 168°05.303′E); then
-- (h) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark on the northern bank of the Hacket River mouth (at 44°14.686′S and 168°05.878′E); then
+- (h) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark on the northern bank of the Hacket River mouth (at 44°14.710′S and 168°05.905′E); then
 - (i) proceeding in a generally south-westerly direction along the mean high-water mark to the point of commencement
 
 **Punakaiki North** means that area of New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark of the unnamed headland on the northern shore of the mouth of the Pororari Lagoon (at 42°05.868′S and 171°20.271′E); then
+- (a) commencing at a point on the mean high-water mark of the unnamed headland on the northern shore of the mouth of the Pororari Lagoon (at 42°05.868′S and 171°20.283′E); then
 - (b) proceeding in a generally south-easterly direction following a line that includes all of the estuarine and intertidal area of the Pororari Lagoon to a point on the northern bank of Bullock Creek at its intersection with State Highway 6 (at 42°06.05′S and 171°20.48′E); then
 - (c) proceeding in a straight line in a southerly direction to the point where State Highway 6 crosses the southern bank of Bullock Creek (at 42°06.06′S and 171°20.47′E); then
-- (d) proceeding in a generally southerly direction following a line that includes all of the estuarine and intertidal area of the Pororari Lagoon to a point on the northern bank of the Pororari River at its intersection with State Highway 6 (at 42°06.36′S and 171°20.39′E); then
+- (d) proceeding in a generally southerly direction following a line that includes all of the estuarine and intertidal area of the Pororari Lagoon to a point on the northern bank of the Pororari River at its intersection with State Highway 6 (at 42°06.350′S and 171°20.380′E); then
 - (e) proceeding in a straight line in a southerly direction to the point where State Highway 6 crosses the southern bank of the Pororari River (at 42°06.38′S and 171°20.37′E); then
 - (f) proceeding in a generally north-westerly direction following a line that includes all of the estuarine and intertidal area of the Pororari Lagoon to a point on the mean high-water mark closest to the southern shore of the Pororari Lagoon (at 42°06.30′S and 171°20.13′E); then
 - (g) proceeding in a generally southerly and then westerly direction along the mean high-water mark to a point on the northern coast of Dolomite Point (at 42°06.759′S and 171°19.803′E); then
@@ -942,6 +992,10 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 9 July 2015, by [regulation 5](../2015/137-fisheries-challenger-area-commercial-fishing-amendment-regulations-2015.md#DLM6486075) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2015 (LI 2015/137).
+- Regulation 10A(3) **Hautai** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 10A(3) **Hautai** paragraph (h): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 10A(3) **Punakaiki North** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 10A(3) **Punakaiki North** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -966,16 +1020,21 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - (b) proceeding in a straight line to East Head of Tory Channel (at 41°12.60′S and 174°19.40′E); then
 - (c) proceeding in a northerly direction by the mean high-water mark to Cape Koamaru (at 41°05.50′S and 174°23.00′E); then
 - (d) proceeding in a straight line to Cape Jackson lighthouse (at 40°59.70′S and 174°18.80′E); then
-- (e) proceeding in a straight line to the northernmost point of Stephens Island (at 40°39.90′S and 174°00.00′E); then
-- (f) proceeding in a south-westerly direction by the mean high-water mark to the southernmost point of Stephens Island (at 40°40.60′S and 173°59.40′E); then
-- (g) proceeding in a straight line to Cape Stephens (at 40°41.57′S and 173°57.21′E); then
-- (h) proceeding in a southerly direction by the mean high-water mark along the eastern side of D’Urville Island to Reef Point at French Pass (at 40°55.17′S and 173°50.01′E); then
-- (i) proceeding in a straight line to Channel Point lighthouse (at 40°55.50′S and 173°50.10′E); then
+- (e) proceeding in a straight line to the northernmost point of Stephens Island (at 40°39.801′S and 173°59.914′E); then
+- (f) proceeding in a south-westerly direction by the mean high-water mark to the southernmost point of Stephens Island (at 40°40.635′S and 173°59.198′E); then
+- (g) proceeding in a straight line to Cape Stephens (at 40°41.548′S and 173°57.082′E); then
+- (h) proceeding in a southerly direction by the mean high-water mark along the eastern side of D’Urville Island to Reef Point at French Pass (at 40°55.179′S and 173°50.038′E); then
+- (i) proceeding in a straight line to Channel Point lighthouse (at 40°55.449′S and 173°50.099′E); then
 - (j) proceeding in an easterly direction by the mean high-water mark of the South Island to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11: replaced, on 20 December 2015, by [regulation 5](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645621) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015 (LI 2015/272).
+- Regulation 11(2) **Marlborough Sounds area** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 11(2) **Marlborough Sounds area** paragraph (f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 11(2) **Marlborough Sounds area** paragraph (g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 11(2) **Marlborough Sounds area** paragraph (h): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 11(2) **Marlborough Sounds area** paragraph (i): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -988,9 +1047,9 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for oysters may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
 - (b) no commercial fisher shall dredge for oysters between sunset and sunrise:
 - (c) no commercial fisher shall use any dredge on which there is any tine:
-- (d) no commercial fisher shall take any oyster, or possess any oyster taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.40′S and 173°03.80′E) to Adolphe Point (at 40°57.65′S and 173°04.07′E) to Jules Point (at 40°58.58′S and 173°04.11′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.15′S and 173°03.46′E) to the south-eastern tip of Fishermens Island (at 40°59.62′S and 173°03.14′E) to Guilbert Point (at 40°59.33′S and 173°02.15′E).
+- (d) no commercial fisher shall take any oyster, or possess any oyster taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.337′S and 173°03.802′E) to Adolphe Point (at 40°57.685′S and 173°04.145′E) to Jules Point (at 40°58.583′S and 173°04.131′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.064′S and 173°03.742′E) to the south-eastern tip of Fishermens Island (at 40°59.622′S and 173°03.151′E) to Guilbert Point (at 40°59.377′S and 173°02.118′E).
 
-(2) In subclause (1), the term **prescribed area** means those waters bounded by straight lines commencing at Kahurangi Point (at 40°46.70′S and 172°13.20′E) on the west coast of the South Island and proceeding westerly along the 40°46.7′ south parallel of latitude to its intersection with the 171°50′ east meridian of longitude; then northerly along that meridian of longitude to its intersection with the 40°15′ south parallel of latitude; then easterly along that parallel of latitude to its intersection with the 174°30′ east meridian of longitude; then southerly along that meridian of longitude to its intersection with the 41°43.8′ south parallel of latitude; then westerly along that parallel of latitude to Cape Campbell (at 41°43.80′S and 174°16.60′E) on the east coast of the South Island; then generally north-westerly along the mean high-water mark of the sea to the point of commencement.
+(2) In subclause (1), the term **prescribed area** means those waters bounded by straight lines commencing at Kahurangi Point (at 40°46.70′S and 172°13.20′E) on the west coast of the South Island and proceeding westerly along the 40°46.7′ south parallel of latitude to its intersection with the 171°50′ east meridian of longitude; then northerly along that meridian of longitude to its intersection with the 40°15′ south parallel of latitude; then easterly along that parallel of latitude to its intersection with the 174°30′ east meridian of longitude; then southerly along that meridian of longitude to its intersection with the 41°43.8′ south parallel of latitude; then westerly along that parallel of latitude to Cape Campbell (at 41°43.80′S and 174°16.432′E) on the east coast of the South Island; then generally north-westerly along the mean high-water mark of the sea to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -1000,12 +1059,14 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(b): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(c): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12(1)(d): amended, on 20 November 2008, by [regulation 11](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689414) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 21(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 21(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 
@@ -1022,17 +1083,17 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - (c) no commercial fisher shall dredge for scallops on any Friday or Saturday:
 - (d) no commercial fisher shall use any dredge on which there is any tine.
 
-(2) No commercial fisher shall take any scallop, or possess any scallop taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.40′S and 173°03.80′E) to Adolphe Point (at 40°57.65′S and 173°04.07′E) to Jules Point (at 40°58.58′S and 173°04.11′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.15′S and 173°03.46′E) to the south-eastern tip of Fishermens Island (at 40°59.62′S and 173°03.14′E) to Guilbert Point (at 40°59.33′S and 173°02.15′E).
+(2) No commercial fisher shall take any scallop, or possess any scallop taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.337′S and 173°03.802′E) to Adolphe Point (at 40°57.685′S and 173°04.145′E) to Jules Point (at 40°58.583′S and 173°04.131′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.064′S and 173°03.742′E) to the south-eastern tip of Fishermens Island (at 40°59.622′S and 173°03.151′E) to Guilbert Point (at 40°59.377′S and 173°02.118′E).
 
 (3) No commercial fisher shall take any scallop, or possess any scallop taken, from—
 
-- (a) those waters of Pelorus Sound on the landward side of a straight line drawn from Sheep Point (at 41°01.07′S and 173°48.84′E) to Camel Point (at 41°01.91′S and 173°48.60′E) and then to Cregoe Point (at 41°03.20′S and 173°49.90′E); or
+- (a) those waters of Pelorus Sound on the landward side of a straight line drawn from Sheep Point (at 41°01.083′S and 173°48.809′E) to Camel Point (at 41°01.934′S and 173°48.643′E) and then to Cregoe Point (at 41°03.156′S and 173°49.936′E); or
 - (b) those waters of Queen Charlotte Sound on the landward side of a straight line drawn from the eastern point of Okahu Bay (at 41°13.35′S and 174°06.71′E) to a point on the shore on the eastern side of the mouth of Kahikatea Bay (at 41°14.30′S and 174°06.80′E); or
-- (c) those waters of East Bay Queen Charlotte Sound on the landward side of a straight line drawn due east from the easternmost point of Ngakuta Bay (at 41°08.32′S and 174°21.52′E) to the high tide mark on the opposite shore; or
-- (d) those waters of Kenepuru Sound on the landward side of a line drawn from Schnapper Point (at 41°12.20′S and 173°56.90′E) in a north-easterly direction to a point on the opposite shore at the south-west extremity of St Omer Bay (at 41°11.40′S and 173°58.10′E); or
+- (c) those waters of East Bay Queen Charlotte Sound on the landward side of a straight line drawn due east from the easternmost point of Ngakuta Bay (at 41°08.351′S and 174°21.540′E) to the high tide mark on the opposite shore; or
+- (d) those waters of Kenepuru Sound on the landward side of a line drawn from Schnapper Point (at 41°12.030′S and 173°56.869′E) in a north-easterly direction to a point on the opposite shore at the south-west extremity of St Omer Bay (at 41°11.161′S and 173°58.050′E); or
 - (e) those waters of Nydia Bay, Pelorus Sound, on the landward side of a line drawn from a point on the shore at the north side of the mouth of the bay (at 41°08.66′S and 173°50.14′E) to a point on the shore at the side of the mouth of the bay (at 41°09.25′S and 173°50.77′E).
 
-(4) No commercial fisher shall dredge for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41°12.3′S and 173°19.4′E) off the Boulder Bank at Port Nelson.
+(4) No commercial fisher shall dredge for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41°12.170′S and 173°19.388′E) off the Boulder Bank at Port Nelson.
 
 (5) *\[Revoked\]*
 
@@ -1045,22 +1106,27 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - Regulation 12A(1)(b): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(1)(c): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(1)(d): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(3)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(3)(a): amended, on 1 October 2008, by [regulation 22(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(a): amended, on 1 October 2008, by [regulation 22(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(b): amended, on 1 October 2008, by [regulation 22(3)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(b): amended, on 1 October 2008, by [regulation 22(3)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(3)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(3)(c): amended, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(c): amended, on 1 October 2008, by [regulation 22(4)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(d): added, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
+- Regulation 12A(3)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(3)(d): amended, on 1 October 2008, by [regulation 22(5)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(d): amended, on 1 October 2008, by [regulation 22(5)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(e): added, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(e): amended, on 1 October 2008, by [regulation 22(6)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(4): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(4): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(5): revoked, on 20 November 1992, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 
@@ -1094,9 +1160,9 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 (2) In this section,—
 
-- (a) **Tapu Bay** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 41°04.7′S and approximately 173°00.6′E; then proceeding in a generally northerly direction along the mean high-water mark to the southernmost point of Anawere Point at 41°03.1′S and 173°01.1′E; then proceeding in a southerly direction along the line of longitude 173°01.1′E to a point at 41°04.01′S; then proceeding in a straight line to the point of origin:
-- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42′S and approximately 172°40.86′E; then proceeding generally in an easterly direction along the line of latitude 40°38.42′S to a point at 172°41.04′E; then proceeding generally north to a point at 40°37.76′S and 172°41.04′E; then proceeding west to the mean high-water mark at 40°37.76′S and approximately 172°40.86′E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
-- (c) **Pakawau Beach** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°31.1′S and approximately 172°44.33′E (the mouth of Puponga Inlet, Golden Bay); then proceeding south along the boundary of the Farewell Spit Nature Reserve to a point at 40°32.55′S and 172°44.67′E; then proceeding generally in a south-westerly direction to a point at 40°35.27′S and 172°42.13′E; then proceeding generally in an easterly direction to a point at 40°35.67′S and 172°41.33′E (Pakawau Inlet, Golden Bay); then proceeding generally in a north-easterly direction along the mean high-water mark to the point of origin.
+- (a) **Tapu Bay** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 41°04.7′S and approximately 173°00.6′E; then proceeding in a generally northerly direction along the mean high-water mark to the southernmost point of Anawere Point at 41°03.050′S and 173°01.100′E; then proceeding in a southerly direction along the line of longitude 173°01.1′E to a point at 41°04.01′S; then proceeding in a straight line to the point of origin:
+- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42′S and approximately 172°40.841′E; then proceeding generally in an easterly direction along the line of latitude 40°38.42′S to a point at 172°41.04′E; then proceeding generally north to a point at 40°37.76′S and 172°41.04′E; then proceeding west to the mean high-water mark at 40°37.76′S and approximately 172°40.650′E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
+- (c) **Pakawau Beach** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°31.499′S and approximately 172°44.227′E (the mouth of Puponga Inlet, Golden Bay); then proceeding south along the boundary of the Farewell Spit Nature Reserve to a point at 40°32.485′S and 172°44.680′E; then proceeding generally in a south-westerly direction to a point at 40°35.27′S and 172°42.13′E; then proceeding generally in a south-westerly direction to a point at 40°35.67′S and 172°41.33′E (Pakawau Inlet, Golden Bay); then proceeding generally in a north-easterly direction along the mean high-water mark to the point of origin.
 
 (3) A commercial fisher must not take cockle, or possess cockle taken, from within 150 metres of the mean high-water mark of Outer (Goat) Island in Tapu Bay.
 
@@ -1105,6 +1171,9 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 <details><summary>Amendment history</summary>
 
 - Regulation 12C: inserted, on 1 October 2002, by [regulation 4](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156369) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 12C(2)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 12C(2)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 12C(2)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -1150,12 +1219,13 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 #### 14 Taking mussels
 
-(1) No commercial fisher shall take any mussels from those waters lying inside a straight line drawn from Pihaka Point (at 41°13.75′S and 174°02.39′E) to Karaka Point (at 41°15.14′S and 174°03.87′E).
+(1) No commercial fisher shall take any mussels from those waters lying inside a straight line drawn from Pihaka Point (at 41°13.830′S and 174°02.382′E) to Karaka Point (at 41°15.120′S and 174°03.890′E).
 
 (2) No commercial fisher shall take any mussels by any fishing method other than hand-gathering from those waters lying inside a straight line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and those waters of Tory Channel lying inside a straight line drawn from East Head (at 41°12.60′S and 174°19.40′E) to West Head (at 41°12.79′S and 174°18.92′E).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 14(1): amended, on 1 October 2008, by [regulation 23(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563534) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 14(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14(1): amended, on 30 October 1993, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
@@ -1307,12 +1377,13 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 (1) No commercial fisher shall take eels from the Pelorus River.
 
-(2) For the purpose of this regulation, the term **Pelorus River** means all those waters of the Pelorus River east of the junction of the Pelorus River with the Wakamarina River (at 41°17′10.00″S and 173°42′05.30″E) and west of Ruapaka due south of Trig 2122 at the centre line of the Pelorus River (at 41°17′17.60″S and 173°40′18.50″E).
+(2) For the purpose of this regulation, the term **Pelorus River** means all those waters of the Pelorus River east of the junction of the Pelorus River with the Wakamarina River (at 41°17.199′S and 173°40.361′E) and west of Ruapaka due south of Trig 2122 at the centre line of the Pelorus River (at 41°17.055′S and 173°42.069′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14J: substituted, on 1 October 1996, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
 - Regulation 14J(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14J(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 14J(2): amended, on 1 October 2008, by [regulation 24(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563535) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 14J(2): amended, on 1 October 2008, by [regulation 24(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563535) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 
@@ -1384,6 +1455,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
 Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulation 12](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331927)
 
