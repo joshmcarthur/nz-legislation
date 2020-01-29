@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 29 January 2020
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -46,7 +46,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Fisheries Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+**Act** means the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
 **black coral** means a coelenterate of the order *Antipatharia*
 
@@ -122,8 +122,8 @@ and in relation to any permit holder during the period when the permit holder is
 
 **Foveaux Strait Dredge Oyster Fishery** means the oyster fishery in Foveaux Strait within New Zealand fisheries waters, bounded—
 
-- (a) to the west, by a straight line drawn from Oraka Point in Block 2, Longwood Survey District (at 46°23.49′S and 167°52.97′E) to the easternmost point of Centre Island (at 46°27.59′S and 167°51.25′E); then by mean high-water mark to Centre Island Lighthouse (at 46°27.60′S and 167°50.67′E); then by a straight line to the northernmost point of Codfish Island (at 46°45.2′S and 167°36.6′E); then by a straight line to North Red Head on the northwest coast of Stewart Island (at 46°44.74′S and 167°42.49′E); and
-- (b) to the east, by a straight line drawn from Slope Point in Block 9, Waikawa Survey District (at 46°40.5′S and 169°0′E) to the East Cape on Stewart Island (at 47°0.90′S and 168°13.70′E)
+- (a) to the west, by a straight line drawn from Oraka Point in Block 2, Longwood Survey District (at 46°23.517′S and 167°52.981′E) to the easternmost point of Centre Island (at 46°27.595′S and 167°51.290′E); then by mean high-water mark to Centre Island Lighthouse (at 46°27.60′S and 167°50.67′E); then by a straight line to the northernmost point of Codfish Island (at 46°44.983′S and 167°36.679′E); then by a straight line to North Red Head on the northwest coast of Stewart Island (at 46°44.74′S and 167°42.49′E); and
+- (b) to the east, by a straight line drawn from Slope Point in Block 9, Waikawa Survey District (at 46°40.525′S and 169°00.107′E) to the East Cape on Stewart Island (at 47°0.90′S and 168°13.70′E)
 
 **fyke net** means any trap net (set with or without leaders or wings) with the trap section having single or multiple throats and supported by hoops or rings, with the leaders or the net being held in position by poles or anchoring devices or by both poles and anchoring devices
 
@@ -282,10 +282,10 @@ but does not include a Danish seine net
 - Regulation 2(1) **fishing trip**: inserted, on 1 October 1995, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 - Regulation 2(1) **fishing trip** paragraph (b)(ii): amended, on 1 October 2001, by [regulation 3(4)(a)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **flying fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(d)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (b): amended, on 1 June 2009, by [regulation 4(3)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 2(1) **frost fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **garfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -364,8 +364,8 @@ but does not include a Danish seine net
 
 (1) No commercial fisher shall take any fish from, or have in possession any fish taken from, the following waters:
 
-- (a) the waters of Milford Sound and all those waters in the vicinity of Milford Sound lying inside a straight line drawn from St Anne Point (at 44°34.38′S and 167°46.88′E) to Stripe Point (at 44°33.06′S and 167°49.32′E):
-- (b) those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point (at 46°53.80′S and 168°09.80′E) to Bullers Point on Stewart Island (at 46°55.23′S and 168°11.65′E):
+- (a) the waters of Milford Sound and all those waters in the vicinity of Milford Sound lying inside a straight line drawn from St Anne Point (at 44°34.38′S and 167°46.88′E) to Stripe Point (at 44°33.06′S and 167°49.353′E):
+- (b) those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point (at 46°53.760′S and 168°09.868′E) to Bullers Point on Stewart Island (at 46°55.214′S and 168°11.637′E):
 - (c) the internal waters of Fiordland.
 
 (2) Despite subclause (1)(a) and (c), a commercial fisher may, in the internal waters of Fiordland,—
@@ -392,9 +392,9 @@ but does not include a Danish seine net
 - Regulation 3: substituted, on 1 October 1994, by regulation 3(1) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1994/176).
 - Regulation 3(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 3(1)(a): substituted, on 30 June 2005, by [regulation 4(1)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
+- Regulation 3(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3(1)(a): amended, on 1 June 2009, by [regulation 5(1)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 3(1)(b): amended, on 1 June 2009, by [regulation 5(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 3(1)(b): amended, on 1 June 2009, by [regulation 5(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3(1)(c): added, on 30 June 2005, by [regulation 4(2)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
 - Regulation 3(2): added, on 30 June 2005, by [regulation 4(3)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
 - Regulation 3(3): added, on 30 June 2005, by [regulation 4(3)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
@@ -417,20 +417,20 @@ but does not include a Danish seine net
 
 (1) No commercial fisher shall use for taking fish a box or teichi net, purse seine net, Danish seine net, trawl net, lampara net, or set nets of a total length exceeding 1 000 m, within the following waters:
 
-- (a) *Bluff Harbour*: all those waters of Bluff Harbour enclosed within an area from Tiwai Point commencing at a point (at 46°36.13′S and 168°22.23′E) and across to Stirling Point at a point (at 46°36.73′S and 168°21.56′E):
+- (a) *Bluff Harbour*: all those waters of Bluff Harbour enclosed within an area from Tiwai Point commencing at a point (at 46°36.13′S and 168°22.23′E) and across to Stirling Point at a point (at 46°36.717′S and 168°21.590′E):
 - (b) *the Fiords*:
-  - (i) *Bligh Sound*: all those waters of Bligh Sound to the east of a line drawn from Tommy Point (at 44°45.21′S and 167°29.61′E) to Chasland Head (at 44°46.38′S and 167°28.27′E):
-  - (ii) *George Sound*: all those waters of George Sound to the east of a line drawn from a point on the coast (at 44°49.42′S and 167°21.34′E) to a point on the southern entrance to the sound (at 44°50.62′S and 167°19.54′E):
-  - (iii) *Caswell Sound*: all those waters of Caswell Sound to the east of a line drawn from a point on the coast (at 44°59.43′S and 167°08.15′E) to McKerr Point (at 45°00.33′S and 167°07.65′E):
-  - (iv) *Charles Sound*: all those waters of Charles Sound to the east of a line drawn from Islet Point (at 45°01.57′S and 167°05.55′E) to Hawes Head (at 45°03.10′S and 167°04.71′E):
-  - (v) *Nancy Sound*: all those waters of Nancy Sound to the east of a line drawn from Burnett Point (at 45°06.16′S and 167°01.60′E) to Anxiety Point (at 45°06.37′S and 167°00.84′E):
-  - (vi) *Thompson Sound*: all those waters of Thompson and Bradshaw Sounds to the east of a line drawn from Shanks Head (at 45°08.31′S and 166°58.45′E) to Colonial Head on Secretary Island (at 45°08.67′S and 166°57.65′E):
-  - (vii) *Doubtful Sound*: all those waters of Doubtful Sound to the east of a line drawn from a point on the coast of Secretary Island (at 45°14.49′S and 166°52.08′E) to Febrero Point (at 45°16.59′S and 166°50.52′E):
-  - (viii) *Dagg Sound*: all those waters of Dagg Sound to the east of a line drawn from Cast-Off Point (at 45°22.72′S and 166°46.32′E) to Towing Head (at 45°23.93′S and 166°45.41′E):
-  - (ix) *Breaksea Sound*: all those waters of Breaksea Sound to the east of a line drawn from Oliver Point (at 45°34.49′S and 166°40.31′E) to a point on Resolution Island (at 45°36.17′S and 166°36.35′E):
-  - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.79′S and 166°27.40′E):
+  - (i) *Bligh Sound*: all those waters of Bligh Sound to the east of a line drawn from Tommy Point (at 44°45.219′S and 167°29.665′E) to Chasland Head (at 44°46.439′S and 167°28.183′E):
+  - (ii) *George Sound*: all those waters of George Sound to the east of a line drawn from a point on the coast (at 44°49.487′S and 167°21.332′E) to a point on the southern entrance to the sound (at 44°50.709′S and 167°19.613′E):
+  - (iii) *Caswell Sound*: all those waters of Caswell Sound to the east of a line drawn from a point on the coast (at 44°59.43′S and 167°08.15′E) to McKerr Point (at 45°00.292′S and 167°07.474′E):
+  - (iv) *Charles Sound*: all those waters of Charles Sound to the east of a line drawn from Islet Point (at 45°01.559′S and 167°05.529′E) to Hawes Head (at 45°03.10′S and 167°04.71′E):
+  - (v) *Nancy Sound*: all those waters of Nancy Sound to the east of a line drawn from Burnett Point (at 45°06.16′S and 167°01.60′E) to Anxiety Point (at 45°06.375′S and 167°00.833′E):
+  - (vi) *Thompson Sound*: all those waters of Thompson and Bradshaw Sounds to the east of a line drawn from Shanks Head (at 45°08.325′S and 166°58.495′E) to Colonial Head on Secretary Island (at 45°08.714′S and 166°57.642′E):
+  - (vii) *Doubtful Sound*: all those waters of Doubtful Sound to the east of a line drawn from a point on the coast of Secretary Island (at 45°14.434′S and 166°52.127′E) to Febrero Point (at 45°16.622′S and 166°50.609′E):
+  - (viii) *Dagg Sound*: all those waters of Dagg Sound to the east of a line drawn from Cast-Off Point (at 45°22.72′S and 166°46.32′E) to Towing Head (at 45°23.944′S and 166°45.393′E):
+  - (ix) *Breaksea Sound*: all those waters of Breaksea Sound to the east of a line drawn from Oliver Point (at 45°34.49′S and 166°40.31′E) to a point on Resolution Island (at 45°36.209′S and 166°36.348′E):
+  - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.791′S and 166°27.305′E):
   - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (at 46°09.38′S and 166°36.60′E):
-- (c) *Paterson Inlet, Stewart Island*: all those waters of Paterson Inlet lying generally south and east of a line from the eastern end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.49′S and 168°10.27′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the easternmost tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
+- (c) *Paterson Inlet, Stewart Island*: all those waters of Paterson Inlet lying generally south and east of a line from the eastern end of Sawyers Beach commencing at a point (at 46°49.809′S and 168°05.237′E), then across to Fish Rock at a point (at 46°51.486′S and 168°10.257′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the easternmost tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
 
 (2) No commercial fisher shall set any net within 60 metres of any other net in any of the waters defined in subclause (1).
 
@@ -439,16 +439,25 @@ but does not include a Danish seine net
 - Regulation 3A: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
 - Regulation 3A(1): amended, on 1 June 2009, by [regulation 6(1)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 3A(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3A(1)(a): amended, on 1 June 2009, by [regulation 6(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 3A(1)(a): amended, on 1 June 2009, by [regulation 6(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b): substituted, on 30 June 2005, by [regulation 5](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331324) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
-- Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(i): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(ii): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(iii): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(iv): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(v): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(vi): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(vii): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(viii): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(ix): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3A(1)(b)(x): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3A(1)(b)(x): amended, on 1 June 2009, by [regulation 6(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b)(xi): amended, on 9 July 2015, by [regulation 4](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485925) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -461,27 +470,38 @@ but does not include a Danish seine net
 
 (1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
 
-- (a) extends from Slope Point (at 46°40.50′S and 169°00.00′E); and
-- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); and
-- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); and
+- (a) extends from Slope Point (at 46°40.525′S and 169°00.107′E); and
+- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.954′S and 168°47.871′E); and
+- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.882′S and 168°47.824′E); and
 - (d) then proceeds in a generally westerly direction along the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); and
-- (e) then proceeds in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); and
-- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of the New River Estuary mouth (at 46°31.00′S and 168°16.24′E); and
-- (g) then proceeds in a straight line to the northern side of the New River Estuary mouth (at 46°29.49′S and 168°16.24′E); and
+- (e) then proceeds in a straight line to Stirling Point (at 46°36.717′S and 168°21.590′E); and
+- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of the New River Estuary mouth (at 46°30.700′S and 168°16.550′E); and
+- (g) then proceeds in a straight line to the northern side of the New River Estuary mouth (at 46°29.975′S and 168°16.550′E); and
 - (h) then proceeds in a generally westerly direction along the mean high-water mark to the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
 - (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
 - (j) then proceeds in a generally westerly direction along the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
-- (k) then in a straight line 4 nautical miles south-east from Sand Hill Point (at 46°19.29′S and 167°19.89′E); and
-- (l) then proceeds at a distance of 4 nautical miles from the mean high-water mark to a point (at 46°17.13′S and 167°25.38′E); and
-- (m) then proceeds in a straight line to a point (at 46°20.15′S and 167°35.97′E); and
-- (n) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic fishery management area boundary (at 46°44.36′S and 169°03.57′E); and
-- (o) then proceeds in a straight line to Slope Point (at 46°40.50′S and 169°00.00′E).
+- (k) then in a straight line 4 nautical miles south-east from Sand Hill Point (at 46°19.295′S and 167°19.896′E); and
+- (l) then proceeds at a distance of 4 nautical miles from the mean high-water mark to a point (at 46°17.195′S and 167°25.607′E); and
+- (m) then proceeds in a straight line to a point (at 46°20.016′S and 167°35.499′E); and
+- (n) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic fishery management area boundary (at 46°43.917′S and 169°03.195′E); and
+- (o) then proceeds in a straight line to Slope Point (at 46°40.525′S and 169°00.107′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3AB: inserted, on 1 October 2008, by [regulation 5](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564119) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
+- Regulation 3AB(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(l): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(m): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(n): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB(1)(o): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -624,19 +644,19 @@ are held in a container that complies with subclause (2).
 
 (1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
 
-- (a) extends from Slope Point (at 46°40.50′S and 169°00.00′E); and
-- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); and
-- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); and
+- (a) extends from Slope Point (at 46°40.525′S and 169°00.107′E); and
+- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.954′S and 168°47.871′E); and
+- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.882′S and 168°47.824′E); and
 - (d) then proceeds in a generally westerly direction following a line by the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); and
-- (e) then proceeds in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); and
-- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of New River Estuary mouth (at 46°31.00′S and 168°16.24′E); and
-- (g) then proceeds in a straight line to the northern side of New River Estuary mouth (at 46°29.49′S and 168°16.24′E); and
-- (h) then proceeds in a generally westerly direction following a line by the mean high-water mark to Talls Point (at 46°21.60′S and 168°01.34′E); and
-- (i) then proceeds in a straight line to the southernmost point of the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
+- (e) then proceeds in a straight line to Stirling Point (at 46°36.717′S and 168°21.590′E); and
+- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of New River Estuary mouth (at 46°30.700′S and 168°16.550′E); and
+- (g) then proceeds in a straight line to the northern side of New River Estuary mouth (at 46°29.975′S and 168°16.550′E); and
+- (h) then proceeds in a generally westerly direction along the mean high-water mark to the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
+- (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
 - (j) then proceeds in a generally northerly direction following a line by the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
-- (k) then proceeds in a straight line in a south-easterly direction to a point (at 46°17.31′S and 167°19.49′E); and
-- (l) then proceeds easterly at a distance of 2 nautical miles from the mean high-water mark to a point along the Southland and Sub-Antarctic fishery management area boundary (at 46°42.32′S and 169°01.68′E); and
-- (m) then proceeds in a generally northerly direction to Slope Point (at 46°40.50′S and 169°00.00′E).
+- (k) then proceeds in a straight line in a south-easterly direction to a point (at 46°17.314′S and 167°19.491′E); and
+- (l) then proceeds easterly at a distance of 2 nautical miles from the mean high-water mark to a point along the Southland and Sub-Antarctic fishery management area boundary (at 46°42.318′S and 169°01.738′E); and
+- (m) then proceeds in a generally northerly direction to Slope Point (at 46°40.525′S and 169°00.107′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
@@ -645,6 +665,17 @@ are held in a container that complies with subclause (2).
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 1 October 2008, by [regulation 6](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564121) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
+- Regulation 4(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(h): replaced, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(i): replaced, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(l): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(m): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -679,11 +710,12 @@ No commercial fisher shall use—
 - (a) any New Zealand fishing vessel over 46 m in overall length for trawling; or
 - (b) any New Zealand fishing vessel over 30 m in overall length for bottom-longlining—
 
-in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3′E; then proceeding generally north-east around the boundary of the territorial sea to a point 46°58.1′S and 167°15′E; then proceeding in a straight line to the point of commencement.
+in the waters enclosed by a line commencing at a point 46°45.153′S and 167°03.279′E; then proceeding generally north-east around the boundary of the territorial sea to a point 46°58.010′S and 167°14.918′E; then proceeding in a straight line to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4B: inserted, on 1 October 1986, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/255).
+- Regulation 4B: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4B: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 4B(a): amended, on 5 November 1998, by [regulation 2](../1998/298-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM262312) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/298).
 
@@ -702,14 +734,17 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 (2) In this regulation, **Upokopotete (Potted Head)** means all those waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.60′S and 167°24.72′E); then
-- (b) proceeding due north to a point offshore (at 47°13.57′S and 167°24.72′E); then
-- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.57′S and 167°24.96′E); then
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.605′E and 167°24.72′E); then
+- (b) proceeding due north to a point offshore (at 47°13.577′S and 167°24.72′E); then
+- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.577′S and 167°24.96′E); then
 - (d) proceeding in a generally south-westerly then north-westerly direction along the mean high-water mark to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5AA: inserted, on 9 July 2015, by [regulation 5](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485926) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+- Regulation 5AA(2)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AA(2)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AA(2)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -717,13 +752,13 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 #### 5 Tailing at sea permitted in specified area
 
-(1) Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster taken from that part of the sea lying seaward of the mean high-water mark between a line following a true compass bearing of 135° from Long Point (at 46°34.66′S and 169°35.10′E) to the outer boundary of the exclusive economic zone; then along that boundary to meet a line following a true compass bearing of 315° from the south of Bruce Bay (Heretanewha Point) at 43°35.36′S and 169°33.38′E to the outer boundary of the exclusive economic zone.
+(1) Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster taken from that part of the sea lying seaward of the mean high-water mark between a line following a true compass bearing of 135° from Long Point (at 46°34.675′S and 169°35.120′E) to the outer boundary of the exclusive economic zone; then along that boundary to meet a line following a true compass bearing of 315° from the south of Bruce Bay (Heretanewha Point) at 43°35.36′S and 169°33.38′E to the outer boundary of the exclusive economic zone.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 1 June 2009, by [regulation 9(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944819) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 5(1): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5(1): amended, on 1 June 2009, by [regulation 9(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944819) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 5(1): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 5(2): revoked, on 1 June 1988, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 4 (SR 1988/103).
@@ -853,8 +888,8 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 No commercial fisher shall take any oyster or have in his or her possession any oyster taken from the following waters:
 
-- (a) those waters which lie inside straight lines drawn from North Head on Ruapuke Island (at 46°44.3′S and 168°31.9′E) to Seal Rock (at 46°45.05′S and 168°35.80′E); then to the westernmost point of Green Island (at 46°46.2′S and 168°34.0′E); then to Parangiaio Point on Ruapuke Island (at 46°46.25′S and 168°32.60′E); then along the mean high-water mark to the point of commencement:
-- (b) those waters of Patersons Inlet lying inside a straight line drawn from Ackers Point (at 46°53.8′S and 168°09.8′E) to Sprat Point on Bench Island (at 46°54.20′S and 168°14.40′E); then along the mean high-water mark to the southwesternmost point on Bench Island (at 46°54.78′S and 168°13.74′E); then by straight line to East Cape on Stewart Island (at 47°00.90′S and 168°13.70′E); then along the mean high-water mark to the point of commencement:
+- (a) those waters which lie inside straight lines drawn from North Head on Ruapuke Island (at 46°44.112′S and 168°31.945′E) to Seal Rock (at 46°44.958′S and 168°35.740′E); then to the westernmost point of Green Island (at 46°46.090′S and 168°33.988′E); then to Parangiaio Point on Ruapuke Island (at 46°46.266′S and 168°32.672′E); then along the mean high-water mark to the point of commencement:
+- (b) those waters of Patersons Inlet lying inside a straight line drawn from Ackers Point (at 46°53.760′S and 168°09.868′E) to Sprat Point on Bench Island (at 46°54.087′S and 168°14.399′E); then along the mean high-water mark to the southwesternmost point on Bench Island (at 46°54.821′S and 168°13.696′E); then by straight line to East Cape on Stewart Island (at 47°00.90′S and 168°13.70′E); then along the mean high-water mark to the point of commencement:
 - (c) those waters of Port William lying inside a straight line drawn from West Head (at 46°50.26′S and 168°05.52′E) to Bob's Point on Stewart Island (at 46°51.4′S and 168°07.7′E).
 
 <details><summary>Amendment history</summary>
@@ -862,10 +897,8 @@ No commercial fisher shall take any oyster or have in his or her possession any 
 - Regulation 6: substituted, on 26 September 1991, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
 - Regulation 6 heading: replaced, on 9 July 2015, by [regulation 6](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485929) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 6: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 6(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 6(c): amended, on 1 June 2009, by [regulation 10(3)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
@@ -992,20 +1025,21 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 
 - (a) *Howells Point Light, Riverton to Waipapa Point, Otara*—all those waters lying within an area bounded by a line—
   - (i) commencing at Howells Point Light, Riverton (at approximately 46°23.04′S and 168°01.8′E); then
-  - (ii) proceeding south-west on a true bearing of 240° for 0.5 of a nautical mile to an offshore position (at approximately 46°23.3′S and 168°01.2′E); then
+  - (ii) proceeding south-west on a true bearing of 240° for 0.5 of a nautical mile to an offshore position (at approximately 46°23.323′S and 168°01.116′E); then
   - (iii) proceeding generally in an east and south-east direction at a distance of 0.5 of a nautical mile from the mean high-water mark from all points of the south coast of the South Island to an offshore position south-east of Waipapa Point (at approximately 46°40.1′S and 168°51.2′E); then
-  - (iv) returning due north to the shore for a distance of 0.5 of a nautical mile to a point (at approximately 46°39.6′S and 168°51.2′E), which is 0.3 of a nautical mile east of Waipapa Point Light; then
+  - (iv) returning due north to the shore for a distance of 0.5 of a nautical mile to a point (at approximately 46°39.588′S and 168°51.2′E), which is 0.3 of a nautical mile east of Waipapa Point Light; then
   - (v) returning in a generally west and north-west direction along the mean high-water mark of the south coast of the South Island to the point of commencement:
-- (b) *Stewart Island*—those waters adjacent to Stewart Island lying inside a straight line from Mamaku Point (at 46°51.70′S and 168°08.64′E) to Bullers Point (The Neck) (at 46°55.23′S and 168°11.65′E):
+- (b) *Stewart Island*—those waters adjacent to Stewart Island lying inside a straight line from Mamaku Point (at 46°51.682′S and 168°08.706′E) to Bullers Point (The Neck) (at 46°55.214′S and 168°11.637′E):
 - (c) *Ruapuke Island*—all those high waters lying within 1 nautical mile seaward of the mean high-water mark of the coasts of Ruapuke Island and of Green Island, which lies to the east of Ruapuke Island.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 14(a): substituted, on 26 July 2001, by [regulation 4](../2001/150-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM58705) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/150).
+- Regulation 14(a)(ii): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 14(a)(iv): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 14(b): substituted, on 5 March 1988, by regulation 5 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1988/16).
-- Regulation 14(b): amended, on 1 June 2009, by [regulation 11(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944821) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 14(b): amended, on 1 June 2009, by [regulation 11(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944821) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 14(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 14(c): substituted, on 5 March 1988, by regulation 5 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1988/16).
 
 </details>
@@ -1252,7 +1286,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (1) *\[Revoked\]*
 
-(2) No commercial fisher shall take any kina or be in possession of any kina taken from those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Monkey Island (at 46°18.00′S and 167°43.51′E), and Old Man Rock (at 46°23.6′S and 167°47.0′E).
+(2) No commercial fisher shall take any kina or be in possession of any kina taken from those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Monkey Island (at 46°18.00′S and 167°43.51′E), and Old Man Rock (at 46°21.945′S and 167°44.130′E).
 
 (3) *\[Revoked\]*
 
@@ -1260,6 +1294,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 - Regulation 15F: inserted, on 1 December 1989, by regulation 6 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/323).
 - Regulation 15F(1): revoked, on 1 October 2002, by [regulation 5](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157507) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278).
+- Regulation 15F(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 15F(2): amended, on 1 June 2009, by [regulation 13](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944823) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 15F(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15F(3): revoked, on 21 October 2004, by [regulation 4](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290873) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
@@ -1443,21 +1478,24 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - (5) Those waters of Breaksea Sound lying to the east of a line drawn from 45°35.85′S and 166°43.74′E to 45°34.91′S and 166°42.73′E.
 - (6) Those waters of Dagg Sound lying to the east of a line drawn from 45°23.81′S and 166°48.44′E to 45°23.44′S and 166°48.52′E.
 - (7) Those waters of Doubtful Sound lying—
-  - (a) to the east of a line drawn from 45º17.56′S and 166º52.68′E to 45º17.15′S and 166º53.01′E; and
+  - (a) to the east of a line drawn from 45°17.558′S and 166°52.668′E to 45º17.15′S and 166º53.01′E; and
   - (b) to the east of a line drawn from 45º16.81′S and 166º54.61′E to 45º16.59′S and 166º55.21′E.
 - (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45º10.60′S and 166º57.90′E to 45º11.36′S and 166º58.31′E.
-- (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98′S and 167°04.43′E to 45°06.77′S and 167°02.38′E.
+- (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98′S and 167°04.43′E to 45°06.77′S and 167°02.372′E.
 - (10) Those waters of Charles Sound lying to the east of a line drawn from 45°04.68′S and 167°06.21′E to 45°04.41′S and 167°06.66′E.
 - (11) Those waters of Caswell Sound lying to the east of a line drawn from 45°01.23′S and 167°10.23′E to 45°00.58′S and 167°08.95′E.
 - (12) Those waters of George Sound lying to the east and to the south of a line drawn from 44°53.10′S and 167°23.11′E to 44°53.43′S and 167°21.99′E.
 - (13) Those waters of Bligh Sound lying to the east and to the south of a line drawn from 44°48.05′S and 167°32.29′E to 44°47.88′S and 167°32.43′E.
 - (14) Those waters of Sutherland Sound lying to the east of a line drawn from 44°44.31′S and 167°35.61′E to 44°44.36′S and 167°35.64′E.
-- (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.99′S and 167°49.12′E to 44°36.33′E and 167°48.71′E.
+- (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.982′S and 167°49.127′E to 44°36.33′E and 167°48.71′E.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 item 7: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+- Schedule 1 item 7(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Schedule 1 item 8: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+- Schedule 1 item 9: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 1 item 15: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
 </details>
 
@@ -1481,9 +1519,9 @@ In this schedule,—
 
 **Betsy Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at the mean high-water mark at the easternmost point of Betsy Island (at 47°07.78′S and 167°32.43′E); then
-- (b) proceeding due east to a point 50 metres offshore (at 47°07.78′S and 167°32.48′E); then
-- (c) proceeding in a generally south-westerly direction following a line 50 metres offshore from the mean high-water mark of Betsy Island to a point offshore (at 47°07.86′S and 167°32.15′E); then
+- (a) commencing at the mean high-water mark at the easternmost point of Betsy Island (at 47°07.791′S and 167°32.424′E); then
+- (b) proceeding due east to a point 50 metres offshore (at 47°07.791′S and 167°32.466′E); then
+- (c) proceeding in a generally south-westerly direction following a line 50 metres offshore from the mean high-water mark of Betsy Island to a point offshore (at 47°07.864′S and 167°32.149′E); then
 - (d) proceeding in straight line in a north-easterly direction to a point on the mean high-water mark of the southwest coast of Betsy Island (at 47°07.83′S and 167°32.17′E); then
 - (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
 
@@ -1498,44 +1536,44 @@ In this schedule,—
 **Eastern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
 
 - (a) commencing at a point on the mean high-water mark on the northeast coast of Putauhinu Island (at 47°12.82′S and 167°23.79′E); then
-- (b) proceeding in a straight line in a south-easterly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.88′S and 167°23.90′E); then
+- (b) proceeding in a straight line in a south-easterly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.885′S and 167°23.90′E); then
 - (c) proceeding in a generally southerly and then north-westerly direction along the mean high-water mark to the point of commencement
 
 **Herekopare (Te Marama) Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the west coast of Herekopare (Te Marama) Island (at 46°52.00′S and 168°13.43′E); then
-- (b) proceeding due west to a point offshore (at 46°52.00′S and 168°13.37′E); then
-- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 46°51.90′S and 168°13.49′E); then
+- (a) commencing at a point on the mean high-water mark on the west coast of Herekopare (Te Marama) Island (at 46°52.003′S and 168°13.411′E); then
+- (b) proceeding due west to a point offshore (at 46°52.003′S and 168°13.364′E); then
+- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 46°51.902′S and 168°13.472′E); then
 - (d) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark on the west coast of Herekopare (Te Marama) Island (at 46°51.89′S and 168°13.52′E); then
 - (e) proceeding in a generally southerly direction along the mean high-water mark to the point of commencement
 
 **Hinekuha** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.36′S and 167°24.08′E); then
+- (a) commencing at a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.36′S and 167°24.058′E); then
 - (b) proceeding due east to a point offshore (at 47°15.36′S and 167°24.11′E); then
 - (c) proceeding in a straight line in a southerly direction to a point offshore (at 47°15.50′S and 167°24.07′E); then
-- (d) proceeding due west to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.50′S and 167°24.04′E); then
+- (d) proceeding due west to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.50′S and 167°24.028′E); then
 - (e) proceeding in a generally northerly direction along the mean high-water mark to the point of commencement
 
 **Horomanu Patu** means all New Zealand fisheries waters enclosed by a line—
 
 - (a) commencing at a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°14.60′S and 167°25.64′E); then
-- (b) proceeding in a straight line in a south-westerly direction across the mouth of Murderers Cove to a point on the mean high-water mark of the unnamed island directly to the south of Boat Harbour (at 47°14.99′S and 167°25.18′E); then
-- (c) proceeding in a generally westerly and then south-easterly direction along the mean high-water mark to a point on the south coast of the unnamed island (at 47°15.02′S and 167°25.12′E); then
-- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.09′S and 167°24.37′E); then
+- (b) proceeding in a straight line in a south-westerly direction across the mouth of Murderers Cove to a point on the mean high-water mark of the unnamed island directly to the south of Boat Harbour (at 47°15.004′S and 167°25.173′E); then
+- (c) proceeding in a generally westerly and then south-easterly direction along the mean high-water mark to a point on the south coast of the unnamed island (at 47°15.023′S and 167°25.12′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.09′S and 167°24.349′E); then
 - (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
 
 **Kaimohu Island** means all New Zealand fisheries waters enclosed by a line—
 
 - (a) commencing at a point on the mean high-water mark on the south-east coast of Kaimohu Island (at 47°12.18′S and 167°27.34′E); then
-- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°12.19′S and 167°27.35′’E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°12.193′S and 167°27.354′E); then
 - (c) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°12.26′S and 167°27.25′E); then
 - (d) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark of the south-east coast of Kaimohu Island (at 47°12.25′S and 167°27.24′E); then
 - (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
 
 **Kundy Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the south-east coast of Kundy Island (at 47°07.26′S and 167°33.28′E); then
+- (a) commencing at a point on the mean high-water mark on the south-east coast of Kundy Island (at 47°07.256′S and 167°33.263′E); then
 - (b) proceeding in straight line in a south-westerly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the south-east coast of Kundy Island (at 47°07.34′S and 167°33.22′E); then
 - (c) proceeding in a generally north-westerly and then north-easterly direction along the mean high-water mark to the point of commencement
 
@@ -1549,7 +1587,7 @@ In this schedule,—
 
 **North-eastern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.65′S and 167°23.62′E); then
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.660′S and 167°23.611′E); then
 - (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°12.64′S and 167°23.63′E); then
 - (c) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°12.72′S and 167°23.71′E); then
 - (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the north-east coast of the Putauhinu Island (at 47°12.73′S and 167°23.69′E); then
@@ -1557,9 +1595,9 @@ In this schedule,—
 
 **North-western Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the north coast of Putauhinu Island (at 47°12.72’S and 167°23.01’E); then
-- (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°12.54’S and 167°23.10’E); then
-- (c) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north coast of Putauhinu Island (at 47°12.57’S and 167°23.14’E); then
+- (a) commencing at a point on the mean high-water mark on the north coast of Putauhinu Island (at 47°12.72′S and 167°23.01′E); then
+- (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°12.54′S and 167°23.10′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north coast of Putauhinu Island (at 47°12.57′S and 167°23.14′E); then
 - (d) proceeding in a generally south-westerly direction along the mean high-water mark to the point of commencement
 
 **Patupahe Bay** means all New Zealand fisheries waters enclosed by a line—
@@ -1570,7 +1608,7 @@ In this schedule,—
 
 **Paua Bay** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the north-east coast of Mokonui (Big Moggy) Island (at 47°08.63′S and 167°24.58′E); then
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Mokonui (Big Moggy) Island (at 47°08.627′S and 167°24.559′E); then
 - (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°08.62′S and 167°24.61′E); then
 - (c) proceeding in a straight line in a southerly direction to a point on the mean high-water mark of a small unnamed island to the east of Mokonui (Big Moggy) Island (at 47°08.73′S and 167°24.59′E); then
 - (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the north-east coast of Mokonui (Big Moggy) Island (at 47°08.74′S and 167°24.56′E); then
@@ -1578,25 +1616,25 @@ In this schedule,—
 
 **Pikomamakau-iti (North Island)** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the south-east coast of North Island (at 46°49.07′S and 168°14.45′E); then
+- (a) commencing at a point on the mean high-water mark on the south-east coast of North Island (at 46°49.07′S and 168°14.421′E); then
 - (b) proceeding due east to a point offshore (at 46°49.07′S and 168°14.47′E); then
 - (c) proceeding in a straight line in a south-easterly direction to a point offshore (at 46°49.14′S and 168°14.53′E); then
 - (d) proceeding in a straight line in a south-westerly direction to a point offshore (at 46°49.16′S and 168°14.48′E); then
-- (e) proceeding in a straight line in a north-westerly direction to a point offshore (at 46°49.10′S and 168°14.41′E); then
-- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south-west coast of North Island (at 46°49.09′S and 168°14.41′E); then
+- (e) proceeding in a straight line in a north-westerly direction to a point offshore (at 46°49.161′S and 168°14.440′E); then
+- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south-west coast of North Island (at 46°49.111′S and 168°14.408′E); then
 - (g) proceeding in a south-easterly and then north-westerly direction along the mean high-water mark to the point of commencement
 
 **Poho a Tairea (Big Island)** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the east coast of Big Island (at 47°08.20′S and 167°31.89′E); then
+- (a) commencing at a point on the mean high-water mark on the east coast of Big Island (at 47°08.192′S and 167°31.862′E); then
 - (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°08.22′S and 167°31.90′E); then
-- (c) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°08.31′S and 167°31.65′E); then
-- (d) proceeding in a north-westerly direction to a point on the mean high-water mark of the south-east coast of Big Island (at 47°08.30′S and 167°31.64′E); then
+- (c) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°08.317′S and 167°31.658′E); then
+- (d) proceeding in a north-westerly direction to a point on the mean high-water mark of the south-east coast of Big Island (at 47°08.290′S and 167°31.630′E); then
 - (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
 
 **Poho a Tairea 2 (Big Island)** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark at the northernmost point of Big Island (at 47°08.10′S and 167°31.48′E); then
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Big Island (at 47°08.095′S and 167°31.440′E); then
 - (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°08.08′S and 167°31.76′E); then
 - (c) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north-east coast of Big Island (at 47°08.12′S and 167°31.80′E); then
 - (d) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement
@@ -1622,10 +1660,10 @@ In this schedule,—
 
 - (a) commencing at a point on the mean high-water mark on the north coast of Taukihepa (Big South Cape) Island (at 47°13.44′S and 167°25.70′E); then
 - (b) proceeding in a straight line in a northerly direction to a point on the mean high-water mark of Rerewhakaupoko (Solomon) Island (at 47°13.28′S and 167°25.74′E); then
-- (c) proceeding along the mean high-water mark in a generally easterly direction to a point on the south-east coast of Rerewhakaupoko (Solomon) Island (at 47°13.36′S and 167°26.31′E); then
+- (c) proceeding along the mean high-water mark in a generally easterly direction to a point on the south-east coast of Rerewhakaupoko (Solomon) Island (at 47°13.377′S and 167°26.315′E); then
 - (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north-east coast of Pukeweka Island (at 47°13.50′S and 167°26.36′E); then
-- (e) proceeding in a generally westerly and then easterly direction along the mean high-water mark to a point on the south-east coast of Pukeweka Island (at 47°13.51′S and 167°26.35′E); then
-- (f) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of Taukihepa (Big South Cape) Island (at 47°13.63′S and 167°26.25′E); then
+- (e) proceeding in a generally westerly and then easterly direction along the mean high-water mark to a point on the south-east coast of Pukeweka Island (at 47°13.512′S and 167°26.355′E); then
+- (f) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of Taukihepa (Big South Cape) Island (at 47°13.63′S and 167°26.236′E); then
 - (g) proceeding in a generally north-westerly direction along the mean high-water mark of Taukihepa (Big South Cape) Island to the point of commencement
 
 **Putauhinu Nuggets** means all New Zealand fisheries waters enclosed by a line—
@@ -1667,9 +1705,9 @@ In this schedule,—
 **Southern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
 
 - (a) commencing at a point on the mean high-water mark on the south coast of Putauhinu Island (at 47°13.29′S and 167°22.98′E); then
-- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the easternmost island of a small group to the south of Putauhinu Island (at 47°13.38′S and 167°22.74′E); then
-- (c) proceeding in a generally north-westerly then southerly direction along the mean high-water mark to a point on the west coast of the easternmost island (at 47°13.36′S and 167°22.71′E); then
-- (d) proceeding due west to a point on the mean high-water mark on the east coast of the central island of the group (at 47°13.36′S and 167°22.68′E); then
+- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the easternmost island of a small group to the south of Putauhinu Island (at 47°13.375′S and 167°22.731′E); then
+- (c) proceeding in a generally north-westerly then southerly direction along the mean high-water mark to a point on the west coast of the easternmost island (at 47°13.380′S and 167°22.71′E); then
+- (d) proceeding due west to a point on the mean high-water mark on the east coast of the central island of the group (at 47°13.380′S and 167°22.672′E); then
 - (e) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the north coast of the central island (at 47°13.30′S and 167°22.58′E); then
 - (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of Putauhinu Island (at 47°13.17′S and 167°22.63′E); then
 - (g) proceeding in a generally easterly direction along the mean high-water mark of Putauhinu Island to the point of commencement
@@ -1679,9 +1717,9 @@ In this schedule,—
 - (a) commencing at a point on the mean high-water mark on the southeast coast of Tamaitemioka Island (at 47°13.29′S and 167°19.84′E); then
 - (b) proceeding in a straight line in a south-easterly direction to a point 10 metres offshore from the unnamed island to the south-east of Tamaitemioka Island (at 47°13.31′S and 167°19.90′E); then
 - (c) proceeding in a generally south-easterly direction following a line 10 metres offshore from the mean high-water mark of the unnamed island to a point offshore (at 47°13.34′S and 167°19.91′E); then
-- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Pohowaitai Island (at 47°13.38′S and 167°19.80′E); then
-- (e) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the north-east coast of Pohowaitai Island (at 47°13.30′S and 167°19.72′E); then
-- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of Tamaitemioka Island (at 47°13.27′S and 167°19.74′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Pohowaitai Island (at 47°13.38′S and 167°19.789′E); then
+- (e) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the north-east coast of Pohowaitai Island (at 47°13.294′S and 167°19.723′E); then
+- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of Tamaitemioka Island (at 47°13.280′S and 167°19.734′E); then
 - (g) proceeding in a generally easterly and then northerly direction along the mean high-water mark of Tamaitemioka Island to the point of commencement
 
 **Tia (Entrance) Island** means all New Zealand fisheries waters enclosed by a line—
@@ -1694,20 +1732,20 @@ In this schedule,—
 
 **Timore (Chimneys) Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the south-west coast of Big Island (at 47°08.33′S and 167°31.26′E); then
-- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the south-east coast of Timore (Chimneys) Island (at 47°08.38′S and 167°31.07′E); then
+- (a) commencing at a point on the mean high-water mark on the south-west coast of Big Island (at 47°08.324′S and 167°31.270′E); then
+- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the south-east coast of Timore (Chimneys) Island (at 47°08.379′S and 167°31.055′E); then
 - (c) proceeding in a northerly and then westerly direction along the mean high-water mark to a point on the north coast of the Timore (Chimneys) Island (at 47°08.28′S and 167°31.05′E); then
-- (d) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of the unnamed island to the north of Timore (Chimneys) Island (at 47°08.24′S and 167°31.04′E); then
-- (e) proceeding in a north-easterly and then north-westerly direction along the mean high-water mark to a point on the north coast of the unnamed island (at 47°08.20’S and 167°31.03′E); then
+- (d) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of the unnamed island to the north of Timore (Chimneys) Island (at 47°08.226′S and 167°31.039′E); then
+- (e) proceeding in a north-easterly and then north-westerly direction along the mean high-water mark to a point on the north coast of the unnamed island (at 47°08.201′S and 167°31.036′E); then
 - (f) proceeding in a straight line in a northerly direction to a point offshore (at 47°08.17′S and 167°31.04′E); then
-- (g) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark of the most north-westerly point of Big Island (at 47°08.12′S and 167°31.31′E); then
+- (g) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark of the most north-westerly point of Big Island (at 47°08.122′S and 167°31.303′E); then
 - (h) proceeding in a generally southerly direction along the mean high-water mark to the point of commencement
 
 **Upokopotete (Potted Head)** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.60′S and 167°24.72′E); then
-- (b) proceeding due north to a point offshore (at 47°13.57′S and 167°24.72′E); then
-- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.57′S and 167°24.96′E); then
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.605′S and 167°24.72′E); then
+- (b) proceeding due north to a point offshore (at 47°13.577′S and 167°24.72′E); then
+- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.577′S and 167°24.96′E); then
 - (d) proceeding in a generally south-westerly then north-westerly direction along the mean high-water mark to the point of commencement
 
 **West Taukihepa** means all New Zealand fisheries waters enclosed by a line—
@@ -1720,11 +1758,61 @@ In this schedule,—
 
 **Wharepuaitaha Island** means all New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at a point on the mean high-water mark on the north west coast of Wharepuaitaha Island (at 47°06.88′S and 168°12.28′E); then
+- (a) commencing at a point on the mean high-water mark on the north west coast of Wharepuaitaha Island (at 47°06.910′S and 168°12.310′E); then
 - (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°06.83′S and 168°12.27′E); then
 - (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°06.82′S and 168°12.46′E); then
-- (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark on the north coast of Wharepuaitaha Island (at 47°06.87′S and 168°12.47′E); then
+- (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark on the north coast of Wharepuaitaha Island (at 47°06.891′S and 168°12.47′E); then
 - (e) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 **Betsy Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Betsy Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Betsy Island** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Eastern Putauhinu Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Herekopare (Te Marama) Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Herekopare (Te Marama) Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Herekopare (Te Marama) Island** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Hinekuha** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Hinekuha** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Horomanu Patu** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Horomanu Patu** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Horomanu Patu** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Kaimohu Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Kundy Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **North-eastern Putauhinu Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **North-western Putauhinu Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **North-western Putauhinu Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **North-western Putauhinu Island** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Paua Bay** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pikomamakau-iti (North Island)** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pikomamakau-iti (North Island)** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pikomamakau-iti (North Island)** paragraph (f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Poho a Tairea (Big Island)** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Poho a Tairea (Big Island)** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Poho a Tairea (Big Island)** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Poho a Tairea 2 (Big Island)** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pukeweka Island** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pukeweka Island** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Pukeweka Island** paragraph (f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Southern Putauhinu Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Southern Putauhinu Island** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Southern Putauhinu Island** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Tamaitemioka and Pohowaitai Islands** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Tamaitemioka and Pohowaitai Islands** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Tamaitemioka and Pohowaitai Islands** paragraph (f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Timore (Chimneys) Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Timore (Chimneys) Island** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Timore (Chimneys) Island** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Timore (Chimneys) Island** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Timore (Chimneys) Island** paragraph (g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Upokopotete (Potted Head)** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Upokopotete (Potted Head)** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Upokopotete (Potted Head)** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Wharepuaitaha Island** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Schedule 2 Part 1 **Wharepuaitaha Island** paragraph (d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+
+</details>
 
 <a id="DLM6533782"></a>
 
@@ -1819,6 +1907,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
+
 Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulations 16–18](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331935)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485917) (LI 2015/138)
@@ -1837,7 +1927,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564109) (SR 2008/279)
 
-Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310)
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007](../2007/310-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM974019) (SR 2007/310)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331309) (SR 2005/140)
 
