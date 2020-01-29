@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2019
+**Version as at:** 29 January 2020
 
 Silvia Cartwright, Governor-General
 
@@ -784,7 +784,13 @@ The operator, notified user, or master of a vessel used for tuna longline fishin
 Foreign-owned New Zealand fishing vessels that are squid jiggers must not fish in the following areas:
 
 - (a) the New Zealand territorial sea; and
-- (b) the area of Tasman Bay enclosed by a line commencing at a point at 40°19.04′S and 173°00.05′E; and then proceeding in a south-easterly direction to a point at 40°27.08′S and 174°00′E; and then proceeding in a south-westerly direction along the outer limits of the territorial sea of New Zealand to the first-mentioned point.
+- (b) the area of Tasman Bay enclosed by a line commencing at a point at 40°19.437′S and 173°00.875′E; and then proceeding in a south-easterly direction to a point at 40°27.645′S and 174°00′E; and then proceeding in a south-westerly direction along the outer limits of the territorial sea of New Zealand to the first-mentioned point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+
+</details>
 
 <a id="DLM77058"></a>
 
@@ -2754,6 +2760,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2018](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141217) (LI 2018/261)
 
