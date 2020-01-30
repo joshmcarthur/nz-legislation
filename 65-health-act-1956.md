@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 30 January 2020
 
 **Assent:** 25 October 1956
 
@@ -8950,6 +8950,8 @@ Mumps
 
 Non-seasonal influenza (capable of being transmitted between human beings)
 
+Novel coronavirus capable of causing severe respiratory illness
+
 Pertussis
 
 Plague
@@ -8980,6 +8982,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 30 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306888) of the Infectious and Notifiable Diseases Order 2020 (LI 2020/1).
 - Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Schedule 1 Part 1 Section B: amended, on 5 September 2014, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248506) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
@@ -9713,6 +9716,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Infectious and Notifiable Diseases Order 2020](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306883) (LI 2020/1)
 
 [Health (Drinking Water) Amendment Act 2019](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53607) (2019 No 41)
 
