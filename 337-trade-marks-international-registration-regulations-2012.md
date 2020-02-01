@@ -10,9 +10,9 @@ gazetted: "2012-11-08"
 
 # Trade Marks (International Registration) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2020-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2019
+**Version as at:** 1 February 2020
 
 Jerry Mateparae, Governor-General
 
@@ -59,7 +59,13 @@ For the purpose of these regulations, the [Trade Marks Regulations](../2003/187-
 - (a) these regulations provide otherwise; or
 - (b) any provision of the [Trade Marks Regulations](../2003/187-trade-marks-regulations-2003.md#DLM200880) or the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) is inconsistent with—
   - (i) the Madrid Protocol; or
-  - (ii) the Common Regulations.
+  - (ii) the Madrid Protocol Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(b)(ii): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 <a id="DLM4859308"></a>
 
@@ -77,8 +83,6 @@ In these regulations, unless the context otherwise requires,—
 **case management facility** means the case management facility that may be accessed through the Commissioner’s website or web services
 
 **Commissioner** means the Commissioner of Trade Marks, and includes an Assistant Commissioner of Trade Marks
-
-**Common Regulations** means the regulations adopted under Article 10 of the Madrid Protocol, with effect from 1 April 1996, as replaced, revised, or amended from time to time
 
 **date of publication** means the date that the particulars of the international registration designating New Zealand were published in accordance with [regulation 15](#DLM4859362)
 
@@ -100,6 +104,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Madrid Protocol** means the Protocol Relating to the Madrid Agreement Concerning the International Registration of Marks, adopted at Madrid on 27 June 1989, as amended from time to time
 
+**Madrid Protocol Regulations** means the regulations adopted under Article 10 of the Madrid Protocol, with effect from 1 April 1996, as replaced, revised, or amended from time to time (previously known as the Common Regulations)
+
 **protected international trade mark (New Zealand)** or **protected trade mark** means a trade mark that is protected by virtue of regulations 19 and 20, and **protection** and **protected** have a corresponding meaning
 
 **register** means the register of trade marks kept under [section 181](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165221) of the Act
@@ -109,7 +115,9 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5 **address for service**: inserted, on 5 April 2018, by [regulation 7](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11810) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+- Regulation 5 **Common Regulations**: revoked, on 1 February 2020, by [regulation 4(1)](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154886) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 - Regulation 5 **International Bureau**: amended, on 21 March 2019, by [regulation 4(2)](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154886) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+- Regulation 5 **Madrid Protocol Regulations**: inserted, on 1 February 2020, by [regulation 4(3)](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154886) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 
 </details>
 
@@ -207,7 +215,7 @@ At the request of a holder of a protected international trade mark (New Zealand)
 
 (1) [Section 36](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164497) of the Act entitles the holder of an international registration designating New Zealand to the registration of his or her trade mark in priority to other applicants.
 
-(2) The manner of claiming the priority conferred under [section 36](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164497) of the Act must be determined in accordance with the Madrid Protocol and the Common Regulations.
+(2) The manner of claiming the priority conferred under [section 36](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164497) of the Act must be determined in accordance with the Madrid Protocol and the Madrid Protocol Regulations.
 
 (3) The date on which the holder is entitled to priority is—
 
@@ -215,6 +223,12 @@ At the request of a holder of a protected international trade mark (New Zealand)
 - (b) the date on which a request for extension of protection to New Zealand is recorded in the international register, in the case where the request is made subsequent to the international registration.
 
 Trade Marks (International Registration) Rules 2000 r 10 (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 <a id="DLM4859358"></a>
 
@@ -332,7 +346,7 @@ Trade Marks (International Registration) Rules 2000 r 13(1), (2), (10) (Singapor
 
 (2) If there is any likelihood that notice of opposition may be filed after the expiry of the period of 18 months, the Commissioner must inform the International Bureau accordingly.
 
-(3) A notification of refusal must set out the matters required by Article 5 of the Madrid Protocol and rule 17 of the Common Regulations.
+(3) A notification of refusal must set out the matters required by Article 5 of the Madrid Protocol and rule 17 of the Madrid Protocol Regulations.
 
 (4) The Commissioner must notify the International Bureau after any final decision is made if—
 
@@ -346,6 +360,12 @@ Trade Marks (International Registration) Rules 2000 r 13(1), (2), (10) (Singapor
 - (c) the proceedings relating to the refusal are discontinued or abandoned.
 
 Trade Marks (International Registration) Rules 2000 r 16 (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(3): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 ### Protection
 
@@ -697,7 +717,7 @@ If the Commissioner is satisfied that the requirements of [regulation 7](#DLM485
 
 (2) If there is any likelihood that a notice of opposition may be filed after the expiry of 18 months, the Commissioner must inform the International Bureau accordingly.
 
-(3) A notification of refusal must set out the matters required by Article 5 of the Madrid Protocol and rule 17 of the Common Regulations.
+(3) A notification of refusal must set out the matters required by Article 5 of the Madrid Protocol and rule 17 of the Madrid Protocol Regulations.
 
 (4) The Commissioner must notify the International Bureau after any final decision is made if—
 
@@ -713,6 +733,7 @@ If the Commissioner is satisfied that the requirements of [regulation 7](#DLM485
 <details><summary>Amendment history</summary>
 
 - Regulation 20O: inserted, on 21 March 2019, by [regulation 11](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154923) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+- Regulation 20O(3): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 
 </details>
 
@@ -880,7 +901,7 @@ Trade Marks (International Registration) Rules 2000 r 25 (Singapore)
 (5) The Commissioner must,—
 
 - (a) on the application of the holder of the protected trade mark or international registration, note in the register that the international registration replaces the registered trade mark in relation to the goods or services in respect of which the registered trade mark was registered; and
-- (b) notify the International Bureau in accordance with rule 21 of the Common Regulations.
+- (b) notify the International Bureau in accordance with rule 21 of the Madrid Protocol Regulations.
 
 (6) An application under subclause (5) must include the following information:
 
@@ -893,6 +914,7 @@ Trade Marks (International Registration) Rules 2000 r 25 (Singapore)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(5)(b): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 - Regulation 30(5)(b): amended, on 21 March 2019, by [regulation 12](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154924) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 
 </details>
@@ -919,7 +941,13 @@ This Part makes provision for applications for international registration of tra
 - (b) be domiciled in New Zealand; or
 - (c) have a real and effective industrial or commercial establishment in New Zealand.
 
-(3) Two or more persons may jointly apply for international registration of a trade mark as allowed by rule 8 of the Common Regulations.
+(3) Two or more persons may jointly apply for international registration of a trade mark as allowed by rule 8 of the Madrid Protocol Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 <a id="DLM4859397"></a>
 
@@ -975,7 +1003,7 @@ After submitting an application for international registration, the Commissioner
 
 (2) Judicial notice must be taken of the following:
 
-- (a) the Madrid Protocol and the Common Regulations; and
+- (a) the Madrid Protocol and the Madrid Protocol Regulations; and
 - (b) a copy of an entry in the International Register issued by the International Bureau; and
 - (c) a copy of the periodical gazette published by the International Bureau.
 
@@ -984,6 +1012,12 @@ After submitting an application for international registration, the Commissioner
 (4) Evidence of any instrument issued by the International Bureau or any entry in or extract from that instrument may be given in any legal proceedings by production of a copy, and any document purporting to be such a copy must be received in evidence.
 
 (5) In this regulation, **legal proceedings** includes proceedings before the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(2)(a): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 <a id="DLM4859404"></a>
 
@@ -995,7 +1029,13 @@ Any act required or authorised by these regulations to be done by or to a person
 
 #### 39 Communication of information to International Bureau
 
-Despite any enactment or rule of law, the Commissioner may communicate to the International Bureau any information that New Zealand is required to communicate by virtue of these regulations or pursuant to the Madrid Protocol or the Common Regulations.
+Despite any enactment or rule of law, the Commissioner may communicate to the International Bureau any information that New Zealand is required to communicate by virtue of these regulations or pursuant to the Madrid Protocol or the Madrid Protocol Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
