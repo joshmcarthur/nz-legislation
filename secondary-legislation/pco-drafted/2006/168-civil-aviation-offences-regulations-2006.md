@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2016-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2020-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2016
+**Version as at:** 1 February 2020
 
 Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -243,7 +243,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 43.55 | Responsibilities for recording of overhaul. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 43.59 | Responsibilities of person inspecting radio station. | 1,250 |  | 500 |  |
 | Rule 43.61 | Responsibilities of person inspecting altimeter system. | 1,250 |  | 500 |  |
-| Rule 43.63 | Responsibilities of person inspecting SSR transponder. | 1,250 |  | 500 |  |
+| Rule 43.63 | Responsibilities of person inspecting surveillance transponder. | 1,250 |  | 500 |  |
 | Rule 43.65 | Responsibilities of person inspecting emergency locator transmitter. | 1,250 |  | 500 |  |
 | Rule 43.67 | Requirements of person conducting non-destructive test. | 1,250 |  | 500 |  |
 | Rule 43.69 | Recording requirements of person performing maintenance. | 1,250 |  | 500 |  |
@@ -314,6 +314,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 61.157 | Responsibilities of private pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
 | Rule 61.205(b) | Holder of commercial pilot licence must not act as pilot-in-command or co-pilot of aircraft at night unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.207 | Responsibilities of commercial pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
+|  |  |  |  |  |  |
 | Rule 61.257 | Responsibilities of airline transport pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
 | Rule 61.305(b) | Holder of Category E flight instructor rating must not exercise specified privileges unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.305(f) | Holder of Category D flight instructor rating must not give instrument flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
@@ -329,9 +330,11 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 61.307(c) | Holder of Category A, B, C, or D flight instructor rating must not give IFR cross-country navigation instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.307(d) | Holder of Category B or C flight instructor rating must not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.307(e) | Holder of Category A or E flight instructor rating must not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.311 | Flight instructor fails to consider whether Director has issued requirements in a notice under Subpart I, or fails to apply and test additional training required, before issuing rating or authorising student pilot to fly aircraft solo. | 5,000 |  | 1,000 |  |
 | Rule 61.357(b) | Holder of recreational pilot licence must not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
 | Rule 61.359 | Holder of recreational pilot licence must not exercise privileges of licence if licence holder is aware of or has reasonable grounds to suspect change in medical condition. | 5,000 |  | 1,000 |  |
 | Rule 61.361 | Responsibility of recreational pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
+| Rule 61.365(c) | Person specified in prescribed notice must comply with requirement in notice. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 61.557(a) | Holder of aerobatic flight rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.607(a) | Holder of glider tow rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.657(a) | Holder of parachute-drop rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
@@ -345,6 +348,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 61.757(a) | Holder of pilot chemical rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.807(a) | Holder of instrument rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.907(a) | Holder of flight examiner rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.911 | Flight instructor fails to consider whether Director has issued requirements in notice under Subpart I, or fails to apply and test additional training required, before issuing rating. | 5,000 |  | 1,000 |  |
 | **Part 63** | **Flight engineer licences and ratings** |  |  |  |  |
 | Rule 63.3(a), (b), and (c) | Person acting as flight engineer must hold prescribed licence. | 5,000 |  |  |  |
 | Rule 63.3(d) | Person acting as flight engineer must hold prescribed aircraft type rating. | 2,500 |  | 1,000 |  |
@@ -501,10 +505,16 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.246(b) | Responsibilities of aircraft operator: keeping current copy of RNP operations manual. | 1,250 | 7,500 | 500 | 3,500 |
 | Rule 91.246(g) | Responsibilities of pilot-in-command: operating aircraft in or entering RNP designated airspace. | 1,250 |  | 500 |  |
 | Rule 91.247(a) | Responsibilities of pilot-in-command for operating aircraft in transponder-mandatory airspace. | 2,500 |  | 1,000 |  |
-| Rule 91.247(b) | Responsibilities of aircraft operator: use of Mode S transponder equipment. | 2,500 |  | 1,000 |  |
-| Rule 91.247(c) | Responsibilities of pilot-in-command to request ATC authorisation to operate aircraft without transponder. | 2,500 |  | 1,000 |  |
+| Rule 91.247(b) | Responsibilities of pilot-in-command to operate transponder to transmit ADS-B data in prescribed circumstance. | 2,500 |  | 1,000 |  |
+| Rule 91.247(c) | Responsibilities of pilot-in-command to set transponder SSR code as prescribed. | 2,500 |  | 1,000 |  |
+| Rule 91.247(d) | Responsibility of pilot-in-command regarding use of Mode S transponder in prescribed circumstance. | 2,500 |  | 1,000 |  |
+| Rule 91.247(e) | Responsibility of pilot-in-command to obtain ATC authorisation to operate aircraft without transponder in prescribed circumstance. | 2,500 |  | 1,000 |  |
+| Rule 91.247(f) | Responsibility of pilot-in-command in prescribed airspace to immediately advise ATC unit of failure of transponder equipment. | 2,500 |  | 1,000 |  |
 | Rule 91.249(a) | Responsibilities of pilot-in-command: use of aircraft radiotelephony callsigns. | 2,500 |  | 1,000 |  |
 | Rule 91.251 | Person must not tamper with operation of prescribed time-in-service recorder. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.255(a) | Person must not operate aircraft in prescribed airspace unless aircraft is equipped with prescribed ADS-B system. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.257A(1) | Person operating aircraft in prescribed airspace must not allow transmission of non-compliant or misleading data. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.257A(2) | Person operating aircraft in prescribed airspace must not use 978 MHz Universal Access Transceiver to transmit data. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.301(a) | Responsibilities of pilot-in-command operating aircraft under VFR. | 5,000 |  | 2,000 |  |
 | Rule 91.301(b) | Responsibilities of pilot-in-command: taking off and landing aircraft, or flying in vicinity of aerodrome, under VFR. | 5,000 |  | 2,000 |  |
 | Rule 91.305(a) | Responsibilities of pilot-in-command: fuel for aeroplane under VFR. | 5,000 |  | 2,000 |  |
@@ -524,6 +534,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.409(a) | Responsibilities of pilot-in-command to adhere to IFR flight plan. | 5,000 |  | 2,000 |  |
 | Rule 91.409(b) | Responsibilities of pilot-in-command of aircraft operating under IFR not to deviate from route. | 5,000 |  | 2,000 |  |
 | Rule 91.411 | Responsibilities of pilot-in-command: inadvertent departure from flight plan of aircraft operating under IFR. | 1,250 |  | 500 |  |
+| Rule 91.411A(b) | Responsibility of operator to inform ATS unit of prescribed information, once aware of in-flight emergency. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.413(a) | Responsibilities of pilot-in-command of aircraft operating under IFR: instrument approaches to aerodromes. | 5,000 |  |  |  |
 | Rule 91.413(b) | Responsibilities of pilot-in-command of aircraft operating under IFR: authorised DA, DH, or MDA. | 5,000 |  |  |  |
 | Rule 91.413(c) | Responsibilities of pilot-in-command of aircraft operating under IFR: limitations on aircraft operating below DA, DH, or MDA. | 5,000 |  |  |  |
@@ -547,8 +558,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.431(a) | Responsibilities of pilot-in-command to notify ATS of malfunction of telecommunications facility while operating aircraft under IFR flight. | 2,500 |  | 1,000 |  |
 | Rule 91.501 | Responsibilities of aircraft operator: general instrument and equipment requirements. | 5,000 | 30,000 |  |  |
 | Rule 91.503 | Responsibilities of aircraft operator for location of instruments and equipment. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 91.529(a) | Responsibilities of aircraft operator for emergency locator transmitter. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.529(f) | Responsibility of holder of certificate of registration for New Zealand registered aircraft regarding coding and notifying details of ELT, EPIRB, and PLB. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 91.529(a) | Responsibilities of New Zealand registered aircraft emergency location system (AELS). | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.529(f) | Responsibility of holder of certificate of registration for New Zealand registered aircraft regarding coding and notifying details of AELS, ELT, EPIRB, and PLB. | 10,000 | 50,000 | 2,000 | 12,000 |
 | Rule 91.529(g) | Responsibility of person operating a foreign aircraft in New Zealand regarding coding of ELT. | 10,000 | 50,000 | 2,000 | 12,000 |
 | Rule 91.602(a) | Person must not operate aircraft unless requirements of prescribed rules are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.603 | Responsibilities of aircraft operator for general maintenance. | 5,000 | 30,000 |  |  |
@@ -851,7 +862,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 115.211(a) | Holder of an adventure aviation operator certificate must, for each adventure aviation operation, ensure that operational safety checklist covering operational procedures and emergency procedures is available to every flight crew member. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 115.211(c) | Person performing an adventure aviation operation must perform an operational safety check of aircraft and all associated equipment in accordance with operational safety checklist before each flight. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 115.213 | Holder of an adventure aviation operator certificate must ensure that for each adventure aviation operation conducted under authority of the certificate appropriate information is available to pilot-in-command for the prescribed purposes. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 115.215 | Holder of an adventure aviation operator certificate must ensure that a person does not manipulate the flight controls of an aircraft performing an adventure aviation operation except as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 115.215(a) | Holder of adventure aviation operator certificate must not allow passenger to manipulate flight controls except in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.217(a) | Person performing an adventure aviation operation must not operate an aircraft over water if flight distance to shore is more than the gliding distance for the aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.217(b) | Person performing an adventure aviation operation in a hot air balloon must not plan to operate the balloon over any lake or sea and must equip the balloon with prescribed safety equipment in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.217(c) | Person performing an adventure aviation operation in an amphibious aircraft must not take-off from, or land on, water unless aircraft is equipped with prescribed safety equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -912,7 +923,6 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 115.607 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a glider must not assign a person to act as the pilot-in-command of the glider used in the operation unless the person complies with the prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.609 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a glider must not tow a glider in flight unless the prescribed requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.611 | Person conducting an adventure aviation operation using a glider must not fly in the IMC. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 115.613(c) | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a glider must not allow a passenger to manipulate the flight controls of the glider except as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.651 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider or paraglider must ensure that each hang glider or paraglider used in the operation meets the prescribed standards. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.653 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider or paraglider must ensure that each hang glider or paraglider used in the operation is equipped with the prescribed equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.655 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider or paraglider must ensure that each hang glider or paraglider used in the operation has a current warrant of fitness and is maintained under the prescribed maintenance programme. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -922,13 +932,11 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 115.661(2) | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider or paraglider must ensure that hang glider or paraglider flight manual or manufacturer's operating instructions are available to the pilot-in-command prior to flight. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.663 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider or paraglider must ensure that each passenger wears the prescribed protective device and appropriate clothing. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.665 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a hang glider must not tow the hang glider in flight unless the prescribed requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 115.667 | Holder of an adventure aviation operator certificate using a hang glider or paraglider must not allow a passenger to manipulate the flight controls of the hang glider or paraglider except as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.751(1) | Holder of an adventure aviation operator certificate conducting a special aircraft operation must ensure that each aircraft used in the operation has the prescribed current airworthiness certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.751(2) | Holder of an adventure aviation operator certificate conducting a special aircraft operation must ensure that the flight manual for the aircraft used in the operation permits the type of manoeuvres intended to be performed during the operation. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.753 | Holder of an adventure aviation operator certificate conducting a special aircraft operation must ensure that the aircraft used in the operation is equipped with the prescribed equipment and instruments. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.755 | Holder of an adventure aviation operator certificate conducting a special aircraft operation must ensure that each aircraft used in the operation is maintained under the prescribed maintenance programme and has the prescribed review of airworthiness. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.757 | Holder of an adventure aviation operator certificate conducting a special aircraft operation must not assign a person to act as the pilot-in-command of the aircraft used in the operation unless the person meets the prescribed qualification and experience requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 115.759(c) | Holder of an adventure aviation operator certificate must not conduct a simulated military operation under the authority of the certificate that allows a passenger to manipulate the flight controls except as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.801 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a microlight aircraft must ensure that each aircraft used in the operation has current prescribed flight permit and conforms with the prescribed type design standards. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.803 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a microlight aircraft must ensure that each aircraft used in the operation is equipped with the prescribed equipment and instruments. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.805 | Holder of an adventure aviation operator certificate conducting an adventure aviation operation using a microlight aircraft must ensure that each aircraft used in the operation is maintained and inspected as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1022,6 +1030,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.157(a) | Pilot-in-command must not commence an air operation under IFR unless current meteorological reports indicate conditions will meet prescribed requirements. | 5,000 |  | 2,000 |  |
 | Rule 121.157(b) | Pilot-in-command must not commence an air operation under IFR unless alternate aerodrome is available that meets ceiling and visibility requirements. | 2,500 |  | 1,000 |  |
 | Rule 121.159(a) | Pilot-in-command may not continue instrument approach if visibility at aerodrome less than prescribed minima. | 5,000 |  | 2,000 |  |
+| Rule 121.159A(a) | Holder of air operator certificate must ensure pilot-in-command complies with prescribed aerodrome operating minima. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.159A(c) | Pilot-in-command operating under prescribed increased aerodrome operating minima must comply with specified requirements. | 2,500 |  | 1,000 |  |
 | Rule 121.161 | Person performing air operation under IFR must ensure departure limitations are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.163(a) | Holder of air operator certificate using lower take-off minima must ensure operation is conducted in accordance with reduced minima take-off procedure. | 5,000 | 30,000 | 2,000 | 6,000 |
 | Rule 121.165(a) | Holder of an air operator certificate must not operate piston engine aeroplane beyond prescribed route limitations. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1041,8 +1051,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.217(a) | Holder of air operator certificate must ensure aeroplanes with 3 or more engines are within 90 minutes of suitable aerodrome at which prescribed requirements at expected landing weight are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.219 | Responsibilities of air operator certificate holder for landing-climb and approach weight of aeroplane. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.221(a) | Responsibilities of air operator certificate holder to ensure landing weight at estimated arrival time does not exceed that specified in aeroplane flight manual. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.221(b) | Responsibilities of air operator certificate holder to ensure landing weight of aeroplane at estimated arrival time allows full-stop on dry runway within prescribed landing distance. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.223(a) | Holder of air operator certificate must ensure landing distance meets minimum landing distance for wet or contaminated runways. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.221(b) | Responsibility of air operator certificate holder to use specified process to calculate landing distance for aeroplane on runway. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.303(a) | Holder of air operator certificate must establish weights of goods, passengers, crew, and baggage in accordance with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.305 | Responsibilities of air operator certificate holder to ensure aeroplane load limitations are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.307 | Holder of air operator certificate must ensure that load manifest is completed with prescribed details prior to each air operation and certified by pilot-in-command. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1216,6 +1225,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.157(a) | Pilot-in-command must not commence air operation under IFR unless current meteorological reports indicate the matters prescribed. | 5,000 |  | 2,000 |  |
 | Rule 125.157(b) | Pilot-in-command must not commence air operation under IFR unless flight plan complies with prescribed alternate aerodrome requirements. | 2,500 |  | 1,000 |  |
 | Rule 125.159(a) | Pilot-in-command may not continue instrument approach if current meteorological information indicates visibility is less than prescribed minima. | 5,000 |  | 2,000 |  |
+| Rule 125.159A(a) | Holder of air operator certificate must ensure pilot-in-command complies with prescribed aerodrome operating minima. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.159A(c) | Pilot-in-command operating under prescribed increased aerodrome operating minima must comply with specified requirements. | 2,500 |  | 1,000 |  |
 | Rule 125.161 | Person performing air transport operation: IFR departure limitations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.163(a) | Holder of air operator certificate must ensure operation conducted in accordance with exposition if multi-engined aeroplane used at lower than prescribed take-off minima. | 5,000 | 30,000 | 2,000 | 6,000 |
 | Rule 125.165(a) | Pilot-in-command must conduct IFR air operations on prescribed routes. | 2,500 |  | 1,000 |  |
@@ -1237,8 +1248,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.229(a) | Holder of air operator certificate must ensure take-off weight does not exceed maximum take-off weight specified in aeroplane flight manual. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.231(a) | Holder of air operator certificate must ensure aeroplane in prescribed conditions clears obstacles vertically in net take-off flight path in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.233(a) | Holder of air operator certificate must ensure landing weight for estimated time of landing will not exceed that specified in aeroplane flight manual. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.233(b) | Responsibilities of air operator certificate holder to ensure that landing weight in prescribed conditions allows full-stop landing. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.235 | Holder of air operator certificate must ensure landing distance on wet or contaminated runways meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.233(b) | Responsibility of air operator certificate holder to use specified process to calculate landing distance for aeroplane on runway. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.303(a) | Holder of air operator certificate must establish weights of goods, passengers, crew, and baggage in accordance with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.305 | Holder of air operator certificate must ensure aircraft load limitations are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.307 | Holder of air operator certificate must ensure load manifest completed and certified. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1326,6 +1336,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 129.103(g) | Holder of foreign air operator certificate must make amendments to exposition considered necessary by Director. | 5,000 | 30,000 |  |  |
 | Rule 129.105 | Holder of foreign air operator certificate must ensure prescribed aircraft equipped with ACAS II. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 129.107 | Responsibility of holder of foreign air operator certificate conducting foreign air transport operation regarding use of runway within New Zealand to ensure provision of appropriate runway end safety area. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 129.107A(a) | Holder of air operator certificate must ensure pilot-in-command complies with prescribed aerodrome operating minima. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 129.107A(c) | Pilot-in-command operating under prescribed increased aerodrome operating minima must comply with specified requirements. | 2,500 |  | 1,000 |  |
 | Rule 129.109(b) | Responsibility of holder of foreign air operator certificate to equip aeroplane with emergency locator transmitter as prescribed. | 10,000 | 50,000 | 2,000 | 12,000 |
 | **Part 133** | **Helicopter external load operations** |  |  |  |  |
 | Rule 133.5(a) | Pilot-in-command performing helicopter external load operations must hold prescribed licence. | 5,000 |  | 2,000 |  |
@@ -1410,6 +1422,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.155(f) | Pilot-in-command may not perform air operation carrying passengers under VFR in single engine aircraft above more than scattered cloud. | 5,000 |  | 2,000 |  |
 | Rule 135.157 | Pilot-in-command performing air operation may not commence IFR flight unless current meteorological reports indicate conditions will meet prescribed requirements. | 5,000 |  | 2,000 |  |
 | Rule 135.159(a) | Pilot-in-command may not continue instrument approach if current meteorological information indicates visibility is less than prescribed minima. | 5,000 |  | 2,000 |  |
+| Rule 135.159A(a) | Holder of air operator certificate must ensure pilot-in-command complies with prescribed aerodrome operating minima. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.159A(c) | Pilot-in-command operating under prescribed increased aerodrome operating minima must comply with specified requirements. | 2,500 |  | 1,000 |  |
 | Rule 135.161 | Person performing air transport operations: IFR departure limitations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.163(b) | Air operator certificate holder must ensure reduced minima take-off requirements are met. | 5,000 | 30,000 | 2,000 | 6,000 |
 | Rule 135.165(a) | Pilot-in-command must conduct IFR air transport operations on prescribed routes. | 2,500 |  | 1,000 |  |
@@ -1432,8 +1446,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.229(a) | Holder of air operator certificate must ensure take-off weight does not exceed maximum take-off weight specified in aeroplane flight manual. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.231(a) | Holder of air operator certificate must ensure aeroplane in prescribed conditions clears obstacles vertically in net take-off flight path in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.233(a) | Holder of air operator certificate must ensure landing weight for estimated time of landing will not exceed that specified in aeroplane flight manual. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.233(b) | Holder of air operator certificate must ensure landing weight for estimated time of landing allows full-stop landing in prescribed conditions. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.235 | Holder of air operator certificate must ensure available landing distance at estimated time of arrival on wet or contaminated runways meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.233(b) | Responsibility of air operator certificate holder to use specified process to calculate landing distance for aeroplane on runway. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.303(a) | Holder of air operator certificate must establish weights of passengers, crew, goods and baggage in accordance with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.305(a) | Holder of air operator certificate must ensure aircraft load limitations are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.305(b) | Pilot-in-command must assess prescribed information before taking-off on air operation. | 2,500 |  | 1,000 |  |
@@ -1851,6 +1864,9 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 February 2020, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/305-civil-aviation-offences-amendment-regulations-2019.md) of the Civil Aviation (Offences) Amendment Regulations 2019 (LI 2019/305).
+- Schedule 1: amended, on 1 February 2020, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/305-civil-aviation-offences-amendment-regulations-2019.md) of the Civil Aviation (Offences) Amendment Regulations 2019 (LI 2019/305).
+- Schedule 1: amended, on 1 February 2020, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/305-civil-aviation-offences-amendment-regulations-2019.md) of the Civil Aviation (Offences) Amendment Regulations 2019 (LI 2019/305).
 - Schedule 1: amended, on 15 April 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) of the Civil Aviation (Offences) Amendment Regulations 2016 (LI 2016/46).
 - Schedule 1: amended, on 15 April 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) of the Civil Aviation (Offences) Amendment Regulations 2016 (LI 2016/46).
 - Schedule 1: amended, on 1 February 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) of the Civil Aviation (Offences) Amendment Regulations (No 2) 2015 (LI 2015/308).
@@ -2019,7 +2035,7 @@ The infringement fee may be paid (not later than 14 days after service of this n
 
 Cheques or money orders should be made payable to the Civil Aviation Authority of New Zealand and should be crossed and marked “Not transferable”. An official receipt will be issued following payment.
 
-If this notice has been served on you on arrival at a port that has been approved under the Biosecurity Act 1993 for an offence on an international flight, you may choose to pay the infringement fee immediately. Payment may be made at the MAF Collections Booth located in the arrivals area of the International Terminal Building in New Zealand currency, or by EFTPOS or approved credit cards. An official receipt will be issued following payment.
+If this notice has been served on you on arrival at a port that has been approved under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) for an offence on an international flight, you may choose to pay the infringement fee immediately. Payment may be made at the MAF Collections Booth located in the arrivals area of the International Terminal Building in New Zealand currency, or by EFTPOS or approved credit cards. An official receipt will be issued following payment.
 
 **Important**: The notes below set out important information.
 
@@ -2030,7 +2046,7 @@ If this notice has been served on you on arrival at a port that has been approve
 You have a defence against any proceedings for the offence alleged in this notice if you can prove that the infringement fee has been paid to the enforcement authority, either—
 
 - (a) at the address for payment shown on the front of this notice before, or within 14 days after, you have been served with this notice; or
-- (b) by immediate payment (if you were served with this notice at a port that has been approved under the Biosecurity Act 1993 for an offence on an international flight).
+- (b) by immediate payment (if you were served with this notice at a port that has been approved under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) for an offence on an international flight).
 
 **Note**: Late payment, or payment at any other address, will not be a defence.
 
@@ -2149,6 +2165,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Civil Aviation (Offences) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/305-civil-aviation-offences-amendment-regulations-2019.md) (LI 2019/305)
+
 [Civil Aviation (Offences) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) (LI 2016/46)
 
 [Civil Aviation (Offences) Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) (LI 2015/308)
@@ -2165,4 +2183,4 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 
 [Civil Aviation (Offences) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) (SR 2010/263)
 
-Civil Aviation (Offences) Amendment Regulations 2006 (SR 2006/243)
+[Civil Aviation (Offences) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) (SR 2006/243)
