@@ -10,9 +10,9 @@ gazetted: "1955-03-24"
 
 # Wildlife Regulations 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/28/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 3 February 2020
 
 C W M Norrie, Governor-General
 
@@ -48,7 +48,7 @@ Pursuant to the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-195
 
 #### 2 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813)
 
@@ -60,15 +60,18 @@ In these regulations, unless the context otherwise requires,—
 
 Expressions defined in the Act have the meanings so defined.
 
+(2) The descriptions in the second column of [Schedule 5](#LMS309843) are an indication of the content of the provisions they describe and are not intended to be used in the interpretation of those provisions.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2 heading: inserted, on 14 March 1996, by regulation 2 of the Wildlife Regulations 1995, Amendment No 12 (SR 1996/12).
-- Regulation 2 **adult**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
-- Regulation 2 **child**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
-- Regulation 2 **fish and game region**: inserted, on 14 March 1996, by regulation 2(1) of the Wildlife Regulations 1955, Amendment No 12 (SR 1996/12).
-- Regulation 2 **junior**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
-- Regulation 2 **licence**: inserted, on 1 October 1997, by [regulation 2(1)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
-- Regulation 2 **young adult**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(1) **adult**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(1) **child**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(1) **fish and game region**: inserted, on 14 March 1996, by regulation 2(1) of the Wildlife Regulations 1955, Amendment No 12 (SR 1996/12).
+- Regulation 2(1) **junior**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(1) **licence**: inserted, on 1 October 1997, by [regulation 2(1)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(1) **young adult**: revoked, on 1 October 1997, by [regulation 2(2)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238854) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+- Regulation 2(2): inserted, on 3 February 2020, by [regulation 99](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS274529) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -269,45 +272,68 @@ Subject to the provisions of section 109(2) of the Public Revenues Act 1953, all
 
 (3) Every person using artificial decoys shall prevent any of them coming within 50 metres of any other artificial decoys already set out by any other person in conformity with subclauses (1) and (2).
 
+(4) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 18 heading: inserted, on 13 December 1971, by regulation 2 of the Wildlife Regulations 1955, Amendment No 5 (SR 1971/270).
 - Regulation 18(2): amended, on 19 January 1973, by regulation 4(1)(a) of the Wildlife Regulations 1955, Amendment No 7 (SR 1973/3).
 - Regulation 18(3): amended, on 19 January 1973, by regulation 4(1)(a) of the Wildlife Regulations 1955, Amendment No 7 (SR 1973/3).
 - Regulation 18(3): amended, on 13 December 1971, by regulation 2 of the Wildlife Regulations 1955, Amendment No 5 (SR 1971/270).
+- Regulation 18(4): inserted, on 3 February 2020, by [regulation 100](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190065) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
 <a id="DLM8901"></a>
 
-#### 18A
+#### 18A Shot size
 
-No person shall use with any shotgun used for the purpose of hunting or killing of game any cartridge containing any shot greater in size than size BB.
+(1) No person shall use with any shotgun used for the purpose of hunting or killing of game any cartridge containing any shot greater in size than size BB.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18A: inserted, on 2 May 1962, by regulation 4 of the Wildlife Regulations 1955, Amendment No 1 (SR 1962/55).
+- Regulation 18A heading: inserted, on 3 February 2020, by [regulation 101(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190066) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 18A(2): inserted, on 3 February 2020, by [regulation 101(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190066) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
 <a id="DLM8903"></a>
 
-#### 19
+#### 19 Claiming of stands
 
-No person shall hunt or kill game while occupying any stand, hide, shelter, maimai, mudhole, loo, louvre, or position (hereinafter referred to as a stand) which has been duly claimed by any other licence holder in accordance with the following provisions:
+(1) A licence holder may claim a stand by planting on it a stake with a board or label attached that identifies—
 
-- (a) a stand may be claimed by planting thereon, subsequent to such time on such day as is decided by the society, of a stake having either a board or identifying label attached having plainly marked thereon the name and address of the claimant and the number of his or her licence and such additional tag or marker (if any) containing such other particulars as is decided by the society:
-- (b) no person shall claim more than 1 stand:
-- (c) no stand shall be claimed within 90 metres of a stand which has already been duly claimed by any other person, except with the consent of the last mentioned person:
+- (a) the name of the claimant; and
+- (b) the number of their licence; and
+- (c) any other tags or markers containing other particulars as required by a notice issued by the Minister under [sections 15 to 17](../../../act/public/1953/31-wildlife-act-1953.md#DLM277289) of the Act.
 
-provided that any stand not occupied by the claimant within 1 hour after the opening hour of shooting in that district as prescribed by the Minister's notification may be occupied on that day by any other licence holder:
+(2) A licence holder must not claim a stand within 90 metres of a stand that has already been claimed without the consent of the person who claimed it.
 
-provided further that nothing in this regulation shall be deemed to affect in any way whatsoever the rights of the occupier of the land as defined in [section 19(4)](../../../act/public/1953/31-wildlife-act-1953.md#DLM277336) of the Act.
+(3) A licence holder must not claim more than 1 stand.
+
+(4) A licence holder must not hunt or kill game while occupying a stand that has been claimed by another licence holder, unless that stand is not occupied by the person who claimed it within 1 hour after the opening hour of shooting in the district.
+
+(5) A person who contravenes any of subclauses (2) to (4) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
+
+(6) In this regulation, **stand** includes any hide, shelter, maimai, mudhole, loo, louvre, or position.
+
+(7) This regulation does not affect the rights of the occupier of the land as defined in [section 19(4)](../../../act/public/1953/31-wildlife-act-1953.md#DLM277336) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19(a): replaced, on 9 April 1965, by regulation 3 of the Wildlife Regulations 1955, Amendment No 3 (SR 1965/54).
-- Regulation 19(c): amended, on 19 January 1973, by regulation 4(1)(b) of the Wildlife Regulations 1955, Amendment No 7 (SR 1973/3).
+- Regulation 19: replaced, on 3 February 2020, by [regulation 102](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS210291) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -315,26 +341,31 @@ provided further that nothing in this regulation shall be deemed to affect in an
 
 #### 19A Power of societies to grant prior rights to stands
 
-Notwithstanding anything in [regulation 19](#DLM8903), where the society decides a time and day for the purposes of paragraph (a) of that regulation with respect to any open season, it may also decide that any licence holder who in the immediately preceding open season duly claimed and occupied a stand in accordance with the provisions of that regulation shall have the prior right to claim that stand in accordance with the provisions of that regulation before any other person, if he or she is present at the stand at the time and on the day so decided or at such earlier time as the society determines.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 19A: inserted, on 9 April 1965, by regulation 4 of the Wildlife Regulations 1955, Amendment No 3 (SR 1965/54).
-- Regulation 19A heading: inserted, on 22 March 1990, by regulation 2 of the Wildlife Regulations 1955, Amendment No 11 (SR 1990/29).
-- Regulation 19A: amended, on 22 March 1990, by regulation 2 of the Wildlife Regulations 1955, Amendment No 11 (SR 1990/29).
+- Regulation 19A: revoked, on 3 February 2020, by [regulation 103](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS210289) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM8909"></a>
 
-#### 20
+#### 20 Shooting within 90 metres of stand
 
-No person other than the occupier of the land shall shoot within 90 metres of a lawfully occupied stand, except with the consent of the occupier of that stand.
+(1) No person other than the occupier of the land shall shoot within 90 metres of a lawfully occupied stand, except with the consent of the occupier of that stand.
+
+(2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 2 May 1962, by regulation 5 of the Wildlife Regulations 1955, Amendment No 1 (SR 1962/55).
-- Regulation 20: amended, on 19 January 1973, by regulation 4(1)(c) of the Wildlife Regulations 1955, Amendment No 7 (SR 1973/3).
+- Regulation 20 heading: inserted, on 3 February 2020, by [regulation 104(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS281822) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 20(1): amended, on 19 January 1973, by regulation 4(1)(c) of the Wildlife Regulations 1955, Amendment No 7 (SR 1973/3).
+- Regulation 20(2): inserted, on 3 February 2020, by [regulation 104(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS281822) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -451,30 +482,53 @@ For the purposes of [section 18(1)(c)(iii)](../../../act/public/1953/31-wildlife
 
 <a id="DLM8920"></a>
 
-#### 28
+#### 28 Mounting, preserving, or curing absolutely protected wildlife
 
-No person acting as a taxidermist (either as a profession or as a casual occupation, whether for reward or not) shall mount, preserve, or cure, or have in his or her possession for mounting, preserving, or curing, any absolutely protected wildlife:
+(1) A person must not—
 
-provided that any person may mount, preserve, or cure, or have in his or her possession for mounting, preserving, or curing, any absolutely protected wildlife delivered to him or her for those purposes by any person producing at the time of delivery to the taxidermist a permit signed by the Director-General authorising the person producing the permit to have and retain that wildlife in his or her possession:
+- (a) mount, preserve, or cure any absolutely protected wildlife; or
+- (b) have absolutely protected wildlife in their possession for that purpose.
 
-provided further that where any absolutely protected wildlife is delivered to any such taxidermist for any such purpose but no such permit is produced at the time of delivery, he or she shall place the wildlife in a freezing chamber and advise the Director-General and act upon the instructions of the Director-General as to its disposal. The Director-General may out of money appropriated by Parliament reimburse the taxidermist for any expenditure incurred by him or her.
+(2) However, a taxidermist may mount, preserve, or cure any absolutely protected wildlife (or have absolutely protected wildlife in their possession for that purpose) if—
+
+- (a) the taxidermist has a permit signed by the Director-General authorising the taxidermist to have and retain the wildlife in their possession; or
+- (b) the wildlife is delivered to the taxidermist by a person who, at the time of delivery, produces a permit signed by the Director-General authorising the person to have and retain the wildlife in their possession.
+
+(3) If absolutely protected wildlife is delivered to a taxidermist by a person who does not produce, at the time of delivery, a permit signed by the Director-General authorising the person to have and retain the wildlife in their possession, the taxidermist must—
+
+- (a) place the wildlife in a freezing chamber; and
+- (b) advise the Director-General; and
+- (c) comply with any instructions of the Director-General as to its disposal.
+
+(4) The Director-General may reimburse a taxidermist for any expense incurred under subclause (3).
+
+(5) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28 first proviso: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Regulation 28 second proviso: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 28: replaced, on 3 February 2020, by [regulation 105](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190069) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
 <a id="DLM8921"></a>
 
-#### 29
+#### 29 Possession of game or other wildlife for mounting, preserving, or curing
 
 No person shall hold in possession for the purpose of mounting, preserving, or curing any wildlife included in [Schedule 1](../../../act/public/1953/31-wildlife-act-1953.md#DLM278547) or [Schedule 3](../../../act/public/1953/31-wildlife-act-1953.md#DLM278564) of the Act, unless the wildlife has been taken or killed in the open season only for that wildlife or under the written authority of the Director-General. That authority shall be retained by the person in possession of the wildlife, and shall be produced on demand to any officer of the Department.
 
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 29: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 29 heading: inserted, on 3 February 2020, by [regulation 106(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190070) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 29(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 29(2): inserted, on 3 February 2020, by [regulation 106(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190070) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -482,19 +536,49 @@ No person shall hold in possession for the purpose of mounting, preserving, or c
 
 #### 30
 
-It shall be a defence to any prosecution under [regulation 28](#DLM8920) or [regulation 29](#DLM8921) that the person in possession of the wildlife had no control over the manner in which the wildlife came into his or her possession.
+<details><summary>Amendment history</summary>
+
+- Regulation 30: revoked, on 3 February 2020, by [regulation 107](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190071) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM8923"></a>
 
-#### 31
+#### 31 Other requirements relating to taxidermists
 
-Every person so acting as a taxidermist shall keep a register in the form in [Schedule 1](#DLM8954), and in respect of any wildlife or part thereof deposited with him or her or in his or her possession shall enter therein the particulars specified in that schedule.
+(1) A taxidermist must keep a register in respect of all wildlife (or parts of wildlife) in the taxidermist’s possession.
+
+(2) The register must be in the form set out in [Schedule 1](#DLM8954).
+
+(3) A taxidermist who has in their possession, at any time, absolutely protected wildlife or wildlife included in [Schedule 1](../../../act/public/1953/31-wildlife-act-1953.md#DLM278547) or [3](../../../act/public/1953/31-wildlife-act-1953.md#DLM278564) of the Act must, if required by a ranger or an authorised officer of the Department or any Fish and Game Council,—
+
+- (a) provide the ranger or authorised officer with a copy of the register; and
+- (b) allow the ranger or authorised officer to examine any wildlife of that description in the taxidermist’s possession.
+
+(4) A taxidermist who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: replaced, on 3 February 2020, by [regulation 108](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190074) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM8924"></a>
 
 #### 32
 
-Every person so acting as a taxidermist with whom any absolutely protected wildlife or any wildlife included in [Schedule 1](../../../act/public/1953/31-wildlife-act-1953.md#DLM278547) or [Schedule 3](../../../act/public/1953/31-wildlife-act-1953.md#DLM278564) of the Act is deposited, or who has any such wildlife in his or her possession, shall whenever required furnish any ranger or other authorised officer of the Department or of any society with the particulars of any such wildlife deposited with him or her or in his or her possession, and shall permit any such ranger or authorised officer to inspect at all reasonable times any such wildlife or entries made in the register.
+<details><summary>Amendment history</summary>
+
+- Regulation 32: revoked, on 3 February 2020, by [regulation 109](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190075) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM8925"></a>
 
@@ -502,9 +586,9 @@ Every person so acting as a taxidermist with whom any absolutely protected wildl
 
 <a id="DLM8926"></a>
 
-#### 33
+#### 33 Export applications
 
-Application for authority to export any animal or bird or part thereof pursuant to [section 56](../../../act/public/1953/31-wildlife-act-1953.md#DLM278106) of the Act shall be made to the Director-General in writing signed by the applicant, and shall contain the following particulars:
+(1) Application for authority to export any animal or bird or part thereof pursuant to [section 56](../../../act/public/1953/31-wildlife-act-1953.md#DLM278106) of the Act shall be made to the Director-General in writing signed by the applicant, and shall contain the following particulars:
 
 - (a) the species and numbers of animals, birds, or eggs, or the description and number of the parts, it is desired to export:
 - (b) the district or area from which or the person from whom it is desired to obtain the animals, birds, or eggs, or parts of animals, birds, or eggs, or, in the event of the animals, birds, or eggs or parts thereof being already in the possession of the applicant, the authority under which they were obtained or held in possession:
@@ -513,10 +597,17 @@ Application for authority to export any animal or bird or part thereof pursuant 
 - (e) the port, aerodrome, or other place from which export is desired:
 - (f) such other relevant particulars as the Director-General may require.
 
+(2) A person who exports any animal or bird or part thereof without authority granted by the Director-General under [section 56](../../../act/public/1953/31-wildlife-act-1953.md#DLM278106) of the Act commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 33: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Regulation 33(f): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 33 heading: inserted, on 3 February 2020, by [regulation 110(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190076) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 33(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 33(1)(f): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 33(2): inserted, on 3 February 2020, by [regulation 110(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190076) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -528,23 +619,48 @@ Application for authority to export any animal or bird or part thereof pursuant 
 
 #### 34
 
-For the purpose of this Part the term **birdlime** includes all substances of a similar nature to birdlime, and also includes the substance commonly known as green birdlime.
+<details><summary>Amendment history</summary>
+
+- Regulation 34: revoked, on 3 February 2020, by [regulation 111](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS210618) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM8930"></a>
 
-#### 35
+#### 35 Use and possession of birdlime
 
-Subject to the provisions of [regulation 36](#DLM8931), no person shall use birdlime for the purpose of hunting or killing or catching alive any wildlife or be in possession of or sell any birdlime.
+(1) A person must not—
+
+- (a) use birdlime to hunt, kill, or catch alive any wildlife; or
+- (b) be in possession of any birdlime; or
+- (c) sell any birdlime.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
+
+(3) In this regulation, **birdlime** includes all substances of a similar nature to birdlime, and also includes the substance commonly known as green birdlime.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35: replaced, on 3 February 2020, by [regulation 112](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190077) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM8931"></a>
 
 #### 36
 
-It shall be a defence to any proceedings for a breach of [regulation 35](#DLM8930) if the defendant proves that the birdlime to which the charge relates is either the substance commonly known as green birdlime or is a substance manufactured solely for the purpose of preventing damage to fruit by insects, and in either case was—
+<details><summary>Amendment history</summary>
 
-- (a) in his or her possession for sale to occupiers of orchards; or
-- (b) sold or agreed to be sold or offered for sale by him or her to the occupier of an orchard; or
-- (c) in his or her possession as the occupier of an orchard and intended for use solely for the purpose of preventing damage to fruit by insects or (in the case of green birdlime) by birds.
+- Regulation 36: revoked, on 3 February 2020, by [regulation 113](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190078) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM8932"></a>
 
@@ -558,40 +674,59 @@ In this Part the term **mark** includes any band, ring, clip, tag, or paint, or 
 
 <a id="DLM8937"></a>
 
-#### 38
+#### 38 Marking wildlife
 
-No person, society, or organisation shall mark any wildlife, other than unprotected wildlife (being wildlife included in [Schedule 5](#DLM8963) of the Act), except with the prior written authority of the Director-General:
+(1) A person, a Fish and Game Council, or an organisation must not mark any wildlife, other than unprotected wildlife (being wildlife specified in [Schedule 5](../../../act/public/1953/31-wildlife-act-1953.md#DLM278571) of the Act), except with the prior written authority of the Director-General.
 
-provided that a society or organisation so authorised may delegate that authority to members of the society or organisation.
+(2) If the Director-General grants authority to a Fish and Game Council or an organisation, that authority may be delegated to an officer, a member, or an employee of the Council or organisation, or to a game licence holder.
+
+(3) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 38: replaced, on 3 February 2020, by [regulation 114](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190079) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
 <a id="DLM8938"></a>
 
-#### 39
+#### 39 Liberating game birds
 
-No person, society, or organisation shall liberate any game birds which have been reared in captivity unless the birds have been marked in accordance with such conditions as the Director-General imposes from time to time, or unless the Director-General has authorised the release of the birds without marking.
+(1) No person, society, or organisation shall liberate any game birds which have been reared in captivity unless the birds have been marked in accordance with such conditions as the Director-General imposes from time to time, or unless the Director-General has authorised the release of the birds without marking.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 39: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 39 heading: inserted, on 3 February 2020, by [regulation 115(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190080) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 39(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 39(2): inserted, on 3 February 2020, by [regulation 115(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190080) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
 <a id="DLM8939"></a>
 
-#### 39A
+#### 39A Bounties, reward, and other consideration for return of marks
 
-Except with the prior consent of the Director-General, no person, society, or organisation shall offer or give any bounty, reward, or other consideration for the return by any person of any mark placed on any wildlife by any person, society, or organisation.
+(1) Except with the prior consent of the Director-General, no person, society, or organisation shall offer or give any bounty, reward, or other consideration for the return by any person of any mark placed on any wildlife by any person, society, or organisation.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 39A: inserted, on 1 April 1963, by regulation 7 of the Wildlife Regulations 1955, Amendment No 1 (SR 1962/55).
-- Regulation 39A: amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 39A heading: inserted, on 3 February 2020, by [regulation 116(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190081) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 39A(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 39A(2): inserted, on 3 February 2020, by [regulation 116(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190081) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -643,16 +778,20 @@ Every society or other body which undertakes legal proceedings in respect of any
 
 #### 43A Pollution of waters
 
-(1) No person shall cast or throw into any waters, or discharge or cause to be put or discharged into or placed on the bank or margin of any waters, or in a position where it is likely to fall or descend or be washed or percolate into any waters, any sawdust or sawmill refuse, lime (other than agricultural or slaked lime), sheep dip, flaxmill refuse, oil, chlorinated hydrocarbon pesticide, or any other substance poisonous or injurious to wildlife or the food of wildlife.
+(1) No person shall cast or throw into any waters, or discharge or cause to be put or discharged into or placed on the bank or margin of any waters, any sawdust or sawmill refuse, lime (other than agricultural or slaked lime), sheep dip, flaxmill refuse, oil, chlorinated hydrocarbon pesticide, or any other substance poisonous or injurious to wildlife or the food of wildlife.
 
 (2) In this regulation the term **waters** means any salt, brackish, or fresh waters in New Zealand, or on the coasts or bays thereof; and includes artificial waters.
 
-(3) Every person who contravenes subclause (1) commits an offence, and shall be liable to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues.
+(3) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43A: inserted, on 6 March 1972, by regulation 2 of the Wildlife Regulations 1955, Amendment No 6 (SR 1972/30).
-- Regulation 43A(3): inserted, on 9 August 1979, by regulation 2 of the Wildlife Regulations 1955, Amendment No 10 (SR 1979/156).
+- Regulation 43A(1): amended, on 3 February 2020, by [regulation 117(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190082) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 43A(3): replaced, on 3 February 2020, by [regulation 117(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190082) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -660,13 +799,13 @@ Every society or other body which undertakes legal proceedings in respect of any
 
 #### 44
 
-Every person commits an offence who commits a breach of or fails to comply with any provision of these regulations, and is liable on conviction to a fine not exceeding $100, in addition to any other penalty to which he or she may be liable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 44: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 44: revoked, on 3 February 2020, by [regulation 118](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS210624) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM8952"></a>
 
@@ -682,6 +821,32 @@ Where under [section 68](../../../act/public/1953/31-wildlife-act-1953.md#DLM278
 #### 46
 
 The regulations specified in [Schedule 4](#DLM1965601) are hereby revoked.
+
+<a id="LMS309754"></a>
+
+#### 47 Penalties for infringement offences in Act
+
+The penalties for an infringement offence in the Act are the penalties specified for that infringement offence in the third and fourth columns of [Schedule 5](#LMS309843).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: inserted, on 3 February 2020, by [regulation 119](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191642) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309850"></a>
+
+#### 48 Infringement notice and reminder notice
+
+(1) An infringement notice issued under [section 70W](../../../act/public/1953/31-wildlife-act-1953.md#LMS149786) of the Act must be in [form 1](#LMS309847) set out in Schedule 6.
+
+(2) A reminder notice issued under [section 70X](../../../act/public/1953/31-wildlife-act-1953.md#LMS149787) of the Act must be in [form 2](#LMS309848) set out in Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48: inserted, on 3 February 2020, by [regulation 119](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191642) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM8954"></a>
 
@@ -841,6 +1006,51 @@ Signature:<br>(Minister of Conservation)
 
 #### Birdlime Regulations 1939 (SR 1939/77)
 
+<a id="LMS309843"></a>
+
+## Schedule 5 Penalties for infringement offences under Wildlife Act 1953
+
+[r 47](#LMS309754)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 3 February 2020, by [regulation 120](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191824) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+| **Section** | **Description of offence** | **Infringement fee ($)** | **Maximum fine ($)** |
+| --- | --- | --- | --- |
+| [70B(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149750) | Hunting during close season | 600 | 1,200 |
+| [70C(5)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149752) | Hunting without licence during open season | 400 | 800 |
+| [70D(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149753) | Contravening terms of open season notification | 400 | 800 |
+| [70E(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149754) | Hunting wildlife in contravention of conditions prescribed by Minister | 400 | 800 |
+| [70F(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149756) | Failing to produce licence on demand | 200 | 400 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Hunting or killing any absolutely protected wildlife | 800 | 1,600 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Hunting or killing any partially protected wildlife | 600 | 1,200 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Hunting or killing any game | 400 | 800 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any absolutely protected wildlife | 600 | 1,200 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any partially protected wildlife | 400 | 800 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any game | 400 | 800 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any skin, feathers, or other portion, or any egg, of any absolutely protected wildlife | 600 | 1,200 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any skin, feathers, or other portion, or any egg, of any partially protected wildlife | 400 | 800 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Buying, disposing of, or possessing any skin, feathers, or other portion, or any egg, of any game | 400 | 800 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Robbing, disturbing, destroying, or possessing the nest of any absolutely protected wildlife | 800 | 1,600 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Robbing, disturbing, destroying, or possessing the nest of any partially protected wildlife | 600 | 1,200 |
+| [70G(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149757) | Robbing, disturbing, destroying, or possessing the nest of any game | 400 | 800 |
+| [70H(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149761) | Taking game in contravention of Act or notification | 400 | 800 |
+| [70I(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149762) | Failing to comply with condition of authority to take or kill wildlife | 400 | 800 |
+| [70J(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149763) | Liberating wildlife or exporting animals or animal products | 800 | 1,600 |
+| [70K(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149765) | Transporting wildlife without proper information or container | 200 | 400 |
+| [70L(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149766) | Farming or breeding certain unprotected animals | 800 | 1,600 |
+| [70M(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149767) | Failing to report accidental or incidental death or injury | 600 | 1,200 |
+| [70N(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149768) | Interfering with items on land under section 59 | 600 | 1,200 |
+| [70O(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149773) | Littering | 300 | 600 |
+| [70P(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149774) | Acting without required licence, permit, etc | 600 | 1,200 |
+| [70Q(2)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149775) | Contravening instruments made under Act | 400 | 800 |
+| [70R(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149776) | Failing to comply with section 70R(1) (which relates to prohibited conduct in wildlife refuge) | 600 | 1,200 |
+| [70S(5)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149781) | Failing to comply with section 70S(1) to (4) (which relates to prohibited conduct in relation to waterfowl) | 400 | 800 |
+| [70T(3)](../../../act/public/1953/31-wildlife-act-1953.md#LMS149782) | Failing to comply with section 70T(1) and (2) (which relates to prohibited conduct in relation to homing pigeons) | 200 | 400 |
+
 <a id="DLM8963"></a>
 
 ## Schedule 5 Licence fees
@@ -850,6 +1060,265 @@ Signature:<br>(Minister of Conservation)
 <details><summary>Amendment history</summary>
 
 - Schedule 5: revoked, on 1 October 1997, by [regulation 6(a)](../1997/178-wildlife-amendment-regulations-1997.md#DLM238861) of the Wildlife Amendment Regulations 1997 (SR 1997/178).
+
+</details>
+
+<a id="LMS309849"></a>
+
+## Schedule 6 Infringement notice and reminder notice
+
+[r 48](#LMS309850)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 3 February 2020, by [regulation 120](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191824) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309847"></a>
+
+### 1 Infringement notice
+
+[Section 70W](../../../act/public/1953/31-wildlife-act-1953.md#LMS149786), Wildlife Act 1953
+
+Infringement notice No:
+
+Date of notice:
+
+###### Enforcement authority
+
+This infringement notice is issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+###### Service details
+
+This infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee is payable within 28 days after \[*date infringement notice served*\].
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) This notice sets out an alleged infringement offence.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, a reminder notice in respect of the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice or within any further time that \[*name of enforcement authority*\] allows, you will be served with a reminder notice (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). Please note that in some circumstances, if you do not receive a reminder notice, you may still become liable to pay a fine and court costs.
+- (11) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after being served with the reminder notice,—
+  - (a) \[*name of enforcement authority*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of the reminder notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (12) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (13) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the infringement notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form 1: inserted, on 3 February 2020, by [regulation 120](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191824) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309848"></a>
+
+### 2 Reminder notice
+
+[Section 70X](../../../act/public/1953/31-wildlife-act-1953.md#LMS149787), Wildlife Act 1953
+
+Reminder notice No:
+
+Date of notice:
+
+This notice is to remind you that you have been issued with an infringement notice. The details of the infringement notice are as follows.
+
+###### Enforcement authority
+
+The infringement notice was issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+Amount of infringement fee remaining unpaid:
+
+###### Service details
+
+(To be provided for filing in court)
+
+The infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+This reminder notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee was payable to \[*name of enforcement authority*\] within 28 days after \[*date infringement notice served*\]. The infringement fee has not been paid.
+
+The last day for payment of the infringement fee is \[*date*\], being 28 days after the date of service of this notice.
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) You have not paid the infringement fee described in this notice, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, this notice is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice, you will become liable to pay court costs as well as a fine (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+- (11) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (12) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the reminder notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (13) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form 2: inserted, on 3 February 2020, by [regulation 120](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191824) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -877,19 +1346,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 10](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190083)
 
 [Wildlife Amendment Regulations 1997](../1997/178-wildlife-amendment-regulations-1997.md#DLM238848) (SR 1997/178)
 
 Wildlife Regulations 1955, Amendment No 12 (SR 1996/12)
 
-Wildlife Regulations 1955, Amendment No 11 (SR 1990/29)
-
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../../../act/public/1989/44-public-finance-act-1989.md#DLM163167)
 
 Conservation Act 1987 (1987 No 65): [section 65(3), (7)(a)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995)
-
-Wildlife Regulations 1955, Amendment No 10 (SR 1979/156)
 
 Wildlife Regulations 1955, Amendment No 9 (SR 1978/73)
 
@@ -900,7 +1365,5 @@ Wildlife Regulations 1955, Amendment No 6 (SR 1972/30)
 Wildlife Regulations 1955, Amendment No 5 (SR 1971/270)
 
 Wildlife Regulations 1955, Amendment No 4 (SR 1965/70)
-
-Wildlife Regulations 1955, Amendment No 3 (SR 1965/54)
 
 Wildlife Regulations 1955 Amendment No 1 (SR 1962/55)
