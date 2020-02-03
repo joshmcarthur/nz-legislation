@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Marine Mammals Protection Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/322/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/322/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 3 February 2020
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 16th day of November 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Conservation.
 
-Pursuant to [section 28](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25382) of the Marine Mammals Protection Act 1978, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 28](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25382) of the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -44,7 +44,7 @@ Pursuant to [section 28](../../../act/public/1978/80-marine-mammals-protection-a
 
 #### 2 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **the Act** means the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
@@ -86,10 +86,13 @@ In these regulations, unless the context otherwise requires,—
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
+(2) The descriptions in the second column of [Schedule 1](#LMS309587) are an indication of the content of the provisions they describe and are not intended to be used in the interpretation of those provisions.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **customary marine title area**: inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Regulation 2 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Regulation 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Regulation 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Regulation 2(2): inserted, on 3 February 2020, by [regulation 75](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS274524) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -299,7 +302,10 @@ Every applicant for a permit for a commercial shore-based operation shall submit
 
 #### 14 Transfer of permits
 
-(1) No permit for any commercial operation may be transferred from the holder of the permit to any person without first obtaining the consent in writing of the Director-General.
+(1) A commercial operation permit holder who transfers the permit to another person without first obtaining the written consent of the Director-General commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
 
 (2) The Director-General may—
 
@@ -311,6 +317,12 @@ Every applicant for a permit for a commercial shore-based operation shall submit
 (4) In considering whether or not to consent to a transfer of a permit the Director-General, shall have regard to the applicable matters contained in [regulations 6 to 9](#DLM168824).
 
 (5) No permit shall be deemed to allow any person other than the operator specified therein to carry on the commercial operation authorised by the permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): replaced, on 3 February 2020, by [regulation 76](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190041) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM168834"></a>
 
@@ -405,6 +417,32 @@ In addition to complying with the conditions set out in [regulation 18](#DLM1688
 
 ## Part 4 Miscellaneous provisions
 
+<a id="LMS309576"></a>
+
+#### 20A Penalties for infringement offences in Act
+
+The penalties for an infringement offence in the Act are the penalties specified for that infringement offence in the third and fourth columns of [Schedule 1](#LMS309587).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 3 February 2020, by [regulation 77](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190045) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309610"></a>
+
+#### 20B Infringement notice and reminder notice
+
+(1) An infringement notice issued under [section 27E](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149134) of the Act must be in [form 1](#LMS309611) set out in Schedule 2.
+
+(2) A reminder notice issued under [section 27F](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149144) of the Act must be in [form 2](#LMS309612) set out in Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 3 February 2020, by [regulation 77](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190045) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM168842"></a>
 
 #### 21 Transitional provisions
@@ -420,6 +458,285 @@ In addition to complying with the conditions set out in [regulation 18](#DLM1688
 #### 22 Regulations revoked
 
 The Marine Mammals Protection Regulations 1990 (SR 1990/287) are hereby revoked.
+
+<a id="LMS309587"></a>
+
+## Schedule 1 Penalties for infringement offences under Marine Mammals Protection Act 1978
+
+[r 20A](#LMS309576)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 3 February 2020, by [regulation 78](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190405) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+| **Section** | **Description of offence** | **Infringement fee ($)** | **Maximum fine ($)** |
+| --- | --- | --- | --- |
+| [27A(1)(a)](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149096) | Taking, possessing, exporting, importing, having on board any vessel, vehicle, aircraft, or hovercraft, or having control of any marine mammal | 400 | 800 |
+| [27A(1)(b)](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149096) | Failing to give Director-General information that person is required to give | 400 | 800 |
+| [27A(1)(c)](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149096) | Placing or leaving any structure or trap or chemical or other substance in any place where marine mammal is or is likely to be | 800 | 1,600 |
+| [27A(1)(d)](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149096) | Using any vehicle, vessel, aircraft, or hovercraft to herd or harass any marine mammal | 800 | 1,600 |
+| [27A(1)(e)](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149096) | Contravening any notice, direction, restriction, requirement, or condition given, made, or imposed | 600 | 800 |
+
+<a id="LMS309613"></a>
+
+## Schedule 2 Infringement notice and reminder notice
+
+[r 20B](#LMS309610)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 3 February 2020, by [regulation 78](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190405) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309611"></a>
+
+### 1 Infringement notice
+
+[Section 27E](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149134), Marine Mammals Protection Act 1978
+
+Infringement notice No:
+
+Date of notice:
+
+###### Enforcement authority
+
+This infringement notice is issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+###### Service details
+
+This infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee is payable within 28 days after \[*date infringement notice served*\].
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) This notice sets out an alleged infringement offence.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, a reminder notice in respect of the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice or within any further time that \[*name of enforcement authority*\] allows, you will be served with a reminder notice (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). Please note that in some circumstances, if you do not receive a reminder notice, you may still become liable to pay a fine and court costs.
+- (11) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after being served with the reminder notice,—
+  - (a) \[*name of enforcement authority*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of the reminder notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (12) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (13) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the infringement notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: inserted, on 3 February 2020, by [regulation 78](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190405) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309612"></a>
+
+### 2 Reminder notice
+
+[Section 27F](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#LMS149144), Marine Mammals Protection Act 1978
+
+Reminder notice No:
+
+Date of notice:
+
+This notice is to remind you that you have been issued with an infringement notice. The details of the infringement notice are as follows.
+
+###### Enforcement authority
+
+The infringement notice was issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+Amount of infringement fee remaining unpaid:
+
+###### Service details
+
+(To be provided for filing in court)
+
+The infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+This reminder notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee was payable to \[*name of enforcement authority*\] within 28 days after \[*date infringement notice served*\]. The infringement fee has not been paid.
+
+The last day for payment of the infringement fee is \[*date*\], being 28 days after the date of service of this notice.
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) You have not paid the infringement fee described in this notice, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, this notice is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice, you will become liable to pay court costs as well as a fine (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+- (11) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (12) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the reminder notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (13) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: inserted, on 3 February 2020, by [regulation 78](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190405) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
@@ -437,17 +754,23 @@ At Wellington this 11th day of August 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 28](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25382) of the Marine Mammals Protection Act 1978, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to section 28 of the Marine Mammals Protection Act 1978, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
+
+<a id="LMS290121"></a>
 
 #### 1 Title
 
 These regulations are the [Marine Mammals Protection Amendment Regulations 2008](../2008/255-marine-mammals-protection-amendment-regulations-2008.md#DLM1494300).
 
+<a id="LMS290122"></a>
+
 #### 2 Commencement
 
 These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
+
+<a id="LMS290123"></a>
 
 #### 5 Transitional provision for certain applications
 
@@ -470,13 +793,15 @@ This is a reprint of the Marine Mammals Protection Regulations 1992 that incorpo
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 6](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190047)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
