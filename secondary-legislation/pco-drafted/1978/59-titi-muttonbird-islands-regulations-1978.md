@@ -2,17 +2,17 @@
 title: "Titi (Muttonbird) Islands Regulations 1978"
 work: "secondary-legislation/pco-drafted/1978/59"
 number: "SR 1978/59"
-made: "1978-03-13"
-gazetted: "1978-03-16"
+made: "1978-03-12"
+gazetted: "1978-03-15"
 ---
 
 <a id="DLM61920"></a>
 
 # Titi (Muttonbird) Islands Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/59/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/59/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 3 February 2020
 
 Keith Holyoake, Governor-General
 
@@ -22,13 +22,13 @@ At the Government Buildings at Wellington this 13th day of March 1978
 
 Present:<br>The Right Hon R D Muldoon presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Conservation.
 
-Pursuant to [sections 23(2)](../../../act/public/1948/64-land-act-1948.md#DLM251178) and [184](../../../act/public/1948/64-land-act-1948.md#DLM253243) of the Land Act 1948 and after consultation as required by the said [section 23(2)](../../../act/public/1948/64-land-act-1948.md#DLM251178), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [sections 23(2)](../../../act/public/1948/64-land-act-1948.md#DLM251178) and [184](../../../act/public/1948/64-land-act-1948.md#DLM253243) of the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) and after consultation as required by the said section 23(2), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -121,6 +121,11 @@ provided that—
 
 provided that an authority in writing certified by the Committee to be valid shall be accepted by the Supervisor for the purposes of this subclause.
 
+(5) A person who contravenes subclause (1), (2), or (3) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $200; or
+- (b) a fine imposed by a court not exceeding $400.
+
 (5) *\[Revoked\]*
 
 (6) *\[Revoked\]*
@@ -136,6 +141,7 @@ provided that an authority in writing certified by the Committee to be valid sha
 - Regulation 3(3) proviso paragraph (d): revoked, on 3 January 2008, by [regulation 5(4)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061358) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 3(4): amended, on 3 January 2008, by [regulation 5(5)(a)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061358) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 3(4) proviso: amended, on 3 January 2008, by [regulation 5(5)(b)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061358) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
+- Regulation 3(5): inserted, on 3 February 2020, by [regulation 94](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190059) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 3(5): revoked, on 5 March 2005, by [section 337(2)](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430288) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Regulation 3(6): revoked, on 5 March 2005, by [section 337(2)](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430288) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 
@@ -165,6 +171,17 @@ provided that an authority in writing certified by the Committee to be valid sha
 
 (10) No person shall have any firearm in his possession while he is on the said land.
 
+(11) A person who contravenes any of subclauses (1) to (8) or (10) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $200; or
+- (b) a fine imposed by a court not exceeding $400.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(11): inserted, on 3 February 2020, by [regulation 95](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190060) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM61959"></a>
 
 #### 5 Buildings on islands
@@ -184,6 +201,11 @@ provided that an authority in writing certified by the Committee to be valid sha
 
 (6) A person may, by written notice to that effect to the Committee, transfer his property in a building erected on a beneficial island to any beneficiary or other person authorised to enter on the island.
 
+(7) A person who contravenes subclause (1) or (5) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $200; or
+- (b) a fine imposed by a court not exceeding $400.
+
 (7) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
@@ -194,6 +216,7 @@ provided that an authority in writing certified by the Committee to be valid sha
 - Regulation 5(5)(b): amended, on 3 January 2008, by [regulation 6(1)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061359) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 5(5)(b): amended, on 3 January 2008, by [regulation 6(3)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061359) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 5(6): amended, on 3 January 2008, by [regulation 6(1)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061359) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
+- Regulation 5(7): inserted, on 3 February 2020, by [regulation 96](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190061) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 5(7): revoked, on 5 March 2005, by [section 337(2)](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430288) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 
 </details>
@@ -329,23 +352,21 @@ Nothing in [regulations 7](#DLM61962) and [8](#DLM61965) shall in any way limit 
 
 <a id="DLM61968"></a>
 
-#### 11 Breach of regulations
+#### 11 Contravention of regulations
 
-(1) The Director-General, any person appointed by the Director-General in writing, any person authorised by the Committee in writing, any Supervisor, or any Police constable may file a charging document against any person who commits a breach of these regulations, and may seize all muttonbirds which he reasonably believes to have been illegally taken or to be illegally had in possession without lawful excuse. All muttonbirds found in the possession of any person on or in the vicinity of the said land shall be presumed to have been taken contrary to the provisions of these regulations until proof to the contrary is given.
+(1) The Director-General, a person appointed in writing by the Director-General, a person authorised in writing by the Committee, a Supervisor, or a Police constable may—
 
-(2) The Director-General, any person appointed by the Director-General in writing, any person authorised by the Committee in writing, any Supervisor, or any Police constable may enter any part of the said land at any time to ensure that no breaches of these regulations are being committed, and any person who hinders or obstructs the Director-General, the person appointed by the Director-General, the person authorised by the Committee, the Supervisor, or the Police constable commits a breach of these regulations.
+- (a) enter any part of the said land at any time to ensure that these regulations are being complied with; and
+- (b) file a charging document against a person who contravenes these regulations; and
+- (c) seize all muttonbirds that are reasonably believed to have been taken illegally or had in a person’s possession without lawful excuse.
 
-(3) Any person who commits a breach of these regulations is liable on conviction to a fine not exceeding $200.
+(2) All muttonbirds found in possession of a person on, or in the vicinity of, the said land are presumed to have been taken in contravention of these regulations until proof to the contrary is given.
+
+(3) A person who hinders or obstructs a person acting under subclause (1)(a) commits an offence and is liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 11(1): amended, on 3 January 2008, by [regulation 10(1)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
-- Regulation 11(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Regulation 11(2): amended, on 3 January 2008, by [regulation 10(2)(a)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
-- Regulation 11(2): amended, on 3 January 2008, by [regulation 10(2)(b)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
-- Regulation 11(2): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Regulation 11(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 11: replaced, on 3 February 2020, by [regulation 97](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190062) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -355,13 +376,13 @@ Nothing in [regulations 7](#DLM61962) and [8](#DLM61965) shall in any way limit 
 
 The following regulations are hereby consequentially revoked:
 
-- (a) *Amendment(s) incorporated in the [regulations](../1949/37-land-act-regulations-1949.md#DLM4051).*
+- (a) *Amendment(s) incorporated in the regulations.*
 - (b) the Land Act Regulations 1949, Amendment No 3:
 - (c) *Amendment(s) incorporated in the regulations.*
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 March 1978.
 
@@ -370,6 +391,8 @@ Date of notification in *Gazette*: 16 March 1978.
 1987-03-31
 
 see section 1(2)
+
+<a id="LMS251211"></a>
 
 ## Part 1 Preliminary
 
@@ -380,6 +403,8 @@ see section 1(2)
 (1) This Act may be cited as the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609).
 
 (2) This Act shall come into force on 1 April 1987.
+
+<a id="LMS251212"></a>
 
 ## Part 8 Transitional, consequential amendments, and savings
 
@@ -447,52 +472,23 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Titi (Muttonbird) Islands Regulations 1978. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Titi (Muttonbird) Islands Regulations 1978 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 9](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190063)
 
 [Titi (Muttonbird) Islands Amendment Regulations 2007](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061344) (SR 2007/375)
 
