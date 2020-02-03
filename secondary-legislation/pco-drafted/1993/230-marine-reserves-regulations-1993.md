@@ -10,9 +10,9 @@ gazetted: "1993-07-08"
 
 # Marine Reserves Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/230/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/230/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 3 February 2020
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 5th day of July 1993
 
 Present:<br>The Hon Doug Kidd presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Conservation.
 
-Pursuant to [section 24](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398417) of the Marine Reserves Act 1971, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 24](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398417) of the [Marine Reserves Act 1971](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397837), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -74,6 +74,17 @@ These regulations shall apply to all marine reserves, subject to any specific re
 
 (2) No person shall, without lawful authority, dive in any area that has been closed to the public under [regulation 12](#DLM179676).
 
+(3) A person who contravenes subclause (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3): inserted, on 3 February 2020, by [regulation 80](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190049) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM179668"></a>
 
 #### 5 Anchoring
@@ -85,21 +96,54 @@ These regulations shall apply to all marine reserves, subject to any specific re
 - (a) in any area that has been closed to the public under [regulation 12](#DLM179676); or
 - (b) within 100 metres of any buoy moored in accordance with that regulation.
 
+(3) A person who contravenes subclause (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): inserted, on 3 February 2020, by [regulation 81](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190050) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM179669"></a>
 
 #### 6 Use of vessels within marine reserve
 
-No vessel shall be operated in a reserve at a speed in excess of 5 knots, if the vessel—
+(1) A person must not operate a vessel in a reserve at a speed in excess of 5 knots if the vessel is within—
 
-- (a) is within 30 metres of any other vessel or person in the water; or
-- (b) is within 200 metres of the shore; or
-- (c) is within 200 metres of any vessel that is flying flag “A” of the international code of signals (being the flag to indicate that a diver is below).
+- (a) 30 metres of another vessel or a person in the water; or
+- (b) 200 metres of the shore; or
+- (c) 200 metres of any vessel that is flying flag “A” of the international code of signals (being the flag to indicate that a diver is below).
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 3 February 2020, by [regulation 82](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190051) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM179670"></a>
 
 #### 7 Exclusion of public from areas closed for scientific study
 
-No person shall, without lawful authority, enter any area of a reserve that has been closed to the public under [regulation 12](#DLM179676).
+(1) No person shall, without lawful authority, enter any area of a reserve that has been closed to the public under [regulation 12](#DLM179676).
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): inserted, on 3 February 2020, by [regulation 83](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190052) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM179671"></a>
 
@@ -109,10 +153,21 @@ No person shall, without lawful authority, enter any area of a reserve that has 
 
 #### 8 Certain scientific study prohibited without approval of Director-General
 
-Except with the approval of the Director-General granted under [regulation 10](#DLM179674) or [regulation 16](#DLM179680) or under the Act, no person shall undertake in a reserve scientific study that—
+(1) Except with the approval of the Director-General granted under [regulation 10](#DLM179674) or [regulation 16](#DLM179680) or under the Act, no person shall undertake in a reserve scientific study that—
 
 - (a) involves conduct that would constitute an offence against the Act if it were not authorised by or under the Act (whether by the Director-General or otherwise); or
 - (b) may require the closure of any specified part of the reserve to the public.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): inserted, on 3 February 2020, by [regulation 84](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190053) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM179673"></a>
 
@@ -230,15 +285,13 @@ Except with the approval of the Director-General granted under [regulation 10](#
 
 #### 17 Offences
 
-(1) Every person commits an offence against these regulations who contravenes or fails to comply with any of [regulations 4](#DLM179667), [5](#DLM179668), [6](#DLM179669), [7](#DLM179670), and [8](#DLM179672).
-
-(2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $200.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 17: revoked, on 3 February 2020, by [regulation 85](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190426) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM179682"></a>
 
@@ -246,55 +299,314 @@ Except with the approval of the Director-General granted under [regulation 10](#
 
 The Cape Rodney-Okakari Point Marine Reserve Bylaws 1989 (SR 1989/382) and the Poor Knights Islands Marine Reserve Bylaws 1989 (SR 1989/383) are hereby revoked.
 
+<a id="LMS309715"></a>
+
+#### 19 Penalties for infringement offences in Act
+
+The penalties for an infringement offence in [section 21(1)](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398408) of the Act are—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: inserted, on 3 February 2020, by [regulation 86](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190427) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309723"></a>
+
+#### 20 Infringement notice and reminder notice
+
+(1) An infringement notice issued under [section 21D](../../../act/public/1971/15-marine-reserves-act-1971.md#LMS148960) of the Act must be in [form 1](#LMS309802) set out in the Schedule.
+
+(2) A reminder notice issued under [section 21E](../../../act/public/1971/15-marine-reserves-act-1971.md#LMS148961) of the Act must be in [form 2](#LMS309803) set out in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 3 February 2020, by [regulation 86](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190427) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309726"></a>
+
+## Schedule Infringement notice and reminder notice
+
+[r 20](#LMS309723)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 3 February 2020, by [regulation 87](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191513) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309802"></a>
+
+### 1 Infringement notice
+
+[Section 21D](../../../act/public/1971/15-marine-reserves-act-1971.md#LMS148960), Marine Reserves Act 1971
+
+Infringement notice No:
+
+Date of notice:
+
+###### Enforcement authority
+
+This infringement notice is issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+###### Service details
+
+This infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee is payable within 28 days after \[*date infringement notice served*\].
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) This notice sets out an alleged infringement offence.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, a reminder notice in respect of the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice or within any further time that \[*name of enforcement authority*\] allows, you will be served with a reminder notice (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). Please note that in some circumstances, if you do not receive a reminder notice, you may still become liable to pay a fine and court costs.
+- (11) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after being served with the reminder notice,—
+  - (a) \[*name of enforcement authority*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of the reminder notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (12) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (13) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the infringement notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: inserted, on 3 February 2020, by [regulation 87](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191513) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
+<a id="LMS309803"></a>
+
+### 2 Reminder notice
+
+[Section 21E](../../../act/public/1971/15-marine-reserves-act-1971.md#LMS148961), Marine Reserves Act 1971
+
+Reminder notice No:
+
+Date of notice:
+
+This notice is to remind you that you have been issued with an infringement notice. The details of the infringement notice are as follows.
+
+###### Enforcement authority
+
+The infringement notice was issued by \[*name or identification number of authorised person*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+|  |
+| --- |
+| †Not required if the notice is served on a company or other body corporate. |
+| \*Specify only if known. |
+
+###### Alleged infringement offence details
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement:
+
+Infringement fee payable:
+
+Amount of infringement fee remaining unpaid:
+
+###### Service details
+
+(To be provided for filing in court)
+
+The infringement notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+This reminder notice was served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee was payable to \[*name of enforcement authority*\] within 28 days after \[*date infringement notice served*\]. The infringement fee has not been paid.
+
+The last day for payment of the infringement fee is \[*date*\], being 28 days after the date of service of this notice.
+
+The infringement fee may be paid to \[*name of enforcement authority*\] by \[*specify method(s)*\].
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+- (1) You have not paid the infringement fee described in this notice, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice.
+
+###### Payments
+
+- (2) If you pay the infringement fee for the alleged infringement offence within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement authority*\] in the manner specified in this notice.
+- (3) If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into an arrangement with \[*name of enforcement authority*\] allowing you to pay the infringement fee by instalments, paragraphs 5(b) and (c) and 6 to 9 below do not apply, and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Defence
+
+- (4) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid to \[*name of enforcement authority*\] in the manner specified in this notice before, or within 28 days after, this notice is served on you. Late payment or payment made in any other manner is not a defence.
+
+###### Further action, including right to request hearing
+
+- (5) You may—
+  - (a) raise any matter relating to the circumstances of the alleged offence for consideration by \[*name of enforcement authority*\]; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (6) To take an action listed in paragraph 5, you must write to \[*name of enforcement authority*\] at the address for correspondence shown on this notice. You must sign the letter and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement authority*\] allows.
+- (7) If, in your letter, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement authority*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty, and you will be required to pay a hearing fee.
+
+- (8) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish the court to consider.
+- (9) \[*Name of enforcement authority*\] will then file your letter with the court (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, not just the infringement fee. In that case, the court may impose a fine that is greater than the infringement fee (but you still cannot get a conviction). Also, costs will be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (10) If you do not pay the infringement fee and do not request a hearing in respect of the alleged offence within 28 days after you have been served with this notice, you will become liable to pay court costs as well as a fine (unless \[*name of enforcement authority*\] decides to take no further action to require payment for the alleged offence).
+- (11) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Correspondence
+
+- (12) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the reminder notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement authority*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (13) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: inserted, on 3 February 2020, by [regulation 87](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS191513) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 July 1993.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Marine Reserves Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Reserves Regulations 1993 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 7](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190054)
