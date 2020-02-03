@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fisheries Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 3 February 2020
 
 David Beattie, Governor-General
 
@@ -420,16 +420,22 @@ No licence shall confer any right of entry upon the land of any person without h
 
 #### 20 Obligation of anglers to give name and address and to produce licence or identification
 
-Every person taking sports fish or in possession of a rod or gear suitable for taking sports fish shall, on the demand of any officer,—
+(1) Every person taking sports fish or in possession of a rod or gear suitable for taking sports fish shall, on the demand of any officer,—
 
 - (a) give that person’s true names and place of residence; and
 - (b) produce and show the contents of that person’s creel or container and any live bait in that person’s possession; and
 - (c) where [regulation 11(3)](#DLM93209) applies, produce identification showing that person’s true name, place of residence, and signature; or
 - (d) in any other case, produce that person’s licence and make or give legibly and clearly a specimen signature for comparison with the signature on the licence.
 
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $200; or
+- (b) a fine imposed by a court not exceeding $400.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 20: substituted, on 1 October 1995, by regulation 4 of the Freshwater Fisheries Regulations 1983, Amendment No 18 (SR 1995/178).
+- Regulation 20(2): inserted, on 3 February 2020, by [regulation 6](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189952) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -437,7 +443,7 @@ Every person taking sports fish or in possession of a rod or gear suitable for t
 
 #### 21 Restriction on taking fish from or near fish traps
 
-No person shall—
+(1) No person shall—
 
 - (a) take any fish from; or
 - (b) interfere with or damage; or
@@ -445,13 +451,19 @@ No person shall—
 
 any net, trap, pound net, electrical device, or other contrivance erected or placed for the purpose of preventing or controlling the movement of sports fish and used by any person for the purposes of acclimatisation, propagation, or management, or for scientific or other purposes authorised by a Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609).
 
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 21: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 21: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 21: amended, on 19 September 1985, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
-- Regulation 21(c): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 21(c): substituted, on 19 September 1985, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 21(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 21(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 21(1): amended, on 19 September 1985, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 21(1)(c): substituted, on 19 September 1985, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 21(1)(c): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 21(2): inserted, on 3 February 2020, by [regulation 7](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189953) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -463,13 +475,19 @@ any net, trap, pound net, electrical device, or other contrivance erected or pla
 
 #### 22 No unauthorised marking of sports fish
 
-No person shall mark any living sports fish or attach or insert a tag or other distinguishing device or clip or remove a fin or fins, except with the written consent of the Director-General or of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of the district.
+(1) No person shall mark any living sports fish or attach or insert a tag or other distinguishing device or clip or remove a fin or fins, except with the written consent of the Director-General or of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of the district.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 22: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 22: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 22(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 22(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 22(2): inserted, on 3 February 2020, by [regulation 7](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189953) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -500,9 +518,7 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 
 #### 24 Register for sports fish
 
-(1) No manager or person in charge of any commercial freezing chamber or commercial smokehouse shall receive any sports fish for any purpose or have any sports fish in any such premises unless on the day of and at the time of deposit he makes or causes to be made correctly in a book kept on the premises for that purpose the entries in respect of the sports fish mentioned in subclause (2), and unless he permits any officer to enter any such premises at all reasonable times and to inspect any fish therein and to inspect and copy any entries from that book.
-
-(2) The entries to be made in accordance with subclause (1) are as follows:
+(1) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must not receive any sports fish or have any sports fish on the premises, unless the following details are kept in a record on the premises as a register for sports fish under this regulation:
 
 - (a) the date and time of deposit of the fish on the premises:
 - (b) the number and species of fish:
@@ -511,12 +527,18 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 - (e) the number and the district of issue of the licence (if any) of the owner of the fish:
 - (f) the address (if any) to which the fish are to be forwarded.
 
-(3) Any book compiled under this regulation shall be retained for at least 6 months after the making of the last entry therein.
+(2) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must retain registers compiled under subclause (1) for at least 6 months after the date of the last entry.
+
+(3) An officer may enter, at all reasonable times, any such premises in order to inspect any fish on the premises and to inspect and copy any entries from the register.
+
+(4) A person who contravenes subclause (1) or (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 24(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 24: replaced, on 3 February 2020, by [regulation 8](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189955) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -524,15 +546,21 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 
 #### 25 Details to be attached to sports fish
 
-No person shall place or permit to be placed or kept in any commercial freezing chamber or commercial smokehouse any sports fish to which there is not affixed or tied a label on which are legibly written the following particulars:
+(1) No person shall place or permit to be placed or kept in any commercial freezing chamber or commercial smokehouse any sports fish to which there is not affixed or tied a label on which are legibly written the following particulars:
 
 - (a) the name and address of the owner of the fish:
 - (b) the date on which the fish were deposited on the premises.
 
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 25 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 25: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 25(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 25(2): inserted, on 3 February 2020, by [regulation 9](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189956) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -540,12 +568,18 @@ No person shall place or permit to be placed or kept in any commercial freezing 
 
 #### 26 No gifts of sports fish
 
-No person shall give and no manager or person in charge of any commercial freezing chamber or commercial smokehouse shall receive any sports fish in exchange or as a full or partial consideration for the storage or any preservation or treatment of any sports fish.
+(1) No person shall give and no manager or person in charge of any commercial freezing chamber or commercial smokehouse shall receive any sports fish in exchange or as a full or partial consideration for the storage or any preservation or treatment of any sports fish.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 26: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 26(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 26(2): inserted, on 3 February 2020, by [regulation 10](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189957) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -553,12 +587,18 @@ No person shall give and no manager or person in charge of any commercial freezi
 
 #### 27 Maximum weight of sports fish
 
-No licence holder or other person shall deposit, and no manager or person in charge of any commercial freezing chamber or commercial smokehouse shall accept for deposit, in any such premises, sports fish if the licence holder or other person already has an aggregate weight of 50 kg of any such fish deposited in the premises.
+(1) No licence holder or other person shall deposit, and no manager or person in charge of any commercial freezing chamber or commercial smokehouse shall accept for deposit, in any such premises, sports fish if the licence holder or other person already has an aggregate weight of 50 kg of any such fish deposited in the premises.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 27: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 27(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 27(2): inserted, on 3 February 2020, by [regulation 11](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189958) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -576,12 +616,16 @@ No licence holder or other person shall deposit, and no manager or person in cha
 
 #### 28 No unauthorised canning of sports fish
 
-No person shall can any sports fish except in accordance with the provisions of these regulations, and no person shall be in possession of any such fish so preserved contrary to the provisions of these regulations.
+(1) A person must not can sports fish, or be in possession of canned sports fish, except in accordance with these regulations.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 28: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 28: replaced, on 3 February 2020, by [regulation 12](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189960) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -589,12 +633,18 @@ No person shall can any sports fish except in accordance with the provisions of 
 
 #### 29 No payment for canning sports fish
 
-No fee shall be paid to or accepted by any person, and no consideration shall be given to or accepted by any person, for the canning of any sports fish.
+(1) No fee shall be paid to or accepted by any person, and no consideration shall be given to or accepted by any person, for the canning of any sports fish.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 29: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 29(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 29(2): inserted, on 3 February 2020, by [regulation 13](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189961) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -602,12 +652,16 @@ No fee shall be paid to or accepted by any person, and no consideration shall be
 
 #### 30 No sale of canned sports fish
 
-No sports fish preserved in any can and no can containing sports fish shall be sold.
+(1) A person must not sell cans that contain sports fish.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 30: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 30: replaced, on 3 February 2020, by [regulation 14](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189962) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -615,12 +669,18 @@ No sports fish preserved in any can and no can containing sports fish shall be s
 
 #### 31 No trading of sports fish for canned sports fish
 
-No person shall trade, exchange, give, or receive sports fish for cans containing sports fish or for empty cans.
+(1) No person shall trade, exchange, give, or receive sports fish for cans containing sports fish or for empty cans.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 31: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 31(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 31(2): inserted, on 3 February 2020, by [regulation 15](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189963) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -628,12 +688,20 @@ No person shall trade, exchange, give, or receive sports fish for cans containin
 
 #### 32 Marking cans of sports fish
 
-No person shall can sports fish unless as soon thereafter as may be practicable on the same day the person canning the fish paints in oil paint or engraves on each can clearly and correctly the name of the licence holder who caught the fish, the number and district of issue of his licence, and the date and place where the fish was caught.
+(1) A person must not can sports fish unless, on the same day, that person marks each can clearly and correctly with—
+
+- (a) the name of the licence holder who caught the fish; and
+- (b) the number and district of issue of their licence; and
+- (c) the date and place where the fish was caught.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 32: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 32: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -641,12 +709,16 @@ No person shall can sports fish unless as soon thereafter as may be practicable 
 
 #### 33 No interference with marked cans of sports fish
 
-No person shall deface, obliterate, or alter any particulars painted or engraved on any can which contains sports fish.
+(1) A person must not deface, obliterate, or alter any information marked on a can containing sports fish.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 33: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 33: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -654,12 +726,16 @@ No person shall deface, obliterate, or alter any particulars painted or engraved
 
 #### 34 No false marking of canned sports fish
 
-No person shall paint or engrave on a can containing sports fish any incorrect or misleading information.
+(1) A person must not mark on a can containing sports fish any incorrect or misleading information.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 34 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 34: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 34: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -667,11 +743,16 @@ No person shall paint or engrave on a can containing sports fish any incorrect o
 
 #### 35 Marking cans before parting with them
 
-No person shall give away or in any way dispose of any can containing sports fish unless the can is marked in accordance with the provisions of [regulation 32](#DLM93246).
+(1) A person must not give away or in any way dispose of any can containing sports fish unless the can is marked in accordance with the provisions of [regulation 32](#DLM93246).
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 35: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 35: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -679,11 +760,16 @@ No person shall give away or in any way dispose of any can containing sports fis
 
 #### 36 No fishing while holding unmarked cans
 
-No person shall continue to fish on any day when he has in his possession any can containing sports fish on which the particulars required by [regulation 32](#DLM93246) have not been painted or engraved.
+(1) A person must not continue to fish on any day when they have in their possession any can containing sports fish on which the information required by [regulation 32](#DLM93246) has not been marked.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 36: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 36: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -691,16 +777,22 @@ No person shall continue to fish on any day when he has in his possession any ca
 
 #### 37 Maximum weight of canned sports fish
 
-No person shall have in his possession or at his disposal more than 50 kg gross weight of canned sports fish, the weight to include the weight of cans and their contents:
+(1) No person shall have in his possession or at his disposal more than 50 kg gross weight of canned sports fish, the weight to include the weight of cans and their contents:
 
 provided that no more than 23 kg gross weight of canned sports fish may be processed in the Southern Lakes District or the Rotorua District.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 37 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37 proviso: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37 proviso: amended, on 19 September 1985, by regulation 4 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 37(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 37(1) proviso: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 37(1) proviso: amended, on 19 September 1985, by regulation 4 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 37(2): inserted, on 3 February 2020, by [regulation 17](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189967) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -708,12 +800,18 @@ provided that no more than 23 kg gross weight of canned sports fish may be proce
 
 #### 38 Maximum daily quantity for transport of canned sports fish
 
-No person shall post or consign or cause to be conveyed by land, water, or air on any one day a quantity of canned sports fish exceeding in aggregate weight of cans and contents 23 kg.
+(1) No person shall post or consign or cause to be conveyed by land, water, or air on any one day a quantity of canned sports fish exceeding in aggregate weight of cans and contents 23 kg.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 38 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 38: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 38(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 38(2): inserted, on 3 February 2020, by [regulation 17](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189967) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -721,11 +819,12 @@ No person shall post or consign or cause to be conveyed by land, water, or air o
 
 #### 39 Possession of canned sports fish
 
-Any canned sports fish shall be deemed to be in possession of the person whose name and licence number are painted or engraved on the can while that person is in any launch or motor vehicle in which the can is found or in any dwellinghouse, hut, tent, encampment, or caravan of which that person is the sole occupant or one of the occupants.
+Any canned sports fish shall be deemed to be in possession of the person whose name and licence number are marked on the can while that person is in any launch or motor vehicle in which the can is found or in any dwellinghouse, hut, tent, encampment, or caravan of which that person is the sole occupant or one of the occupants.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 39 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 39: amended, on 3 February 2020, by [regulation 18](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS288749) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 39: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -734,12 +833,18 @@ Any canned sports fish shall be deemed to be in possession of the person whose n
 
 #### 40 No canned sports fish in public eating house
 
-No manager or person in charge of any hotel, boardinghouse, or restaurant shall serve, allow, or cause to be served, or in any way supply to any guest of that hotel, boardinghouse, or restaurant any meal consisting wholly or in part of canned sports fish.
+(1) No manager or person in charge of any hotel, boardinghouse, or restaurant shall serve, allow, or cause to be served, or in any way supply to any guest of that hotel, boardinghouse, or restaurant any meal consisting wholly or in part of canned sports fish.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 40 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 40: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 40(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 40(2): inserted, on 3 February 2020, by [regulation 19](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189968) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -778,17 +883,43 @@ No manager or person in charge of any hotel, boardinghouse, or restaurant shall 
 
 provided that this requirement shall cease if the culvert or ford is completely removed or a written exemption has been given by the Director-General.
 
+(3) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(3): inserted, on 3 February 2020, by [regulation 20](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189969) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM93262"></a>
 
 #### 43 Dams and diversion structures
 
-(1) The Director-General may require that any dam or diversion structure proposed to be built include a fish facility:
+(1) The Director-General may require that a dam or diversion structure proposed to be built include a fish facility, except if the dam or diversion structure is subject to a water right issued before 1 January 1984 under the Water and Soil Conservation Act 1967.
 
-provided that this requirement shall not apply to any dam or diversion structure subject to a water right issued under the provisions of the Water and Soil Conservation Act 1967 prior to 1 January 1984.
+(2) A person proposing to build a dam or diversion structure must—
 
-(2) Any person proposing to build such a dam or diversion structure shall notify the Director-General and forward a submission seeking the Director-General’s approval or dispensation from the requirements of these regulations, shall supply to the Director-General such information as is reasonably required by the Director-General to assist him in deciding his requirements (including plans and specifications of the proposed structure and any proposed fish facility).
+- (a) notify the Director-General; and
+- (b) forward a submission seeking the Director-General’s approval or dispensation from the requirements of these regulations; and
+- (c) supply to the Director-General any information that is reasonably required to assist the Director-General in deciding any requirements that may apply (including plans and specifications of the proposed structure and any proposed fish facility).
 
-(3) Should the Director-General consider that the information supplied is inadequate, he shall, within 28 days, advise the applicant as to what further information is required.
+(3) If the Director-General considers that the information supplied under subclause (2)(c) is inadequate, the Director-General may, within 28 days, advise the applicant as to what further information is required.
+
+(4) A person who contravenes a requirement of the Director-General under subclause (1), or contravenes subclause (2), commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(5) Subclause (4) does not prevent the prosecution of, and conviction for, a contravention of a requirement of the Director-General under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: replaced, on 3 February 2020, by [regulation 21](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189970) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93263"></a>
 
@@ -813,9 +944,18 @@ provided that this requirement shall not apply to any dam or diversion structure
 
 (5) The manager of every dam or diversion structure in connection with which a fish facility is provided shall at all times keep such fish facility in good and satisfactory repair and order, so that fish may freely pass and return at all times or are prevented from passing as specified under these regulations.
 
+(6) A person who contravenes a requirement of the Director-General under subclause (1), or contravenes subclause (5), commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(7) Subclause (6) does not prevent the prosecution of, and conviction for, a contravention of a requirement of the Director-General under subclause (1), or a contravention of subclause (5).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 44(3): amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Regulation 44(6): inserted, on 3 February 2020, by [regulation 22](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189971) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 44(7): inserted, on 3 February 2020, by [regulation 22](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189971) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -823,11 +963,21 @@ provided that this requirement shall not apply to any dam or diversion structure
 
 #### 45 Adequate water
 
-The manager of every dam or diversion structure in connection with which a fish facility is provided shall, subject to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any relevant determination under that Act, maintain a flow of water through or past such fish facility sufficient in quantity to allow the facility to function as specified at all times or periods specified; but no person shall be liable for a breach of this regulation due to drought, flood, or other sources beyond his control if the default is made good as soon as reasonably possible.
+(1) The manager of a dam or diversion structure that includes a fish facility must, subject to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any relevant determination under that Act, maintain a flow of water through or past the fish facility in sufficient quantity to allow the facility to function as specified at all times or periods specified.
+
+(2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(3) However, a person is not liable under subclause (1) if their contravention is—
+
+- (a) due to drought, flood, or other sources beyond their control; and
+- (b) made good as soon as is reasonably possible.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45: amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Regulation 45: replaced, on 3 February 2020, by [regulation 23](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189973) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -843,13 +993,33 @@ provided that nothing in this regulation shall affect the liability of a manager
 
 #### 47 Damage
 
-No person shall wilfully injure or damage any fish facility.
+A person who damages a fish facility commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: replaced, on 3 February 2020, by [regulation 24](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189975) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93267"></a>
 
 #### 48 Alterations
 
-No person shall, without the written consent of the Director-General, make a structural alteration in any fish facility.
+(1) No person shall, without the written consent of the Director-General, make a structural alteration in any fish facility.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(2): inserted, on 3 February 2020, by [regulation 25](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189976) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93268"></a>
 
@@ -861,7 +1031,18 @@ Any officer may at all reasonable times enter upon any fish facility and upon an
 
 #### 50 Protection of fish
 
-No person, other than an officer acting in his official capacity, shall take or attempt to take any fish on its passage through a fish facility, or place any obstruction therein or within a radius of 50 m of any point of a fish facility, or shall within a radius of 50 m of any point of a fish facility use any contrivance whereby fish may be impeded in any way in freely entering or passing through or passing by a fish facility except as may be provided by the Director-General in writing to the manager of the fish facility.
+(1) No person, other than an officer acting in his official capacity, shall take or attempt to take any fish on its passage through a fish facility, or place any obstruction therein or within a radius of 50 m of any point of a fish facility, or shall within a radius of 50 m of any point of a fish facility use any contrivance whereby fish may be impeded in any way in freely entering or passing through or passing by a fish facility except as may be provided by the Director-General in writing to the manager of the fish facility.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(2): inserted, on 3 February 2020, by [regulation 25](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189976) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93270"></a>
 
@@ -971,11 +1152,16 @@ No person, other than an officer acting in his official capacity, shall take or 
 
 #### 57A Fishing competitions require approval of Fish and Game Council
 
-No fishing competition in respect of sports fish shall be held unless it has been approved in writing by the Fish and Game Council having jurisdiction over the waters concerned.
+(1) A person must not hold a fishing competition in respect of sports fish unless the person has the written approval of the Fish and Game Council that has jurisdiction over the waters concerned.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57A: inserted, on 27 September 1990, by regulation 5 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 57A: replaced, on 3 February 2020, by [regulation 26](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189978) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1050,9 +1236,15 @@ In considering an application under this Part, a Fish and Game Council shall hav
 
 (2) A Fish and Game Council may revoke its approval of an application if the holder fails to comply with subclause (1).
 
+(3) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 57E: inserted, on 27 September 1990, by regulation 5 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 57E(3): inserted, on 3 February 2020, by [regulation 27](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189979) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1060,11 +1252,18 @@ In considering an application under this Part, a Fish and Game Council shall hav
 
 #### 57F Rental
 
-Where a Fish and Game Council approves a fishing competition under this Part and an entrance fee is charged by the holder, the holder shall be liable to pay to the Council a rental of $40, plus $5 for each participant aged 16 years or over and $2 for each participant aged under 16 years.
+(1) Where a Fish and Game Council approves a fishing competition under this Part and an entrance fee is charged by the holder, the holder must pay to the Council a rental of $40, plus $5 for each participant aged 16 years or over and $2 for each participant aged under 16 years.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57F: inserted, on 27 September 1990, by regulation 5 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 57F(1): amended, on 3 February 2020, by [regulation 28(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189980) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 57F(2): inserted, on 3 February 2020, by [regulation 28(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189980) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1126,6 +1325,11 @@ Where a Fish and Game Council approves a fishing competition under this Part and
 
 (1) No person shall, without the written authority of the Director-General, transfer any sports fish or fish ova from any lake, river, or stream of any catchment and place, liberate, or introduce such sports fish or fish ova into any lake, river, or stream of any other catchment.
 
+(1A) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
 (2) For the purposes of this regulation any lake, river, or stream that is permanently interconnected by an artificial waterway, that provides passage for fish, shall be deemed to be part of the same catchment:
 
 provided that the Director-General shall not authorise such transfers of fish or fish ova without the written agreement of the Fish and Game Council or Councils within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) that administer the waters of the catchment into which the transfer is to be made.
@@ -1135,6 +1339,7 @@ provided that the Director-General shall not authorise such transfers of fish or
 - Regulation 62 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 62(1): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Regulation 62(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 62(1A): inserted, on 3 February 2020, by [regulation 29](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189982) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 62(2) proviso: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -1155,18 +1360,24 @@ provided that the Director-General shall not authorise such transfers of fish or
 
 #### 64 No unauthorised catching or keeping of certain fish
 
-No person shall, except with the prior consent in writing of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the district within which it is proposed to catch or keep the fish and except in compliance with such conditions as the Council may lay down—
+(1) No person shall, except with the prior consent in writing of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the district within which it is proposed to catch or keep the fish and except in compliance with such conditions as the Council may lay down—
 
 - (a) obtain or keep in captivity any live sports fish.
 - (b) *\[Revoked\]*
 
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 64: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 64(a): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
-- Regulation 64(a): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 64(a): amended, on 22 August 1986, by regulation 4(a) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
-- Regulation 64(b): revoked, on 22 August 1986, by regulation 4(b) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
+- Regulation 64(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 64(1)(a): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Regulation 64(1)(a): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 64(1)(a): amended, on 22 August 1986, by regulation 4(a) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
+- Regulation 64(1)(b): revoked, on 22 August 1986, by regulation 4(b) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
+- Regulation 64(2): inserted, on 3 February 2020, by [regulation 30](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189983) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1176,6 +1387,13 @@ No person shall, except with the prior consent in writing of the Fish and Game C
 
 (1) Subject to subclause (2) and to [Part 8A](#DLM93718), no person shall have in his possession or under his control, or rear, raise, hatch, or consign any of those species (including subspecies, hybrids, and variations of those species) specified in [Schedule 3](#DLM93750) (in this regulation referred to as noxious fish).
 
+(1A) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(1B) Subclause (1A) does not prevent the prosecution of, and conviction for, a contravention of subclause (1).
+
 (2) The Director-General may authorise in writing any person to have in his possession any noxious fish. Any such authorisation may contain such conditions as the Director-General considers necessary and any such conditions may be varied in writing at any time.
 
 (3) Every authority under this regulation may be revoked by the Director-General at any time and, upon revocation, the species of noxious fish the subject of the authority may, after 24 hours notice given to the holder of the revoked authority, be taken without payment or other compensation by an officer authorised in that behalf and destroyed or otherwise dealt with in such manner as the Director-General may direct.
@@ -1183,6 +1401,8 @@ No person shall, except with the prior consent in writing of the Fish and Game C
 <details><summary>Amendment history</summary>
 
 - Regulation 65(1): amended, on 27 September 1990, by regulation 6 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 65(1A): inserted, on 3 February 2020, by [regulation 31](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189984) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 65(1B): inserted, on 3 February 2020, by [regulation 31](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189984) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1190,7 +1410,18 @@ No person shall, except with the prior consent in writing of the Fish and Game C
 
 #### 66 No fish refuse on banks
 
-No person shall leave any fish, or any cleanings or offal from fish, lying unburied on the bank or margin of any waters.
+(1) No person shall leave any fish, or any cleanings or offal from fish, lying unburied on the bank or margin of any waters.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(2): inserted, on 3 February 2020, by [regulation 32](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189985) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93717"></a>
 
@@ -1230,6 +1461,13 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 
 (3) Every licence issued under this regulation shall be subject to such conditions as the Director-General thinks fit to impose.
 
+(3A) A person who contravenes any conditions imposed under subclause (3) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(3B) Subclause (3A) does not prevent the prosecution of, and conviction for, a contravention of any conditions imposed under subclause (3).
+
 (4) Every licence issued under this regulation may be revoked by the Director-General at any time and, upon revocation, any fish taken under the licence may, after 24 hours notice given to the holder of the revoked licence, be taken without payment or other compensation by an officer authorised in that behalf and destroyed or otherwise dealt with in such manner as the Director-General may direct.
 
 (5) If the Director-General revokes a licence issued under this regulation, he or she shall give to the holder in writing the reasons for his or her decision.
@@ -1241,6 +1479,8 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 <details><summary>Amendment history</summary>
 
 - Regulation 67A: inserted, on 27 September 1990, by regulation 7 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 67A(3A): inserted, on 3 February 2020, by [regulation 33](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189986) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 67A(3B): inserted, on 3 February 2020, by [regulation 33](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189986) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1252,9 +1492,18 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 
 (2) All fish taken in accordance with subclause (1) shall be immediately killed by the person who has taken the fish.
 
+(3) A person who contravenes subclause (1) or (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(4) Subclause (3) does not prevent the prosecution of, and conviction for, a contravention of subclause (2).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 67B: inserted, on 27 September 1990, by regulation 7 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 67B(3): inserted, on 3 February 2020, by [regulation 34](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS289064) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 67B(4): inserted, on 3 February 2020, by [regulation 34](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS289064) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1262,7 +1511,7 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 
 #### 67C Containment areas to be established
 
-The Director-General, by notice in the *Gazette*,—
+(1) The Director-General, by notice in the *Gazette*,—
 
 - (a) shall establish and describe containment areas for the purposes of this Part:
 - (b) may specify conditions applicable in respect of the taking of European carp or Japanese koi from any containment area:
@@ -1270,9 +1519,18 @@ The Director-General, by notice in the *Gazette*,—
 - (d) may specify the purposes for which such fish may be taken from any specified waters of any containment area:
 - (e) may prohibit the taking of such fish from any specified waters of any containment area.
 
+(2) A person who takes fish in contravention of a notice made under subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(3) Subclause (2) does not prevent the prosecution of, and conviction for, the taking of fish in contravention of a notice made under subclause (1).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 67C: inserted, on 27 September 1990, by regulation 7 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 67C(2): inserted, on 3 February 2020, by [regulation 35](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189987) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 67C(3): inserted, on 3 February 2020, by [regulation 35](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189987) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1284,11 +1542,26 @@ The Director-General, by notice in the *Gazette*,—
 
 #### 68 Faunistic reserves
 
-The Minister may from time to time, by notice in the *Gazette*, declare any water or waters to be a faunistic reserve, whereupon in respect of any such water so declared, in addition to restrictions on the transfer to and release into waters of fish and other forms of aquatic life imposed by these regulations, it shall be unlawful for any person without the consent in writing of the Director-General, given solely for purposes of scientific investigation,—
+(1) The Minister may, by notice in the *Gazette*, declare any water or waters to be a faunistic reserve.
 
-- (a) to take, injure, or kill any fish or any form of live aquatic mollusca, crustacea, protozoa, insecta, or worms:
-- (b) to be in possession of any fish or any form of aquatic mollusca, crustacea, protozoa, insecta, or worms taken from that water:
-- (c) to introduce or plant any form of aquatic plant.
+(2) In respect of any water or waters declared to be a faunistic reserve, in addition to restrictions on the transfer to and release into waters of fish and other forms of aquatic life imposed by these regulations, a person must not—
+
+- (a) take, injure, or kill any fish or any form of live aquatic mollusca, crustacea, protozoa, insecta, or worms; or
+- (b) be in possession of any fish or any form of aquatic mollusca, crustacea, protozoa, insecta, or worms taken from that water; or
+- (c) introduce or plant any form of aquatic plant.
+
+(3) However, a person may do any of the things specified in subclause (2)(a) to (c) with the consent in writing of the Director-General given solely for the purpose of scientific investigation.
+
+(4) A person who contravenes subclause (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68: replaced, on 3 February 2020, by [regulation 36](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189989) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM93728"></a>
 
@@ -1298,11 +1571,23 @@ The Minister may from time to time, by notice in the *Gazette*, declare any wate
 
 #### 69 No taking of grayling
 
-No person shall intentionally fish for, take, or kill grayling or fish of the genus *Prototroctes*, and any person unintentionally taking or killing any grayling or any such fish shall forthwith convey or cause it to be conveyed to an officer of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the district within which the grayling was killed, and shall give to that officer full particulars of the time and place of the capture of the grayling.
+(1) A person must not intentionally fish for, take, or kill grayling or fish of the genus *Prototroctes*.
+
+(2) A person who unintentionally kills a grayling or a fish of the genus *Prototroctes* must, as soon as practicable,—
+
+- (a) give the fish to an officer of the Fish and Game Council for the district within which the fish was killed; and
+- (b) provide the officer with details of when and where the grayling was killed.
+
+(3) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+(4) In this regulation, **Fish and Game Council** has the meaning given in [section 2(1)](../../../act/public/1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 69: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 69: replaced, on 3 February 2020, by [regulation 37](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189991) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1338,21 +1623,18 @@ No person shall intentionally fish for, take, or kill grayling or fish of the ge
 
 #### 72 Offences and penalties
 
-(1) Every person who commits an offence against these regulations for which no penalty is provided elsewhere than in this regulation is liable on conviction to a fine not exceeding $5,000.
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $5,000 if the person—
 
-(2) Every person commits an offence against these regulations who contravenes, or fails to comply with, any of [regulations 20](#DLM93229), [21](#DLM93231), [22](#DLM93234), [24 to 38](#DLM93237), [40](#DLM93255), [42](#DLM93261), [43(2)](#DLM93262), [44(5)](#DLM93263), [45](#DLM93264), [47](#DLM93266), [48](#DLM93267), [50](#DLM93269),  [57A](#DLM93289), [57E(1)](#DLM93297), [62](#DLM93707), [64 to 66](#DLM93711), [67B(2)](#DLM93722), [68](#DLM93727), and [69](#DLM93729).
+- (a) contravenes a requirement of the Director-General made under either of [regulations 43(1)](#DLM93262) and [44(1)](#DLM93263); or
+- (b) contravenes conditions imposed by the Director-General under [regulation 67A(3)](#DLM93720); or
+- (c) takes fish in contravention of a *Gazette* notice made under [regulation 67C(1)](#DLM93724); or
+- (d) contravenes any of [regulations 44(5)](#DLM93263), [65(1)](#DLM93714), and [67B(2)](#DLM93722).
 
-(3) Every person commits an offence against these regulations who fails to comply with any requirement made by the Director-General under [regulation 43(1)](#DLM93262) or [regulation 44(1)](#DLM93263).
-
-(4) Every person commits an offence against these regulations who contravenes, or fails to comply with, any conditions imposed under [regulation 67A](#DLM93720) or [regulation 67C](#DLM93724).
+(2) A person who commits an offence, other than an infringement offence, for which no penalty is provided elsewhere than in this regulation, is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 72(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 72(2): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
-- Regulation 72(2): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
-- Regulation 72(3): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
-- Regulation 72(4): added, on 27 September 1990, by regulation 8 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 72: replaced, on 3 February 2020, by [regulation 38](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189994) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -1467,11 +1749,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 2](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189995)
+
 Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55): [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142)
 
 [Freshwater Fisheries Amendment Regulations 2016](../2016/81-freshwater-fisheries-amendment-regulations-2016.md#DLM6808629) (LI 2016/81)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Freshwater Fisheries Amendment Regulations 1997](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238822) (SR 1997/176)
 
