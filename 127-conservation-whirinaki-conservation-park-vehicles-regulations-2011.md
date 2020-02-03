@@ -10,7 +10,9 @@ gazetted: "2011-05-12"
 
 # Conservation (Whirinaki Conservation Park: Vehicles) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/127/en/2011-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/127-conservation-whirinaki-conservation-park-vehicles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/127/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 February 2020
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 9th day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 48(1)(f)](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) of the Conservation Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Conservation.
+
+Pursuant to [section 48(1)(f)](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -175,30 +183,29 @@ These regulations do not limit or affect the requirements in or under any other 
 
 <a id="DLM3644054"></a>
 
-#### 13 Offences
+#### 13 Infringement offence
 
-(1) This regulation does not apply to—
+(1) A person who drives a vehicle on a walking track commits an infringement offence and is liable to—
 
-- (a) the Director-General:
-- (b) the Director-General's delegate:
-- (c) the Minister of Conservation:
-- (d) the Minister of Conservation's delegate:
-- (e) employees of the Department.
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $600.
 
-(2) A person who drives a vehicle on a walking track commits an offence, unless subclause (3) or (4) applies to the person.
+(2) Subclause (1) does not apply to—
 
-(3) The person does not commit an offence if the person is responding to an emergency involving danger to life or property.
+- (a) the Director-General, or their delegate:
+- (b) the Minister of Conservation, or their delegate:
+- (c) employees of the Department:
+- (d) a person responding to an emergency involving danger to life or property:
+- (e) a person who has express authorisation under—
+  - (i) a contract, permit, concession, right, or other authority under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609); or
+  - (ii) a permit granted under [regulation 4](#DLM3644015), including an extension under [regulation 6](#DLM3644018); or
+  - (iii) a notice published under [regulation 8](#DLM3644020), including a further notice under [regulation 10](#DLM3644024).
 
-(4) The person does not commit an offence if the person has express authorisation under—
+<details><summary>Amendment history</summary>
 
-- (a) a contract made under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609); or
-- (b) a permit, concession, right, or other authority under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609); or
-- (c) a permit granted under [regulation 5](#DLM3644009); or
-- (d) a permit granted under [regulation 5](#DLM3644009) and extended or amended under [regulation 6](#DLM3644018); or
-- (e) a notice published under [regulation 8](#DLM3644020); or
-- (f) a further notice published under [regulation 10](#DLM3644024).
+- Regulation 13: replaced, on 3 February 2020, by [regulation 4](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189945) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
-(5) A person convicted of an offence under subclause (2) is liable to a fine not exceeding $5000.
+</details>
 
 <a id="DLM3644011"></a>
 
@@ -353,22 +360,28 @@ Starts at intersection with Moerangi Track near Te Wairoa (Rogers) Hut (BG39 293
 
 [r 3](#DLM3644033)
 
-![Image](127-conservation-whirinaki-conservation-park-vehicles-regulations-2011/cwcpvrsch2.jpg)
+![Map of Whirinaki Conservation Park](127-conservation-whirinaki-conservation-park-vehicles-regulations-2011/cwcpvrsch2.jpg)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3644080"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations prevent people using vehicles on walking tracks in the Whirinaki Conservation Park as a general rule. The regulations also provide for exemptions from the general rule. A person who uses a vehicle on a walking track and is not covered by an exemption commits an offence.
-
-The regulations come into force 28 days after they are notified in the *Gazette*.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 May 2011.
 
-These regulations are administered by the Department of Conservation.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Conservation (Whirinaki Conservation Park: Vehicles) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 1](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189946)
