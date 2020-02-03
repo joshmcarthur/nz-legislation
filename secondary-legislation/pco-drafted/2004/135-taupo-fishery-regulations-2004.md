@@ -10,9 +10,9 @@ gazetted: "2004-05-27"
 
 # Taupo Fishery Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 3 February 2020
 
 Silvia Cartwright, Governor-General
 
@@ -142,12 +142,23 @@ These regulations come into force on 1 July 2004.
 
 #### 6 Restriction on taking fish from or near control apparatus
 
-A person must not take any fish in or from any water which is within 100 m of any net, trap, pound net, electrical device, or other contrivance—
+(1) A person must not take any fish in or from any water which is within 100 m of any net, trap, pound net, electrical device, or other contrivance—
 
 - (a) erected or placed for the purpose of preventing or controlling the movement of fish; and
 - (b) used by any person for—
   - (i) the purposes of the protection, management, enhancement, or conservation of fish; or
   - (ii) other authorised purposes.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): inserted, on 3 February 2020, by [regulation 40](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189997) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 ### Licences
 
@@ -203,9 +214,21 @@ Licences issued to take trout must be in the forms and for the classes fixed by 
 
 (2) The appropriate fee must be paid to the issuing officer before the issue of the licence.
 
-(3) Every person commits an offence against these regulations who, with the intention of obtaining a licence for a fee lower than the fee set by notice in the *Gazette*, makes any false representation to an issuing officer as to the age of himself or herself or of any other person or as to whether or not he or she or any other person is attending school full time as a pupil.
+(3) A person commits an infringement offence if the person, with the intention of obtaining a licence for a fee lower than the fee set by notice in the *Gazette*, makes any false representation to an issuing officer as to the age of himself or herself or of any other person or as to whether or not he or she or any other person is attending school full time as a pupil.
 
 (4) Despite subclause (1), the Director-General may issue a licence to a person either for no fee or for a reduced fee that the Director-General approves.
+
+(5) A person who commits the infringement offence referred to in subclause (3) is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 3 February 2020, by [regulation 41(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189998) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 10(5): inserted, on 3 February 2020, by [regulation 41(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189998) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258437"></a>
 
@@ -236,9 +259,15 @@ A licence is not transferable to a person who is not named in the licence to tak
 
 (2) A person must not intentionally falsify or intentionally omit any information that may, under these regulations, be specified in a licence.
 
+(3) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 1 July 2016, by [regulation 10](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808691) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 13(3): inserted, on 3 February 2020, by [regulation 42](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189999) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -280,9 +309,15 @@ Every licence issued in respect of the Taupo District is to be treated as if it 
 
 (2) In this regulation, **commercial ship** has the same meaning as in the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659).
 
+(3) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 17(1): amended, on 1 July 2016, by [regulation 12](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808695) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 17(3): inserted, on 3 February 2020, by [regulation 43](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190000) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -304,10 +339,21 @@ Every licence issued in respect of the Taupo District is to be treated as if it 
 
 #### 19 Anglers to give name and address, and produce licence
 
-Every person taking trout or in possession of a rod or gear suitable for taking trout must, if required to do so by an officer,—
+(1) Every person taking trout or in possession of a rod or gear suitable for taking trout must, if required to do so by an officer,—
 
 - (a) give his or her full name and place of residence, and, if also required to do so by the officer, produce and show to the officer his or her licence and the contents of his or her creel or container and any lure or bait in his or her possession:
 - (b) make or give legibly and clearly a specimen signature for comparison with the signature of the holder on the licence required under [regulation 9](#DLM258435).
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2): inserted, on 3 February 2020, by [regulation 44](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS209609) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258447"></a>
 
@@ -349,10 +395,21 @@ Every person taking trout or in possession of a rod or gear suitable for taking 
 
 #### 23 Tagged trout
 
-A person must not, except with the prior written authority of the Director-General, mark any living trout by—
+(1) A person must not, except with the prior written authority of the Director-General, mark any living trout by—
 
 - (a) attaching to it a tag or other distinguishing device; or
 - (b) clipping or removing a fin or fins.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2): inserted, on 3 February 2020, by [regulation 45](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190001) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 ### Bag and size limits
 
@@ -380,40 +437,83 @@ A person must not, except with the prior written authority of the Director-Gener
 
 #### 25 Register for trout
 
-(1) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must not receive any trout for any purpose or have any trout in those premises unless—
-
-- (a) on the day of and at the time of deposit he or she makes or causes to be made correctly in a book kept on the premises for that purpose the entries in respect of the trout specified in subclause (2); and
-- (b) he or she permits any officer to enter those premises at all reasonable times and to inspect any fish in the premises and to inspect and copy any entries from that book.
-
-(2) The entries to be made in accordance with subclause (1) are as follows:
+(1) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must not receive any trout or have any trout on the premises, unless the following details are kept in a record on the premises as a register for trout under this regulation:
 
 - (a) the date and time of deposit of the fish on the premises:
-- (b) the number of fish:
-- (c) the name and address of the owner of the fish:
-- (d) the address (if any) to which the fish are to be forwarded or the name and address of the person taking delivery of the fish.
+- (b) the number and species of fish:
+- (c) the total weight of fish:
+- (d) the name and address of the owner of the fish:
+- (e) the number and the district of issue of the licence (if any) of the owner of the fish:
+- (f) the address (if any) to which the fish are to be forwarded.
 
-(3) A book kept under this regulation must be retained for at least 6 months after the last entry is made in it.
+(2) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must retain registers compiled under subclause (1) for at least 6 months after the date of the last entry.
+
+(3) An officer may enter, at all reasonable times, any such premises in order to inspect any fish on the premises and to inspect and copy any entries from the register.
+
+(4) A person who contravenes subclause (1) or (2) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: replaced, on 3 February 2020, by [regulation 46](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190003) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258455"></a>
 
 #### 26 Details to be attached to trout
 
-A person must not place or permit to be placed or kept in any commercial freezing chamber or commercial smokehouse any trout unless there is affixed or tied to the trout a label on which is legibly written—
+(1) A person must not place or permit to be placed or kept in any commercial freezing chamber or commercial smokehouse any trout unless there is affixed or tied to the trout a label on which is legibly written—
 
 - (a) the name and address of the owner of the fish; and
 - (b) the date on which the fish were deposited on the premises.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2): inserted, on 3 February 2020, by [regulation 47](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190004) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258456"></a>
 
 #### 27 No gifts of trout
 
-A person must not give, and a manager or person in charge of any commercial freezing chamber or commercial smokehouse must not receive, any trout in exchange or as a full or partial consideration for the storage or any preservation or treatment of any trout.
+(1) A person must not give, and a manager or person in charge of any commercial freezing chamber or commercial smokehouse must not receive, any trout in exchange or as a full or partial consideration for the storage or any preservation or treatment of any trout.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2): inserted, on 3 February 2020, by [regulation 48](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190005) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258457"></a>
 
 #### 28 Maximum number of trout
 
-A person must not deposit, and a manager or person in charge of any commercial freezing chamber or commercial smoke-house must not accept for deposit, in those premises, trout if the person already has a total of 12 trout deposited in the premises.
+(1) A person must not deposit, and a manager or person in charge of any commercial freezing chamber or commercial smoke-house must not accept for deposit, in those premises, trout if the person already has a total of 12 trout deposited in the premises.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(2): inserted, on 3 February 2020, by [regulation 49](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190006) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 ### Offences and penalties
 
@@ -421,17 +521,15 @@ A person must not deposit, and a manager or person in charge of any commercial f
 
 #### 29 Offences and penalties
 
-(1) Every person commits an offence who does any act in contravention of, or fails to comply with, these regulations.
+(1) A person who contravenes [regulation 40](#DLM258472) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(2) Every person who commits an offence against these regulations is liable on conviction—
+(2) A person who commits an offence against [regulation 6](#DLM258431), [23](#DLM258450), [25](#DLM258454), [26](#DLM258455), or [39](#DLM258471) is liable on conviction to a further fine not exceeding $10 for each fish in respect of which the offence was committed.
 
-- (a) to a fine not exceeding $5,000 in respect of any offence; and
-- (b) in the case of an offence against [regulation 6](#DLM258431), [23](#DLM258450), [25](#DLM258454), [26](#DLM258455), or [39](#DLM258471), to a further fine not exceeding $10 for each fish in respect of which the offence was committed.
+(3) A person who commits an offence, other than an infringement offence, for which no penalty is provided elsewhere than in this regulation is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 29(2)(b): amended, on 1 July 2016, by [regulation 16](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808699) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 29: replaced, on 3 February 2020, by [regulation 50](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190008) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
 
@@ -571,10 +669,21 @@ The Department must provide secretarial services to the Committee.
 
 #### 39 Keeping live trout in captivity
 
-A person must not obtain or keep in captivity any live trout for any purpose, unless the person—
+(1) A person must not obtain or keep in captivity any live trout for any purpose, unless the person—
 
 - (a) has the prior written authority of the Director-General; and
 - (b) complies with any conditions that the Director-General may impose.
+
+(2) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(2): inserted, on 3 February 2020, by [regulation 51](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190009) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258472"></a>
 
@@ -586,6 +695,13 @@ A person must not obtain or keep in captivity any live trout for any purpose, un
 - (b) any other fish indigenous to New Zealand (except any fish of the genus *Galaxias* (whitebait), any lamprey, and eel); or
 - (c) smelt; or
 - (d) the ova, young, or fry of the fish specified in paragraphs (a) to (c).
+
+(1A) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $400; or
+- (b) a fine imposed by a court not exceeding $800.
+
+(1B) Subclause (1A) does not prevent the prosecution of, and conviction for, a contravention of subclause (1).
 
 (2) However,—
 
@@ -603,15 +719,33 @@ A person must not obtain or keep in captivity any live trout for any purpose, un
 - (a) the name, birth date, address, phone number (if any), and email address (if any) of that member:
 - (b) any conditions, restrictions, or limitations on that authorisation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1A): inserted, on 3 February 2020, by [regulation 52](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190010) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 40(1B): inserted, on 3 February 2020, by [regulation 52](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190010) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
+
 <a id="DLM258473"></a>
 
 #### 41 Control of noxious fish
 
 (1) A person must not have in his or her possession or under his or her control, or rear, raise, hatch, or consign any of the species (including subspecies, hybrids, and variations of those species) specified in [Schedule 2](#DLM258480) (**noxious fish**).
 
+(1A) A person who contravenes subclause (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $800; or
+- (b) a fine imposed by a court not exceeding $1,600.
+
 (2) However, the Director-General may authorise in writing any person to have in his or her possession any noxious fish. An authorisation may contain any conditions that the Director-General considers necessary, and the conditions may be varied in writing at any time.
 
 (3) Every authority under this regulation may be revoked by the Director-General at any time and, on revocation, the species of noxious fish that are the subject of the authority may, after 24 hours notice given to the holder of the revoked authority, be taken without payment or other compensation by an officer authorised in that behalf and destroyed or otherwise dealt with in any manner that the Director-General may direct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1A): inserted, on 3 February 2020, by [regulation 53](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190011) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 ### Miscellaneous
 
@@ -622,6 +756,17 @@ A person must not obtain or keep in captivity any live trout for any purpose, un
 (1) A person must not promote, organise, or participate in a fishing competition where an entry fee is charged or where a total prize value exceeding $5,000 is offered unless the competition has been approved in writing by the Director-General.
 
 (2) An approval given under subclause (1) may be given subject to any conditions that the Director-General considers appropriate to protect the sustainability of the trout populations and overall angling values.
+
+(3) A person who contravenes subclause (1), or any conditions imposed by the Director-General under subclause (2), commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(3): inserted, on 3 February 2020, by [regulation 54](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190012) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+
+</details>
 
 <a id="DLM258477"></a>
 
@@ -703,8 +848,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 3](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190013)
+
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 204](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382271)
 
 [Taupo Fishery Amendment Regulations 2016](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808663) (LI 2016/82)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
