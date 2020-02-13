@@ -10,9 +10,9 @@ gazetted: "1954-12-09"
 
 # Patents Regulations 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2020-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2017
+**Version as at:** 13 February 2020
 
 C W M Norrie, Governor-General
 
@@ -217,9 +217,9 @@ Every person concerned in any proceedings to which these regulations relate and 
 
 #### 19 Appropriate application forms to be used
 
-(1) An application, other than a convention application, shall be made in form 1.
+(1) An application, other than a convention application, shall be made in [form 1](#DLM4156200).
 
-(2) A convention application shall be made in form 2.
+(2) A convention application shall be made in [form 2](#DLM4156201).
 
 (3) An application for the grant of a patent of addition instead of an independent patent shall be made in [form 3](#DLM7766).
 
@@ -1671,8 +1671,9 @@ The times prescribed by these regulations for doing any act, or taking any proce
 | **Item** | **Matter** |  | **Fee**<br>**($)** |
 | --- | --- | --- | --- |
 | 1 | On filing provisional specification |  | 50.00 |
-| 2 | On filing complete specification |  | 250.00 |
-| 3 | Application to amend complete specification (whether before or after acceptance) |  | 60.00 |
+| 2 | On filing complete specification |  | 500.00 |
+| 3 | Application to amend complete specification before acceptance |  | 150.00 |
+| 3A | Application to amend complete specification after acceptance |  | 500.00 |
 | 4 | Amendment of patent under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of Act |  | 60.00 |
 | 5 | Application to renew patent: fourth year |  | 170.00 |
 | 6 | Application to renew patent: seventh year |  | 340.00 |
@@ -1691,6 +1692,9 @@ The times prescribed by these regulations for doing any act, or taking any proce
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 item 2: replaced, on 13 February 2020, by [regulation 3(2)](../2019/220-patents-amendment-regulations-2019.md#LMS240828) of the Patents Amendment Regulations 2019 (LI 2019/220).
+- Schedule 1 item 3: replaced, on 13 February 2020, by [regulation 3(2)](../2019/220-patents-amendment-regulations-2019.md#LMS240828) of the Patents Amendment Regulations 2019 (LI 2019/220).
+- Schedule 1 item 3A: inserted, on 13 February 2020, by [regulation 3(2)](../2019/220-patents-amendment-regulations-2019.md#LMS240828) of the Patents Amendment Regulations 2019 (LI 2019/220).
 - Schedule 1 item 10: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Schedule 1 item 11: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Schedule 1 item 12: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
@@ -3202,6 +3206,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents Amendment Regulations 2019 (LI 2019/220): [regulation 3](../2019/220-patents-amendment-regulations-2019.md#LMS240828)
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
