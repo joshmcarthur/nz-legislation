@@ -10,9 +10,9 @@ gazetted: "2014-08-14"
 
 # Patents Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/275/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/275/en/2020-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2018
+**Version as at:** 13 February 2020
 
 Jerry Mateparae, Governor-General
 
@@ -112,6 +112,18 @@ SR 1992/316 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 </details>
 
+<a id="LMS311716"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS311808) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 13 February 2020, by [regulation 5](../2019/220-patents-amendment-regulations-2019.md#LMS240832) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
+
 <a id="DLM6166227"></a>
 
 #### 4 Application
@@ -134,19 +146,34 @@ SR 1992/316 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 5 Amount of fees and penalties
 
-(1) The fees and penalties set out in the [Schedule](#DLM6166485) are payable in respect of the matters set out in that schedule.
+(1) The fees and penalties set out in [Schedule 1](#DLM6166485) are payable in respect of the matters set out in that schedule.
 
 (2) The fees and penalties are exclusive of goods and services tax.
 
 SR 2003/187 [r 167](../2003/187-trade-marks-regulations-2003.md#DLM202847)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 13 February 2020, by [regulation 6](../2019/220-patents-amendment-regulations-2019.md#LMS240833) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
+
 <a id="DLM6166232"></a>
 
 #### 6 Time of payment of fees and penalties
 
-Fees and penalties must be paid at the time of making an application or a request, or on giving notice or filing information or a document, in respect of which a fee or penalty is payable, unless an arrangement acceptable to the Commissioner has been made for payment at another time.
+(1) Fees and penalties, other than an excess claims fee, must be paid at the time of making an application or a request, or on giving notice or filing information or a document, in respect of which a fee or penalty is payable, unless an arrangement acceptable to the Commissioner has been made for payment at another time.
+
+(2) Any excess claims fee payable under [regulation 11A](#LMS311732) must be paid after the Commissioner has informed the applicant that it is payable.
 
 SR 1954/211 [r 4](../1954/211-patents-regulations-1954.md#DLM7277)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 13 February 2020, by [regulation 7(1)](../2019/220-patents-amendment-regulations-2019.md#LMS240834) of the Patents Amendment Regulations 2019 (LI 2019/220).
+- Regulation 6(2): inserted, on 13 February 2020, by [regulation 7(2)](../2019/220-patents-amendment-regulations-2019.md#LMS240834) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166233"></a>
 
@@ -191,19 +218,25 @@ The first renewal fee is due on the first 1 May after the patent is granted and 
 
 **Example**
 
-M files a complete specification on 1 May 2016.
+M files a complete specification on 1 May 2017.
 
-The first maintenance fee is due on 1 May 2020. That first maintenance fee must be paid between 1 February 2020 and 1 November 2020.
+The first maintenance fee is due on 1 May 2021. That first maintenance fee must be paid between 1 February 2021 and 1 November 2021.
 
-The fee is $100 if M pays the maintenance fee between 1 February and 1 May. The fee is $150 if M pays the maintenance fee between 2 May and 1 November (*see* the [Schedule](#DLM6166485)).
+The maintenance fee in any year is $200 if M pays the fee between 1 February and 1 May. The maintenance fee in any year is $300 if M pays the fee between 2 May and 1 November (*see* [Schedule 1](#DLM6166485)).
 
-If M does not pay the maintenance fee by 1 May in any year, the Commissioner may postpone the grant of the patent (*see* regulation [98(a)](#DLM6166369)).
+If M does not pay the maintenance fee by 1 May in any year, the Commissioner may postpone the grant of the patent (*see* [regulation 98(a)](#DLM6166369)).
 
 M’s patent application is treated as abandoned under [section 35(2)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) of the Act if M does not pay the maintenance fee by 1 November in any year.
 
 If M pays a maintenance fee between 1 February and 30 April in any year and M’s patent is granted before 1 May, the maintenance fee is treated as the renewal fee for that anniversary date.
 
-If M’s patent is granted on 25 January 2022, M’s last maintenance fee is the one that must be paid by 1 November 2021.
+If M’s patent is granted on 25 January 2023, M’s last maintenance fee is the one that must be paid by 1 November 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2) example: replaced, on 13 February 2020, by [regulation 8](../2019/220-patents-amendment-regulations-2019.md#LMS240835) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166239"></a>
 
@@ -219,11 +252,17 @@ M files a complete specification on 1 May 2016 and M’s patent is granted on 25
 
 Each year after that until the 19th anniversary date, M must pay the renewal fee between 1 February and 1 May.
 
-M can request an extension of the period for paying a renewal fee under [section 21](../../../act/public/2013/68-patents-act-2013.md#DLM1419239) of the Act, on payment of the penalty (*see* the [Schedule](#DLM6166485)).
+M can request an extension of the period for paying a renewal fee under [section 21](../../../act/public/2013/68-patents-act-2013.md#DLM1419239) of the Act, on payment of the penalty (*see* [Schedule 1](#DLM6166485)).
 
 If M does not pay by 1 May (or by the end of any extended period), M’s patent ceases to have effect under [section 20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) of the Act.
 
 The final renewal fee is due on 1 May 2035.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 example: amended, on 13 February 2020, by [regulation 9](../2019/220-patents-amendment-regulations-2019.md#LMS240836) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166240"></a>
 
@@ -235,6 +274,73 @@ After receipt of a maintenance fee or renewal fee, the Commissioner must issue a
 - (b) the date on which the fee was paid; and
 - (c) the amount of the fee and any penalty paid; and
 - (d) the period in respect of which the fee was paid.
+
+### Excess claims fee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 February 2020, by [regulation 10](../2019/220-patents-amendment-regulations-2019.md#LMS240840) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
+
+<a id="LMS311732"></a>
+
+#### 11A Excess claims fee
+
+(1) This regulation applies if—
+
+- (a) an applicant asks under [section 64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015) of the Act for an examination of the patent application and the complete specification relating to the application; and
+- (b) the Commissioner accepts the specification under [section 74](../../../act/public/2013/68-patents-act-2013.md#DLM1419309) of the Act; and
+- (c) at any time between the request under [section 64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015) and the acceptance of the specification, the specification contains 30 or more claims concurrently.
+
+(2) The applicant must pay an excess claims fee for the examination.
+
+(3) After accepting the specification, the Commissioner must—
+
+- (a) inform the applicant that an excess claims fee is payable; and
+- (b) specify the amount of the fee; and
+- (c) advise the applicant that the grant of the patent may be postponed until the fee has been paid.
+
+(4) However, the Commissioner must waive the excess claims fee, or refund it at the applicant’s request, if—
+
+- (a) the applicant withdraws the application; or
+- (b) the application is treated as abandoned under these regulations or the Act; or
+- (c) the grant of the patent is opposed under [section 92](../../../act/public/2013/68-patents-act-2013.md#DLM2843019) of the Act and the Commissioner’s decision, or the decision on appeal, finally disposing of the case is that the patent should not be granted; or
+- (d) the Commissioner refuses to grant the patent, in accordance with [section 98](../../../act/public/2013/68-patents-act-2013.md#DLM1419340) of the Act.
+
+(5) A waiver or refund under subclause (4)(b) no longer applies (and the applicant must repay any refunded excess claims fee) if the application is restored by order under [section 128](../../../act/public/2013/68-patents-act-2013.md#DLM1419380) of the Act.
+
+(6) In this regulation, **specification** includes a specification as amended under [section 40](../../../act/public/2013/68-patents-act-2013.md#DLM2843011) of the Act.
+
+**Example**
+
+**Example**
+
+J makes a request under [section 64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015) of the Act for J’s patent application and complete specification to be examined. At the time of the request, the complete specification contains 28 claims.
+
+J amends the complete specification twice under [section 40](../../../act/public/2013/68-patents-act-2013.md#DLM2843011) of the Act before it is examined. The first amendment removes 2 claims and the second amendment adds 12 claims. The complete specification now contains 38 claims.
+
+The complete specification is examined under [section 65](../../../act/public/2013/68-patents-act-2013.md#DLM1419294) of the Act and the examination report is sent to J.
+
+In response to the report, J amends the complete specification by removing 3 claims and files a notice of entitlement under [section 73](../../../act/public/2013/68-patents-act-2013.md#DLM1419307) of the Act.
+
+The amended complete specification with 35 claims is examined and accepted under [section 74](../../../act/public/2013/68-patents-act-2013.md#DLM1419309) of the Act.
+
+The number of claims for the purpose of calculating the excess claims fee is 38. The excess claims fee payable by J is $240 ($120 for the 30th claim, and $120 for the 35th claim) (*see* Part 1 of [Schedule 1](#DLM6166485)).
+
+The Commissioner advises J that an excess claims fee of $240 is payable and that the grant of the patent may be postponed until it has been paid.
+
+J fails to pay a maintenance fee that is due under [section 35](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) of the Act, and J’s patent application is treated as abandoned under that section. The excess claims fee is waived.
+
+J makes a request to the Commissioner for the restoration of J’s patent application, under [section 125](../../../act/public/2013/68-patents-act-2013.md#DLM1419377) of the Act. J’s request is successful and the Commissioner extends the period for J to pay the outstanding maintenance fee. J pays the maintenance fee.
+
+J is required to pay the excess claims fee before the patent is granted (*see* [regulation 98](#DLM6166369)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 13 February 2020, by [regulation 10](../2019/220-patents-amendment-regulations-2019.md#LMS240840) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166241"></a>
 
@@ -1052,9 +1158,15 @@ SR 1992/316 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 66 Fees payable for international applications and Treaty applications
 
-(1) [Part 2](#DLM6231714) of the Schedule sets out the amount of certain fees that must be paid in respect of an international application or a Treaty application.
+(1) [Part 2](#DLM6231714) of Schedule 1 sets out the amount of certain fees that must be paid in respect of an international application or a Treaty application.
 
 (2) The fees are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(1): amended, on 13 February 2020, by [regulation 11](../2019/220-patents-amendment-regulations-2019.md#LMS240841) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166329"></a>
 
@@ -1462,7 +1574,14 @@ If the Commissioner receives a request for re-examination under [section 94(1)](
 The circumstances in which the Commissioner may postpone the grant of a patent under [section 101(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419344) of the Act are—
 
 - (a) a maintenance fee that has become due has not been paid; or
+- (aa) an excess claims fee payable under [regulation 11A](#LMS311732) has not been paid; or
 - (b) a proceeding in relation to the patent application is pending before the Commissioner or the court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 98(aa): inserted, on 13 February 2020, by [regulation 12](../2019/220-patents-amendment-regulations-2019.md#LMS240842) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166370"></a>
 
@@ -2614,7 +2733,7 @@ SR 2003/187 [r 125](../2003/187-trade-marks-regulations-2003.md#DLM202388)
 
 #### 172 Hearing fee
 
-(1) Each party who requests a hearing (other than a hearing on the papers) must pay the fee for a request for a hearing (**hearing fee**) in the [Schedule](#DLM6166485).
+(1) Each party who requests a hearing (other than a hearing on the papers) must pay the fee for a request for a hearing (**hearing fee**) in [Schedule 1](#DLM6166485).
 
 (2) The hearing fee must be paid,—
 
@@ -2626,6 +2745,12 @@ SR 2003/187 [r 125](../2003/187-trade-marks-regulations-2003.md#DLM202388)
 (4) The Commissioner must refund a hearing fee paid by a party who withdraws from the hearing if the Commissioner receives notice of withdrawal not less than 5 working days before the date set for the hearing.
 
 SR 2003/187 [r 126](../2003/187-trade-marks-regulations-2003.md#DLM202389)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 172(1): amended, on 13 February 2020, by [regulation 13](../2019/220-patents-amendment-regulations-2019.md#LMS240843) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6166476"></a>
 
@@ -2687,32 +2812,74 @@ SR 1954/211 [r 56](../1954/211-patents-regulations-1954.md#DLM7493)
 
 The reference in [section 8(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419210) of the Act to another patent application includes, for the purpose of determining the prior art base under that section, a patent application made under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md).
 
+<a id="LMS311808"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS311716)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 February 2020, by [regulation 14](../2019/220-patents-amendment-regulations-2019.md#LMS240844) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
+
+<a id="LMS311812"></a>
+
+## Part 1 Provision relating to Patents Amendment Regulations 2019
+
+<a id="LMS311811"></a>
+
+#### 1 Transitional provision relating to maintenance and renewal fees
+
+(1) In this clause, **commencement date** means the date on which the [Patents Amendment Regulations 2019](../2019/220-patents-amendment-regulations-2019.md#LMS240821) come into force.
+
+(2) This clause applies to the following items in Part 1 of [Schedule 1](#DLM6166485):
+
+- (a) the 1st, 2nd, and 3rd items (renewal fees):
+- (b) the 7th and 8th items (maintenance fees).
+
+(3) Those items, as in force immediately before the commencement date, continue to apply to fees in respect of which the period of 3 months referred to in [regulation 9(1)(a)](#DLM6166238) or [10](#DLM6166239) begins before the commencement date (regardless of whether they are paid within that period).
+
 <a id="DLM6166485"></a>
 
-## Schedule Fees and penalties
+## Schedule 1 Fees and penalties
 
-rr [5](#DLM6166231), [66](#DLM6166326)
+[rr 5](#DLM6166231), [66](#DLM6166326)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 schedule number: inserted, on 13 February 2020, by [regulation 15(1)](../2019/220-patents-amendment-regulations-2019.md#LMS240845) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
 
 <a id="DLM6231713"></a>
 
 ### Part 1 Matters under Act and regulations
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: replaced, on 13 February 2020, by [regulation 15(2)](../2019/220-patents-amendment-regulations-2019.md#LMS240845) of the Patents Amendment Regulations 2019 (LI 2019/220).
+
+</details>
+
 | **Section of Act** | **Fee** | **Amount (NZ$) (exclusive of GST)** |
 | --- | --- | --- |
-| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 4th, 5th, 6th, 7th, 8th, and 9th anniversary of the filing date of the complete specification | 100 |
-| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 10th, 11th, 12th, 13th, and 14th anniversary of the filing date of the complete specification | 200 |
-| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification | 350 |
-| [21(2)(c)](../../../act/public/2013/68-patents-act-2013.md#DLM1419239) | Penalty payable for request to extend the period for payment of a renewal fee | 50 |
+| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 4th, 5th, 6th, 7th, 8th, and 9th anniversary of the filing date of the complete specification | 200 |
+| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 10th, 11th, 12th, 13th, and 14th anniversary of the filing date of the complete specification | 450 |
+| [20(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419238) | Renewal fee due on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification | 1,000 |
+| [21(2)(c)](../../../act/public/2013/68-patents-act-2013.md#DLM1419239) | Penalty payable for a request to extend the period for payment of a renewal fee | 100 |
 | [32](../../../act/public/2013/68-patents-act-2013.md#DLM1419258) | Patent application accompanied by a provisional specification | 100 |
-| [32](../../../act/public/2013/68-patents-act-2013.md#DLM1419258) | Patent application accompanied by a complete specification (including convention applications) | 250 |
-| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the period prescribed by [regulation 9(1)(a)](#DLM6166238) | 100 |
-| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the further period prescribed by [regulation 9(1)(b)](#DLM6166238) | 150 |
-| [40](../../../act/public/2013/68-patents-act-2013.md#DLM2843011) | Amendment by applicant of complete specification before acceptance (other than in response to an objection raised in a report issued by the Commissioner under [section 65](../../../act/public/2013/68-patents-act-2013.md#DLM1419294) or [97](../../../act/public/2013/68-patents-act-2013.md#DLM1419339) of the Act) | 150 |
-| [64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015), [94](../../../act/public/2013/68-patents-act-2013.md#DLM1419337), [95](../../../act/public/2013/68-patents-act-2013.md#DLM1419338) | Request for examination or re-examination | 500 |
-| [85(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419327) | Request for leave to amend complete specification after acceptance | 150 |
+| [32](../../../act/public/2013/68-patents-act-2013.md#DLM1419258) | Patent application accompanied by complete specification (including convention applications) | 250 |
+| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the period prescribed by [regulation 9(1)(a)](#DLM6166238) | 200 |
+| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the further period prescribed by [regulation 9(1)(b)](#DLM6166238) | 300 |
+| [40](../../../act/public/2013/68-patents-act-2013.md#DLM2843011) | Amendment by applicant of the complete specification before acceptance (other than in response to an objection raised in a report issued by the Commissioner under [section 65](../../../act/public/2013/68-patents-act-2013.md#DLM1419294) or [97](../../../act/public/2013/68-patents-act-2013.md#DLM1419339) of the Act) | 150 |
+| [64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015), [94](../../../act/public/2013/68-patents-act-2013.md#DLM1419337), [95](../../../act/public/2013/68-patents-act-2013.md#DLM1419338) | Request for examination or re-examination | 750 |
+| [64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015) | Excess claims fee for examination, for each 5th claim referred to in [regulation 11A(1)(c)](#LMS311732) in excess of 25 | 120 |
+| [85(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419327) | Request for leave to amend the complete specification after acceptance | 500 |
 | [87](../../../act/public/2013/68-patents-act-2013.md#DLM1419329), [92](../../../act/public/2013/68-patents-act-2013.md#DLM2843019), [116(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419365), [123](../../../act/public/2013/68-patents-act-2013.md#DLM1419374), [127](../../../act/public/2013/68-patents-act-2013.md#DLM1419379), [202(4)](../../../act/public/2013/68-patents-act-2013.md#DLM1419559) | Notice of opposition | 350 |
 | [112(1)](../../../act/public/2013/68-patents-act-2013.md#DLM1419358) | Application to revoke a patent | 350 |
-| [117(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419368), [125(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419377) | Request for restoration of patent or patent application | 100 |
+| [117(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419368), [125(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419377) | Request for restoration of a patent or patent application | 600 |
 | Various | Request for a hearing | 850 |
 
 <a id="DLM6231714"></a>
@@ -2747,6 +2914,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents Amendment Regulations 2019 (LI 2019/220): [regulations 5–15](../2019/220-patents-amendment-regulations-2019.md#LMS240832)
 
 [Patents Amendment Regulations 2018](../2018/34-patents-amendment-regulations-2018.md#LMS11832) (LI 2018/34)
 
