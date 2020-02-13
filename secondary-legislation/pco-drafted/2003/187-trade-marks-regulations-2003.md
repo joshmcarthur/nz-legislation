@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2020-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 13 February 2020
 
 Silvia Cartwright, Governor-General
 
@@ -75,7 +75,19 @@ In these regulations, unless the context otherwise requires,—
 
 **proceeding** includes an application, request, or hearing in accordance with these regulations
 
-**register** means the register of trade marks kept under [section 181](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165221) of the Act.
+**register** means the register of trade marks kept under [section 181](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165221) of the Act
+
+**relevant preliminary advice**, in relation to an application to register a trade mark, means preliminary advice that—
+
+- (a) the applicant for registration applied for under [regulation 37](#DLM201962); and
+- (b) the Commissioner provided no more than 3 months before the application for registration was made; and
+- (c) relates to the same trade mark, class, statement of goods or services, and transliteration or translation of foreign characters or words (if any), as the application for registration does (whether or not the advice also relates to other classes, goods, or services)
+
+**relevant search advice**, in relation to an application to register a trade mark, means search advice that—
+
+- (a) the applicant for registration applied for under [regulation 37](#DLM201962); and
+- (b) the Commissioner provided no more than 3 months before the application for registration was made; and
+- (c) relates to the same trade mark, class, statement of goods or services, and transliteration or translation of foreign characters or words (if any), as the application for registration does (whether or not the advice also relates to other classes, goods, or services).
 
 <details><summary>Amendment history</summary>
 
@@ -87,6 +99,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **filing date**: replaced, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **filing date**: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Regulation 3 **Nice Classification**: replaced, on 16 September 2011, by [section 28(2)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 3 **relevant preliminary advice**: inserted, on 13 February 2020, by [regulation 4](../2019/219-trade-marks-amendment-regulations-2019.md#LMS240964) of the Trade Marks Amendment Regulations 2019 (LI 2019/219).
+- Regulation 3 **relevant search advice**: inserted, on 13 February 2020, by [regulation 4](../2019/219-trade-marks-amendment-regulations-2019.md#LMS240964) of the Trade Marks Amendment Regulations 2019 (LI 2019/219).
 
 </details>
 
@@ -3186,21 +3200,23 @@ All fees must be paid in New Zealand currency.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 10 December 2012, by [regulation 55](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860391) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Schedule 1: replaced, on 13 February 2020, by [regulation 5](../2019/219-trade-marks-amendment-regulations-2019.md#LMS240965) of the Trade Marks Amendment Regulations 2019 (LI 2019/219).
 
 </details>
 
-|  |  |
-| --- | --- |
-| **Activity** | **Fee**<br>**($)** |
-| Request for search advice per class | 40.00 |
-| Request for preliminary advice per class | 40.00 |
-| Application to register a trade mark in 1 class | 150.00 |
-| Renewal of registration of a trade mark in 1 class | 350.00 |
-| Notice of opposition to registration of a trade mark | 350.00 |
-| Hearing by Commissioner for each party | 850.00 |
-| Application for revocation of registration of trade mark | 350.00 |
-| Application for declaration of invalidity of registration | 350.00 |
+|  | **Activity** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Request for preliminary advice only, per class | 50 |
+| 2 | Request for search advice only, per class | 50 |
+| 3 | Request for preliminary advice and search advice, per class | 50 |
+| 4 | Application to register a trade mark, per class, if—<br>- (a) the Commissioner has provided relevant preliminary advice and relevant search advice to the applicant; and<br>- (b) the application is not an application to add the class under [regulation 43](#DLM201970) | 50 |
+| 5 | Application to register a trade mark or series of trade marks, per class, if—<br>- (a) the specification of goods or services consists only of 1 or more descriptions that have been approved by the Commissioner for inclusion in trade mark application specifications for that class; and<br>- (b) in the case of an application to register a trade mark, the Commissioner has not provided relevant preliminary advice or has not provided relevant search advice (or has provided neither) to the applicant; and<br>- (c) the application is not an application to add the class under [regulation 43](#DLM201970) | 70 |
+| 6 | Any other application to register a trade mark or series of trade marks, including to add a class under [regulation 43](#DLM201970), per class | 100 |
+| 7 | Renewal of trade mark registration, per class | 200 |
+| 8 | Notice of opposition to trade mark registration | 350 |
+| 9 | Hearing by Commissioner for each party | 850 |
+| 10 | Application for revocation of trade mark registration | 350 |
+| 11 | Application for declaration of invalidity of registration | 350 |
 
 <a id="DLM4131908"></a>
 
@@ -3706,6 +3722,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 136](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85769)
+
+[Trade Marks Amendment Regulations 2019](../2019/219-trade-marks-amendment-regulations-2019.md#LMS240953) (LI 2019/219)
 
 Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35): [Part 1](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11805)
 
