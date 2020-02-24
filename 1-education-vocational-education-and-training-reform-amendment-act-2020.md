@@ -9,7 +9,7 @@ assent: "2020-02-24"
 
 # Education (Vocational Education and Training Reform) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/1/en/2020-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/1/en/2020-02-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 February 2020
 
@@ -635,7 +635,7 @@ Replace [Part 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (6) To avoid doubt,—
 >
-> - (a) nothing in subsection (3) limits or affects a workforce development council performing its functions under section 482(1)(b) to (e), and (g); and
+> - (a) nothing in subsection (3) limits or affects a workforce development council performing its functions under section 482(1)(b) to (f); and
 > - (b) the performance of those functions by the workforce development council does not limit or affect the academic freedom of NZIST as set out in subsection (3)(a), (b), or (e).
 >
 > #### 222F NZIST must establish regional divisions
@@ -1975,7 +1975,7 @@ The following orders are revoked:
 > - (b) the Registrar of Companies must, on the commencement date, issue a certificate of incorporation for the company; and
 > - (c) 100 shares must be treated as having been issued to NZIST.
 >
-> (2) The certificate of registration is conclusive evidence that the corresponding NZIST subsidiary was, on and after the commencement date, registered as a company under the Companies Act 1993.
+> (2) The certificate of incorporation is conclusive evidence that the corresponding NZIST subsidiary was, on and after the commencement date, registered as a company under the Companies Act 1993.
 >
 > (3) For the purposes of subclause (1)(a), the name of the corresponding NZIST subsidiary is:
 >
@@ -2354,7 +2354,7 @@ The following orders are revoked:
 >
 > #### 63 Commission must issue guidance on transition plans
 >
-> (1) The Commission must issue guidance to transitional ITOs on what must be contained in a transition plan required by clause 51(1).
+> (1) The Commission must issue guidance to transitional ITOs on what must be contained in a transition plan required by clause 62(1).
 >
 > (2) The Commission must consult transitional ITOs when developing guidance under subclause (1).
 >
@@ -2368,7 +2368,7 @@ The following orders are revoked:
 >
 > - (a) if it asks the Minister to cancel its recognition; or
 > - (b) if the circumstances described in subclause (2) apply; or
-> - (c) if it has breached the requirement set out in section 11E of the 1992 Act (as applied by clause 47(2)(g)); or
+> - (c) if it has breached the requirement set out in section 11E of the 1992 Act (as applied by clause 58(2)(g)); or
 > - (d) if the Minister is satisfied that—
 >   - (i) the transitional ITO is no longer responsible for carrying out any of the activities referred to in clause 55(3); or
 >   - (ii) the body corporate recognised as the transitional ITO no longer exists.
