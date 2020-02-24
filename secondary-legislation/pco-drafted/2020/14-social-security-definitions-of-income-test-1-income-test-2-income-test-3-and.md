@@ -1,0 +1,85 @@
+---
+title: "Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020"
+work: "secondary-legislation/pco-drafted/2020/14"
+number: "LI 2020/14"
+made: "2020-02-24"
+gazetted: "2020-02-27"
+---
+
+<a id="LMS311968"></a>
+
+# Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/14/en/2020-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Patsy Reddy, Governor-General
+
+**Order in Council**
+
+At Wellington this 24th day of February 2020
+
+Present:<br>Her Excellency the Governor-General in Council
+
+This order is made under [section 452(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) and (2)(c) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) on the advice and with the consent of the Executive Council.
+
+**Order**
+
+<a id="LMS311971"></a>
+
+#### 1 Title
+
+This order is the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020.
+
+<a id="LMS311972"></a>
+
+#### 2 Commencement
+
+This order comes into force on 1 April 2020.
+
+<a id="LMS311980"></a>
+
+#### 3 Schedule 2 of Social Security Act 2018 amended
+
+(1) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 1**, paragraph (a),—
+
+- (a) replace “\$100” with “\$115”; and
+- (b) replace “\$200” with “\$215”.
+
+(2) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 1**, paragraph (b), replace “\$200” with “\$215”.
+
+(3) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 2**, paragraph (a),—
+
+- (a) replace “\$100” with “\$115”; and
+- (b) replace “\$200” with “\$215”.
+
+(4) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 2**, paragraph (b), replace “\$200” with “\$215”.
+
+(5) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 3**, paragraph (a), replace “\$100” with “\$115”.
+
+(6) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 3**, paragraph (b), replace “\$80” with “\$90”.
+
+(7) In the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375), definition of **Income Test 4**, replace “\$80” with “\$90”.
+
+2020-04-01
+
+[Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102)
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="LMS311983"></a>
+
+## Explanatory note
+
+**This note is not part of the order, but is intended to indicate its general effect.**
+
+This order, which comes into force on 1 April 2020, is made under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) (the **Act**). The order amends the definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4 in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act to increase the abatement threshold for main beneficiaries and non-qualified spouses and partners of superannuitants.
+
+The abatement threshold is the level of income per week that a person receiving a main benefit or their spouse or partner can earn before the person’s benefit begins to reduce.
+
+This order is a confirmable instrument, and an annual confirmable instrument, under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked, or taken to have been invalid for past operation, at the close of 30 June 2021 unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 27 February 2020.
+
+This order is administered by the Ministry of Social Development.
