@@ -10,9 +10,17 @@ gazetted: "2016-02-11"
 
 # Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/3/en/2016-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/3/en/2020-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 70](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919094) and [88](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919121) of the Non-bank Deposit Takers Act 2013, the Reserve Bank of New Zealand, being satisfied of the matters set out in section 70(2) of that Act, gives the following notice.
+**Version as at:** 28 February 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Reserve Bank of New Zealand.
+
+Pursuant to [sections 70](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919094) and [88](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919121) of the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), the Reserve Bank of New Zealand, being satisfied of the matters set out in section 70(2) of that Act, gives the following notice.
 
 **Notice**
 
@@ -32,11 +40,17 @@ This notice comes into force on 15 February 2016.
 
 #### 3 Expiry and revocation
 
-This notice expires and is revoked at the close of 29 February 2020.
+This notice expires and is revoked at the close of 29 February 2024.
 
-2020-03-01
+2024-03-01
 
 [Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2016](#DLM6722739)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 28 February 2020, by [clause 4](../2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md#LMS310248) of the Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020 (LI 2020/4).
+
+</details>
 
 <a id="DLM6722746"></a>
 
@@ -45,7 +59,13 @@ This notice expires and is revoked at the close of 29 February 2020.
 This notice applies to—
 
 - (a) the exemption year beginning on 1 March 2016; and
-- (b) every subsequent exemption year up to and including the exemption year beginning on 1 March 2019.
+- (b) every subsequent exemption year up to and including the exemption year beginning on 1 March 2023.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(b): amended, on 28 February 2020, by [clause 5](../2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md#LMS310249) of the Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020 (LI 2020/4).
+
+</details>
 
 <a id="DLM6722725"></a>
 
@@ -69,10 +89,7 @@ The transitional provisions set out in the [Schedule](#DLM6722704) have effect.
 
 **exemption year** means a period of 12 months beginning on 1 March in any year and ending at the close of the last day of February in the following year
 
-**generally accepted accounting practice**—
-
-- (a) has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013 (unless paragraph (b) applies); or
-- (b) means generally accepted accounting practice within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 if an NBDT is required to prepare financial statements in accordance with that practice
+**generally accepted accounting practice** has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **liabilities** does not include contingent liabilities
 
@@ -88,6 +105,12 @@ The transitional provisions set out in the [Schedule](#DLM6722704) have effect.
 **register entry** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in this notice has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **generally accepted accounting practice**: replaced, on 28 February 2020, by [clause 6](../2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md#LMS310253) of the Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020 (LI 2020/4).
+
+</details>
 
 <a id="DLM6722720"></a>
 
@@ -222,6 +245,10 @@ Grant Spencer,<br>Deputy Governor.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020**
+
 This notice, which comes into force on 15 February 2016 and expires at the close of 29 February 2020, exempts entities that are non-bank deposit takers (**NBDT**s) from the requirement in [section 23](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919019) of the Non-bank Deposit Takers Act 2013 (the **Act**) to have a credit rating if—
 
 - any of the following applies:
@@ -241,8 +268,28 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 
 The notice also revokes the [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md).
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 11 February 2016.
 
-This notice is administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2020](../2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md#LMS310241) (LI 2020/4)
