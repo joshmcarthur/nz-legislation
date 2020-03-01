@@ -10,9 +10,9 @@ gazetted: "2017-02-16"
 
 # Customs Import Prohibition (High-power Laser Pointers) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/15/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/15/en/2020-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2017
+**Version as at:** 1 March 2020
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the New Zealand Customs Service.
 
-This order is made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996—
+<details><summary>Amendment history</summary>
+
+- Customs Import Prohibition (High-power Laser Pointers) Order 2017: revoked, on the close of 29 February 2020, pursuant to Schedule 1 [clause 7(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245199) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+This order is made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) after the precondition specified in that section has been met.
@@ -125,5 +131,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): Schedule 1 [clause 7(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245199)
 
 Subordinate Legislation Confirmation Act 2017 (2017 No 47): [section 8(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/47-subordinate-legislation-confirmation-act-2017.md)
