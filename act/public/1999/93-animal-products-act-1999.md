@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 March 2020
 
 **Assent:** 8 September 1999
 
@@ -1018,7 +1018,7 @@ The register of risk management programmes must contain the following particular
 
 - (a) either—
   - (i) a copy of the risk management programme (or such number of copies as may be required by the Director-General); or
-  - (ii) an outline of the contents of the risk management programme that complies with the requirements of the Director-General for such outlines; and
+  - (ii) if the regulations permit part only of the programme to be lodged, a copy of that part of the programme; and
 - (b) subject to subsection (3), a copy of a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the risk management programme in terms of [sections 12](#DLM34310) and [17](#DLM34328); and
 - (c) the name of the verifying agency that has indicated it is prepared to undertake verification of the programme; and
 - (d) such further information and other material (including declarations, where appropriate) as may be required by the regulations or any supplementary notice; and
@@ -1035,6 +1035,7 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 20(2)(a): substituted, on 26 September 2002, by [section 17](../2002/29-animal-products-amendment-act-2002.md#DLM148031) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)(a)(ii): replaced, on 1 March 2020, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 20(2)(b): substituted, on 26 September 2002, by [section 17](../2002/29-animal-products-amendment-act-2002.md#DLM148031) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 20(2)(b): amended, on 1 June 2005, by [section 11(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338068) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 20(2)(c): replaced, on 2 March 2018, by [section 72(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
