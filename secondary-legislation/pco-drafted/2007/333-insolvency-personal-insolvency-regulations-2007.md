@@ -10,9 +10,9 @@ gazetted: "2007-11-01"
 
 # Insolvency (Personal Insolvency) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2020-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 2 March 2020
 
 Anand Satyanand, Governor-General
 
@@ -46,11 +46,21 @@ These regulations come into force on 3 December 2007.
 
 <a id="DLM981333"></a>
 
-#### 3 References to Insolvency Act 2006
+#### 3 Interpretation
 
-(1) In these regulations, unless the context otherwise requires, **Act** means the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298).
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298)
+
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 (2) In these regulations, unless otherwise stated, a reference to a section is a reference to a section of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 2 March 2020, by [regulation 4](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230561) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
+
+</details>
 
 <a id="DLM981335"></a>
 
@@ -142,6 +152,7 @@ This Part lists those documents for which these regulations prescribe the conten
 - (ca) any trading name used by the debtor in the previous 5 years (solely or with other persons):
 - (d) the debtor's date of birth:
 - (e) whether the debtor is male or female:
+- (ea) the debtor’s New Zealand Business Number (if any):
 - (f) the debtor's tax file number (IRD number):
 - (g) if the debtor has a current passport, the nationality and number of the passport:
 - (h) if the debtor is employed—
@@ -207,6 +218,7 @@ This Part lists those documents for which these regulations prescribe the conten
 - Regulation 6(2)(ba): inserted, on 24 March 2016, by [regulation 5(2)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 6(2)(c): replaced, on 24 March 2016, by [regulation 5(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 6(2)(ca): inserted, on 24 March 2016, by [regulation 5(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(ea): inserted, on 2 March 2020, by [regulation 5](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230562) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
 - Regulation 6(2)(ha): inserted, on 24 March 2016, by [regulation 5(4)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 6(2)(m): amended, on 24 March 2016, by [regulation 5(5)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
 - Regulation 6(2)(n)(ia): inserted, on 24 March 2016, by [regulation 5(6)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
@@ -672,6 +684,7 @@ The court may, on the application of the insolvent or any creditor, remove a tru
 - (b) the debtor's current address, telephone number, and any other contact details (such as a mobile telephone number or an email address):
 - (c) the debtor's occupation:
 - (d) the debtor's date of birth:
+- (da) the debtor’s New Zealand Business Number (if any):
 - (e) a detailed statement of the debtor's property:
 - (f) each creditor's current address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
 - (g) the amount and nature of each of the creditors' debts:
@@ -686,6 +699,7 @@ The court may, on the application of the insolvent or any creditor, remove a tru
 
 - Regulation 44 heading: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Regulation 44(1): amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Regulation 44(4)(da): inserted, on 2 March 2020, by [regulation 6](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230563) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
 
 </details>
 
@@ -984,9 +998,16 @@ For the purposes of [section 346(2)](../../../act/public/2006/55-insolvency-act-
 - (a) the debtor's full name:
 - (b) the debtor's current address, telephone number, and any other contact details (such as a mobile telephone number or an email address):
 - (c) the debtor's occupation:
-- (d) the debtor's date of birth.
+- (d) the debtor's date of birth:
+- (e) the debtor’s New Zealand Business Number (if any).
 
 (3) The application must be accompanied by a statement of affairs that complies with [regulation 6](#DLM981339).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(2)(e): inserted, on 2 March 2020, by [regulation 7](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230564) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
+
+</details>
 
 <a id="DLM981413"></a>
 
@@ -1044,12 +1065,31 @@ The Assignee may refuse access to a public register maintained under [section 62
 
 #### 70 Additional information in public registers
 
-In addition to the information specified in [section 449(1)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the year and month of birth of the person who is or has been bankrupt or who is subject to a current debt repayment order or currently admitted to the no asset procedure.
+For the purpose of [section 449(1)(o)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the following information in relation to a person who is or has been bankrupt, or who is subject to a current summary instalment order, or who is currently admitted to the no asset procedure, or who has been discharged from that procedure under [section 377](../../../act/public/2006/55-insolvency-act-2006.md#DLM387731):
+
+- (a) the year and month of birth of the person; and
+- (b) the person’s New Zealand Business Number (if any).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 70: amended, on 13 January 2020, by [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Regulation 70: amended, on 24 March 2016, by [regulation 8](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736418) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 70: replaced, on 2 March 2020, by [regulation 8](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230567) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
+
+</details>
+
+<a id="LMS320509"></a>
+
+#### 70A Search criteria for public registers
+
+For the purpose of [section 453(1)(g)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387869), the public registers may be searched by reference to the New Zealand Business Number (if any) of any of the following:
+
+- (a) a person who is or has been bankrupt:
+- (b) a person who is subject to a current summary instalment order:
+- (c) a person who is currently admitted to the no asset procedure:
+- (d) a person who has been discharged from the no asset procedure under [section 377](../../../act/public/2006/55-insolvency-act-2006.md#DLM387731).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70A: inserted, on 2 March 2020, by [regulation 8](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230567) of the Insolvency (Personal Insolvency) Amendment Regulations 2019 (LI 2019/164).
 
 </details>
 
@@ -1212,6 +1252,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
+
+[Insolvency (Personal Insolvency) Amendment Regulations 2019](../2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md#LMS230549) (LI 2019/164)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 122](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971835)
 
