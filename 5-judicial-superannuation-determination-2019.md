@@ -1,5 +1,5 @@
 ---
-title: "Judicial Superannuation Determination 2019"
+title: "Judicial Officers Superannuation Determination 2019"
 work: "secondary-legislation/pco-drafted/2019/5"
 number: "LI 2019/5"
 made: "2019-01-22"
@@ -8,9 +8,23 @@ gazetted: "2019-01-24"
 
 <a id="LMS148091"></a>
 
-# Judicial Superannuation Determination 2019
+# Judicial Officers Superannuation Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2019-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2020-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 March 2020
+
+**Former title:** Judicial Superannuation Determination 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Determination title: amended (with effect on 1 January 2020), on 5 March 2020, by [clause 4](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320370) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
 
 Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -20,13 +34,28 @@ Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commis
 
 #### 1 Title
 
-This determination is the Judicial Superannuation Determination 2019.
+This determination is the Judicial Officers Superannuation Determination 2019.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended (with effect on 1 January 2020), on 5 March 2020, by [clause 4](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320370) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
 
 <a id="LMS148095"></a>
 
 #### 2 Commencement
 
-This determination is deemed to have come into force on 1 January 2019.
+(1) This determination is deemed to have come into force on 1 January 2019 (except as provided in subclause (2)).
+
+(2) [Clauses 3A](#LMS321798) and [5(1)(a)](#LMS148108) and [Schedule 1](#LMS321808) are deemed to have come into force on 1 January 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1): amended (with effect on 1 January 2020), on 5 March 2020, by [clause 5(1)](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320371) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+- Clause 2(2): inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 5(2)](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320371) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
 
 <a id="LMS148106"></a>
 
@@ -49,6 +78,18 @@ This determination is deemed to have come into force on 1 January 2019.
 - (a) a period of service that began or ended before 1 July in any year is treated as having begun or ended, as the case may be, at the beginning of that year:
 - (b) a period of service that began or ended on or after 1 July in any year is treated as having begun or ended, as the case may be, at the end of that year.
 
+<a id="LMS321798"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS321808) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 6](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320373) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
+
 <a id="LMS148107"></a>
 
 #### 4 Judicial officers to whom this determination applies
@@ -62,9 +103,23 @@ This determination applies to the following judicial officers:
 
 #### 5 Maximum subsidy on annual superannuation contribution
 
-(1) The maximum subsidy (inclusive of any income tax payable on it) on contributions paid, in any year, to a retirement scheme by a judicial officer to whom this determination applies is 37.5% of the judicial officer’s salary.
+(1) The maximum subsidy (inclusive of any income tax payable on it) on contributions paid, in any year, to a retirement scheme by a judicial officer is,—
 
-(2) However, if the judicial officer is also a contributor to the new GSF scheme, then the maximum subsidy per year on contributions to the retirement scheme, inclusive of any income tax payable on that subsidy, is 23.75% of the judicial officer’s salary.
+- (a) in the case of a chief coroner, deputy chief coroner, or coroner (other than a chief coroner or deputy chief coroner who is a Judge), 37.5% of the gross salary and National Duty Coroner allowance actually paid to the chief coroner, deputy chief coroner, or coroner in that year; and
+- (b) in the case of any other judicial officer to whom this determination applies, 37.5% of the judicial officer’s salary.
+
+(2) However,—
+
+- (a) if the judicial officer is also a contributor to the new GSF scheme, then the maximum subsidy per year on contributions to the retirement scheme, inclusive of any income tax payable on that subsidy, is 23.75% of the judicial officer’s salary; and
+- (b) the following persons are not entitled to a superannuation subsidy under this determination:
+  - (i) a former coroner appointed under [section 103(5)](../../../act/public/2006/38-coroners-act-2006.md#DLM377850) of the Coroners Act 2006; and
+  - (ii) a relief coroner appointed under [section 104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853) of the Coroners Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: replaced (with effect on 1 January 2020), on 5 March 2020, by [clause 7](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320375) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
 
 <a id="LMS148109"></a>
 
@@ -95,6 +150,40 @@ The following determinations are revoked:
 
 [Judicial Superannuation Determination 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/459-judicial-superannuation-determination-2004.md) [Judicial Superannuation Determination 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md)
 
+<a id="LMS321808"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[cl 3A](#LMS321798)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 8](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320376) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
+
+<a id="LMS321807"></a>
+
+## Part 1 Provisions relating to Judicial Officers Superannuation Amendment Determination 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 8](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320376) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
+
+<a id="LMS321806"></a>
+
+#### 1 References to previous Title
+
+Every reference in any enactment and in any document to the Judicial Superannuation Determination 2019 must, unless the context otherwise provides, be read as a reference to the Judicial Officers Superannuation Determination 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 8](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320376) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+
+</details>
+
 Dated at Wellington this 22nd day of January 2019.
 
 Fran Wilde,<br>Chairperson.
@@ -104,6 +193,10 @@ Len Cook,<br>Member.
 <a id="LMS148114"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Superannuation Amendment Determination 2020**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -121,6 +214,28 @@ In the explanatory memorandum to the Judicial Superannuation Determination 1992,
 
 The Authority sought and received advice from an independent firm of actuaries when reviewing its approach to determining judicial officers’ superannuation entitlements.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Superannuation Amendment Determination 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 January 2019.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Judicial Officers Superannuation Determination 2019 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Judicial Officers Superannuation Amendment Determination 2020](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320364) (LI 2020/30)
