@@ -10,7 +10,13 @@ gazetted: "2019-12-19"
 
 # Judicial Officers Salaries and Allowances (2019/20) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2019-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 March 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and,—
 
@@ -18,9 +24,15 @@ Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commi
 - (b) in relation to the Chief District Court Judge, each principal Judge, and the other District Court Judges, to [section 34(a) and (b)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942318) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200):
 - (c) in relation to the Chief Judge of the Employment Court and the other Judges of the Employment Court, to [section 206(1)(a) and (b)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61410) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316):
 - (d) in relation to the Chief Judge of the Māori Land Court, the Deputy Chief Judge of the Māori Land Court, and the other Judges of the Māori Land Court, to [section 13(1)(a) and (b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290539) of [Te Ture Whenua Māori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
-- (e) in relation to the chief coroner, to [section 110(1)(a)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056),—
+- (e) in relation to the coroners, to [section 110(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056),—
 
 the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement paragraph (e): amended (with effect on 1 January 2020), on 5 March 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
 
 **Determination**
 
@@ -34,7 +46,16 @@ This determination is the Judicial Officers Salaries and Allowances (2019/20) De
 
 #### 2 Commencement
 
-This determination is deemed to have come into force on 1 October 2019.
+(1) This determination is deemed to have come into force on 1 October 2019 (except as provided in subclause (2)).
+
+(2) [Clauses 7 to 7B](#LMS297163) and [Part 2](#LMS321912) of the [Schedule](#LMS297167) are deemed to have come into force on 1 January 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1): amended (with effect on 1 January 2020), on 5 March 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+- Clause 2(2): inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
 
 <a id="LMS297157"></a>
 
@@ -50,7 +71,7 @@ This determination expires on 30 September 2020.
 
 #### 4 Salaries of judicial officers
 
-(1) The salaries payable to the judicial officers specified in the Schedule must be paid at the respective rates set out in that schedule.
+(1) The salaries payable to the judicial officers specified in the [Schedule](#LMS297167) must be paid at the respective rates set out in that schedule.
 
 (2) This clause is subject to [clause 7](#LMS297163).
 
@@ -58,7 +79,7 @@ This determination expires on 30 September 2020.
 
 #### 5 Principal allowance for general expenses of judicial officers included in salary
 
-An amount representing a principal allowance for general expenses is included within the salary payable to judicial officers specified in the Schedule and no separate principal allowance for general expenses is payable.
+An amount representing a principal allowance for general expenses is included within the salary payable to judicial officers specified in the [Schedule](#LMS297167) and no separate principal allowance for general expenses is payable.
 
 <a id="LMS297162"></a>
 
@@ -79,12 +100,55 @@ An amount representing a principal allowance for general expenses is included wi
 
 <a id="LMS297163"></a>
 
-#### 7 Salary payable to District Court Judge who is chief coroner
+#### 7 Definition of coroner for purposes of clauses 7A and 7B
 
-A District Court Judge who holds the office of chief coroner must be paid the higher of the following:
+In [clauses 7A](#LMS321815) and [7B](#LMS321839), unless the context otherwise requires, **coroner**—
 
-- (a) the salary payable to a District Court Judge set out in the Schedule; and
-- (b) the salary payable to the Chief Coroner in accordance with the [Coroners (Salaries and Superannuation) Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/6-coroners-salaries-and-superannuation-determination-2019.md), or another determination of the Remuneration Authority made under [section 110(1)(a)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the Coroners Act 2006 that supersedes that determination.
+- (a) means a person holding office under any of [sections 103](../../../act/public/2006/38-coroners-act-2006.md#DLM377850), [104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853), [105](../../../act/public/2006/38-coroners-act-2006.md#DLM377856), and [105A](../../../act/public/2006/38-coroners-act-2006.md#DLM6907534) of the Coroners Act 2006; but
+- (b) does not include a person who, under [section 22(a)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016, is a coroner by virtue of holding office as a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced (with effect on 1 January 2020), on 5 March 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
+
+<a id="LMS321815"></a>
+
+#### 7A Salaries of chief coroner, deputy chief coroner, and coroner
+
+(1) The salary payable to a chief coroner is set out in the [Schedule](#LMS297167), but if the chief coroner is also a District Court Judge, the chief coroner must be paid the higher of the following:
+
+- (a) the salary payable to a chief coroner set out in the [Schedule](#LMS297167); and
+- (b) the salary payable to a District Court Judge set out in the [Schedule](#LMS297167).
+
+(2) The salaries payable to a deputy chief coroner and coroner are set out in the [Schedule](#LMS297167).
+
+(3) If a chief coroner or deputy chief coroner ceases to hold that office but continues to hold office as a coroner, their salary and allowances must be reduced by the amount of any salary or allowances received solely because of their being a chief coroner or deputy chief coroner.
+
+(4) A relief coroner appointed under [section 104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853) of the Coroners Act 2006 is entitled to an additional payment of up to $42,500 per annum by way of salary, in recognition of the fact that a relief coroner is not entitled to receive superannuation contributions under the [Judicial Officers Superannuation Determination 2019](5-judicial-superannuation-determination-2019.md#LMS148091), provided that the annual sum of the following amounts does not exceed $325,600:
+
+- (a) the salary payable under subclause (2); and
+- (b) any additional payment under this subclause; and
+- (c) any superannuation subsidy (inclusive of any tax liability) that the coroner is entitled to be paid by the Crown otherwise than under the [Judicial Officers Superannuation Determination 2019](5-judicial-superannuation-determination-2019.md#LMS148091).
+
+<details><summary>Amendment history</summary>
+
+- Clause 7A: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
+
+<a id="LMS321839"></a>
+
+#### 7B Allowance of chief coroner, deputy chief coroner, and coroner
+
+The chief coroner, the deputy chief coroner, and each coroner must be paid a taxable National Duty Coroner allowance at the rate of $11,000 per annum, in recognition of the fact that each is, from time to time, rostered to act as National Duty Coroner.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7B: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
 
 <a id="LMS297164"></a>
 
@@ -100,7 +164,23 @@ The [Judicial Salaries and Allowances (2018/19) Determination 2018](https://gith
 
 ## Schedule Salaries and principal allowances
 
-[cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/279-judicial-salaries-and-allowances-2018-19-determination-2018.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/279-judicial-salaries-and-allowances-2018-19-determination-2018.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/279-judicial-salaries-and-allowances-2018-19-determination-2018.md)
+[cls 4](#LMS297158), [5](#LMS297159), [7A](#LMS321815)
+
+<details><summary>Amendment history</summary>
+
+- Schedule heading: amended (with effect on 1 January 2020), on 5 March 2020, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
+
+<a id="LMS321907"></a>
+
+### Part 1 Salaries and principal allowances payable on and after 1 October 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 heading: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
 
 | **Judicial officer** | **Yearly rate of salary (including principal allowance for general expenses) payable on and after 1 October 2019 ($)** |
 | --- | --- |
@@ -122,6 +202,23 @@ The [Judicial Salaries and Allowances (2018/19) Determination 2018](https://gith
 | Deputy Chief Judge of the Māori Land Court | 380,700 |
 | Judge of the Māori Land Court | 358,100 |
 
+<a id="LMS321912"></a>
+
+### Part 2 Salaries payable on and after 1 January 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Judicial officer** | **Yearly rate of salary payable on and after 1 January 2020 ($)** |
+| Chief coroner | 362,800 |
+| Deputy chief coroner | 303,100 |
+| Coroner | 283,100 |
+
 Dated at Wellington this 13th day of December 2019.
 
 Fran Wilde,<br>Chairperson.
@@ -133,6 +230,10 @@ Geoff Summers,<br>Member.
 <a id="LMS297169"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -180,6 +281,28 @@ We have decided to adjust the salary of Judges of the District Court and Māori 
 
 We have applied the second part of the salary adjustments initiated in 2018 to Associate Judges of the High Court and to the Principal Youth Court Judge and Principal Environment Judge.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 December 2019.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Judicial Officers Salaries and Allowances (2019/20) Determination 2019 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) (LI 2020/29)
