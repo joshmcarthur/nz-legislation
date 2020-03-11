@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2020
+**Version as at:** 11 March 2020
 
 **Assent:** 25 October 1956
 
@@ -8914,6 +8914,8 @@ Arboviral diseases
 
 Brucellosis
 
+COVID-19
+
 Creutzfeldt Jakob Disease and other spongiform encephalopathies
 
 *Cronobacter* species
@@ -8982,6 +8984,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 11 March 2020, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321208) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 - Schedule 1 Part 1 Section B: amended, on 30 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306888) of the Infectious and Notifiable Diseases Order 2020 (LI 2020/1).
 - Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -9102,15 +9105,25 @@ Avian influenza (capable of being transmitted between human beings)
 
 Cholera
 
+COVID-19
+
 Middle East Respiratory Syndrome
 
 Non-seasonal influenza (capable of being transmitted between human beings)
+
+Novel coronavirus capable of causing severe respiratory illness
 
 Plague
 
 Viral haemorrhagic fevers (capable of being transmitted between human beings)
 
 Yellow fever
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: amended, on 11 March 2020, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321208) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
+
+</details>
 
 <a id="DLM308746"></a>
 
@@ -9716,6 +9729,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Infectious and Notifiable Diseases Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321203) (LI 2020/31)
 
 [Infectious and Notifiable Diseases Order 2020](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306883) (LI 2020/1)
 
