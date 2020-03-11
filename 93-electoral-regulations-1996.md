@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2017-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2017
+**Version as at:** 11 March 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -230,13 +230,14 @@ Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87
 
 #### 12 List of late enrolments
 
-(1) The Electoral Commission must, as soon as practicable after the close of business on the day before polling day, send to the Returning Officer a list of those persons whose names have, under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act, been entered, after writ day and before the close of business on the day before polling day, on the electoral roll for the district.
+(1) As soon as practicable after polling day, the Electoral Commission must send to the Returning Officer a list of those persons whose names have been entered on the electoral roll for the district after writ day and by the end of polling day under [section 88(3) or (4)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act.
 
-(2) Nothing in this regulation requires the Electoral Commission to complete processing all applications for registration received by the Electoral Commission under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
+(2) Nothing in this regulation requires the Electoral Commission to complete processing all applications for registration received by the Electoral Commission under [section 88(3) or (4)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 12(1): replaced, on 11 March 2020, by [section 19(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 12(2): amended, on 11 March 2020, by [section 19(2)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 12(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -336,7 +337,7 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17: substituted, on 16 May 2002, by [regulation 4](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120249) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 17: substituted, on 16 May 2002, by [regulation 4](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120218) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 17(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -454,7 +455,7 @@ An application for a special vote may be made—
   - (iv) unless the ballot paper is being issued to the voter in person, an instruction sheet on special voting.
 - (b) *\[Revoked\]*
 
-(6) Where the voter is not on the main roll or any supplementary roll for the district but an acknowledgment of enrolment of that voter as an elector of that district or other documentary evidence that the voter is an elector of the district, is produced to the Issuing Officer, the Issuing Officer may endorse on the declaration the words “Not on printed roll—form 3 (*or* \[*state nature of the other evidence*\]) produced”.
+(6) *\[Revoked\]*
 
 (7) *\[Revoked\]*
 
@@ -473,6 +474,7 @@ An application for a special vote may be made—
 - Regulation 21(5)(a)(i): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 21(5)(a)(ii): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 21(5)(b): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 21(6): revoked, on 11 March 2020, by [section 20](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234397) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 21(7): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -798,14 +800,11 @@ An application for a special vote may be made—
 
 (3) Where the elector does not apply in person for a special vote, the elector shall, after completing the declaration, place the declaration in the compartment of the envelope marked “Declaration”.
 
-(3A) This subclause and subclause (3B) apply if both Parts 1 and 2 of [form 17](#DLM211031) are printed.
+(3A) *\[Revoked\]*
 
-(3B) For the purposes of subclauses (2) and (4), an elector must complete only Part 1 of [form 17](#DLM211031) if the elector—
+(3B) *\[Revoked\]*
 
-- (a) has been issued with a declaration in [form 17](#DLM211031); and
-- (b) is not a special voter under [regulation 22](#DLM210050).
-
-(4) When the declaration has, as the case may require, been dealt with as required by subclause (2) or subclause (3) or as required by subclauses (3) to (4) of [regulation 22](#DLM210050), the elector shall then alone and secretly—
+(4) When the declaration has, as the case may require, been dealt with as required by subclause (2) or subclause (3), the elector shall then alone and secretly—
 
 - (a) mark the party vote portion of the ballot paper with a tick within the circle immediately after the name of the party for which the elector wishes to vote; and
 - (b) mark the electorate vote portion of the ballot paper with a tick within the circle immediately before the name of the constituency candidate for whom the elector wishes to vote; and
@@ -846,9 +845,9 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 <details><summary>Amendment history</summary>
 
 - Regulation 27(1): replaced, on 1 June 2014, by [regulation 9(1)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 27(3A): inserted, on 16 May 2002, by [regulation 12(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 27(3B): inserted, on 16 May 2002, by [regulation 12(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 27(4): amended, on 16 May 2002, by [regulation 12(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 27(3A): revoked, on 11 March 2020, by [section 21(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 27(3B): revoked, on 11 March 2020, by [section 21(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 27(4): amended, on 11 March 2020, by [section 21(2)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 27(6): amended, on 1 June 2014, by [regulation 9(2)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 27(6): amended, on 16 May 2002, by [regulation 12(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 27(6): amended, on 16 May 2002, by [regulation 12(4)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
@@ -940,7 +939,7 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32(2): substituted, on 27 September 2007, by [regulation 5](../2007/260-electoral-amendment-regulations-2007.md#DLM972347) of the Electoral Amendment Regulations 2007 (SR 2007/260).
+- Regulation 32(2): substituted, on 27 September 2007, by [regulation 5](../2007/260-electoral-amendment-regulations-2007.md#DLM972348) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 
 </details>
 
@@ -1009,11 +1008,13 @@ The Electoral Commission must—
 - (d) must, where [section 60(c)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration is that of a person who, at the time of the last election, was registered as an elector of the district, or, where a change of boundaries has intervened, of some other district in which the person's place of residence was then situated:
 - (e) must, where [section 60(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration appears on a dormant roll for the district as it existed on the day before polling day:
 - (f) must, where [section 60(e)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether a resident or former resident of Campbell Island or Raoul Island has made the declaration:
+- (fa) must, where [section 60(g)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Electoral Commission on polling day:
 - (g) must, where [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act may be applicable, ascertain whether the name stated in the declaration appears on the roll for any district.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 36: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 36(2)(fa): inserted, on 11 March 2020, by [section 22](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234399) of the Electoral Amendment Act 2020 (2020 No 2).
 
 </details>
 
@@ -1417,24 +1418,24 @@ An Electoral Commissioner or electoral official who, on behalf of the Electoral 
 
 (1) Immediately after the expiration of the time mentioned in [regulation 45](#DLM210519), every Overseas Returning Officer—
 
-- (a) shall compile, and certify as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
+- (a) shall compile, and certify as correct, a list showing the consecutive numbers of all unused declarations; and
 - (b) shall make up into separate parcels—
-  - (i) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039),—
+  - (i) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations,—
   - (ii) *\[Revoked\]*
 
 and shall mark each parcel to show the nature of its contents.
 
 (2) The Overseas Returning Officer shall, if the parcels contain papers relating to a general election, deal with those parcels and the other parcels similarly made up by the Overseas Returning Officer as follows:
 
-- (a) the Overseas Returning Officer, having compiled and certified as correct a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused voting papers and all unused declarations in form 20 or form 21; and
-- (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt voting papers and spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
+- (a) the Overseas Returning Officer, having compiled and certified as correct a list showing the consecutive numbers of all unused declarations, shall destroy all unused ballot papers and all unused voting papers and all unused declarations; and
+- (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt voting papers and spoilt declarations; and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other papers in connection with the election (including the list compiled under subclause (1)(a)); and
 - (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
 
 (3) The Overseas Returning Officer shall, if the parcels contain papers relating to a by-election, deal with those parcels and the other parcels similarly made up by the Overseas Returning Officer as follows:
 
-- (a) the Overseas Returning Officer having compiled, and certified as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused declarations in form 20 or form 21; and
-- (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
+- (a) the Overseas Returning Officer having compiled, and certified as correct, a list showing the consecutive numbers of all unused declarations, shall destroy all unused ballot papers and all unused declarations; and
+- (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt declarations; and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other used papers in connection with the by-election (including the list compiled under subclause 1(a)); and
 - (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
 
@@ -1449,8 +1450,14 @@ and shall mark each parcel to show the nature of its contents.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 49(1)(a): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 49(1)(b)(i): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 49(1)(b)(ii): revoked, on 16 May 2002, by [regulation 27](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120247) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 49(2)(a): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 49(2)(b): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 49(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(3)(a): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 49(3)(b): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 49(3)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 49(4): substituted, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 49(5): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -1494,9 +1501,18 @@ provided that where the declaration is made by a member of the New Zealand Defen
 
 #### 52 Allowance or disallowance of votes of members of Defence Force
 
-Where a declaration referred to in [regulation 50](#DLM210534) is in [form 20](#DLM211037), the Returning Officer shall allow the vote if the declaration is signed by the declarant and by the witness and the Returning Officer is satisfied that the declaration establishes the declarant's right to vote for the Returning Officer's district at that election, but otherwise the Returning Officer shall disallow the vote:
+(1) The Returning Officer for the district in respect of which a special vote has been cast in an election by a member of the Defence Force must allow the special vote if—
 
-provided that the Returning Officer shall allow the vote if the Returning Officer is satisfied that the declarant signed the declaration before a witness but the witness omitted to sign.
+- (a) the member of the Defence Force has made a declaration that the Returning Officer is satisfied establishes the member’s right to vote in the Returning Officer’s district at the election, and has signed that declaration; and
+- (b) a witness has signed the declaration, or the Returning Officer is otherwise satisfied that the declaration was signed by the member before a witness.
+
+(2) If a special vote cast by a member of the Defence Force is not allowed under subclause (1), the Returning Officer must disallow the special vote.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: replaced, on 11 March 2020, by [section 24](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234402) of the Electoral Amendment Act 2020 (2020 No 2).
+
+</details>
 
 <a id="DLM210540"></a>
 
@@ -1889,8 +1905,8 @@ This Part applies to—
 (1) Immediately after polling day for a general election, the Issuing Officer must—
 
 - (a) make up into separate parcels—
-  - (i) all unused ballot papers and all unused voting papers and all unused declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
-  - (ii) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
+  - (i) all unused ballot papers and all unused voting papers and all unused declarations; and
+  - (ii) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations; and
   - (iii) any other papers; and
   - (iv) all envelopes dealt with in accordance with [regulation 61](#DLM210558); and
 - (b) mark each parcel made up under paragraph (a) to show the nature of its contents; and
@@ -1900,8 +1916,8 @@ This Part applies to—
 
 - (a) retain in secure storage all unused ballot papers and voting papers and all other unused papers held by the Issuing Officer for the purposes of the Act; and
 - (b) make up into separate parcels—
-  - (i) all unused ballot papers and all unused declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
-  - (ii) all spoilt ballot papers and all spoilt declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
+  - (i) all unused ballot papers and all unused declarations; and
+  - (ii) all spoilt ballot papers and all spoilt declarations; and
   - (iii) any other papers; and
   - (iv) all envelopes dealt with in accordance with [regulation 61](#DLM210558); and
 - (c) mark each parcel made up under paragraph (b) to show the nature of its contents; and
@@ -1919,8 +1935,12 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 64A: inserted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 64A(1)(a)(i): amended, on 11 March 2020, by [section 25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234403) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 64A(1)(a)(ii): amended, on 11 March 2020, by [section 25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234403) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 64A(1)(a)(iv): amended, on 1 June 2014, by [regulation 22(1)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042598) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 64A(1)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(2)(b)(i): amended, on 11 March 2020, by [section 25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234403) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 64A(2)(b)(ii): amended, on 11 March 2020, by [section 25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234403) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 64A(2)(b)(iv): amended, on 1 June 2014, by [regulation 22(2)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042598) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 64A(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 64A(3): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -2365,13 +2385,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Electoral Amendment Act 2020 (2020 No 2): [sections 19–25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396)
+
 [Electoral Amendment Regulations 2017](../2017/83-electoral-amendment-regulations-2017.md#DLM7238900) (LI 2017/83)
 
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
 [Electoral Amendment Regulations 2014](../2014/122-electoral-amendment-regulations-2014.md#DLM6042548) (LI 2014/122)
 
-Electoral Amendment Act 2014 (2014 No 8): [sections 52–55](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559866)
+Electoral Amendment Act 2014 (2014 No 8): [sections 52–55](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559867)
 
 [Electoral Amendment Regulations 2013](../2013/41-electoral-amendment-regulations-2013.md#DLM5093228) (SR 2013/41)
 
