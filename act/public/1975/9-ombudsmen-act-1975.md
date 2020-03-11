@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 11 March 2020
 
 **Assent:** 26 June 1975
 
@@ -73,6 +73,18 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 - Section 2(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(5): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
+
+<a id="LMS323743"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS323907) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 11 March 2020, by [section 4](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190595) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
 
 </details>
 
@@ -759,14 +771,24 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 28A Protection of name
 
-(1) No person, other than an Ombudsman appointed under this Act, may use the name “Ombudsman” in connection with any business, trade, or occupation or the provision of any service, whether for payment or otherwise, or hold himself, herself, or itself out to be an Ombudsman except pursuant to an Act or with the prior written consent of the Chief Ombudsman.
+(1) A person may not use the name “Ombudsman” in connection with any business, trade, or occupation or the provision of any service, whether for payment or otherwise, or hold themselves out to be an Ombudsman unless—
 
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
+- (a) the person is an Ombudsman appointed under [section 3](#DLM431103) of this Act; or
+- (b) the person is appointed by the Chief Ombudsman under [section 11](#DLM431117) of this Act as an officer or employee holding a position with a title that includes the word “Ombudsman”; or
+- (c) the person has been permitted by the Minister to use that name.
+
+(2) The Minister may only give permission under subsection (1)(c) to—
+
+- (a) a department named in [Part 1](#DLM431205) of Schedule 1:
+- (b) an organisation named in [Part 2](#DLM431296) of Schedule 1.
+
+(3) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+(4) In this section, **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 28A: inserted, on 9 December 1991, by section 3 of the Ombudsmen Amendment Act 1991 (1991 No 121).
-- Section 28A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28A: replaced, on 11 March 2020, by [section 5](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190598) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
 
 </details>
 
@@ -867,6 +889,86 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 (4) Notwithstanding the repeal of subsection (1) of section 4 of the Parliamentary Commissioner (Ombudsman) Act 1962, any appointment made pursuant to a recommendation under that subsection shall continue in full force and effect until the dissolution or expiration of the Parliament that is in existence at the commencement of this Act.
 
 (5) The enactments specified in [Schedule 2](#DLM431744) shall continue in force in relation to the organisations specified in Part 3 of the Schedule of the Parliamentary Commissioner (Ombudsman) Act 1962, as added by section 2(6) of the Parliamentary Commissioner (Ombudsman) Amendment Act 1968, until [Part 3](#DLM431685) of Schedule 1 of this Act comes into force.
+
+<a id="LMS323907"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS323743)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
+
+<a id="LMS323922"></a>
+
+## Part 1 Provisions relating to Ombudsmen (Protection of Name) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
+
+<a id="LMS323917"></a>
+
+#### 1 Interpretation
+
+In this Part, **Amendment Act** means the [Ombudsmen (Protection of Name) Amendment Act 2020](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190584).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
+
+<a id="LMS323918"></a>
+
+#### 2 Savings provision for Banking Ombudsman Scheme Limited
+
+Despite the enactment of the Amendment Act, the entity known as Banking Ombudsman Scheme Limited is entitled to continue to use “Banking Ombudsman” in—
+
+- (a) its current name; and
+- (b) any new name arising from a restructure of that entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
+
+<a id="LMS323919"></a>
+
+#### 3 Savings provision for Insurance & Financial Services Ombudsman Scheme Incorporated
+
+Despite the enactment of the Amendment Act, the entity known as Insurance & Financial Services Ombudsman Scheme Incorporated is entitled to continue to use “Insurance & Financial Services Ombudsman” in—
+
+- (a) its current name; and
+- (b) any new name arising from a restructure of that entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
+
+<a id="LMS323921"></a>
+
+#### 4 Savings provision in respect of application by Financial Services Complaints Limited to use “Ombudsman”
+
+(1) This clause applies if the Chief Ombudsman consents (whether before or after the commencement of the Amendment Act) to FSCL’s application under section 28A(1) of the Ombudsmen Act 1975 to use the name “Ombudsman”.
+
+(2) If this clause applies, FSCL may use “Ombudsman” in its name in accordance with the consent given by the Chief Ombudsman as if the Amendment Act had not been enacted.
+
+(3) In this clause, **FSCL** means Financial Services Complaints Limited, the appellant in the proceedings that were the subject of the judgment of the Court of Appeal reported in *Financial Services Complaints Limited v Chief Ombudsman* \[2018\] NZCA 27.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 11 March 2020, by [section 6](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190599) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+
+</details>
 
 <a id="DLM431204"></a>
 
@@ -1947,6 +2049,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen (Protection of Name) Amendment Act 2020](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190584) (2020 No 3)
 
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
