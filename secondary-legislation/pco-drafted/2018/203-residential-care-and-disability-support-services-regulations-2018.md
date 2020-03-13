@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2020-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2019
+**Version as at:** 13 March 2020
 
 Patsy Reddy, Governor-General
 
@@ -503,7 +503,7 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 17 | A lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040)) to which [clause 28](#LMS96041) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 18 | Direct disability support payments to which [clause 30](#LMS96046) applies | Exempt assets of A (*see* [clause 29](#LMS96045)) |  |
 | 19 | Housing New Zealand Corporation lump sum payment to which [clause 31](#LMS147001) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 20 | Christchurch mosques attack support payment and income to which [clause 33](#LMS182352) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 20 | Christchurch mosques attack support payment and income to which [clause 33](#LMS182352) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 21 | Refund of a debt repayment and income to which [clause 35](#LMS193573) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the date the refund is made |
 | 22 | An MSD lump sum payment and income to which [clause 37](#LMS266059) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 
@@ -511,6 +511,7 @@ SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 13 March 2020, by [regulation 4](../2020/33-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS319978) of the Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/33).
 - Schedule 3 clause 1 table: amended, on 17 October 2019, by [regulation 5(1)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
 - Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
@@ -1291,6 +1292,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020](../2020/33-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS319971) (LI 2020/33)
 
 [Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250392) (LI 2019/216)
 
