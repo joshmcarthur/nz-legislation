@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 13 March 2020
 
 Patsy Reddy, Governor-General
 
@@ -3635,6 +3635,36 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 
 1964 No 136 [s 80(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS324163"></a>
+
+#### 179A Exemptions from stand down: coronavirus COVID-19
+
+(1) This regulation applies to a benefit if—
+
+- (a) the applicant became entitled to receive it on or after 23 March 2020 and before 23 November 2020; and
+- (b) the application for it was received on or after 23 March 2020 and before 23 November 2020.
+
+(2) The benefit commences on the date on which the applicant became entitled to receive it if the application for it was received within 28 days after that date and the benefit is—
+
+- (a) sole parent support; or
+- (b) a supported living payment; or
+- (c) jobseeker support granted on the ground of health condition, injury, or disability; or
+- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(1)(e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783167) of the Act (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
+- (e) jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
+- (f) a youth payment; or
+- (g) a young parent payment.
+
+(3) If the benefit does not commence under subclause (2), the benefit commences on whichever of the following occurs later:
+
+- (a) the date on which the applicant became entitled to receive it:
+- (b) the date on which the application for it was received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179A: inserted, on 13 March 2020, by [regulation 4](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322986) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
+
+</details>
+
 <a id="LMS96697"></a>
 
 #### 180 Benefit person becomes eligible for while receiving, and granted instead of, other benefit
@@ -6026,6 +6056,28 @@ The revocation of [regulation 38(c)(ii)](#LMS96318) on 1 January 2020 does not a
 
 </details>
 
+<a id="LMS324170"></a>
+
+## Part 2A Provisions relating to Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2A: inserted, on 13 March 2020, by [regulation 6](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322988) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
+
+</details>
+
+<a id="LMS324173"></a>
+
+#### 2A Effect of revocation of regulation 179A
+
+The revocation of [regulation 179A](#LMS324163) on 23 November 2020 does not affect the operation of that regulation as in force before that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2A: inserted, on 13 March 2020, by [regulation 6](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322988) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -6210,7 +6262,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 15 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 16 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
 | 17 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 18 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 18 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made |  |
 | 19 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
@@ -6221,6 +6273,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 1 item 18: inserted, on 2 April 2019, by [regulation 4(1)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+- Schedule 8 clause 1 item 18: amended, on 13 March 2020, by [regulation 4(1)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 1 item 19: inserted, on 16 April 2019, by [regulation 4(1)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 1 item 20: inserted, on 17 October 2019, by [regulation 4(1)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 
@@ -6257,7 +6310,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 16 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 17 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
 | 18 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 19 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 19 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made |  |
 | 20 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
@@ -6268,6 +6321,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 10: amended, on 21 June 2019, by [regulation 4(2)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 2 item 19: inserted, on 2 April 2019, by [regulation 4(2)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+- Schedule 8 clause 2 item 19: amended, on 13 March 2020, by [regulation 4(2)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 2 item 20: inserted, on 16 April 2019, by [regulation 4(2)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 2 item 21: inserted, on 17 October 2019, by [regulation 4(2)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 
@@ -6291,7 +6345,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 3 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made |  |
 | 7 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not chargeable income of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 8 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
@@ -6300,6 +6354,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 1A: inserted, on 1 April 2019, by [regulation 7(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 3 item 5: inserted, on 30 November 2018, by [regulation 4(3)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 3 item 6: inserted, on 2 April 2019, by [regulation 4(3)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+- Schedule 8 clause 3 item 6: amended, on 13 March 2020, by [regulation 4(3)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 3 item 7: inserted, on 16 April 2019, by [regulation 4(3)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 3 item 8: inserted, on 17 October 2019, by [regulation 4(3)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 
@@ -6341,7 +6396,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 21 | Redundancy and retirement payments received by a person (A) to which [clause 45](#LMS97182) applies | Not income of A |  |
 | 22 | Income derived by a person (A) from letting or sale of home to which [clause 47](#LMS97185) applies | Not income of A to the extent set off by MSD under [clause 47](#LMS97185) |  |
 | 23 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 24 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 24 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not income for the person to whom the payment was made |  |
 | 25 | Refund of a debt repayment and income to which [clause 52](#LMS96336) applies | Not income for the person to whom the refund is made | Only for the first 12 months after the refund is made |
 | 26 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
@@ -6352,6 +6407,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 5: amended, on 21 June 2019, by [regulation 4(3)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 4 item 24: inserted, on 2 April 2019, by [regulation 4(4)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+- Schedule 8 clause 4 item 24: amended, on 13 March 2020, by [regulation 4(4)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 4 item 25: inserted, on 16 April 2019, by [regulation 4(4)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 4 item 26: inserted, on 17 October 2019, by [regulation 4(4)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 
@@ -7314,6 +7370,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322978) (LI 2020/34)
+
+[Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319990) (LI 2020/32)
 
 [Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274685) (LI 2019/264)
 
