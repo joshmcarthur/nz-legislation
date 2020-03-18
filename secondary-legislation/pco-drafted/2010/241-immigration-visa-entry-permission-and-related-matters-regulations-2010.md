@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 18 March 2020
 
 Anand Satyanand, Governor-General
 
@@ -1273,13 +1273,15 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
   - (iv) in the case of a traveller ETA, is not a person described in [Schedule 2](#DLM3148162); or
   - (v) in the case of a crew ETA,—
     - (A) is not crew or positioning crew; or
-    - (B) if the request for the crew ETA was made in accordance with [regulation 23J](#LMS261805), is not employed by, or engaged in working or providing a service in or on the craft of, the carrier or representative who made the request on the person’s behalf.
+    - (B) if the request for the crew ETA was made in accordance with [regulation 23J](#LMS261805), is not employed by, or engaged in working or providing a service in or on the craft of, the carrier or representative who made the request on the person’s behalf; or
+  - (vi) is a person to whom a special direction issued by the Minister under [section 69(2)(b) or (d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440682) of the Act applies (which enables the suspension of a waiver of the requirement to hold a visa permitting travel to New Zealand).
 
 (2) Subclause (1)(b)(ii) does not apply to a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23N: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23N(1)(b)(vi): inserted, on 18 March 2020, by [regulation 4](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324238) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 
 </details>
 
@@ -1768,7 +1770,7 @@ The following people are exempt from the requirement to present themselves to an
 
 <a id="DLM3148159"></a>
 
-#### 34 Minister may waive regulation requirements by special direction
+#### 34 Minister may waive or vary certain regulation requirements by special direction
 
 (1) The Minister may waive the following matters provided for by these regulations by special direction:
 
@@ -1780,16 +1782,21 @@ The following people are exempt from the requirement to present themselves to an
 - (e) 1 or more of the requirements for applying for entry permission:
 - (f) any matter relating to an endorsement of New Zealand citizenship in a New Zealand citizen's foreign passport.
 
+(1A) The Minister may, by special direction, extend the time under [regulation 29(2)](#DLM3148154) for a person to report to an immigration officer at an immigration control area.
+
 (2) A special direction may apply in respect of either—
 
 - (a) a particular person; or
 - (b) 2 or more particular people where by reason of any specific event, occurrence, or unusual circumstances, there is a common link between those people.
 
-(3) To avoid doubt, subclause (1) is in addition to any express power in the Act or these regulations that authorises the Minister to give a special direction.
+(3) To avoid doubt, subclauses (1) and (1A) are in addition to any express power in the Act or these regulations that authorises the Minister to give a special direction.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34 heading: amended, on 18 March 2020, by [regulation 5(1)](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324239) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Regulation 34(1)(da): inserted, on 1 October 2019, by [regulation 9](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210047) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 34(1A): inserted, on 18 March 2020, by [regulation 5(2)](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324239) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
+- Regulation 34(3): amended, on 18 March 2020, by [regulation 5(3)](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324239) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Regulation 34(3): amended, at 2 am on 29 November 2010, by [regulation 32](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317350) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
@@ -2254,8 +2261,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 |  | **Class of person** | **Type of temporary entry class visa person deemed to hold** | **Period of stay in New Zealand permitted while holding deemed visa** |
 | --- | --- | --- | --- |
-| 1 | Cruise ship passengers who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| 2 | Cruise ship crew travelling in the ordinary course of business of the ship who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 1 | Cruise ship passengers travelling on board the ship if—<br>- (a) pratique has been granted to the ship (*see* [section 107](../../../act/public/1956/65-health-act-1956.md#DLM307713) of the Health Act 1956); and<br>- (b) the passengers—<br>- (i) have arrived in New Zealand; and<br>- (ii) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 2 | Cruise ship crew travelling in the ordinary course of business of the ship if—<br>- (a) pratique has been granted to the ship (*see* [section 107](../../../act/public/1956/65-health-act-1956.md#DLM307713) of the Health Act 1956); and<br>- (b) the crew—<br>- (i) have arrived in New Zealand; and<br>- (ii) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 3 | Cargo ship passengers travelling between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 4 | Cargo ship crew travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 5 | Passengers or crew on a ship that is carrying passengers, cargo, or both—other than passengers or crew on another ship or vessel described in this schedule—travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
@@ -2271,8 +2278,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 <details><summary>Amendment history</summary>
 
 - Schedule 3: amended, on 1 October 2019, by [regulation 13(5)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-- Schedule 3 item 1: replaced, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-- Schedule 3 item 2: replaced, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 1: replaced, on 18 March 2020, by [regulation 6](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324241) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
+- Schedule 3 item 2: replaced, on 18 March 2020, by [regulation 6](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324241) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Schedule 3 item 3: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 3 item 4: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 3 item 5: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
@@ -2531,6 +2538,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324232) (LI 2020/40)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS209992) (LI 2019/132)
 
