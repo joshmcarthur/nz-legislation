@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2019-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 17 May 1993
 
@@ -4508,10 +4508,11 @@ Documents held by local authorities and containing authorities for the carrying 
 | Social Security Act 2018 | [Clauses 13 to 15](../2018/32-social-security-act-2018.md#DLM6784923) of Schedule 6 |
 | Social Welfare (Transitional Provisions) Act 1990 | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | Student Loan Scheme Act 2011 | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
-| Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
+| Tax Administration Act 1994 | [Clauses 41 to 43](../1994/166-tax-administration-act-1994.md#LMS185669) and [45](../1994/166-tax-administration-act-1994.md#LMS185703) of schedule 7 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended (with effect on 18 March 2019), on 23 March 2020, by [section 278](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296233) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 3: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 3: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -4525,22 +4526,17 @@ Documents held by local authorities and containing authorities for the carrying 
 - Schedule 3: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule 3: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Schedule 3: amended, on 1 April 2007, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3: amended, on 1 April 2007, by [section 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 28 March 2007, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 1 July 2006, by [section 9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Schedule 3: amended, on 17 May 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Schedule 3: amended, on 21 June 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) of the Privacy Amendment Act 2005 (2005 No 80).
 - Schedule 3: amended, on 1 June 2005, by[section 205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
-- Schedule 3: amended, on 1 April 2005, by [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Schedule 3: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Schedule 3: amended, on 19 December 2002, by [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) of the Citizenship Amendment Act 2002 (2002 No 62).
 - Schedule 3: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Schedule 3: amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Schedule 3: amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Schedule 3: amended, on 23 November 2000, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Schedule 3: amended, on 23 November 2000, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Schedule 3: amended, on 15 November 2000, by section 4(1) of the Privacy Amendment Act 2000 (2000 No 76).
-- Schedule 3: amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Schedule 3: amended, on 3 September 1996, by section 8(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Schedule 3: amended, on 3 September 1996, by section 8(2) of the Privacy Amendment Act 1996 (1996 No 142).
@@ -5068,6 +5064,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 278](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296233)
+
 Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019 (LI 2019/270): [clause 16](../../../secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md#LMS274767)
 
 Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019 (LI 2019/231): [clause 15](../../../secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md#LMS256189)
@@ -5256,8 +5254,6 @@ Education Amendment Act 2006 (2006 No 19): [section 52(2)](https://github.com/jo
 
 Veterinarians Act 2005 (2005 No 126): [section 102](../2005/126-veterinarians-act-2005.md#DLM364670)
 
-[Privacy Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) (2005 No 80)
-
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 74, 75
@@ -5279,8 +5275,6 @@ Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../20
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677)
-
-Taxation (Working for Families) Act 2004 (2004 No 52): [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810)
 
 Corrections Act 2004 (2004 No 50): [sections 205(2)(a), (3)](../2004/50-corrections-act-2004.md#DLM297131), [206](../2004/50-corrections-act-2004.md#DLM297136)
 
@@ -5351,8 +5345,6 @@ Sale of Liquor Amendment Act 1999 (1999 No 92): [section 125](https://github.com
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
-
-Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
 
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
