@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 6 September 2006
 
@@ -285,7 +285,7 @@ This Act is the KiwiSaver Act 2006.
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
     - (A) salary or wages described in [section RD 5(1)(b)(iii), (6)(bd) to (bg), and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007; and
     - (B) payments of weekly compensation, as defined in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages; and
-  - (vi) the amount of a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 under a share purchase agreement when the amount is treated as an amount of extra pay of the employee:
+  - (vi) the amount of a benefit that an employee receives under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 under an employee share scheme when the amount is treated as an amount of extra pay of the employee:
 - (b) it includes extra pay (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), unless—
   - (i) otherwise excluded under paragraph (a) of this definition; or
   - (ii) the amount is a **redundancy payment** for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
@@ -391,6 +391,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a)(v)(A): amended (with effect on 7 December 2014), on 31 March 2015, by [section 4(b)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (a)(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 209(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516265) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 4(1) **salary or wages** paragraph (a)(vi): amended (with effect on 29 September 2018), on 23 March 2020, by [section 4(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) **savings suspension**: inserted, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1368,7 +1369,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (1) This section and [section 52](#DLM379001) apply, at the final allocation date specified in subsection (4), to a person (**A**) who has been provisionally allocated under [section 50](#DLM378898) if the Commissioner has not been notified by that date by a provider that A has applied to become a member of a KiwiSaver scheme.
 
-(1B) Despite subsection (1), subsections (4) and (5) do not apply if [section 50(4)(b) or (bb)](#DLM378898) applies. Instead, the allocation under section 50(3) is treated as completed on the day on which it occurs.
+(1B) Despite subsection (1), subsections (4) and (5) do not apply if [section 50(4)(b) or (ba)](#DLM378898) applies. Instead, the allocation under section 50(3) is treated as completed on the day on which it occurs.
 
 (2) The Commissioner must give notice to A that the allocation of A is now completed as per the provisional allocation.
 
@@ -1384,6 +1385,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 51(1B): inserted, on 21 December 2010, by [section 174(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51(1B): amended (with effect on 1 December 2014), on 23 March 2020, by [section 13(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217725) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 51(4)(b): amended, on 21 December 2010, by [section 174(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -7014,6 +7016,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 1](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217766)
 
 [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316) (2019 No 45)
 
