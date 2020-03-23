@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 3 December 1985
 
@@ -960,7 +960,7 @@ that payment shall be deemed to be consideration for a supply of goods and servi
   - (ii) subject to paragraph (a)(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of the person; or
   - (iii) any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
-(6F) For the purposes of this Act, the amount payable by the Crown or the agency under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) under a reimbursement agreement or a tailored agreement under that Act for the provision of accommodation in social housing is treated as consideration for the supply of accommodation in a dwelling by way of hire.
+(6F) For the purposes of this Act, the amount payable by the Crown or the agency under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) under a reimbursement agreement or a tailored agreement under that Act is treated as consideration for the supply of accommodation in a dwelling by way of hire.
 
 (7) For the purposes of this Act—
 
@@ -1165,6 +1165,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(6E)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 5(6F): inserted, on 28 May 2015, by [section 4](../2015/51-taxation-social-housing-reform-act-2015.md#DLM6485427) of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
+- Section 5(6F): amended (with effect on 28 May 2015), on 23 March 2020, by [section 242](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260249) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(6F): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 5(7)(a): substituted (with effect on 3 December 1985), on 8 August 1986, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 5(7)(a) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1358,6 +1359,9 @@ This Act shall bind the Crown.
 - (b) the recipient of the supply—
   - (i) estimates at the time of acquisition that the percentage intended use of the goods or services is less than 95%; or
   - (ii) determines at the end of an adjustment period that the percentage actual use of the goods or services is less than 95%; and
+- (bb) for a supply of goods,—
+  - (i) the goods are part of a consignment of goods having a value for the purposes of [schedule 4](../2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Customs and Excise Act 2018 that is less than or equal to the entry value threshold; and
+  - (ii) the recipient does not pay the amount of tax levied on the goods to the New Zealand Customs Service or to the supplier; and
 - (c) the supply would be a taxable supply if made in New Zealand by a registered person in the course or furtherance of a taxable activity carried on by the registered person.
 
 (4C) An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies [section 8(4B)(a)](#DLM82299) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
@@ -1419,6 +1423,7 @@ This Act shall bind the Crown.
 - Section 8(4B)(b)(i): amended, on 1 December 2019, by [section 10(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136886) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)(b)(ii): amended, on 1 December 2019, by [section 10(5)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136886) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)(b)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 210](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986017) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 8(4B)(bb): inserted (with effect on 1 December 2019), on 23 March 2020, by [section 243(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245297) (and see [section 243(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245297) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 8(4C): inserted, on 1 January 2005, by [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4D): inserted, on 1 October 2016, by [section 54(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4E): inserted, on 1 December 2019, by [section 10(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136886) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -1907,7 +1912,7 @@ amounts received from residents − prizes paid to residents.
 - (a) the cost of transport and insurance charges,—
   - (i) for goods that are imported into New Zealand, for the period beginning when the item leaves the country or territory from which the goods are supplied and ending when the item is delivered in New Zealand:
   - (ii) for goods that are not imported into New Zealand, for the period beginning when the item leaves its place of origin and ending when the item is delivered in New Zealand:
-- (b) tax charged on the item under [section 8](#DLM82299):
+- (b) the amount of tax that would be chargeable on the supply of the item under [section 8(1)](#DLM82299) if the supply were made by the supplier as a resident and for the same consideration:
 - (c) duty payable on the item under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (3) The supplier of an item of goods may use a reasonable estimate of the amount referred to in subsection (2), based on the information available to the supplier at the time of the supply.
@@ -1915,6 +1920,7 @@ amounts received from residents − prizes paid to residents.
 <details><summary>Amendment history</summary>
 
 - Section 10B: inserted, on 1 December 2019, by [section 14](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136893) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10B(2)(b): replaced (with effect on 1 December 2019), on 23 March 2020, by [section 244](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252564) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1925,17 +1931,18 @@ amounts received from residents − prizes paid to residents.
 (1) A person (the **electing supplier**) who is a non-resident, or is a supplier of goods under [section 60C](#DLM6977012), [60D](#DLM6977016), or [60E](#LMS290233), may make an election under this section for a taxable period (the **initial period**) beginning after the election if—
 
 - (a) the Commissioner has not, before the election, cancelled under subsection (5)(b) an election under this section by the electing supplier; and
-- (b) the electing supplier notifies the Commissioner of the election before the initial period.
+- (b) the electing supplier notifies the Commissioner of the election before the initial period; and
+- (c) the electing supplier meets the requirements of subsection (2).
 
-(2) The Commissioner may agree with an election under subsection (1) by an electing supplier who is a non-resident, or is an operator of a marketplace or a redeliverer, if,—
+(2) An electing supplier may make an election under subsection (1) if—
 
-- (a) at the time of the election, there are reasonable grounds for believing that 75% or more of the total value of distantly taxable goods supplied by the electing supplier to places in New Zealand in the 12-month period beginning with the first day of the initial period will consist of items having an estimated customs value equal to or less than the entry value threshold:
-- (b) for an electing supplier who does not meet the requirements of paragraph (a), the Commissioner considers that agreeing with the election will not result in a risk to the integrity of the tax system, taking into account—
+- (a) at the time of the election, the electing supplier considers that 75% or more of the total value of distantly taxable goods supplied by the electing supplier to places in New Zealand in the 12-month period beginning with the first day of the initial period will consist of items having an estimated customs value equal to or less than the entry value threshold:
+- (b) for an electing supplier who does not meet the requirements of paragraph (a), the Commissioner considers that giving effect to an election by the electing supplier will not result in a risk to the integrity of the tax system, taking into account—
   - (i) whether the electing supplier and associated persons have a good history of previous compliance with the requirements of taxation laws and the taxation laws of countries and territories outside New Zealand; and
   - (ii) the total value of items of goods, each having an estimated customs value greater than the entry value threshold, that the electing supplier sells in a period and are delivered at places in New Zealand; and
   - (iii) other considerations that the Commissioner considers to be relevant.
 
-(3) An election under this section to which the Commissioner agrees is effective for—
+(3) An election under subsection (1) meeting the requirements of subsection (2) is effective for—
 
 - (a) goods that meet the requirements of [section 4B(1)(a) to (d)](#LMS288546) for distantly taxable goods; and
 - (b) the initial period; and
@@ -1954,6 +1961,12 @@ amounts received from residents − prizes paid to residents.
 <details><summary>Amendment history</summary>
 
 - Section 10C: inserted, on 1 December 2019, by [section 14](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136893) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10C(1)(b): amended, on 23 March 2020, by [section 245(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 10C(1)(c): inserted, on 23 March 2020, by [section 245(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 10C(2): amended, on 23 March 2020, by [section 245(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 10C(2)(a): amended, on 23 March 2020, by [section 245(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 10C(2)(b): amended, on 23 March 2020, by [section 245(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 10C(3): amended, on 23 March 2020, by [section 245(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245300) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2410,7 +2423,7 @@ by reference to the value of the goods as determined under subsection (2).
 - (a) the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the chief executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
 - (b) the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
-(1B) For the purposes of subsection (1), the value of distantly taxable goods does not include the amounts referred to in subsection (2)(a), (c), and (d) if a registered person before the importation includes tax under [section 8](#DLM82299) at a rate of more than zero in the price of a supply of the goods.
+(1B) For the purposes of subsection (1), the value of distantly taxable goods does not include the amounts referred to in subsection (2)(a) and (c) if a registered person before the importation includes tax under [section 8](#DLM82299) at a rate of more than zero in the price of a supply of the goods.
 
 (1C) For the purposes of determining whether an item of goods in a consignment is goods to which subsection (1B) applies, the price, before the importation, of the supply of the item is treated as not including tax under [section 8](#DLM82299) at a rate of more than zero unless the information available to the New Zealand Customs Service at the time of the importation of the item—
 
@@ -2469,6 +2482,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
 - Section 12(1A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1B): inserted, on 1 December 2019, by [section 17](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136896) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 12(1B): amended, on 23 March 2020, by [section 246](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245302) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 12(1C): inserted, on 1 December 2019, by [section 17](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136896) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 12(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(2)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -3606,7 +3620,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 - (a) the supplies of the financial services (the **funding support services**) are made in the course of raising funds that are intended to be used in a taxable activity, or to be a replacement for funds used in a taxable activity, of the registered person or of a person (the **group company**) in the same group of companies under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (b) the funding support services are not referred to in [section 11A(1)(q) and (r)](#DLM83012); and
 - (c) the supplies used in making the supplies of funding support services do not give rise to a deduction under [section 20(3)](#DLM83479) for the registered person or the group company in the absence of this section; and
-- (d) the funding support services are the issue or allotment of a debt security or equity security, the renewal of a debt security or equity security, the payment of an amount of interest, principal, or dividend for a debt security or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal of a debt security or equity security; and
+- (d) the funding support services are the issue or allotment of a debt security, participatory security, or equity security, the renewal of a debt security, participatory security, or equity security, the payment of an amount of interest, principal, or dividend for a debt security, participatory security, or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal of a debt security, participatory security, or equity security; and
 - (e) the funding support services fail to raise the funds or do raise funds that are used, or that replace funds that are used, by the registered person or the group company for expenditure in the taxable activity; and
 - (f) the supplies used in making the supplies of funding support services would give rise to a deduction under [section 20(3)](#DLM83479) if used in the taxable activity in which the funds are intended to be used.
 
@@ -3618,6 +3632,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 - Section 20H: inserted, on 1 April 2017, by [section 357](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20H(1): replaced (with effect on 1 April 2017), on 26 June 2019, by [section 23(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) (and see [section 23(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20H(1)(d): amended (with effect on 1 April 2017), on 23 March 2020, by [section 247](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260248) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 20H(1B): inserted (with effect on 1 April 2017), on 26 June 2019, by [section 23(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) (and see [section 23(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
@@ -4216,7 +4231,7 @@ provided that where a tax invoice is issued pursuant to this subsection any tax 
 provided that this subsection does not apply to a supply—
 
 - (f) that is charged with tax pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035), or [11B](#DLM83039):
-- (g) for which a supplier made an election under subsection (5B).
+- (g) for which a supplier made an election under subsection (5B) or (5BB).
 
 (5) Notwithstanding any other provision of this Act, a supplier is not required to provide a tax invoice if—
 
@@ -4238,7 +4253,7 @@ provided that this subsection does not apply to a supply—
 
 (5C) Subsection (5B) does not apply to the supply of a contract of insurance.
 
-(5D) If an election is made under subsection (5B) in circumstances where [section 8(4D) or (4E)](#DLM82299) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
+(5D) If an election is made under subsection (5B) in circumstances where [section 8(4D) or (4E)](#DLM82299) was incorrectly applied to the treatment of the supply, so that the supplier treats the supply incorrectly as being made in New Zealand, the supply is treated as being made in New Zealand.
 
 (6) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
@@ -4287,6 +4302,7 @@ provided that this subsection shall not require that recipient to keep such reco
 - Section 24(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by [section 102(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 24(4) proviso: replaced, on 1 October 2016, by [section 62(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(4)(g): amended, on 23 March 2020, by [section 248(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245303) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 24(5): replaced, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5)(c): inserted, on 1 December 2019, by [section 25(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136904) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5B): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -4298,6 +4314,7 @@ provided that this subsection shall not require that recipient to keep such reco
 - Section 24(5BB): inserted, on 1 December 2019, by [section 25(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136904) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5C): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5D): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5D): amended, on 23 March 2020, by [section 248(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245303) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 24(5D): amended, on 1 December 2019, by [section 25(7)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136904) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5D): amended (with effect on 1 October 2016), on 30 March 2017, by [section 362(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030636) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -4362,7 +4379,7 @@ provided that this subsection shall not require that recipient to keep such reco
 - (b) the date of the supply:
 - (c) the date upon which the receipt is issued:
 - (d) a description of the goods supplied and the other goods imported:
-- (e) the consideration for the goods, and the amount of tax included, which may be expressed in the currency of the consideration received by the supplier:
+- (e) the consideration for the goods, which may be expressed in the currency of the consideration received by the supplier:
 - (f) information indicating the items for which the amount of tax included is more than zero:
 - (g) information indicating the items for which the amount of tax included is zero.
 
@@ -4371,6 +4388,7 @@ provided that this subsection shall not require that recipient to keep such reco
 <details><summary>Amendment history</summary>
 
 - Section 24BAB: inserted, on 1 December 2019, by [section 26](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136907) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 24BAB(2)(e): amended (with effect on 1 December 2019), on 23 March 2020, by [section 249](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245322) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4378,7 +4396,7 @@ provided that this subsection shall not require that recipient to keep such reco
 
 #### 24BAC Information for importation of goods including distantly taxable goods
 
-A registered person who makes a supply of distantly taxable goods must take reasonable steps to ensure that the New Zealand Customs Service has available, by the time of the importation of the goods,—
+A registered person who makes a supply of distantly taxable goods, on which tax at a rate greater than 0% is charged under [section 8(1)](#DLM82299), must take reasonable steps to ensure that the New Zealand Customs Service has available, by the time of the importation of the goods,—
 
 - (a) the name and registration number of the registered person:
 - (b) information indicating the items included in the supply, or imported with the supply, for which the amount of tax included in the price of the supply is more than zero:
@@ -4388,6 +4406,7 @@ A registered person who makes a supply of distantly taxable goods must take reas
 <details><summary>Amendment history</summary>
 
 - Section 24BAC: inserted, on 1 December 2019, by [section 26](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136907) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 24BAC: amended (with effect on 1 December 2019), on 23 March 2020, by [section 250](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245323) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -5954,6 +5973,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 (1) Subsection (2) applies when—
 
 - (a) a supply of goods or a supply of remote services is made through an electronic marketplace; and
+- (ab) for a marketplace operated by a resident person, the underlying supplier is a non-resident person; and
 - (b) *\[Repealed\]*
 - (c) the supply is of services made to a person resident in New Zealand or of goods made to a person involving delivery at a place in New Zealand.
 
@@ -5988,6 +6008,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 - Section 60C: inserted, on 1 October 2016, by [section 72](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656296) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60C(1)(a): amended, on 1 December 2019, by [section 37(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136919) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60C(1)(ab): inserted (with effect on 1 December 2019), on 23 March 2020, by [section 251(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245324) (and see [section 251(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245324) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 60C(1)(b): repealed, on 1 December 2019, by [section 37(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136919) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(1)(c): replaced, on 1 December 2019, by [section 37(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136919) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(2): replaced, on 1 December 2019, by [section 37(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136919) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -6004,6 +6025,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 (1) This section applies when—
 
 - (a) a supply of goods by a non-resident person or a supply of remote services, is made through a marketplace other than an electronic marketplace; and
+- (ab) for a marketplace operated by a resident person, the underlying supplier is a non-resident person; and
 - (b) *\[Repealed\]*
 - (c) the supply is of services made to a person resident in New Zealand or of goods made to a person involving delivery at a place in New Zealand.
 
@@ -6029,6 +6051,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 - Section 60D: inserted, on 1 October 2016, by [section 72](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656296) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60D(1)(a): amended, on 1 December 2019, by [section 38(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136920) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60D(1)(ab): inserted (with effect on 1 December 2019), on 23 March 2020, by [section 252(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245327) (and see [section 252(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245327) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 60D(1)(b): repealed, on 1 December 2019, by [section 38(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136920) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60D(1)(c): replaced, on 1 December 2019, by [section 38(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136920) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60D(2): replaced, on 1 December 2019, by [section 38(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136920) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -6574,6 +6597,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (3) A non-resident supplier which makes an election under subsection (2) must, in a return, choose to convert foreign currency amounts into New Zealand currency amounts on—
 
+- (aa) the date of the supply; or
 - (a) the last day of the relevant taxable period; or
 - (b) the earlier of—
   - (i) the date the supplier files their return for the relevant period:
@@ -6591,6 +6615,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 - Section 77: replaced, on 1 October 2016, by [section 74](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656299) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 77(2): amended, on 1 December 2019, by [section 41(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136926) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(3)(aa): inserted (with effect on 1 October 2016), on 23 March 2020, by [section 253](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245560) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 77(5): inserted, on 1 December 2019, by [section 41(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136926) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
@@ -7344,11 +7369,11 @@ provided that the time when that supply is made shall be determined solely by re
 (1) This section applies to a supply of distantly taxable goods when—
 
 - (a) the contract under which the supply is made is for a fixed term that starts before 1 December 2019 and ends after that date; and
-- (b) the contract provides for periodic payments that are treated under [section 9(3)(a)](#DLM82419) as successive supplies; and
+- (b) the contract provides for periodic payments that are treated under [section 9(3)(a) or (aa)](#DLM82419) as successive supplies; and
 - (c) under the contract, the consideration for the supply is set or reviewed for periods of 396 days or less during the term of the contract; and
 - (d) [section 8(3)(ab)](#DLM82299) would apply to the supply in the absence of this section.
 
-(2) Despite [section 9(3)(a)](#DLM82419), for the period described in subsection (3), the supplier of the goods may, in returns for the taxable periods in the period, choose to treat the periodic payments as not successively supplied for successive parts of the period of the contract.
+(2) Despite [section 9(3)(a) or (aa)](#DLM82419), for the period described in subsection (3), the supplier of the goods may, in returns for the taxable periods in the period, choose to treat the periodic payments as not successively supplied for successive parts of the period of the contract.
 
 (3) The period starts on 1 December 2019 and ends on the earlier of—
 
@@ -7358,6 +7383,8 @@ provided that the time when that supply is made shall be determined solely by re
 <details><summary>Amendment history</summary>
 
 - Section 85C: inserted, on 1 December 2019, by [section 42](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS187466) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 85C(1)(b): amended (with effect on 1 December 2019), on 23 March 2020, by [section 254(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245329) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 85C(2): amended (with effect on 1 December 2019), on 23 March 2020, by [section 254(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245329) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -8251,6 +8278,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 242–254](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260249)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
