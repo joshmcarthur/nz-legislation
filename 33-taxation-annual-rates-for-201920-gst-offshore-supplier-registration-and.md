@@ -9,11 +9,19 @@ assent: "2019-06-26"
 
 # Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2019-06-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 March 2020
 
 **Assent:** 26 June 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1623,7 +1631,13 @@ In [section EH 1(2)](../2007/97-income-tax-act-2007.md#DLM1514810), words before
 
 (3) In [section EY 30](../2007/97-income-tax-act-2007.md#DLM1515885), list of defined terms, insert “life insurance policy”, “premium”, “quarter”, and “year”.
 
-(4) Subsections (1) and (2) apply for a person for the income year that includes 1 July 2010 and later income years, except for an income year for which the person has, before the date of Royal assent to this Act, taken a tax position that is inconsistent with the amendments made by subsections (1) and (2).
+(4) Subsections (1) and (2) apply for a person for the income year that includes 1 July 2010 and later income years, except for an income year for which the person notifies the Commissioner on or after 26 June 2019 that the person chooses to rely on a tax position that is inconsistent with the amendments made by subsections (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 65(4): replaced (with effect on 1 July 2010), on 23 March 2020, by [section 273](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS136985"></a>
 
@@ -2835,20 +2849,20 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), insert, in appr
 
 > **IFRS 9** means the IFRS, numbered 9, that relates to financial reporting of financial assets and financial liabilities
 
-**Legislative history**
+**Reprints notes**
 
-2018-12-05 Introduction (Bill 114–1)
+### 1 General
 
-2018-12-11 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-05-31 Reported from Finance and Expenditure Committee (Bill 114–2)
+### 2 Legal status
 
-2019-06-13 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-06-18 Committee of the whole House (Bill 114–3)
+### 3 Editorial and format changes
 
-2019-06-20 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-06-26 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 273](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259733)
