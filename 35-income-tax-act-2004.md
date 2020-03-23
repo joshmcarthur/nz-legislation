@@ -9,13 +9,15 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 7 May 2004
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Inland Revenue Department.
 
 <details><summary>Amendment history</summary>
 
@@ -8675,7 +8677,7 @@ amount, community trust, exempt income, income, trustee
 
 **Exempt income**
 
-(1) An amount of income derived by a non-resident aircraft operator from air transport from New Zealand is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
+(1) An amount of income derived by a non-resident aircraft operator from air transport from New Zealand, or from air transport to New Zealand, is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
 
 **Determination**
 
@@ -8688,16 +8690,30 @@ amount, community trust, exempt income, income, trustee
 **air transport from New Zealand** —
 
 - (a) means the carriage outside New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in New Zealand; and
-- (b) if the aircraft calls at another airport in New Zealand before leaving New Zealand on the flight for which the emplaning or embarking occurred, includes that New Zealand portion of the flight
+- (b) includes a flight by the aircraft between the airport in New Zealand where the emplaning or embarking occurred and another airport in New Zealand at which the aircraft calls before leaving New Zealand on the international flight for which the emplaning or embarking occurred
+
+**air transport to New Zealand**—
+
+- (a) means the carriage to an airport in New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in a country or territory outside New Zealand; and
+- (b) includes a flight by the aircraft to the airport in New Zealand for carriage to which the emplaning or embarking occurred from another airport in New Zealand at which the aircraft calls en route
 
 **non-resident aircraft operator** means a person who—
 
 - (a) is engaged in the business of operating an aircraft for air transport from an airport; and
 - (b) is resident in a country or territory outside New Zealand and is not resident in New Zealand.
 
-air transport from New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand
+air transport from New Zealand, air transport to New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand
 
 1994 No 164 s CB 14
+
+<details><summary>Amendment history</summary>
+
+- Section CW 45(1): amended (with effect on 1 April 2005), on 23 March 2020, by [section 256(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) (and see [section 256(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45(3) **air transport from New Zealand** paragraph (b): replaced (with effect on 1 April 2005), on 23 March 2020, by [section 256(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) (and see [section 256(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45(3) **air transport to New Zealand**: inserted (with effect on 1 April 2005), on 23 March 2020, by [section 256(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) (and see [section 256(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45 list of defined terms **air transport to New Zealand**: inserted (with effect on 1 April 2005), on 23 March 2020, by [section 256(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM249418"></a>
 
@@ -51168,7 +51184,7 @@ Table MB 8
 | GST6-month [MB 8(4)](#DLM266861) | standard | [MB 5](#DLM266848) | 2—[MB 8(4)](#DLM266861) | C and F | [MB 9](#DLM266862) | [120KE(1)](../1994/166-tax-administration-act-1994.md#DLM355315) |
 |  | estimation | [MB 6](#DLM266857) | 2—[MB 8(4)](#DLM266861) | C and F | [MB 9](#DLM266862) | [120KB](../1994/166-tax-administration-act-1994.md#DLM355312) |
 | **Categories: exceptional** | **Variables** | **Method** | **Instalments** | **Instalment dates** | **Calculation** | **Interest, penalties** |
-| New provisional taxpayers |  | [MB 5](#DLM266848) or [MB 6](#DLM266857) | [MB 8(8)](#DLM266861), [MB 13(2)](#DLM266872), [MB 14(2)](#DLM266873) | D and F, or F as required | [MB 9](#DLM266862) [(MB 13(3)](#DLM266872)) | [120KC](../1994/166-tax-administration-act-1994.md#DLM355313) |
+| New provisional taxpayers |  | [MB 5](#DLM266848) or [MB 6](#DLM266857) | [MB 8(8)](#DLM266861), [MB 13(2)](#DLM266872), [MB 14(2)](#DLM266873) | D and F, or F as required | [MB 9](#DLM266862) ([MB 13(3)](#DLM266872)) | [120KC](../1994/166-tax-administration-act-1994.md#DLM355313) |
 | Transitional years |  | [MB 19](#DLM266880) | [MB 20](#DLM266881) ([MB 8(10)](#DLM266861)) | B, D, F, or C, F as required | [MB 21](#DLM266882), [MB 22](#DLM266883) | [120KD](../1994/166-tax-administration-act-1994.md#DLM355314) |
 | Changing taxable period (or starting and stopping GST registration) |  | [MB 25](#DLM266887), [MB 26](#DLM266888), and [15C](../1985/141-goods-and-services-tax-act-1985.md#DLM83419) and [15D](../1985/141-goods-and-services-tax-act-1985.md#DLM83420) of GST Act | [MB 27](#DLM266889) ([MB 8(7)](#DLM266861)) | B, D, F, or C, F as required | [MB 9](#DLM266862) |  |
 | Changing determination method |  | [MB 17](#DLM266877) | [MB 4(3) or (5)](#DLM266847) ([MB 6](#DLM266857), [MB 8(6)](#DLM266861)) | B, D, F, or C, F as required | [MB 9](#DLM266862) | [120KE(5)-(7)](../1994/166-tax-administration-act-1994.md#DLM355315) |
@@ -52698,9 +52714,7 @@ In this subpart—
 (1) Subject to sections [MD 2](#DLM267538), [MD 2A](#DLM267540), [MD 2B](#DLM267547), [MD 3](#DLM267552) and [NH 4](#DLM1308178), and subsection (2), the Commissioner must refund an amount that a taxpayer has paid as tax if—
 
 - (a) the Commissioner is satisfied that the amount represents an excess over the tax properly payable by the taxpayer; and
-- (b) either—
-  - (i) the amount has arisen on an original assessment; or
-  - (ii) the amount has arisen on an amended assessment and the 4-year period under [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment has not ended.
+- (b) the amount has arisen on an amended assessment, and the Commissioner is satisfied, or is notified, that the person is entitled to the refund before the end of the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment.
 
 (1A) If, as a result of the issue of an income statement, the amount of tax paid in excess and required to be refunded is more than $50, or such greater amount as the Governor-General by Order in Council prescribes, the Commissioner must not refund the tax until the taxpayer has confirmed the income statement is correct.
 
@@ -52739,7 +52753,7 @@ In this subpart—
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, as from 1 October 2005, by [section 225(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327031) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section MD 1(b): replaced (with effect on 1 April 2005), on 18 March 2019, by [section 362](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145227) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 1(1)(b): replaced (with effect on 1 April 2005), on 23 March 2020, by [section 257](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321778) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Subsection (2) was substituted, as from 1 October 2005, by [section 225(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327031) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2B) was inserted, as from 1 October 2005, by [section 225(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327031) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section MD 1(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by [section 153(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172015) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -52776,7 +52790,7 @@ In this subpart—
 
 - (a) a person overpaid their tax for an income year that falls in the period and was entitled to a refund of tax; and
 - (b) the refund arose from the person’s return of income and not from an amended assessment; and
-- (c) the Commissioner was unable to make the refund within the 4-year period referred to in [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691); and
+- (c) the Commissioner was unable to make the refund within the 4-year period referred to in [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994; and
 - (d) after the expiry of the 4-year period, the refund could not be made under section RM 2 as it was before it was amended by [section 87(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013.
 
 (2) The Commissioner may pay the refund to the person.
@@ -52784,6 +52798,7 @@ In this subpart—
 <details><summary>Amendment history</summary>
 
 - Section MD 1C: inserted (with effect on 1 April 2005), on 18 March 2019 , by [section 364(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145231) (and see [section 364(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145231) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 1C(1)(c): amended (with effect on 1 April 2005), on 23 March 2020, by [section 258](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217910) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -61480,6 +61495,8 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **air transport from New Zealand** is defined in section [CW 45(3)](#DLM249412) (Non-resident aircraft operators) for the purposes of that section
 
+**air transport to New Zealand** is defined in [section CW 45(3)](#DLM249412) (Non-resident aircraft operators) for the purposes of that section
+
 **airport** is defined in section [OC 1(6)](#DLM276573) (Airport operators) for the purposes of that section
 
 **airport asset** is defined in section [OC 1(6)](#DLM276573) (Airport operators) for the purposes of that section
@@ -67516,6 +67533,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - Section OB 1 **accommodation**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 844(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **actuarially determined**: inserted (with effect on 1 April 2006), on 6 October 2009, by [section 844(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **air transport to New Zealand**: inserted (with effect on 1 April 2005), on 23 March 2020, by [section 259](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217913) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section OB 1 **allowable rebates** paragraph (a): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 182(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - allowable rebates: paragraph (a) of this definition was amended, as from 1 July 2007, by [section 49(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408182) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting “of money) and excluding tax credits allowed under subpart KJ (KiwiSaver scheme and complying superannuation fund tax credits)” for “of money)”.
 - Section OB 1 **applicable basic tax rate** paragraph (b): amended, on 19 December 2007, by [section 182(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -83334,13 +83352,15 @@ Sections 385 to 394 amend the Income Tax Act 2004.
 
 ### 1 General
 
-This is an reprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this reprint
 
 This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 256–259](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 360–364](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55699)
 
