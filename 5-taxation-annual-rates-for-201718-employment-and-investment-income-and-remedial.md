@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 29 March 2018
 
@@ -6198,7 +6198,13 @@ In [section 74(1)(b)(iii)](../1994/166-tax-administration-act-1994.md#DLM351893)
 
 #### 332 Section 78D amended (Evidential requirements for tax credits)
 
-In [section 78D](../1994/166-tax-administration-act-1994.md#DLM1264654), replace “taxpayer who” with “taxpayer who has a non-notified tax code and who”.
+<details><summary>Amendment history</summary>
+
+- Section 332: repealed, on 23 March 2020, by [section 272](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217930) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175780"></a>
 
@@ -7846,5 +7852,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 272](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217930)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 335–354](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145215)
