@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 23 March 2020
 
 **Assent:** 1 November 2007
 
@@ -173,11 +173,18 @@ annual taxing Act, income tax, pay, tax, taxable income
 
 **Other obligations**
 
-(5) A person who has an obligation in relation to another ancillary tax under subpart [BF](#DLM1512378) (Other obligations) must satisfy it under that subpart.
+(5) A person who has an obligation in relation to income tax or ancillary tax under subpart [BF](#DLM1512378) (Other obligations) must satisfy it under that subpart.
 
-ancillary tax, income tax liability, non-filing taxpayer, pay, provisional tax rules, provisional tax, return of income, tax year
+ancillary tax, income tax, income tax liability, non-filing taxpayer, pay, provisional tax rules, provisional tax, return of income, tax year
 
 2004 No 35 s [BB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section BB 2(5): amended, on 23 March 2020, by [section 82(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217794) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section BB2 list of defined terms **income tax**: inserted, on 23 March 2020, by [section 82(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217794) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1512324"></a>
 
@@ -1037,15 +1044,17 @@ associated person, Commissioner, dispose, notice, notify
 
 **Exclusions**
 
-(3) Subsection (2) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Housing New Zealand Corporation, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
+(3) Subsection (2) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Kāinga Ora–Homes and Communities, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
 
-amount, associated person, business, dispose, income, land, year
+amount, associated person, business, dispose, income, Kāinga Ora–Homes and Communities, land, year
 
 2004 No 35 s [CB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CB 9(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 116](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55459) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 9(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CB 9 list of defined terms **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1069,15 +1078,17 @@ amount, associated person, business, dispose, income, land, year
 
 **Exclusions**
 
-(3) Subsection (2) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Housing New Zealand Corporation, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
+(3) Subsection (2) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Kāinga Ora–Homes and Communities, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
 
-amount, associated person, business, dispose, income, land, year
+amount, associated person, business, dispose, income, Kāinga Ora–Homes and Communities, land, year
 
 2004 No 35 s [CB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CB 10(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 117](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55460) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 10(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CB 10 list of defined terms **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1100,9 +1111,9 @@ amount, associated person, business, dispose, income, land, year
 
 **Exclusions**
 
-(3) Subsection (1)(b)(ii) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Housing New Zealand Corporation, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
+(3) Subsection (1)(b)(ii) is overridden by the exclusions in [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309), for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Kāinga Ora–Homes and Communities, and subsections (1) and (2) are overridden by the exclusions in [sections CB 16](#DLM1512444) and [CB 19](#DLM1512452), for residential land and for business premises.
 
-amount, associated person, business, dispose, improvements, income, land, year
+amount, associated person, business, dispose, improvements, income, Kāinga Ora–Homes and Communities, land, year
 
 2004 No 35 s [CB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -1113,6 +1124,8 @@ amount, associated person, business, dispose, improvements, income, land, year
 - Section CB 11(2) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by [section 118(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55461) (and see [section 118(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55461) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 11(2): replaced (with effect on 1 April 2008), on 18 March 2019, by [section 118(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55461) (and see [section 118(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55461) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 11(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 118(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55461) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 11(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CB 11 list of defined terms **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1233,7 +1246,7 @@ amount, dispose, income, land, year
 - (c) the amount derived is more than the cost of the land to the transferee; and
 - (d) the amount derived would have been income of the transferor under any of [sections CB 6 to CB 14](#DLM1512414) if the transferor had retained and disposed of the land.
 
-**Exclusion for Housing New Zealand Corporation and wholly-owned group**
+**Exclusion for Kāinga Ora–Homes and Communities and wholly-owned group**
 
 (1B) Subsection (1) is overridden by [section CB 15D](#LMS177309).
 
@@ -1249,6 +1262,7 @@ amount, associated person, dispose, income, land
 
 - Section CB 15(1): amended (with effect on 1 April 2008), on 18 March 2019, by [section 119(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) (and see [section 119(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 15(1B) heading: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 119(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 15(1B) heading: amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CB 15(1B): inserted (with effect on 1 July 2017), on 18 March 2019, by [section 119(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 15(2): replaced (with effect on 1 April 2008), on 18 March 2019, by [section 119(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) (and see [section 119(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55462) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -1324,31 +1338,35 @@ associated person, consolidated group, council-controlled organisation, local au
 
 </details>
 
-### Exclusions for Housing New Zealand Corporation and wholly-owned group
+### Exclusions for Kāinga Ora–Homes and Communities and wholly-owned group
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 121](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55466) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Heading: amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
 <a id="LMS177309"></a>
 
-#### CB 15D Housing New Zealand Corporation and wholly-owned group
+#### CB 15D Kāinga Ora–Homes and Communities and wholly-owned group
 
 **Exclusion from application of some land provisions**
 
-(1) [Sections CB 9(2)](#DLM1512421), [CB 10(2)](#DLM1512425), [CB 11(1)(b)(ii)](#DLM1512429), and [CB 15(1)](#DLM1512439) do not apply to Housing New Zealand Corporation or a company in the same wholly-owned group of companies as Housing New Zealand Corporation.
+(1) [Sections CB 9(2)](#DLM1512421), [CB 10(2)](#DLM1512425), [CB 11(1)(b)(ii)](#DLM1512429), and [CB 15(1)](#DLM1512439) do not apply to Kāinga Ora–Homes and Communities or a company in the same wholly-owned group of companies as Kāinga Ora–Homes and Communities.
 
 **Exclusion for group members and members of consolidated group**
 
 (2) If subsection (1) applies to prevent an amount from being income of a person who is a member of a wholly-owned group of companies or a consolidated group, the amount is not income of the person under [section CV 1](#DLM1513087) or [CV 2](#DLM1513089) (which apply to group companies and to consolidated groups).
 
-amount, company, consolidated group, income, wholly-owned group of companies
+amount, company, consolidated group, income, Kāinga Ora–Homes and Communities, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section CB 15D: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 121](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55466) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 15D heading: amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CB 15D(1): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CB 15D list of defined terms **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1360,7 +1378,7 @@ amount, company, consolidated group, income, wholly-owned group of companies
 
 **Main home exclusion**
 
-(1) [Section CB 6A](#DLM6662300) does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for—
+(1) [Section CB 6A](#DLM6662300) does not apply to a person who disposes of residential land, if, for most of the period starting with the relevant date described in [section CB 6A(1) to (4B)](#DLM6662300) and ending with the bright-line date for the residential land, the land has been used predominantly for a dwelling that was the main home for—
 
 - (a) the person; or
 - (b) a beneficiary of a trust, if the person is a trustee of the trust and—
@@ -1384,6 +1402,7 @@ beneficiary, bright-line date, dispose, dwelling, land, main home, person, princ
 
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 8(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567220) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 7(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21167) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 16A(1): amended, on 23 March 2020, by [section 84](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217795) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CB 16A(2)(b): amended (with effect on 1 October 2015), on 18 March 2019, by [section 122(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) (and see [section 122(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 16A(3): amended (with effect on 1 April 2019), on 26 June 2019, by [section 44](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136930) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
@@ -2279,7 +2298,7 @@ amount, convert, emissions unit, fishing quota emissions unit, forest land emiss
 
 **Exception for amount from grant of easement**
 
-(2C) An amount is not income of the owner of a fee simple estate in land if the amount is derived as consideration for the grant, for the duration of the estate, of an easement over the land and is not a periodic payment.
+(2C) *\[Repealed\]*
 
 **Relationship with section GC 5**
 
@@ -2293,8 +2312,8 @@ amount, business, income, lease, own, pay
 
 - Section CC 1(2B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 6(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165808) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CC 1(2B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 6(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165808) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CC 1(2C) heading: inserted, on 1 April 2015, by [section 9](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735819) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CC 1(2C): inserted, on 1 April 2015, by [section 9](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735819) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CC1(2C) heading: repealed (with effect on 1 April 2015), on 23 March 2020, pursuant to [section 85](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217796) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC1(2C): repealed (with effect on 1 April 2015), on 23 March 2020, by [section 85](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217796) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2306,12 +2325,12 @@ amount, business, income, lease, own, pay
 
 (1) This section applies when a person (the **payee**) derives an amount—
 
-- (a) in relation to a right (the **land right**) that is
+- (a) in relation to a right (the **land right**) that is—
   - (i) a leasehold estate not including a perpetual right of renewal:
   - (ii) a licence to use land; and
 - (b) as consideration for—
   - (i) the agreement by the payee to the grant, renewal, extension, or transfer of the land right:
-  - (ii) the transfer of the land right from the holder of the land right to another person.
+  - (ii) the grant, renewal, extension, or transfer of the land right.
 
 **Income**
 
@@ -2337,11 +2356,25 @@ amount, business, income, lease, own, pay
 
 (5) The amount is not income of the payee if the amount is derived as a capital contribution.
 
+**Exception for payment as consideration for grant of permanent easement**
+
+(6) The amount is not income of the payee if—
+
+- (a) the payee is the owner of a fee simple estate in land; and
+- (b) the amount—
+  - (i) is consideration for the grant, for the duration of the estate, of an easement over the land; and
+  - (ii) is not a periodic payment.
+
 amount, associated, capital contribution, estate, general permission, income, land, leasehold estate, own, pay
 
 <details><summary>Amendment history</summary>
 
 - Section CC 1B: replaced, on 1 April 2015 (applying to an amount derived on or after that date), by [section 10(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735820) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CC 1B(1): amended (with effect on 1 April 2013, until the replacement of section CC 1B on 1 April 2015), on 23 March 2020, by [section 86(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252587) (and see [section 86(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252587) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(1)(a): amended (with effect on 1 April 2015), on 23 March 2020, by [section 87(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(1)(b)(ii): replaced (with effect on 1 April 2015), on 23 March 2020, by [section 87(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) (and see [section 87(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(6) heading: inserted (with effect on 1 April 2015), on 23 March 2020, by [section 87(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(6): inserted (with effect on 1 April 2015), on 23 March 2020, by [section 87(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2768,11 +2801,11 @@ dividend
 
 <a id="DLM1512548"></a>
 
-#### CD 4 Transfers of value generally
+#### CD 4 Transfers of company value generally
 
-**Transfers of value from company**
+**Transfers of company value from company**
 
-(1) A transfer of value from a company to a person is a dividend if—
+(1) A transfer of company value from a company to a person is a dividend if—
 
 - (a) the cause of the transfer is a shareholding in the company, as described in [section CD 6](#DLM1512553); and
 - (b) none of the exclusions in [sections CD 22 to CD 37](#DLM1512596) applies to the transfer.
@@ -2781,17 +2814,27 @@ dividend
 
 (2) [Sections CD 38 to CD 42](#DLM1512661) apply for the purposes of calculating the amount of the dividend.
 
-company, dividend, transfer of value
+company, dividend, transfer of company value
 
 2004 No 35 s [CD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section CD 4 heading: amended, on 23 March 2020, by [section 88(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217798) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 4(1) heading: amended, on 23 March 2020, by [section 88(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217798) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 4(1): amended, on 23 March 2020, by [section 88(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217798) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 4 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 88(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217798) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 4 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 88(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217798) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM1512550"></a>
 
-#### CD 5 What is a transfer of value?
+#### CD 5 What is a transfer of company value?
 
 **General test**
 
-(1) A **transfer of value** from a company to a person occurs when—
+(1) A **transfer of company value** from a company to a person occurs when—
 
 - (a) the company provides money or money’s worth to the person; and
 - (b) if the person provides any money or money’s worth to the company under the same arrangement, the market value of what the company provides is more than the market value of what the person provides.
@@ -2809,26 +2852,31 @@ company, dividend, transfer of value
 
 **Provision of services for less than market value**
 
-(3) Despite subsection (1), a transfer of value does not occur to the extent to which the money’s worth provided by the company is only the provision of services.
+(3) Despite subsection (1), a transfer of company value does not occur to the extent to which the money’s worth provided by the company is only the provision of services.
 
 **Limit to subsection (3)**
 
 (4) Subsection (3) does not apply to the provision of services by a company that is a close company, if the provision is the benefit of expenditure of the company.
 
-arrangement, close company, company, market value, pay, services, share, shareholder, transfer of value, wholly-owned group of companies
+arrangement, close company, company, market value, pay, services, share, shareholder, transfer of company value, wholly-owned group of companies
 
 2004 No 35 s [CD 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 5 heading: amended, on 23 March 2020, by [section 89(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217799) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 5(1): amended, on 23 March 2020, by [section 89(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217799) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 5(2): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 16(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030407) (and see [section 16(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030407)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 5(2)(a): amended (with effect on 1 April 2008), on 18 March 2019, by [section 129(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55474) (and see [section 129(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55474) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CD 5(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 9(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12276) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 5(3): amended, on 23 March 2020, by [section 89(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217799) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 5 list of defined terms **market value**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms **share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms **shareholder**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 5 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 89(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217799) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 5 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 89(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217799) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 5 list of defined terms **wholly-owned group of companies**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 16(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030407) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -2839,7 +2887,7 @@ arrangement, close company, company, market value, pay, services, share, shareho
 
 **General test**
 
-(1) A transfer of value from a company to a person (the **recipient**) is caused by a shareholding in the company if—
+(1) A transfer of company value from a company to a person (the **recipient**) is caused by a shareholding in the company if—
 
 - (a) the recipient at any relevant time—
   - (i) holds shares in the company; or
@@ -2853,7 +2901,7 @@ arrangement, close company, company, market value, pay, services, share, shareho
 
 **Deductible distributions of producer boards**
 
-(3) Despite subsection (1), a transfer of value by a statutory producer board to a member is not caused by a shareholding if—
+(3) Despite subsection (1), a transfer of company value by a statutory producer board to a member is not caused by a shareholding if—
 
 - (a) the transfer is a cash distribution; and
 - (b) the distribution is a deduction under [section DV 19](#DLM1514181) (Association rebates) or any other provision of this Act; and
@@ -2861,7 +2909,7 @@ arrangement, close company, company, market value, pay, services, share, shareho
 
 **Deductible distributions of co-operative companies**
 
-(4) Despite subsection (1), a transfer of value by a co-operative company to a shareholder is not caused by a shareholding if—
+(4) Despite subsection (1), a transfer of company value by a co-operative company to a shareholder is not caused by a shareholding if—
 
 - (a) the transfer is a cash distribution; and
 - (b) the distribution is a deduction under [section DV 19](#DLM1514181) or any other provision of this Act; and
@@ -2871,18 +2919,23 @@ arrangement, close company, company, market value, pay, services, share, shareho
 
 (5) For the purposes of subsections (3)(b) and (4)(b), [section DV 19](#DLM1514181) is not overridden by [section DV 18](#DLM1514179) (Statutory producer boards and co-operative companies).
 
-arrangement, associated person, company, co-operative company, deduction, share, shareholder, statutory producer board, transfer of value, trustee
+arrangement, associated person, company, co-operative company, deduction, share, shareholder, statutory producer board, transfer of company value, trustee
 
 2004 No 35 s [CD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 6(1): amended, on 23 March 2020, by [section 90(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217800) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 6(1)(a)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 13(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178411) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 6(1)(a)(iii): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 13(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178411) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 6(3): amended, on 23 March 2020, by [section 90(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217800) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 6(3)(b): amended (with effect on 1 April 2008), on 18 March 2019, by [section 130(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55475) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 6(4): amended, on 23 March 2020, by [section 90(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217800) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 6(4)(b): amended (with effect on 1 April 2008), on 18 March 2019, by [section 130(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55475) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CD 6(5) heading: amended (with effect on 1 April 2008), on 18 March 2019, by [section 130(3)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55475) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CD 6(5): amended (with effect on 1 April 2008), on 18 March 2019, by [section 130(3)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55475) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 6 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 90(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217800) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 6 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 90(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217800) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -3601,24 +3654,24 @@ amount, available capital distribution amount, available subscribed capital, cap
 
 (1) This section applies when—
 
-- (a) a transfer of value is made by a company (the **first company**) to another company (the **associated company**); and
+- (a) a transfer of company value is made by a company (the **first company**) to another company (the **associated company**); and
 - (b) in the absence of this section, the transfer would be a dividend under [section CD 6(1)(a)(ii)](#DLM1512553) because the associated company is associated with a shareholder in the first company.
 
 **Intra-group property arrangements worth $10,000 or less**
 
-(2) The transfer of value is not a dividend if—
+(2) The transfer of company value is not a dividend if—
 
 - (a) the transfer consists of making property available for less than market value; and
 - (b) the transfer is not a loan; and
-- (c) in the income year of the first company in which the transfer occurs, the total amount of transfers of value by the first company to the associated company that would be dividends for the year in the absence of this section, is $10,000 or less.
+- (c) in the income year of the first company in which the transfer occurs, the total amount of transfers of company value by the first company to the associated company that would be dividends for the year in the absence of this section, is $10,000 or less.
 
-**Downward transfers of value**
+**Downward transfers of company value**
 
-(3) The transfer of value is also not a dividend if—
+(3) The transfer of company value is also not a dividend if—
 
 - (a) either—
   - (i) the first company has a voting interest in the associated company; or
-  - (ii) the first company is associated with a company (the **parent company**) that has a voting interest in the associated company and that could have received the transfer of value without the transfer being assessable income or non-resident passive income; and
+  - (ii) the first company is associated with a company (the **parent company**) that has a voting interest in the associated company and that could have received the transfer of company value without the transfer being assessable income or non-resident passive income; and
 - (b) the associated company does not have a voting interest in the first company; and
 - (c) no person, other than the parent company, has both—
   - (i) a voting interest or, if there is a market value circumstance in relation to either the first company or the associated company, a market value interest in the first company; and
@@ -3626,7 +3679,7 @@ amount, available capital distribution amount, available subscribed capital, cap
 
 **Relationship with section FA 3**
 
-(4) Subsection (3) does not apply to a transfer of value that is subject to [section FA 3](#DLM1516263) (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
+(4) Subsection (3) does not apply to a transfer of company value that is subject to [section FA 3](#DLM1516263) (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
 
 **Rules for identifying voting interests**
 
@@ -3643,15 +3696,24 @@ amount, available capital distribution amount, available subscribed capital, cap
 - (b) for the purposes of determining the extent to which a person, other than the parent company, has a voting interest or market value interest of more than 10% in the associated company, the look-through rule in [section YC 4](#DLM1523065) does not apply to treat a voting interest or market value interest of the first company or the parent company in the associated company as held by their respective shareholders or anyone else; and
 - (c) a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
 
-amount, assessable income, associated person, company, dividend, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of value, trustee, voting interest
+amount, assessable income, associated person, company, dividend, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of company value, trustee, voting interest
 
 2004 No 35 s [CD 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 27(1)(a): amended, on 23 March 2020, by [section 91(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 17(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(2): amended, on 23 March 2020, by [section 91(2)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(2)(c): amended, on 23 March 2020, by [section 91(2)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(3) heading: amended, on 23 March 2020, by [section 91(3)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(3): amended, on 23 March 2020, by [section 91(3)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27(3)(a)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 17(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(3)(a)(ii): amended, on 23 March 2020, by [section 91(3)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(4): amended, on 23 March 2020, by [section 91(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 17(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 91(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 91(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217801) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -3714,13 +3776,16 @@ available subscribed capital, bonus issue in lieu, company, consideration, divid
 
 #### CD 29C Transfers to shareholders by ASX-listed Australian company of shares in subsidiary
 
-A transfer of value is not a dividend to the extent to which it is a transfer of value that is not a dividend under [section ED 2B(7)](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary).
+A transfer of company value is not a dividend to the extent to which it is a transfer of value that is not a dividend under [section ED 2B(7)](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary).
 
-dividend, transfer of value
+dividend, transfer of company value
 
 <details><summary>Amendment history</summary>
 
 - Section CD 29C: replaced (with effect on 1 April 2016), on 18 March 2019, by [section 131(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158993) (and see [section 131(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158993) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 29C: amended, on 23 March 2020, by [section 92(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217802) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 29C list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 92(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217802) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 29C list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 92(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217802) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4004,11 +4069,11 @@ dividend, Maori authority, wholly-owned group
 
 <a id="DLM1512661"></a>
 
-#### CD 38 General calculation rule for transfers of value
+#### CD 38 General calculation rule for transfers of company value
 
 **Difference in value**
 
-(1) The amount of a dividend that is a transfer of value from a company to a person is calculated using the formula—
+(1) The amount of a dividend that is a transfer of company value from a company to a person is calculated using the formula—
 
 value from company − value from person.
 
@@ -4025,9 +4090,18 @@ value from company − value from person.
 
 (3) This section is overridden by [sections CD 39 to CD 42](#DLM1512666).
 
-amount, company, dividend, shareholder, transfer of value
+amount, company, dividend, shareholder, transfer of company value
 
 2004 No 35 s [CD 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 38 heading: amended, on 23 March 2020, by [section 93(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 38(1): amended, on 23 March 2020, by [section 93(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 38 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 93(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 38 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 93(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1512666"></a>
 
@@ -5576,6 +5650,21 @@ associated person, employee share scheme
 <details><summary>Amendment history</summary>
 
 - Section CE 7C: inserted, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS328881"></a>
+
+#### CE 7CB Meaning of market value
+
+**Market value**, for an employee share scheme—
+
+- (a) has the same meaning as in [section YA 1](#DLM1520575) (Definitions), definition of **market value**, paragraphs (a) and (b); and
+- (b) includes, for a share or option quoted on the official list of a recognised exchange, at the time, an amount equal to the 5-day volume weighted average price or any other method that is accepted by the Commissioner or is comparable to the 5-day volume weighted average price, for such shares or options.
+
+<details><summary>Amendment history</summary>
+
+- Section CE 7CB: inserted (with effect on 29 September 2018), on 23 March 2020, by [section 94](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217805) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -8496,7 +8585,7 @@ associated mining operations, exploration permit, land, lease, listed industrial
 
 **Relationship with section CB 15D**
 
-(2) Subsection (1) is overridden by [section CB 15D](#LMS177309) (Housing New Zealand Corporation and wholly-owned group).
+(2) Subsection (1) is overridden by [section CB 15D](#LMS177309) (Kāinga Ora–Homes and Communities and wholly-owned group).
 
 amount, company, income, income year, wholly-owned group of companies
 
@@ -8506,6 +8595,7 @@ amount, company, income, income year, wholly-owned group of companies
 
 - Section CV 1(1) heading: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 134(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55477) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CV 1(2): inserted (with effect on 1 July 2017), on 18 March 2019, by [section 134(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55477) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 1(2): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -8523,7 +8613,7 @@ amount, company, income, income year, wholly-owned group of companies
 
 **Relationship with sections CB 15C and CB 15D**
 
-(3) Subsection (2) is overridden by [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Housing New Zealand Corporation).
+(3) Subsection (2) is overridden by [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Kāinga Ora–Homes and Communities).
 
 amount, company, consolidated group, income
 
@@ -8534,6 +8624,7 @@ amount, company, consolidated group, income
 - Section CV 2(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 15(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198164) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CV 2(3) heading: replaced (with effect on 1 July 2017), on 18 March 2019, by [section 135](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55478) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CV 2(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 135](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55478) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 2(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -10281,6 +10372,13 @@ amount, exempt ESS, exempt income
   - (i) no more than 3 years full-time work, for full-time employees; and
   - (ii) no more than an accumulated period that is the equivalent of 3 years full-time work, for other employees.
 
+**Trusts**
+
+(3B) If a trust holds the shares in trust for the employee, the arrangement must provide that—
+
+- (a) the trustee pays dividends directly to the employee; and
+- (b) the dividends are treated as being derived by the employee.
+
 **Payments**
 
 (4) The arrangement must provide that—
@@ -10309,25 +10407,34 @@ amount, exempt ESS, exempt income
 
 (7) The arrangement must provide that,—
 
-- (a) if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is the shorter of—
+- (a) if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is the shorter of—
   - (i) a period of 3 years starting on the date the employee acquired the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
   - (ii) a period starting on the date the employer acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
-- (b) if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is no longer than the shorter of—
+- (b) if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is no longer than the shorter of—
   - (i) the shortest period in paragraph (a)(i) and (ii); and
   - (ii) any period of restriction provided by the arrangement, if that period finishes on or after the date on which the employee has no further repayment obligations for a loan made to them under the scheme.
 
-**End of period of restriction: general rule**
+**End of period of restriction: first option**
 
-(8) When the period of restriction provided by subsection (7) ends, the arrangement must provide that—
+(8) The arrangement may provide, when the period of restriction provided by subsection (7) ends, that the shares are transferred to the employee if they have not already been transferred or, if the employee chooses, that the shares are acquired from the employee or trustee for the lesser of—
 
-- (a) the shares are transferred to the employee if the employee is still employed by the relevant company and they have not already been transferred; or
-- (b) if the employee chooses, the shares are purchased for the lesser of—
+- (a) the cost of the shares to the employee:
+- (b) the market value of the shares on the date the period of restriction ends.
+
+**End of period of restriction: second option**
+
+(8B) If the arrangement does not provide as described in subsection (8), the arrangement must provide, when the period of restriction provided by subsection (7) ends,—
+
+- (a) in the case that the employee is currently employed, that the shares are transferred to the employee if they have not already been transferred or, if the employee chooses, that the shares are acquired from the employee or trustee for the lesser of—
+  - (i) the cost of the shares to the employee:
+  - (ii) the market value of the shares on the date the period of restriction ends:
+- (b) in the case that the employee is not currently employed, that the shares are acquired from the employee or trustee for the lesser of—
   - (i) the cost of the shares to the employee:
   - (ii) the market value of the shares on the date the period of restriction ends.
 
 **End of period of restriction: certain cases**
 
-(9) Despite subsection (8), when a period of restriction ends because the employee’s employment ends through their death, accident, sickness, redundancy, or retirement at normal retiring age, the arrangement must provide that—
+(9) Despite subsections (8) and (8B), when a period of restriction ends because the employee’s employment ends through their death, accident, sickness, redundancy, or retirement at normal retiring age, the arrangement must provide that—
 
 - (a) the shares are transferred to the former employee if they have not already been transferred, or transferred to the legal representative of the employee’s estate, as appropriate; or
 - (b) if the employee chooses, the shares are purchased for the lesser of—
@@ -10339,6 +10446,15 @@ amount, arrangement, Commissioner, company, employee, employer, employment, exem
 <details><summary>Amendment history</summary>
 
 - Section CW 26C: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 26C(3B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(3B): inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)(a): amended (with effect on 29 March 2018), on 23 March 2020, by [section 95(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)(b): amended (with effect on 29 March 2018), on 23 March 2020, by [section 95(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8) heading: replaced (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8): replaced (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8B): inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(9): amended (with effect on 29 March 2018), on 23 March 2020, by [section 95(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -10359,6 +10475,21 @@ associated person, company, director, employment
 <details><summary>Amendment history</summary>
 
 - Section CW 26D: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS328941"></a>
+
+#### CW 26DB Meaning of market value
+
+For the purposes of [section CW 26C](#LMS32492), **market value**—
+
+- (a) has the same meaning as in [section YA 1](#DLM1520575) (Definitions), definition of **market value**, paragraphs (a) and (b); and
+- (b) includes, for a share or option quoted on the official list of a recognised exchange, at the time, an amount equal to the 5-day volume weighted average price or any other method that is accepted by the Commissioner or is comparable to the 5-day volume weighted average price, for such shares or options.
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26DB: inserted (with effect on 29 March 2018), on 23 March 2020, by [section 96](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217808) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -10731,11 +10862,11 @@ exempt income
 
 #### CW 38 Public authorities
 
-**Exempt income**
+**Exempt income: sinking funds**
 
 (1) An amount of income derived from sinking funds relating to the debt of a public authority is exempt income.
 
-**Exempt income**
+**Exempt income: other income**
 
 (2) Any other amount of income derived by a public authority is exempt income.
 
@@ -10772,6 +10903,8 @@ amount, Crown Research Institute, exempt income, income, mixed-ownership enterpr
 
 <details><summary>Amendment history</summary>
 
+- Section CW 38(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 97(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217809) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 97(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217809) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(3): amended, on 30 June 2014, by [section 28](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735893) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 38(5)(d): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5)(db): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
@@ -10788,11 +10921,11 @@ amount, Crown Research Institute, exempt income, income, mixed-ownership enterpr
 
 #### CW 38B Public purpose Crown-controlled companies
 
-**Exempt income**
+**Exempt income: sinking funds**
 
 (1) An amount of income derived from sinking funds relating to the debt of a public purpose Crown-controlled company is exempt income.
 
-**Exempt income**
+**Exempt income: other income**
 
 (2) Any other amount of income derived by a public purpose Crown-controlled company is exempt income.
 
@@ -10824,6 +10957,8 @@ amount, company, exempt income, group of persons, income, income tax, local auth
 <details><summary>Amendment history</summary>
 
 - Section CW 38B: inserted, on 18 March 2019, by [section 139](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55483) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 38B(1) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by [section 98(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217810) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38B(2) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by [section 98(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217810) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -10831,11 +10966,11 @@ amount, company, exempt income, group of persons, income, income tax, local auth
 
 #### CW 39 Local authorities
 
-**Exempt income**
+**Exempt income: sinking funds**
 
 (1) An amount of income derived from sinking funds relating to the debt of a local authority is exempt income.
 
-**Exempt income**
+**Exempt income: other income**
 
 (2) Any other amount of income derived by a local authority is exempt income.
 
@@ -10863,6 +10998,8 @@ amount, council-controlled organisation, exempt income, income, local authority,
 
 <details><summary>Amendment history</summary>
 
+- Section CW 39(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 99(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217811) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 39(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 99(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217811) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 39(3): amended, on 30 June 2014, by [section 29](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735894) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4)(c)(i): substituted, on 1 April 2008, by [section 330](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 39(4)(c)(i): amended, on 30 March 2017, by [section 35(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030414) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -11569,7 +11706,7 @@ amount, exempt income, partner, partnership
 
 **Exempt income**
 
-(1) An amount of income derived by a non-resident aircraft operator from air transport from New Zealand is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
+(1) An amount of income derived by a non-resident aircraft operator from air transport from New Zealand, or from air transport to New Zealand, is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
 
 **Determination**
 
@@ -11582,16 +11719,30 @@ amount, exempt income, partner, partnership
 **air transport from New Zealand—**
 
 - (a) means the carriage outside New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in New Zealand; and
-- (b) if the aircraft calls at another airport in New Zealand before leaving New Zealand on the flight for which the emplaning or embarking occurred, includes that New Zealand portion of the flight
+- (b) includes a flight by the aircraft between the airport in New Zealand where the emplaning or embarking occurred and another airport in New Zealand at which the aircraft calls before leaving New Zealand on the international flight for which the emplaning or embarking occurred
+
+**air transport to New Zealand**—
+
+- (a) means the carriage to an airport in New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in a country or territory outside New Zealand; and
+- (b) includes a flight by the aircraft to the airport in New Zealand for carriage to which the emplaning or embarking occurred from another airport in New Zealand at which the aircraft calls en route
 
 **non-resident aircraft operator** means a person who—
 
 - (a) is engaged in the business of operating an aircraft for air transport from an airport; and
 - (b) is resident in a country or territory outside New Zealand and is not resident in New Zealand.
 
-air transport from New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand
+air transport from New Zealand, air transport to New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand
 
 2004 No 35 s [CW 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 56(1): amended (with effect on 1 April 2008), on 23 March 2020, by [section 100(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) (and see [section 100(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 56(3) **air transport from New Zealand** paragraph (b): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 100(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) (and see [section 100(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 56(3) **air transport to New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 100(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) (and see [section 100(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 56 list of defined terms **air transport to New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 100(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1513306"></a>
 
@@ -12312,7 +12463,7 @@ contribution, de facto partner, employee, employer, friendly society, fringe ben
 
 (4) Subsection (2) applies to non-cash benefits that would,—
 
-- (a) in the absence of [section CD 32](#DLM1512646) (Employee benefits), be dividends under [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
+- (a) in the absence of [section CD 32](#DLM1512646) (Employee benefits), be dividends under [section CD 4](#DLM1512548) (Transfers of company value generally) if provided to a person in their capacity as a shareholder; and
 - (b) in the absence of [section CX 4](#DLM1513337), be unclassified benefits if provided to a person in their capacity as an employee.
 
 **Exclusion: election by close company**
@@ -12358,6 +12509,7 @@ business use, close company, Commissioner, company, dividend, employee, employme
 <details><summary>Amendment history</summary>
 
 - Section CX 17(3) heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4)(a): amended, on 23 March 2020, by [section 101](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217816) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 17(4)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 17(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CX 17(4B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(4B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -12495,11 +12647,19 @@ business tool, business use, employee, employer, fringe benefit
 
 #### CX 22 Benefits to non-executive directors
 
-A transfer of value to a non-executive director that is a dividend under [section CD 20(2)](#DLM1512590) (Benefits of shareholder-employees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
+A transfer of company value to a non-executive director that is a dividend under [section CD 20(2)](#DLM1512590) (Benefits of shareholder-employees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
 
-dividend, fringe benefit, non-executive director, transfer of value
+dividend, fringe benefit, non-executive director, transfer of company value
 
 2004 No 35 s [CX 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 22: amended, on 23 March 2020, by [section 102(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217817) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CX 22 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 102(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217817) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CX 22 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 102(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217817) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1513380"></a>
 
@@ -14828,11 +14988,13 @@ Income arising for a person under [section DZ 23(2)(b)](#DLM7279641) (Aircraft m
 
 (2) In this section, **Te Kōwhatu Tū Moana** has the meaning given in [section 4](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961722) of the New Plymouth District Council (Waitara Lands) Act 2018.
 
-beneficiary, exempt income, income, monthtrustee
+beneficiary, exempt income, income, Te Kōwhatu Tū Moana, trustee
 
 <details><summary>Amendment history</summary>
 
 - Section CZ 35: inserted, on 17 March 2019, by [section 65(2)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+- Section CZ 35 list of defined terms **Te Kōwhatu Tū Moana**: inserted (with effect on 17 March 2019), on 23 March 2020, by [section 104(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262216) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CZ 35 list of defined terms **month**: repealed (with effect on 17 March 2019), on 23 March 2020, by [section 104(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262216) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -22856,7 +23018,7 @@ capital limitation, decommissioning, deduction, general limitation, general perm
 
 <details><summary>Amendment history</summary>
 
-- Section DT 16 heading: amended, on 1 April 2018, by [section 56(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) (and see [section 56(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 16 heading: replaced, on 1 April 2018, by [section 56(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) (and see [section 56(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DT 16(1): amended, on 1 April 2018, by [section 56(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) (and see [section 56(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DT 16 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 56(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DT 16 list of defined terms **removal or restoration operations**: repealed, on 1 April 2018, by [section 56(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -24560,7 +24722,7 @@ amount, deduction, depreciation loss, film, general permission, income, insurer,
 
 <details><summary>Amendment history</summary>
 
-- Section DW 3 heading: amended, on 2 November 2012, by [section 26(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 3 heading: replaced, on 2 November 2012, by [section 26(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)(b): amended, on 2 November 2012, by [section 26(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)(c): repealed, on 2 November 2012, by [section 26(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -30623,7 +30785,7 @@ amount, deduction, depreciable property, depreciation loss, excluded depreciable
 
 (2) The first event is the change of use, or change of location of use, of an item of property, as a result of which a person is denied a deduction for an amount of depreciation loss for the item for the next income year. The event is treated as occurring on the first day of the next income year, and includes a change in use of an item for the purposes of the definition of **commercial fit-out** and a change in the status of a building related to an item for the purposes of that definition.
 
-**Event timing for person’s becoming tax exempt**
+**Event timing for person’s income becoming tax exempt**
 
 (2B) Despite subsection (2), if the event is connected to a person’s income becoming exempt income, the event is treated as occurring immediately before the person’s income becomes exempt.
 
@@ -30683,7 +30845,7 @@ aircraft engine, aircraft engine overhaul, amount, assessable income, business, 
 - Section EE 47(1) heading: amended, on 30 March 2017, by [section 63(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(1): amended, on 30 March 2017, by [section 63(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 53(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425547) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 47(2B) heading: inserted (with effect on 28 June 2018), on 18 March 2019, by [section 165](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55493) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EE 47(2B) heading: replaced, on 23 March 2020 (with effect on 28 June 2018), by [section 105](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217818) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EE 47(2B): inserted (with effect on 28 June 2018), on 18 March 2019, by [section 165](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55493) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by [section 26](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945113) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by [section 26](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945113) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -36088,14 +36250,14 @@ amount, associated person, company, deduction, employee, income year, interest, 
 
 In this subpart,—
 
-**land sales provisions** means [sections CB 6A to CB 14](#DLM6662300) (which relate to amounts derived from disposals of land)
+**land sales provisions** means [sections CB 6A to CB 15](#DLM6662300) (which relate to amounts derived from disposals of land)
 
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
 - (a) rental income which is the amount of income the person derives under [sections CC 1 to CC 2](#DLM1512507) (which relate to amounts derived from the use of land) for the income year in relation to their residential portfolio:
 - (b) depreciation recovery income which is the amount that the person derives under [section CG 1](#DLM1512830) (Amount of depreciation recovery income) for the income year in relation to their residential portfolio:
 - (c) an amount of net income that the person would have for the corresponding tax year if their only income were income under the land sales provisions from a disposal of property in their residential portfolio:
-- (d) an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a) and (b) in relation to residential land to which [section EL 4](#LMS223669) does not apply because it is held on revenue account and falls within the exclusion set out in [section EL 10](#LMS223682)
+- (d) an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a), (b), and (c) in relation to residential land to which [section EL 4](#LMS223669) does not apply because it is held on revenue account and falls within the exclusion set out in [section EL 10](#LMS223682)
 
 **residential land-rich entity** means—
 
@@ -36120,6 +36282,8 @@ acquire, amount, close company, deduction, depreciation recovery income, dispose
 <details><summary>Amendment history</summary>
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 3 **land sales provisions**: amended (with effect on 1 April 2019), on 23 March 2020, by [section 106(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258341) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 **residential income** paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 106(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258341) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36141,7 +36305,7 @@ acquire, amount, close company, deduction, depreciation recovery income, dispose
 
 **Limited allocation**
 
-(2) The amount of the deduction that may be allocated to the income year must be no more than the amount of the person’s residential income for the income year.
+(2) The amount of the deduction that may be allocated to the income year must be no more than the amount of the person’s residential income for the income year. An amount identified as a person’s residential income may be counted only once in making an allocation under this subpart.
 
 **Excess amounts carried forward**
 
@@ -36163,6 +36327,7 @@ amount, deduction, dispose, income year, loss, residential income, residential p
 <details><summary>Amendment history</summary>
 
 - Section EL 4: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 4(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 107](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258344) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36179,7 +36344,7 @@ amount, deduction, dispose, income year, loss, residential income, residential p
 
 **Disposal of fully-taxed portfolio: excess amounts released**
 
-(2) If the person derives income under the land sales provisions for the current income year or for an earlier income year from the disposal of each of the properties in their residential portfolio, any unused excess amount relating to the portfolio is released from the application of the limited allocation rule in [section EL 4(2)](#LMS223669) for the current income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* [section EL 8](#LMS223677).
+(2) If the person derives income under the land sales provisions for the current income year or for an earlier income year from the disposal of each of the properties in their residential portfolio, any unused excess amount relating to the portfolio is released from the application of the limited allocation rule in [section EL 4(2)](#LMS223669) for the current income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* subsections (5) and (6).
 
 **Disposal of incompletely-taxed portfolios: excess amounts carried forward**
 
@@ -36192,11 +36357,30 @@ amount, deduction, dispose, income year, loss, residential income, residential p
 
 (4) For the purposes of subsection (3)(b), it does not matter whether the allocation of the transferred amount is made on a portfolio basis or on a property-by-property basis.
 
+**When subsection (6) applies**
+
+(5) Subsection (6) applies in relation to a disposal described in subsection (2) when—
+
+- (a) an unused excess amount was transferred to the portfolio from another of the person’s properties that was not included in the portfolio; and
+- (b) the person did not derive income from the disposal of the other property.
+
+**Reduction and transfer to another residential rental property**
+
+(6) An unused excess amount that would otherwise be released under subsection (2) is—
+
+- (a) reduced by an amount equal to the total unused excess amount transferred from the other property; and
+- (b) to the extent of the amount transferred, is a deduction referred to in [section EL 4(1)](#LMS223669) that is transferred to another residential rental property for an income year in which the person derives residential income.
+
 amount, deduction, dispose, income, income year, land sales provisions, residential income, residential portfolio, residential rental property
 
 <details><summary>Amendment history</summary>
 
 - Section EL 5: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 5(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 108(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258345) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 5(5) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 108(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258345) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 5(5): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 108(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258345) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 5(6) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 108(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258345) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 5(6): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 108(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258345) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36257,7 +36441,7 @@ amount, deduction, income, income year, loss, residential income, residential po
 
 **Taxed disposal of property A: excess amounts released**
 
-(2) If the person derives income under the land sales provisions from the disposal of property A, any unused excess amount relating to property A is released from the application of the limited allocation rule in [section EL 4(3)](#LMS223669) for the income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* [section EL 8](#LMS223677).
+(2) If the person derives income under the land sales provisions from the disposal of property A, any unused excess amount relating to property A is released from the application of the limited allocation rule in [section EL 4(2)](#LMS223669) for the income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* subsections (5) and (6).
 
 **Non-taxed disposal of property A: excess amounts carried forward**
 
@@ -36270,11 +36454,31 @@ amount, deduction, income, income year, loss, residential income, residential po
 
 (4) For the purposes of subsection (3)(b), it does not matter whether the allocation of the transferred amount is made on a portfolio basis or on a property-by-property basis.
 
+**When subsection (6) applies**
+
+(5) Subsection (6) applies in relation to a disposal described in subsection (2) when—
+
+- (a) an unused excess amount was transferred to property A from another of the person’s properties; and
+- (b) the person did not derive income from the disposal of the other property.
+
+**Reduction and transfer to another residential rental property**
+
+(6) An unused excess amount that would otherwise be released under subsection (2) is—
+
+- (a) reduced by an amount equal to the total unused excess amount transferred from the other property; and
+- (b) to the extent of the amount transferred, is treated as a deduction referred to in [section EL 4(1)](#LMS223669) that is transferred to another residential rental property for an income year in which the person derives residential income.
+
 amount, deduction, dispose, income, income year, land sales provisions, residential income, residential rental property
 
 <details><summary>Amendment history</summary>
 
 - Section EL 7: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 7(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 109(1)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 109(1)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(5) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 109(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(5): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 109(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(6) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 109(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(6): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 109(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258346) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36282,31 +36486,13 @@ amount, deduction, dispose, income, income year, land sales provisions, resident
 
 #### EL 8 Treatment of previously transferred amounts on fully-taxed disposals
 
-**When this section applies: transfers to portfolio properties**
-
-(1) This section applies when—
-
-- (a) an unused excess amount relating to a residential rental property or residential portfolio is treated as transferred under [section EL 5(3)(b)](#LMS223671) or [EL 7(3)(b)](#LMS223675) to a property that is included in another residential portfolio of a person; and
-- (b) the person disposes of the last of the properties in their portfolio, having derived income from each disposal.
-
-**When this section also applies: transfers to properties**
-
-(2) This section also applies when—
-
-- (a) an unused excess amount relating to a residential rental property or residential portfolio is treated as transferred under [section EL 5(3)(b)](#LMS223671) or [EL 7(3)(b)](#LMS223675) for use in relation to another of a person’s residential rental properties (**property B**) in relation to which the person has chosen under [section EL 6](#LMS223673) to apply the rules on a property-by-property basis; and
-- (b) the person disposes of property B, whether or not it is residential rental property for the person at the time of the disposal, and derives income for the income year from its disposal.
-
-**Treatment of transferred excess amounts**
-
-(3) The amount that would otherwise be released under [section EL 5(2)](#LMS223671) or [EL 7(2)](#LMS223675) is reduced by an amount equal to the total unused excess amount transferred.
-
-amount, dispose, income, income year, residential portfolio, residential rental property
-
 <details><summary>Amendment history</summary>
 
-- Section EL 8: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 8: repealed (with effect on 1 April 2019), on 23 March 2020, by [section 110](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258430) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Exclusions from rules
 
@@ -36455,7 +36641,7 @@ amount, company, income year, tax loss component
 
 **Transferring unused amounts**
 
-(1) If a company (**company A**) that is part of a wholly-owned group of companies has an unused excess amount carried forward under [section EL 4(3)](#LMS223669), [EL 5(3)](#LMS223671), or [EL 7(3)](#LMS223675) for an income year, the company may transfer some or all of the excess amount to another company (**company B**) in the group.
+(1) If a company (**company A**) that is part of a wholly-owned group of companies has an unused excess amount under [section EL 4(3)](#LMS223669), [EL 5(3)](#LMS223671), or [EL 7(3)](#LMS223675) for an income year, the company may transfer some or all of the excess amount to another company (**company B**) in the group.
 
 **Company B’s deduction**
 
@@ -36470,6 +36656,7 @@ amount, company, deduction, income year, residential income, residential rental 
 <details><summary>Amendment history</summary>
 
 - Section EL 15: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 15(1): amended (with effect on 1 April 2019), on 23 March 2020, by [section 111](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262473) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36497,9 +36684,7 @@ amount, company, deduction, income year, residential income, residential rental 
 (2) To the extent to which the portion of the person’s interest expenditure calculated under [section EL 17(1)](#LMS223702) is more than their share of net residential income calculated under section EL 17(3), the excess amount is—
 
 - (a) suspended as a deduction for the income year; and
-- (b) carried forward to a later income year in which the person derives income that is—
-  - (i) residential income:
-  - (ii) a distribution from the entity to the extent to which the distribution relates to residential land; and
+- (b) carried forward to a later income year in which the entity derives residential income; and
 - (c) added to the amount of the interest expenditure referred to in subsection (1)(b) for the later income year.
 
 **Modifications**
@@ -36511,6 +36696,7 @@ acquire, amount, deduction, income, income year, interest, look-through company,
 <details><summary>Amendment history</summary>
 
 - Section EL 16: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 16(2)(b): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 112](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258431) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -36560,7 +36746,7 @@ acquire, amount, company, income, income year, interest, net income, residential
 
 For the purposes of [sections EL 16](#LMS223696) and [EL 17](#LMS223702), if the entity is a partnership or a look-through company,—
 
-- (a) the person’s residential income for the income year is treated as their share of net residential income under [section EL 17(3)](#LMS223702) unless paragraph (b)(ii) applies to modify the calculation of net residential income:
+- (a) the person’s residential income for the income year from property held by the entity is treated as their share of net residential income under [section EL 17(3)](#LMS223702) unless paragraph (b)(ii) applies to modify the calculation of net residential income:
 - (b) when the entity has chosen under [section EL 6](#LMS223673) to apply the rules in this subpart on a property-by-property basis for a particular property (**property A**), the formulas in [section EL 17](#LMS223702) are modified as follows:
   - (i) the item **applied capital percentage** in [section EL 17(2)(a)](#LMS223702) is read as if the residential rental property were property A; and
   - (ii) the residential income derived by the person for the income year from property A is treated as their share of net residential income under [section EL 17(3)](#LMS223702).
@@ -36570,6 +36756,7 @@ income year, look-through company, partnership, residential income, residential 
 <details><summary>Amendment history</summary>
 
 - Section EL 18: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 18(a): amended (with effect on 1 April 2019), on 23 March 2020, by [section 113](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258432) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -42991,7 +43178,7 @@ attributing interest, company, direct income interest, employee share scheme, em
 
 <details><summary>Amendment history</summary>
 
-- Section EX 38 heading: amended, on 29 September 2018, by [section 87(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38 heading: replaced, on 29 September 2018, by [section 87(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1) heading: inserted, on 29 September 2018, by [section 87(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1)(f): amended, on 29 September 2018, by [section 87(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1)(g): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400385) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -47003,7 +47190,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 - (a) the increase is made under an agreement entered into before the grandparenting start day; and
 - (b) the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
-- (c) the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period consisting of the last 4 quarters preceding the year.
+- (c) the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
 
 **When this section does not apply: life insurance cover increase for whole cover review period**
 
@@ -47079,7 +47266,7 @@ premiums − total net reserving amounts − (1.2 × expected death strain).
   - (i) the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
   - (ii) the life insurer and the employer have entered an agreement about who pays the premium.
 
-amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, quarter, shareholder base allowable deduction, shareholder base income, workplace group policy, year
+amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, shareholder base allowable deduction, shareholder base income, workplace group policy, year
 
 <details><summary>Amendment history</summary>
 
@@ -47113,6 +47300,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(5)(d): added, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA)(c): amended (with effect on 1 July 2010), on 23 March 2020, by [section 114(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259723) (and see [section 114(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259723) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -47138,7 +47326,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **pay**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms **premium**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section EY 30 list of defined terms **quarter**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30 list of defined terms **quarter**: repealed (with effect on 1 July 2010), on 23 March 2020, by [section 114(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259723) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30 list of defined terms **workplace group policy**: added, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms **year**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
@@ -52137,7 +52325,7 @@ amount, business, settlement of relationship property
 
 **When this section applies**
 
-(1) This section applies for the purposes of [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
+(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land), and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
 
 **Transfer at cost**
 
@@ -52145,15 +52333,15 @@ amount, business, settlement of relationship property
 
 **Date of acquisition**
 
-(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1) to (4)](#DLM6662300).
+(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1) to (4B)](#DLM6662300).
 
 date of transfer, dispose, residential land, settlement of relationship property
 
 <details><summary>Amendment history</summary>
 
 - Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 12(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567232) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FB 3A(1): amended, on 29 March 2018 (applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 93(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21147) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section FB 3A(3): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 13 May 2016, by [section 42(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786605) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section FB 3A(1): amended, on 23 March 2020, by [section 115(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS237696) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FB 3A(3): amended (with effect on 1 October 2015), on 23 March 2020, by [section 115(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS237696) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -52662,7 +52850,7 @@ acquire, adjusted tax value, amount, date of transfer, deduction, depreciable pr
 - (a) the transfer of a person’s estate to an executor or administrator on the death of the person:
 - (b) the transfer of property on a distribution by an executor, administrator, or trustee of a deceased person’s estate to a beneficiary who is beneficially entitled to receive the property under the will or the rules governing intestacy:
 - (c) the transfer of property on a distribution by a trustee of a trust to a beneficiary of the trust, unless the distribution is part of an arrangement under which the beneficiary pays an amount for the property that would reasonably be expected to be paid on a disposal at arm’s length:
-- (d) the transfer of property on a distribution in kind by a company in a transfer of value caused by a shareholding in the company under [section CD 6](#DLM1512553) (When is a transfer caused by a shareholding relationship?):
+- (d) the transfer of property on a distribution in kind by a company in a transfer of company value caused by a shareholding in the company under [section CD 6](#DLM1512553) (When is a transfer caused by a shareholding relationship?):
 - (e) the transfer of property on the making of a gift:
 - (f) the transfer of property on a settlement by the trustee of a trust on the trustee of another trust, if authorised under—
   - (i) a trust instrument as a power of advancement or resettlement:
@@ -52686,7 +52874,7 @@ acquire, adjusted tax value, amount, date of transfer, deduction, depreciable pr
 - (c) a financial arrangement other than an arrangement for which the deceased person, or their trustee, was a cash basis person:
 - (d) an item for which a deduction for an amount of depreciation loss arises.
 
-amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, look-through company, look-through interest, property, revenue account property, settlement, transfer of value, trustee
+amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, look-through company, look-through interest, property, revenue account property, settlement, transfer of company value, trustee
 
 2004 No 35 s [FI 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -52695,10 +52883,13 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 - Section FC 1 heading: replaced (with effect on 1 April 2008), on 24 February 2016, by [section 166(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FC 1(1): amended, on 30 March 2017, by [section 98](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832439) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 1(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 166(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 1(1)(d): amended, on 23 March 2020, by [section 116(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FC 1(2) **property**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 63(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through company**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through interest**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **property**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 166(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 1 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 116(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FC 1 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 116(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -52718,11 +52909,14 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 
 (3) Sections [ED 2B](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and [FC 3 to FC 6](#DLM1516383) and [FC 10](#DLM7219648) override this section.
 
-**Relationship with section HC 14**
+**Relationship with settlements and distributions for trusts**
 
-(4) Subsection (1) does not apply for the purposes of determining whether a transfer of property is a distribution as defined in [section HC 14](#DLM1517287) (Distributions from trusts).
+(4) Subsection (1) does not apply for the purposes of determining whether a transfer of property is—
 
-dispose, distribution, market value, property
+- (a) a settlement on a trust:
+- (b) a distribution from a trust as defined in [section HC 14](#DLM1517287) (Distributions from trusts).
+
+dispose, distribution, market value, property, settlement
 
 2004 No 35 ss [FI 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FI 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -52733,10 +52927,11 @@ dispose, distribution, market value, property
 - Section FC 2(3): amended, on 29 March 2018 (with effect on 1 April 2016), by [section 94](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175341) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FC 2(3): amended, on 30 March 2017, by [section 99(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832440) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(3): amended, on 2 November 2012, by [section 67](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505114) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section FC 2(4) heading: inserted, on 18 March 2019, by [section 192(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55517) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section FC 2(4): inserted, on 18 March 2019, by [section 192(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55517) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FC 2(4) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by [section 117(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261509) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FC 2(4): replaced (with effect on 18 March 2019), on 23 March 2020, by [section 117(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261509) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FC 2 list of defined terms **distribution**: inserted, on 18 March 2019, by [section 192(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55517) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FC 2 list of defined terms **property**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 2 list of defined terms **settlement**: inserted (with effect on 18 March 2019), on 23 March 2020, by [section 117(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261509) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -53381,7 +53576,7 @@ net − attributed + net interest + depreciation + amortisation.
 
 - (a) the natural person; and
 - (b) the natural person's New Zealand group; and
-- (c) all CFCs in which the natural person or a member of the natural person's New Zealand group has an income interest:
+- (c) all CFCs in which the natural person or a member of the natural person's New Zealand group has an income interest; and
 - (d) all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest that meets the requirements of [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia); and
 - (e) all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest for which the natural person or member uses the attributable FIF income method.
 
@@ -53459,7 +53654,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 - Section FE 5(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): amended, on 1 July 2018, by [section 20(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 5(1C)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1C)(c): amended (with effect on 1 July 2011), on 23 March 2020, by [section 118](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217820) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 5(1C)(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1D) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -53507,7 +53702,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
   - (i) issued by the entity; and
   - (ii) held by a person resident in New Zealand who is not a company that is a member of the entity's New Zealand group:
 - (ac) **adjust** is—
-  - (i) zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) and is a party to a financial arrangement that is removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt for the excess debt entity; or
+  - (i) zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) and is a party to a financial arrangement that is removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt for the excess debt entity or that is related-party debt for which the lender is not a New Zealand resident and does not carry on a business through a fixed establishment in New Zealand; or
   - (ii) the amount (the **group finance cost**) that is the total amount for the New Zealand group found by calculating for each member of the New Zealand group the total amount (the **member finance cost**) of the items total deduction and FRD for the member, if the group finance cost is $1,000,000 or less and subparagraph (i) does not apply; or
   - (iii) the amount found by multiplying the amount by which $2,000,000 exceeds the group finance cost by the ratio obtained by dividing the member finance cost for the excess debt entity by the group finance cost, if the group finance cost is more than $1,000,000 and less than $2,000,000 and subparagraph (i) does not apply; or
   - (iv) zero, if the group finance cost is $2,000,000 or more and subparagraph (i) does not apply:
@@ -53529,7 +53724,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 (5) The amount of income for which the company may make the election under subsection (4) must not be more than the total amount of deductions that the company has for interest for the income year, having taken into account any other income that the company chooses to treat itself as deriving under subsection (4).
 
-amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, pay, total group debt, trustee, wholly owned group of companies
+amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, total group debt, trustee, wholly owned group of companies
 
 2004 No 35 s [FG 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53546,6 +53741,7 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 - Section FE 6(3)(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(ac)(i): replaced, on 1 July 2018, by [section 21(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 6(3)(ac)(i): amended (with effect on 1 July 2018), on 23 March 2020, by [section 119(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) (and see [section 119(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6(3)(ac)(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -53557,8 +53753,11 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(5): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6 list of defined terms **excess debt outbound company**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 88(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981168) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6 list of defined terms **fixed establishment**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6 list of defined terms **fixed-rate share**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6 list of defined terms **New Zealand resident**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 6 list of defined terms **related-party debt**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms **wholly owned group of companies**: added (with effect on 1 April 2008), on 29 August 2011 by [section 45(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -54220,11 +54419,11 @@ adjusted tax value, amount, associated person, attributable FIF income method, C
 (1) In this subpart, for a New Zealand group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of a natural person, or an excess debt entity, or another member of the New Zealand group, reduced by the total of liabilities shown in the financial statements, each of which is—
 
 - (a) included in the calculation of total group debt under [section FE 15](#DLM1516452):
-- (b) under a financial arrangement, other than an agreement for the sale and purchase of property or services, entered into by a company that is a member of the group with a shareholder that is a member of the group, if the financial arrangement provides funds to the company and—
-  - (i) the funding is provided under an arrangement between shareholders and the amount of the funds provided by each shareholder is proportional to the shareholding of each shareholder at the time:
+- (b) under a financial arrangement, other than an agreement for the sale and purchase of property or services, entered into by a company that is a member of the group with a shareholder, if the financial arrangement provides funds to the company and—
+  - (i) the funding is provided under an arrangement between shareholders and the amount of the funds provided by each shareholder is proportional to the voting interest of each shareholder at the time:
   - (ii) the shareholder and associated persons hold 10% or more of the voting interests in the company:
 - (c) a share in a company that is a member of the group held by a shareholder, if—
-  - (i) the share was issued as part of a share issue to shareholders and the number of shares issued to each shareholder was proportional to the shareholding of each shareholder at the time:
+  - (i) the share was issued as part of a share issue to shareholders and the number of shares issued to each shareholder was proportional to the voting interest of each shareholder at the time:
   - (ii) the shareholder and associated persons hold 10% or more of the voting interests in the company:
 - (d) a provision for dividends:
 - (e) a deferred liability for tax that a person chooses to include in a reduction under this section if—
@@ -54236,12 +54435,25 @@ adjusted tax value, amount, associated person, attributable FIF income method, C
 
 (2) In this subpart, for a worldwide group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of the worldwide group, reduced by the total of liabilities that are included in the total group debt and the total of liabilities under financial arrangements that are removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt.
 
-adjusted tax value, agreement for the sale and purchase of property or services, associated person, company, deduction, depreciation loss, dividend, excess debt entity, financial arrangement, financial statements, income year, share, shareholder, tax, total group debt, total group non-debt liabilities, voting interest
+**Wholly-owned group treated as single shareholder and provider of funds**
+
+(3) If a shareholder is a member of a wholly-owned group,—
+
+- (a) for the purposes of [section FE 16B(1)(b)(i) and (c)(i)](#LMS65792), the wholly-owned group is treated as the shareholder for all shares held by persons who are members of the wholly-owned group; and
+- (b) for the purposes of [section FE 16B(1)(b)](#LMS65792), the wholly-owned group is treated as the provider of all the funds that are provided by persons who are members of the wholly-owned group.
+
+adjusted tax value, agreement for the sale and purchase of property or services, associated person, company, deduction, depreciation loss, dividend, excess debt entity, financial arrangement, financial statements, income year, share, shareholder, tax, total group debt, total group non-debt liabilities, voting interest, wholly-owned group
 
 <details><summary>Amendment history</summary>
 
 - Section FE 16B: inserted, on 1 July 2018, by [section 31(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505861) (and see [section 31(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505861) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 16B(1)(b): amended (with effect on 1 July 2018), on 23 March 2020, by [section 120(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) (and see [section 120(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 16B(1)(b)(i): amended (with effect on 1 July 2018), on 23 March 2020, by [section 120(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) (and see [section 120(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 16B(1)(c)(i): amended (with effect on 1 July 2018), on 23 March 2020, by [section 120(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) (and see [section 120(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 16B(1)(e): amended (with effect on 1 July 2018), on 18 March 2019, by [section 194](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145142) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FE 16B(3) heading: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 120(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) (and see [section 120(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 16B(3): inserted (with effect on 1 July 2018), on 23 March 2020, by [section 120(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) (and see [section 120(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 16B list of defined terms **wholly-owned group**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 120(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261740) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -55810,6 +56022,7 @@ amount, balance date, deduction, income year, interest, non-resident passive inc
 - (a) [section FH 3](#LMS65823) implements the primary version of the rule for recommendation 1 of the hybrid mismatch report, called the hybrid financial instrument rule in the report:
 - (b) [section FH 4](#LMS65825) implements the defensive version of the rule for recommendation 1 of the hybrid mismatch report:
 - (c) [section FH 5](#LMS65827) implements the primary version of the rule for recommendation 3 of the hybrid mismatch report, called the disregarded hybrid payments rule in the report, and the rule for recommendation 3 of the branch mismatch report:
+- (cb) [section FH 5B](#LMS329837) gives the requirements for an exception to [section FH 5](#LMS65827):
 - (d) [section FH 6](#LMS65829) implements the defensive version of the rule for recommendation 3 of the hybrid mismatch report, and a defensive version of the rule for recommendation 3 of the branch mismatch report:
 - (e) [section FH 7](#LMS65831) implements recommendation 4 of the hybrid mismatch report, called the reverse hybrid rule in the report, and recommendation 2 of the branch mismatch report:
 - (f) [section FH 8](#LMS65833) implements the primary version of the rule for recommendation 6 of the hybrid mismatch report, called the deductible hybrid payments rule in the report, and the rule for recommendation 4 of the branch mismatch report:
@@ -55843,6 +56056,7 @@ arrangement, assessable income, deducting branch, deduction, financial arrangeme
 <details><summary>Amendment history</summary>
 
 - Section FH 1: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 1(4)(cb): inserted (with effect on 1 July 2018), on 23 March 2020, by [section 121(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274527) (and see [section 121(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274527) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -56033,7 +56247,10 @@ accounting period, amount, assessable income, financial instrument, hybrid misma
 (2) Expenditure relating to a payment by a payer that is a New Zealand resident, or a New Zealand deducting branch of a non-resident, to a payee meets the requirement of this subsection if—
 
 - (a) the payee is a non-resident who receives the payment other than through a New Zealand deducting branch of the payee; and
-- (b) the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee.
+- (b) the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee; and
+- (c) the expenditure is not an amount that is—
+  - (i) consideration for a supply of goods or services by the payee to the payer meeting the requirements of [section FH 5B(1)](#LMS329837); and
+  - (ii) excluded from being a mismatch amount by [section FH 5B(2)](#LMS329837).
 
 **Charge by non-resident to New Zealand deducting branch**
 
@@ -56061,6 +56278,52 @@ amount, attributed CFC income, CFC, control group, deducting branch, deduction, 
 - Section FH 5: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FH 5(1)(a): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 197(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145145) (and see [section 197(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145145) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FH 5(2)(a): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 197(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145145) (and see [section 197(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145145) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 5(2)(b): amended (with effect on 1 July 2018), on 23 March 2020, by [section 122(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229518) (and see [section 122(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229518) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 5(2)(c): inserted (with effect on 1 July 2018), on 23 March 2020, by [section 122(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229518) (and see [section 122(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229518) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS329837"></a>
+
+#### FH 5B Exception: when payee group not allowed deductions for supplies as prerequisites for payer supplies
+
+**When this section applies**
+
+(1) This section applies when expenditure meets the requirements of [section FH 5(2)(a) and (b)](#LMS65827).
+
+**Supply to payer depending on supply to payee or group**
+
+(2) For the purposes of [section FH 5(2)(c)](#LMS65827), a supply of goods or services by the person who is the payee for the purposes of that section (the **payee**) to the person who is the payer for the purposes of that section (the **payer**) meets the requirements of this subsection if—
+
+- (a) a prerequisite for the supply is a supply of goods or services (the **prerequisite group supply**) received and paid for by the payee or by a person who is a member of the payee’s control group and is resident in the payee jurisdiction; and
+- (b) the prerequisite group supply is made by a person who, at the time of the supply, is in no control group that includes the payee or the payer; and
+- (c) the taxation law of the payee jurisdiction allows no deduction from income, and no equivalent tax relief, for an amount (the **non-deductible amount**) of the payment for the prerequisite group supply because income of the payer is not taxable in the payee jurisdiction; and
+- (d) no country or territory outside the payee jurisdiction allows a deduction from income for the non-deductible amount or allows equivalent tax relief for the non-deductible amount.
+
+**Expenditure excluded from being mismatch amount**
+
+(3) The amount of the consideration for a supply that meets the requirements of subsection (2) (the **payer supply**) that is an amount excluded from being a mismatch amount (the **excluded amount**) and is linked for the purposes of paragraph (a) or subsection (4) to a prerequisite group supply is,—
+
+- (a) if the payer supply is the sole payer supply to the payer by the payee, or by a member of the payee’s control group, that occurs in or before the income year in which the payer supply is made, and the prerequisite group supply is the sole prerequisite group supply for the payer supply, the amount that is the lesser of—
+  - (i) the amount of the consideration for the payer supply:
+  - (ii) the non-deductible amount for the prerequisite group supply; or
+- (b) if paragraph (a) does not apply, the amount that meets the requirements of subsection (4) for the payer supply and the prerequisite group supply.
+
+**More than 1 payer supply and more than 1 prerequisite group supply**
+
+(4) If the requirements of subsection (3)(a) are not met for a payer supply and a prerequisite group supply, the excluded amount for the payer supply, together with excluded amounts for other payer supplies, must meet the following requirements:
+
+- (a) for a payer supply, the total of the excluded amounts linked to prerequisite group supplies must not exceed the consideration for the payer supply; and
+- (b) for a prerequisite group supply, the total of the excluded amounts linked to the prerequisite group supply must not exceed the non-deductible amount for the prerequisite group supply; and
+- (c) for each payer supply, the excluded amount that is linked to a prerequisite group supply is the maximum amount that, together with other excluded amounts already linked to the prerequisite group supply, meets the requirements of paragraphs (a) and (b), when—
+  - (i) the excluded amounts for each payer supply are determined for payer supplies in the order in which the payer supplies are made or, for payer supplies made at the same time, in the order chosen by the payer; and
+  - (ii) the excluded amounts for a payer supply that are linked to prerequisite group supplies are determined in the order in which the prerequisite group supplies are made or, for prerequisite group supplies made at the same time, in the order chosen by the payer.
+
+control group, income year, services
+
+<details><summary>Amendment history</summary>
+
+- Section FH 5B: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 123(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS272993) (and see [section 123(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS272993) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -56131,7 +56394,7 @@ amount, arrangement, assessable income, company, control group, deducting branch
   - (i) received in a country or territory outside the payee jurisdiction:
   - (ii) income of a person who is in the same control group as the payer; and
 - (c) the payment is made under a structured arrangement or the payer is in the same control group as the payee when the expenditure is incurred; and
-- (d) under the taxation law of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
+- (d) under the taxation law of New Zealand and of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
 - (e) an equivalent payment by the payer would have been subject to taxation—
   - (i) as income of the payee, under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction:
   - (ii) as income of a person who is in the same control group as the payer, under the taxation law of a country or territory, outside New Zealand and the payee jurisdiction, if the equivalent payment were treated as being received by the person in that country or territory.
@@ -56145,6 +56408,7 @@ amount, CFC, control group, deduction, financial instrument, income, New Zealand
 <details><summary>Amendment history</summary>
 
 - Section FH 7: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 7(1)(d): amended (with effect on 1 July 2018), on 23 March 2020, by [section 124(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321741) (and see [section 124(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321741) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -56428,7 +56692,7 @@ amount, deduction, financial arrangement, loan, non-participating redeemable sha
 
 **Treatment of hybrid entity after election**
 
-(2) The result of an election by the owner is that the hybrid entity is, for all purposes of the Act for the owner, a company immediately after the sale referred to in subsection (5)(a)(i).
+(2) The result of an election by the owner is that the hybrid entity is, for all purposes of the Act for the owner, a company immediately after the sale referred to in subsection (5)(a)(i) and [sections FH 3 to FH 11](#LMS65823) do not apply to expenditure incurred, or income derived, by the hybrid entity from the deemed sale.
 
 **Notification of election**
 
@@ -56443,7 +56707,7 @@ amount, deduction, financial arrangement, loan, non-participating redeemable sha
 (5) For the period for which the election is effective, the hybrid entity is treated as—
 
 - (a) at the beginning of the period,—
-  - (i) selling the undertaking of the hybrid entity at market value; and
+  - (i) selling the undertaking of the hybrid entity, as a hybrid entity, at market value; and
   - (ii) buying the undertaking as a company (the **new subsidiary**), in which the owner has ownership interests, that is resident in the foreign jurisdiction; and
 - (b) during the period, making as a company each distribution to the owner.
 
@@ -56460,6 +56724,8 @@ available subscribed capital, company, hybrid entity, hybrid mismatch legislatio
 <details><summary>Amendment history</summary>
 
 - Section FH 14: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 14(2): amended (with effect on 1 July 2018), on 23 March 2020, by [section 125(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229512) (and see [section 125(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229512) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 14(5)(a)(i): amended (with effect on 1 July 2018), on 23 March 2020, by [section 125(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS229512) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -56911,7 +57177,7 @@ amount, company, consolidated group, income year
 - (b) an amount arising under [section EW 31](#DLM1515304) (Base price adjustment formula) from—
   - (i) the disposal of a financial arrangement to which the financial arrangements rules apply; or
   - (ii) the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
-- (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group; or
+- (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of company value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group; or
 - (d) the amount of a dividend derived by a local authority from an entity referred to in [section CW 10(3)](#DLM1513148) (Dividend within New Zealand wholly-owned group).
 
 amount, arrangement, company, consolidated group, dividend, excluded income, financial arrangement, financial arrangements rules, income, money lent, pay, trading stock
@@ -56921,6 +57187,7 @@ amount, arrangement, company, consolidated group, dividend, excluded income, fin
 <details><summary>Amendment history</summary>
 
 - Section FM 8(3)(b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by [section 72(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985860) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FM 8(3)(c): amended, on 23 March 2020, by [section 126](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217822) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FM 8(3)(c): amended, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FM 8(3)(d): inserted, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
@@ -56944,7 +57211,7 @@ amount, arrangement, company, consolidated group, dividend, excluded income, fin
 
 **Relationship with sections CB 15C and CB 15D**
 
-(3) This section is overridden by [sections CB 15C(2)](#DLM7209274) and [CB 15D(2)](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Housing New Zealand Corporation).
+(3) This section is overridden by [sections CB 15C(2)](#DLM7209274) and [CB 15D(2)](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Kāinga Ora–Homes and Communities).
 
 amount, business, company, consolidated group, income
 
@@ -56954,6 +57221,7 @@ amount, business, company, consolidated group, income
 
 - Section FM 9(3) heading: replaced (with effect on 1 July 2017), on 18 March 2019, by [section 201](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55518) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FM 9(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 201](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55518) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FM 9(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -57128,11 +57396,11 @@ annual gross income, annual total deduction, company, consolidated group, income
 
 (7) Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under [section EZ 7](#DLM1516008) or [EZ 8](#DLM1516011), or for an amount of expenditure or loss under another amortisation provision of this Act.
 
-**Exception for Housing New Zealand Corporation and consolidated group**
+**Exception for Kāinga Ora–Homes and Communities and consolidated group**
 
-(8) Subsections (1) to (7) do not apply to Housing New Zealand Corporation or a company in the same consolidated group as Housing New Zealand Corporation.
+(8) Subsections (1) to (7) do not apply to Kāinga Ora–Homes and Communities or a company in the same consolidated group as Kāinga Ora–Homes and Communities.
 
-acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, market value, other amortisation provision, pool, revenue account property, trading stock
+acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, Kāinga Ora–Homes and Communities, market value, other amortisation provision, pool, revenue account property, trading stock
 
 2004 No 35 s [FD 10(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -57141,7 +57409,10 @@ acquire, adjusted tax value, amortising property, amount, company, consolidated 
 - Section FM 15(5)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FM 15(5)(b)(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FM 15(8) heading: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 202](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55519) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FM 15(8) heading: amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FM 15(8): inserted (with effect on 1 July 2017), on 18 March 2019, by [section 202](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55519) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FM 15(8): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FM 15 list of defined terms **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -60176,17 +60447,22 @@ approved issuer, commercial bill, fixed establishment, income, money lent, New Z
 
 **Treatment of certain dividends**
 
-(4) If a company that is required to attribute an amount to the working person under this section pays a dividend, [sections HA 14 to HA 19](#DLM1517158) (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
+(4) If a company that is required to attribute an amount to the working person under this section and [section GB 29](#DLM1516979) pays a dividend, [sections HA 14 to HA 19](#DLM1517158) (which relate to qualifying companies) are treated as applying to the company and the dividend if—
 
-- (a) has no net income for the tax year in which it pays the dividend other than income attributed under this section, ignoring interest income that is incidental to the company's business; and
-- (b) is not a qualifying company; and
-- (c) chooses to have the dividend treated as if it were paid by a qualifying company.
+- (a) the dividend is paid—
+  - (i) no earlier than the end of 6 months after the end of the income year referred to in subsection (1); and
+  - (ii) from income that has been attributed to the working person under this section and [section GB 29](#DLM1516979); and
+- (b) the company,—
+  - (i) for each tax year that corresponds to an income year in which it derived income from which it pays the dividend, has no net income other than income attributed under this section and [section GB 29](#DLM1516979), ignoring interest income that is incidental to the company’s business; and
+  - (ii) is not a qualifying company; and
+  - (iii) chooses to have the dividend treated as if it were paid by a qualifying company; and
+  - (iv) keeps sufficient records to enable the Commissioner to verify the matters referred to in paragraph (a).
 
 **Cancellation of notional imputation credits**
 
-(5) For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under [section OB 16](#DLM1518730) (ICA attribution for personal services) in the absence of the election made under subsection (4)(c), the credit is treated as cancelled immediately before it would have been attached under [sections HA 14 to HA 19](#DLM1517158) (which relate to dividends paid by qualifying companies).
+(5) For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under [section OB 16](#DLM1518730) (ICA attribution for personal services) in the absence of the election made under subsection (4)(b)(iii), the credit is treated as cancelled immediately before it would have been attached under [sections HA 14 to HA 19](#DLM1517158) (which relate to dividends paid by qualifying companies).
 
-amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee
+amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, Commissioner, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee
 
 2004 No 35 ss [GC 14B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GC 14E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GC 14EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -60198,15 +60474,17 @@ amount, associated person, attributable CFC amount, attributed CFC income, attri
 - Section GB 27(3)(d): replaced, on 24 February 2016, by [section 184](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(3)(e): replaced, on 24 February 2016, by [section 184](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(4) heading: added, on 1 April 2008, by [section 407(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section GB 27(4): added, on 1 April 2008, by [section 407(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27(4): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 127(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217823) (and see [section 127(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217823) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 41(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226534) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section GB 27(5): added (with effect on 1 April 2008), on 7 December 2009, by [section 41(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226534) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section GB 27(5): amended (with effect on 1 April 2008), on 23 March 2020, by [section 127(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217823) (and see [section 127(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217823) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27 list of defined terms **amount**: inserted, on 1 April 2008, by [section 407(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms **attributable CFC amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 238(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms **attributed CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 238(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms **attributed CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 238(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms **business**: inserted, on 1 April 2008, by [section 407(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms **CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 238(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 127(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217823) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27 list of defined terms **company**: inserted, on 1 April 2008, by [section 407(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms **dividend**: inserted, on 1 April 2008, by [section 407(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172593) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms **imputation credit**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -60295,6 +60573,10 @@ annual gross income, associated person, consideration, cost price, deduction, de
 - (b) the associated entity’s net income for the corresponding tax year:
 - (c) if and to the extent to which the associated entity is a company or a trust that has a loss balance to be carried forward under [section IA 4](#DLM1517693) (Using loss balances carried forward to tax year) arising from a business or a trading activity of supplying personal services, the associated entity’s net income for the corresponding tax year after subtracting the loss balance carried forward from an earlier corresponding tax year.
 
+**Associated entity’s net income calculated before attribution**
+
+(1B) For the purposes of calculating the associated entity’s net income for the corresponding tax year in the application of subsection (1), [section DC 8](#DLM1513774) (Attribution of personal services) is ignored.
+
 **Calculation for trustee or partnership**
 
 (2) For the purposes of calculating the associated entity’s net income for the corresponding tax year in the application of subsection (1),—
@@ -60344,6 +60626,8 @@ beneficiary income, company, deduction, dividend, fringe benefit, fringe benefit
 <details><summary>Amendment history</summary>
 
 - Section GB 29(1)(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 29(1B) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 128(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217824) (and see [section 128(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217824) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section GB 29(1B): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 128(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217824) (and see [section 128(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217824) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 29(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 69(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section GB 29(2)(b): amended, on 1 April 2008, by [section 16(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185043) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section GB 29(2)(c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 69(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -61779,8 +62063,8 @@ acquisition, amount, arrangement, income tax liability, tax year, transfer prici
 - (a) a person (the **taxpayer**) is a party to a transfer pricing arrangement with another person; and
 - (b) an adjustment is made for a tax year under either—
   - (i) [section GC 7](#DLM1517093) to an amount payable by the taxpayer under the transfer pricing arrangement; or
-  - (ii) [section GC 8](#DLM1517096) to an amount receivable by the taxpayer under the transfer pricing arrangement:
-- (c) an amount of consideration receivable by the taxpayer in the same tax year, or the preceding or next tax year, for a supply (the **compensating supply arrangement**) to the same person is more than an arm’s length amount:
+  - (ii) [section GC 8](#DLM1517096) to an amount receivable by the taxpayer under the transfer pricing arrangement; and
+- (c) an amount of consideration receivable by the taxpayer in the same tax year, or the preceding or next tax year, for a supply (the **compensating supply arrangement**) to the same person is more than an arm’s length amount; and
 - (d) either—
   - (i) the transfer pricing arrangement involves goods, services, money, other intangible property, or anything else of the same type as that acquired in the compensating supply arrangement; or
   - (ii) the amount of consideration actually payable or receivable in the transfer pricing arrangement is set having regard to the amount of consideration receivable under the compensating supply arrangement.
@@ -61799,6 +62083,8 @@ amount, arrangement, income tax liability, supply, tax year, transfer pricing ar
 
 <details><summary>Amendment history</summary>
 
+- Section GC 10(1)(b)(ii): amended (with effect on 1 April 2008), on 23 March 2020, by [section 129(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217825) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section GC 10(1)(c): amended (with effect on 1 April 2008), on 23 March 2020, by [section 129(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217825) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 10(2)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 247(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400589) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -62045,7 +62331,7 @@ associated person, cross-border related borrowing, financial arrangement, non-re
 
 **Borrowers with optional credit rating for some loans**
 
-(5) A borrower has for a loan the optional credit rating given by subsection (11) if the borrower chooses to use the rate given by that subsection in the first return of income that includes the loan and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior unsecured debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
+(5) A borrower has for a loan the optional credit rating given by subsection (11) if the borrower chooses to use the rate given by that subsection in the first return of income that includes the loan and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
 
 **Calculation dates for loan**
 
@@ -62093,6 +62379,7 @@ cross-border related borrowing, financial arrangement, generally accepted accoun
 <details><summary>Amendment history</summary>
 
 - Section GC 16: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 16(5): amended (with effect on 1 July 2018), on 23 March 2020, by [section 130(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261735) (and see [section 130(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261735) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 16(10)(a): amended (with effect on 1 July 2018), on 18 March 2019, by [section 206(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(10)(ab): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 206(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(11)(a): amended (with effect on 1 July 2018), on 18 March 2019, by [section 206(3)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -62781,11 +63068,19 @@ amount, apply, beneficiary income, Commissioner, company, dividend, foreign non-
 
 #### HA 13 Qualifying companies’ distributions
 
-A distribution that is a transfer of value to a shareholder of a qualifying company must be treated in the way set out in [sections HA 14 to HA 18](#DLM1517158).
+A distribution that is a transfer of company value to a shareholder of a qualifying company must be treated in the way set out in [sections HA 14 to HA 18](#DLM1517158).
 
-qualifying company, shareholder, transfer of value
+qualifying company, shareholder, transfer of company value
 
 2004 No 35 s [HG 1(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 13: amended, on 23 March 2020, by [section 131(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217826) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HA 13 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 131(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217826) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HA 13 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 131(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217826) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1517158"></a>
 
@@ -64271,18 +64566,27 @@ arrangement, beneficiary income, company, complying trust, distribution, foreign
 
 **Single person**
 
-(2) The trustees of the trust are treated in that capacity as if they were a notional single person, and are jointly and severally liable to satisfy the income tax liability of the notional single person. They must—
+(2) The trustees of the trust are treated in that capacity as if they were a notional single person and are jointly and severally liable to satisfy the obligations imposed by [section BB 2](#DLM1512322) on the notional single person.
 
-- (a) calculate the trust’s taxable income for a tax year; and
-- (b) for that tax year, provide a joint return of income for the trust under [section 33(1)](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994.
+**Residence**
 
-income, income tax liability, return of income, tax year, taxable income, trustee
+(3) If no election under [section HC 33](#DLM1517356) is made for the trust, the notional single person referred to in subsection (2) is—
+
+- (a) a New Zealand resident when 1 or more of the trustees is resident in New Zealand:
+- (b) a non-resident when none of the trustees is resident in New Zealand.
+
+income, income tax liability, New Zealand resident, non-resident, resident in New Zealand, return of income, tax year, taxable income, trustee
 
 2004 No 35 s [HD 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section HC 2(2)(b): amended, on 29 March 2018, by [section 113](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175354) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 2(2): replaced, on 23 March 2020, by [section 132(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) (and see [section 132(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 2(3) heading: inserted, on 23 March 2020, by [section 132(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) (and see [section 132(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 2(3): inserted, on 23 March 2020, by [section 132(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) (and see [section 132(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 2 list of defined terms **New Zealand resident**: inserted, on 23 March 2020, by [section 132(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 2 list of defined terms **non-resident**: inserted, on 23 March 2020, by [section 132(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 2 list of defined terms **resident in New Zealand**: inserted, on 23 March 2020, by [section 132(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217827) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -64300,9 +64604,16 @@ settlement, trustee
 
 #### HC 4 Corpus of trust
 
-**Meaning**
+**Meaning of corpus**
 
-(1) In the trust rules, **corpus** means an amount that is equal to the market value of a settlement of property on the trust measured at the date of the settlement. Subsection (2) overrides this subsection.
+(1) In the trust rules, **corpus** for a trust means the settlement value under subsection (1B) of property settled on the trust that is not excluded by subsection (2).
+
+**Settlement value of settled property**
+
+(1B) For property meeting the requirements of subsection (1), the value under this subsection (the **settlement value**) of the property settled on a trust is—
+
+- (a) the market value of the property determined at the time of the settlement of the property, for a single settlement on the trust; or
+- (b) the total of the amounts determined under paragraph (a) for each settlement of property, if the trustee treats the settlements in the way permitted by [section HC 3](#DLM1517255).
 
 **Settlements excluded from corpus**
 
@@ -64330,6 +64641,10 @@ amount, beneficiary income, corpus, deduction, distribution, dividend, income, r
 
 <details><summary>Amendment history</summary>
 
+- Section HC 4(1) heading: replaced, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1): replaced, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1B) heading: inserted, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1B): inserted, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(5)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 260(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4(5)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 260(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 260(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -64436,15 +64751,17 @@ amount, beneficiary income, income, income year, pay, return of income, superann
 
 **Exclusions from corpus**
 
-(3) The amount that is the market value of a property settlement referred to in [section HC 4(3) to (5)](#DLM1517257) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
+(3) The trustee of a trust has, from a property settlement that is referred to in [section HC 4(3) to (5)](#DLM1517257) and made in an income year, an amount of trustee income for the income year equal to the market value of the property settlement reduced by the amount of the market value that the trustee treats as beneficiary income, or as a taxable distribution made by the trustee, in the income year.
 
-amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, trustee, trustee income
+amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, taxable distribution, trustee, trustee income
 
 2004 No 35 ss [HH 1(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “trustee income”
 
 <details><summary>Amendment history</summary>
 
 - Section HC 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 261(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178565) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 7(3): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 134(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) (and see [section 134(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 7 list of defined terms **taxable distribution**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 134(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -64489,9 +64806,9 @@ complying trust, distribution, foreign trust, non-complying trust
 - (a) the following requirements are met for the life of the trust up to the time of distribution:
   - (i) no trustee income derived includes an amount of non-resident passive income, or non-residents’ foreign-sourced income, or exempt income under [section CW 54](#DLM1513295) (Foreign-sourced amounts derived by trustees); and
   - (ii) the tax obligations relating to the trustee’s income tax liability have been satisfied for every tax year; or
-- (ab) the following requirements are met:
-  - (i) a person makes an election under [section HC 33](#DLM1517356); and
-  - (ii) for the life of the trust up to the time of distribution, the tax obligations relating to the trustee’s income tax liability for the trustee income are satisfied for each tax year; or
+- (ab) the requirements of paragraph (a) are not met and—
+  - (i) a person makes an election meeting the requirements of [section HC 30(2)](#DLM1517338) and the requirements of subsection (2) are met; or
+  - (ii) a person makes an election meeting the requirements of [section HC 33(1)](#DLM1517356) and for all income years beginning on or after the date on which the election applies to the trust and before the time of distribution, the trustee’s tax obligations relating to the trustee’s income tax liability for the trustee income, determined consistently with section HC 33(1C), are satisfied; or
 - (b) it is a superannuation fund.
 
 **Foreign trust choosing to become complying trust**
@@ -64505,7 +64822,7 @@ complying trust, distribution, foreign trust, non-complying trust
 
 **Life of trust**
 
-(3) The life of the trust referred to in subsection (1)(a) and (ab) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
+(3) The life of the trust referred to in subsection (1)(a) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
 
 **Complying trusts: meeting requirements**
 
@@ -64517,9 +64834,9 @@ amount, complying trust, distribution, exempt income, foreign-sourced amount, fo
 
 <details><summary>Amendment history</summary>
 
-- Section HC 10(1)(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 185(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391775) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 10(1)(ab): replaced, on 23 March 2020, by [section 135(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) (and see [section 135(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(2)(a)(ii): replaced, on 18 March 2019, by [section 208](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55525) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HC 10(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 185(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391775) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 10(3): amended, on 23 March 2020, by [section 135(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 185(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391775) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -64584,6 +64901,10 @@ charitable purpose, charitable trust, exempt income, income, income year, trust 
 - (a) if the amount or the property being settled would have been beneficiary income of, or a taxable distribution to, a beneficiary, had it been distributed at the time to a beneficiary resident in New Zealand; or
 - (b) when [sections EW 50](#DLM1515359) or [EZ 39](#DLM1516123) (which relate to forgiveness of debt) applies, if the property being settled is an amount forgiven and treated as paid as described in [section EW 44(1) or (2)](#DLM1515339) (Consideration when debt forgiven for natural love and affection) or EZ 39(1).
 
+**Payment of interest at rate above market rate not distribution**
+
+(2B) If a trustee pays to a beneficiary interest on an amount owed to the beneficiary, the payment is not a distribution by the trustee except to the extent to which the interest exceeds the amount given by the rate that is the greater of the market rate and the prescribed rate of interest.
+
 **When distribution made**
 
 (3) A distribution is made when what is transferred—
@@ -64599,9 +64920,18 @@ charitable purpose, charitable trust, exempt income, income, income year, trust 
 
 (5) The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-amount, beneficiary income, distribution, pay, resident in New Zealand, settlement, taxable distribution, transfer of value, trustee
+amount, beneficiary income, distribution, interest, pay, prescribed rate of interest, resident in New Zealand, settlement, taxable distribution, transfer of value, trustee
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “distribution”
+
+<details><summary>Amendment history</summary>
+
+- Section HC 14(2B) heading: inserted, on 23 March 2020, by [section 136(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267997) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 14(2B): inserted, on 23 March 2020, by [section 136(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267997) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 14 list of defined terms **interest**: inserted, on 23 March 2020, by [section 136(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267997) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 14 list of defined terms **prescribed rate of interest**: inserted, on 23 March 2020, by [section 136(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267997) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1517290"></a>
 
@@ -64649,15 +64979,23 @@ amount, beneficiary income, distribution, pay, resident in New Zealand, settleme
 
 (5B) For a foreign trust, profit described in subsection (5)(ab) or (ac) is income of the trustee for the purposes of [section HC 16](#DLM1517294).
 
+**Source of income from capital gain**
+
+(5C) The source of a capital gain that is included in a taxable distribution is determined for the trustee under [section YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) as if the capital gain were an amount of income.
+
+**Source of capital loss**
+
+(5D) The source of a capital loss for the trustee is given by subsection (5C), applied as if the capital loss were a capital gain included in a taxable distribution.
+
 **Amounts not subject to ordering rule**
 
-(6) To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in [section HC 16](#DLM1517294).
+(6) To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing financial assistance or services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in [section HC 16](#DLM1517294).
 
 **Inadequate records**
 
 (7) If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under [section HC 16](#DLM1517294), the distribution is a taxable distribution.
 
-amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign superannuation withdrawal, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee
+amount, associated person, beneficiary income, complying trust, corpus, distribution, financial assistance, foreign superannuation withdrawal, foreign trust, income, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee
 
 2004 No 35 ss [HH 6(2)(c), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “taxable distribution”
 
@@ -64670,10 +65008,17 @@ amount, associated person, beneficiary income, complying trust, corpus, distribu
 - Section HC 15(5)(ac): inserted, on 18 March 2019, by [section 209(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55526) (and see [section 209(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55526) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 15(5B) heading: inserted, on 18 March 2019, by [section 209(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55526) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 15(5B): inserted, on 18 March 2019, by [section 209(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55526) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5C) heading: inserted, on 23 March 2020, by [section 137(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5C): inserted, on 23 March 2020, by [section 137(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5D) heading: inserted, on 23 March 2020, by [section 137(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5D): inserted, on 23 March 2020, by [section 137(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(6): amended, on 23 March 2020, by [section 137(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 15 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms **financial assistance**: inserted, on 23 March 2020, by [section 137(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 15 list of defined terms **foreign superannuation withdrawal**: inserted, on 1 April 2014, by [section 83(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198283) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15 list of defined terms **income**: inserted, on 23 March 2020, by [section 137(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217832) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -64689,10 +65034,11 @@ amount, associated person, beneficiary income, complying trust, corpus, distribu
 
 (2) The distribution is treated as consisting of the following elements in the following order:
 
-- (a) first, an amount of income that the trustee derives in the income year:
-- (b) second, an amount of income, other than beneficiary income, that the trustee has derived in an earlier income year:
-- (c) third, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain and that is not income under [section HC 15(5B)](#DLM1517290) for the purposes of this section:
-- (d) fourth, an amount that the trustee has derived in an earlier income year from the realisation of a capital asset of the trust or another capital gain:
+- (aa) first, an amount derived by the trustee that is beneficiary income of the beneficiary in the previous income year:
+- (a) second, an amount of income that the trustee derives in the income year:
+- (b) third, an amount of income, other than beneficiary income, that the trustee has derived in an earlier income year:
+- (c) fourth, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain and that is not income under [section HC 15(5B)](#DLM1517290) for the purposes of this section:
+- (d) fifth, an amount that the trustee has derived in an earlier income year from the realisation of a capital asset of the trust or another capital gain:
 - (e) last, the corpus of the trust.
 
 **Order and elements**
@@ -64711,10 +65057,10 @@ amount, associated person, beneficiary income, complying trust, corpus, distribu
 
 **Transactions that are not genuine**
 
-(5) In the determination of the elements of a distribution to a beneficiary (**beneficiary A**), no amount of income or capital gain derived by the trustee of the trust is treated as distributed to another beneficiary of the trust (**beneficiary B**) if the effect is that some or all of the distribution to beneficiary A would be treated as not being a taxable distribution, unless the distribution to beneficiary B meets all the following requirements:
+(5) In the determination of the elements of a distribution to a beneficiary (**beneficiary A**), no amount of income or capital gain derived by the trustee of the trust is treated as distributed to another beneficiary of the trust (**beneficiary B**) if the effect is that some or all of the distribution to beneficiary A would be treated as not being beneficiary income or a taxable distribution, unless the distribution to beneficiary B meets all the following requirements:
 
 - (a) it is a genuine transaction entered into and carried out in good faith; and
-- (b) it places the amount beyond the possession and control of the trustee in their capacity as trustee; and
+- (b) *\[Repealed\]*
 - (c) it does not itself constitute a settlement.
 
 **Exclusions: terms of trust**
@@ -64742,7 +65088,14 @@ amount, beneficiary income, complying trust, corpus, deduction, distribution, ex
 
 <details><summary>Amendment history</summary>
 
+- Section HC 16(2)(aa): inserted, on 23 March 2020, by [section 138(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)(a): amended, on 23 March 2020, by [section 138(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)(b): amended, on 23 March 2020, by [section 138(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 16(2)(c): replaced, on 18 March 2019, by [section 210(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55527) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 16(2)(c): amended, on 23 March 2020, by [section 138(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)(d): amended, on 23 March 2020, by [section 138(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(5): amended, on 23 March 2020, by [section 138(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(5)(b): repealed, on 23 March 2020, by [section 138(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) (and see [section 138(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217833) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 16(6)(c): replaced, on 18 March 2019, by [section 210(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55527) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -64958,7 +65311,7 @@ beneficiary income, cash basis person, deduction, income tax liability, minor, t
 - (b) the trust is a superannuation fund; or
 - (c) the trust is a testamentary trust or an inter vivos trust, of which—
   - (i) a trustee is resident in New Zealand; and
-  - (ii) a settlor died resident in New Zealand (whether or not they died in the income year).
+  - (ii) a settlor died resident in New Zealand (whether or not they died in the income year) or the last surviving settlor was resident in New Zealand when that settlor ceased to exist.
 
 **First exception**
 
@@ -64998,8 +65351,9 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
 
 <details><summary>Amendment history</summary>
 
-- Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 75(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708512) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section HC 25(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 84(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985866) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 25(2)(c)(ii): amended, on 23 March 2020, by [section 139](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261533) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 75(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708512) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -65009,9 +65363,10 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
 
 **Exempt income**
 
-(1) A foreign-sourced amount that a New Zealand resident trustee derives in an income year is exempt income under [section CW 54](#DLM1513295) (Foreign-sourced amounts derived by trustees) if—
+(1) A foreign-sourced amount that a New Zealand resident trustee derives in an income year, and is included in trustee income for the income year, is exempt income under [section CW 54](#DLM1513295) (Foreign-sourced amounts derived by trustees) if—
 
-- (a) no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident; and
+- (a) no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident or, if no settlor exists in the income year, the last surviving settlor was a non-resident when that settlor ceased to exist; and
+- (ab) no election under [section HC 33](#DLM1517356) has been made for the trust; and
 - (b) the trust is not—
   - (i) a superannuation fund; or
   - (ii) a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year); and
@@ -65025,7 +65380,8 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
   - (i) the trust has a trust deed; and
   - (ii) the trust is registered at the beginning of the income year; and
   - (iii) the trust is registered when the foreign-sourced amount is derived; and
-  - (iv) the trustee complies with the requirements under [sections 22](../1994/166-tax-administration-act-1994.md#DLM350462), [59B](../1994/166-tax-administration-act-1994.md#DLM351802), [59C](../1994/166-tax-administration-act-1994.md#DLM7127020), and [59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 that the trustee must meet during the income year.
+  - (iv) the trustee complies with the requirements under [sections 22](../1994/166-tax-administration-act-1994.md#DLM350462), [59B](../1994/166-tax-administration-act-1994.md#DLM351802), [59C](../1994/166-tax-administration-act-1994.md#DLM7127020), and [59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 that the trustee must meet during the income year; and
+- (e) the amount is not beneficiary income derived by a minor that is treated as if it were trustee income.
 
 **Time for compliance with requirements**
 
@@ -65046,15 +65402,20 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
 
 (4) *\[Repealed\]*
 
-Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, settlor, superannuation fund, transitional resident, trustee
+beneficiary income, Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, minor, New Zealand resident, non-resident, settlor, superannuation fund, transitional resident, trustee, trustee income
 
 2004 No 35 s [HH 4(3B), (3BB), (3BC)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section HC 26(1): amended, on 23 March 2020, by [section 140(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)(a): amended, on 23 March 2020, by [section 140(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)(ab): inserted, on 23 March 2020, by [section 140(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)(b)(ii): amended, on 21 February 2017, by [section 6(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)(c): inserted, on 21 February 2017, by [section 6(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)(d): inserted, on 21 February 2017, by [section 6(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)(d)(iv): amended, on 23 March 2020, by [section 140(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)(e): inserted, on 23 March 2020, by [section 140(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1B) heading: inserted, on 21 February 2017, by [section 6(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1B): inserted, on 21 February 2017, by [section 6(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(2) heading: repealed, on 21 February 2017, pursuant to [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -65063,6 +65424,10 @@ Commissioner, exempt income, foreign-sourced amount, foreign trust, income year,
 - Section HC 26(3): repealed, on 21 February 2017, by [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(4) heading: repealed, on 21 February 2017, pursuant to [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(4): repealed, on 21 February 2017, by [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26 list of defined terms **beneficiary income**: inserted, on 23 March 2020, by [section 140(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms **minor**: inserted, on 23 March 2020, by [section 140(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms **non-resident**: inserted, on 23 March 2020, by [section 140(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms **trustee income**: inserted, on 23 March 2020, by [section 140(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217834) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -65112,13 +65477,13 @@ Commissioner, exempt income, foreign-sourced amount, foreign trust, income year,
 
 **Indirect settlement**
 
-(4) A person may make the transfer or provision in subsection (2) directly or indirectly, or by 1 transaction or a number of transactions, whether connected or otherwise.
+(4) A person may make a transfer of value, or provision of financial assistance, referred to in subsection (2) directly or indirectly and by 1 transaction or a number of connected transactions.
 
 **Nil value of beneficiary relationship**
 
 (5) The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, non-resident, pay, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee
+amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, non-resident, pay, prescribed rate of interest, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee
 
 2004 No 35 [ss HH 1(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “settlor”
 
@@ -65135,6 +65500,7 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 - Section HC 27(3C): inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3D) heading: inserted, on 18 March 2019, by [section 211(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) (and see [section 211(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(3D): inserted, on 18 March 2019, by [section 211(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) (and see [section 211(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(4): replaced, on 23 March 2020, by [section 141(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 27 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **assessable income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -65142,6 +65508,7 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 - Section HC 27 list of defined terms **distribution**: inserted, on 18 March 2019, by [section 211(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27 list of defined terms **income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **non-resident**: inserted, on 18 March 2019, by [section 211(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27 list of defined terms **prescribed rate of interest**: inserted, on 23 March 2020, by [section 141(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 27 list of defined terms **share**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 115(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27 list of defined terms **trustee**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -65165,7 +65532,10 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 
 **Shareholders in controlled foreign companies**
 
-(3) A person is treated as a settlor of a trust if a controlled foreign company (CFC) settles an amount on a trust, and the person has a control interest of 10% or more in the CFC.
+(3) A person is treated as a settlor of a trust if a controlled foreign company settles an amount on a trust and the person has a control interest of 10% or more in the CFC—
+
+- (a) at the time of the settlement:
+- (b) for the accounting period of the CFC in which the settlement occurs.
 
 **Shareholders in companies**
 
@@ -65173,7 +65543,9 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 
 - (a) a company settles an amount on the trust; and
 - (b) the company would have been a CFC at the date of settlement if it had been a foreign company at the time; and
-- (c) the person would be treated as having a control interest of 10% or more in the company, if the company had been a foreign company.
+- (c) the person would be treated as having a control interest of 10% or more in the company, if the company were a foreign company,—
+  - (i) at the time of the settlement:
+  - (ii) under [section EX 1(3)](#DLM1515407), for the accounting period of the company in which the settlement occurs.
 
 **Second trusts**
 
@@ -65189,9 +65561,18 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 - (a) they acquire, directly or indirectly, rights or powers in relation to a trustee or a settlor of the trust; and
 - (b) the acquisition has the purpose or effect of enabling them to require the trustee to treat them, or a nominee, as a beneficiary of the trust.
 
-amount, business, CFC, company, control interest, distribution, foreign company, nominee, settlement, settlor, shareholder, trust rules, trustee
+accounting period, amount, business, CFC, company, control interest, controlled foreign company, distribution, foreign company, nominee, settlement, settlor, shareholder, trust rules, trustee
 
 2004 No 35 ss [HH 1(1)–(4), (8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “settlor”
+
+<details><summary>Amendment history</summary>
+
+- Section HC 28(3): replaced, on 23 March 2020, by [section 142(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217836) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28(4)(c): replaced, on 23 March 2020, by [section 142(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217836) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28 list of defined terms **accounting period**: inserted, on 23 March 2020, by [section 142(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217836) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28 list of defined terms **controlled foreign company**: inserted, on 23 March 2020, by [section 142(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217836) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1517335"></a>
 
@@ -65370,6 +65751,50 @@ amount, assessable income, business, charitable trust, consideration, depreciati
 
 </details>
 
+<a id="LMS330542"></a>
+
+#### HC 31B Value transfer by deferral, or non-exercise, of right to demand payment
+
+**When this section applies**
+
+(1) This section applies when a person (the **creditor**) provides financial assistance to or for the benefit of another person (the **debtor**) with an obligation (the **debtor obligation**) that the debtor could meet, if performance of the obligation were demanded immediately after the time of the provision, by paying an amount (the **debt amount**) and—
+
+- (a) the debtor does not pay to the creditor, for a period for which the debtor has the debtor obligation, interest on the debt amount at a rate equal to the prescribed rate of interest or the market rate; and
+- (b) the debtor obligation is not forgiven; and
+- (c) the right of the creditor to demand payment of the debt amount under the debtor obligation is not exercised or is deferred; and
+- (d) the non-exercise, or the deferral, results in a transfer of value by the creditor; and
+- (e) the transfer of value meets the requirements of—
+  - (i) [section HC 14](#DLM1517287) for the transfer of value to be a distribution made by a trustee:
+  - (ii) [section HC 27(2)(b)](#DLM1517327) for the creditor to be a settlor of a trust.
+
+**When this section does not apply**
+
+(2) This section does not apply to a situation in the application of [section HC 27(6)](#DLM1517327) to the situation.
+
+**Valuation**
+
+(3) The value transferred by the creditor during a period for which the debtor obligation exists is the amount calculated for the debt amount, treated as a loan, using the formula—
+
+benchmark interest – interest paid.
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **benchmark interest** is the amount of interest that would have accrued on the debt amount that is unpaid during the period if the interest had been calculated on the daily balance of the loan at a rate that is equal to whichever the debtor chooses of the prescribed rate of interest and the market rate:
+- (b) **interest paid** is the total of—
+  - (i) the amount of interest that accrues on the debt amount during the period:
+  - (ii) the amount that would have accrued as interest on the debt amount during the period if the amount had not been included in a taxable distribution to the debtor:
+  - (iii) for a period that includes the date on which the [Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217708) receives the Royal assent (the **transition date**), the amount that is benchmark interest for the part of the period that precedes the transition date.
+
+distribution, interest, prescribed rate of interest, settlor, transfer of value, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section HC 31B: inserted, on 23 March 2020, by [section 143](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217840) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 ### Rate and payment of income tax
 
 <a id="DLM1517354"></a>
@@ -65412,31 +65837,72 @@ agent, amount, beneficiary income, community trust, income tax liability, income
 
 **Trustee treated as making election**
 
-(1B) A trustee is treated as making an election under subsection (1), ignoring the requirement in subsection (4), if—
+(1B) A trustee is treated as making an election under subsection (1), if—
 
 - (a) for the period beginning at the start of the income year in which a settlement is first made on the trust and ending before the date on which the trust ceases to be a complying trust as described in paragraph (b), the trust is a complying trust under [section HC 10(1)(a)](#DLM1517274); and
-- (b) the trust ceases to be a complying trust under [section HC 10(1)(a)](#DLM1517274) because the trust does not meet the requirement in section HC 10(1)(a)(i); and
-- (c) the trustee indicates that the trust is a complying trust in the return of income for each income year ending after the trust ceases to be a complying trust, as described in paragraph (b), and before the distribution referred to in [section HC 10(1)](#DLM1517274).
+- (b) the trust ceases to meet the requirement in [section HC 10(1)(a)(i)](#DLM1517274) in an income year (the **non-complying year**); and
+- (c) the trustee meets the tax obligations relating to the income tax liability referred to in subsection (2), for the non-complying year and notifies the Commissioner that the trust is a complying trust for the non-complying year,—
+  - (i) for a trustee that is required to file a return of income for the non-complying year, in the return of income and by the due date for the return of income:
+  - (ii) for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a resident foreign trustee, required by [section 59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 for the non-complying year.
+
+**Status of person making election and settlor**
+
+(1C) From when an election by a person under subsection (1) applies under subsection (3), the tax obligations of the trustee of the trust arising from the trust are determined on the basis that—
+
+- (a) the trustee is a New Zealand resident; and
+- (b) the trust has a settlor who is a New Zealand resident.
 
 **Liability of person making election**
 
 (2) The person making the election—
 
-- (a) must satisfy the income tax liability that the trustee would have if the trust had a New Zealand resident as settlor and the trustee were a New Zealand resident; and
+- (a) must satisfy the tax obligations of the trustee relating to the income tax liability of the trustee; and
 - (b) is not required to satisfy the income tax liability of the beneficiary that the trustee must satisfy as agent under [section HC 32](#DLM1517354).
 
 **Application of election**
 
 (3) The election under subsection (1) applies—
 
-- (a) for the purposes of [section HC 30(3)](#DLM1517338), from the date that it is made:
-- (b) for the purposes of [sections HC 10(1)(ab)](#DLM1517274) and [HC 29(5)](#DLM1517335), for an election arising under subsection (1B), on and after the start of the income year in which the trust ceases to be a complying trust, as described in subsection (1B)(b), and ending on the date of the distribution referred to in section HC 10(1).
+- (a) for an election to which [section HC 30](#DLM1517338) applies, on and after the date on which the election is made; or
+- (b) for an election to which [section HC 30](#DLM1517338) does not apply and that does not meet the requirements of subsection (1B), on and after whichever date (the **effective date**) the person making the election chooses of—
+  - (i) the date of the election (the **electing date**):
+  - (ii) the beginning of the income year (the **electing year**) that includes the electing date:
+  - (iii) the beginning of an income year that is 4 years or less before the beginning of the electing year; or
+- (c) for an election to which [section HC 30](#DLM1517338) does not apply and that meets the requirements of subsection (1B), on and after the beginning of the non-complying year referred to in subsection (1B)(b).
+
+**Period of election under subsection (1B)**
+
+(3B) An election meeting the requirements of subsection (1B) is effective until the beginning of an income year for which the trustee does not—
+
+- (a) meet the tax obligations of the trustee relating to the income tax liability of the trustee for the income year:
+- (b) notify the Commissioner that the trust is a complying trust for the income year in the way that would be required by subsection (1B)(c) for a non-complying year.
 
 **Time of providing election**
 
-(4) The person must notify the Commissioner of an election under subsection (1) within the time allowed for filing a return of income for the income year. If [section HC 30](#DLM1517338) applies, they must give notification by the election expiry date.
+(4) If the trustee of a trust is required to file a return of income for an income year, a person making an election under subsection (1) must notify the Commissioner of the election and provide to the Commissioner the information required by [section 113F](../1994/166-tax-administration-act-1994.md#LMS330316) of the Tax Administration Act 1994 within the time allowed for filing a return of income for the income year. If [section HC 30](#DLM1517338) applies, they must give notification by the election expiry date.
 
-agent, Commissioner, complying trust, distribution, election expiry date, income tax, income tax liability, income year, New Zealand resident, notify, pay, return of income, settlor, trustee
+**Effect on distributions**
+
+(5) For a trust (the **distributing trust**) and an election for which the tax treatment of the trust is not given by [section HC 30(3)](#DLM1517338),—
+
+- (a) a distribution made before the beginning of the electing year has the taxation consequences that it would have in the absence of the election:
+- (b) a distribution made after the beginning of the electing year from income derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the income is derived:
+- (c) a distribution made after the beginning of the electing year from income derived on or after the effective date is treated as being made by the trustee as trustee of—
+  - (i) a complying trust, if the requirements of [section HC 10(1)(ab)](#DLM1517274) are met for the trustee income derived on or after the effective date:
+  - (ii) a non-complying trust, if subparagraph (i) does not apply:
+- (d) for the purposes of paragraphs (b) and (c), the amount derived before the effective date by the trustee in an income year that includes, but does not begin with, the effective date is—
+  - (i) the amount derived before the effective date in the income year, if the person making the election does not choose to rely on subparagraph (ii); or
+  - (ii) a proportion of the income derived in the income year equal to the proportion of the days in the income year that are before the effective date.
+
+**No liability for penalties from increased assessments in some circumstances**
+
+(6) When a person makes an election for a trust under [section HC 33(1)](#DLM1517356) with an effective date given by subsection (3)(b)(iii) and the election results in an increase in the assessed income tax liability of the trustee, or in the amount of resident withholding tax payable by the trustee, for an income year before the electing year, the person and the trustee are not liable for a penalty under [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 arising from the increase if the Commissioner accepts that the trustee’s tax position for each income year beginning on or after the effective date and before the electing year is none of—
+
+- (a) an unacceptable tax position under [section 141B](../1994/166-tax-administration-act-1994.md#DLM356435) of the Tax Administration Act 1994:
+- (b) an abusive tax position under [section 141D](../1994/166-tax-administration-act-1994.md#DLM356459) of that Act:
+- (c) a tax position that causes the trustee to be liable to pay a shortfall penalty for evasion or a similar act under [section 141E](../1994/166-tax-administration-act-1994.md#DLM356469) of that Act.
+
+agent, Commissioner, complying trust, distribution, election expiry date, foreign trust, income, income tax, income tax liability, income year, New Zealand resident, non-complying trust, notify, pay, return of income, settlor, tax position, trustee
 
 2004 No 35 s [HH 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -65446,11 +65912,31 @@ agent, Commissioner, complying trust, distribution, election expiry date, income
 - Section HC 33(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(1B): amended, on 23 March 2020, by [section 144(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)(b): replaced, on 23 March 2020, by [section 144(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)(c): replaced, on 23 March 2020, by [section 144(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1C) heading: inserted, on 23 March 2020, by [section 144(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1C): inserted, on 23 March 2020, by [section 144(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(2)(a): replaced, on 23 March 2020, by [section 144(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(3)(a): replaced, on 23 March 2020, by [section 144(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3)(b): replaced, on 23 March 2020, by [section 144(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3)(c): inserted, on 23 March 2020, by [section 144(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3B) heading: inserted, on 23 March 2020, by [section 144(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3B): inserted, on 23 March 2020, by [section 144(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(4): amended, on 23 March 2020, by [section 144(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5) heading: inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5): inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(6) heading: inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(6): inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms **complying trust**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 188(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33 list of defined terms **distribution**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 188(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33 list of defined terms **foreign trust**: inserted, on 23 March 2020, by [section 144(9)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33 list of defined terms **income**: inserted, on 23 March 2020, by [section 144(9)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms **New Zealand resident**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 188(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33 list of defined terms **non-complying trust**: inserted, on 23 March 2020, by [section 144(9)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33 list of defined terms **tax position**: inserted, on 23 March 2020, by [section 144(9)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -65557,11 +66043,6 @@ amount, beneficiary income, excluded income, group investment fund, income year,
 
 **associated person** or **person associated** does not include a person associated only under [sections YB 4](#DLM1523005) and [YB 5](#DLM1523008) (which relate to relatives who are treated as associated persons)
 
-**financial assistance** may include assistance through a loan, guarantee, security, or in another way, and financial assistance is treated as having been provided to, or for the benefit of, a trust for less than market value if—
-
-- (a) the assistance is provided at below market rates; or
-- (b) an amount payable for the assistance is payable on demand and the right to demand is not exercised or is deferred
-
 **guardian** has the meaning set out in [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004, and persons are connected by guardianship if 1 is the guardian of the other, but guardian does not include a guardian appointed under—
 
 - (a) [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989; or
@@ -65580,6 +66061,7 @@ agent, amount, associated person, beneficiary income, financial assistance, guar
 - Section HC 36(1): amended, on 18 March 2019, by [section 213](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55530) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 36(1)(b)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section HC 36(5) **associated person** or **person associated**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) **financial assistance**: repealed, on 23 March 2020, by [section 145](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264406) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 36(5) **guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) **relative**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -68118,7 +68600,7 @@ benefit fund PIE, Commissioner, company, foreign investment PIE, foreign investm
 - (a) is not resident in New Zealand; and
 - (b) is—
   - (i) a company:
-  - (ii) a superannuation scheme.
+  - (ii) a superannuation scheme; and
   - (iii) *\[Repealed\]*
 - (c) meets the requirements relating to investment types, income sources, and maximum shareholding in investments in [sections HM 11 to HM 13](#DLM2888727); and
 - (d) has investors that would qualify as an investor class under [section HM 14](#DLM2888733) taking into account the limitations under [sections HM 21(1)](#DLM2888748) and [HM 22](#DLM2888750); and
@@ -68136,7 +68618,7 @@ company, investor, investor class, investor interest, resident in New Zealand, s
 
 - Section HM 3: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 3(1) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by [section 87(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505144) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HM 3(1)(b)(ii): amended, on 29 March 2018, by [section 123(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 3(1)(b)(ii): amended (with effect on 29 March 2018), on 23 March 2020, by [section 146](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217842) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 3(1)(b)(iii): repealed, on 29 March 2018, by [section 123(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 3(1)(e): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 85(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 3(2) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by [section 87(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505144) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -70383,6 +70865,10 @@ business, foreign investment PIE, income, New Zealand, notified foreign investor
 
 (8) A notified foreign investor who wishes to have their notified foreign investor status cancelled, must notify the PIE. The status may be cancelled at any time.
 
+**Cancelling status of trustee after election under section HC 33**
+
+(8B) If a trustee of a trust who meets the requirements of subsections (3) and (4) notifies the PIE that the trustee wishes to be treated as a notified foreign investor and later becomes ineligible to be a notified foreign investor because of an election under [section HC 33](#DLM1517356) (Choosing to satisfy income tax liability of trustee) for the trust, the PIE must continue to calculate the tax liability or tax credit of the PIE for the income year in which the election is made and earlier income years as if the trustee continued to be a notified foreign investor until the end of the income year.
+
 **Transitional residents**
 
 (9) Despite subsection (3)(a), a transitional resident who is an investor in a foreign investment zero-rate PIE may choose the prescribed investor rate set out in [schedule 6](#DLM2918738), table 1, row 10.
@@ -70392,6 +70878,8 @@ CFC, Commissioner, excluded income, FIF, foreign investment PIE, foreign trust, 
 <details><summary>Amendment history</summary>
 
 - Section HM 55D: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 79(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819673) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 55D(8B) heading: inserted, on 23 March 2020, by [section 149](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267683) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HM 55D(8B): inserted, on 23 March 2020, by [section 149](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267683) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -72522,6 +73010,25 @@ debt funding special purpose vehicle, excepted financial arrangement, financial 
 
 </details>
 
+<a id="LMS330830"></a>
+
+#### HZ 11 Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
+
+Non-compliance with an enactment related to securities is ignored if the non-compliance—
+
+- (a) results from the enactment of [sections 83](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382), [103(1) and (3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649), and [148](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268382) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020; and
+- (b) relates to a product disclosure statement, or to information lodged on the relevant disclosure register, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
+- (c) concerns a multi-rate PIE that is not a KiwiSaver scheme; and
+- (d) comes to an end before 31 January 2021.
+
+KiwiSaver scheme, multi-rate PIE, superannuation scheme
+
+<details><summary>Amendment history</summary>
+
+- Section HZ 11: inserted, on 23 March 2020, by [section 153](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321745) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM1517683"></a>
 
 ## Part I Treatment of tax losses
@@ -74340,7 +74847,7 @@ amount, assessable income, attributed CFC income, branch equivalent method, CFC,
 
 - (a) the group of companies must be a wholly-owned group of companies; and
 - (b) [subpart IC](#DLM1517715) (Grouping tax losses) and [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
-- (c) subsection (3) overrides [sections IC 5(1)(d)](#DLM1517730) and [IC 8](#DLM1517737) (which impose limits on the amount of transferred tax loss):
+- (c) subsection (3) overrides [sections IC 5(1)(d)](#DLM1517730) and [IC 8](#DLM1517737) (which impose limits on the amount of transferred tax loss); and
 - (d) [section IA 3(2)](#DLM1517691) (Using tax losses in tax year) and [subpart IP](#DLM1517775) (Meeting requirements for part-years) do not apply.
 
 **Ring-fencing cap rule modified**
@@ -74363,6 +74870,7 @@ amount, attributed CFC income, attributed CFC net loss, available tax loss, bran
 - Section IQ 4(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 97(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(2) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 97(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 97(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(2)(c): amended (with effect on 1 April 2008), on 23 March 2020, by [section 154(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217844) (and see [section 154(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217844) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section IQ 4(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 97(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(3)(b): amended (with effect on 1 July 2011), on 29 August 2011 (applying for income years beginning on or after 1 July 2011), by [section 97(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(3)(b)(iii): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 97(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -75977,11 +76485,13 @@ absentee, company, income tax, Maori authority, public authority, trustee
 
 **Meaning**
 
-(1) For the purposes of this subpart, a **charitable or other public benefit gift**—
+(1) For the purposes of [sections DB 41](#DLM1513686) and [DV 12](#DLM1514166) (which relate to deductions for gifts of money), and this subpart, a **charitable or other public benefit gift**—
 
 - (a) means a gift of money of $5 or more that is paid to a society, institution, association, organisation, trust, or fund, described in subsection (2) or listed in [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts) (the **entity**):
 - (b) includes a subscription of $5 or more paid to an entity only if the subscription does not confer any rights arising from membership in that entity or any other society, institution, association, organisation, trust, or fund:
-- (c) does not include a testamentary gift.
+- (c) does not include—
+  - (i) a testamentary gift:
+  - (ii) a gift made by forgiving some or all of a debt.
 
 **Description of organisations**
 
@@ -76004,10 +76514,12 @@ charitable or other public benefit gift, charitable purpose, community housing e
 
 <details><summary>Amendment history</summary>
 
+- Section LD 3(1): amended (with effect on 1 April 2008), on 23 March 2020, by [section 157(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321792) (and see [section 157(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321792) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LD 3(1)(a): amended (with effect on 1 April 2008), on 18 March 2019, by [section 230(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145162) (and see [section 230(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145162) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(2)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(2)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section LD 3(1)(c): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 157(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321792) (and see [section 157(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321792) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LD 3(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(2)(ab): inserted, on 30 June 2014, by [section 131(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 131(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -76137,12 +76649,13 @@ amount, Commissioner, employer, employment income information, pay period, payro
 - (a) the amount of the credit is removed from the person's tax credits for PAYE income payments under [section LB 1](#DLM1517915) (Tax credits for PAYE income payments) for the tax year in which the pay period falls:
 - (b) when the extinguishing of the credit results in a shortfall in an amount of tax for a PAYE income payment, [section RD 4](#DLM1519944) (Payment of amounts of tax to Commissioner) applies to the shortfall.
 
-amount, amount of tax, donee organisation, employer, pay period, PAYE income payment, payroll donation, tax credit, tax year
+amount, amount of tax, donee organisation, employer, pay period, PAYE income payment, PAYE intermediary, payroll donation, tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section LD 6: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LD 6(3)(a): amended, on 7 January 2010, by [section 75](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516261) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LD 6 list of defined terms **PAYE intermediary**: inserted (with effect on 6 January 2010), on 23 March 2020, by [section 158](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217847) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -77033,11 +77546,26 @@ amount, assessable income, attributing interest, company, dividend, double tax a
 
 (6) Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under [section EX 59(2)](#DLM1515690) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
 
-**Tax credit**
+**Tax credit: attributing interest in FIF**
 
 (7) The person has a tax credit under this subpart for foreign income tax paid on or withheld in relation to the amount. The calculation of the maximum amount of the tax credit is made under [section LJ 5(2)](#DLM1518110), modified so that the item **segment** in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in [section EX 59(2)](#DLM1515690).
 
-amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, investor, multi-rate PIE, net income, New Zealand, New Zealand tax, pay, segment of foreign-sourced income, tax credit, tax year
+**When subsections (9) and (10) apply**
+
+(8) Subsections (9) and (10) apply when a person (the **associated entity**) resident in New Zealand derives an amount (the **attributed amount**) that—
+
+- (a) is assessable income of the associated entity that is sourced from outside New Zealand; and
+- (b) is attributed under [sections GB 27 to GB 29](#DLM1516971) (which relate to the attribution rule for income from personal services) in an income year to another person (the **working person**) who is resident in New Zealand when the associated entity derives the attributed amount.
+
+**Tax credit: attributed income from personal services**
+
+(9) Despite [section LJ 1(2)(a)](#DLM1518100), the working person has a tax credit under this subpart for foreign income tax paid on the attributed amount by the associated entity or withheld in relation to the attributed amount. The calculation of the maximum amount of the tax credit is made under [section LJ 5(2)](#DLM1518110), modified so that the item **segment** in the formula is the attributed amount for the income year.
+
+**No tax credit for associated entity**
+
+(10) The associated entity does not have a tax credit under this subpart for foreign income tax paid on or withheld in relation to the attributed amount.
+
+amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, income year, investor, multi-rate PIE, net income, New Zealand, New Zealand tax, pay, resident in New Zealand, segment of foreign-sourced income, tax credit, tax year
 
 2004 No 35 ss [LC 1(1), (1B), (1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -77048,14 +77576,22 @@ amount, assessable income, attributing interest, FIF, FIF income, foreign income
 - Section LJ 2(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 336(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6): added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 2(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(7) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 159(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(8) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(8): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(9) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(9): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(10) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(10): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) (and see [section 159(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms **attributing interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **FIF**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **FIF income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms **income year**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 336(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 336(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms **resident in New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 159(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217848) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms **tax credit**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -77969,7 +78505,7 @@ amount, Maori authority credit, tax credit, tax year, taxable Maori authority di
 
 (3) In the formula,—
 
-- (a) **person’s distributions** is the total taxable Maori authority distributions for the tax year made to the person in their capacity as beneficiary of the trust:
+- (a) **person’s distributions** is the total distributions for the tax year made to the person in their capacity as beneficiary of the trust:
 - (b) **trust distributions** is the total distributions for the tax year made to all beneficiaries of the trust in their capacity as beneficiaries, and includes all supplementary dividends paid to them:
 - (c) **total beneficiary credits** is the total Maori authority credits attached to taxable Maori authority distributions and total supplementary dividends for the tax year made to all beneficiaries of the trust in their capacity as beneficiaries:
 - (d) **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
@@ -77977,6 +78513,12 @@ amount, Maori authority credit, tax credit, tax year, taxable Maori authority di
 amount, distribution, Maori authority credit, pay, supplementary dividend, tax credit, tax year, taxable Maori authority distribution
 
 2004 No 35 s [LB 1(3), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LO 2(3)(a): amended (with effect on 1 April 2008), on 23 March 2020, by [section 160(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217849) (and see [section 160(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217849) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1691382"></a>
 
@@ -78860,7 +79402,7 @@ amount, income, income year, interest, land, mineral miner, mining development e
 
 **Tax credit: joint venturers’ apportionment**
 
-(4) Despite subsection (3), a person who is a member of a joint venture in relation to research and development activities has a tax credit for the tax year equal to their proportion of their interest in the income of the joint venture.
+(4) Despite subsection (3), a person who is a member of a joint venture in relation to research and development activities has a tax credit for the tax year equal to their proportion of their interest in the joint venture.
 
 **Anti-avoidance**
 
@@ -78875,6 +79417,7 @@ amount, goods, income year, research and development activity, research and deve
 <details><summary>Amendment history</summary>
 
 - Section LY 1: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 1(4): amended (with effect on 1 April 2019), on 23 March 2020, by [section 162(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217850) (and see [section 162(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217850) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -78944,7 +79487,8 @@ core research and development activity, goods, New Zealand, research and develop
 - (d) if the person is, or is directly or indirectly controlled by, or is associated with,—
   - (i) a Crown research institute:
   - (ii) a district health board:
-  - (iii) a tertiary education organisation:
+  - (iii) a tertiary education organisation, including a foreign tertiary education organisation:
+  - (iv) Callaghan Innovation.
 - (e) if the person is a member of a joint venture or a partner in a partnership or has owner’s interests for a look-through company, and the person is not resident in New Zealand in the tax year.
 
 **Exception: carry forward**
@@ -78960,6 +79504,8 @@ associated, business, core research and development activity, fixed establishmen
 <details><summary>Amendment history</summary>
 
 - Section LY 3: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(2)(d)(iii): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 163(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) (and see [section 163(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3(2)(d)(iv): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 163(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) (and see [section 163(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -79124,6 +79670,10 @@ amount, core research and development activity, eligible research and developmen
 
 (2) Despite subsection (1), if the person is a company, the remaining tax credit is extinguished and must not be carried forward and credited, unless the continuity rules in subsection (3) are met.
 
+**Carry forward: another exception**
+
+(2B) Despite subsection (1), if a person is not a levy body researcher and the person derives exempt income for the tax year under [section CW 38](#DLM1513260), [CW 39](#DLM1513263), [CW 40](#DLM1513267), [CW 41](#DLM1513269), [CW 42](#DLM1513271), or [CW 55BA](#DLM1777033) (which relate to exempt income), the remaining tax credit is extinguished and must not be carried forward and credited.
+
 **Continuity rules**
 
 (3) For a company, the remaining tax credit is carried forward and credited if a group of persons exists that has, for the continuity period,—
@@ -79155,11 +79705,14 @@ amount, core research and development activity, eligible research and developmen
 - (a) the requirements for continuity of ownership would be met if the continuity period included only part of the income year of the company that corresponds to year A; and
 - (b) the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s research and development tax credit for the relevant part of the corresponding income year.
 
-company, continuity period, corresponding income year, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest
+company, continuity period, corresponding income year, exempt income, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section LY 8: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 8(2B) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) (and see [section 164(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8(2B): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) (and see [section 164(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8 list of defined terms **exempt income**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -82080,7 +82633,9 @@ amount, apply, civil union partner, Commissioner, de facto partner, income tax, 
 (1) This section applies for the purposes of [sections LA 3](#DLM1517897) and [LA 4](#DLM1517899) (which relate to the treatment of a person's total tax credits) when—
 
 - (a) a person has an entitlement to a tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or [ME 1](#DLM1518564) (Minimum family tax credit); and
-- (b) the person applies under [section MF 1](#DLM1518577) to have the tax credit paid by instalment; and
+- (b) the person—
+  - (i) applies under [section MF 1](#DLM1518577) to have the tax credit paid by instalment; or
+  - (ii) is paid a tax credit under [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) of the Tax Administration Act 1994 by the chief executive of the administering department; and
 - (c) the instalments of the estimated tax credit, or the total of those instalments, differs from the tax credit, or total tax credit, to which the person is entitled under the family scheme because the instalment has, or the total instalments have, either been overpaid resulting in an excess or underpaid resulting in a shortfall; and
 - (d) the Commissioner—
   - (i) gives the person a notice of entitlement for the tax year because an instalment of the estimated tax credit has been paid to the person during the tax year; or
@@ -82097,13 +82652,20 @@ amount, apply, civil union partner, Commissioner, de facto partner, income tax, 
 
 (3) For an underpayment of the entitlement, an amount equal to the shortfall is used to satisfy the person's income tax liability, and any balance remaining is treated as tax paid in excess and available for use under [section LA 7(2)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives).
 
+**Treatment when tax credits paid by chief executive to certain persons**
+
+(4) The Commissioner may, in relation to a person referred to in subsection (1)(b)(ii), choose to treat the amount of the tax credit paid to the person for the tax year as equal to the person’s entitlement for the tax year.
+
 amount, apply, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section MF 6: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 365(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178670) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 6(1)(a): amended, on 1 April 2008, by [section 488](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172817) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 6(1)(b): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 166(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260607) (and see [section 166(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260607) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section MF 6(3): amended, on 1 April 2016, by [section 212](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391802) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MF 6(4) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 166(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260607) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section MF 6(4): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 166(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260607) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section MF 6 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -89742,18 +90304,29 @@ credit attached ÷ net distribution.
 
 **Retrospective attachment**
 
-(6) A Maori authority may retrospectively attach a Maori authority credit to a taxable Maori authority distribution.
+(6) A Maori authority may retrospectively attach a Maori authority credit to a taxable Maori authority distribution arising from an adjustment, under [section GC 7](#DLM1517093) or [GC 8](#DLM1517096) (which relate to transfer pricing arrangements), of the amount of a distribution that would have been a non-cash dividend if made by a company.
 
 **Application of other provisions**
 
-(7) The provisions of [section OB 62](#DLM1518863) (Retrospective attachment of imputation credits) apply to a distribution under this section as if a reference in that section to—
+(7) The provisions of [section OB 62](#DLM1518863) (Retrospective attachment of imputation credits) apply to a distribution referred to in subsection (6) as if a reference in that section to—
 
+- (aa) an ICA company were a reference to the Maori authority; and
 - (a) an imputation credit were a reference to a Maori authority credit; and
 - (b) an imputation credit account were a reference to a Maori authority credit account.
 
-amount, co-operative company, imputation credit, imputation credit account, Maori authority, Maori authority credit, Maori authority credit account, Maori authority credit ratio, maximum permitted ratio, taxable Maori authority distribution
+amount, co-operative company, ICA company, imputation credit, imputation credit account, Maori authority, Maori authority credit, Maori authority credit account, Maori authority credit ratio, maximum permitted ratio, non-cash dividend, taxable Maori authority distribution
 
 2004 No 35 ss [MK 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OK 19(6): amended (with effect on 1 April 2008), on 23 March 2020, by [section 168(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) (and see [section 168(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section OK 19(7): amended (with effect on 1 April 2008), on 23 March 2020, by [section 168(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) (and see [section 168(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section OK 19(7)(aa): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 168(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) (and see [section 168(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section OK 19 list of defined terms **ICA company**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 168(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section OK 19 list of defined terms **non-cash dividend**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 168(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217853) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1519393"></a>
 
@@ -94106,7 +94679,11 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 **Relationships and modification of standard method**
 
-(4) Subsections (5) to (7) override subsection (3). [Sections RZ 3](#DLM1520553) (Standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+(4) Subsections (5) to (7) override subsection (3). [Sections RC 10(5)](#DLM1519824), [RZ 3](#DLM1520553) (Standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+
+**Truncation**
+
+(4B) An amount calculated under subsection (2) or (3) is truncated to whole dollars, *for example* $10.98 equals $10.
 
 **Estimation method**
 
@@ -94151,9 +94728,12 @@ AIM-capable accounting system, amount, annual gross income, business, Commission
 
 <details><summary>Amendment history</summary>
 
+- Section RC 5(4): amended (with effect on 1 April 2019), on 23 March 2020, by [section 169(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217854) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by [section 121](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425649) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by [section 25](../2010/27-taxation-budget-measures-act-2010.md#DLM2981043) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by [section 39](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328080) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 5(4B) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by [section 169(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217854) (and see [section 169(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217854) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 5(4B): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 169(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217854) (and see [section 169(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217854) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 5(5B) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B)(a): replaced, on 1 April 2019, by [section 248(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) (and see [section 248(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -94471,6 +95051,10 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 (12) A person liable to pay provisional tax may pay an instalment under [section RC 12](#DLM1519837) at any time.
 
+**Truncation**
+
+(13) An instalment calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 amount, corresponding income year, final instalment, GST, GST ratio, initial provisional tax liability, instalment date, interest instalment date, pay, provisional tax, ratio instalment date, residual income tax, return of income, tax year, taxable activity, taxable period, transitional year
 
 2004 No 35 s [MB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -94486,6 +95070,8 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 - Section RC 9(7): amended, on 1 April 2008, by [section 529(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by [section 529(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9)(b)(ii): substituted, on 1 April 2008, by [section 529(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(13) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by [section 170(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262057) (and see [section 170(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262057) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 9(13): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 170(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262057) (and see [section 170(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262057) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -94555,6 +95141,23 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 
 (4) If a change occurs to the balance date or cycle of a person’s taxable periods, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.
 
+**Some standard method taxpayers**
+
+(5) A person who uses the standard method may, despite subsection (2), choose that the amount of their final instalment of provisional tax of a tax year is calculated using the following formula, if their expected RIT under subsection (6)(a) is $60,000 or more—
+
+expected RIT − tax.
+
+**Definition of items in formula**
+
+(6) In the formula,—
+
+- (a) **expected RIT** is the person’s expectation of their residual income tax for the tax year:
+- (b) **tax** is the amount of a person’s provisional tax liabilities for the tax year to date.
+
+**Truncation**
+
+(7) An instalment calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 amount, balance date, initial provisional tax liability, pay, provisional tax, residual income tax, return of income, tax year, taxable period
 
 2004 No 35 s [MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -94568,6 +95171,12 @@ amount, balance date, initial provisional tax liability, pay, provisional tax, r
 - Section RC 10(3)(a)(ii): amended (with effect on 1 October 2010), on 21 December 2010, by [section 123(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425651) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 10(3)(a)(ii): amended, on 1 October 2010, by [section 27(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981045) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 10(3)(a)(ii): amended, on 1 October 2008, by [section 41(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328082) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 10(5) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 171(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(5): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 171(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(6) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 171(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(6): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 171(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(7) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by [section 171(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(7): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 171(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) (and see [section 171(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217856) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -94967,9 +95576,20 @@ residual income tax × days in current tax year ÷ days in transitional year.
 - (b) **days in current tax year** is the number of days in the current tax year:
 - (c) **days in transitional year** is the number of days in the person’s transitional year.
 
+**Truncation**
+
+(5) An amount of residual income tax calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 amount, residual income tax, tax year, transitional year
 
 2004 No 35 s [MB 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RC 20(5) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by [section 174(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264355) (and see [section 174(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264355) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 20(5): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 174(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264355) (and see [section 174(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264355) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1519862"></a>
 
@@ -95520,9 +96140,9 @@ amount, Commissioner, company, further income tax, ICA company, pay, provisional
 
 **Overpaid amounts credited to shareholders**
 
-(2) The company may ask the Commissioner to credit the overpaid amount to the account of a shareholder of the company, treating the amount as—
+(2) The company may ask the Commissioner to credit the overpaid amount to the account of a shareholder-employee of the company, treating the amount as—
 
-- (a) an amount transferred for the purposes of [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 as provided by [section 120LB](../1994/166-tax-administration-act-1994.md#LMS38166) of that Act:
+- (a) a payment of tax for the shareholder-employee:
 - (b) a refund of income tax paid to the company for the purposes of [section OB 32](#DLM1518766) (ICA refund of income tax).
 
 **Maximum amount**
@@ -95533,11 +96153,14 @@ amount, Commissioner, company, further income tax, ICA company, pay, provisional
 - (b) the amount of the shareholder’s residual income tax for the relevant tax year less the amount of any tax credit that the shareholder has under [section LB 2](#DLM1517917) (Tax credits for provisional tax payments) for the tax year, treating a negative amount as zero; and
 - (c) the amount of the company’s tax credit under [section LB 2](#DLM1517917) for the relevant tax year less the amount of the company’s residual income tax for the tax year, treating a negative amount as zero.
 
-amount, Commissioner, company, income tax, pay, provisional tax, residual income tax, shareholder, tax credit
+amount, Commissioner, company, income tax, pay, provisional tax, residual income tax, shareholder, shareholder-employee, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section RC 35B: inserted, on 1 April 2018, by [section 185(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12342) (and see [section 185(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12342) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RC 35B(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 177(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) (and see [section 177(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 35B(2)(a): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 177(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) (and see [section 177(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 35B list of defined terms **shareholder-employee**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 177(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) (and see [section 177(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245646) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -95967,7 +96590,7 @@ amount, amount of tax, business, Commissioner, company, employee, employer, gros
 - (be) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of the Veterans’ Support Act 2014:
 - (bf) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of the Veterans’ Support Act 2014:
 - (bg) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of the Veterans’ Support Act 2014:
-- (bh) the amount of an honorarium that is paid by the Fire and Emergency New Zealand to a volunteer as defined in [section CW 62B(4)](#DLM2539630):
+- (bh) the amount of an honorarium that is paid by Fire and Emergency New Zealand to a volunteer as defined in [section CW 62B(4)](#DLM2539630) (Voluntary activities):
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
 
 **Parental leave and preterm baby payments**
@@ -96015,7 +96638,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(6)(be): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bf): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bg): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section RD 5(6)(bh): inserted, on 1 April 2019, by [section 252(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 5(6)(bh): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 179](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217857) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -100043,7 +100666,8 @@ amount, non-resident passive income, NRWT rules, pay
 
 - (a) an amount of exempt income:
 - (b) interest arising because [section EI 2](#DLM1515059) (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument:
-- (c) an amount of excluded income under [sections CX 56B](#DLM2891825) and [CX 56C](#DLM2891827) (which relate to attributed PIE income), as applicable.
+- (c) an amount of excluded income under [sections CX 56B](#DLM2891825) and [CX 56C](#DLM2891827) (which relate to attributed PIE income), as applicable:
+- (d) an amount derived by a trustee of a trust after the effective date of an election under [section HC 33(1)](#DLM1517356) (Choosing to satisfy income tax liability of trustee) for the trust.
 
 **Interest exceptions**
 
@@ -100104,6 +100728,7 @@ amount, amount of tax, associated person, business, Commissioner, company, divid
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 130(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 531(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2)(d): inserted, on 23 March 2020, by [section 182](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264386) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RF 2(2B) heading: inserted, on 30 March 2017, by [section 273(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832661) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(2B): inserted, on 30 March 2017, by [section 273(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832661) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(3)(e): inserted, on 30 March 2017, by [section 273(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832661) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103856,7 +104481,7 @@ amount, amount of tax, Commissioner, income statement, tax year
 
 - (a) a person overpaid their tax for an income year that falls in the period and was entitled to a refund of tax; and
 - (b) the refund arose from the person’s return of income and not from an amended assessment; and
-- (c) the Commissioner was unable to make the refund within the 4-year period referred to in [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691); and
+- (c) the Commissioner was unable to make the refund within the 4-year period referred to in [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994; and
 - (d) after the expiry of the 4-year period, the refund could not be made under [section RM 2](#DLM1520416) as it was before it was amended by [section 87(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013.
 
 (2) The Commissioner may pay the refund to the person.
@@ -103866,6 +104491,7 @@ assessment, Commissioner, pay, return of income
 <details><summary>Amendment history</summary>
 
 - Section RZ 16: inserted (with effect on 1 April 2008), on 18 March 2019, by [section 277(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145177) (and see [section 277(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145177) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RZ 16(1)(c): amended (with effect on 1 April 2008), on 23 March 2020, by [section 184](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217858) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -104028,6 +104654,8 @@ In this Act, unless the context requires otherwise,—
 **AIM-capable accounting system** is defined in [section RC 7B](#LMS42723) (AIM method)
 
 **air transport from New Zealand** is defined in [section CW 56(3)](#DLM1513300) (Non-resident aircraft operators) for the purposes of that section
+
+**air transport to New Zealand** is defined in [section CW 56(3)](#DLM1513300) (Non-resident aircraft operators) for the purposes of that section
 
 **aircraft engine** means—
 
@@ -104978,7 +105606,7 @@ In this Act, unless the context requires otherwise,—
   - (i) [section 5(23)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877) of that Act:
   - (ii) [section 5B](../1985/141-goods-and-services-tax-act-1985.md#DLM82288) of that Act when they have no deduction for any input tax on the acquisition of the goods or services:
   - (iii) the old apportionment rules referred to in [section 21H](../1985/141-goods-and-services-tax-act-1985.md#DLM83952) of that Act:
-  - (iv) [section 21I(1) to (3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83958) of that Act; and
+  - (iv) [section 21I(1) to (3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83958) of that Act:
 - (b) an amount that is the result of an apportionment of input tax made in relation to the supply under [section 20(3C) to (3I)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act to the extent to which the person does not have a deduction from output tax for the full amount of input tax:
 - (c) an amount of output tax accounted for in relation to the supply under [section 20(3J)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act:
 - (d) an amount of output tax that is the result of adjustment made in relation to the supply under [sections 21 to 21H](../1985/141-goods-and-services-tax-act-1985.md#DLM83898) of that Act
@@ -105247,7 +105875,7 @@ In this Act, unless the context requires otherwise,—
 - (c) in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c) and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments) for which the person is liable for income tax under [section BB 1](#DLM1512320) (Imposition of income tax):
-- (d) is defined in [section CW 26D](#LMS32494) (Meaning of employee) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
+- (d) is defined in [section CW 26D](#LMS32494) (Meaning of employee) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS):
 - (db) does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
 - (e) for an employer, means an employee of the employer
 
@@ -105681,7 +106309,10 @@ In this Act, unless the context requires otherwise,—
 
 **financial asset** has the same meaning as in NZIAS 32
 
-**financial assistance** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
+**financial assistance**, in [subpart HC](#DLM1517249) (Trusts), for a person or trust, means assistance provided to or for the benefit of the person or trust that produces a financial benefit for which the person or trust provides less than market value, and assistance is treated as having been provided for less than market value if—
+
+- (a) the assistance is provided at below market rates:
+- (b) an amount payable for the assistance is payable on demand and the right to demand is not exercised or is deferred
 
 **financial institution** means a registered bank or an entity subject to the [Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3032712) that must use IFRSs to prepare financial statements
 
@@ -106440,10 +107071,11 @@ In this Act, unless the context requires otherwise,—
 
 **internal software development expenditure**—
 
-- (a) means, for a person, expenditure or loss that is incurred on developing software for the purpose of providing services, and the main reason why the recipients of the services use the services is not the use of the person’s computer technology or software itself, but rather the services themselves; but
+- (a) means, for a person, expenditure or loss that is incurred on developing software; but
 - (b) does not include expenditure or loss that is incurred for the purpose of developing software, if—
   - (i) the person’s main purpose is disposing of the software or a right to use the software to recipients who are not associated with the person:
-  - (ii) the software is an integral part of goods that the person disposes of in the ordinary course of business
+  - (ii) the software is an integral part of goods that the person disposes of in the ordinary course of business:
+  - (iii) the expenditure or loss is for ineligible internal software development
 
 **internal software development group**
 
@@ -106516,6 +107148,8 @@ In this Act, unless the context requires otherwise,—
 **jurisdictional BE income** is defined in [section IQ 2B(9)](#DLM2576515) (Effect of attributed CFC net loss and some FIF net loss from before first affected year) for the purposes of that section and [section LK 5B](#DLM2580659) (Credits from tax year before first affected year)
 
 **jurisdictional income ratio** is defined in [section IQ 2B(9)](#DLM2576515) (Effect of attributed CFC net loss and some FIF net loss from before first affected year) for the purposes of that section and [section LK 5B](#DLM2580659) (Credits from tax year before first affected year)
+
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
 
 **KiwiSaver calculation period**
 
@@ -106942,6 +107576,8 @@ In this Act, unless the context requires otherwise,—
   - (i) conforms with commercially acceptable practice; and
   - (ii) may, in appropriate cases, have regard to the present value at the time of the company’s anticipated income or cash flows and the realisable value at the time of the company’s assets; and
   - (iii) results in a valuation that is fair and reasonable:
+- (bba) is defined in [section CW 26DB](#LMS328941) (Meaning of market value) for the purposes of exempt ESSs
+- (bbab) is defined in [section CE 7CB](#LMS328881) (Meaning of market value) for the purposes of employee share schemes
 - (bb) is defined in [section DG 3(4)](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets):
 - (c) in [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)), does not include any GST that would be charged on the disposal by a person of their trading stock if the disposal would be a taxable supply:
 - (d) is defined in [section EX 70](#DLM1515747) (Market value of life policy and superannuation entitlements) for certain purposes of [sections EX 28 to EX 72](#DLM1515503) (which relate to the FIF rules):
@@ -107257,7 +107893,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means a person resident in New Zealand under—
   - (i) [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
-  - (ii) [sections YD 1 to YD 3](#DLM1523134) (which relate to residence):
+  - (ii) [sections YD 1 to YD 3B](#DLM1523134) (which relate to residence):
 - (b) is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **New Zealand superannuation**—
@@ -107973,7 +108609,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) for life insurance,—
   - (i) means any consideration, however described, payable under a life insurance policy to a life insurer; and
-  - (ii) does not include interest on an unpaid premium:
+  - (ii) does not include interest on an unpaid premium; and
   - (iii) does not include consideration received by a life insurer for the transfer of life insurance business:
 - (b) in [sections CR 3](#DLM1512898), [HD 16](#DLM1517424), [HD 17](#DLM1517426), and [YD 8](#DLM1523152) (which relate to non-resident general insurers), for general insurance or guarantee against risk, means an amount payable in relation to the contract of insurance or guarantee, as applicable, entered into by the insured person:
 - (c) in [section EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993) and for the purposes of [section DZ 9](#DLM1514229) (Premium paid on land leased before 1 April 1993),—
@@ -108589,7 +109225,7 @@ In this Act, unless the context requires otherwise,—
 
 **RWT exemption certificate** means a certificate described in [section 32E](../1994/166-tax-administration-act-1994.md#DLM1258114) of the Tax Administration Act 1994
 
-**RWT proxy** is defined in [section 124ZB](../1994/166-tax-administration-act-1994.md#LMS38108) of the Tax Administration Act 1994
+**RWT proxy** is defined in [section 124ZF](../1994/166-tax-administration-act-1994.md#DLM1253866) of the Tax Administration Act 1994
 
 **RWT rules** means the provisions listed in [section RE 1(1)](#DLM1520191) (RWT rules and their application)
 
@@ -108687,8 +109323,8 @@ In this Act, unless the context requires otherwise,—
 
 **services**,—
 
-- (a) in [sections CD 5](#DLM1512550) (What is a transfer of value?) and [EA 3](#DLM1514272) (Prepayments) means anything that is not goods, money, or a chose in action:
-- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [GB 54](#LMS66439) (Arrangements involving establishments), [GB 56](#LMS199595) (Arrangements involving research and development tax credits), [subparts LY](#LMS199262) and [MX](#DLM6767131), and [section YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
+- (a) in [sections CD 5](#DLM1512550) (What is a transfer of company value?) and [EA 3](#DLM1514272) (Prepayments) means anything that is not goods, money, or a chose in action:
+- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [section FH 5](#LMS65827) (Payments by New Zealand resident or New Zealand deducting branch producing deduction without income), [DB 2](#DLM1513574) (Goods and services tax), and [GB 54](#LMS66439) (Arrangements involving establishments), [GB 56](#LMS199595) (Arrangements involving research and development tax credits), [subpart LY](#LMS199262), and [section YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
 **settlement**—
 
@@ -109225,6 +109861,8 @@ In this Act, unless the context requires otherwise,—
 
 **technology**
 
+**Te Kōwhatu Tū Moana** is defined in [section CZ 35(2)](#LMS173406) (Amounts derived by Te Kōwhatu Tū Moana) for the purposes of that section
+
 **telecommunications service** means a service, relating to information of any kind including pictures, sound, and data, that is—
 
 - (a) the transmission, emission, or reception of such information in analogue or digital code by a technical system using any equipment, including a cable or satellite and associated equipment, for the transmission through any medium of energy in any form, including electric current or electromagnetic radiation:
@@ -109341,13 +109979,16 @@ In this Act, unless the context requires otherwise,—
 
 **transfer amount** is defined in [section FB 19(3)](#DLM1516365) (Leased assets) for the purposes of that section
 
+**transfer of company value** is defined in [section CD 5](#DLM1512550) (What is a transfer of company value?)
+
 **transfer of value**—
 
-- (a) is defined in [section CD 5](#DLM1512550) (What is a transfer of value?):
+- (a) *\[Repealed\]*
 - (b) means a transfer that occurs when—
-  - (i) person A provides money or money’s worth to person B; and
-  - (ii) if person B provides any money or money’s worth to person A as part of the arrangement described in subparagraph (i), the market value of what person A provides is more than the market value of what person B provides; and
+  - (i) person A provides money or money’s worth, whether or not convertible into money, to person B; and
+  - (ii) if person B provides any money or money’s worth, whether or not convertible into money, to person A as part of the arrangement described in subparagraph (i), the market value of what person A provides is more than the market value of what person B provides; and
 - (c) includes the release of an obligation that person B has to pay money to person A, either by agreement or operation of law; and
+- (cb) includes a disposition of property at less than market value; and
 - (d) **transfers value** has a corresponding meaning
 
 **transfer pricing arrangement** is defined in [section GC 6(2)](#DLM1517090) (Purpose and application of rules and nature of arrangements)
@@ -109375,7 +110016,9 @@ In this Act, unless the context requires otherwise,—
 
 **trust rules** means—
 
+- (aa) [section BD 1(4)(c)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income):
 - (a) *\[Repealed\]*
+- (ab) [sections CV 13](#DLM1513115), [CW 53](#DLM1513293), [CW 54](#DLM1513295), and [CX 59](#DLM1513484) (which relate to distributions by trusts and amounts derived by trustees):
 - (b) [sections DV 1 to DV 7](#DLM1514133) (which relate to superannuation funds):
 - (c) [section DV 9](#DLM1514159) (Trusts):
 - (d) [section GB 22](#DLM1516956) (Arrangements involving trust beneficiary income):
@@ -109383,6 +110026,7 @@ In this Act, unless the context requires otherwise,—
 - (f) [subpart HZ](#DLM1517678) (Terminating provisions):
 - (g) [sections LE 4](#DLM1518036), [LE 5](#DLM1518038), [LF 2](#DLM1518068), [LF 3](#DLM1518070), and [LO 2](#DLM1518263) (which relate to tax credits for beneficiary minors):
 - (gb) the definitions of **look-through company** and **look-through counted owner**:
+- (gc) [section YD 3BA](#LMS332339) (Country of residence of joint trustees):
 - (h) [sections 43B](../1994/166-tax-administration-act-1994.md#DLM6661704), [59](../1994/166-tax-administration-act-1994.md#DLM351597), and [93B](../1994/166-tax-administration-act-1994.md#DLM1264858) of the Tax Administration Act 1994
 
 **trustee**,—
@@ -109588,6 +110232,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended, on 1 April 2017, by [section 98(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **AIM-capable accounting system**: inserted, on 1 April 2018, by [section 46(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **air transport to New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 185(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **aircraft engine overhaul**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **amalgamated company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -109779,6 +110424,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **deductible output tax**: inserted, on 1 April 2011, by [section 132(9)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **deductible output tax** paragraph (a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **deductible output tax** paragraph (a)(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **deductible output tax** paragraph (a)(iv): amended (with effect on 1 April 2011), on 23 March 2020, by [section 185(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **deducting branch**: inserted, on 1 July 2018, by [section 49(9)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **defined benefit fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
@@ -109856,6 +110502,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employee** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employee** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(50)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employee** paragraph (d): replaced, on 29 March 2018, by [section 243(18)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **employee** paragraph (d): amended (with effect on 29 March 2018), on 23 March 2020, by [section 185(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **employee** paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(14)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **employee share scheme**: inserted, on 29 September 2018, by [section 243(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee share scheme beneficiary**: inserted, on 29 September 2018, by [section 243(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -109946,6 +110593,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial asset**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(71)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **financial assistance**: replaced, on 23 March 2020, by [section 185(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **financial institution**: amended, on 18 March 2019, by [section 278(12)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **financial institution**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -110105,6 +110753,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **internal software development**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(55)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **internal software development controller**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(56)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **internal software development expenditure**: inserted, on 1 April 2019, by [section 21(11)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **internal software development expenditure** paragraph (a): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 185(8)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **internal software development expenditure** paragraph (b)(ii): amended (with effect on 1 April 2019), on 23 March 2020, by [section 185(8)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **internal software development expenditure** paragraph (b)(iii): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 185(8)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **internal software development group**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(57)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **international tax rules** paragraph (a)(i): repealed, on 24 February 2016, by [section 235(27)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **international tax rules** paragraph (a)(ii): repealed, on 24 February 2016, by [section 235(27)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -110128,6 +110779,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **jurisdictional BE income**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **jurisdictional income ratio**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **jurisdictional income ratio**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **Kāinga Ora–Homes and Communities**: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **KiwiSaver calculation period**: repealed, on 1 April 2009, by [section 56(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **KiwiSaver scheme**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **know-how**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(28)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -110217,6 +110869,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **major shareholder** paragraph (d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **Maori investment company**: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **Maori owners** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **market value** paragraph (bba): inserted (with effect on 29 March 2018), on 23 March 2020, by [section 185(11)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **market value** paragraph (bbab): inserted (with effect on 29 September 2018), on 23 March 2020, by [section 185(12)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **market value** paragraph (bb): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(25)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **market value circumstance** paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(118)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **market value interest** paragraph (a): amended, on 2 November 2012, by [section 154(23)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -110289,6 +110943,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **New Zealand repatriation amount**: repealed, on 24 February 2016, by [section 235(36)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **New Zealand resident** paragraph (a)(ii): amended, on 23 March 2020, by [section 185(13)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **New Zealand resident** paragraph (b): amended, on 1 July 2018, by [section 23(19)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -110485,6 +111140,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **pre-1990 forest land emissions unit** paragraph (b): replaced (with effect on 9 June 2009), on 2 November 2012, by [section 154(30)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **pre-1990 forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **premier yearling sale**: inserted (with effect on 1 January 2019), on 18 March 2019, by [section 278(27)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **premium** paragraph (a)(ii): amended (with effect on 1 July 2010), on 23 March 2020, by [section 185(16)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see [section 185(31)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **premium** paragraph (a)(iii): added, on 1 July 2010, by [section 557(161)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **premium loading**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **premium loading formula**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -110637,7 +111293,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **routine government action**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **RWT proxy**: amended, on 18 March 2019, by [section 278(35)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **RWT proxy**: amended, on 23 March 2020, by [section 185(20)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **RWT substitution payment**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 130(15)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **salary or wages** paragraph (b): replaced, on 1 April 2012, by [section 13(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section YA 1 **savings component**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -110659,8 +111315,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **self-remission** paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(70)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **separated person**: amended, on 1 July 2018, by [section 23(23)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **services** paragraph (a): amended, on 23 March 2020, by [section 185(22)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **services** paragraph (a): amended, on 1 April 2019, by [section 21(19)(a)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **services** paragraph (a): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **services** paragraph (b): amended (with effect on 1 July 2018), on 23 March 2020, by [section 185(23)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see [section 185(32)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **services** paragraph (b): amended (with effect on 1 April 2019), on 23 March 2020, by [section 185(23)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see [section 185(32)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **services** paragraph (b): amended, on 1 April 2019, by [section 21(19)(b)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **services** paragraph (b): amended, on 1 July 2018, by [section 49(25)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **services** paragraph (b): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -110752,6 +111411,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **taxi**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **taxicab**: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section YA 1 **technology**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(112)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **Te Kōwhatu Tū Moana**: inserted (with effect on 17 March 2019), on 23 March 2020, by [section 185(25)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **telecommunications service**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(211)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **temporary building** paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **tertiary education institution**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -110776,11 +111436,19 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **trading transaction**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transfer**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(45)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **transfer of company value**: inserted, on 23 March 2020, by [section 185(26)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **transfer of value** paragraph (a): repealed, on 23 March 2020, by [section 185(27)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **transfer of value** paragraph (b)(i): amended, on 23 March 2020, by [section 185(28)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **transfer of value** paragraph (b)(ii): amended, on 23 March 2020, by [section 185(28)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **transfer of value** paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 132(46)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **transfer of value** paragraph (cb): inserted, on 23 March 2020, by [section 185(28)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **transfer pricing arrangement**: amended, on 1 July 2018, by [section 49(29)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **trust rules** paragraph (aa): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 185(29)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trust rules** paragraph (ab): inserted, on 23 March 2020, by [section 185(30)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(116)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **trust rules** paragraph (gc): inserted, on 23 March 2020, by [section 185(30)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(15)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **trustee** paragraph (f): replaced, on 29 March 2018, by [section 243(86)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -112658,6 +113326,18 @@ accounting period, Commissioner, company, director, foreign company, internation
 <details><summary>Amendment history</summary>
 
 - Section YD 3(4)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 572(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178914) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS332339"></a>
+
+#### YD 3BA Country of residence of joint trustees
+
+For 2 or more persons who derive income jointly as trustees of a trust, the residence of the joint trustees is given by [sections HC 2(3)](#DLM1517253) and [HC 33(1C)](#DLM1517356) (which relate to the obligations and residency of trustees).
+
+<details><summary>Amendment history</summary>
+
+- Section YD 3BA: inserted, on 23 March 2020, by [section 186](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261488) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -115774,6 +116454,13 @@ expenditure related to the acquisition of land
 - 9 Management studies.
 - 10 Activities relating to organisational design.
 - 11 Ineligible internal software development.
+- 12 If [section 68CB](../1994/166-tax-administration-act-1994.md#LMS200910) of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 Part B item 12: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 187(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) (and see [section 187(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM1695100"></a>
 
@@ -116407,6 +117094,8 @@ Hope Foundation Development Trust
 
 Hope International Charitable Trust
 
+Hope Street Charitable Trust
+
 Hornsby Pacific Education Trust
 
 INF Humanitarian Aid Trust
@@ -116431,13 +117120,13 @@ LIFT International
 
 Limbs 4 All Charitable Trust
 
+Little Brothers and Sisters International
+
 Marama Global – Education
 
 Marama Global – Health
 
 Médecins Sans Frontières New Zealand Charitable Trust
-
-Medicine Mondiale
 
 Mercy Mission of New Zealand Trust Board
 
@@ -116471,8 +117160,6 @@ NPH New Zealand Charitable Trust
 
 Nyingje Trust
 
-OneSight New Zealand
-
 Open Home Foundation International Trust
 
 Operation Hope (Aid Ship to Africa)
@@ -116485,9 +117172,11 @@ Orphans Aid International Charitable Trust
 
 Orphans of Nepal
 
-Orphans Refugees and Aid (ORA International) of NZ Charitable Trust
+Partners Relief & Development - New Zealand
 
 Plan New Zealand
+
+Project Moroto
 
 “Raphael” (The Ryder-Cheshire Foundations of New Zealand)
 
@@ -116508,6 +117197,8 @@ School Aid: Global Partnerships Through Schools
 ShelterBox New Zealand Charitable Trust
 
 Siphala Foundation
+
+Sir Ray Avery Foundation
 
 Solomon Outreach Society
 
@@ -116585,6 +117276,8 @@ Triyog Himalaya Trust
 
 UNHCR (United Nations High Commissioner for Refugees)
 
+UN Women National Committee Aotearoa New Zealand Incorporated
+
 Valehead Community Health Centre Trust
 
 Water for Survival
@@ -116640,6 +117333,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Himalayan Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Hope Foundation Development Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Hope International Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 32 **Hope Street Charitable Trust**: inserted (with effect on 15 June 2019), on 23 March 2020, by [section 189(4)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Hornsby Pacific Education Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **INF Humanitarian Aid Trust**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 32 **Ingwavuma Orphan Trust Fund of New Zealand**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -116649,10 +117343,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Kyrgyzstan New Zealand Rural Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **L Women of Africa Fund**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **LIFT International**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 32 **Little Brothers and Sisters International**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Limbs 4 All Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Marama Global – Education**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 32 **Marama Global – Health**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 32 **Médecins Sans Frontières New Zealand Charitable Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 32 **Medicine Mondiale**: repealed (with effect on 28 May 2018), on 23 March 2020, by [section 189(1)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Mercy Mission of New Zealand Trust Board**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Mercy Ships New Zealand**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Microdreams Foundation New Zealand Humanitarian Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -116663,12 +117359,14 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **NPH New Zealand Charitable Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Nyingje Trust**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 32 **NZ-Iraqi Relief Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule 32 **OneSight New Zealand**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 32 **OneSight New Zealand**: repealed (with effect on 30 May 2019), on 23 March 2020, by [section 189(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Operation Restore Hope Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Orphans Aid International Charitable Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Orphans of Nepal**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Schedule 32 **Orphans Refugees and Aid (ORA International) of NZ Charitable Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Orphans Refugees and Aid (ORA International) of NZ Charitable Trust**: repealed (with effect on 15 June 2019), on 23 March 2020, by [section 189(4)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 32 **Partners Relief & Development - New Zealand**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Partners Relief and Development NZ**: repealed (with effect on 10 April 2016), on 18 March 2019, by [section 291(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 32 **Project Moroto**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Queen Elizabeth II Diamond Jubilee Trust**: repealed, on 1 April 2014, by [section 168(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **RNZWCS Limited**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(d)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Ruel Foundation**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(e)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -116676,6 +117374,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **School Aid: Global Partnerships Through Schools**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **ShelterBox New Zealand Charitable Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Siphala Foundation**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Sir Ray Avery Foundation**: inserted (with effect on 28 May 2018), on 23 March 2020, by [section 189(1)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Solomon Outreach Society**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **So They Can**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **SpinningTop Trust**: inserted (with effect on 28 March 2011), on 24 February 2016, by [section 240(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -116700,6 +117399,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Toraja Rural Development Charitable Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Triyog Himalaya Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **UNHCR (United Nations High Commissioner for Refugees)**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 32 **UN Women National Committee Aotearoa New Zealand Incorporated**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Youth Education and Training Initiatives (YETI) Nepal Trust**: inserted (with effect on 1 April 2013), on 30 March 2017, by [section 297(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Zimbabwe Rural Schools Library Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
@@ -116900,9 +117600,9 @@ Electricity Corporation of New Zealand Limited
 
 Government Property Services Limited
 
-Housing New Zealand Corporation
-
 Housing New Zealand Limited
+
+Kāinga Ora–Homes and Communities
 
 KiwiRail Holdings Limited
 
@@ -116931,6 +117631,8 @@ Works and Development Services Corporation (NZ)
 - Schedule 36 Part A Animal Control Products Limited: inserted, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 36 Part A Crown Forestry Management Limited: repealed, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 36 Part A Genesis Energy Limited: repealed, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A Housing New Zealand Corporation: repealed (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 36 Part A Kāinga Ora–Homes and Communities: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 36 Part A KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 36 Part A Kordia Group Limited: inserted, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 36 Part A Meridian Energy Limited: repealed, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
@@ -133462,6 +134164,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 3](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217935)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
