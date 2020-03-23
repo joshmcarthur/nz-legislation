@@ -9,13 +9,13 @@ assent: "1976-12-09"
 
 # Income Tax Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 23 March 2020
 
 **Assent:** 9 December 1976
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -31,12 +31,16 @@ This Act is administered by the Inland Revenue Department.
 
 <details><summary>Amendment history</summary>
 
+- Section 64A(1) **Air transport to New Zealand**: inserted (with effect on 1 April 1984), on 23 March 2020, by [section 269(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) (and see [section 269(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64A(2) **Air transport to New Zealand**: amended (with effect on 1 April 1984), on 23 March 2020, by [section 269(2)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) (and see [section 269(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64A(2) **Air transport to New Zealand**: amended (with effect on 1 April 1984), on 23 March 2020, by [section 269(2)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) (and see [section 269(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 108I(1)(b): substituted (with effect on 1 April 1993), on 6 October 2009, by [section 855(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401896) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 226(1) **qualifying trust**: replaced (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 295(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 226(1) **qualifying trust** paragraph (c): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1990 and later income years), on 24 February 2016, by [section 295(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 228(8): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 296(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 228(9): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 296(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 374A **dependent child** paragraph (da): inserted, on 24 August 2010 (applying for the 1991–92 and subsequent income years and only for the purpose of validating payments of family support credits of tax made under Part 11A of the Income Tax Act 1976 in relation to any of those income years), by [section 4(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170211) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
+- Section 409(3B): inserted (with effect on 1 April 2000), on 23 March 2020, by [section 270](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275481) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 21 item 17: added (with effect on 1 October 2001), on 6 October 2009, by [section 856(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401897) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -124,6 +128,8 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (32) Sections 33, 49, 55, 94, 132(1), (3), (5), and (6), 185, 186, 187, 189, 190, 193, 194, 199, 296(1), (5), and (7), 297(1), (3), and (4), 307, 310, 325, 326, 327, 372, 373, 374, 375, 380, 381(1), (3), and (5), 382, 386, 388(1), (3), and (4), 392, 396, 399(5) and (9), 400(1), (4), and (5), 402, 410, 411, 418, 420(2) and (4), 439, 445(2), (3), and (5), 447(1), (3), and (4), 449, 450, 451, 452(1), (2), (4), and (5), 454, 458, 459(2) and (4), 460(1), (5), and (6), 461(2) and (4), 467, 469(2) and (4), 483, 484, 557(6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (226), 577(1) and (3), 629, and 663 come into force on 1 July 2010.
 
+<a id="LMS329520"></a>
+
 ## Part 6 Amendments to other Acts and regulations
 
 ### Income Tax Act 1976
@@ -144,17 +150,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 1993–94 and later income years.
 
-**Eprint notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Income Tax Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 269](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217926), [270](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275481)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 295](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784), [296](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789)
 
