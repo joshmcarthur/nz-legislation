@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 23 March 2020
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -619,7 +619,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (ab) any payment paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
 - (b) any student allowance established in accordance with regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
-- (cb) any benefit arising from a share purchase agreement under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold and pay tax in relation to the benefit; or
+- (cb) any benefit arising from a employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold and pay tax in relation to the benefit; or
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
@@ -642,6 +642,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(ab): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(cb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 228(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 11(1)(cb): amended (with effect on 29 September 2018), on 23 March 2020, by [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(g): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 11(1)(h): added, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -13626,6 +13627,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932)
 
 [Accident Compensation Amendment Act 2019](../2019/10-accident-compensation-amendment-act-2019.md#LMS31080) (2019 No 10)
 
