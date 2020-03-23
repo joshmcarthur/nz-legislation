@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 20 December 1994
 
@@ -613,7 +613,7 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **policyholder net loss**, in [section 112](#DLM354945) of this Act, has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**pre-populated account**, for an individual and a tax year, is defined in [section 22D(5)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 4A](#DLM350116), [80KM](#DLM1264704), and [106](#DLM354673), and [section CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007
+**pre-populated account**, for an individual and a tax year, is defined in [section 22D(5)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 4A](#DLM350116) and [106](#DLM354673), and [section CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007
 
 **prescribed** means prescribed by regulations under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or by the Commissioner
 
@@ -1252,6 +1252,7 @@ under the tax law
 - Section 3(1) **policyholder net loss**: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **policyholder net loss**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **pre-populated account**: inserted, on 1 April 2019, by [section 5(43)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **pre-populated account**: amended, on 23 March 2020, by [section 192(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 3(1) **prescribed**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **primary employment earnings**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **private domestic worker**: inserted, on 18 March 2019, by [section 5(44)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -3950,7 +3951,7 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (kd) if the person is an approved research provider, the following matters:
   - (i) ongoing compliance with [section 124ZH(4)](#LMS200914); and
   - (ii) amounts derived and incurred by the person performing research and development activities on behalf of other persons; and
-- (ke) the transfer under section 169B of an amount of an employee's payroll donation to the recipient of the donation; and
+- (ke) the transfer under [section 124ZG](#DLM2687906) of an amount of an employee's payroll donation to the recipient of the donation; and
 - (l) every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (lc) the person’s compliance with [Part 11B](#DLM6191600); and
@@ -4078,7 +4079,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(kc): amended, on 1 April 2019, by [section 26(3)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110339) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)(kd): replaced, on 1 April 2019, by [section 26(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110339) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by [section 605(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(ke): amended, on 1 April 2019, by [section 15(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55320) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22(2)(ke): amended (with effect on 1 April 2019), on 23 March 2020, by [section 193](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217882) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(2)(l): amended (with effect on 1 April 2008), on 2 November 2012, by [section 171(1)(d)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)(l): amended, on 1 April 2008, by [section 17](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107180) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4122,7 +4123,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 #### 22AA Records to be kept by employers and PAYE intermediaries
 
-(1) An employer who makes a PAYE income payment to an employee must keep proper records in English relating to the payment, the amount of tax withheld for the payment, and the other items of information set out in [schedule 3](#LMS195576), table 1, as required under this Act, the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), or the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
+(1) An employer who makes a PAYE income payment to an employee must keep proper records in English or te reo Maori relating to the payment, the amount of tax withheld for the payment, and the other items of information set out in [schedule 3](#LMS195576), table 1, as required under this Act, the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), or the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
 
 (2) A person acting as a PAYE intermediary for an employer must keep proper records relating to their activity as a PAYE intermediary in relation to an employee of the employer.
 
@@ -4131,11 +4132,13 @@ and shall retain all such records for a period of at least 7 years after the end
 - (a) the Commissioner has notified the employer or PAYE intermediary that retention is not required; or
 - (b) the employer or PAYE intermediary has delivered the records to the Commissioner as required by this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(4) On application by the person, the Commissioner may authorise the keeping of records under this section in a language other than English.
+(4) On application by the person, the Commissioner may authorise the keeping of records under this section in a language other than English or te reo Maori.
 
 <details><summary>Amendment history</summary>
 
 - Section 22AA: inserted, on 1 April 2019, by [section 272](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175661) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 22AA(1): amended (with effect on 26 June 2019), on 23 March 2020, by [section 194(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS225731) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22AA(4): amended (with effect on 26 June 2019), on 23 March 2020, by [section 194(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS225731) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4321,7 +4324,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Meaning of pre-populated account**
 
-(5) For the purposes of this subpart, and [sections 4A](#DLM350116), [80KM](#DLM1264704), [106](#DLM354673), and [CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
+(5) For the purposes of this subpart, and [sections 4A](#DLM350116), [106](#DLM354673), and [CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
 
 - (a) provided by the Commissioner for the tax year; and
 - (b) containing the income information held by the Commissioner, including any income information provided by the individual, quantifying—
@@ -4335,6 +4338,7 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 22D: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22D(5): amended, on 23 March 2020, by [section 197(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4452,7 +4456,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Pre-populated accounts: other individuals**
 
-(2) An individual other than a qualifying individual may, at any time before the date set out in subsection (4),—
+(2) An individual other than a qualifying individual may—
 
 - (a) adjust their pre-populated account for the tax year by providing the income information required under [section 22F(1)](#LMS191592) in relation to their other income; and
 - (b) correct any errors in their reportable income information; and
@@ -4467,7 +4471,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Due dates**
 
-(4) The date referred to in subsection (2) is—
+(4) The adjustment, correction, or confirmation is due to be made by—
 
 - (a) 7 July in the following tax year, as set out in [section 37(1)](#DLM351161):
 - (b) for an individual who has, under [section 37(3) to (5)](#DLM351161), an extension of time to file a return of income, by the later date in the next tax year.
@@ -4475,6 +4479,8 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 22H: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22H(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 198(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275104) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22H(4): amended (with effect on 1 April 2019), on 23 March 2020, by [section 198(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275104) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -7135,7 +7141,7 @@ unadjusted business net × year days ÷ income year days.
 
 (4) Whether or not the person derived income in the tax year and despite the application of [Part 3](#DLM350180), [subpart 3A](#LMS179474), the person must furnish to the Commissioner a return for the tax year, in the form prescribed by the Commissioner, providing—
 
-- (a) details of each family assistance credit paid to the person in the tax year; and
+- (a) *\[Repealed\]*
 - (b) the information relevant to the calculation of the person's family scheme income for the tax year; and
 - (c) other information required by the Commissioner.
 
@@ -7166,6 +7172,7 @@ unadjusted business net × year days ÷ income year days.
 - Section 41(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41(4): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(4): amended, on 1 April 2019, by [section 38(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55361) (and see [section 38(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55361) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41(4)(a): repealed, on 23 March 2020, by [section 204](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260395) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 41(5): repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(6): amended, on 1 July 2018, by [section 27(5)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -8993,9 +9000,12 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 (7) The Commissioner must notify the person of the intention to decline the application before the application is declined.
 
+(8) The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 68CB: inserted, on 1 April 2019, by [section 30](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110348) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(8): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 205(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254812) (and see [section 205(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254812) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -10084,26 +10094,13 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 #### 80KM Summary of instalments paid
 
-(1) This section applies when the Commissioner pays to a person instalments of the tax credit shown in the notice of entitlement given to the person.
-
-(2) The Commissioner must give the person—
-
-- (a) a summary showing the total of all the tax credits paid by instalments under the person’s notice of entitlement for the tax year; and
-- (b) any other information prescribed by the Commissioner.
-
-(3) The Commissioner must provide the summary—
-
-- (a) for a non-filing taxpayer, on or before 20 May next following the last day of the tax year in which the payment is made; and
-- (b) for a filing taxpayer, on the date that the Commissioner provides a pre-populated account for the person under [section 22E](#LMS191591) for the tax year in which the payment is made.
-
-2004 No 35 [s KD 7(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 80KM: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KM(3)(b): amended, on 1 April 2019, by [section 47](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55368) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 80KM: repealed, on 23 March 2020, by [section 210](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260347) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Payments of tax credit by chief executive
 
@@ -10905,6 +10902,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (k) the assessment corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer, and, at the time the Commissioner makes the assessment, the Commissioner has made, or is able to make, an assessment for that other taxpayer for the correct amount of tax payable by that other taxpayer; or
 - (ka) the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under [section 42B](#DLM3632508), and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 - (l) the assessment results from an amendment made under [section 22G(6)](#LMS191593); or
+- (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under [section 22H](#LMS191594); or
 - (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
 - (m) the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
@@ -10924,6 +10922,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(k): amended, on 7 October 1998 (applying to assessments made or deemed to be made on or after 1 April 1999), by [section 25(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431974) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(ka): inserted, on 1 April 2011, by [section 152](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425828) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89C(l): replaced, on 1 April 2019, by [section 51](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55371) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 211](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275146) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -13444,22 +13443,29 @@ Anything that does not contain these statements is not a private ruling.
 
 (2A) A status ruling on a withdrawn private ruling does not apply on and after the date specified in the notice of withdrawal.
 
-(3) If the Commissioner withdraws a private ruling—
+(3) If the Commissioner withdraws a private ruling in relation to an arrangement—
 
 - (a) the ruling does not apply if the arrangement was entered into after the date of withdrawal; but
 - (b) the ruling continues to apply, for the remainder of the period or tax year specified in the ruling, if the arrangement was entered into before the date of withdrawal; and
 - (c) a status ruling that has been made on the private ruling continues to apply, for the remainder of the period or tax year specified in the private ruling, if the arrangement was entered into before the date of withdrawal.
+
+(4) If the Commissioner withdraws a private ruling on the status of a person, item, or matter under [section 91CB](#LMS184056) otherwise than in relation to an arrangement—
+
+- (a) the ruling continues to apply for the remainder of the period or tax year specified in the ruling; and
+- (b) a status ruling that has been made on the private ruling continues to apply, for the remainder of the period or tax year specified in the ruling.
 
 <details><summary>Amendment history</summary>
 
 - Section 91EI: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EI(1): amended, on 2 June 2016, by [section 148](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516198) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EI(2A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EI(3): amended (with effect on 18 March 2019), on 23 March 2020, by [section 212(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217885) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91EI(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EI(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EI(4): inserted (with effect on 18 March 2019), on 23 March 2020, by [section 212(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217885) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -13660,6 +13666,27 @@ Before the Commissioner makes a short-process ruling, the Commissioner must give
 <details><summary>Amendment history</summary>
 
 - Section 91ES: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS330261"></a>
+
+#### 91ESB Withdrawal of a short-process ruling
+
+(1) The Commissioner may at any time withdraw a short-process ruling by notifying the person to whom the ruling applies that the ruling has been withdrawn.
+
+(2) The short-process ruling is withdrawn from the date stated in the notice of withdrawal. That date may not be earlier than the date on which the person could reasonably be expected to receive the notice of withdrawal.
+
+(3) If the Commissioner withdraws a short-process ruling in relation to an arrangement—
+
+- (a) the ruling does not apply if the arrangement was entered into after the date of withdrawal; but
+- (b) the ruling continues to apply, for the remainder of the period or tax year stated in the ruling, if the arrangement was entered into before the date of withdrawal.
+
+(4) If the Commissioner withdraws a short-process ruling on the status of a person, item, or matter under [section 91CB](#LMS184056) otherwise than in relation to an arrangement the ruling continues to apply for the remainder of the period or tax year stated in the ruling.
+
+<details><summary>Amendment history</summary>
+
+- Section 91ESB: inserted, on 23 March 2020, by [section 213(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217887) (and see [section 213(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217887) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -13980,11 +14007,16 @@ Anything that does not contain these statements is not a product ruling.
 
 (3A) A status ruling on a withdrawn product ruling does not apply on and after the date specified in the notice of withdrawal.
 
-(4) If the Commissioner withdraws a product ruling—
+(4) If the Commissioner withdraws a product ruling in relation to an arrangement—
 
 - (a) the ruling does not apply to an arrangement entered into after the date of withdrawal; but
 - (b) the ruling continues to apply, for the remainder of the period or tax year specified in the ruling, to any arrangement to which it previously applied that was entered into before the date of withdrawal; and
 - (c) a status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the product ruling, if the arrangement to which it previously applied was entered into before the date of withdrawal.
+
+(4B) If the Commissioner withdraws a product ruling on the status of an item or matter under [section 91CB](#LMS184056) otherwise than in relation to an arrangement—
+
+- (a) the ruling continues to apply for the remainder of the period or tax year specified in the ruling; and
+- (b) a status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the ruling.
 
 (5) A notice of withdrawal must specify—
 
@@ -14006,11 +14038,13 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91FJ(2): amended, on 7 September 2010, by [section 167](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546418) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FJ(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4): amended (with effect on 18 March 2019), on 23 March 2020, by [section 214(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217888) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(4B): inserted (with effect on 18 March 2019), on 23 March 2020, by [section 214(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217888) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(c): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(5)(ca): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -14933,7 +14967,7 @@ Any assessment or determination made by the Commissioner for the purposes of any
 
 (1B) Tax assessed under subsection (1A) in relation to an individual is payable by the individual unless the individual disputes the assessment and complies with the requirements of [section 89D](#DLM353160).
 
-(1C) Subsection (1A) applies if the individual to whom [Part 3](#DLM350180), [subpart 3B](#LMS191574) applies considers an error has arisen in a pre-populated or final account but does not notify the Commissioner of the reasons why the individual does not consider the account correct or provide the information necessary to correct the account.
+(1C) *\[Repealed\]*
 
 (1D) If a person who is required to provide a GST tax return for a GST return period does not provide a GST tax return for the return period, or provides a GST tax return with which the Commissioner is not satisfied, the Commissioner may make an assessment of the GST payable by the person for the return period.
 
@@ -14949,7 +14983,7 @@ Any assessment or determination made by the Commissioner for the purposes of any
 - Section 106(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 106(1A): replaced, on 1 April 2019, by [section 71(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) (and see [section 71(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 106(1B): replaced, on 1 April 2019, by [section 71(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) (and see [section 71(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 106(1C): replaced, on 1 April 2019, by [section 71(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) (and see [section 71(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55405) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 106(1C): repealed, on 23 March 2020, by [section 215](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321776) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 106(1D): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 106(1E): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
@@ -15022,7 +15056,7 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 
 (1D) For the purposes of the time bar in subsection (1C)(b), a taxpayer who furnishes a statement referred to in subsection (1C)(a)(ii) is treated as having met the requirements for furnishing a tax return for non-resident withholding tax.
 
-(1E) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year.
+(1E) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account a notice of proposed adjustment initiated by a taxpayer in accordance with [section 113E](#LMS200829).
 
 (2) If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
@@ -15061,6 +15095,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Section 108(1C)(b): amended, on 1 April 2019, by [section 72(2)(e)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) (and see [section 72(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by [section 335](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832888) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(1E): inserted, on 1 April 2019, by [section 32(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110351) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 108(1E): amended (with effect on 1 April 2019), on 23 March 2020, by [section 216(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217889) (and see [section 216(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217889) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -15279,23 +15314,36 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 (1) This section applies for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) when—
 
-- (a) a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains 1 or more errors; and
-- (b) for a single return, the total discrepancy in the assessment that is caused by the error is $1,000 or less.
+- (a) a person—
+  - (i) has made an assessment of income tax or goods and services tax in a return that results in a tax liability for the person; or
+  - (ii) has provided a return that results in a liability for fringe benefit tax for the person; and
+- (b) 1 or more errors in the assessment or return, as applicable, cause a tax discrepancy in the amount of the liability.
 
-(2) This section also applies for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) when a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains an error that, for the person, is not a material error.
+(2) This section does not apply in relation to an assessment or return for an ancillary tax other than fringe benefit tax as described in subsection (1)(a)(ii).
 
-(3) The person may correct the error in the next return that is due after the discovery of the error.
+(3) If the total tax discrepancy amounts to $1,000 or less, the person may make a correction in the next return that is due after the discovery of the error or errors.
 
-(4) For the purposes of subsection (2) and in relation to a single return of a person, an error is not material if the total discrepancy in the assessment is equal to or less than the lower of—
+(3B) If the total tax discrepancy is caused by an error or errors that, for the person, is not a material error or are not material errors, the person may make a correction in the next return that is due after the discovery of the error or errors.
 
-- (a) $10,000 of the person’s annual gross income or output tax, as applicable; and
+(4) For the purposes of subsection (3B) and in relation to a single return of a person, an error is not material if the amount of the total tax discrepancy caused by the error or errors in the assessment is equal to or less than the lower of—
+
+- (a) $10,000; and
 - (b) 2% of the person’s annual gross income or output tax, as applicable.
 
-(5) Subsection (3) does not apply to a person who applies the materiality threshold in subsection (4) in relation to an assessment of their liability for income tax, fringe benefit tax, or goods and services tax if their main purpose in applying the threshold is to delay the payment of tax.
+(5) Subsections (3) and (3B) do not apply to a person who applies the materiality threshold in subsection (4) in relation to an assessment of their liability for income tax or goods and services tax, or return for fringe benefit tax, if their main purpose in applying the threshold is to delay the payment of tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 113A: replaced, on 18 March 2019, by [section 76](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55410) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 113A(1): replaced, on 23 March 2020, by [section 217(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(2): replaced, on 23 March 2020, by [section 217(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(3): replaced, on 23 March 2020, by [section 217(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(3B): inserted, on 23 March 2020, by [section 217(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(4): amended, on 23 March 2020, by [section 217(2)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(4): amended, on 23 March 2020, by [section 217(2)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(4)(a): replaced, on 23 March 2020, by [section 217(2)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(5): amended, on 23 March 2020, by [section 217(3)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 113A(5): amended, on 23 March 2020, by [section 217(3)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258337) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -15354,7 +15402,9 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 (1) A person may only—
 
-- (a) issue 1 notice of proposed adjustment in relation to an increase in the amount of a person’s research and development tax credit for a tax year within 1 year after the due date to provide a return of income for the tax year; or
+- (a) issue 1 notice of proposed adjustment in relation to an increase in the amount of a person’s research and development tax credit for a tax year before the earlier of—
+  - (i) 1 year after the due date to provide their return of income for the tax year:
+  - (ii) 4 months after they provide their return of income for the tax year; or
 - (b) make 1 request under [section 113](#DLM354948) in relation to an increase in the amount of a person’s research and development tax credit for a tax year within 1 year after the due date to provide a return of income for the tax year.
 
 (2) A person must not make a request under [section 113](#DLM354948) in relation to research and development tax credits for a tax year unless they have filed a research and development supplementary return under [section 33E](#LMS200698) for the year.
@@ -15362,6 +15412,23 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 <details><summary>Amendment history</summary>
 
 - Section 113E: inserted, on 1 April 2019, by [section 34](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110354) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 113E(1)(a): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 218(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217890) (and see [section 218(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217890) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS330316"></a>
+
+#### 113F Amended assessments: election under section HC 33 to satisfy trustee liability
+
+(1) This section applies when a person chooses under [section HC 33](../2007/97-income-tax-act-2007.md#DLM1517356) of the Income Tax Act 2007 to satisfy the income tax liability of the trustee of a trust and the election applies to an income year (the **affected year**) ending before the income year in which the person makes the election.
+
+(2) The Commissioner may from time to time and at any time make an assessment or reassessment for the trustee and the affected year as a consequence of the election notwithstanding that tax already assessed may have been paid.
+
+(3) The person who makes the election must provide the Commissioner with the information required by the Commissioner for determining the correct assessment for the affected year.
+
+<details><summary>Amendment history</summary>
+
+- Section 113F: inserted, on 23 March 2020, by [section 219](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267666) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -15605,7 +15672,7 @@ Nothing in this Part applies to—
     - (A) the day after the due date for payment of the tax; or
     - (B) where the due date is a new due date or, in the case of GST, a later due date for payment of the tax, the day after the original due date for payment of the tax:
   - (ii) if the Commissioner refunds or applies tax that should be kept and taken into account in satisfying a taxpayer’s tax liability at a due date, the day after the day on which the Commissioner refunds or applies the tax, unless subparagraph (iib) applies to the taxpayer; and
-  - (iib) for a qualifying individual, if the Commissioner refunds, amends the amount of a refund, or applies tax that should be kept and taken into account in satisfying the individual’s tax liability at a due date, the day after the due date for payment of the tax; and
+  - (iib) for a qualifying individual or an individual who is treated as a qualifying individual, if the Commissioner refunds, amends the amount of a refund, or applies tax that should be kept and taken into account in satisfying the individual’s tax liability at a due date, the day after the due date for payment of the tax; and
   - (iii) for a provisional taxpayer to whom [section 120KE(7)](#DLM355315) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 - (b) for overpaid tax, other than a GST refund provided by [section 19C(8)](../1985/141-goods-and-services-tax-act-1985.md#DLM83461) or [20(5)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985, or FBT for the final quarter of a tax year, means the later of the following days—
   - (i) if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
@@ -15663,6 +15730,7 @@ Nothing in this Part applies to—
 - Section 120C: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120C(1) **date interest starts** paragraph (a)(ii): replaced, on 1 April 2019, by [section 77(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) (and see [section 77(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iib): inserted, on 1 April 2019, by [section 77(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) (and see [section 77(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120C(1) **date interest starts** paragraph (a)(iib): amended (with effect on 1 April 2019), on 23 March 2020, by [section 220(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) (and see [section 220(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) **date interest starts** paragraph (b): amended (with effect on 5 February 2017), on 21 February 2017, by [section 113(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912651) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -15898,7 +15966,7 @@ The Governor-General may from time to time, by Order in Council,—
 - (a) in a tax year other than a transitional year:
 - (b) to a provisional taxpayer who is not a new provisional taxpayer.
 
-(2) A provisional taxpayer's residual income tax is due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007.
+(2) A provisional taxpayer's residual income tax is due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007, but using only the current year residual income tax for the item **residual income tax** in [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824).
 
 (2B) Despite subsection (2), a provisional taxpayer’s residual income tax is due and payable in 3 instalments, on the dates of instalments B, D, and F for their corresponding income year, if [section RC 13(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519839) or [RC 14(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519841) of the Income Tax Act 2007 applies to the taxpayer.
 
@@ -15912,7 +15980,7 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Section 120KB: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KB(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KB(2): amended (with effect on 1 April 2017), on 23 March 2020, by [section 221(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217891) (and see [section 221(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217891) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120KB(2B): inserted (with effect on 1 October 2007), on 18 March 2019, by [section 79(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55414) (and see [section 79(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55414) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(4): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 114(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912653) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -15940,16 +16008,19 @@ The Governor-General may from time to time, by Order in Council,—
 
 (3) If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2) and (2B)](#DLM355312) of this Act,—
 
-- (a) the person’s residual income tax is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for an instalment; and
-- (b) the amount of unpaid tax that a person has in relation to an instalment is equal to the lesser of the following amounts, treating a negative amount as zero:
+- (a) the person’s residual income tax is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for those instalments; and
+- (b) the amount of unpaid tax that a person has in relation to each of those instalments is equal to the lesser of the following amounts, treating a negative amount as zero:
   - (i) 1 divided by the number of instalment dates for the tax year, multiplied by their residual income tax, minus the amount paid in relation to the instalment:
-  - (ii) the amount they are liable to pay in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007 in relation to the instalment date minus the amount paid in relation to the instalment date.
+  - (ii) the amount they are liable to pay in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007 in relation to the instalment date minus the amount paid in relation to the instalment date; and
+- (c) the amount of unpaid tax that a person has in relation to the final instalment is equal to the amount given by [section 120KB(2)](#DLM355312) less the total amount paid for earlier instalments in the tax year. A negative amount is overpaid tax on the final instalment.
+
+(3B) For a person who uses the standard method, use of money interest and penalties for provisional tax under [Parts 7](#DLM354985) and [9](#DLM356110) are calculated using the lowest of the amounts under [sections RC 5(2) and (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, for instalment dates prior to the date that the taxpayer provides a return of income for the year before the current income year.
 
 (4) In this Part,—
 
 - (a) **interest concession provisional taxpayer** means a person that is liable to pay provisional tax for an income year if—
   - (i) the person uses 1 of the standard methods described in [section RC 5(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 for the tax year:
-  - (ii) the person uses the estimation method described in [section RC 5(5)](../2007/97-income-tax-act-2007.md#DLM1519810) of that Act but their payments of provisional tax on or before the instalment dates for the tax year, other than the last 1, are not under the estimation method and are equal to the amounts given by [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, using [section RC 10(3)(a)(i) or (ii)](../2007/97-income-tax-act-2007.md#DLM1519824) as applicable, for those relevant instalments:
+  - (ii) *\[Repealed\]*
 - (b) **provisional tax interest avoidance arrangement** means an arrangement involving the manipulation of 1 or more amounts of residual income tax, including a zero amount of residual income tax, with the purpose or effect of defeating the intent and application of this Part:
 - (c) **provisional tax associate** means, for a person (**person A**),—
   - (i) if person A is a company, another company in the same wholly-owned group of companies as person A:
@@ -15961,6 +16032,12 @@ The Governor-General may from time to time, by Order in Council,—
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) (and see [section 80(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120KBB(3)(a): amended (with effect on 1 April 2017), on 23 March 2020, by [section 222(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)(b): amended (with effect on 1 April 2017), on 23 March 2020, by [section 222(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)(b)(ii): amended (with effect on 1 April 2017), on 23 March 2020, by [section 222(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)(c): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 222(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3B): inserted (with effect on 1 April 2018), on 23 March 2020, by [section 222(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- section 120KBB(4)(a)(ii): repealed (with effect on 1 April 2019), on 23 March 2020, by [section 222(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120KBB(4)(c)(iii): amended (with effect on 1 April 2017 and applying for the 2017–18 and later income years), on 29 March 2018, by [section 345(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12380) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -16168,26 +16245,35 @@ Estimation instalments: interest calculated on unpaid tax of:
 
 </details>
 
+<a id="LMS328795"></a>
+
+#### 120KF Tolerance for provisional tax instalments
+
+Despite a provisional taxpayer underpaying an instalment by $20 or less, the provisional taxpayer is treated as paying the instalment in full for the purposes of [section 120KE](#DLM355315).
+
+<details><summary>Amendment history</summary>
+
+- Section 120KF: inserted (with effect on 1 April 2017), on 23 March 2020, by [section 223(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264855) (and see [section 223(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264855) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM355316"></a>
 
 #### 120L Meaning of unpaid tax and overpaid tax for provisional tax purposes
 
 (1) For the purposes of determining amounts of unpaid tax and overpaid tax in respect of instalment dates for a tax year, a taxpayer's residual income tax is to be calculated in accordance with the definition of that term in [section 120KB(4)](#DLM355312).
 
-(2) If the taxpayer makes a payment in relation to provisional tax before the due date for instalment F, the Commissioner must apply the payment towards the provisional tax that is due on an instalment date that—
+(2) If a taxpayer makes a payment, the Commissioner must apply the payment towards the provisional tax that is due on the earliest instalment date on which there is an unpaid amount, and then in order from earliest to latest.
 
-- (a) is specified by the taxpayer, if the taxpayer specifies an instalment; or
-- (b) the Commissioner considers the payment relates to, if the taxpayer does not specify an instalment.
-
-(3) Subsection (2) does not apply for provisional tax payable for the AIM method under [section RC 9(4B)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 120L: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120L(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 244(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370430) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120L(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 120L(2): replaced, on 1 April 2019, by [section 81(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145068) (and see [section 81(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145068) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 120L(3): replaced, on 1 April 2019, by [section 81(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145068) (and see [section 81(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145068) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120L(2): replaced (with effect on 1 April 2018), on 23 March 2020, by [section 224(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) (and see [section 224(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120L(3): repealed (with effect on 1 April 2018), on 23 March 2020, by [section 224(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) (and see [section 224(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -16195,24 +16281,13 @@ Estimation instalments: interest calculated on unpaid tax of:
 
 #### 120LB Meaning of unpaid tax and overpaid tax for certain transferees under AIM method
 
-(1) This section applies for the purposes of [section RC 35B](../2007/97-income-tax-act-2007.md#LMS43935) of the Income Tax Act 2007 when a provisional taxpayer who uses the AIM method to calculate and pay a provisional tax liability asks the Commissioner to transfer an overpayment of provisional tax to a shareholder who is an employee of the taxpayer.
-
-(2) For the purposes of determining an amount of unpaid tax, overpaid tax, or interest under a provision of this Part—
-
-- (a) the total amount transferred to the person for the tax year under [section RC 35B(2)](../2007/97-income-tax-act-2007.md#LMS43935) is pro-rated against all their instalments for the tax year:
-- (b) for an amount of unpaid tax or overpaid tax for an instalment, the pro-rated amount referred to in paragraph (a) is subtracted from the underpaid amount or added to the overpaid amount, as applicable:
-- (c) to the extent to which paragraph (b) does not apply for the pro-rated amount, the amount is overpaid tax for the instalment.
-
-(3) Subsection (2) does not apply to a person to whom [section 120KBB(2)](#DLM7227374) applies. In these circumstances,—
-
-- (a) for an amount of unpaid tax or overpaid tax for the last instalment for the tax year, the total amount transferred to the person is subtracted from the underpaid amount or added to the overpaid amount, as applicable, under that section:
-- (b) to the extent to which paragraph (a) does not apply in relation to the total amount transferred, the amount is overpaid tax under [section 120KBB(2)](#DLM7227374) for the last instalment.
-
 <details><summary>Amendment history</summary>
 
-- Section 120LB: inserted, on 1 April 2018, by [section 348](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12384) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 120LB: repealed (with effect on 1 April 2019), on 23 March 2020, by [section 225(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262053) (and see [section 225(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262053) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM355320"></a>
 
@@ -16874,20 +16949,28 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 
 (6) For the purposes of subsection (2) or (3), the Commissioner must—
 
-- (a) notify the person of the reasons for the exercise of the discretion:
-- (b) consider any arguments against the exercise of the discretion that are provided within 30 days from the date of the notice or, if appropriate in the circumstances, a later date set by the Commissioner.
+- (a) notify the person of the Commissioner’s intention to exercise the discretion:
+- (b) consider any arguments against the Commissioner’s intention to exercise the discretion that are provided within 30 days from the date of the notice or, if appropriate in the circumstances, a later date set by the Commissioner.
 
-**Notification exceptions**
+**Integrity concerns**
 
-(7) The requirement to notify a person under subsection (5)(a) or (6)(a) may be disregarded if the Commissioner considers it necessary in the circumstances to protect the integrity of the tax system.
+(7) The procedural requirements set out in subsection (6) may be disregarded if the Commissioner considers it necessary in the circumstances to protect the integrity of the tax system. However, for the purposes of subsections (2) and (3), the Commissioner must notify the person that, as applicable,—
+
+- (a) they have been removed from the list of tax agents:
+- (b) their status has been disallowed as a representative or nominated person.
 
 **Effective date**
 
-(8) The Commissioner must notify a person on taking an action described in subsection (5) or (6). The removal, refusal, or disallowance, as applicable, takes effect on the date of the notice.
+(8) Having considered any arguments provided under subsection (6)(b), the Commissioner must notify a person on taking an action to remove or disallow the status of tax agent, representative, or nominated person. The removal or disallowance, as applicable, takes effect on the date of the notice. However, if the Commissioner disregards the requirement to notify the person for the reason set out in subsection (7), the effective date is the date of the notification under that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Section 124G: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124G(6)(a): amended, on 23 March 2020, by [section 226(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124G(6)(b): amended, on 23 March 2020, by [section 226(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124G(7) heading: replaced, on 23 March 2020, by [section 226(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124G(7): replaced, on 23 March 2020, by [section 226(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124G(8): replaced, on 23 March 2020, by [section 226(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -17515,10 +17598,10 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 
 (4) The Commissioner may only approve a person if, in the opinion of the Commissioner, the person—
 
-- (a) is capable of performing research and development activities on behalf of other persons; and
-- (b) has in New Zealand the facilities needed to perform research and development activities; and
-- (c) is available to perform research and development activities on behalf of other persons not associated with them; and
-- (d) performs or will perform research and development activities on behalf of other persons for market value consideration.
+- (a) is capable of performing core research and development activities on behalf of other persons; and
+- (b) has in New Zealand the facilities needed to perform core research and development activities; and
+- (c) is available to perform core research and development activities on behalf of other persons not associated with them; and
+- (d) performs or will perform core research and development activities on behalf of other persons for market value consideration.
 
 (5) A person may apply for approval as an approved research provider by providing information to the Commissioner in the prescribed form. They may also apply for a revocation of approval.
 
@@ -17529,6 +17612,10 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 <details><summary>Amendment history</summary>
 
 - Section 124ZH: inserted, on 1 April 2019, by [section 25](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110338) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 124ZH(4)(a): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)(b): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)(c): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)(d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -18193,7 +18280,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
   - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 18K](#DLM353134), [33](#DLM351027), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
-  - (iv) any of sections [17F](#LMS181087), [17G](#LMS181090), [18I](#LMS181159), [21B to 23](#DLM5966518), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii) and (3)](#DLM353314), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [124ZH](#LMS200914), [Part 7B](#LMS184701), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
+  - (iv) any of sections [17F](#LMS181087), [17G](#LMS181090), [18I](#LMS181159), [21B to 23](#DLM5966518), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [68CB](#LMS200910), [68CC](#LMS200911), and [68CD](#LMS200912), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii) and (3)](#DLM353314), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [124ZH](#LMS200914), [Part 7B](#LMS184701), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
 
@@ -18217,6 +18304,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Section 138E(1)(e)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)(e)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 87(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 138E(1)(e)(iv): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 225(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138E(1)(e)(iv): amended (with effect on 1 April 2019), on 23 March 2020, by [section 229(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217895) (and see [section 229(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217895) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 138E(1)(e)(iv): amended, on 1 April 2019, by [section 35](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110355) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 138E(1)(e)(iv): amended, on 1 April 2019, by [section 93(2)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55435) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 138E(1)(e)(iv): amended, on 1 April 2019, by [section 93(2)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55435) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -18827,7 +18915,7 @@ The purposes of this Part are—
   - (ii) its collection date, described in [section 142A(6)](#DLM356659), if the amount has a new due date set under section 142A(5):
 - (a) the term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
 - (b) the unpaid tax is deemed to be the last part of any tax to pay that a taxpayer pays:
-- (bb) for a person that [section 120KBB](#DLM7227374) applies to, the term **unpaid tax** includes, for a failure to pay 1 or both of the first 2 instalments of provisional tax on the relevant instalment dates for the tax year, the amount of unpaid tax given by section 120KBB(3) for the date:
+- (bb) for a person that [section 120KBB](#DLM7227374) applies to, the term **unpaid tax** includes, for a failure to pay 1 or more of any of the instalments of provisional tax other than the final instalment on the relevant instalment dates for the tax year, the amount of unpaid tax given by section 120KBB(3) for the date:
 - (c) the term **unpaid tax** includes an amount of tax that must be withheld or deducted and paid to the Commissioner under a tax law but does not include a late payment penalty or a shortfall penalty imposed under [section 141ED](#DLM1191236).
 
 <details><summary>Amendment history</summary>
@@ -18864,6 +18952,7 @@ The purposes of this Part are—
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(7)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(6)(aa): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 119(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912661) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(6)(bb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 120(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(6)(bb): amended (with effect on 1 April 2017), on 23 March 2020, by [section 230(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217896) (and see [section 230(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217896) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 139B(6)(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 672(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -18916,7 +19005,9 @@ The purposes of this Part are—
 - (a) the date that is 30 days after the date on which the Commissioner gives notice of the reassessment, if the Commissioner does not set a date under paragraph (b); or
 - (b) a date set by the Commissioner that is later than the date referred to in paragraph (a).
 
-(1D) Despite subsection (1), for a person that [section 120KBB](#DLM7227374) applies to, the only amount of unpaid tax for a failed instalment described in section 120KBB(3) is the amount of unpaid tax given by section 120KBB(3)(b) for the date.
+(1D) Despite subsection (1), for a person that [section 120KBB](#DLM7227374) applies to, the only amount of unpaid tax for a failed instalment described in section 120KBB(3) is the amount of unpaid tax given by section 120KBB(3)(b) for the date. Subsection (1E) applies to the final instalment.
+
+(1E) Despite subsection (1), for a person that [section 120KBB](#DLM7227374) applies to, the only amount of unpaid tax for a failed instalment that is the final instalment is the amount of unpaid tax that would be given by section 120KBB(3)(b) if that section applied to the final instalment.
 
 (2) In subsection (1)—
 
@@ -18948,6 +19039,8 @@ The purposes of this Part are—
 - Section 139C(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(1C): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(1D): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 122(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912664) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139C(1D): amended (with effect on 1 April 2017), on 23 March 2020, by [section 231(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217897) (and see [section 231(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217897) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 139C(1E): inserted (with effect on 1 April 2017), on 23 March 2020, by [section 231(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217897) (and see [section 231(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217897) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 139C(2) **provisional tax paid** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) **provisional tax paid** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) **provisional tax payable** paragraph (a): replaced, on 10 October 2000 (applying to 1998–99 and subsequent income years), by [section 73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -19885,20 +19978,13 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 141JA Application of Part 9 to non-filing taxpayers
 
-[Part 9](#DLM356110) does not apply to a person who is a non-filing taxpayer for a tax year if the person—
-
-- (a) is an employee to whom [section RD 4(4)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 applies in the year; and
-- (b) is required to provide information under [Part 3](#DLM350180), [subpart 3B](#LMS191574) on their other income, and the Commissioner considers that the information is likely to be correct.
-
 <details><summary>Amendment history</summary>
 
-- Section 141JA: inserted, on 27 March 2001 (applying to 1999–2000 and subsequent income years), by [section 53(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86451) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 141JA: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 141JA(a): amended, on 1 April 2019, by [section 356](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12385) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 141JA(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141JA(b): replaced, on 1 April 2019, by [section 98(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55439) (and see [section 98(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55439) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 141JA: repealed (with effect on 1 April 2019), on 23 March 2020, by [section 232](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275148) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM356623"></a>
 
@@ -20408,7 +20494,8 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (f) knowingly issues 2 tax invoices (as defined in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) in respect of the same taxable supply; or
 - (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by [section 24BAB(3)](../1985/141-goods-and-services-tax-act-1985.md#LMS289896) of the Goods and Services Tax Act 1985; or
 - (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by [section 24BAC](../1985/141-goods-and-services-tax-act-1985.md#LMS289940) of the Goods and Services Tax Act 1985; or
-- (g) in relation to a recipient of a supply of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person.
+- (g) in relation to a recipient of a supply of distantly taxable goods or of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person; or
+- (h) in relation to an underlying supplier, of a supply of distantly taxable goods or remote services by a marketplace, knowingly provides altered, false, or misleading information relating to the country or territory in which the underlying supplier is resident.
 
 (2) No person may be convicted of an offence against subsection (1)(ac) for knowingly failing to provide information, including a self-certification, to another person or against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required to provide the information—
 
@@ -20463,6 +20550,9 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(1)(fb): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 143A(1)(fc): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 143A(1)(g): inserted, on 1 October 2016, by [section 83](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786618) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 143A(1)(g): amended, on 23 March 2020, by [section 234(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245335) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 143A(1)(g): amended, on 23 March 2020, by [section 234(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245335) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 143A(1)(h): inserted, on 23 March 2020, by [section 234(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245335) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(2): amended, on 1 July 2017, by [section 19(2)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(2): amended, on 1 July 2017, by [section 19(2)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -22043,10 +22133,10 @@ In this Part—
 (2B) For the purposes of subsection (2)(a), the applicable date is—
 
 - (a) when the taxpayer files their return before the due date, the earlier of—
-  - (i) the day after the date on which the return is filed:
+  - (i) the day on which the return is filed:
   - (ii) the day after the end of the GST return period in which the refund arose:
 - (b) when the taxpayer files their return on the due date, the day after the end of the GST period in which the refund arose:
-- (c) when the taxpayer files their return after the due date, the day after the date on which the return is filed.
+- (c) when the taxpayer files their return after the due date, the day on which the return is filed.
 
 (3) Despite subsection (2)(b) and (bb),—
 
@@ -22063,6 +22153,8 @@ In this Part—
 - Section 173L(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173L(2B): inserted (applying for taxable periods ending on or after 1 April 2018), on 29 March 2018, by [section 362(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175808) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- section 173L(2B)(a)(i): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- section 173L(2B)(c): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 173L(3): replaced, on 1 April 2019, by [section 102](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145070) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -23266,7 +23358,10 @@ If a double tax agreement exempts from tax any income derived before the date of
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) financial support, as defined in [section 2](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
-- (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act.
+- (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act:
+- (g) unclaimed money under the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422):
+- (h) an amount in an income equalisation account:
+- (i) an amount in an environmental restoration account.
 
 (6) This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
 
@@ -23279,6 +23374,9 @@ If a double tax agreement exempts from tax any income derived before the date of
 - Section 184A(5)(c): repealed, on 27 March 2001 (applying on 27 March 2001), by [section 56(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86455) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 184A(5)(d): repealed, on 22 July 2014, by [section 5(4)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)(f): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 184A(5)(g): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)(h): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)(i): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by [section 75(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
@@ -25489,7 +25587,7 @@ This schedule contains the following parts:
 
 <a id="LMS185607"></a>
 
-#### 3 Tax advisors or persons acting as tax agents
+#### 3 Tax advisors, tax agents, and representatives
 
 (1) Despite [section 18](#DLM350412), the Commissioner may supply information to an approved advisor group about an action or omission—
 
@@ -25506,9 +25604,21 @@ This schedule contains the following parts:
   - (i) is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
   - (ii) in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
+(3) Despite [section 18](#LMS185624), the Commissioner may supply information about a person to an association or group if—
+
+- (a) the person is, or purports to be, a member of the association or group as a person who meets the requirements of [section 124D(2)](#LMS184697); and
+- (b) the members of the association or group are subject to—
+  - (i) a professional code of conduct; and
+  - (ii) a disciplinary process that enforces compliance with the code of conduct; and
+- (c) the information—
+  - (i) is relevant to a decision of the Commissioner disallowing the person’s approval as a representative or refusing to approve the person as a representative:
+  - (ii) in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 3: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 3 heading: replaced, on 23 March 2020, by [section 239(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 7 clause 3(3): inserted, on 23 March 2020, by [section 239(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -26116,20 +26226,6 @@ This schedule contains the following parts:
 
 #### 38 Agencies for research and development
 
-(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
-
-(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 clause 38: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-
-</details>
-
-<a id="LMS185656"></a>
-
-#### 39 Agencies for research and development
-
 (1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), of Callaghan Innovation, of the Ministry of Business, Innovation and Employment, or of a state sector entity responsible for any function related to research and development advice or incentives, information reasonably necessary for that person to perform their work in relation to evaluating (in accordance with [section LY 10](../2007/97-income-tax-act-2007.md#LMS199261) of the Income Tax Act 2007), administering, statistical reporting on, and policy formation for, tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of that Act.
 
 (2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation or of the Ministry of Business, Innovation and Employment, information reasonably necessary for that person to perform their work in relation to offering research and development advice and incentives.
@@ -26138,7 +26234,29 @@ This schedule contains the following parts:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 39: replaced, on 1 April 2019, by [section 37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS168471) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Schedule 7 clause 38: replaced (with effect on 1 April 2019), on 23 March 2020, by [section 239(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS185656"></a>
+
+#### 39 Agencies for Australian wine producer rebate
+
+(1) The purpose of this clause is to facilitate the exchange of information between the Commissioner and the Australian Taxation Office and the New Zealand Customs Service for the purpose of administering the entitlements of New Zealand resident wine producers to Australian wine producer rebates.
+
+(2) [Section 18](#DLM350412) does not prevent the Commissioner providing all information referred to in subclause (3) to a person who is—
+
+- (a) an officer, employee, or agent of the Australian Taxation Office or the New Zealand Customs Service; and
+- (b) authorised to receive the information by the chief executive officer of the Australian Taxation Office or the New Zealand Customs Service.
+
+(3) The information that may be provided under subclause (2) is all information relevant to—
+
+- (a) the claim by a New Zealand resident wine producer for payment of an Australian wine producer rebate in respect of wine produced in New Zealand that is sold in Australia:
+- (b) the approval or verification of the entitlement of a New Zealand resident wine producer to a payment of an Australian wine producer rebate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 39: replaced (with effect on 1 April 2019), on 23 March 2020, by [section 239(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -26553,18 +26671,36 @@ This schedule contains the following parts:
 
 (1) Subject to clause 2, the Commissioner must write off the following amounts under [section 22J](#LMS191597):
 
-- (a) an amount of tax relating to income derived for a tax year by a qualifying individual, is equal to or less than $50:
+- (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $50:
 - (b) an amount of tax relating to reportable income derived for a tax year by an individual solely from—
   - (i) an income-tested benefit:
   - (ii) an education grant:
   - (iii) a payment of New Zealand superannuation:
   - (iv) a veteran’s pension.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1(a): amended (with effect on 1 April 2019), on 23 March 2020, by [section 240](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217903) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="LMS198022"></a>
 
 #### Exclusion
 
 (2) An amount of tax does not qualify for a write off under clause 1(b) if the amount is derived by an individual who has been assessed in the tax year as receiving an entitlement and a tax credit under the family scheme under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
+
+<a id="LMS330532"></a>
+
+#### Small amounts of tax payable
+
+(3) Despite clause 2, the Commissioner may write off an amount of tax under [section 22J](#LMS191597) if the amount is not substantial and represents an underpayment of tax that is attributable to a function or operation of the tax collection rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 **Tax Administration Amendment Act (No 2) 1996**
 
@@ -27523,6 +27659,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 192–240](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463), [266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
