@@ -9,9 +9,9 @@ assent: "2019-03-18"
 
 # Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/5/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/5/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2019
+**Version as at:** 23 March 2020
 
 **Assent:** 18 March 2019
 
@@ -1778,7 +1778,13 @@ Repeal [section 34B](../1994/166-tax-administration-act-1994.md#DLM1189134).
 
 #### 34 Section 36BB amended (Electronic format for details required for tax pooling intermediaries)
 
-In [section 36BB](../1994/166-tax-administration-act-1994.md#DLM351145), replace “sections 15N to 15S” with “sections 124O to 124S and 124ZB”.
+<details><summary>Amendment history</summary>
+
+- Section 34: repealed, on 23 March 2020, by [section 261](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217916) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS55358"></a>
 
@@ -6645,11 +6651,17 @@ Replace [section KD 2AB(1)(a) and (b)](https://github.com/joshmcarthur/nz-legisl
 
 #### 362 Section MD 1 amended (Refund of excess tax)
 
-Replace [section MD 1(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
+Replace [MD 1(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
 
 > - (b) either—
 >   - (i) the amount has arisen on an original assessment; or
 >   - (ii) the amount has arisen on an amended assessment and the 4-year period under section 108(1) of the Tax Administration Act 1994 for amendment of an assessment has not ended.
+
+<details><summary>Amendment history</summary>
+
+- Section 362: amended (with effect on 1 April 2005), on 23 March 2020, by [section 262](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275156) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS145229"></a>
 
@@ -6690,7 +6702,13 @@ Replace [section MD 1(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 >
 > (2) The Commissioner may pay the refund to the person.
 
-(2) Subsection (1) applies for income years from the 2008–09 income year to the 2012–13 income year.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 364(2): repealed (with effect on 18 March 2019), on 23 March 2020, by [section 263](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321779) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 ### Other enactments
 
@@ -6775,11 +6793,17 @@ Replace section KD 2AB(1)(a) and (b) of the Income Tax Act 1994 with:
 
 #### 370 Section MD 1 amended (Refund of excess tax)
 
-Replace section MD 1(b) with:
+Replace [section MD 1(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
 
 > - (b) either—
 >   - (i) the amount has arisen on an original assessment; or
 >   - (ii) the amount has arisen on an amended assessment and the 4-year period under section 108(1) of the Tax Administration Act 1994 for amendment of an assessment has not ended.
+
+<details><summary>Amendment history</summary>
+
+- Section 370: amended (with effect on 1 April 2000), on 23 March 2020, by [section 264](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275163) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS145234"></a>
 
@@ -6849,9 +6873,15 @@ re: section 2(33)
 
 #### 375 Regulation 2 amended (Interpretation)
 
-In [regulation 2](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289908) of the Tax Administration (Binding Rulings) Regulations 1999, insert, in appropriate alphabetical order:
+In [regulation 2](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289908), insert, in appropriate alphabetical order:
 
 > **short-process ruling** means a ruling of the Commissioner under section 91EK of the Act
+
+<details><summary>Amendment history</summary>
+
+- Section 375: amended (with effect on 1 October 2019), on 23 March 2020, by [section 265](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217917) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS55723"></a>
 
@@ -7541,6 +7571,16 @@ In [regulation 6(2)](../../../secondary-legislation/pco-drafted/1999/236-tax-adm
 > #### Exclusion
 >
 > (2) An amount of tax does not qualify for a write off under clause 1(b) if the amount is derived by an individual who has been assessed in the tax year as receiving an entitlement and a tax credit under the family scheme under subparts MA to MG and MZ of the Income Tax Act 2007.
+>
+> #### 3 Small amounts of tax payable
+>
+> Despite clause 2, the Commissioner may write off an amount of tax under section 22J if the amount is not substantial and represents an underpayment of tax that is attributable to a function or operation of the tax collection rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended (with effect on 1 April 2019), on 23 March 2020, by [section 266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS145245"></a>
 
@@ -8064,5 +8104,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 261–266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217916)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 127](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175817), [128](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS176008)
