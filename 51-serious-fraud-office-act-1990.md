@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 23 March 2020
 
 **Assent:** 3 July 1990
 
@@ -65,8 +65,8 @@ In this Act, unless the context otherwise requires,—
 
 **inland revenue offence** means—
 
-- (a) any offence against any Act specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994; and
-- (b) any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
+- (a) any offence against any Act specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994; and
+- (b) any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
 
 **Judge** means any Judge of the High Court or the District Court
 
@@ -96,8 +96,10 @@ but does not include—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **Inland Revenue offence** paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 **Inland Revenue offence** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **inland revenue offence** paragraph (a): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2 **inland revenue offence** paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **inland revenue offence** paragraph (b): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2 **inland revenue offence** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2 **protected information** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -985,6 +987,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
