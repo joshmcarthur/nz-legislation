@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2018-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2018
+**Version as at:** 24 March 2020
 
 David Beattie, Governor-General
 
@@ -1783,6 +1783,18 @@ In this Part, unless the context otherwise requires, **data sheet**, in relation
 <details><summary>Amendment history</summary>
 
 - Regulation 58B: inserted, on 30 January 2015, by [regulation 4](../2015/7-medicines-amendment-regulations-2015.md#DLM6375017) of the Medicines Amendment Regulations 2015 (LI 2015/7).
+
+</details>
+
+<a id="LMS328132"></a>
+
+#### 58C Substances used to terminate pregnancy are medicines
+
+Substances used to terminate a pregnancy are medicines for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58C: inserted, on 24 March 2020, by [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625) of the Abortion Legislation Act 2020 (2020 No 6).
 
 </details>
 
@@ -5434,6 +5446,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Abortion Legislation Act 2020 (2020 No 6): [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625)
 
 [Medicines Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) (LI 2018/179)
 
