@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 24 March 2020
 
 **Assent:** 18 September 2003
 
@@ -1490,6 +1490,30 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 2024-12-06
 
 [Health Practitioners (Protected Quality Assurance Activity—Tū Ora Compass Health) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/300-health-practitioners-protected-quality-assurance-activitytu-ora-compass-health.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2025-09-17
+
+[Health Practitioners (Protected Quality Assurance Activity—Auckland Rescue Helicopter Trust Clinical Governance) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/248-health-practitioners-protected-quality-assurance-activityauckland-rescue.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2025-09-17
+
+[Health Practitioners (Protected Quality Assurance Activity—Taranaki DHB) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/249-health-practitioners-protected-quality-assurance-activitytaranaki-dhb-notice.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2025-09-17
+
+[Health Practitioners (Protected Quality Assurance Activity—Acurity Health Group Limited) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/250-health-practitioners-protected-quality-assurance-activityacurity-health-group.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2025-09-17
+
+[Health Practitioners (Protected Quality Assurance Activity—Australasian College for Emergency Medicine) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/251-health-practitioners-protected-quality-assurance-activityaustralasian-college.md)
 
 Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
@@ -4235,12 +4259,30 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) This section applies whenever—
 
-- (a) a person requests a health practitioner to provide a service (including, without limitation, advice) with respect to contraception, sterilisation, or other reproductive health services; and
-- (b) the health practitioner objects on the ground of conscience to providing the service.
+- (a) a person requests a health practitioner to provide a service (including, without limitation, advice) with respect to contraception, sterilisation, abortion, or other reproductive health services; and
+- (b) the health practitioner has an objection on the ground of conscience to providing the service (a **conscientious objection**).
 
-(2) When this section applies, the health practitioner must inform the person who requests the service that he or she can obtain the service from another health practitioner or from a family planning clinic.
+(2) When this section applies, the health practitioner must tell the person requesting the service at the earliest opportunity—
+
+- (a) of their conscientious objection; and
+- (b) how to access the contact details of another person who is the closest provider of the service requested.
+
+(3) In subsection (2)(b), the **closest provider** is to be determined taking into account—
+
+- (a) the physical distance between the providers; and
+- (b) the date and time that the person has requested the service; and
+- (c) the operating hours of the provider of the service requested.
 
 1995 No 95 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1)(a): amended, on 24 March 2020, by [section 15(1)](../2020/6-abortion-legislation-act-2020.md#LMS237619) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 174(1)(b): replaced, on 24 March 2020, by [section 15(2)](../2020/6-abortion-legislation-act-2020.md#LMS237619) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 174(2): replaced, on 24 March 2020, by [section 15(3)](../2020/6-abortion-legislation-act-2020.md#LMS237619) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 174(3): inserted, on 24 March 2020, by [section 15(3)](../2020/6-abortion-legislation-act-2020.md#LMS237619) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
 
 ### Consequential amendments, repeals, and revocations
 
@@ -6512,6 +6554,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 2](../2020/6-abortion-legislation-act-2020.md#LMS237620)
 
 [Health Practitioners Competence Assurance Amendment Act 2019](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11952) (2019 No 11)
 
