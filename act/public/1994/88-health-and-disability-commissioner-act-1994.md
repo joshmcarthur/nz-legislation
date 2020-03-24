@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2019-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 February 2019
+**Version as at:** 24 March 2020
 
 **Assent:** 20 October 1994
 
@@ -128,9 +128,13 @@ An Act to promote and protect the rights of health consumers and disability serv
   - (vii) diagnostic services; and
 - (b) includes—
   - (i) psychotherapy and counselling services:
-  - (ii) contraception services and advice:
-  - (iii) fertility services:
-  - (iv) sterilisation services
+  - (ii) reproductive health services, including—
+    - (A) contraception services and advice:
+    - (B) fertility services:
+    - (C) sterilisation services:
+    - (D) abortion services
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 
 **health treatment**, to avoid doubt, includes treatment of a person (**A**) that is, or is related to, the taking of human tissue from A for all or any of the following purposes:
 
@@ -175,6 +179,9 @@ An Act to promote and protect the rights of health consumers and disability serv
 - Section 2(1) **health practitioner** paragraph (b): replaced, on 28 February 2019, by [section 148(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) **health professional body**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health registration enactment**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 2(1) **health services** paragraph (b)(ii): replaced, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2(1) **health services** paragraph (b)(iii): repealed, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2(1) **health services** paragraph (b)(iv): repealed, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) **health treatment**: inserted, on 1 November 2008, by [section 90(2)](../2008/28-human-tissue-act-2008.md#DLM1154304) of the Human Tissue Act 2008 (2008 No 28).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **purchaser**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -2043,6 +2050,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 3](../2020/6-abortion-legislation-act-2020.md#LMS237624)
 
 Social Workers Registration Legislation Act 2019 (2019 No 3): [section 148](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719)
 
