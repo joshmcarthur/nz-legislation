@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Goods and Services Tax (Grants and Subsidies) Order 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 24 March 2020
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Inland Revenue Department.
 
-Pursuant to [section 5(6E)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81877) of the Goods and Services Tax Act 1985, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+Pursuant to [section 5(6E)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81877) of the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
 **Order**
 
@@ -119,6 +119,22 @@ The Goods and Services Tax (Non-Taxable Grants or Subsidies) Order 1991 (SR 1991
 
 </details>
 
+- (10) Any payment made by the Ministry of Social Development on behalf of the Crown in relation to wages or other income as a consequence of COVID-19.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10: inserted, on 24 March 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/44-goods-and-services-tax-grants-and-subsidies-amendment-order-2020.md) of the Goods and Services Tax (Grants and Subsidies) Amendment Order 2020 (LI 2020/44).
+
+</details>
+
+- (11) Any payment made by the Ministry of Social Development on behalf of the Crown in relation to leave taken as a consequence of COVID-19.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 11: inserted, on 24 March 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/44-goods-and-services-tax-grants-and-subsidies-amendment-order-2020.md) of the Goods and Services Tax (Grants and Subsidies) Amendment Order 2020 (LI 2020/44).
+
+</details>
+
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -140,6 +156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/44-goods-and-services-tax-grants-and-subsidies-amendment-order-2020.md) (LI 2020/44)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 398](../../../act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832976)
 
