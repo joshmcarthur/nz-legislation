@@ -2,16 +2,16 @@
 title: "Crimes Act 1961"
 work: "act/public/1961/43"
 number: "1961 No 43"
-assent: "1961-10-31"
+assent: "1961-11-01"
 ---
 
 <a id="DLM327381"></a>
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 24 March 2020
 
 **Assent:** 1 November 1961
 
@@ -4192,7 +4192,13 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 1908 No 32 s 194
 
-### Abortion
+### Killing unborn child
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 March 2020, by [section 11](../2020/6-abortion-legislation-act-2020.md#LMS237605) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
 
 <a id="DLM329352"></a>
 
@@ -4200,13 +4206,16 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 (1) Every one is liable to imprisonment for a term not exceeding 14 years who causes the death of any child that has not become a human being in such a manner that he or she would have been guilty of murder if the child had become a human being.
 
-(2) No one is guilty of any offence who before or during the birth of any child causes its death by means employed in good faith for the preservation of the life of the mother.
+(2) Nothing in subsection (1) applies to any person who before or during the birth of any child causes its death by—
+
+- (a) a means employed in good faith to preserve the life of the child’s mother; or
+- (b) providing abortion services in accordance with [section 10](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18169) or [11](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18171) of the Contraception, Sterilisation, and Abortion Act 1977.
 
 1908 No 32 s 220
 
 <details><summary>Amendment history</summary>
 
-- Section 182(2): amended, on 1 July 2013, by [section 7](../2013/27-crimes-amendment-act-2013.md#DLM5189023) of the Crimes Amendment Act 2013 (2013 No 27).
+- Section 182(2): replaced, on 24 March 2020, by [section 12](../2020/6-abortion-legislation-act-2020.md#LMS237606) of the Abortion Legislation Act 2020 (2020 No 6).
 
 </details>
 
@@ -4214,32 +4223,42 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 #### 182A Miscarriage defined
 
-For the purposes of [sections 183 to 187](#DLM329356) the term **miscarriage** means—
+<details><summary>Amendment history</summary>
 
-- (a) the destruction or death of an embryo or fetus after implantation; or
-- (b) the premature expulsion or removal of an embryo or fetus after implantation, otherwise than for the purpose of inducing the birth of a fetus believed to be viable or removing a fetus that has died.
+- Section 182A: repealed, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
+
+*\[Repealed\]*
+
+### Abortion services
 
 <details><summary>Amendment history</summary>
 
-- Section 182A: inserted, on 16 December 1977, by section 3 of the Crimes Amendment Act 1977 (1977 No 113).
+- Heading: inserted, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
 
 </details>
 
 <a id="DLM329356"></a>
 
-#### 183 Procuring abortion by any means
+#### 183 Abortion procured by person other than health practitioner
 
-(1) Every one is liable to imprisonment for a term not exceeding 14 years who, with intent to procure the miscarriage of any woman or girl, whether she is pregnant or not,—
+(1) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 5 years if the person is not a health practitioner and—
 
-- (a) unlawfully administers to or causes to be taken by her any poison or any drug or any noxious thing; or
-- (b) unlawfully uses on her any instrument; or
-- (c) unlawfully uses on her any means other than any means referred to in paragraph (a) or paragraph (b).
+- (a) procures, or attempts to procure, an abortion for a woman; or
+- (b) performs, or attempts to perform, an abortion on a woman.
 
-(2) The woman or girl shall not be charged as a party to an offence against this section.
+(2) The woman is not guilty of an offence under this section.
+
+(3) In this section,—
+
+**abortion** has the meaning given to it by [section 2](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17685) of the Contraception, Sterilisation, and Abortion Act 1977
+
+**health practitioner** has the meaning given to it by [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 183: replaced, on 16 December 1977, by section 4 of the Crimes Amendment Act 1977 (1977 No 113).
+- Section 183: replaced, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
 
 </details>
 
@@ -4271,49 +4290,37 @@ For the purposes of [sections 183 to 187](#DLM329356) the term **miscarriage** m
 
 #### 186 Supplying means of procuring abortion
 
-Every one is liable to imprisonment for a term not exceeding 7 years who unlawfully supplies or procures any poison or any drug or any noxious thing, or any instrument or other thing, whether of a like nature or not, believing that it is intended to be unlawfully used to procure miscarriage.
+<details><summary>Amendment history</summary>
 
-1908 No 32 s 223
+- Section 186: repealed, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM329363"></a>
 
 #### 187 Effectiveness of means used immaterial
 
-The provisions of [section 183 to 186](#DLM329356) shall apply whether or not the poison, drug, thing, instrument, or means administered, taken, used, supplied, or procured was in fact capable of procuring miscarriage.
+<details><summary>Amendment history</summary>
+
+- Section 187: repealed, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM329364"></a>
 
 #### 187A Meaning of unlawfully
 
-(1) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362), any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of not more than 20 weeks' gestation, the person doing the act believes—
-
-- (a) that the continuance of the pregnancy would result in serious danger (not being danger normally attendant upon childbirth) to the life, or to the physical or mental health, of the woman or girl; or
-- (aa) that there is a substantial risk that the child, if born, would be so physically or mentally abnormal as to be seriously handicapped; or
-- (b) that the pregnancy is the result of sexual intercourse between—
-  - (i) a parent and child; or
-  - (ii) a brother and sister, whether of the whole blood or of the half blood; or
-  - (iii) a grandparent and grandchild; or
-- (c) that the pregnancy is the result of sexual intercourse that constitutes an offence against [section 131(1)](#DLM329085); or
-- (d) that the woman or girl is severely subnormal within the meaning of [section 138(2)](#DLM329227).
-
-(2) The following matters, while not in themselves grounds for any act specified in [section 183](#DLM329356) or [section 186](#DLM329362), may be taken into account in determining for the purposes of subsection (1)(a), whether the continuance of the pregnancy would result in serious danger to her life or to her physical or mental health:
-
-- (a) the age of the woman or girl concerned is near the beginning or the end of the usual child-bearing years:
-- (b) the fact (where such is the case) that there are reasonable grounds for believing that the pregnancy is the result of sexual violation.
-
-(3) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362), any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of more than 20 weeks' gestation, the person doing the act believes that the miscarriage is necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health.
-
-(4) Where a medical practitioner, in pursuance of a certificate issued by 2 certifying consultants under [section 33](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18516) of the Contraception, Sterilisation, and Abortion Act 1977, does any act specified in [section 183](#DLM329356) or [section 186](#DLM329362) of this Act, the doing of that act shall not be unlawful for the purposes of the section applicable unless it is proved that, at the time when he or she did that act, he or she did not believe it to be lawful in terms of subsection (1) or subsection (3), as the case may require.
-
 <details><summary>Amendment history</summary>
 
-- Section 187A: inserted, on 16 December 1977, by section 6 of the Crimes Amendment Act 1977 (1977 No 113).
-- Section 187A(1)(a): amended, on 10 July 1978, by section 2(1) of the Crimes Amendment Act 1978 (1978 No 6).
-- Section 187A(1)(aa): inserted, on 10 July 1978, by section 2(2) of the Crimes Amendment Act 1978 (1978 No 6).
-- Section 187A(2)(b): amended, on 1 February 1986, by [section 7(2)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
-- Section 187A(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 187A: repealed, on 24 March 2020, by [section 13](../2020/6-abortion-legislation-act-2020.md#LMS237615) of the Abortion Legislation Act 2020 (2020 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 ### Assaults and injuries to the person
 
@@ -9293,6 +9300,8 @@ Every one who is accessory after the fact to any imprisonable offence, being an 
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM331949"></a>
 
 #### 381 Appeal where no question reserved
@@ -10544,6 +10553,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 1](../2020/6-abortion-legislation-act-2020.md#LMS237616)
+
 [Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) (2019 No 4)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
@@ -10727,8 +10738,6 @@ District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 Crimes Amendment Act 1979 (1979 No 5)
-
-Crimes Amendment Act 1978 (1978 No 6)
 
 Crimes Amendment Act 1977 (1977 No 113)
 
