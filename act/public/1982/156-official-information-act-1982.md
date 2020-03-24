@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 24 March 2020
 
 **Assent:** 17 December 1982
 
@@ -1526,8 +1526,6 @@ As from the close of 30 June 1988—
 
 </details>
 
-Abortion Supervisory Committee
-
 Accreditation Council
 
 Airport companies (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
@@ -1652,6 +1650,7 @@ Winston Churchill Memorial Trust Board
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Abortion Supervisory Committee: repealed, on 24 March 2020, by [section 18(1)](../2020/6-abortion-legislation-act-2020.md#LMS237625) of the Abortion Legislation Act 2020 (2020 No 6).
 - Schedule 1 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Accreditation Council: inserted, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Air New Zealand Limited: repealed, on 12 May 1989, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
@@ -1910,6 +1909,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Abortion Legislation Act 2020 (2020 No 6): [section 18(1)](../2020/6-abortion-legislation-act-2020.md#LMS237625)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 28](../2019/56-statutes-amendment-act-2019.md#LMS59033)
 
