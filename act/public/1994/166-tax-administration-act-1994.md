@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 25 March 2020
 
 **Assent:** 20 December 1994
 
@@ -398,7 +398,10 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (a) any society, institution, association, organisation, trust, or fund specifically named in [Schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393) of the Income Tax Act 2007; or
 - (b) any other person issued with an RWT exemption certificate under [section 32E](#DLM1258114) as a result of an application made claiming the basis for exemption set out in [section 32E(2)(k) or (l)](#DLM1258114), in relation to any tax year in which such person holds the certificate
 
-**government agency**, in [section 6](#DLM350134), includes any department or Crown entity (as those terms are defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) and any public authority (as defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300))
+**government agency**,—
+
+- (a) in [section 6](#DLM350134), includes any department or Crown entity (as those terms are defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) and any public authority (as defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)):
+- (b) is defined in schedule 7, part C, subpart 1, [clause 23B(6)](#LMS335093) for the purposes of that clause
 
 **government screen production payment** means a payment that—
 
@@ -1143,8 +1146,7 @@ under the tax law
 - Section 3(1) **gift-exempt body** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) **government agency**: inserted, on 10 April 1995, by section 3(5) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) **government agency**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **government agency**: replaced (with effect on 17 March 2020), on 25 March 2020, by [section 32](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327223) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section 3(1) **government screen production payment**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 126(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **GST**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(24)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **GST payable**: inserted, on 1 April 2005, by [section 88(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -23016,6 +23018,49 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 </details>
 
+<a id="LMS335091"></a>
+
+#### 183ABAB Remission for taxpayers affected by COVID-19
+
+(1) This section applies for a taxpayer if—
+
+- (a) the taxpayer’s ability to make a payment required by a tax law on or before the due date for the payment is significantly adversely affected by COVID-19; and
+- (b) the due date for the payment is no earlier than 14 February 2020; and
+- (c) the taxpayer is charged with interest under [Part 7](#DLM354985) for failing to make the payment by the due date.
+
+(2) The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the **interest**) on the payment.
+
+(3) The Commissioner may remit the interest if—
+
+- (a) the Commissioner is satisfied that the taxpayer—
+  - (i) asked for the relief as soon as practicable; and
+  - (ii) made the payment as soon as practicable; and
+- (b) no more than 24 months have passed since the date on which this section comes into force.
+
+(4) The time limit imposed by subsection (3)(b) may be extended by Order in Council made—
+
+- (a) on the recommendation of the Minister of Revenue; and
+- (b) within 24 months of the date on which this section comes into force.
+
+(5) An Order in Council (the **order**) made under subsection (4) or this subsection—
+
+- (a) expires, if not renewed under paragraph (b), after—
+  - (i) the period given in the order, if such a period is given; or
+  - (ii) if no such period is given, 6 months after the order comes into force:
+- (b) may be renewed or replaced from time to time by an Order in Council made—
+  - (i) on the recommendation of the Minister of Revenue; and
+  - (ii) before the date on which the order would otherwise expire.
+
+(6) The Minister of Revenue may recommend the making of an Order in Council under subsection (4) or (5) to extend the time limit only if satisfied that the ability of taxpayers to pay tax on time is likely to continue, beyond the expiry of the existing time limit, to be significantly adversely affected by COVID-19.
+
+(7) An Order in Council made under subsection (4) or (5) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 183ABAB: inserted, on 25 March 2020, by [section 33](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327225) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
+
 <a id="DLM358746"></a>
 
 #### 183AB Cancellation of late payment penalties imposed before 1 April 2002
@@ -25938,6 +25983,50 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS335093"></a>
+
+#### 23B Government agencies: COVID-19 response purposes
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner disclosing to a government agency information about a person or entity for the purpose of enabling the government agency to provide or fulfil any duty, obligation, or other thing in relation to any person or entity in connection with COVID-19 (including, without limitation, for the purpose of enabling the government agency to carry out an audit, review, or other enforcement function in relation to COVID-19-related assistance provided to any person or entity).
+
+(2) Despite subclause (1), the Commissioner may disclose the information only if—
+
+- (a) the Commissioner considers that—
+  - (i) the information is readily available; and
+  - (ii) it is reasonable and practicable to disclose the information; and
+  - (iii) it is not undesirable to disclose the information; and
+  - (iv) the information is reasonably necessary for the purpose referred to in subclause (1); and
+- (b) no more than 24 months have passed since the date on which this clause comes into force.
+
+(3) The time limit imposed by subclause (2)(b) may be extended by Order in Council made—
+
+- (a) on the recommendation of the Minister of Revenue; and
+- (b) within 24 months of the date on which this clause comes into force.
+
+(4) An Order in Council (the **order**) made under subclause (3) or this subclause—
+
+- (a) expires, if not renewed under paragraph (b), after—
+  - (i) the period given in the order, if such a period is given; or
+  - (ii) if no such period is given, 6 months after the order comes into force:
+- (b) may be renewed or replaced from time to time by an Order in Council made—
+  - (i) on the recommendation of the Minister of Revenue; and
+  - (ii) before the date on which the order would otherwise expire.
+
+(5) An Order in Council made under subclause (3) or (4) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(6) In this clause, **government agency** means—
+
+- (a) a department named in [schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) the New Zealand Police:
+- (c) the Accident Compensation Corporation:
+- (d) Kāinga Ora–Homes and Communities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by [section 34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327228) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
+
 <a id="LMS185631"></a>
 
 #### 24 New Zealand Customs Service: value of imported goods
@@ -27659,6 +27748,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [sections 32–34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327223)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 192–240](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463), [266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152)
 
