@@ -9,11 +9,19 @@ assent: "2020-03-23"
 
 # Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/5/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/5/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 March 2020
 
 **Assent:** 23 March 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -95,11 +103,17 @@ This Act is the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 20
 
 (34) [Section 274](#LMS274541) comes into force on 31 March 2020.
 
-(35) [Sections 4(1), (2), and (4)](#LMS217722), [5](#LMS264285), [6](#LMS217723), [7](#LMS261273), [8](#LMS264286), [9](#LMS262290), [10(1)](#LMS261231), [11(1)](#LMS261232), [12](#LMS217724), [13(2) and (3)](#LMS217725), [14](#LMS217726), [15](#LMS217727), [16](#LMS217728), [17](#LMS217729), [18](#LMS217730), [19](#LMS217732), [20(2)](#LMS217733), [21](#LMS217735), [22](#LMS217736), [23](#LMS217737), [24](#LMS217738), [25](#LMS217739), [26](#LMS217740), [27](#LMS217742), [28](#LMS217743), [29](#LMS217745), [30](#LMS217746), [31](#LMS217747), [32](#LMS217751), [33](#LMS217752), [34](#LMS217753), [35](#LMS217754), [36](#LMS217755), [37](#LMS217756), [38](#LMS217758), [39](#LMS259299), [40](#LMS261277), [41](#LMS217759), [42](#LMS261284), [43](#LMS261464), [44](#LMS217760), [45](#LMS217761), [46](#LMS217763), [47](#LMS217764), [48](#LMS259309), [49](#LMS259311), [50](#LMS217765), [52](#LMS296185), [53](#LMS296186), [54](#LMS296190), [55](#LMS296191), [56](#LMS296192), [57](#LMS296194), [58](#LMS296195), [59](#LMS296196), [60](#LMS296199), [61](#LMS296200), [62](#LMS296201), [63](#LMS296202), [64](#LMS296203), [65](#LMS296204), [66](#LMS296205), [67](#LMS296206), [68](#LMS296207), [69](#LMS296208), [70](#LMS296209), [71](#LMS296210), [72](#LMS296211), [73](#LMS296212), [74](#LMS296213), [75](#LMS296214), [76](#LMS321739), [77](#LMS296216), [78](#LMS296218), [79](#LMS296219), [80](#LMS296220), [83](#LMS271382), [103](#LMS267649), [141(2)](#LMS217835), [147](#LMS268376), [148](#LMS268382), [150](#LMS267698), [151](#LMS217843), [152](#LMS268391), [155](#LMS217846), [156](#LMS321746), [161](#LMS268392), [163(2), (3), (4), (5), and (6)](#LMS217851), [165](#LMS264190), [167](#LMS259315), [170(1) and (3)](#LMS262057), [172](#LMS262623), [173](#LMS262624), [175](#LMS245618), [176](#LMS245622), [178](#LMS262037), [180](#LMS263035), [181](#LMS268096), [183](#LMS263037), [185(3), (6), (9), (10), (14), (15), (17), (18), (19), (21), and (24)](#LMS217878), [188](#LMS259326), [192(3)](#LMS246463), [195](#LMS225744), [196](#LMS321747), [197(1), (2), (3), (4), and (6)](#LMS260403), [199 to 202](#LMS263018), [203](#LMS217883), [206](#LMS254814), [207](#LMS260316), [208](#LMS217884), [209](#LMS260606), [220(2)](#LMS264825), [224(2) and (5)](#LMS217893), [228](#LMS217894), [233](#LMS264845), [238](#LMS217900), and [271](#LMS217928) come into force on 1 April 2020.
+(35) [Sections 4(1), (2), and (4)](#LMS217722), [5](#LMS264285), [6](#LMS217723), [7](#LMS261273), [8](#LMS264286), [9](#LMS262290), [10(1)](#LMS261231), [11(1)](#LMS261232), [12](#LMS217724), [13(2) and (3)](#LMS217725), [14](#LMS217726), [15](#LMS217727), [16](#LMS217728), [17](#LMS217729), [18](#LMS217730), [19](#LMS217732), [20(2)](#LMS217733), [21](#LMS217735), [22](#LMS217736), [23](#LMS217737), [24](#LMS217738), [25](#LMS217739), [26](#LMS217740), [27](#LMS217742), [28](#LMS217743), [29](#LMS217745), [30](#LMS217746), [31](#LMS217747), [32](#LMS217751), [33](#LMS217752), [34](#LMS217753), [35](#LMS217754), [36](#LMS217755), [37](#LMS217756), [38](#LMS217758), [39](#LMS259299), [40](#LMS261277), [41](#LMS217759), [42](#LMS261284), [43](#LMS261464), [44](#LMS217760), [45](#LMS217761), [46](#LMS217763), [47](#LMS217764), [48](#LMS259309), [49](#LMS259311), [50](#LMS217765), [52](#LMS296185), [53](#LMS296186), [54](#LMS296190), [55](#LMS296191), [56](#LMS296192), [57](#LMS296194), [58](#LMS296195), [59](#LMS296196), [60](#LMS296199), [61](#LMS296200), [62](#LMS296201), [63](#LMS296202), [64](#LMS296203), [65](#LMS296204), [66](#LMS296205), [67](#LMS296206), [68](#LMS296207), [69](#LMS296208), [70](#LMS296209), [71](#LMS296210), [72](#LMS296211), [73](#LMS296212), [74](#LMS296213), [75](#LMS296214), [76](#LMS321739), [77](#LMS296216), [78](#LMS296218), [79](#LMS296219), [80](#LMS296220), [83](#LMS271382), [103](#LMS267649), [141(2)](#LMS217835), [147](#LMS268376), [148](#LMS268382), [150](#LMS267698), [151](#LMS217843), [152](#LMS268391), [156](#LMS321746), [161](#LMS268392), [163(2), (3), (4), (5), and (6)](#LMS217851), [165](#LMS264190), [167](#LMS259315), [170(1) and (3)](#LMS262057), [172](#LMS262623), [173](#LMS262624), [175](#LMS245618), [176](#LMS245622), [178](#LMS262037), [180](#LMS263035), [181](#LMS268096), [183](#LMS263037), [185(3), (6), (9), (10), (14), (15), (17), (18), (19), (21), and (24)](#LMS217878), [188](#LMS259326), [192(3)](#LMS246463), [195](#LMS225744), [196](#LMS321747), [197(1), (2), (3), (4), and (6)](#LMS260403), [199 to 202](#LMS263018), [203](#LMS217883), [206](#LMS254814), [207](#LMS260316), [208](#LMS217884), [209](#LMS260606), [220(2)](#LMS264825), [224(2) and (5)](#LMS217893), [228](#LMS217894), [233](#LMS264845), [238](#LMS217900), and [271](#LMS217928) come into force on 1 April 2020.
 
 (36) [Sections 10(2)](#LMS261231), [11(2)](#LMS261232), and [20(1)](#LMS217733) come into force on 1 April 2022 or on an earlier date set by Order in Council.
 
 (37) [Sections 235](#LMS258433) and [239(3)](#LMS217902) come into force on a date to be set by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(35): amended (with effect on 23 March 2020), on 25 March 2020, by [section 37](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327235) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
 
 <a id="LMS217766"></a>
 
@@ -2121,39 +2135,13 @@ After [section HZ 10](../2007/97-income-tax-act-2007.md#LMS179943), insert:
 
 #### 155 Section LA 5 amended (Treatment of remaining credits)
 
-(1) Replace [section LA 5(4B)](../2007/97-income-tax-act-2007.md#DLM1517901), other than the heading, with:
+<details><summary>Amendment history</summary>
 
-> (4B) A person’s research and development tax credit is used by—
->
-> - (a) first, the Commissioner refunding the tax credit up to the maximum limit of the person’s refundability cap, by treating it as a refundable tax credit and applying section LA 6(2). There is no maximum limit for refunding the tax credit, if and to the extent to which—
->   - (i) the person is a levy body researcher:
->   - (ii) the tax credit is for eligible research and development expenditure on approved research providers:
-> - (b) secondly, applying section LY 8 (Carry forward for remaining research and development tax credits), to the extent to which paragraph (a) does not apply to the tax credit.
+- Section 155: repealed (with effect on 23 March 2020), on 25 March 2020, by [section 38](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327236) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 
-(2) After [section LA 5(5)](../2007/97-income-tax-act-2007.md#DLM1517901), insert:
+</details>
 
-> **Meaning of refundability cap**
->
-> (5B) For the purposes of this section, **refundability cap** is the amount calculated for the tax year using the formula—
->
-> own tax + other wholly-owned tax + other controller tax − double-dip allocation + transitional 2020–21 amount.
->
-> **Definition of items in formula**
->
-> (5C) In the formula,—
->
-> - (a) **own tax** is the total amount of PAYE, ESCT, and FBT that the person (**person A**) pays for the tax year to the extent to which the total amount has not been allocated under paragraph (b) or (c) to another person for the purposes of calculating their refundability cap for the tax year:
-> - (b) **other wholly-owned tax** is zero or, if person A is a company and is a member of a wholly-owned group of companies, is the amount of PAYE, ESCT, and FBT that the other members pay for the tax year and that is allocated to person A for the purposes of calculating person A’s refundability cap for the tax year:
-> - (c) **other controller tax** is zero or, if person A is a company, is the total amount of PAYE, ESCT, and FBT that companies that directly or indirectly control person A pay for the tax year and that is allocated to person A for the purposes of calculating their refundability cap for the tax year:
-> - (d) **double-dip allocation** means the total amount allocated to person A under paragraphs (b) and (c) that has been allocated to a person other than person A for the purposes of calculating the other person’s refundability cap for the tax year:
-> - (e) **transitional 2020–21 amount** is zero or, if the tax year is 2020–21, is the amount that would have arisen applying the formula in subsection (5B) in relation to person A for the 2019–20 tax year, ignoring this paragraph.
-
-(3) In [section LA 5](../2007/97-income-tax-act-2007.md#DLM1517901), list of defined terms,—
-
-- (a) insert “approved research provider”, “eligible research and development expenditure”, “ESCT”, “FBT”, “levy body researcher”, “PAYE”, and “refundability cap”:
-- (b) delete “associated person”, “exempt income”, and “listed company”.
-
-(4) Subsections (1) and (2) apply for the 2020–21 and later income years.
+*\[Repealed\]*
 
 <a id="LMS321746"></a>
 
@@ -2797,7 +2785,7 @@ Sections 235 and 239(3) come into force on a date to be set by Order in Council.
 
 #### 192 Section 3 amended (Interpretation)
 
-(1) This section amends section 3(1).
+(1) This section amends [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353).
 
 (2) In the definition of **pre-populated account**, delete “, 80KM,”.
 
@@ -2815,15 +2803,15 @@ Sections 235 and 239(3) come into force on a date to be set by Order in Council.
 
 #### 193 Section 22 amended (Keeping of business and other records)
 
-In section 22(2)(ke), replace “section 169B” with “section 124ZG”.
+In [section 22(2)(ke)](../1994/166-tax-administration-act-1994.md#DLM350462), replace “section 169B” with “section 124ZG”.
 
 <a id="LMS225731"></a>
 
 #### 194 Section 22AA amended (Records to be kept by employers and PAYE intermediaries)
 
-(1) In section 22AA(1), after “English”, insert “or te reo Maori”.
+(1) In [section 22AA(1)](../1994/166-tax-administration-act-1994.md#LMS191640), after “English”, insert “or te reo Maori”.
 
-(2) In section 22AA(4), after “English”, insert “or te reo Maori”.
+(2) In [section 22AA(4)](../1994/166-tax-administration-act-1994.md#LMS191640), after “English”, insert “or te reo Maori”.
 
 <a id="LMS225744"></a>
 
@@ -2837,29 +2825,29 @@ In section 22(2)(ke), replace “section 169B” with “section 124ZG”.
 
 #### 196 Section 22C amended (Outline of subpart)
 
-In section 22C(1), replace “BC 1 to BC 6, and BC 8” with “BC 1 to BC 8”.
+In [section 22C(1)](../1994/166-tax-administration-act-1994.md#LMS191575), replace “BC 1 to BC 6, and BC 8” with “BC 1 to BC 8”.
 
 <a id="LMS260403"></a>
 
 #### 197 Section 22D amended (Key terms)
 
-(1) In section 22D(1), words before the paragraphs, replace “110,” with “110, 142AC,”.
+(1) In [section 22D(1)](../1994/166-tax-administration-act-1994.md#LMS191588), words before the paragraphs, replace “110,” with “110, 142AC,”.
 
-(2) In section 22D(3)(a)(iv), replace “; and” with “:”.
+(2) In [section 22D(3)(a)(iv)](../1994/166-tax-administration-act-1994.md#LMS191588), replace “; and” with “:”.
 
-(3) After section 22D(3)(a)(iv), insert:
+(3) After [section 22D(3)(a)(iv)](../1994/166-tax-administration-act-1994.md#LMS191588), insert:
 
 > - (v) attributed PIE income; and
 
-(4) Replace section 22D(3)(c) with:
+(4) Replace [section 22D(3)(c)](../1994/166-tax-administration-act-1994.md#LMS191588) with:
 
 > - (c) in relation to which information must be provided under this Act to the Commissioner by—
 >   - (i) for the items referred to in paragraph (a)(i) to (iv), 31 May in the next tax year:
 >   - (ii) for the item referred to in paragraph (a)(v), the date referred to in section 25K.
 
-(5) In section 22D(5), words before the paragraphs, delete “80KM,”.
+(5) In [section 22D(5)](../1994/166-tax-administration-act-1994.md#LMS191588), words before the paragraphs, delete “80KM,”.
 
-(6) In section 22D(5), words before the paragraphs, replace “106,” with “106, 142AC,”.
+(6) In [section 22D(5)](../1994/166-tax-administration-act-1994.md#LMS191588), words before the paragraphs, replace “106,” with “106, 142AC,”.
 
 (7) Subsections (1) and (6) apply for the 2019–20 and later income years.
 
@@ -2869,9 +2857,9 @@ In section 22C(1), replace “BC 1 to BC 6, and BC 8” with “BC 1 to BC 8”.
 
 #### 198 Section 22H amended (Finalising accounts)
 
-(1) In section 22H(2), delete “, at any time before the date set out in subsection (4),”.
+(1) In [section 22H(2)](../1994/166-tax-administration-act-1994.md#LMS191594), delete “, at any time before the date set out in subsection (4),”.
 
-(2) In section 22H(4), replace “The date referred to in subsection (2) is” with “The adjustment, correction, or confirmation is due to be made by”.
+(2) In [section 22H(4)](../1994/166-tax-administration-act-1994.md#LMS191594), replace “The date referred to in subsection (2) is” with “The adjustment, correction, or confirmation is due to be made by”.
 
 <a id="LMS263018"></a>
 
@@ -2955,25 +2943,25 @@ After section 25M, insert:
 
 #### 202 Section 32E amended (Applications for RWT-exempt status)
 
-In section 32E(1A), replace “the Charitable Trusts Act 1957” with “the Charities Act 2005”.
+In [section 32E(1A)](../1994/166-tax-administration-act-1994.md#DLM1258114), replace “the Charitable Trusts Act 1957” with “the Charities Act 2005”.
 
 <a id="LMS217883"></a>
 
 #### 203 Section 36BB amended (Electronic format for details required for tax pooling intermediaries)
 
-In section 36BB, replace “sections 15N to 15S” with “sections 124S to 124W and 124ZF”.
+In [section 36BB](../1994/166-tax-administration-act-1994.md#DLM351145), replace “sections 15N to 15S” with “sections 124S to 124W and 124ZF”.
 
 <a id="LMS260395"></a>
 
 #### 204 Section 41 amended (Annual returns by persons who receive credit under family scheme)
 
-Repeal section 41(4)(a).
+Repeal [section 41(4)(a)](../1994/166-tax-administration-act-1994.md#DLM351186).
 
 <a id="LMS254812"></a>
 
 #### 205 Section 68CB amended (Research and development tax credits: general approval 2019–20 income year pilot)
 
-(1) After section 68CB(7), insert:
+(1) After [section 68CB(7)](../1994/166-tax-administration-act-1994.md#LMS200910), insert:
 
 > (8) The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
 
@@ -2983,7 +2971,7 @@ Repeal section 41(4)(a).
 
 #### 206 Section 68CB amended (Research and development tax credits: general approval)
 
-(1) After section 68CB(7), insert:
+(1) After [section 68CB(7)](../1994/166-tax-administration-act-1994.md#LMS200910), insert:
 
 > (8) The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
 
@@ -2993,7 +2981,7 @@ Repeal section 41(4)(a).
 
 #### 207 Section 68CC amended (Research and development tax credits: greater than $2 million approval)
 
-(1) Delete section 68CC(2)(a).
+(1) Delete [section 68CC(2)(a)](../1994/166-tax-administration-act-1994.md#LMS200911).
 
 (2) Subsection (1) applies for the 2020–21 and later income years.
 
@@ -3001,13 +2989,13 @@ Repeal section 41(4)(a).
 
 #### 208 Section 78D amended (Evidential requirements for tax credits)
 
-In section 78D, replace “taxpayer who” with “taxpayer who has not provided their investment income payer with their tax file number and who”.
+In [section 78D](../1994/166-tax-administration-act-1994.md#DLM1264654), replace “taxpayer who” with “taxpayer who has not provided their investment income payer with their tax file number and who”.
 
 <a id="LMS260606"></a>
 
 #### 209 Section 80KLB amended (Recovery of excess tax credits)
 
-(1) In section 80KLB(1)(b), replace “Commissioner” with “Commissioner or the chief executive of the administering department”.
+(1) In [section 80KLB(1)(b)](../1994/166-tax-administration-act-1994.md#DLM2467628), replace “Commissioner” with “Commissioner or the chief executive of the administering department”.
 
 (2) Subsection (1) applies for the 2020–21 and later income years.
 
@@ -3015,13 +3003,13 @@ In section 78D, replace “taxpayer who” with “taxpayer who has not provided
 
 #### 210 Section 80KM repealed (Summary of instalments paid)
 
-Repeal section 80KM.
+Repeal [section 80KM](../1994/166-tax-administration-act-1994.md#DLM1264704).
 
 <a id="LMS275146"></a>
 
 #### 211 Section 89C amended (Notices of proposed adjustment required to be issued by Commissioner)
 
-After section 89C(l), insert:
+After [section 89C(l)](../1994/166-tax-administration-act-1994.md#DLM353145), insert:
 
 > - (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under section 22H; or
 
@@ -3029,9 +3017,9 @@ After section 89C(l), insert:
 
 #### 212 Section 91EI amended (Withdrawal of a private ruling)
 
-(1) In section 91EI(3), replace the words before the paragraphs with “If the Commissioner withdraws a private ruling in relation to an arrangement—”.
+(1) In [section 91EI(3)](../1994/166-tax-administration-act-1994.md#DLM353885), replace the words before the paragraphs with “If the Commissioner withdraws a private ruling in relation to an arrangement—”.
 
-(2) After section 91EI(3), insert:
+(2) After [section 91EI(3)](../1994/166-tax-administration-act-1994.md#DLM353885), insert:
 
 > (4) If the Commissioner withdraws a private ruling on the status of a person, item, or matter under section 91CB otherwise than in relation to an arrangement—
 >
@@ -3042,7 +3030,7 @@ After section 89C(l), insert:
 
 #### 213 New section 91ESB inserted (Withdrawal of a short-process ruling)
 
-(1) After section 91ES, insert:
+(1) After [section 91ES](../1994/166-tax-administration-act-1994.md#LMS262529), insert:
 
 > #### 91ESB Withdrawal of a short-process ruling
 >
@@ -3063,9 +3051,9 @@ After section 89C(l), insert:
 
 #### 214 Section 91FJ amended (Withdrawal of a product ruling)
 
-(1) In section 91FJ(4), replace the words before the paragraphs with “If the Commissioner withdraws a product ruling in relation to an arrangement—”.
+(1) In [section 91FJ(4)](../1994/166-tax-administration-act-1994.md#DLM354141), replace the words before the paragraphs with “If the Commissioner withdraws a product ruling in relation to an arrangement—”.
 
-(2) After section 91FJ(4), insert:
+(2) After [section 91FJ(4)](../1994/166-tax-administration-act-1994.md#DLM354141), insert:
 
 > (4B) If the Commissioner withdraws a product ruling on the status of an item or matter under section 91CB otherwise than in relation to an arrangement—
 >
@@ -3076,13 +3064,13 @@ After section 89C(l), insert:
 
 #### 215 Section 106 amended (Assessment where default made in furnishing returns)
 
-Repeal section 106(1C).
+Repeal [section 106(1C)](../1994/166-tax-administration-act-1994.md#DLM354673).
 
 <a id="LMS217889"></a>
 
 #### 216 Section 108 amended (Time bar for amendment of income tax assessment)
 
-(1) In section 108(1E), replace “tax year.” with “tax year, except if the increase is to take into account a notice of proposed adjustment initiated by a taxpayer in accordance with section 113E.”
+(1) In [section 108(1E)](../1994/166-tax-administration-act-1994.md#DLM354691), replace “tax year.” with “tax year, except if the increase is to take into account a notice of proposed adjustment initiated by a taxpayer in accordance with section 113E.”
 
 (2) Subsection (1) applies for the 2019–20 and later income years.
 
@@ -3090,7 +3078,7 @@ Repeal section 106(1C).
 
 #### 217 Section 113A amended (Correction of certain errors in subsequent returns)
 
-(1) Replace section 113A(1) to (3) with:
+(1) Replace [section 113A(1) to (3)](../1994/166-tax-administration-act-1994.md#DLM2669326) with:
 
 > (1) This section applies for the purposes of this Act and the Goods and Services Tax Act 1985 when—
 >
@@ -3105,14 +3093,14 @@ Repeal section 106(1C).
 >
 > (3B) If the total tax discrepancy is caused by an error or errors that, for the person, is not a material error or are not material errors, the person may make a correction in the next return that is due after the discovery of the error or errors.
 
-(2) In section 113A(4),—
+(2) In [section 113A(4)](../1994/166-tax-administration-act-1994.md#DLM2669326),—
 
 - (a) replace “subsection (2)” with “subsection (3B)”:
 - (b) replace “the total discrepancy” with “the amount of the total tax discrepancy caused by the error or errors”:
 - (c) replace paragraph (a) with:
   > - (a) $10,000; and
 
-(3) In section 113A(5),—
+(3) In [section 113A(5)](../1994/166-tax-administration-act-1994.md#DLM2669326),—
 
 - (a) replace “Subsection (3) does not apply” with “Subsections (3) and (3B) do not apply”:
 - (b) replace “assessment of their liability for income tax, fringe benefit tax, or goods and services tax” with “assessment of their liability for income tax or goods and services tax, or return for fringe benefit tax,”.
@@ -3121,7 +3109,7 @@ Repeal section 106(1C).
 
 #### 218 Section 113E amended (Amended assessments: research and development tax credits)
 
-(1) Replace section 113E(1)(a) with:
+(1) Replace [section 113E(1)(a)](../1994/166-tax-administration-act-1994.md#LMS200829) with:
 
 > - (a) issue 1 notice of proposed adjustment in relation to an increase in the amount of a person’s research and development tax credit for a tax year before the earlier of—
 >   - (i) 1 year after the due date to provide their return of income for the tax year:
@@ -3133,7 +3121,7 @@ Repeal section 106(1C).
 
 #### 219 New section 113F inserted (Amended assessments: election under section HC 33 to satisfy trustee liability)
 
-After section 113E, insert:
+After [section 113E](../1994/166-tax-administration-act-1994.md#LMS200829), insert:
 
 > #### 113F Amended assessments: election under section HC 33 to satisfy trustee liability
 >
@@ -3147,9 +3135,9 @@ After section 113E, insert:
 
 #### 220 Section 120C amended (Definitions)
 
-(1) In section 120C(1), definition of **date interest starts**, in paragraph (a)(iib), replace “qualifying individual” with “qualifying individual or an individual who is treated as a qualifying individual”.
+(1) In [section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, in paragraph (a)(iib), replace “qualifying individual” with “qualifying individual or an individual who is treated as a qualifying individual”.
 
-(2) In section 120C(1), definition of **date interest starts**, after paragraph (f), insert:
+(2) In [section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, after paragraph (f), insert:
 
 > - (g) for unpaid tax, being terminal tax for which a taxpayer has a new due date for payment of the tax because section 142AC applies, means the day after the date fixed by the Commissioner under section 142AB(2) for the payment of the tax
 
@@ -3159,7 +3147,7 @@ After section 113E, insert:
 
 #### 221 Section 120KB amended (Provisional tax instalments and due dates generally)
 
-(1) In section 120KB(2), replace “section RC 9 of the Income Tax Act 2007” with “section RC 9 of the Income Tax Act 2007, but using only the current year residual income tax for the item **residual income tax** in section RC 10”.
+(1) In [section 120KB(2)](../1994/166-tax-administration-act-1994.md#DLM355312), replace “section RC 9 of the Income Tax Act 2007” with “section RC 9 of the Income Tax Act 2007, but using only the current year residual income tax for the item **residual income tax** in section RC 10”.
 
 (2) Subsection (1) applies for the 2017–18 and later income years.
 
@@ -3167,19 +3155,19 @@ After section 113E, insert:
 
 #### 222 Section 120KBB amended (Interest for most standard method and some estimation method provisional taxpayers)
 
-(1) In section 120KBB(3)(a), replace “an instalment” with “those instalments”.
+(1) In [section 120KBB(3)(a)](../1994/166-tax-administration-act-1994.md#DLM7227374), replace “an instalment” with “those instalments”.
 
-(2) In section 120KBB(3)(b), replace “an instalment” with “each of those instalments”.
+(2) In [section 120KBB(3)(b)](../1994/166-tax-administration-act-1994.md#DLM7227374), replace “an instalment” with “each of those instalments”.
 
-(3) In section 120KBB(3)(b)(ii), replace “date.” with “date; and”, and insert:
+(3) In [section 120KBB(3)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM7227374), replace “date.” with “date; and”, and insert:
 
 > - (c) the amount of unpaid tax that a person has in relation to the final instalment is equal to the amount given by section 120KB(2) less the total amount paid for earlier instalments in the tax year. A negative amount is overpaid tax on the final instalment.
 
-(4) After section 120KBB(3), insert:
+(4) After [section 120KBB(3)](../1994/166-tax-administration-act-1994.md#DLM7227374), insert:
 
 > (3B) For a person who uses the standard method, use of money interest and penalties for provisional tax under Parts 7 and 9 are calculated using the lowest of the amounts under sections RC 5(2) and (3) of the Income Tax Act 2007, for instalment dates prior to the date that the taxpayer provides a return of income for the year before the current income year.
 
-(5) Repeal section 120KBB(4)(a)(ii).
+(5) Repeal [section 120KBB(4)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM7227374).
 
 (6) Subsections (1), (2), and (3) apply for the 2017–18 and later income years.
 
@@ -3191,7 +3179,7 @@ After section 113E, insert:
 
 #### 223 New section 120KF inserted (Tolerance for provisional tax instalments)
 
-(1) After section 120KE, insert:
+(1) After [section 120KE](../1994/166-tax-administration-act-1994.md#DLM355315), insert:
 
 > #### 120KF Tolerance for provisional tax instalments
 >
@@ -3203,15 +3191,15 @@ After section 113E, insert:
 
 #### 224 Section 120L amended (Meaning of unpaid tax and overpaid tax for provisional tax purposes)
 
-(1) Replace section 120L(2) with:
+(1) Replace [section 120L(2)](../1994/166-tax-administration-act-1994.md#DLM355316) with:
 
 > (2) If a taxpayer makes a payment, the Commissioner must apply the payment towards the provisional tax that is due on the earliest instalment date on which there is an unpaid amount, and then in order from earliest to latest.
 
-(2) After section 120L(2), insert:
+(2) After [section 120L(2)](../1994/166-tax-administration-act-1994.md#DLM355316), insert:
 
 > (2B) For the purposes of this section, **provisional tax** includes late payment penalties charged in relation to the provisional tax.
 
-(3) Repeal section 120L(3).
+(3) Repeal [section 120L(3)](../1994/166-tax-administration-act-1994.md#DLM355316).
 
 (4) Subsections (1) and (3) apply for the 2018–19 and later income years but excluding payments that have been applied before the introduction of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Bill towards provisional tax.
 
@@ -3221,7 +3209,7 @@ After section 113E, insert:
 
 #### 225 Section 120LB repealed (Meaning of unpaid tax and overpaid tax for certain transferees under AIM method)
 
-(1) Repeal section 120LB.
+(1) Repeal [section 120LB](../1994/166-tax-administration-act-1994.md#LMS38166).
 
 (2) Subsection (1) applies for the 2019–20 and later income years.
 
@@ -3229,11 +3217,11 @@ After section 113E, insert:
 
 #### 226 Section 124G amended (Refusal, removal, or disallowance of status of tax agents, representatives, and nominated persons)
 
-(1) In section 124G(6)(a), replace “of the reasons for the exercise of the discretion” with “of the Commissioner’s intention to exercise the discretion”.
+(1) In [section 124G(6)(a)](../1994/166-tax-administration-act-1994.md#LMS184700), replace “of the reasons for the exercise of the discretion” with “of the Commissioner’s intention to exercise the discretion”.
 
-(2) In section 124G(6)(b), replace “against the exercise of the discretion” with “against the Commissioner’s intention to exercise the discretion”.
+(2) In [section 124G(6)(b)](../1994/166-tax-administration-act-1994.md#LMS184700), replace “against the exercise of the discretion” with “against the Commissioner’s intention to exercise the discretion”.
 
-(3) Replace section 124G(7) with:
+(3) Replace [section 124G(7)](../1994/166-tax-administration-act-1994.md#LMS184700) with:
 
 > **Integrity concerns**
 >
@@ -3242,7 +3230,7 @@ After section 113E, insert:
 > - (a) they have been removed from the list of tax agents:
 > - (b) their status has been disallowed as a representative or nominated person.
 
-(4) Replace section 124G(8), other than the heading, with:
+(4) Replace [section 124G(8)](../1994/166-tax-administration-act-1994.md#LMS184700), other than the heading, with:
 
 > (8) Having considered any arguments provided under subsection (6)(b), the Commissioner must notify a person on taking an action to remove or disallow the status of tax agent, representative, or nominated person. The removal or disallowance, as applicable, takes effect on the date of the notice. However, if the Commissioner disregards the requirement to notify the person for the reason set out in subsection (7), the effective date is the date of the notification under that subsection.
 
@@ -3250,7 +3238,7 @@ After section 113E, insert:
 
 #### 227 Section 124ZH amended (Approved research providers)
 
-(1) In section 124ZH(4), replace “research and development” with “core research and development” in each place.
+(1) In [section 124ZH(4)](../1994/166-tax-administration-act-1994.md#LMS200914), replace “research and development” with “core research and development” in each place.
 
 (2) Subsection (1) applies for the 2019–20 and later income years.
 
@@ -3279,7 +3267,7 @@ After section 113E, insert:
 
 #### 229 Section 138E amended (Certain rights of challenge not conferred)
 
-(1) In section 138E(1)(e)(iv), replace “63” with “63, 68CB, 68CC, and 68CD”.
+(1) In [section 138E(1)(e)(iv)](../1994/166-tax-administration-act-1994.md#DLM355936), replace “63” with “63, 68CB, 68CC, and 68CD”.
 
 (2) Subsection (1) applies for the 2019–20 and later income years.
 
@@ -3287,7 +3275,7 @@ After section 113E, insert:
 
 #### 230 Section 139B amended (Late payment penalty)
 
-(1) In section 139B(6)(bb), replace “1 or both of the first 2 instalments of provisional tax” with “1 or more of any of the instalments of provisional tax other than the final instalment”.
+(1) In [section 139B(6)(bb)](../1994/166-tax-administration-act-1994.md#DLM356138), replace “1 or both of the first 2 instalments of provisional tax” with “1 or more of any of the instalments of provisional tax other than the final instalment”.
 
 (2) Subsection (1) applies for the 2017–18 and later income years.
 
@@ -3295,9 +3283,9 @@ After section 113E, insert:
 
 #### 231 Section 139C amended (Late payment penalty and provisional tax)
 
-(1) In section 139C(1D), replace “the date” with “the date. Subsection (1E) applies to the final instalment”.
+(1) In [section 139C(1D)](../1994/166-tax-administration-act-1994.md#DLM356158), replace “the date” with “the date. Subsection (1E) applies to the final instalment”.
 
-(2) After section 139C(1D), insert:
+(2) After [section 139C(1D)](../1994/166-tax-administration-act-1994.md#DLM356158), insert:
 
 > (1E) Despite subsection (1), for a person that section 120KBB applies to, the only amount of unpaid tax for a failed instalment that is the final instalment is the amount of unpaid tax that would be given by section 120KBB(3)(b) if that section applied to the final instalment.
 
@@ -3307,13 +3295,13 @@ After section 113E, insert:
 
 #### 232 Section 141JA repealed (Application of Part 9 to non-filing taxpayers)
 
-Repeal section 141JA.
+Repeal [section 141JA](../1994/166-tax-administration-act-1994.md#DLM356619).
 
 <a id="LMS264845"></a>
 
 #### 233 New section 142AC inserted (New due date for payment of terminal tax by certain individuals)
 
-(1) After section 142AB, insert:
+(1) After [section 142AB](../1994/166-tax-administration-act-1994.md#LMS38192), insert:
 
 > #### 142AC New due date for payment of terminal tax by certain individuals
 >
@@ -3335,11 +3323,11 @@ Repeal section 141JA.
 
 #### 234 Section 143A amended (Knowledge offences)
 
-(1) In section 143A(1)(g), after “recipient of a supply”, insert “of distantly taxable goods or”.
+(1) In [section 143A(1)(g)](../1994/166-tax-administration-act-1994.md#DLM356691), after “recipient of a supply”, insert “of distantly taxable goods or”.
 
-(2) In section 143A(1)(g), replace “registered person.” with “registered person; or”.
+(2) In [section 143A(1)(g)](../1994/166-tax-administration-act-1994.md#DLM356691), replace “registered person.” with “registered person; or”.
 
-(3) After section 143A(1)(g), insert:
+(3) After [section 143A(1)(g)](../1994/166-tax-administration-act-1994.md#DLM356691), insert:
 
 > - (h) in relation to an underlying supplier, of a supply of distantly taxable goods or remote services by a marketplace, knowingly provides altered, false, or misleading information relating to the country or territory in which the underlying supplier is resident.
 
@@ -3347,15 +3335,15 @@ Repeal section 141JA.
 
 #### 235 Section 143D amended (Offences related to disclosure of certain information by persons other than revenue officers)
 
-In section 143D(1)(a)(i), replace “part A, clauses 7, 10,” with “part A, clauses 10,”.
+In [section 143D(1)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM356903), replace “part A, clauses 7, 10,” with “part A, clauses 10,”.
 
 <a id="LMS217898"></a>
 
 #### 236 Section 173L amended (Transfer of excess tax within taxpayer’s accounts)
 
-(1) In section 173L(2B)(a)(i), delete “after the date”.
+(1) In [section 173L(2B)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM357958), delete “after the date”.
 
-(2) In section 173L(2B)(c), delete “after the date”.
+(2) In [section 173L(2B)(c)](../1994/166-tax-administration-act-1994.md#DLM357958), delete “after the date”.
 
 (3) Subsections (1) and (2) apply for taxable periods ending on or after 1 April 2018.
 
@@ -3363,7 +3351,7 @@ In section 143D(1)(a)(i), replace “part A, clauses 7, 10,” with “part A, c
 
 #### 237 Section 184A amended (Refund of tax paid in excess made by direct credit to bank account)
 
-After section 184A(5)(f), insert:
+After [section 184A(5)(f)](../1994/166-tax-administration-act-1994.md#DLM358789), insert:
 
 > - (g) unclaimed money under the Unclaimed Money Act 1971:
 > - (h) an amount in an income equalisation account:
@@ -3373,7 +3361,7 @@ After section 184A(5)(f), insert:
 
 #### 238 Schedule 4 amended (Reporting of employment income information)
 
-In schedule 4, table 1, row 5, after item e, insert:
+In [schedule 4](../1994/166-tax-administration-act-1994.md#LMS195583), table 1, row 5, after item e, insert:
 
 > |  |  |
 > | --- | --- |
@@ -3383,9 +3371,9 @@ In schedule 4, table 1, row 5, after item e, insert:
 
 #### 239 Schedule 7 amended (Disclosure rules)
 
-(1) In schedule 7, part A, replace the heading to clause 3 with “**Tax advisors, tax agents, and representatives**”.
+(1) In schedule 7, part A, replace the heading to [clause 3](../1994/166-tax-administration-act-1994.md#LMS185607) with “**Tax advisors, tax agents, and representatives**”.
 
-(2) In schedule 7, part A, after clause 3(2), insert:
+(2) In schedule 7, part A, after [clause 3(2)](../1994/166-tax-administration-act-1994.md#LMS185607), insert:
 
 > (3) Despite section 18, the Commissioner may supply information about a person to an association or group if—
 >
@@ -3397,9 +3385,9 @@ In schedule 4, table 1, row 5, after item e, insert:
 >   - (i) is relevant to a decision of the Commissioner disallowing the person’s approval as a representative or refusing to approve the person as a representative:
 >   - (ii) in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
-(3) Repeal schedule 7, part A, clause 7.
+(3) Repeal schedule 7, part A, [clause 7](../1994/166-tax-administration-act-1994.md#LMS185611).
 
-(4) In schedule 7, part C, subpart 1, replace clauses 38 and 39 with:
+(4) In schedule 7, part C, subpart 1, replace [clauses 38 and 39](../1994/166-tax-administration-act-1994.md#LMS185655) with:
 
 > #### 38 Agencies for research and development
 >
@@ -3427,7 +3415,7 @@ In schedule 4, table 1, row 5, after item e, insert:
 
 #### 240 Schedule 8 amended (Reporting of income information by individuals and treatment of certain amounts)
 
-In schedule 8, part B, clause 1(a), replace “individual, is” with “individual that is”.
+In schedule 8, [part B](../1994/166-tax-administration-act-1994.md#LMS198023), clause 1(a), replace “individual, is” with “individual that is”.
 
 ### Goods and Services Tax Act 1985
 
@@ -3447,13 +3435,13 @@ Section 242 comes into force on 28 May 2015. Section 253 comes into force on 1 O
 
 #### 242 Section 5 amended (Meaning of term supply)
 
-In section 5(6F) delete “for the provision of accommodation in social housing”.
+In [section 5(6F)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877) delete “for the provision of accommodation in social housing”.
 
 <a id="LMS245297"></a>
 
 #### 243 Section 8 amended (Imposition of goods and services tax on supply)
 
-(1) After section 8(4B)(b), insert:
+(1) After [section 8(4B)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM82299), insert:
 
 > - (bb) for a supply of goods,—
 >   - (i) the goods are part of a consignment of goods having a value for the purposes of schedule 4 of the Customs and Excise Act 2018 that is less than or equal to the entry value threshold; and
@@ -3469,7 +3457,7 @@ In section 5(6F) delete “for the provision of accommodation in social housing�
 
 #### 244 Section 10B amended (Estimating value of goods in supply for treatment as distantly taxable goods)
 
-Replace section 10B(2)(b) with:
+Replace [section 10B(2)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS289065) with:
 
 > - (b) the amount of tax that would be chargeable on the supply of the item under section 8(1) if the supply were made by the supplier as a resident and for the same consideration:
 
@@ -3477,57 +3465,57 @@ Replace section 10B(2)(b) with:
 
 #### 245 Section 10C amended (Election by supplier that supplies of higher-value goods be supplies of distantly taxable goods)
 
-(1) In section 10C(1)(b), replace “period.” with “period; and”.
+(1) In [section 10C(1)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), replace “period.” with “period; and”.
 
-(2) After section 10C(1)(b), insert:
+(2) After [section 10C(1)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), insert:
 
 > - (c) the electing supplier meets the requirements of subsection (2).
 
-(3) In section 10C(2), replace the words before paragraph (a) with “An electing supplier may make an election under subsection (1) if—”.
+(3) In [section 10C(2)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), replace the words before paragraph (a) with “An electing supplier may make an election under subsection (1) if—”.
 
-(4) In section 10C(2)(a), replace “there are reasonable grounds for believing” with “the electing supplier considers”.
+(4) In [section 10C(2)(a)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), replace “there are reasonable grounds for believing” with “the electing supplier considers”.
 
-(5) In section 10C(2)(b), words before subparagraph (i), replace “agreeing with the election” with “giving effect to an election by the electing supplier”.
+(5) In [section 10C(2)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), words before subparagraph (i), replace “agreeing with the election” with “giving effect to an election by the electing supplier”.
 
-(6) In section 10C(3), words before paragraph (a), replace “under this section to which the Commissioner agrees” with “under subsection (1) meeting the requirements of subsection (2)”.
+(6) In [section 10C(3)](../1985/141-goods-and-services-tax-act-1985.md#LMS289127), words before paragraph (a), replace “under this section to which the Commissioner agrees” with “under subsection (1) meeting the requirements of subsection (2)”.
 
 <a id="LMS245302"></a>
 
 #### 246 Section 12 amended (Imposition of goods and services tax on imports)
 
-In section 12(1B), replace “subsection (2)(a), (c), and (d)” with “subsection (2)(a) and (c)”.
+In [section 12(1B)](../1985/141-goods-and-services-tax-act-1985.md#DLM83048), replace “subsection (2)(a), (c), and (d)” with “subsection (2)(a) and (c)”.
 
 <a id="LMS260248"></a>
 
 #### 247 Section 20H amended (Goods and services tax incurred in making financial services for raising funds)
 
-In section 20H(1)(d), replace “debt security or equity security” with “debt security, participatory security, or equity security” in each place.
+In [section 20H(1)(d)](../1985/141-goods-and-services-tax-act-1985.md#DLM7236707), replace “debt security or equity security” with “debt security, participatory security, or equity security” in each place.
 
 <a id="LMS245303"></a>
 
 #### 248 Section 24 amended (Tax invoices)
 
-(1) In section 24(4)(g), after “subsection (5B)”, insert “or (5BB)”.
+(1) In [section 24(4)(g)](../1985/141-goods-and-services-tax-act-1985.md#DLM83975), after “subsection (5B)”, insert “or (5BB)”.
 
-(2) In section 24(5D), replace “the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply” with “so that the supplier treats the supply incorrectly as being made in New Zealand, the supply is treated as being made in New Zealand”.
+(2) In [section 24(5D)](../1985/141-goods-and-services-tax-act-1985.md#DLM83975), replace “the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply” with “so that the supplier treats the supply incorrectly as being made in New Zealand, the supply is treated as being made in New Zealand”.
 
 <a id="LMS245322"></a>
 
 #### 249 Section 24BAB amended (Receipts for supplies)
 
-In section 24BAB(2)(e), delete “and the amount of tax included,”.
+In [section 24BAB(2)(e)](../1985/141-goods-and-services-tax-act-1985.md#LMS289896), delete “and the amount of tax included,”.
 
 <a id="LMS245323"></a>
 
 #### 250 Section 24BAC amended (Information for importation of goods including distantly taxable goods)
 
-In section 24BAC, words before paragraph (a), after “distantly taxable goods”, insert “, on which tax at a rate greater than 0% is charged under section 8(1),”.
+In [section 24BAC](../1985/141-goods-and-services-tax-act-1985.md#LMS289940), words before paragraph (a), after “distantly taxable goods”, insert “, on which tax at a rate greater than 0% is charged under section 8(1),”.
 
 <a id="LMS245324"></a>
 
 #### 251 Section 60C amended (Electronic marketplaces)
 
-(1) After section 60C(1)(a), insert:
+(1) After [section 60C(1)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM6977012), insert:
 
 > - (ab) for a marketplace operated by a resident person, the underlying supplier is a non-resident person; and
 
@@ -3540,7 +3528,7 @@ In section 24BAC, words before paragraph (a), after “distantly taxable goods�
 
 #### 252 Section 60D amended (Approved marketplaces)
 
-(1) After section 60D(1)(a), insert:
+(1) After [section 60D(1)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM6977016), insert:
 
 > - (ab) for a marketplace operated by a resident person, the underlying supplier is a non-resident person; and
 
@@ -3553,7 +3541,7 @@ In section 24BAC, words before paragraph (a), after “distantly taxable goods�
 
 #### 253 Section 77 amended (New Zealand or foreign currency)
 
-Before section 77(3)(a), insert:
+Before [section 77(3)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM85296), insert:
 
 > - (aa) the date of the supply; or
 
@@ -3561,9 +3549,9 @@ Before section 77(3)(a), insert:
 
 #### 254 Section 85C amended (Certain contracts entered into before 1 December 2019)
 
-(1) In section 85C(1)(b), replace “section 9(3)(a)” with “section 9(3)(a) or (aa)”.
+(1) In [section 85C(1)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS290258), replace “section 9(3)(a)” with “section 9(3)(a) or (aa)”.
 
-(2) In section 85C(2), replace “section 9(3)(a)” with “section 9(3)(a) or (aa)”.
+(2) In [section 85C(2)](../1985/141-goods-and-services-tax-act-1985.md#LMS290258), replace “section 9(3)(a)” with “section 9(3)(a) or (aa)”.
 
 ### Income Tax Act 2004
 
@@ -3583,20 +3571,20 @@ Sections 256, 257, 258, 259 come into force on 1 April 2005.
 
 #### 256 Section CW 45 amended (Non-resident aircraft operators)
 
-(1) In section CW 45(1), replace “air transport from New Zealand is exempt income” with “air transport from New Zealand, or from air transport to New Zealand, is exempt income”.
+(1) In [section CW 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), replace “air transport from New Zealand is exempt income” with “air transport from New Zealand, or from air transport to New Zealand, is exempt income”.
 
-(2) In section CW 45(3), definition of **air transport from New Zealand**, replace paragraph (b) with:
+(2) In [section CW 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), definition of **air transport from New Zealand**, replace paragraph (b) with:
 
 > - (b) includes a flight by the aircraft between the airport in New Zealand where the emplaning or embarking occurred and another airport in New Zealand at which the aircraft calls before leaving New Zealand on the international flight for which the emplaning or embarking occurred
 
-(3) In section CW 45(3), insert, in appropriate alphabetical order:
+(3) In [section CW 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), insert, in appropriate alphabetical order:
 
 > **air transport to New Zealand**—
 >
 > - (a) means the carriage to an airport in New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in a country or territory outside New Zealand; and
 > - (b) includes a flight by the aircraft to the airport in New Zealand for carriage to which the emplaning or embarking occurred from another airport in New Zealand at which the aircraft calls en route
 
-(4) In section CW 45, list of defined terms, insert “air transport to New Zealand”.
+(4) In [section CW 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), list of defined terms, insert “air transport to New Zealand”.
 
 (5) Subsections (1), (2), and (3) apply for the 2005–06 and later income years.
 
@@ -3604,7 +3592,7 @@ Sections 256, 257, 258, 259 come into force on 1 April 2005.
 
 #### 257 Section MD 1 amended (Refund of excess tax)
 
-Replace section MD 1(1)(b) with:
+Replace [section MD 1(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
 
 > - (b) the amount has arisen on an amended assessment, and the Commissioner is satisfied, or is notified, that the person is entitled to the refund before the end of the 4-year period under section 108 of the Tax Administration Act 1994 for amendment of an assessment.
 
@@ -3612,13 +3600,13 @@ Replace section MD 1(1)(b) with:
 
 #### 258 Section MD 1C amended (Treatment of certain refunds not paid within 4-year period: 2005–06, 2006–07, and 2007–08 income years)
 
-In section MD 1C(1)(c), replace “section 108(1)” with “section 108(1) of the Tax Administration Act 1994”.
+In [section MD 1C(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), replace “section 108(1)” with “section 108(1) of the Tax Administration Act 1994”.
 
 <a id="LMS217913"></a>
 
 #### 259 Section OB 1 amended (Definitions)
 
-In section OB 1, insert, in appropriate alphabetical order:
+In [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), insert, in appropriate alphabetical order:
 
 > **air transport to New Zealand** is defined in section CW 45(3) (Non-resident aircraft operators) for the purposes of that section
 
@@ -3640,37 +3628,37 @@ Section 264 comes into force on 1 April 2000. Section 262 comes into force on 1 
 
 #### 261 Section 34 repealed (Section 36BB amended (Electronic format for details required for tax pooling intermediaries))
 
-Repeal section 34.
+Repeal [section 34](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55357).
 
 <a id="LMS275156"></a>
 
 #### 262 Section 362 amended (Section MD 1 amended (Refund of excess tax))
 
-In section 362, replace “MD 1(b)” with “MD 1(1)(b)”.
+In [section 362](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145227), replace “MD 1(b)” with “MD 1(1)(b)”.
 
 <a id="LMS321779"></a>
 
 #### 263 Section 364 amended (New section MD 1C inserted (Treatment of certain refunds not paid within 4-year period: 2005–06, 2006–07, and 2007–08 income years))
 
-Repeal section 364(2).
+Repeal [section 364(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145231).
 
 <a id="LMS275163"></a>
 
 #### 264 Section 370 amended (Section MD 1 amended (Refund of excess tax))
 
-In section 370, replace “MD 1(b)” with “MD 1(1)(b)”.
+In [section 370](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145232), replace “MD 1(b)” with “MD 1(1)(b)”.
 
 <a id="LMS217917"></a>
 
 #### 265 Section 375 amended (Regulation 2 amended (Interpretation))
 
-In section 375, delete “of the Tax Administration (Binding Rulings) Regulations 1999”.
+In [section 375](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55722), delete “of the Tax Administration (Binding Rulings) Regulations 1999”.
 
 <a id="LMS275152"></a>
 
 #### 266 Schedule 1 amended (New schedules 7 and 8 amended)
 
-In schedule 1, in new schedule 8, part B, after clause 2, insert:
+In [schedule 1](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55846), in new schedule 8, part B, after clause 2, insert:
 
 > #### 3 Small amounts of tax payable
 >
@@ -3684,7 +3672,7 @@ In schedule 1, in new schedule 8, part B, after clause 2, insert:
 
 #### 267 Section CB 14 amended (Exemption from tax of certain aircraft operators)
 
-(1) In section CB 14(1) of the Income Tax Act 1994,—
+(1) In section CB 14(1) of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md),—
 
 - (a) replace “air transport from New Zealand, the” with “air transport from New Zealand, or in air transport to New Zealand, the”:
 - (b) replace “air transport from New Zealand, if” with “air transport from New Zealand, or from that air transport to New Zealand, if”.
@@ -3711,7 +3699,7 @@ Section 267(1), (3), (4), and (6) comes into force on 1 April 1995. Section 267(
 
 #### 268 Section MD 1 amended (Refund of excess tax)
 
-Replace section MD 1(1)(b) of the Income Tax Act 1994 with:
+Replace section MD 1(1)(b) of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) with:
 
 > - (b) either—
 >   - (i) the amount has arisen on an original assessment; or
@@ -3723,7 +3711,7 @@ Replace section MD 1(1)(b) of the Income Tax Act 1994 with:
 
 #### 269 Section 64A amended (Exemption from tax of certain aircraft operators)
 
-(1) In section 64A(1) of the Income Tax Act 1976, insert, in appropriate alphabetical order:
+(1) In section 64A(1) of the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md), insert, in appropriate alphabetical order:
 
 > **Air transport to New Zealand** means the carriage to any airport in New Zealand by any aircraft of merchandise, goods, livestock, mails, or passengers emplaned or embarked on that aircraft at any airport in any country or territory outside New Zealand; and includes any flight by that aircraft to the airport in New Zealand for carriage to which that emplaning or embarking occurred from any other airport in New Zealand at which that aircraft calls en route:
 
@@ -3744,7 +3732,7 @@ Section 269 comes into force on 1 April 1984. Section 270 comes into force on 1 
 
 #### 270 Section 409 amended (Refund of excess tax)
 
-After section 409(3) of the Income Tax Act 1976, insert:
+After section 409(3) of the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md), insert:
 
 > (3B) The conditions upon which the Commissioner must refund an amount that a taxpayer has paid as tax are that the Commissioner is satisfied that—
 >
@@ -3799,7 +3787,7 @@ Section 273 comes into force on 1 July 2010.
 
 #### 274 Sections repealed
 
-Repeal sections 115, 118, 123, and 124 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019.
+Repeal [sections 115](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137041), [118](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137047), [123](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137055), and [124](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137056) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019.
 
 2020-03-31
 
@@ -3827,7 +3815,7 @@ Section 275 comes into force on 29 September 2018.
 
 #### 276 Schedule amended (Powers in other enactments to which all or part of Part 4 of Search and Surveillance Act 2012 applies)
 
-In the schedule to the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), for the item in column 1 for the Tax Administration Act 1994, replace the text in column 3 with—
+In the [schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950) to the Search and Surveillance Act 2012, for the item in column 1 for the Tax Administration Act 1994, replace the text in column 3 with—
 
 > Commissioner of Inland Revenue may have access to things described in section 17 of Tax Administration Act 1994 for purpose of inspection as described in that section
 >
@@ -4019,77 +4007,77 @@ into force on 18 March 2019 by s 2(27)
 
 #### Section CB 9 amended (Disposal within 10 years: land dealing business)
 
-In section CB 9(3), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section CB 9(3)](../2007/97-income-tax-act-2007.md#DLM1512421), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
-In section CB 9, list of defined terms, insert “Kāinga Ora–Homes and Communities”.
+In [section CB 9](../2007/97-income-tax-act-2007.md#DLM1512421), list of defined terms, insert “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267944"></a>
 
 #### Section CB 10 amended (Disposal within 10 years: land development or subdivision business)
 
-In section CB 10(3), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section CB 10(3)](../2007/97-income-tax-act-2007.md#DLM1512425), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
-In section CB 10, list of defined terms, insert “Kāinga Ora–Homes and Communities”.
+In [section CB 10](../2007/97-income-tax-act-2007.md#DLM1512425), list of defined terms, insert “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267945"></a>
 
 #### Section CB 11 amended (Disposal within 10 years of improvement: building business)
 
-In section CB 11(3), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section CB 11(3)](../2007/97-income-tax-act-2007.md#DLM1512429), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
-In section CB 11, list of defined terms, insert “Kāinga Ora–Homes and Communities”.
+In [section CB 11](../2007/97-income-tax-act-2007.md#DLM1512429), list of defined terms, insert “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267946"></a>
 
 #### Section CB 15 amended (Transactions between associated persons)
 
-In the heading to section CB 15(1B), replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
+In the heading to [section CB 15(1B)](../2007/97-income-tax-act-2007.md#DLM1512439), replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
 
 <a id="LMS267947"></a>
 
 #### Cross-heading and section CB 15D amended
 
-In the cross-heading above section CB 15D, replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
+In the cross-heading above [section CB 15D](../2007/97-income-tax-act-2007.md#LMS177309), replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
 
-In the heading to section CB 15D, replace “**Housing New Zealand Corporation**” with “**Kāinga Ora–Homes and Communities**”.
+In the heading to [section CB 15D](../2007/97-income-tax-act-2007.md#LMS177309), replace “**Housing New Zealand Corporation**” with “**Kāinga Ora–Homes and Communities**”.
 
-In section CB 15D(1), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities” in each place.
+In [section CB 15D(1)](../2007/97-income-tax-act-2007.md#LMS177309), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities” in each place.
 
-In section CB 15D, list of defined terms, insert “Kāinga Ora–Homes and Communities”.
+In [section CB 15D](../2007/97-income-tax-act-2007.md#LMS177309), list of defined terms, insert “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267948"></a>
 
 #### Section CV 1 amended (Group companies)
 
-In section CV 1(2), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section CV 1(2)](../2007/97-income-tax-act-2007.md#DLM1513087), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267949"></a>
 
 #### Section CV 2 amended (Consolidated groups: income of company in group)
 
-In section CV 2(3), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section CV 2(3)](../2007/97-income-tax-act-2007.md#DLM1513089), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267950"></a>
 
 #### Section FM 9 amended (Amounts that are company’s income)
 
-In section FM 9(3), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [section FM 9(3)](../2007/97-income-tax-act-2007.md#DLM1516644), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267951"></a>
 
 #### Section FM 15 amended (Amortising property and revenue account property)
 
-In the heading to section FM 15(8), replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
+In the heading to [section FM 15(8)](../2007/97-income-tax-act-2007.md#DLM1516657), replace “*Housing New Zealand Corporation*” with “*Kāinga Ora–Homes and Communities*”.
 
-In section FM 15(8), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities” in each place.
+In [section FM 15(8)](../2007/97-income-tax-act-2007.md#DLM1516657), replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities” in each place.
 
-In section FM 15, list of defined terms, insert “Kāinga Ora–Homes and Communities”.
+In [section FM 15](../2007/97-income-tax-act-2007.md#DLM1516657), list of defined terms, insert “Kāinga Ora–Homes and Communities”.
 
 <a id="LMS267954"></a>
 
 #### Section YA 1 amended (Definitions)
 
-In section YA 1, insert, in appropriate alphabetical order:
+In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), insert, in appropriate alphabetical order:
 
 > **Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019
 
@@ -4097,24 +4085,22 @@ In section YA 1, insert, in appropriate alphabetical order:
 
 #### Schedule 36 amended (Government enterprises)
 
-In schedule 36, part A, replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
+In [schedule 36](../2007/97-income-tax-act-2007.md#DLM1523394), part A, replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
-**Legislative history**
+**Reprints notes**
 
-2019-06-27 Introduction (Bill 158–1)
+### 1 General
 
-2019-07-23 First reading
+This is a reprint of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-07-24 Referral to Finance and Expenditure Committee
+### 2 Legal status
 
-2019-12-18 Reported from Finance and Expenditure Committee (Bill 158–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-03-04 Second reading
+### 3 Editorial and format changes
 
-2020-03-11 Committee of the whole House (Bill 158–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-03-17 Third reading
+### 4 Amendments incorporated in this reprint
 
-2020-03-23 Royal assent
-
-This Act is administered by the Inland Revenue Department.
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [section 37](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327235), [38](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327236)
