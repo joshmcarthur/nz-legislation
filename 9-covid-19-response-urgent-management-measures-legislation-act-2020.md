@@ -9,7 +9,7 @@ assent: "2020-03-25"
 
 # COVID-19 Response (Urgent Management Measures) Legislation Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/9/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/9/en/2020-03-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 March 2020
 
@@ -45,13 +45,13 @@ This Part amends the [Education Act 1989](https://github.com/joshmcarthur/nz-leg
 
 <a id="LMS326999"></a>
 
-#### 4 New Part 34 inserted
+#### 4 New Part 33A inserted
 
 After [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
-> ## Part 34 Directions relating to COVID-19
+> ## Part 33A Directions relating to COVID-19
 >
-> #### 477 Application and purpose of Part
+> #### 476A Application and purpose of Part
 >
 > (1) This Part applies while an epidemic notice is in force for COVID-19 under section 5 of the Epidemic Preparedness Act 2006.
 >
@@ -60,7 +60,7 @@ After [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > - (a) avoids, remedies, or mitigates the actual or potential adverse effects of the outbreak; and
 > - (b) facilitates co-ordinated processes and planning.
 >
-> #### 478 Interpretation
+> #### 476B Interpretation
 >
 > In this Part, unless the context otherwise requires,—
 >
@@ -75,7 +75,7 @@ After [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >
 > **governing authority**, in relation to an education entity, means the body that is primarily responsible for the governance of the education entity.
 >
-> #### 479 Power for Secretary to direct institutions in relation to COVID-19 measures
+> #### 476C Power for Secretary to direct institutions in relation to COVID-19 measures
 >
 > The Secretary may, for the purpose of this Part, direct the governing authority of an education entity (or the governing authorities of a class of education entities) to comply with any specified requirements—
 >
@@ -83,13 +83,13 @@ After [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > - (b) for the operation, control, or management of the education entity:
 > - (c) to provide education or instruction through the education entity in any specified ways (for example, through distance or online learning).
 >
-> #### 480 Effect of directions
+> #### 476D Effect of directions
 >
 > (1) Every education entity to which a direction applies must give effect to the direction on the date on which the direction is given or on any later date that is specified in the direction.
 >
 > (2) A direction overrides every other provision of this Act (apart from the provisions in this Part).
 >
-> #### 481 Publication and review of directions
+> #### 476E Publication and review of directions
 >
 > (1) As soon as practicable after a direction is given, the Secretary must ensure that it is published in the *Gazette* and on an Internet site maintained by or on behalf of the Ministry.
 >
@@ -98,7 +98,7 @@ After [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > - (a) its expiry date:
 > - (b) the end of the period for which the epidemic management notice for COVID-19 is in force.
 >
-> #### 482 Academic freedom unaffected
+> #### 476F Academic freedom unaffected
 >
 > Nothing in this Part limits the academic freedom of institutions set out in section 161.
 
