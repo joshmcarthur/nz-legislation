@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 25 March 2020
 
 **Assent:** 3 December 1985
 
@@ -7476,6 +7476,18 @@ provided that the time when that supply is made shall be determined solely by re
 
 </details>
 
+<a id="LMS330314"></a>
+
+#### 89 COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020
+
+A payment of the kind specified in clause 10 or 11 of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) of the Goods and Services Tax (Grants and Subsidies) Order 1992 (SR 1992/323) that is made in the period commencing on 17 March 2020 and ending on 23 March 2020 is not a taxable grant or subsidy for the purposes of [section 5(6D)](#DLM81877).
+
+<details><summary>Amendment history</summary>
+
+- Section 89: inserted, on 25 March 2020, by [section 35](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327231) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
+
 **Goods and Services Tax Amendment Act (No 3) 1991**
 
 1991-06-28
@@ -8278,6 +8290,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [section 35](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327231)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 242–254](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260249)
 
