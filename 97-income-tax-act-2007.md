@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 25 March 2020
 
 **Assent:** 1 November 2007
 
@@ -30348,7 +30348,9 @@ adjusted tax value, building, depreciable property, diminishing value method, gr
 (2) The threshold value for an item is—
 
 - (a) $200, if the item is acquired before 19 May 2005:
-- (b) $500, if the item is acquired on or after 19 May 2005.
+- (b) $500, if the item is acquired on or after 19 May 2005 and before 17 March 2020:
+- (c) $5,000, if the item is acquired on or after 17 March 2020 and before 17 March 2021:
+- (d) $1,000, if the item is acquired on or after 17 March 2021.
 
 **Amount of depreciation loss**
 
@@ -30381,6 +30383,14 @@ adjusted tax value, building, depreciable property, diminishing value method, gr
 acquire, amount, assessable income, business, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, fringe benefit tax, income year, property, return of income, trading stock
 
 2004 No 35 s [EE 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 38(2)(b): amended (with effect on 17 March 2020), on 25 March 2020, by [section 8(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 38(2)(c): inserted (with effect on 17 March 2020), on 25 March 2020, by [section 8(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 38(2)(d): inserted (with effect on 17 March 2020), on 25 March 2020, by [section 8(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
 
 <a id="DLM1514635"></a>
 
@@ -75554,18 +75564,35 @@ imputation credit, income tax liability, non-refundable tax credit, refundable t
 
 (4B) A person’s research and development tax credit is used by—
 
-- (a) first, the Commissioner refunding the tax credit up to a maximum of $255,000, by treating it as a refundable tax credit and applying [section LA 6(2)](#DLM1517903), if the person—
-  - (i) meets the corporate eligibility criteria in [section MX 2](#DLM6767137) (Corporate eligibility criteria); and
-  - (ii) meets the wage intensity criteria in [section MX 3](#DLM6767139) (Wage intensity criteria); and
-  - (iii) does not derive exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from dividends); and
-  - (iv) is not associated with a person that derives exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148):
+- (a) first, the Commissioner refunding the tax credit up to the maximum limit of the person’s refundability cap, by treating it as a refundable tax credit and applying [section LA 6(2)](#DLM1517903). There is no maximum limit for refunding the tax credit, if and to the extent to which—
+  - (i) the person is a levy body researcher:
+  - (ii) the tax credit is for eligible research and development expenditure on approved research providers:
 - (b) secondly, applying [section LY 8](#LMS199257) (Carry forward for remaining research and development tax credits), to the extent to which paragraph (a) does not apply to the tax credit.
 
 **Refundable credits**
 
 (5) The Commissioner refunds a refundable tax credit by applying [section LA 6](#DLM1517903), [LA 7](#DLM1517905), or [LA 8](#DLM1517907).
 
-associated person, Commissioner, exempt income, foreign attributed income, foreign income tax, imputation credit, income tax, listed company, non-refundable tax credit, refundable tax credit, research and development tax credit, supplementary dividend, tax credit
+**Meaning of refundability cap**
+
+(5B) For the purposes of this section, **refundability cap** is the amount calculated for the tax year using the following formula:
+
+own tax + other wholly-owned tax + other controller tax − double-dip allocation.
+
+**Definition of items in formula**
+
+(5C) In the formula,—
+
+- (a) **own tax** is the total amount of PAYE, ESCT, and FBT that the person (**person A**) pays for the tax year to the extent to which the total amount has not been allocated under paragraph (b) or (c) to another person for the purposes of calculating their refundability cap for the tax year:
+- (b) **other wholly-owned tax** is zero or, if person A is a company and is a member of a wholly-owned group of companies, is the amount of PAYE, ESCT, and FBT that the other members pay for the tax year and that is allocated to person A for the purposes of calculating person A’s refundability cap for the tax year:
+- (c) **other controller tax** is zero or, if person A is a company, is the total amount of PAYE, ESCT, and FBT that companies that directly or indirectly control person A pay for the tax year and that is allocated to person A for the purposes of calculating their refundability cap for the tax year:
+- (d) **double-dip allocation** means the total amount allocated to person A under paragraphs (b) and (c) that has been allocated to a person other than person A for the purposes of calculating the other person’s refundability cap for the tax year.
+
+**Relationship with material**
+
+(5D) [Section LZ 14](#LMS337875) (Research and development tax credits’ refundability: option for 2019–20 income year) may modify this section for a person’s research and development tax credits for the 2019–20 income year.
+
+approved research provider, Commissioner, eligible research and development expenditure, ESCT, FBT, foreign attributed income, foreign income tax, imputation credit, income tax, levy body researchernon-refundable tax credit, PAYE, refundability cap, refundable tax credit, research and development tax credit, supplementary dividend, tax credit
 
 2004 No 35 ss [BC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [BC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -75573,10 +75600,23 @@ associated person, Commissioner, exempt income, foreign attributed income, forei
 
 - Section LA 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 85](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186429) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LA 5(4B) heading: inserted, on 1 April 2019, by [section 9(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section LA 5(4B): inserted, on 1 April 2019, by [section 9(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section LA 5 list of defined terms **associated person**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section LA 5 list of defined terms **exempt income**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section LA 5 list of defined terms **listed company**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5(4B): replaced (with effect on 1 April 2019), on 25 March 2020, by [section 15(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5B) heading: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5B): inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5C) heading: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5C): inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5D) heading: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5(5D): inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **approved research provider**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **associated person**: repealed (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **eligible research and development expenditure**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **ESCT**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **exempt income**: repealed (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **FBT**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **levy body researcher**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **listed company**: repealed (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **PAYE**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section LA 5 list of defined terms **refundability cap**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 15(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) (and see [section 15(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327190) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section LA 5 list of defined terms **research and development tax credit**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
@@ -79996,6 +80036,31 @@ Commissioner, home vendor mortgage, loan, notice
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS337875"></a>
+
+#### LZ 14 Research and development tax credits’ refundability: option for 2019–20 income year
+
+**When this section applies**
+
+(1) This section applies for a person’s 2019–20 income year when a person chooses to apply this section in their return of income for the 2019–20 income year.
+
+(2) Despite [section LA 5(4B), (5B), and (5C)](#DLM1517901), a person’s research and development tax credit is used by—
+
+- (a) first, the Commissioner refunding the tax credit up to a maximum of $255,000, by treating it as a refundable tax credit and applying [section LA 6(2)](#DLM1517903), if the person—
+  - (i) meets the corporate eligibility criteria in [section MX 2](#DLM6767137) (Corporate eligibility criteria); and
+  - (ii) meets the wage intensity criteria in [section MX 3](#DLM6767139) (Wage intensity criteria); and
+  - (iii) does not derive exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from dividends); and
+  - (iv) is not associated with a person that derives exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148):
+- (b) secondly, applying [section LY 8](#LMS199257) (Carry forward for remaining research and development tax credits), to the extent to which paragraph (a) does not apply to the tax credit.
+
+associated person, exempt income, income year, refundable tax credit, research and development tax credit, return of income, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LZ 14: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 16(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327193) (and see [section 16(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327193) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+
+</details>
 
 <a id="DLM1518405"></a>
 
@@ -108940,6 +109005,8 @@ In this Act, unless the context requires otherwise,—
 
 **redundancy payment**
 
+**refundability cap** is defined in [section LA 5(5B)](#DLM1517901) (Treatment of remaining credits) for the purposes of that section
+
 **refundable tax credit** means a tax credit under a provision that is listed in [section LA 6(1)(a) to (j)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items)
 
 **registered as a charitable entity**
@@ -111221,6 +111288,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **reduced deficit debit**: repealed, on 1 April 2017, by [section 288(93)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **redundancy payment**: repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **refundability cap**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 29(9)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(11)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **refundable tax credit**: replaced, on 1 April 2018, by [section 243(61)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **reimbursement payment**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 278(32)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -134164,6 +134232,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [Part 1](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327217)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 3](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217935)
 
