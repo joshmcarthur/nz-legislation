@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2019
+**Version as at:** 26 March 2020
 
 **Assent:** 17 July 1987
 
@@ -1280,6 +1280,28 @@ The only provisions of this Part that apply to the following local authorities a
 
 </details>
 
+<a id="LMS329254"></a>
+
+#### 46B Modifications to section 46A while epidemic notice in force for COVID-19
+
+(1) Despite [section 46A(2), (3), and (10)](#DLM123087), an agenda and any associated report referred to in that section may be made available free of charge on the local authority’s Internet site (instead of at the locations referred to in that section).
+
+(2) A member of the public may still request a copy of the agenda or report in accordance with [section 46A(5)](#DLM123087) (and that copy must be provided by post).
+
+(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-06-25
+
+[Local Government Official Information and Meetings Act 1987](#DLM122241)
+
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+
+<details><summary>Amendment history</summary>
+
+- Section 46B: inserted, on 26 March 2020, by [section 10](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327142) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
 <a id="DLM123094"></a>
 
 #### 47 Admission of public to meetings of local authorities
@@ -1287,6 +1309,33 @@ The only provisions of this Part that apply to the following local authorities a
 Except as otherwise provided by this Part, every meeting of a local authority shall be open to the public.
 
 1962 No 113 s 3; 1975 No 125 s 3
+
+<a id="LMS329260"></a>
+
+#### 47A Modifications to section 47 while epidemic notice in force for COVID-19
+
+(1) For the purposes of [section 47](#DLM123094), **open to the public** means that the local authority,—
+
+- (a) if it is reasonably practicable, enables access to the meeting by broadcasting live the audio or video of the meeting (for example, by broadcasting it on an Internet site); and
+- (b) does 1 or both of the following as soon as practicable after the meeting ends:
+  - (i) makes an audio or a video recording of the meeting available on its Internet site:
+  - (ii) makes a written summary of the business of the meeting available on its Internet site.
+
+(2) The local authority must provide the live broadcast, and make the recording or summary available, free of charge.
+
+(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-06-25
+
+[Local Government Official Information and Meetings Act 1987](#DLM122241)
+
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 26 March 2020, by [section 11](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327146) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
 
 <a id="DLM123095"></a>
 
@@ -1377,6 +1426,28 @@ any constable, or any officer or employee of the local authority, may, at the re
 and shall be dealt with by that local authority accordingly.
 
 1962 No 113 s 7; 1975 No 125 s 6
+
+<a id="LMS329265"></a>
+
+#### 51AA Modifications to section 51 while epidemic notice in force for COVID-19
+
+(1) Despite [section 51(1)](#DLM123600), meeting minutes referred to in that section may be made available free of charge on the local authority’s Internet site (instead of at the local authority’s office).
+
+(2) A member of the public may still request a copy of the minutes in accordance with [section 51(2)](#DLM123600) (and, subject to section 51(3), that copy must be provided by post).
+
+(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-06-25
+
+[Local Government Official Information and Meetings Act 1987](#DLM122241)
+
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+
+<details><summary>Amendment history</summary>
+
+- Section 51AA: inserted, on 26 March 2020, by [section 12](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327148) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
 
 <a id="DLM123601"></a>
 
@@ -1966,6 +2037,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327138)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49087)
 
