@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 26 March 2020
 
 **Assent:** 29 September 1989
 
@@ -26012,6 +26012,115 @@ Any obligation or other commitment entered into by the managers of a private sch
 
 </details>
 
+<a id="LMS328674"></a>
+
+## Part 33A Directions relating to COVID-19
+
+<details><summary>Amendment history</summary>
+
+- Part 33A: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328664"></a>
+
+#### 476A Application and purpose of Part
+
+(1) This Part applies while an epidemic notice is in force for COVID-19 under [section 5](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
+
+(2) The purpose of this Part is to provide a response to the outbreak of COVID-19, and a recovery from it, that—
+
+- (a) avoids, remedies, or mitigates the actual or potential adverse effects of the outbreak; and
+- (b) facilitates co-ordinated processes and planning.
+
+<details><summary>Amendment history</summary>
+
+- Section 476A: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328669"></a>
+
+#### 476B Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**education entity** means—
+
+- (a) a registered school (as defined in [section 2(1)](#DLM175965)):
+- (b) a service provider (as defined in [section 309](#DLM187091)):
+- (c) a hostel (as defined in [section 2(1)](#DLM175965)):
+- (d) a private training establishment (as defined in [section 159(1)](#DLM182904)):
+- (e) an institution (as defined in [section 159(1)](#DLM182904)):
+- (f) an educational body (as defined in [section 320](#DLM187363))
+
+**governing authority**, in relation to an education entity, means the body that is primarily responsible for the governance of the education entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 476B: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328670"></a>
+
+#### 476C Power for Secretary to direct institutions in relation to COVID-19 measures
+
+The Secretary may, for the purpose of this Part, direct the governing authority of an education entity (or the governing authorities of a class of education entities) to comply with any specified requirements—
+
+- (a) to close or open the education entity or any part of it (including in relation to all, or any specified category, class, or year group, of students):
+- (b) for the operation, control, or management of the education entity:
+- (c) to provide education or instruction through the education entity in any specified ways (for example, through distance or online learning).
+
+<details><summary>Amendment history</summary>
+
+- Section 476C: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328671"></a>
+
+#### 476D Effect of directions
+
+(1) Every education entity to which a direction applies must give effect to the direction on the date on which the direction is given or on any later date that is specified in the direction.
+
+(2) A direction overrides every other provision of this Act (apart from the provisions in this Part).
+
+<details><summary>Amendment history</summary>
+
+- Section 476D: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328672"></a>
+
+#### 476E Publication and review of directions
+
+(1) As soon as practicable after a direction is given, the Secretary must ensure that it is published in the *Gazette* and on an Internet site maintained by or on behalf of the Ministry.
+
+(2) A direction expires on the earlier of—
+
+- (a) its expiry date:
+- (b) the end of the period for which the epidemic management notice for COVID-19 is in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 476E: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
+<a id="LMS328673"></a>
+
+#### 476F Academic freedom unaffected
+
+Nothing in this Part limits the academic freedom of institutions set out in [section 161](#DLM183665).
+
+<details><summary>Amendment history</summary>
+
+- Section 476F: inserted, on 26 March 2020, by [section 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS326999) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
 <a id="DLM187626"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -29822,6 +29931,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 1](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327000)
 
 [Education (Pastoral Care) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) (2019 No 78)
 
