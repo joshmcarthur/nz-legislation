@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 March 2020
 
 **Assent:** 18 December 2006
 
@@ -433,6 +433,7 @@ An immediate modification order cannot be disallowed under [Part 3](https://gith
 
 - (a) a Judge of the High Court (whether acting as a Judge of the High Court or a Judge of the Court of Appeal or the Supreme Court):
 - (b) an Associate Judge of the High Court:
+- (ba) a District Court Judge:
 - (c) a Judge of the Employment Court:
 - (d) a Judge of the Maori Land Court.
 
@@ -442,6 +443,12 @@ An immediate modification order cannot be disallowed under [Part 3](https://gith
 - (b) may be made by stating alternative means of complying with a requirement or restriction imposed by the rules.
 
 (4) Subsection (3) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(ba): inserted, on 26 March 2020, by [section 6](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327153) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
 
 <a id="DLM404607"></a>
 
@@ -475,6 +482,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 2](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327154)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
