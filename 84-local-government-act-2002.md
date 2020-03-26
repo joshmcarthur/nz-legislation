@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2020
+**Version as at:** 26 March 2020
 
 **Assent:** 24 December 2002
 
@@ -13954,6 +13954,40 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 </details>
 
+<a id="LMS328875"></a>
+
+#### 25B Modifications to clause 25A while epidemic notice in force for COVID-19
+
+(1) Subclauses (2) to (4) apply instead of [clause 25A(1)](#DLM6242063).
+
+(2) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link.
+
+(3) To that end, a member may attend a meeting by means of audio link or audiovisual link despite—
+
+- (a) [clause 27(5)(a)](#DLM175695); and
+- (b) any limitation or condition on the use of an audio link or audiovisual link that is contained in the local authority’s standing orders; and
+- (c) anything else to the contrary in the local authority’s standing orders.
+
+(4) For a Civil Defence Emergency Management Group, the reference in subclause (3) to a local authority’s standing orders includes any standing orders that apply to the Group under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+(5) Subclause (6) applies instead of [clause 25A(4)](#DLM6242063).
+
+(6) A member of the local authority or committee who attends a meeting by means of audio link or audiovisual link, in accordance with this clause, is to be counted as present for the purposes of [clause 23](#DLM175683).
+
+(7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-06-25
+
+[Local Government Act 2002](#DLM170872)
+
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 25B: inserted, on 26 March 2020, by [section 8](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327137) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+</details>
+
 <a id="DLM175691"></a>
 
 #### 26 Chairperson of meetings
@@ -20746,6 +20780,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 3](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327133)
 
 [Local Government (Ōpōtiki District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md#LMS291894) (LI 2019/331)
 
