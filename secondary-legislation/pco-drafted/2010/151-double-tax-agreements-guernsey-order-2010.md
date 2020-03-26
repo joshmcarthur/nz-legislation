@@ -10,7 +10,9 @@ gazetted: "2010-06-10"
 
 # Double Tax Agreements (Guernsey) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/151/en/2010-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/151/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 March 2020
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 8th day of June 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section BH 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Inland Revenue Department.
+
+Pursuant to [section BH 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -38,25 +46,50 @@ This order comes into force on the 28th day after the date of its notification i
 
 <a id="DLM3001995"></a>
 
-#### 3 Commencement of agreement
+#### 3 Commencement of agreement and protocol
 
-The agreement set out in the [Schedule](#DLM3001989) comes into force on the date referred to in Article 13 of the agreement as the date on which the agreement enters into force.
+(1) The agreement set out in [Schedule 1](#DLM3001989) comes into force on the date referred to in Article 13 of the agreement as the date on which the agreement enters into force.
+
+(2) The protocol set out in [Schedule 2](#LMS326934)—
+
+- (a) comes into force on the date referred to in Article 4 of the protocol as the date on which the protocol enters into force; and
+- (b) amends the agreement set out in [Schedule 1](#DLM3001989).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 heading: amended, on 26 March 2020, by [clause 4(1)](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311758) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+- Clause 3(1): amended, on 26 March 2020, by [clause 4(2)](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311758) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+- Clause 3(2): inserted, on 26 March 2020, by [clause 4(3)](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311758) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+
+</details>
 
 <a id="DLM3001997"></a>
 
 #### 4 Purposes
 
-The arrangements specified in the agreement set out in the [Schedule](#DLM3001989) have been negotiated with Guernsey for 1 or more of the purposes set out in [section BH 1(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+The arrangements specified in the agreement and protocol set out in [Schedules 1](#DLM3001989) and [2](#LMS326934) have been negotiated with Guernsey for 1 or more of the purposes set out in [section BH 1(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 26 March 2020, by [clause 5](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311759) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+
+</details>
 
 <a id="DLM3001999"></a>
 
 #### 5 Arrangements to have effect
 
-The arrangements specified in the agreement set out in the [Schedule](#DLM3001989) have effect according to the agreement.
+The arrangements specified in the agreement and protocol set out in [Schedules 1](#DLM3001989) and [2](#LMS326934) have effect according to the agreement and the protocol.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: replaced, on 26 March 2020, by [clause 6](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311761) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+
+</details>
 
 <a id="DLM3001989"></a>
 
-## Schedule Agreement between the Government of New Zealand and the States of Guernsey for the exchange of information with respect to taxes and the allocation of taxing rights with respect to certain income of individuals
+## Schedule 1 Agreement between the Government of New Zealand and the States of Guernsey for the exchange of information with respect to taxes and the allocation of taxing rights with respect to certain income of individuals
 
 [cls 3](#DLM3001995), [4](#DLM3001997), [5](#DLM3001999)
 
@@ -297,22 +330,95 @@ DONE at London, this 21st day of July, 2009, in duplicate in the English languag
 | Hon Peter Dunne | Lyndon Sean Trott |
 | Minister of Revenue of <br>New Zealand | Chief Minister |
 
+<a id="LMS326934"></a>
+
+## Schedule 2 Protocol amending the agreement between the Government of New Zealand and the States of Guernsey for the exchange of information with respect to taxes and the allocation of taxing rights with respect to certain income of individuals done at London on 21 July, 2009
+
+[cl 3(2)](#DLM3001995)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 26 March 2020, by [clause 7](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311762) of the Double Tax Agreements (Guernsey) Amendment Order 2020 (LI 2020/21).
+
+</details>
+
+The Government of New Zealand and the States of Guernsey (“the Parties”), desiring to amend the Agreement between the Government of New Zealand and the States of Guernsey for the Exchange of Information with Respect to Taxes and the Allocation of Taxing Rights with Respect to Certain Income of Individuals, done at London on 21 July, 2009 (“the 2009 Agreement”),
+
+Have agreed as follows:
+
+<a id="LMS326927"></a>
+
+### Article 1
+
+The following shall be inserted immediately after the existing fifth recital of the Preamble to the 2009 Agreement:
+
+“Intending to eliminate double taxation with respect to the taxes covered by this Agreement without creating opportunities for non-taxation or reduced taxation through tax evasion or avoidance (including through treaty-shopping arrangements aimed at obtaining reliefs provided in this Agreement for the indirect benefit of residents of third jurisdictions);”.
+
+<a id="LMS326928"></a>
+
+### Article 2
+
+In Article 11 (Mutual Agreement Procedure) of the 2009 Agreement:
+
+- (1.) The first paragraph shall be deleted and replaced by the following;
+- (“1.) Where difficulties or doubts arise between the Parties regarding the implementation, application or interpretation of this Agreement, including the application of the arm's length principle under Chapter III, the respective competent authorities shall use their best efforts to resolve the matter by mutual agreement.”.
+- (2.) The fourth paragraph shall be deleted and replaced by the following;
+- (“4.) Where a person considers that the actions of one or both of the Parties result or will result for that person in taxation not in accordance with the provisions of Chapter III of this Agreement, or will result in a transfer pricing adjustment not in accordance with the arm's length principle, that person may, irrespective of the remedies provided by the domestic law of those Parties, present a case to the competent authority of either Party. The case must be presented within three years from the first notification of the action resulting in taxation not in accordance with the provisions of this Agreement.”.
+- (3.) The fifth paragraph shall be deleted and replaced by the following;
+- (“5.) The competent authority shall endeavour, if the objection appears to it to be justified and if it is not itself able to arrive at a satisfactory solution, to resolve the case by mutual agreement with the competent authority of the other Party, with a view to the avoidance of taxation which is not in accordance with Chapter III of this Agreement or the arm's length principle. Any agreement reached shall be implemented notwithstanding any time limits in the domestic law of the Parties.”.
+
+<a id="LMS326929"></a>
+
+### Article 3
+
+The following shall be inserted immediately after Article 11 (Mutual Agreement Procedure) of the 2009 Agreement:
+
+<a id="LMS326930"></a>
+
+### “Article 11A Entitlement to benefits
+
+- (1.) Notwithstanding any provisions of this Agreement, a benefit under this Agreement shall not be granted in respect of an item of income if it is reasonable to conclude, having regard to all relevant facts and circumstances, that obtaining that benefit was one of the principal purposes of any arrangement or transaction that resulted directly or indirectly in that benefit, unless it is established that granting that benefit in these circumstances would be in accordance with the object and purpose of the relevant provisions of this Agreement.
+- (2.) Where a benefit under this Agreement is denied to a person under paragraph 1, the competent authority of the Party that would otherwise have granted this benefit shall nevertheless treat that person as being entitled to this benefit, or to different benefits with respect to a specific item of income, if such competent authority, upon request from that person and after consideration of the relevant facts and circumstances, determines that such benefits would have been granted to that person in the absence of the transaction or arrangement referred to in paragraph 1. The competent authority of the Party to which a request has been made under this paragraph will consult with the competent authority of the other Party before rejecting the request.”.
+
+<a id="LMS326931"></a>
+
+### Article 4
+
+The Parties shall notify each other, in writing, through the appropriate channel, of the completion of their constitutional and legal procedures for the entry into force of this Protocol. This Protocol shall enter into force on the date of the last notification and shall have effect from that date.
+
+IN WITNESS WHEREOF the undersigned, duly authorised thereto by their respective Governments, have signed this Protocol.
+
+DONE at London, on the Sixteenth day of September 2019, in the English language.
+
+\_\_\_\_
+
+|  |  |
+| --- | --- |
+| **For the Government of** <br>**New Zealand** | **For the States of Guernsey** |
+| \_\_\_\_<br>\_\_\_\_ |  |
+| David Evans | Deputy Jonathan Le Tocq |
+| New Zealand Deputy High Commissioner to the United Kingdom | Member, Policy & Resources Committee |
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3002041"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, gives effect to an agreement between New Zealand and Guernsey for the exchange of information with respect to taxes and the allocation of taxing rights with respect to certain income of individuals.
-
-The agreement comes into force when the parties have notified each other that domestic procedures for bringing the agreement into force have been completed.
-
-Once it has entered into force, the agreement has effect in relation to the exchange of information relating to taxes and the allocation of taxing rights despite anything in the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), any other Inland Revenue Act, the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 June 2010.
 
-This order is administered by the Inland Revenue Department.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Double Tax Agreements (Guernsey) Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Double Tax Agreements (Guernsey) Amendment Order 2020](../2020/21-double-tax-agreements-guernsey-amendment-order-2020.md#LMS311751) (LI 2020/21)
