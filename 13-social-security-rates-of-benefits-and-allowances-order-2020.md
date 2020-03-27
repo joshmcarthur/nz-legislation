@@ -10,7 +10,9 @@ gazetted: "2020-02-27"
 
 # Social Security (Rates of Benefits and Allowances) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/13/en/2020-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/13/en/2020-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 24th day of February 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Social Development.
 
 This order is made under [sections 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026), [452A](../../../act/public/2018/32-social-security-act-2018.md#LMS209600), and [453](../../../act/public/2018/32-social-security-act-2018.md#DLM6784028) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) on the advice and with the consent of the Executive Council.
 
@@ -41,7 +49,13 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2020.
 - (a) [clause 3](#LMS312560) comes into force as stated in clause 3(2):
 - (b) [clause 4](#LMS312561) comes into force as stated in clause 4(2):
 - (c) [clause 5](#LMS312562) comes into force as stated in clause 5(2):
-- (d) [clause 6](#LMS312563) comes into force immediately after the commencement of clauses 4 and 5.
+- (d) [clause 6](#LMS312563) comes into force immediately after the commencement of clauses 3, 4, and 5.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(2)(d): amended, on 27 March 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
 
 <a id="LMS312560"></a>
 
@@ -96,6 +110,17 @@ refer to clause 2(2)(c) and clause 6(2)
 
 (2) In each provision of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) listed in the first column of [Part 2](#LMS312575) of Schedule 2 of this order, replace the amount set out opposite to that provision in the second column with the amount set out opposite to that provision in the third column.
 
+(3) In each provision of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) listed in the first column of [Part 3](#LMS329165) of Schedule 2 of this order, replace the amount set out opposite to that provision in the second column with the amount set out opposite to that provision in the third column.
+
+(4) In each provision of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) listed in the first column of [Part 4](#LMS329167) of Schedule 2 of this order, replace the amount set out opposite to that provision in the second column with the amount set out opposite to that provision in the third column.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(3): inserted, on 27 March 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+- Clause 6(4): inserted, on 27 March 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
+
 <a id="LMS312571"></a>
 
 ## Schedule 1 Mandatory adjustments
@@ -142,6 +167,8 @@ refer to clause 2(2)(c) and clause 6(2)
 | Clause 1(g)(ii) | 482.20 | 497.08 |
 | Clause 1(h)(i) | 228.07 | 235.11 |
 | Clause 1(h)(ii) | 254.12 | 261.96 |
+| Clause 2 | 358.07 | 380.11 |
+|  | 45.63 | 47.03 |
 | Clause 7(a) | 228.07 | 235.11 |
 | Clause 7(b) | 254.12 | 261.96 |
 | *Schedule 4, Part 6 (Rates and component of youth payment and young parent payment, and criteria for incentive payments)* |  |  |
@@ -157,6 +184,12 @@ refer to clause 2(2)(c) and clause 6(2)
 | *Schedule 4, Part 11 (Rates of generally abolished former DPB for solo parents under section 27B of Social Security Act 1964 as saved by clause 55 of Schedule 1 of Social Security Act 2018 for reciprocity agreement applicants or recipients)* |  |  |
 | Clause 1 | 339.69 | 350.17 |
 | Clause 2 | 228.07 | 235.11 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 27 March 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
 
 <a id="LMS312568"></a>
 
@@ -197,9 +230,15 @@ refer to clause 2(2)(c) and clause 6(2)
 
 <a id="LMS312573"></a>
 
-## Part 1 Increases to social security asset limits, etc
+## Part 1 Increases to social security income limits, allowances, and asset limits
 
-| **Provision amended**<br>*Schedule 4, Part 3 (Supported living payment)*<br>Clause 2<br>*Schedule 4, Part 9 (Child disability allowance and disability allowance)*<br>Clause 1<br>Clause 2<br>Clause 3 | **Old amount ($)**<br>358.07<br>45.63<br>48.45<br>64.29<br>40.10 | **New amount ($)**<br>380.11<br>47.03<br>49.26<br>65.36<br>40.77 |
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 heading: amended, on 27 March 2020, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
+
+| **Provision amended**<br>*Schedule 4, Part 6 (Youth payment and young parent payment income limits)*<br>Clause 11<br>Clause 12<br>*Schedule 4, Part 9 (Child disability allowance and disability allowance)*<br>Clause 1<br>Clause 2<br>Clause 3 | **Old amount ($)**<br>220.90<br>270.90<br>220.90<br>320.90<br>48.45<br>64.29<br>40.10 | **New amount ($)**<br>224.58<br>274.58<br>224.58<br>324.58<br>49.26<br>65.36<br>40.77 |
 | --- | --- | --- |
 | *Schedule 5, Part 1 (Asset limits)* |  |  |
 | Clause 1 | 1,095.16 | 1,113.36 |
@@ -219,6 +258,13 @@ refer to clause 2(2)(c) and clause 6(2)
 | Clause 13 | 753.94 | 766.47 |
 | Clause 14 | 794.34 | 807.54 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 27 March 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+- Schedule 2 Part 1: amended, on 27 March 2020, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
+
 <a id="LMS312575"></a>
 
 ## Part 2 Increases to superannuation entitlements
@@ -234,45 +280,107 @@ refer to clause 2(2)(c) and clause 6(2)
 | Clause 3 | 45.28 | 46.03 |
 | Clause 4 | 40.10 | 40.77 |
 
+<a id="LMS329165"></a>
+
+## Part 3 COVID-19 Recovery Package increases to social security benefits
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3: inserted, on 27 March 2020, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
+
+| **Provision amended** | **Old amount ($)** | **New amount ($)** |
+| --- | --- | --- |
+| *Schedule 4, Part 1 (Jobseeker support)* |  |  |
+| Clause 1(a) | 150.48 | 175.48 |
+| Clause 1(b) | 188.10 | 213.10 |
+| Clause 1(c) | 235.11 | 260.11 |
+| Clause 1(d) | 225.74 | 250.74 |
+| Clause 1(e) | 350.17 | 375.17 |
+| Clause 1(f) | 350.17 | 375.17 |
+| Clause 1(g)(i) | 188.10 | 200.60 |
+| Clause 1(g)(ii) | 201.53 | 214.03 |
+| Clause 1(h)(i) | 188.10 | 200.60 |
+| Clause 1(h)(ii) | 214.96 | 227.46 |
+| Clause 1(i)(i) | 188.10 | 200.60 |
+| Clause 1(i)(ii) | 214.96 | 227.46 |
+| Clause 1(j)(i) | 376.20 | 401.20 |
+| Clause 1(j)(ii) | 403.06 | 428.06 |
+| Clause 2 | 188.10 | 200.60 |
+| Clause 3(i) | 188.10 | 200.60 |
+| Clause 3(ii) | 201.53 | 214.03 |
+| *Schedule 4, Part 2 (Sole parent support)* |  |  |
+| Clause 1 | 350.17 | 375.17 |
+| *Schedule 4, Part 3 (Supported living payment)* |  |  |
+| Clause 1(a) | 228.31 | 253.31 |
+| Clause 1(b) | 282.14 | 307.14 |
+| Clause 1(c) | 397.50 | 422.50 |
+| Clause 1(d)(i) | 235.11 | 247.61 |
+| Clause 1(d)(ii) | 248.54 | 261.04 |
+| Clause 1(e)(i) | 235.11 | 247.61 |
+| Clause 1(e)(ii) | 261.96 | 274.46 |
+| Clause 1(f)(i) | 235.11 | 247.61 |
+| Clause 1(f)(ii) | 261.96 | 274.46 |
+| Clause 1(g)(i) | 470.22 | 495.22 |
+| Clause 1(g)(ii) | 497.08 | 522.08 |
+| Clause 1(h)(i) | 235.11 | 247.61 |
+| Clause 1(h)(ii) | 261.96 | 274.46 |
+| Clause 2 | 380.11 | 392.61 |
+|  | 47.03 | 59.53 |
+| Clause 7(a) | 235.11 | 247.61 |
+| Clause 7(b) | 261.96 | 274.46 |
+| *Schedule 4, Part 6 (Rates and component of youth payment and young parent payment, and criteria for incentive payments)* |  |  |
+| Clause 1 | 188.10 | 213.10 |
+| Clause 2 | 177.34 | 202.34 |
+| Clause 3 | 350.17 | 375.17 |
+| Clause 4 | 188.10 | 200.60 |
+| Clause 5(a) | 214.96 | 227.46 |
+| Clause 5(b) | 201.53 | 214.03 |
+| *Schedule 4, Part 10 (Rates of generally abolished former widows’ benefits under section 21 of Social Security Act 1964 as saved by clause 55 of Schedule 1 of Social Security Act 2018 for reciprocity agreement applicants or recipients)* |  |  |
+| Clause 1 | 350.17 | 375.17 |
+| Clause 2 | 235.11 | 260.11 |
+| *Schedule 4, Part 11 (Rates of generally abolished former DPB for solo parents under section 27B of Social Security Act 1964 as saved by clause 55 of Schedule 1 of Social Security Act 2018 for reciprocity agreement applicants or recipients)* |  |  |
+| Clause 1 | 350.17 | 375.17 |
+| Clause 2 | 235.11 | 260.11 |
+
+<a id="LMS329167"></a>
+
+## Part 4 COVID-19 Recovery Package increases to winter energy payment
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4: inserted, on 27 March 2020, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
+
+</details>
+
+| **Provision amended** | **Old amount ($)** | **New amount ($)** |
+| --- | --- | --- |
+| *Schedule 4, Part 8 (Winter energy payment)* |  |  |
+| Clause 1(a) | 450 | 900 |
+| Clause 1(b) | 700 | 1,400 |
+| Clause 1(c) | 700 | 1,400 |
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS312577"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 April 2020, increases a range of benefits, allowances, asset limits, and superannuation entitlements, etc. The increases reflect both mandatory adjustments and some additional discretionary increases.
-
-Where a net average wage increase is required, it reflects the increase of 3.09% between the net average wage from the December 2018 quarter to the December 2019 quarter.
-
-Annual net average wage increases are required under [section 452A](../../../act/public/2018/32-social-security-act-2018.md#LMS209600) of the Social Security Act 2018 for the following benefits: jobseeker support, sole parent support, supported living payment, youth payment and young parent payment, former widows’ benefit, and former domestic purposes benefit.
-
-These increases are set out in *[Part 1](#LMS312566) of Schedule 1*.
-
-Where an annual consumers price index (**CPI**) increase is required, it reflects the increase of 1.66% in the New Zealand Consumers Price Index from the December 2018 quarter to the December 2019 quarter, calculated for all quarters using the New Zealand Consumers Price Index (All Groups), excluding cigarettes and other tobacco products.
-
-Annual CPI increases are required under [section 453](../../../act/public/2018/32-social-security-act-2018.md#DLM6784028) of the Social Security Act 2018 for the following benefits: orphan’s benefit, unsupported child’s benefit, and the hospital rate.
-
-These increases are set out in *[Part 2](#LMS312568) of Schedule 1*.
-
-Annual CPI increases are also required, under [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001, to superannuation entitlements. Those increases may sometimes also be more than the CPI increase in order to meet the further requirements (in [sections 15(3)(a) and (b)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of that Act) that the increases maintain a specified relationship to the net average wage and also maintain the proportional relationship of specified rates. The total of the increases required by both sections 15 and 16 of the Act is set out in *[Part 2](#LMS312575) of Schedule 2*.
-
-The discretionary increases made under [section 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) of the Social Security Act 2018 are in respect of—
-
-- the income thresholds for a totally blind beneficiary to be eligible for an additional allowance:
-- the rates of child disability allowance and disability allowance:
-- the abatement rates and income limits for the youth payment and young parent payment:
-- various asset and income limits that may be applied to certain assistance.
-
-These increases are set out in *[Part 1](#LMS312573) of Schedule 2*.
-
-Increases to superannuation entitlements, which build on the increases set out in *[Part 3](#LMS312570) of Schedule 1*, are also made, as the current practice is to ensure that the net married couple rate of New Zealand superannuation is set at a minimum of 66% of the net average wage as at 31 December 2019. The rates of New Zealand superannuation that are amended in all cases are the gross rates, but the increase has been calculated in relation to the net rate in each case. Single rates are increased consequentially in order to maintain the proportional relationship of rates. These increases are set out in *[Part 2](#LMS312575) of Schedule 2*.
-
-This order is a confirmable instrument, and an annual confirmable instrument, under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked, or taken to have been invalid for past operation, at the close of 30 June 2021 unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 February 2020.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) (LI 2020/49)
