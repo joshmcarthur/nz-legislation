@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2020
+**Version as at:** 30 March 2020
 
 Patsy Reddy, Governor-General
 
@@ -68,6 +68,11 @@ These regulations are the Social Security Regulations 2018.
 
 **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
 
+**emergency housing contribution** means an amount that—
+
+- (a) is a contribution to the cost of emergency housing assistance paid to or for the credit of a person under the Special Needs Grants Programme; and
+- (b) is under the terms and conditions of that programme payable as an expense by, or recoverable as a debt of the kind referred to in [regulation 206(d)](#LMS96762) from, the person to or for the credit of whom that assistance is paid
+
 **family violence** includes, but is not limited to, family violence as that term is defined in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **foster child** means a child (except a dependent child) placed in a person’s charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Oranga Tamariki Act 1989
@@ -78,13 +83,27 @@ These regulations are the Social Security Regulations 2018.
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
-**reciprocity agreement** means an agreement (for example, one entitled a Convention), or an alteration to an agreement, with the Government of another country providing for reciprocity in respect of matters relating to social security monetary benefits.
+**reciprocity agreement** means an agreement (for example, one entitled a Convention), or an alteration to an agreement, with the Government of another country providing for reciprocity in respect of matters relating to social security monetary benefits
+
+**Special Needs Grants Programme** means the Special Needs Grants Programme—
+
+- (a) approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+- (b) saved by [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Social Security Act 2018 as if it were approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act; and
+- (c) as in force (as amended under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act with effect) on or after 30 March 2020
+
+**transitional housing contribution** means an amount that—
+
+- (a) is a contribution to the cost of transitional housing funded partly or wholly by assistance paid by the Ministry of Housing and Urban Development; and
+- (b) is under the terms and conditions of that assistance payable as an expense by, or recoverable as a debt from, a person provided that housing because of that assistance.
 
 (2) In these regulations, unless the context otherwise requires, terms used and not defined, but listed in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act, have the meanings given to them (for the relevant provisions or purposes of the Act) by the definitions set out, or referred to, in Schedule 2 of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **emergency housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 3(1) **family violence**: amended, on 1 July 2019, by [regulation 4](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193938) of the Social Security (Family Violence) Amendment Regulations 2019 (LI 2019/99).
+- Regulation 3(1) **Special Needs Grants Programme**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+- Regulation 3(1) **transitional housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 
 </details>
 
@@ -1386,10 +1405,33 @@ SR 2005/334 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 67 Prescribed period of support
 
+**Prescribed period**
+
 (1) The prescribed period referred to in [section 96(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act is—
 
+- (aa) the exceptional circumstances longer fixed period (as defined by subclause (1B)), if subclause (1A) applies to the applicant; and
 - (a) the shorter fixed period (as defined by subclause (3)), if subclause (2) applies to the applicant; and
 - (b) 13 weeks after temporary additional support commences (the **standard period**), in all other cases.
+
+**Exceptional circumstances longer fixed period**
+
+(1A) This subclause applies to the applicant if, when temporary additional support is granted, MSD considers that, because of exceptional circumstances, on a date (the **non-qualification date**) after (rather than before, or at) the end of the standard period—
+
+- (a) the deficiency will reduce to nil; or
+- (b) the applicant will for any reason be ineligible for temporary additional support; or
+- (c) temporary additional support will for any reason not be payable to the applicant.
+
+(1B) The **exceptional circumstances longer fixed period** means a period that is fixed by MSD, but that must—
+
+- (a) start at the same time as, but be longer than, the standard period; and
+- (b) end on or after the close of the day before the non-qualification date.
+
+(1C) In this regulation, **exceptional circumstances** includes, without limitation, any of the following:
+
+- (a) a state of local emergency or state of national emergency in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (b) effects of an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
+
+**Shorter fixed period**
 
 (2) This subclause applies to the applicant if, when temporary additional support is granted, MSD considers that, on a date (the **non-qualification date**) before the end of the standard period,—
 
@@ -1403,6 +1445,18 @@ SR 2005/334 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) end on or after the close of the day before the non-qualification date.
 
 SR 2005/334 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(1) heading: inserted, on 30 March 2020, by [regulation 4(1)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1)(aa): inserted, on 30 March 2020, by [regulation 4(2)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1A) heading: inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1A): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1B): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1C): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(2) heading: inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
 
 <a id="LMS96427"></a>
 
@@ -1563,7 +1617,9 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (b) include arrears except any that were incurred while the person or the person’s spouse or partner was in receipt of—
   - (i) an accommodation benefit under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350); or
   - (ii) an accommodation supplement, a rent rebate allowance, or a tenure protection allowance under the Act; or
-  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992).
+  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992); and
+- (c) include an emergency housing contribution (as that term is defined in [regulation 3(1)](#LMS96236)); and
+- (d) include a transitional housing contribution (as that term is defined in [regulation 3(1)](#LMS96236)).
 
 (6) **Agreed period payments**, in relation to an item referred to in any of subclauses (3)(b) and (h) and (9), means payments, during the agreed period, under a consumer credit contract or other arrangement that—
 
@@ -1607,6 +1663,8 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(3)(h): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(3)(i): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+- Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(9): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Regulation 71(10): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 
@@ -3886,9 +3944,18 @@ MSD may, under [section 334](../../../act/public/2018/32-social-security-act-201
 
 - (a) the beneficiary is a patient in hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
 - (b) the beneficiary is in residential disability care or rest home care within the meaning of that section:
-- (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+- (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
+- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d).
 
 SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 189(d): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 189(e): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
 
 <a id="LMS96729"></a>
 
@@ -4350,7 +4417,15 @@ The following sums are debts due to the Crown:
 - (a) relevant considerations specified in debt recovery directions given under [regulation 211](#LMS96770); and
 - (b) all other relevant considerations.
 
+(4) Despite subclauses (1)(a) and (3), the rate of recovery of a debt that is an emergency housing contribution must be one that is not inconsistent with the provisions of the Special Needs Grants Programme (as those terms are defined in [regulation 3(1)](#LMS96236)) about recovery of a debt of that kind.
+
 1964 No 136 [s 86(1BA)(a), (1BB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 209(4): inserted, on 30 March 2020, by [regulation 6](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311277) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+
+</details>
 
 <a id="LMS96769"></a>
 
@@ -4360,7 +4435,15 @@ The following sums are debts due to the Crown:
 
 (2) MSD may defer temporarily recovery of the debt if MSD is satisfied that, in the particular case, there exist circumstances of a kind specified by debt recovery directions given under [regulation 211](#LMS96770).
 
+(3) However, nothing in this regulation enables MSD to defer temporarily recovery of a debt that is an emergency housing contribution.
+
 1964 No 136 [s 86(1BA)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 210(3): inserted, on 30 March 2020, by [regulation 7](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311278) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+
+</details>
 
 <a id="LMS96770"></a>
 
@@ -4670,7 +4753,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 In this subpart, unless the context otherwise requires,—
 
-**benefit debt** means a debt due to the Crown, and subject to recovery, under [section 362(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783865) (MSD’s duty to recover debts) of the Act
+**benefit debt** means a debt due to the Crown (other than a debt that is an emergency housing contribution), and subject to recovery, under [section 362(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783865) (MSD’s duty to recover debts) of the Act
 
 **cash assets** has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Act
 
@@ -4712,6 +4795,12 @@ In this subpart, unless the context otherwise requires,—
 - (f) a supported living payment.
 
 SR 2007/86 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 227 **benefit debt**: amended, on 30 March 2020, by [regulation 8](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311281) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+
+</details>
 
 ### Eligibility to request debt recovery suspension
 
@@ -6078,6 +6167,80 @@ The revocation of [regulation 179A](#LMS324163) on 23 November 2020 does not aff
 
 </details>
 
+<a id="LMS329576"></a>
+
+## Part 3 Provision relating to Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 30 March 2020, by [regulation 9](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311283) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+
+</details>
+
+<a id="LMS329584"></a>
+
+#### 3 Application of regulation 71(5)(d)
+
+[Regulation 71(5)(d)](#LMS96441) applies to a transitional housing contribution (as that term is defined in [regulation 3(1)](#LMS96236))—
+
+- (a) whether it arose before, on, or after 30 March 2020; but
+- (b) only to the extent that it is, on or after 30 March 2020, payable as an expense by, or recoverable as a debt from, a person provided that housing because of the assistance concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 30 March 2020, by [regulation 9](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311283) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+
+</details>
+
+<a id="LMS329838"></a>
+
+## Part 4 Provisions relating to Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 30 March 2020, by [regulation 6](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328724) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
+
+<a id="LMS330013"></a>
+
+#### 4 Meaning of Amendment Regulations
+
+In this Part, **Amendment Regulations** means the [Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328709).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 30 March 2020, by [regulation 6](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328724) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
+
+<a id="LMS330014"></a>
+
+#### 5 Application of regulation 67(1)(aa), (1A), (1B), and (1C)
+
+[Regulation 67(1)(aa), (1A), (1B), and (1C)](#LMS96420) applies only to temporary additional support granted after the commencement of the Amendment Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 30 March 2020, by [regulation 6](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328724) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
+
+<a id="LMS330015"></a>
+
+#### 6 Application of regulation 189(d) and (e)
+
+[Regulation 189(d) and (e)](#LMS96728) prescribes circumstances in which MSD may, after the commencement of the Amendment Regulations, and under [section 334](../../../act/public/2018/32-social-security-act-2018.md#DLM6783816) of the Act, consider an exemption from expiry under [section 332](../../../act/public/2018/32-social-security-act-2018.md#DLM6783814) of the Act for a specified benefit that is—
+
+- (a) a specified benefit granted before that commencement, but the expiry date for which is on or after that commencement; or
+- (b) a specified benefit granted on or after that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 30 March 2020, by [regulation 6](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328724) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7371,9 +7534,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328709) (LI 2020/53)
+
 [Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322978) (LI 2020/34)
 
 [Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319990) (LI 2020/32)
+
+[Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311259) (LI 2020/20)
 
 [Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274685) (LI 2019/264)
 
