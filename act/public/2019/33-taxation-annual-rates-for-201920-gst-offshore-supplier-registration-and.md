@@ -9,9 +9,9 @@ assent: "2019-06-26"
 
 # Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2020-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 31 March 2020
 
 **Assent:** 26 June 2019
 
@@ -2478,23 +2478,13 @@ re section 2(22)
 
 #### 115 Section 4 amended (Interpretation)
 
-(1) In [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936), definition of **primary employment earnings**, before paragraph (a), insert:
+<details><summary>Amendment history</summary>
 
-> - (aa) includes a schedular payment paid to the borrower in the pay period; and
+- Section 115: repealed, on 31 March 2020, by [section 274](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274541) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
-(2) In [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936), definition of **salary or wages**, replace paragraphs (a) and (b) with:
+</details>
 
-> - (a) includes an extra pay; and
-> - (b) includes a schedular payment, except as provided in section 202A
-
-(3) In [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936), insert in its appropriate alphabetical order:
-
-> **schedular payment** has the same meaning as in section RD 8 (Schedular payments) of the Income Tax Act 2007
-
-(4) In [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936), definition of **secondary employment earnings**, replace paragraphs (a) and (b) with:
-
-> - (a) includes an extra pay; but
-> - (b) does not include a schedular payment
+*\[Repealed\]*
 
 <a id="LMS137043"></a>
 
@@ -2533,7 +2523,13 @@ Replace [section 23(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3180085) w
 
 #### 118 Section 73 amended (Meaning of adjusted net income, Schedule 3 adjustments, and related terms)
 
-In [section 73(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3180163), definition of **adjusted net income**, paragraph (b), after “excludes salary and wages”, insert “(but *see* section 202A in relation to schedular payments)”.
+<details><summary>Amendment history</summary>
+
+- Section 118: repealed, on 31 March 2020, by [section 274](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274541) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS137049"></a>
 
@@ -2577,23 +2573,25 @@ Repeal [section 137](../2011/62-student-loan-scheme-act-2011.md#DLM3885564).
 
 #### 123 New section 202A inserted (Treatment of schedular payments)
 
-After [section 202](../2011/62-student-loan-scheme-act-2011.md#DLM3180411), insert:
+<details><summary>Amendment history</summary>
 
-> #### 202A Treatment of schedular payments
->
-> (1) Sections 63 to 68C do not apply in respect of schedular payments.
->
-> (2) In section 73(1), definition of **adjusted net income**, paragraph (b), schedular payments are excluded only to the extent that deductions have been made as required by subpart 1 of Part 2.
->
-> (3) Schedular payments are disregarded for the purpose of calculating the amount of interim payments that a borrower is obliged to pay towards the 2020–21 and later tax years’ end-of-year repayment obligation in accordance with section 82 or 83 and section 84 or 85.
+- Section 123: repealed, on 31 March 2020, by [section 274](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274541) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS137056"></a>
 
 #### 124 Schedule 2 amended (Application of PAYE rules for purposes of section 70)
 
-(1) In Schedule 2, [clause 2(a)](../2011/62-student-loan-scheme-act-2011.md#DLM3180453), replace “RD 8” with “RD 9”.
+<details><summary>Amendment history</summary>
 
-(2) In Schedule 2, [clause 2(a)](../2011/62-student-loan-scheme-act-2011.md#DLM3180453), replace “RD 17(2) and (3), and RD 18 to RD 20” with “and RD 17(2) and (3)”.
+- Section 124: repealed, on 31 March 2020, by [section 274](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274541) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS137058"></a>
 
@@ -2865,4 +2863,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 273](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259733)
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 273](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259733), [274](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS274541)
