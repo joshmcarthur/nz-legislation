@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 April 2020
 
 Jerry Mateparae, Governor-General
 
@@ -381,7 +381,7 @@ Where 2 or more territorial authorities jointly produce a provisional LAP or joi
 
 (2) If the provisional LAP has been developed by a single territorial authority, the notice—
 
-- (a) must be published once in a newspaper that is —
+- (a) must be published once in a newspaper that is—
   - (i) a daily newspaper circulating in the authority's district; or
   - (ii) another newspaper in the district with a circulation not less than that of a daily newspaper circulating in the district; and
 - (b) for as long as the provisional LAP is current, must also be published by being prominently displayed on the authority’s internet site.
@@ -502,7 +502,7 @@ The secretary of a licensing committee must, in relation to each special licence
 (1) A qualification is a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
 
 - (a) it relates to the management of licensed premises; and
-- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (b) *\[Revoked\]*
 - (c) before awarding it to any person, the organisation was satisfied that the person had successfully completed the following 2 New Zealand Qualifications Authority unit standards:
   - (i) version 8 (or any later version) of unit standard 4646 (which requires a person to demonstrate knowledge of the Act); and
   - (ii) version 5 (or any later version) of unit standard 16705 (which requires a person to demonstrate knowledge of host responsibility requirements as a manager).
@@ -510,7 +510,7 @@ The secretary of a licensing committee must, in relation to each special licence
 (2) A qualification is also a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
 
 - (a) it relates to the management of licensed premises; and
-- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (b) *\[Revoked\]*
 - (c) it is intended by the organisation to provide bridging training to enable the holders of manager’s certificates under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and people with qualifications based on that Act, to qualify for manager’s certificates under the Act (and is known as the Licence Controller Qualification Bridging Test, or has some similar name); and
 - (d) before awarding it to any person, the organisation was satisfied that the person—
   - (i) held a Licence Controller Qualification awarded under [regulation 21AAC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the Sale of Liquor Regulations 1990; or
@@ -523,7 +523,9 @@ The secretary of a licensing committee must, in relation to each special licence
 <details><summary>Amendment history</summary>
 
 - Regulation 23: replaced, on 8 January 2015, by [regulation 4](../2014/359-sale-and-supply-of-alcohol-amendment-regulations-2014.md#DLM6248586) of the Sale and Supply of Alcohol Amendment Regulations 2014 (LI 2014/359).
+- Regulation 23(1)(b): revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 23(2): amended, on 11 December 2015, by [regulation 4](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671208) of the Sale and Supply of Alcohol Amendment Regulations 2015 (LI 2015/303).
+- Regulation 23(2)(b): revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -2418,6 +2420,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
