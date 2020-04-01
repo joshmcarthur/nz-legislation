@@ -2,16 +2,16 @@
 title: "Taratahi Agricultural Training Centre (Wairarapa) Act 1969"
 work: "act/public/1969/138"
 number: "1969 No 138"
-assent: "1969-10-24"
+assent: "1969-10-23"
 ---
 
 <a id="DLM394056"></a>
 
 # Taratahi Agricultural Training Centre (Wairarapa) Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 April 2020
 
 **Assent:** 24 October 1969
 
@@ -41,7 +41,7 @@ An Act to make provision for the control and management of the Taratahi Agricult
 
 ## Preamble
 
-Whereas the lands described in the [Schedule](#DLM394325) and known as the Wairarapa Cadet Training Farm and certain livestock were in the year 1918 conveyed as a gift to the Crown by certain residents of the Wairarapa district to be held upon the following trusts:
+Whereas the lands described in the Schedule and known as the Wairarapa Cadet Training Farm and certain livestock were in the year 1918 conveyed as a gift to the Crown by certain residents of the Wairarapa district to be held upon the following trusts:
 
 - (a) as a demonstration farm to provide in a practical and efficient manner an object lesson to learners and to farmers in sound, practical, modern profit-earning farming practice, nothing to be done either in the shape of erection of farm buildings or farming methods which is not within the capacity, financially, of the ordinary farmer:
 - (b) as a place for accommodating returned soldiers desirous of learning good farming methods and giving them all facilities for doing so:
@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the responsible Minister
 
-**training centre** means the Taratahi Agricultural Training Centre (Wairarapa) comprising the lands described in the [Schedule](#DLM394325)
+**training centre** means the Taratahi Agricultural Training Centre (Wairarapa) comprising the lands described in the Schedule
 
 **trust board** means the Taratahi Agricultural Training Centre (Wairarapa) Trust Board established by this Act
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (a) 1 member to be appointed on the nomination of the committee of the Masterton Agricultural and Pastoral Association:
 - (b) 1 member to be appointed on the nomination of the committee of the Wairarapa and East Coast Pastoral and Agricultural Society:
 - (c) 1 member to be appointed on the nomination of the Federated Farmers of New Zealand Wairarapa Provincial District Incorporated:
-- (d) 1 member to be appointed on the nomination of the Agriculture Industry Training Organisation Incorporated:
+- (d) 1 member appointed on the nomination of the workforce development council whose specified industry coverage includes agriculture:
 - (e) *\[Repealed\]*
 - (f) 1 member to be appointed on the nomination of the Minister of Education:
 - (g) the chief executive of the new Ministry:
@@ -124,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 (3) The members of the trust board other than the chief executive of the new Ministry shall be appointed by the Minister, they shall be appointed for a term of 4 years, and shall be eligible for reappointment:
 
-provided that the members of the committee of trustees referred to in the [Preamble](#DLM394061) holding office at the commencement of this Act shall be members of the trust board as if they had been appointed under this section, and, subject to [section 4](#DLM394095), shall hold office for the remainder of the term for which they were appointed to be members of that committee.
+provided that the members of the committee of trustees referred to in the Preamble holding office at the commencement of this Act shall be members of the trust board as if they had been appointed under this section, and, subject to [section 4](#DLM394095), shall hold office for the remainder of the term for which they were appointed to be members of that committee.
 
 (4) *\[Repealed\]*
 
@@ -133,7 +133,7 @@ provided that the members of the committee of trustees referred to in the [Pream
 - Section 3 heading: amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 3(1): amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 3(2): substituted, on 8 March 1985, by section 2 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1985 (1985 No 39).
-- Section 3(2)(d): amended, on 7 July 2010, by [section 4](../2010/89-taratahi-agricultural-training-centre-wairarapa-amendment-act-2010.md#DLM3044705) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2010 (2010 No 89).
+- Section 3(2)(d): replaced, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 3(2)(e): repealed, on 2 September 1996, by [section 2(1)(b)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407217) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2)(g): amended, on 1 March 1998, pursuant to [section 5(1)(a)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(2)(h): substituted, on 2 September 1996, by [section 2(1)(c)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407217) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
@@ -195,7 +195,7 @@ provided that the members of the committee of trustees referred to in the [Pream
 
 #### 6 Meetings of trust board
 
-(1) The first meeting of the trust board shall be held at a time and place appointed by the person holding office at the commencement of this Act as the chairman of the committee of trustees referred to in the [Preamble](#DLM394061).
+(1) The first meeting of the trust board shall be held at a time and place appointed by the person holding office at the commencement of this Act as the chairman of the committee of trustees referred to in the Preamble.
 
 (2) Subsequent meetings of the trust board shall be held at such times and places as the board or the chairman appoints from time to time.
 
@@ -229,17 +229,17 @@ provided that the members of the committee of trustees referred to in the [Pream
 
 #### 7 Functions of trust board
 
-The functions of the trust board shall be to administer all real and personal property vested in it upon the trusts specified in the [Preamble](#DLM394061):
+The functions of the trust board shall be to administer all real and personal property vested in it upon the trusts specified in the Preamble:
 
-provided that for the purposes of this Act the expression **modern practical farming practice** in paragraph (c) of the [Preamble](#DLM394061) shall include theoretical tuition and training.
+provided that for the purposes of this Act the expression **modern practical farming practice** in paragraph (c) of the Preamble shall include theoretical tuition and training.
 
 <a id="DLM394302"></a>
 
 #### 8 Vesting of property in trust board
 
-(1) The land described in the [Schedule](#DLM394325) is hereby vested in the trust board for an estate in fee simple, subject to the provisions of this Act.
+(1) The land described in the Schedule is hereby vested in the trust board for an estate in fee simple, subject to the provisions of this Act.
 
-(2) All personal property vested in the Crown immediately before the commencement of this Act and held for the purposes of the trust specified in the [Preamble](#DLM394061) is hereby vested in the trust board for the purposes of this Act.
+(2) All personal property vested in the Crown immediately before the commencement of this Act and held for the purposes of the trust specified in the Preamble is hereby vested in the trust board for the purposes of this Act.
 
 (3) If any question arises as to whether or not any personal property has vested in the trust board pursuant to subsection (2), that question shall be determined by the Minister, whose decision shall be final.
 
@@ -312,9 +312,9 @@ Except with the prior consent of the Minister, the trust board shall not sell, e
 
 (1) The trust board is hereby declared to be a public body for the purposes of the [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) and to be a local authority for the purposes of the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002).
 
-(2) *Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324218)*.
+(2) *Amendment(s) incorporated in the Act(s)*.
 
-(3) *Amendment(s) incorporated in the [Act(s)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002)*.
+(3) *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM394315"></a>
 
@@ -430,6 +430,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
