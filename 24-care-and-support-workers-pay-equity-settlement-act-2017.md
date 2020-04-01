@@ -9,9 +9,9 @@ assent: "2017-06-14"
 
 # Care and Support Workers (Pay Equity) Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 April 2020
 
 **Assent:** 14 June 2017
 
@@ -130,17 +130,17 @@ In this Act, unless the context otherwise requires,—
 **level 2 qualification** means—
 
 - (a) a level 2 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in [section 477](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **level 3 qualification** means—
 
 - (a) a level 3 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in [section 477](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **level 4 qualification** means—
 
 - (a) a level 4 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in [section 477](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **Ministry of Health** means the department of the Public Service referred to by that name
 
@@ -154,6 +154,9 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **care and support services** paragraph (a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 5 **level 2 qualification** paragraph (b): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 **level 3 qualification** paragraph (b): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 **level 4 qualification** paragraph (b): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -498,5 +501,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
