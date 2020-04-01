@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 18 December 1991
 
@@ -576,7 +576,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (5) If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
 
-(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) is satisfied that—
+(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if either the Commissioner or the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) is satisfied that—
 
 - (a) there is insufficient evidence available to establish who in law that parent is:
 - (b) if the beneficiary made an application for a formula assessment of child support or took steps to make an application for a formula assessment of child support in relation to that parent, there would be a risk of violence—
@@ -587,11 +587,11 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (d) the child was conceived as a result of incest or sexual violation:
 - (e) the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
 
-(6) Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is liable to have their rate of benefit reduced under that section.
+(6) *\[Repealed\]*
 
-(6B) A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
+(6B) *\[Repealed\]*
 
-(7) In order to ensure the enforcement of [section 192](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+(7) *\[Repealed\]*
 
 (8) In this section,—
 
@@ -606,13 +606,11 @@ that person shall not be a parent of the child for the purposes of this Act.
 - Section 9(2): amended, on 2 June 2016, by [section 220(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(3): replaced, on 2 June 2016, by [section 220(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(5B): inserted, on 2 June 2016, by [section 220(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(5B): amended, on 1 April 2020, by [section 16](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206323) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 9(5B): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(6): replaced, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(6): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(6B): inserted, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(6B): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(7): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(7): amended, on 2 June 2016, by [section 220(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 9(6B): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 9(7): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 9(8): inserted, on 2 June 2016, by [section 220(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8) **sole parent**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 9(8) **violence**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
@@ -5792,15 +5790,14 @@ Where a court is considering an appeal under this Act against the disallowance b
 
 shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
 
-(2) A person who fails to comply with this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is liable to have their rate of benefit reduced under that section.
+(2) *\[Repealed\]*
 
 1964 No 136 s 27R(6); 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 122(1)(a): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 122(2): replaced, on 2 June 2016, by [section 221](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516286) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 122(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 122(2): repealed, on 1 April 2020, by [section 14(2)(b)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 </details>
 
@@ -10725,6 +10722,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 108–113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025)
+
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [sections 14](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317), [16](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206323)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 323–326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671)
 
