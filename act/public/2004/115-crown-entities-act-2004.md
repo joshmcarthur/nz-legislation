@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 21 December 2004
 
@@ -78,9 +78,21 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 #### 6 Application of this Act to tertiary education institutions
 
-(1) The provisions set out in [Schedule 4](#DLM331129) of this Act and [Schedule 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 apply to tertiary education institutions and their Crown entity subsidiaries.
+(1) The provisions set out in [Part 1](#LMS330949) of Schedule 4 of this Act and Part 1 of Schedule 13A of the Education Act 1989 apply to all tertiary education institutions and their Crown entity subsidiaries.
+
+(1A) The provisions set out in [Part 2](#LMS330951) of Schedule 4 of this Act and Part 2 of Schedule 13A of the Education Act 1989 apply to the New Zealand Institute of Skills and Technology and its council in addition to the provisions referred to in subsection (1).
+
+(1B) For the purpose of applying the provisions referred to in subsection (1A), NZIST must be treated as a statutory entity.
 
 (2) Otherwise this Act does not apply to tertiary education institutions and their Crown entity subsidiaries.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1A): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1B): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 <a id="DLM329641"></a>
 
@@ -118,7 +130,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are tertiary institutions (for example, colleges of education, polytechnics, specialist colleges, universities, or wananga) that are bodies corporate established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | An institution established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 |
+  | These are tertiary institutions (for example, colleges of education, the New Zealand Institute of Skills and Technology, specialist colleges, universities, or wananga) that are bodies corporate established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | An institution established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 |
 
 (1A) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -127,6 +139,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(c): amended, on 18 July 2013, by [section 4(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 7(1)(e): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 7(1A): inserted, on 18 July 2013, by [section 4(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -4329,6 +4342,16 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 [s 6](#DLM329640)
 
+<a id="LMS330949"></a>
+
+## Part 1 Provisions relating to all tertiary education institutions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 heading: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
+
 | **Section** | **Brief description** |
 | --- | --- |
 | [Section 3 to 8](#DLM329637) | Crown entities and categories |
@@ -4355,9 +4378,42 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Schedule 4 Part 1: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+<a id="LMS330951"></a>
+
+## Part 2 Additional provisions that apply to New Zealand Institute of Skills and Technology
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Section** | **Brief description** |
+| [Section 37](#DLM329964) | Removal of members of autonomous Crown entities |
+| [Section 38](#DLM329965) | Removal of elected members of Crown agents and autonomous Crown entities |
+| [Section 40](#DLM329967) | Definition of just cause |
+| [Section 41](#DLM329968) | Process for removal |
+| [Section 43](#DLM329970) | No compensation for loss of office |
+| [Sections 44](#DLM329971) and [45](#DLM329972) | Resignation of members and members ceasing to hold office |
+| [Sections 47](#DLM329975) and [48](#DLM329976) | Remuneration and expenses of members |
+| [Sections 49 to 52](#DLM329978) | Collective duties of board |
+| [Sections 53 to 57](#DLM329983) | Individual duties of members |
+| [Sections 58 to 61](#DLM329989) | Effect of non-compliance with duties and reliance on information and advice |
+| [Sections 73 to 76](#DLM330308) | Delegation |
+| [Section 77](#DLM330313) | Vacancies in membership of board |
+| [Sections 96 to 102](#DLM330341) | Crown entity subsidiaries |
+| [Sections 120 to 126](#DLM330372) | Liability of members, office holders, and employees |
+| [Sections 127 to 130](#DLM330394) | Dealings with third parties |
+| [Sections 138 to 149A](#DLM330539) | Statement of intent |
+| [Sections 149B to 149M](#DLM6176674) | Statement of performance expectations |
+| [Sections 150 to 156](#DLM330552) | Reporting: annual reports |
+| [Section 158](#DLM330562) | Bank accounts of Crown entities |
 
 <a id="DLM1992925"></a>
 
@@ -5023,6 +5079,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
