@@ -9,9 +9,9 @@ assent: "1992-06-19"
 
 # Industry Training and Apprenticeships Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2020
 
 **Former title:** Industry Training Act 1992
 
@@ -27,6 +27,7 @@ This Act is administered by the Ministry of Education.
 
 <details><summary>Amendment history</summary>
 
+- Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Act name: replaced, on 23 April 2014, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 
 </details>
@@ -336,7 +337,7 @@ The matters that the Minister must take into account under [section 5(3)(a)](#DL
 - (a) the period for which it was granted expires; or
 - (b) the organisation is recognised under [section 5](#DLM266615).
 
-(3) The Minister may cancel the recognition of an industry training organisation under [section 5(1)](#DLM266615) or [8(1)](#DLM266639) (with immediate effect)—
+(3) The Minister may cancel the recognition of an industry training organisation under [section 5(1) or](#DLM266615)[8(1)](#DLM266639) (with immediate effect)—
 
 - (a) if it asks the Minister to cancel its recognition; or
 - (ab) if the circumstances in subsection (3A) apply; or
@@ -1669,7 +1670,7 @@ During the transition period, the Commission may, for the purpose of ensuring th
 Where an application for recognition as an industry training organisation is received by the Minister before the commencement of the amendment Act, the Minister—
 
 - (a) must consider the application in accordance with the provisions of this Act as they were before the commencement of the amendment Act; and
-- (b) may recognise the organisation under [section 5(1)](#DLM266615) or [8(1)](#DLM266639) as those sections were before the commencement of the amendment Act.
+- (b) may recognise the organisation under [section 5(1) or](#DLM266615)[8(1)](#DLM266639) as those sections were before the commencement of the amendment Act.
 
 <a id="DLM6092139"></a>
 
@@ -1878,6 +1879,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
