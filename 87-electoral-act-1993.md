@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2020
+**Version as at:** 1 April 2020
 
 **Assent:** 17 August 1993
 
@@ -190,11 +190,7 @@ This Act may be cited as the Electoral Act 1993.
 - (a) to vote for a party (whether or not the name of the party is stated):
 - (b) not to vote for a party (whether or not the name of the party is stated)
 
-**party secretary** or **secretary**, in relation to a party, means the person who is responsible for the administration and correspondence of the party and who has been (or is required to be) designated under any of the following provisions as secretary of the party for the purposes of this Act:
-
-- (a) [section 63(2)(c)(iii) or (iv)](#DLM6011514):
-- (b) [section 67(3)(c)](#DLM6011536):
-- (c) [section 67AA(2)](#DLM7193313)
+**party secretary** or **secretary** has the meaning given to it by [section 3EA](#LMS331262)
 
 **permanent resident of New Zealand** has the meaning assigned thereto by [section 73](#DLM308824)
 
@@ -334,7 +330,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 3(1) **party secretary** or **secretary**: replaced, on 21 March 2017, by [section 4(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963351) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 3(1) **party secretary** or **secretary**: replaced, on 1 April 2020, by [section 15](../2019/72-electoral-amendment-act-2019.md#LMS284972) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 3(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **polling place official**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -554,6 +550,24 @@ In this Act, unless the context otherwise requires, **publish**, in relation to 
 <details><summary>Amendment history</summary>
 
 - Section 3E: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="LMS331262"></a>
+
+#### 3EA Meaning of party secretary
+
+(1) In this Act, **party secretary** or **secretary**, in relation to a party, means the person who is responsible for the administration and correspondence of the party and who has been (or is required to be) designated under any of the following provisions as secretary of the party for the purposes of this Act:
+
+- (a) [section 63(2)(c)(iii) or (iv)](#DLM6011514):
+- (b) [section 67(3)(c)](#DLM6011536):
+- (c) [section 67AA(2)](#DLM7193313).
+
+(2) The person designated as party secretary must live in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3EA: inserted, on 1 April 2020, by [section 16](../2019/72-electoral-amendment-act-2019.md#LMS284976) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
 
@@ -1873,7 +1887,7 @@ the period of leave shall, if the employer so determines after consultation with
 
 (5) During the period of his or her leave, the State servant shall not be required or permitted to carry out any of his or her official duties, nor shall he or she be entitled to receive any salary or other remuneration as a State servant in respect of that period or any part thereof, except to the extent to which he or she takes during that period any leave with pay to which he or she is entitled:
 
-provided that a candidate who, at the time of his or her nomination or of the inclusion of his or her name in a list submitted under [section 127](#DLM309429), is a member of the staff of a university or a university college or a technical institute or a community college or a teachers college may continue to teach or supervise the studies of students at that university or university college or technical institute or community college or teachers college who are preparing for an examination and may engage in marking the examination papers of such students, and may receive remuneration in respect of such teaching, supervision, and marking.
+provided that a candidate who, at the time of his or her nomination or of the inclusion of his or her name in a list submitted under [section 127](#DLM309429), is a member of the staff of a university or a university college, or the New Zealand Institute of Skills and Technology (**NZIST**) or an NZIST subsidiary that provides education or training (or both), or a wananga, community college, or teachers college may continue to teach or supervise the studies of students at that university, or university college, NZIST, an NZIST subsidiary, a wananga, a community college, or a teachers college who are preparing for an examination and may engage in marking the examination papers of such students, and may receive remuneration in respect of such teaching, supervision, and marking.
 
 (6) Except as provided in the foregoing provisions of this section, a candidate’s rights as a State servant shall not be affected by his or her candidature.
 
@@ -1882,6 +1896,7 @@ provided that a candidate who, at the time of his or her nomination or of the in
 <details><summary>Amendment history</summary>
 
 - Section 52(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 52(5): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -14928,6 +14943,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Electoral Amendment Act 2020 (2020 No 2): [Part 1](../2020/2-electoral-amendment-act-2020.md#LMS234393)
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [Electoral Amendment Act 2019](../2019/72-electoral-amendment-act-2019.md#LMS284935) (2019 No 72)
 
