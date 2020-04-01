@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2017
+**Version as at:** 1 April 2020
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 156](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166) of the Real Estate Agents Act 2008, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 156](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166) of the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -54,9 +54,9 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 **Act** means the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900)
 
-**industry training organisation** means the industry training organisation for the time being recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) as the industry training organisation for the real estate industry
+**Registrar** means the Registrar of the register of licensees appointed under [section 33](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1358220) of the Act
 
-**Registrar** means the Registrar of the register of licensees appointed under [section 33](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1358220) of the Act.
+**workforce development council** means the workforce development council for the real estate industry established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 (2) A reference to a numbered form in these regulations is a reference to that form in [Schedule 1](#DLM2375708) or [2](#DLM2375710).
 
@@ -64,7 +64,8 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **industry training organisation**: amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Regulation 3(1) **industry training organisation**: revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 3(1) **workforce development council**: inserted, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -216,19 +217,19 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 - (a) in the case of a person applying to be licensed as a salesperson,—
   - (i) the National Certificate in Real Estate (Salesperson) (Level 4):
   - (ii) the New Zealand Certificate in Real Estate (Salesperson) (Level 4):
-  - (iii) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
+  - (iii) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the workforce development council to demonstrate sufficient knowledge of real estate agency work:
   - (iv) a qualification listed under paragraph (b) or (c):
 - (b) in the case of a person applying to be licensed as a branch manager,—
   - (i) version 3, or a later version, of the National Certificate in Real Estate (Branch Manager) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
   - (iii) the New Zealand Certificate in Real Estate (Branch Manager) (Level 5):
-  - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
+  - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the workforce development council to demonstrate sufficient knowledge of real estate agency work:
   - (v) a qualification listed under paragraph (c):
 - (c) in the case of a person applying to be licensed as an agent,—
   - (i) the National Diploma in Real Estate (Agent) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
   - (iii) the New Zealand Diploma in Business (Real Estate) (Level 6):
-  - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work.
+  - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the workforce development council to demonstrate sufficient knowledge of real estate agency work.
 
 (2) The period within which a prescribed qualification must have been completed is,—
 
@@ -238,6 +239,9 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 15 September 2017, by [regulation 4](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389926) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+- Regulation 12(1)(a)(iii): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 12(1)(b)(iv): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 12(1)(c)(iv): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Original regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
 
 </details>
@@ -1199,11 +1203,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+
 [Real Estate Agents (Licensing) Amendment Regulations 2017](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389918) (LI 2017/221)
 
 [Real Estate Agents (Licensing) Amendment Regulations 2014](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152910) (LI 2014/196)
-
-Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
