@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 1 April 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 23(1)(e)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) and [clause 5](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977457) of Schedule 3 of the Health and Safety at Work Act 2015—
+These regulations are made under [sections 23(1)(e)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) and [clause 5](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977457) of Schedule 3 of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with [sections 217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) and [219](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977221) of that Act.
@@ -157,8 +157,6 @@ and **explosion** has a corresponding meaning
 
 **industry health and safety representative** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
 
-**industry training organisation** means a body corporate for the time being recognised under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) or [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992 in respect of the extractives industry
-
 **licensed cadastral surveyor** has the same meaning as in [section 4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
 
 **live electrical work**—
@@ -282,6 +280,12 @@ and **explosion** has a corresponding meaning
 (3) Other terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
 
 SR 2013/483 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **industry training organisation**: revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 <a id="DLM6730785"></a>
 
@@ -498,7 +502,7 @@ SR 2013/483 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 16 Manager must hold certificate
 
-(1) The mine operator or, as the case may be, the quarry operator or alluvial mine operator, and the manager must ensure that the manager holds a current certificate of competence specified in [regulations 17 to 22](#DLM6728171) for the kind of mining operation or quarrying operation or alluvial mining operation to which the manager is appointed.
+(1) The mine operator or, as the case may be, the quarry operator or alluvial mine operator, and the manager must ensure that the manager holds a current certificate of competence specified in [regulations 17 to 22](#DLM6732987) for the kind of mining operation or quarrying operation or alluvial mining operation to which the manager is appointed.
 
 (2) Subclause (1) does not apply to—
 
@@ -1087,9 +1091,15 @@ SR 2013/483 [r 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) has achieved the unit standards or received equivalent training at the mining operation or holds a certificate of competence of a kind specified in [regulation 35](#DLM6728159) relevant to the work being done; and
 - (b) has at least 12 months’ experience working at the same kind of mining operation at which B is to accompany A.
 
-(3) For the purposes of this regulation, **equivalent training** means training that has been assessed by an assessor registered with an industry training organisation as being such that satisfactory completion of the training would otherwise have entitled the mine worker to achieve the prescribed unit standards.
+(3) For the purposes of this regulation, **equivalent training** means training that has been assessed by an assessor assessing under a consent to assess against standards granted under [section 252](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 as being such that satisfactory completion of the training would otherwise have entitled the mine worker to achieve the prescribed unit standards.
 
 SR 2013/483 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(3): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 ### Competencies of inspectors who inspect mining operations
 
@@ -5765,5 +5775,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187300) (LI 2017/62)
