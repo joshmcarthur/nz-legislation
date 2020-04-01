@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2020
+**Version as at:** 1 April 2020
 
 **Assent:** 17 December 1986
 
@@ -457,11 +457,12 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - (a) the rights and obligations of the accommodation provider and the tertiary education provider; and
 - (b) a dispute resolution process by which disputes between the accommodation provider and the tertiary education provider may be resolved.
 
-(6) In this section, **tertiary education provider** has the same meaning as in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, and, accordingly, includes universities, polytechnics, colleges of education, wananga, specialist colleges, private training establishments registered under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, and government training establishments.
+(6) In this section, **tertiary education provider** has the same meaning as in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, and, accordingly, includes universities, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, colleges of education, wananga, specialist colleges, private training establishments registered under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, and government training establishments.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted, on 1 October 2010, by [section 7](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991245) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5B(6): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -1334,7 +1335,7 @@ whichever is the later.
 
 (2A) Despite subsection (2), a tenant who is a party to a fixed term tenancy of premises held in a stratum estate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) may apply under subsection (1) within 3 months after the tenant is notified of a change or otherwise becomes aware of a change in the body corporate operational rules made under that Act, if that change affects the tenant.
 
-(3) For the purposes of this Act, the market rent for any tenancy shall be the rent that, without regard to the personal circumstances of the landlord or the tenant, a willing landlord might reasonably expect to receive and a willing tenant might reasonably expect to pay for the tenancy, taking into consideration the general level of rents (other than income-related rents within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992 for comparable tenancies of comparable premises in the locality or in similar localities and such other matters as the Tribunal considers relevant.
+(3) For the purposes of this Act, the market rent for any tenancy shall be the rent that, without regard to the personal circumstances of the landlord or the tenant, a willing landlord might reasonably expect to receive and a willing tenant might reasonably expect to pay for the tenancy, taking into consideration the general level of rents (other than income-related rents within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992) for comparable tenancies of comparable premises in the locality or in similar localities and such other matters as the Tribunal considers relevant.
 
 (4) An order made under this section shall take effect on and from a date to be specified in the order, which may be the date of the order or any earlier or later date, but being no earlier than the date of the application for the order and no later than 30 days after the date of the order.
 
@@ -7442,6 +7443,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 5](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327057)
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
