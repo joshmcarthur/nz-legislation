@@ -9,11 +9,19 @@ assent: "2019-05-07"
 
 # Taxation (Research and Development Tax Credits) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/15/en/2019-05-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/15/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2020
 
 **Assent:** 7 May 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1149,7 +1157,13 @@ Replace sections 68CB and 68CC, as inserted by this Act, with:
 
 (1) In [section 138E(1)(e)(iv)](../1994/166-tax-administration-act-1994.md#DLM355936), replace “124ZH” with “124ZH, 124ZI”.
 
-(2) In [section 138E(1)(e)(iv)](../1994/166-tax-administration-act-1994.md#DLM355936), replace “63” with “63, 68CB, 68CC”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): repealed, on 1 April 2020, by [section 271](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217928) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="LMS110379"></a>
 
@@ -1241,20 +1255,20 @@ Replace sections 68CB and 68CC, as inserted by this Act, with:
 > - 23 Expenditure or loss to the extent to which a country or territory outside New Zealand allows a credit of tax (a **foreign credit**) of a similar nature to the research and development tax credit for the expenditure or loss, and the person receives the foreign credit for the expenditure or loss.
 > - 24 Expenditure or loss that is not for an approved research provider performing a research and development activity on behalf of the person, if section LY 4(1)(b) applies, and section LY 4(1)(a) does not apply.
 
-**Legislative history**
+**Reprints notes**
 
-2018-10-25 Introduction (Bill 108–1)
+### 1 General
 
-2018-11-01 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Research and Development Tax Credits) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-04-03 Reported from Finance and Expenditure Committee (Bill 108–2)
+### 2 Legal status
 
-2019-04-11 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-04-30 Committee of the whole House (Bill 108–3)
+### 3 Editorial and format changes
 
-2019-05-02 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-05-07 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 271](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217928)
