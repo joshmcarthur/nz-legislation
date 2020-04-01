@@ -9,11 +9,25 @@ assent: "2014-04-22"
 
 # Industry Training and Apprenticeships Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/16/en/2014-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/16/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2020
 
 **Assent:** 22 April 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Industry Training and Apprenticeships Amendment Act 2014: repealed, on 1 April 2020, pursuant to [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -123,8 +137,6 @@ After the Part 1 heading, insert:
 > - (b) in relation to a body corporate applying for recognition as an industry training organisation, the industry or industries in respect of which the body corporate seeks to be recognised
 >
 > **training contract** means a contract between an employer and an employee that relates to the employee's receipt of, or provides for the employee to receive, industry training (whether provided by the employer or by some other person)
-
-.
 
 <a id="DLM5640454"></a>
 
@@ -238,16 +250,12 @@ Replace [sections 5 to 8](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 > - (ac) if it has breached the requirement in section 11E; or
 
-.
-
 (3) Replace [section 9(3A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) with:
 
 > - (a) the Minister has issued a notice to the organisation, in accordance with subsection (3B), stating that he or she considers that the organisation's performance is inadequate for any of the following reasons:
 >   - (i) it is not carrying out at least 1 of the core activities set out in section 11B(1)(a):
 >   - (ii) it is failing to comply with 1 or more conditions of recognition:
 >   - (iii) it is failing to comply with a compliance notice issued by the Qualifications Authority under section 11D; and
-
-.
 
 (4) In [section 9(3B)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), delete “, with reference to the requirements under section 6(a) to (d)”.
 
@@ -258,8 +266,6 @@ Replace [sections 5 to 8](https://github.com/joshmcarthur/nz-legislation/blob/gu
 After [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), insert:
 
 > ### Funding of industry training
-
-.
 
 <a id="DLM5640467"></a>
 
@@ -272,8 +278,6 @@ After [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 (3) Replace [section 10(2)(d) and (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) with:
 
 > - (d) the apprenticeship training activities described in section 13D(2) (which, if funded, must be carried out as a package); and
-
-.
 
 <a id="DLM5640468"></a>
 
@@ -502,8 +506,6 @@ After section 13B, as inserted by[section 16](#DLM5640477) of this Act, insert:
 >
 > 2000 No 94 s 29
 
-.
-
 <a id="DLM5640493"></a>
 
 #### 18 Part 3 repealed
@@ -578,8 +580,6 @@ After [section 253(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 > - (ga) prescribing the amount of, or the method for determining, the annual registration fee required under section 11F of the Industry Training and Apprenticeships Act 1992, and when and how that fee is payable:
 > - (gb) prescribing quality assurance requirements for industry training organisations, including, without limitation, requirements relating to the matters described in section 13B of the Industry Training and Apprenticeships Act 1992:
-
-.
 
 <a id="DLM5640505"></a>
 
@@ -674,7 +674,7 @@ Replace [section 254(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM5640528"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **industry training organisation**, replace “Industry Training Act 1992” with “Industry Training and Apprenticeships Act 1992”.
 
@@ -686,25 +686,25 @@ In [section 248B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM5640533"></a>
 
-#### [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) (1983 No 115)
+#### Minimum Wage Act 1983 (1983 No 115)
 
 Repeal [section 9(a)](../1983/115-minimum-wage-act-1983.md#DLM74442).
 
 <a id="DLM5640534"></a>
 
-#### [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) (1969 No 41)
+#### Minors' Contracts Act 1969 (1969 No 41)
 
 Repeal [section 5(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
 
 <a id="DLM5640535"></a>
 
-#### [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74)
+#### Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74)
 
 In [section 157(3)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397764), replace “Industry Training Act 1992” with “Industry Training and Apprenticeships Act 1992”.
 
 <a id="DLM5640536"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 In [section 12(3)](../2008/66-real-estate-agents-act-2008.md#DLM1151983), replace “Industry Training Act 1992” with “Industry Training and Apprenticeships Act 1992”.
 
@@ -714,24 +714,30 @@ In [section 12(3)](../2008/66-real-estate-agents-act-2008.md#DLM1151983), replac
 
 <a id="DLM5640539"></a>
 
-#### [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md#DLM2377615) (SR 2009/282)
+#### Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282)
 
 In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md#DLM2377621), definition of **industry training organisation**, replace “Industry Training Act 1992” with “Industry Training and Apprenticeships Act 1992”.
 
 <a id="DLM5640541"></a>
 
-#### [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) (SR 1990/61)
+#### Sale of Liquor Regulations 1990 (SR 1990/61)
 
 In [regulation 21AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), replace “Industry Training Act 1992” with “Industry Training and Apprenticeships Act 1992”.
 
-**Legislative history**
+**Reprints notes**
 
-2013-09-26 Introduction (Bill 151–1)
+### 1 General
 
-2013-11-05 First reading and referral to Education and Science Committee
+This is a reprint of the Industry Training and Apprenticeships Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-04-15 Third reading
+### 2 Legal status
 
-2014-04-22 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This Act is administered by the Ministry of Education.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
