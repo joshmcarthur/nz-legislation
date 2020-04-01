@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 29 August 2011
 
@@ -164,7 +164,7 @@ where—
   - (ii) loan interest that has been added to a borrower's loan balance under [section 135(2)](#DLM3818804); and
   - (iii) late filing penalties; and
   - (iv) student loan shortfall penalties; and
-  - (iva) an underestimation penalty; and
+  - (iva) *\[Repealed\]*
   - (v) annual administration fees charged under [section 63L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 or [section 189](#DLM3180381) of this Act; and
   - (vi) an amount that is added to the loan balance in accordance with [clause 6](#DLM3180485) of Schedule 6; but
 - (b) does not include an unpaid amount
@@ -293,8 +293,6 @@ where—
 
 **terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with [section 80](#DLM3180179) and [section 81](#DLM3180186) or [85](#DLM3180197)
 
-**underestimation penalty** means a penalty that a borrower is liable to pay under [section 161A](#DLM5138899)
-
 **unpaid amount** has the meaning given to it in [section 5](#DLM3885511).
 
 (2) A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007, as applied by [section 86](#DLM3180198) and [Schedule 4](#DLM3180469) of this Act.
@@ -320,7 +318,7 @@ where—
 - Section 4(1) **late notification penalty**: inserted, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **lender**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) **list**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 4(1) **loan balance** paragraph (a)(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **loan balance** paragraph (a)(iva): repealed, on 1 April 2020, by [section 52(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296185) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **main income equalisation account**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **main income equalisation deposit**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **main income equalisation refund**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -340,7 +338,7 @@ where—
 - Section 4(1) **special deduction rate** paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(6)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **statement of adjusted net income** and **provides a statement of adjusted net income**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **terminal payment**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 4(1) **underestimation penalty**: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **underestimation penalty**: repealed, on 1 April 2020, by [section 52(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296185) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(8)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -358,8 +356,8 @@ where—
 - (e) any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under [section 204](#DLM3526700) of this Act or [section 63N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
 - (f) an amount that must be paid by a borrower in accordance with a written notification under [section 52](#DLM3180135):
 - (g) a late notification penalty:
-- (h) a student loan shortfall penalty:
-- (i) an underestimation penalty.
+- (h) a student loan shortfall penalty.
+- (i) *\[Repealed\]*
 
 (2) In this section,—
 
@@ -390,7 +388,7 @@ where—
 - Section 5(1)(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(1)(g): replaced, on 14 May 2016, by [section 5](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656143) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(1)(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(i): repealed, on 1 April 2020, by [section 53](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296186) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(2) **due date** paragraph (b)(ii): replaced, on 30 March 2013, by [section 7(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) **interim payment default** paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) **interim payment default** paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -815,7 +813,17 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 - (ib) the borrower is undertaking an internship that meets the requirements of [clause 9B](#DLM7126811) of Schedule 1; or
 - (j) the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
-(2) Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, [clauses 2 to 11 of Schedule 1](#DLM3180453).
+(2) Subsection (1)(b) to (j) and subsection (3) are subject to the conditions set out in, as applicable, [clauses 2 to 11](#DLM3180453) of Schedule 1.
+
+(3) On application, the Commissioner may, for the purposes of [sections 22 to 24](#DLM3180084) and if the Commissioner considers that it is fair and reasonable to do so, treat a borrower as being physically in New Zealand if the Commissioner is satisfied that the borrower—
+
+- (a) has a serious illness for the period to which the application relates; and
+- (b) is unable to meet their overseas-based repayment obligation for that period as a result of that serious illness.
+
+(4) In subsection (3), **serious illness** means an injury, illness, or disability that—
+
+- (a) results in the borrower being unable to engage in paid work (other than work for which the person is paid a token payment or a very low wage); or
+- (b) poses a serious and imminent risk of death.
 
 1992 No 141 [ss 38AE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (3A)–(7A), (9), [38AJ(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(1)–(3), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -823,7 +831,9 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 
 - Section 25(1)(ia): inserted, on 21 February 2017, by [section 131](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 25(1)(ib): inserted, on 21 February 2017, by [section 131](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 25(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 8](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337301) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 25(2): replaced, on 1 April 2020, by [section 54](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296190) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25(3): inserted, on 1 April 2020, by [section 54](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296190) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25(4): inserted, on 1 April 2020, by [section 54](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296190) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -831,19 +841,26 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 
 #### 26 Method of making application and provision of evidence and information
 
-A borrower who applies to the Commissioner to be treated as being physically in New Zealand under [section 25(1)](#DLM3180088) must—
+A borrower who applies to the Commissioner to be treated as being physically in New Zealand under [section 25](#DLM3180088) must—
 
 - (a) make that application by notifying the Commissioner; and
-- (b) provide the evidence or information that is required by [clauses 2 to 10 of Schedule 1](#DLM3180453), as applicable, by notifying the Commissioner in a manner acceptable to the Commissioner; and
+- (b) provide the evidence or information that is required by [clauses 2 to 10 of Schedule 1](#DLM3180453), or [section 25(3)](#DLM3180088), as applicable, by notifying the Commissioner in a manner acceptable to the Commissioner; and
 - (c) provide any other evidence or information that the Commissioner may reasonably require in order to establish whether one of the grounds for the grant of that application applies by notifying the Commissioner in a manner acceptable to the Commissioner.
 
 1992 No 141 [ss 38AE(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJ(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 1 April 2020, by [section 55(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296191) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 26(b): amended, on 1 April 2020, by [section 55(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296191) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM3180090"></a>
 
 #### 27 Commissioner must notify borrower and specify period or conditions when granting application
 
-If the Commissioner treats a borrower as being physically in New Zealand under [section 25(1)](#DLM3180088), the Commissioner must—
+If the Commissioner treats a borrower as being physically in New Zealand under [section 25](#DLM3180088), the Commissioner must—
 
 - (a) notify the borrower in writing; and
 - (b) specify either—
@@ -851,6 +868,12 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
   - (ii) any conditions that must apply or be met in order for the borrower to be treated as being physically in New Zealand.
 
 1992 No 141 [ss 38AE(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AIA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJ(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 1 April 2020, by [section 56](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296192) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM6846868"></a>
 
@@ -1711,6 +1734,30 @@ A borrower may withdraw a declaration under [section 55](#DLM3180140) by—
 
 1992 No 141 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="LMS333728"></a>
+
+#### 62A Commissioner may notify employers when loan balance close to zero
+
+(1) The purpose of this section is to reduce the likelihood that a deduction under this subpart will result in a borrower’s consolidated loan balance falling below zero.
+
+(2) When a borrower’s consolidated loan balance is close to zero, the Commissioner may—
+
+- (a) notify 1 or more of the borrower’s employers of the loan balance; and
+- (b) require the employer, or those employers, to reduce the standard deduction that would otherwise be made on the relevant payday or paydays to the amount needed to meet the purpose of this section; and
+- (c) require the employer, or those employers, then to stop making deductions under this subpart.
+
+(3) The Commissioner must give a copy of the notification to the borrower.
+
+(4) However, subsection (3) does not apply if the Commissioner is aware that he or she has incorrect contact details for the borrower or cannot reasonably locate the borrower.
+
+(5) The notification revokes, for the payday or paydays, all other deduction rate certificates previously issued to the employer or those employers in relation to the borrower under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 1 April 2020, by [section 57](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296194) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 ### Standard deductions resulting in significant under-deductions or over-deductions
 
 <details><summary>Amendment history</summary>
@@ -1938,7 +1985,7 @@ Salary or wage deductions are in addition to amounts of tax for PAYE income paym
 
 This subpart applies to the following New Zealand-based borrowers, other than new borrowers:
 
-- (a) borrowers who derive $1,500 or more of adjusted net income for a tax year and who have income from adjusted net income and salary or wages (if any) for that tax year of $1,500 or more above the annual repayment threshold:
+- (a) borrowers who derive $500 or more of adjusted net income for a tax year and who have income from adjusted net income and salary or wages (if any) for that tax year of $500 or more above the annual repayment threshold:
 - (b) borrowers to whom paragraph (a) does not apply in relation to a tax year and who—
   - (i) have been required to pay interim payments for that tax year; or
   - (ii) have been issued a default assessment for an end-of-year repayment obligation under [section 106](../1994/166-tax-administration-act-1994.md#DLM354673) of the Tax Administration Act 1994 for that tax year.
@@ -1946,6 +1993,7 @@ This subpart applies to the following New Zealand-based borrowers, other than ne
 <details><summary>Amendment history</summary>
 
 - Section 72: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 72(a): amended, on 1 April 2020, by [section 58](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296195) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1990,11 +2038,13 @@ This subpart applies to the following New Zealand-based borrowers, other than ne
 
 - (a) 7 July in the tax year following the tax year in which the relevant adjusted net income was derived; or
 - (b) if the borrower has received an extension of time to notify the Commissioner under [section 75](#DLM3180170), the date on which the borrower is required to notify the Commissioner; or
-- (c) if the Commissioner has granted the borrower an extension of time for the notification (other than under [section 75](#DLM3180170)), the date specified by the Commissioner.
+- (c) if the Commissioner has granted the borrower an extension of time for the notification (other than under [section 75](#DLM3180170)), the date specified by the Commissioner; or
+- (d) the time at which the borrower makes an application under [section 25](#DLM3180088) to be treated as being physically in New Zealand, if the borrower is subject to [clause 11](#DLM4428937) of Schedule 1 and the Schedule 3 adjustments relate to the current tax year or any past tax year.
 
 <details><summary>Amendment history</summary>
 
 - Section 74: replaced, on 14 May 2016, by [section 11](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656168) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 74(2)(d): inserted, on 1 April 2020, by [section 59](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296196) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2593,35 +2643,40 @@ This subpart applies to overseas-based borrowers.
 
 <a id="DLM3180239"></a>
 
-#### 106 Meaning of repayment holiday
+#### 106 Meaning of temporary repayment suspension
 
-In this subpart, **repayment holiday** means a period during which a borrower’s overseas-based repayment obligation is reduced to zero.
+In this subpart, **temporary repayment suspension** means a period during which a borrower’s overseas-based repayment obligation is reduced to zero.
 
 <details><summary>Amendment history</summary>
 
 - Section 106: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 106 heading: amended, on 1 April 2020, by [section 60(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296199) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 106: amended, on 1 April 2020, by [section 60(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296199) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
-### Repayment holiday from overseas-based repayment obligations
+### Temporary repayment suspension of overseas-based repayment obligations
 
 <details><summary>Amendment history</summary>
 
 - Heading: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Heading: amended, on 1 April 2020, by [section 61(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296200) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
 <a id="DLM3180245"></a>
 
-#### 107 Borrowers who intend to be overseas-based may apply for repayment holidays
+#### 107 Borrowers who intend to be overseas-based may apply for temporary repayment suspensions
 
-(1) A borrower may, by notifying the Commissioner, apply to the Commissioner for a repayment holiday if he or she intends to be overseas-based.
+(1) A borrower may, by notifying the Commissioner, apply to the Commissioner for a temporary repayment suspension if he or she intends to be overseas-based.
 
 (2) The application may be made from New Zealand or from overseas, but no application may be made by an overseas-based borrower.
 
 <details><summary>Amendment history</summary>
 
 - Section 107: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 107 heading: amended, on 1 April 2020, by [section 61(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296200) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107(1): amended, on 1 April 2020, by [section 61(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296200) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2647,67 +2702,86 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 
 <a id="DLM4425737"></a>
 
-#### 107B Grant of repayment holiday
+#### 107B Grant of temporary repayment suspension
 
-(1) The Commissioner may grant a repayment holiday to a borrower who applies under [section 107](#DLM3180245) if satisfied that the borrower—
+(1) The Commissioner may grant a temporary repayment suspension to a borrower who applies under [section 107](#DLM3180245) if satisfied that the borrower—
 
 - (a) has not reached the borrower's limit; and
 - (b) has complied with [section 107A](#DLM4427510).
 
-(2) A borrower who is granted a repayment holiday becomes entitled to that repayment holiday on the day on which the borrower becomes overseas-based.
+(2) A borrower who is granted a temporary repayment suspension becomes entitled to that temporary repayment suspension on the day on which the borrower becomes overseas-based.
 
 (3) For the purposes of this subpart, a borrower reaches the borrower's limit if—
 
-- (a) the borrower has had 1 or more repayment holidays, granted under this Act, for a period of 365 days or for periods that total 365 days; or
-- (b) the borrower has had 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of 3 years or for periods that total 3 years; or
+- (a) the borrower has had 1 or more temporary repayment suspensions, granted under this Act, for a period of 365 days or for periods that total 365 days; or
+- (b) the borrower has had 1 or more temporary repayment suspensions under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of 3 years or for periods that total 3 years; or
 - (c) the borrower has had—
-  - (i) 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of less than 3 years or for periods that total less than 3 years; and
-  - (ii) 1 or more repayment holidays, granted under this Act, for a period that equals, or for periods that in total equal, the lesser of—
+  - (i) 1 or more temporary repayment suspensions under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of less than 3 years or for periods that total less than 3 years; and
+  - (ii) 1 or more temporary repayment suspensions, granted under this Act, for a period that equals, or for periods that in total equal, the lesser of—
     - (A) 365 days; and
-    - (B) the remainder of the period of the repayment holiday to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed; or
-- (d) the borrower has had his or her repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 continued under [section 108A(2)](#DLM4425752) for the maximum period prescribed for that continuation.
+    - (B) the remainder of the period of the temporary repayment suspension to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed; or
+- (d) the borrower has had his or her temporary repayment suspension under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 continued under [section 108A(2)](#DLM4425752) for the maximum period prescribed for that continuation.
 
 <details><summary>Amendment history</summary>
 
 - Section 107B: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 107B heading: amended, on 1 April 2020, by [section 62(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(1): amended, on 1 April 2020, by [section 62(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(2): amended, on 1 April 2020, by [section 62(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(a): amended, on 1 April 2020, by [section 62(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(b): amended, on 1 April 2020, by [section 62(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(c)(i): amended, on 1 April 2020, by [section 62(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(c)(ii): amended, on 1 April 2020, by [section 62(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(c)(ii)(B): amended, on 1 April 2020, by [section 62(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 107B(3)(d): amended, on 1 April 2020, by [section 62(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296201) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
 <a id="DLM3180246"></a>
 
-#### 108 Duration of repayment holiday
+#### 108 Duration of temporary repayment suspension
 
-(1) Despite [section 107B(2)](#DLM4425737), for the purpose of determining the duration of a repayment holiday, the repayment holiday of a borrower who has become entitled to it under that subsection is deemed to have commenced on the first day of the period of the borrower's physical absence from New Zealand, being the period that resulted in the borrower becoming overseas-based.
+(1) Despite [section 107B(2)](#DLM4425737), for the purpose of determining the duration of a temporary repayment suspension, the temporary repayment suspension of a borrower who has become entitled to it under that subsection is deemed to have commenced on the first day of the period of the borrower's physical absence from New Zealand, being the period that resulted in the borrower becoming overseas-based.
 
-(2) The repayment holiday of a borrower who has become entitled to it under [section 107B(2)](#DLM4425737) ends on the earlier of—
+(2) The temporary repayment suspension of a borrower who has become entitled to it under [section 107B(2)](#DLM4425737) ends on the earlier of—
 
 - (a) the day that the borrower reaches the borrower's limit; and
 - (b) the day on which the borrower ceases to be overseas-based.
 
-(3) A borrower's repayment obligation must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her repayment holiday has ended.
+(3) A borrower's repayment obligation must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her temporary repayment suspension has ended.
 
 <details><summary>Amendment history</summary>
 
 - Section 108: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 108 heading: amended, on 1 April 2020, by [section 63(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296202) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108(1): amended, on 1 April 2020, by [section 63(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296202) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108(2): amended, on 1 April 2020, by [section 63(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296202) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108(3): amended, on 1 April 2020, by [section 63(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296202) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
 <a id="DLM4425752"></a>
 
-#### 108A Borrowers who have had, or are having, repayment holidays under Student Loan Scheme Act 1992
+#### 108A Borrowers who have had, or are having, temporary repayment suspensions under Student Loan Scheme Act 1992
 
-(1) A New Zealand-based borrower who has had 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, but who has not reached the borrower's limit (within the meaning of [section 107B(3)](#DLM4425737)), must apply under [section 107](#DLM3180245) if he or she wishes to have a repayment holiday under this Act.
+(1) A New Zealand-based borrower who has had 1 or more temporary repayment suspensions under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, but who has not reached the borrower's limit (within the meaning of [section 107B(3)](#DLM4425737)), must apply under [section 107](#DLM3180245) if he or she wishes to have a temporary repayment suspension under this Act.
 
-(2) An overseas-based borrower who, as at 31 March 2012, has a repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that, but for the repeal of that Act, would have continued under that Act continues to have a repayment holiday under this Act, but for no longer than the lesser of—
+(2) An overseas-based borrower who, as at 31 March 2012, has a temporary repayment suspension under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that, but for the repeal of that Act, would have continued under that Act continues to have a temporary repayment suspension under this Act, but for no longer than the lesser of—
 
 - (a) 365 days; and
-- (b) the remainder of the period of the repayment holiday to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed.
+- (b) the remainder of the period of the temporary repayment suspension to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed.
 
-(3) The repayment obligation of a borrower to whom subsection (2) applies must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her repayment holiday has ended in accordance with that subsection.
+(3) The repayment obligation of a borrower to whom subsection (2) applies must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her temporary repayment suspension has ended in accordance with that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Section 108A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 108A heading: amended, on 1 April 2020, by [section 64(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108A(1): amended, on 1 April 2020, by [section 64(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108A(1): amended, on 1 April 2020, by [section 64(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108A(2): amended, on 1 April 2020, by [section 64(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108A(2)(b): amended, on 1 April 2020, by [section 64(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108A(3): amended, on 1 April 2020, by [section 64(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296203) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2745,7 +2819,7 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 
 (1) This section applies to an overseas-based borrower who—
 
-- (a) is not or is no longer entitled to a repayment holiday under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752); and
+- (a) is not or is no longer entitled to a temporary repayment suspension under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752); and
 - (b) has not had his or her overseas-based repayment obligation reassessed under [section 115A](#DLM5135853).
 
 (2) The borrower's repayment obligation for every full tax year during which this section applies to the borrower is—
@@ -2782,6 +2856,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 1 April 2014, by [section 6](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534922) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 110(1)(a): amended, on 1 April 2020, by [section 65](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296204) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2866,13 +2941,17 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 (2) For each tax year and each part of a tax year to which this section applies to a borrower, the borrower must notify the Commissioner of the Schedule 3 adjustments.
 
-(3) The borrower must notify the Commissioner of the Schedule 3 adjustments under this section at the time when, if the borrower were a New Zealand resident, he or she would have had to notify the Commissioner of the Schedule 3 adjustments under [section 74](#DLM3180169).
+(3) The borrower must notify the Commissioner of the Schedule 3 adjustments under this section—
+
+- (a) at the time when, if the borrower were a New Zealand resident, he or she would have had to notify the Commissioner of the Schedule 3 adjustments under [section 74(2)(a) to (c)](#DLM3180169); or
+- (b) no later than the time at which the borrower makes an application under [section 25](#DLM3180088) to be treated as being physically in New Zealand, if the borrower is subject to [clause 11](#DLM4428937) of Schedule 1 and the Schedule 3 adjustments relate to the current tax year or any past tax year.
 
 (4) The Commissioner may require the borrower to provide evidence of the Schedule 3 adjustments.
 
 <details><summary>Amendment history</summary>
 
 - Section 114: replaced, on 14 May 2016, by [section 17](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656175) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 114(3): replaced, on 1 April 2020, by [section 66](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296205) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2905,7 +2984,7 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 - (a) [subparts 1](#DLM3180098) and [2](#DLM3180161) apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the **New Zealand-based period**), except that, for the purposes of subpart 2, the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
 - (b) only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under [subparts 1](#DLM3180098) and [2](#DLM3180161); and
-- (c) [section 110(3)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
+- (c) [section 110(3)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a temporary repayment suspension (as defined in [section 106](#DLM3180239)); and
 - (d) the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
 (2) Subsection (1) applies despite anything to the contrary in this Act, except as provided in [section 115A](#DLM5135853).
@@ -2917,6 +2996,7 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 - Section 115(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 35](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989065) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 115(1)(c): amended, on 1 April 2020, by [section 67](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296206) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 115(2): amended, on 30 March 2013, by [section 19](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682985) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -3246,13 +3326,22 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 Except as provided in this Part, no interest is payable on a consolidated loan balance.
 
-### Loan interest charged for all borrowers
+### Loan interest charged for all overseas-based borrowers
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2020, by [section 119](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137049) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM3818801"></a>
 
-#### 134 Loan interest charged for all borrowers
+#### 134 Loan interest charged for all overseas-based borrowers
 
-(1) A borrower is liable to pay loan interest on his or her loan balance for each day that the borrower has a loan balance.
+(1) A borrower is liable to pay loan interest on his or her loan balance for each day—
+
+- (a) that the borrower has a loan balance; and
+- (b) that the borrower is overseas-based.
 
 (2) Loan interest must be calculated in accordance with the formula (except as provided in subsection (3))—
 
@@ -3270,6 +3359,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 134 heading: replaced, on 1 April 2020, by [section 120(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137050) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 134(1): replaced, on 1 April 2020, by [section 120(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137050) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 134(2): amended, on 30 March 2013, by [section 23(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004208) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 134(3): inserted, on 30 March 2013, by [section 23(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004208) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -3279,13 +3370,16 @@ where—
 
 #### 135 Loan interest calculated daily and charged and compounded annually
 
-(1) Loan interest is calculated and accrues each day that a borrower has a loan balance.
+(1) Loan interest is calculated and accrues each day—
+
+- (a) that a borrower has a loan balance; and
+- (b) that a borrower is overseas-based.
 
 (2) Loan interest is charged and added to a borrower's loan balance on the last day of each year or an earlier date determined by the Commissioner, at his or her discretion, that is within the relevant tax year.
 
 <details><summary>Amendment history</summary>
 
-- Section 135(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 41(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337320) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 135(1): replaced, on 1 April 2020, by [section 121](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137051) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 135(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 41(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337320) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -3308,9 +3402,13 @@ where—
 
 #### 137 Full interest write-off for New Zealand-based borrowers
 
-The amount of loan interest calculated on a borrower's loan balance must be reduced to zero for each day that the borrower is New Zealand-based.
+<details><summary>Amendment history</summary>
 
-1992 No 141 [ss 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+- Section 137: repealed, on 1 April 2020, by [section 122](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137052) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3818807"></a>
 
@@ -3438,15 +3536,15 @@ No interest is payable on—
 
 (1) The Commissioner may refrain from—
 
-- (a) issuing a notice of assessment in relation to a repayment obligation that is payable by a borrower for a tax year if the amount payable is less than $20; or
+- (a) issuing a notice of assessment in relation to a repayment obligation that is payable by a borrower for a tax year if the amount payable is not more than $20; or
 - (b) *\[Repealed\]*
-- (c) collecting a repayment obligation (or part of a repayment obligation) that is payable by a borrower for a tax year if the amount payable is less than $20; or
+- (c) collecting a repayment obligation (or part of a repayment obligation) that is payable by a borrower for a tax year if the amount payable is not more than $20; or
 - (d) *\[Repealed\]*
-- (e) collecting, and may write-off, any amount that is payable by an employer or PAYE intermediary for any period under this Act if the amount payable is $20 or less.
+- (e) collecting, and may write-off, any amount that is payable by an employer or PAYE intermediary for any period under this Act if the amount payable is not more than $20.
 
 (2) The Commissioner may refrain from collecting payment of a repayment obligation (or part of a repayment obligation) if that repayment obligation (or part of a repayment obligation)—
 
-- (a) is $20 or more but less than $334; and
+- (a) is more than $20 but less than $334; and
 - (b) has not been paid by the due date (as that term is defined in [section 5(2)](#DLM3885511)).
 
 (3) Any amount that the Commissioner refrains from collecting—
@@ -3460,9 +3558,13 @@ No interest is payable on—
 
 <details><summary>Amendment history</summary>
 
+- Section 144(1)(a): amended, on 1 April 2020, by [section 68(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296207) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 144(1)(b): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)(c): amended, on 1 April 2020, by [section 68(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296207) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 144(1)(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 144(1)(d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)(e): amended, on 1 April 2020, by [section 68(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296207) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 144(2)(a): amended, on 1 April 2020, by [section 68(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296207) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 144(2)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 144(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -3551,7 +3653,7 @@ No interest is payable on—
 
 - (a) means—
   - (i) a late notification penalty:
-  - (ii) an underestimation penalty:
+  - (ii) *\[Repealed\]*
   - (iii) a student loan shortfall penalty; but
 - (b) despite paragraph (a)(iii), does not include a student loan shortfall penalty where, for the purposes of the application of [section 159](#DLM3180344) (as set out in [section 158](#DLM3180342)), the shortfall penalty for which the borrower was liable was imposed under [section 141D](../1994/166-tax-administration-act-1994.md#DLM356459) or [141E](../1994/166-tax-administration-act-1994.md#DLM356469) of the Tax Administration Act 1994.
 
@@ -3559,6 +3661,7 @@ No interest is payable on—
 
 - Section 146A: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 62](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004232) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 146A(3)(a)(i): replaced, on 14 May 2016, by [section 19](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656178) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 146A(3)(a)(ii): repealed, on 1 April 2020, by [section 69](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296208) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -3853,7 +3956,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2013, by [section 65](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683052) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Heading: repealed, on 1 April 2020, by [section 70](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296209) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -3861,30 +3964,13 @@ where—
 
 #### 161A Underestimation penalty where interim payments underestimated as at last interim payment date
 
-(1) A borrower is liable to pay an underestimation penalty if the borrower has estimated his or her end-of-year repayment obligation in respect of a tax year and, on the due date for the borrower's last interim payment for the tax year,—
-
-- (a) the estimate applying is less than 80% of the borrower's end-of-year repayment obligation and is less than the borrower's total interim payments would have been had the borrower not estimated; and
-- (b) the amount of the interim payments made on or before the due date for the borrower's last interim payment is less than 80% of the borrower's end-of-year repayment obligation for the year.
-
-(2) The amount of the underestimation penalty is calculated in accordance with the formula—
-
-a = (b − c) × 10%
-
-where—
-
-*a* is the amount of the underestimation penalty
-
-*b* is the borrower's end-of-year repayment obligation for the tax year
-
-*c* is the greater of—<br>- (i) the amount of the borrower's estimate, applying at the due date for payment of the last interim payment; and<br>- (ii) the amount of the interim payments paid on or before the due date for payment of the last interim payment.
-
-(3) A penalty imposed under this section is payable on or before the borrower's due date for payment of his or her terminal payment under [section 81](#DLM3180186) or [85](#DLM3180197).
-
 <details><summary>Amendment history</summary>
 
-- Section 161A: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 65](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683052) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 161A: repealed, on 1 April 2020, by [section 70](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296209) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences
 
@@ -4205,7 +4291,7 @@ A borrower may challenge any information (other than the details of a loan advan
 
 A borrower may challenge a decision by the Commissioner—
 
-- (a) not to treat the borrower as being physically in New Zealand under [section 25(1)](#DLM3180088) on the ground that that decision is not fair and reasonable:
+- (a) not to treat the borrower as being physically in New Zealand under [section 25](#DLM3180088) on the ground that that decision is not fair and reasonable:
 - (b) that a condition in any of [clauses 2 to 10](#DLM3180453)of Schedule 1 is not satisfied by the borrower on the ground that that decision is erroneous:
 - (c) concerning the start and end dates for the period for which the borrower is treated as being physically in New Zealand under [section 27(b)(i)](#DLM3180090) on the ground that those dates are—
   - (i) not fair and reasonable; or
@@ -4215,6 +4301,12 @@ A borrower may challenge a decision by the Commissioner—
   - (ii) erroneous.
 
 1992 No 141 [s 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 176(a): amended, on 1 April 2020, by [section 71](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296210) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM6847755"></a>
 
@@ -4278,13 +4370,15 @@ A borrower whose repayment obligation has been assessed under [section 51](#DLM3
 
 <a id="DLM5135880"></a>
 
-#### 182A Challenge to decision concerning repayment holiday
+#### 182A Challenge to decision concerning temporary repayment suspension
 
-A borrower may challenge a decision by the Commissioner under [section 107B](#DLM4425737) not to grant the borrower a repayment holiday, on the ground that the decision is not fair and reasonable.
+A borrower may challenge a decision by the Commissioner under [section 107B](#DLM4425737) not to grant the borrower a temporary repayment suspension, on the ground that the decision is not fair and reasonable.
 
 <details><summary>Amendment history</summary>
 
 - Section 182A: inserted, on 30 March 2013, by [section 32](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683000) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 182A heading: amended, on 1 April 2020, by [section 72(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296211) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 182A: amended, on 1 April 2020, by [section 72(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296211) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4370,7 +4464,7 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 #### 189 Annual administration fee
 
-(1) If a borrower has a consolidated loan balance of $20 or more on the close of 31 March in a tax year,—
+(1) If a borrower has a consolidated loan balance of more than $20 on the close of 31 March in a tax year,—
 
 - (a) an annual administration fee of $40 (or any other amount prescribed by regulations) must be charged by the Commissioner to that borrower for that tax year; and
 - (b) that borrower's loan balance is increased by the amount of that fee on 1 April in the next tax year.
@@ -4379,6 +4473,7 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 <details><summary>Amendment history</summary>
 
+- Section 189(1): amended, on 1 April 2020, by [section 73](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296212) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 189(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 47](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989073) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -4417,13 +4512,16 @@ where—
 
 #### 191 Limit on repayment obligation for pay period or tax year
 
-(1) If a borrower derives salary or wages for a tax year, the borrower's repayment obligation for a pay period in that tax year must not exceed the amount of the borrower's loan balance on the last day of the month in which the pay period falls.
+(1) If a borrower derives salary or wages for a tax year, the borrower's repayment obligation for a pay period in that tax year must not exceed the amount of the borrower's consolidated loan balance on the last day of the pay period.
 
-(2) If a borrower derives adjusted net income for a tax year, the borrower's end-of-year repayment obligation for that tax year must not exceed the amount of the borrower's loan balance on the last day of that tax year.
+(2) If a borrower derives adjusted net income for a tax year, the borrower’s end-of-year repayment obligation for that tax year must not exceed the amount of the borrower’s loan balance,—
+
+- (a) if the borrower files their return of income or provides a statement of adjusted net income before the end of that tax year, on the day on which the borrower files the return or provides the statement; and
+- (b) in any other case, on the last day of that tax year.
 
 (3) [Section 111(2)](#DLM3180255) applies to overseas-based borrowers.
 
-(3A) For the purposes of subsections (1) and (2), the amount of the borrower's loan balance on the day referred to in each of those provisions must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
+(3A) For the purposes of subsections (1) and (2), the amount of the borrower's consolidated loan balance on the day referred to in each of those provisions must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 (4) This section applies despite anything to the contrary in this Act.
 
@@ -4431,9 +4529,12 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 191(1): amended, on 1 April 2020, by [section 74(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296213) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 191(1): amended, on 1 April 2020, by [section 74(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296213) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 191(1): amended, on 30 March 2013, by [section 34(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683003) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 191(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 191(2): replaced, on 1 April 2020, by [section 74(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296213) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 191(3A): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 34(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683003) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 191(3A): amended, on 1 April 2020, by [section 74(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296213) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4527,14 +4628,14 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 <a id="DLM3885570"></a>
 
-#### 194 Order in which salary or wage deductions and payments offset against borrower's consolidated loan balance
+#### 194 Order in which certain deductions and payments offset against borrower's consolidated loan balance
 
-(1) A salary or wage deduction or payment received by the Commissioner in respect of a borrower's consolidated loan balance must be offset as follows:
+(1) A borrower deduction or payment received by the Commissioner in respect of a borrower’s consolidated loan balance must be offset as follows:
 
-- (a) first, against any interest charged; and
-- (b) secondly, any remainder must be offset against any principal outstanding.
+- (a) first, against the borrower’s oldest assessments, unpaid amounts, and repayment obligations; and
+- (b) within each of those things, first, against any interest charged and secondly, any remainder must be offset against any principal outstanding.
 
-(2) The following must not be used to satisfy other repayment obligations, unpaid amounts, or penalties:
+(2) The following must not be used to satisfy other repayment obligations, unpaid amounts, or penalties (unless the borrower’s consolidated loan balance consists only of 1 or more of those things):
 
 - (a) a standard deduction that is not a significant over-deduction:
 - (b) a Commissioner deduction for the purposes of [section 49(1)(a)](#DLM2494100) that does not exceed the total amount specified under section 49(2)(b).
@@ -4543,7 +4644,10 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 <details><summary>Amendment history</summary>
 
+- Section 194 heading: amended, on 1 April 2020, by [section 75(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296214) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 194(1): replaced, on 1 April 2020, by [section 75(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296214) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 194(2): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 66](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004239) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 194(2): amended, on 1 April 2020, by [section 75(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296214) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4555,15 +4659,12 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 (2) A payment is made to the Commissioner on the date it is received by the Commissioner.
 
-(3) For the purposes of calculating late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower's consolidated loan balance is less than $20 for the purposes of [section 197](#DLM3180405),—
+(3) For the purposes of calculating loan interest and late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower’s consolidated loan balance is not more than $20 for the purposes of [section 197](#DLM3180405),—
 
-- (a) a salary or wage deduction is credited on the 15th day of the month in which the deduction is made; and
-- (b) all other payments are credited on the date on which they are received by the Commissioner.
-
-(3A) For the purpose of calculating loan interest,—
-
-- (a) a salary or wage deduction is credited on the 16th day of the month in which the deduction is made; and
+- (a) a salary or wage deduction is credited on the day after the date on which the deduction is made; and
 - (b) all other payments are credited on the day after the date on which they are received by the Commissioner.
+
+(3A) *\[Repealed\]*
 
 (4) Other than for the purposes set out in subsection (3),—
 
@@ -4575,8 +4676,8 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 <details><summary>Amendment history</summary>
 
-- Section 195(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 49(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 195(3A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 49(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 195(3): replaced, on 1 April 2020, by [section 76](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 195(3A): repealed, on 1 April 2020, by [section 76](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 195(4)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -4621,7 +4722,7 @@ see 196(4) above
 - (a) the borrower dies; or
 - (b) the Commissioner has reasonable grounds for believing that the borrower has died.
 
-(2) The Commissioner may reduce a borrower's consolidated loan balance to zero if that balance is less than $20.
+(2) The Commissioner may reduce a borrower's consolidated loan balance to zero if that balance is not more than $20.
 
 (3) Subsection (1)(a) has effect from the day on which the borrower died.
 
@@ -4638,6 +4739,7 @@ see 196(4) above
 <details><summary>Amendment history</summary>
 
 - Section 197: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 68](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4574846) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 197(2): amended, on 1 April 2020, by [section 77](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296216) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -5087,10 +5189,12 @@ see 218(2) above
 | Provisions relating to Student Loan Scheme Amendment Act 2013 | [Part 2](#DLM5136045) |
 | Provisions relating to [Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903) | [Part 3](#DLM6845035) |
 | Provisions relating to [Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656104) | [Part 4](#DLM6847477) |
+| Provisions relating to [Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217708) | [Part 5](#DLM3180379) |
 
 <details><summary>Amendment history</summary>
 
 - Section 220: replaced, on 30 March 2013, by [section 39](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004211) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 220(2) table: amended, on 1 April 2020, by [section 78](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296218) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 220(2) table: amended, on 14 May 2016, by [section 31](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656192) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
@@ -5406,13 +5510,14 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 #### 11 Certain exempt borrowers must notify Commissioner of their worldwide income
 
-(1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), (ia), (ib), and (j) of [section 25(1)](#DLM3180088).
+(1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), (ia), (ib), and (j) of [section 25(1)](#DLM3180088) or under section 25(3).
 
 (2) The borrower must notify the Commissioner of the borrower's adjusted net income in accordance with [section 114(2)](#DLM3180260), and sections 114(3) and (4) and [114A](#DLM4425766) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 11: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 53](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337328) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 1 clause 11(1): amended, on 1 April 2020, by [section 79](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296219) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 1 clause 11(1): amended, on 21 February 2017, by [section 133(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Schedule 1 clause 11(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -5515,6 +5620,30 @@ An amount derived by the borrower is not treated as exempt income if it is—
 
 2007 No 97 [s MB 1(2)](../2007/97-income-tax-act-2007.md#DLM1518454)
 
+<a id="LMS333705"></a>
+
+#### 5A Excluded income
+
+(1) The following amounts are not included in adjusted net income of the borrower:
+
+**Retirement scheme contributions**
+
+- (a) an amount of retirement scheme contribution that is not excluded income of the borrower and would be their excluded income in the absence of [section CX 50B(2)](../2007/97-income-tax-act-2007.md#DLM1618725) of the Act (Contributions to retirement savings schemes):
+
+**Amounts of depreciation loss on disposal of building**
+
+- (b) in relation to a building from the disposal of which the borrower derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year.
+
+(2) However, subclause (1)(b) does not apply to an amount of depreciation loss of a business or investment activity that under [clause 4](#DLM6030538) is treated as having no net income for the purposes of calculating adjusted net income.
+
+2007 No 97 [s MB 1(5B), (5C)](../2007/97-income-tax-act-2007.md#DLM1518454)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5A: inserted, on 1 April 2020, by [section 125(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137058) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM6030540"></a>
 
 #### 6 Income from portfolio investment entities
@@ -5558,30 +5687,21 @@ The borrower’s adjusted net income does not include the amount of a main incom
 
 (1) This clause applies for the purpose of determining the amount that is included in the adjusted net income of a borrower for an income year when the borrower is a major shareholder in a close company (the **company**) on the last day of the company’s income year.
 
-(2) The amount included in the borrower’s adjusted net income is the greater of—
+(2) [Section MB 4](../2007/97-income-tax-act-2007.md#DLM1518465) of the Act applies as if the references in that section to “family scheme income” were references to “adjusted net income” and with all other necessary modifications.
 
-- (a) zero; and
-- (b) the amount calculated using the formula in subclause (3), adjusted, if applicable, by subclauses (4) and (5) for main income equalisation account amounts.
+(3) *\[Repealed\]*
 
-(3) For the purposes of subclause (2), the relevant amount is calculated using the formula—
+(4) *\[Repealed\]*
 
-p × (r − s)
-
-where—
-
-*p* is the percentage voting interests for the company held, on the last day of the company’s income year, by the borrower
-
-*r* is the net income of the company for the company’s income year
-
-*s* is the total dividends paid by the company for the company’s income year.
-
-(4) For the purposes of subclause (2)(b), if the company makes a main income equalisation deposit for the company’s income year, the amount of the deposit is added to item r in the formula in subclause (3).
-
-(5) For the purposes of subclause (2)(b), if the company receives a main income equalisation refund for the company’s income year, the amount of the refund is subtracted from item r in the formula in subclause (3).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 8: replaced, on 14 May 2016, by [section 33(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Schedule 3 clause 8(2): replaced, on 1 April 2020, by [section 125(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137058) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Schedule 3 clause 8(3): repealed, on 1 April 2020, by [section 125(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137058) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Schedule 3 clause 8(4): repealed, on 1 April 2020, by [section 125(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137058) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Schedule 3 clause 8(5): repealed, on 1 April 2020, by [section 125(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137058) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -5859,13 +5979,22 @@ The provisions of this schedule apply despite—
 
 <a id="DLM3180478"></a>
 
-#### 2 Student Loan Scheme Act 1992 applies to tax years prior to 1 April 2012
+#### 2 Student Loan Scheme Act 1992 applies to tax years prior to 1 April 2012 in limited circumstances
 
-(1) The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) (and all relevant regulations made under that Act) continues in full effect to the extent necessary for the proper administration and completion of all matters under that Act relating to the tax year ending on 31 March 2012 and all earlier tax years.
+(1) The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) (and all relevant regulations made under that Act) continues in effect only to the extent necessary for the proper administration and completion of the matters referred to in [clauses 24 to 28](#LMS334201) relating to the tax year ending on 31 March 2012 and all earlier tax years.
 
-(2) All obligations or requirements in relation to a matter under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) relating to the tax year ending on 31 March 2012 or an earlier tax year continue to apply, even if that obligation or requirement arises on or after 1 April 2012.
+(2) All obligations or requirements in relation to a matter referred to in subclause (1) relating to the tax year ending on 31 March 2012 or an earlier tax year continue to apply, even if that obligation or requirement arises on or after 1 April 2012.
 
-(3) Any action that is taken in relation to a matter under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) relating to the tax year ending on 31 March 2012 or an earlier tax year must be taken under the Student Loan Scheme Act 1992, even if that action is taken on or after 1 April 2012.
+(3) Any action that is taken in relation to a matter referred to in subclause (1) relating to the tax year ending on 31 March 2012 or an earlier tax year must be taken under the Student Loan Scheme Act 1992, even if that action is taken on or after 1 April 2012.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2 heading: replaced, on 1 April 2020, by [section 80(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 6 clause 2(1): amended, on 1 April 2020, by [section 80(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 6 clause 2(2): amended, on 1 April 2020, by [section 80(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 6 clause 2(3): amended, on 1 April 2020, by [section 80(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM5136018"></a>
 
@@ -6211,6 +6340,220 @@ The following provisions of the Taxation (Residential Land Withholding Tax, GST 
 **existing charity** means a person that, immediately before commencement, was specified in the existing regulations
 
 **existing regulations** means the [Student Loan Scheme (Charitable Organisations) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) as in force immediately before commencement.
+
+<a id="LMS334210"></a>
+
+## Part 5 Transitional provisions relating to Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 5: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+### Provisions relating to tax year ending on 31 March 2013 and all earlier tax years
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334189"></a>
+
+#### 21 Outline of clauses 22 to 27
+
+[Clauses 22 to 27](#LMS334198) prevent the reopening of a borrower’s repayment obligations for closed-off tax years except in limited circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 21: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334198"></a>
+
+#### 22 Interpretation for clauses 23 to 27
+
+(1) In [clauses 23 to 27](#LMS334199), unless the context otherwise requires,—
+
+**Act**,—
+
+- (a) in relation to the tax year ending on 31 March 2012 and all earlier tax years, means the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and all relevant regulations made under that Act:
+- (b) in relation to the tax year ending on 31 March 2013, means this Act and all relevant regulations made under this Act
+
+**closed-off tax year** means the tax year ending on 31 March 2013 and all earlier tax years
+
+**interest**—
+
+- (a) includes interest imposed under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and loan interest imposed under this Act; but
+- (b) excludes late payment interest imposed under this Act
+
+**reopen**, in relation to a repayment obligation, means all or any of the following:
+
+- (a) the Commissioner taking steps to reflect the manner in which the Act should have been applied to a borrower (for example, if the Act was incorrectly applied to the borrower or in respect of a change in the borrower’s circumstances):
+- (b) the Commissioner making an assessment or amending an assessment in order to ensure that a correct assessment is made, whether or not a repayment obligation already assessed has been paid:
+- (c) a borrower objecting, disputing, or challenging a decision of the Commissioner or another matter.
+
+(2) In [clauses 23 to 27](#LMS334199), a term or an expression used in relation to a tax year (but not defined in subclause (1)) has the same meaning as in the Act that applies in relation to that tax year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 22: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334199"></a>
+
+#### 23 General rules for closed-off tax years
+
+Neither the Commissioner nor a borrower may, after 1 April 2020, reopen any repayment obligation relating to a closed-off tax year except to the extent to which [clauses 24 to 27](#LMS334201) provide for the reopening.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 23: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334201"></a>
+
+#### 24 Residency errors: when repayment obligations should have been overseas-based repayment obligations
+
+(1) This clause applies to a borrower who—
+
+- (a) has been incorrectly treated as New Zealand-based for all or any part of a closed-off tax year; and
+- (b) after 1 April 2020, is established to have been overseas-based for all or any part of that closed-off tax year (the **relevant period**).
+
+(2) The borrower’s repayment obligations may be reopened as a result of the incorrect treatment by taking 1 or more of the following steps:
+
+- (a) steps to reflect that the borrower must be taken to be, and to always have been, liable to pay interest for the relevant period:
+- (b) steps referred to in [clauses 25 to 27](#LMS334203).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 24: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334203"></a>
+
+#### 25 Residency errors: when repayment obligations should have been New Zealand-based repayment obligations
+
+(1) This clause applies to a borrower who—
+
+- (a) was incorrectly treated as overseas-based for all or any part of a closed-off tax year; and
+- (b) after 1 April 2020, is established to have been New Zealand-based for all or any part of that closed-off tax year (the **relevant period**).
+
+(2) The borrower’s obligations in respect of the relevant period may be reopened as a result of the incorrect treatment by taking 1 or more of the following steps:
+
+- (a) steps to reflect that the borrower must be taken to be, and to always have been, not liable to pay interest for the relevant period:
+- (b) steps to reflect that the borrower should not have been assessed with an overseas-based repayment obligation for the relevant period:
+- (c) steps referred to in [clauses 24 to 27](#LMS334201).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 25: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334205"></a>
+
+#### 26 Evasion or similar offences
+
+(1) This clause applies to a borrower for a closed-off tax year—
+
+**Evasion or similar act**
+
+- (a) if all or any of the following apply to the borrower:
+  - (i) the borrower committed an offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994, as applied by [section 162](#DLM3180349):
+  - (ii) the borrower is or was liable to pay a student loan shortfall penalty imposed under [section 159](#DLM3180344) relating to a penalty imposed under [section 141E](../1994/166-tax-administration-act-1994.md#DLM356469) of the Tax Administration Act 1994:
+  - (iii) the borrower committed an offence under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
+  - (iv) the borrower is or was chargeable with a penal repayment obligation under [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
+
+**Other failures**
+
+- (b) if the Commissioner is satisfied that it is cost-effective for the Commissioner to reopen the borrower’s repayment obligation and that the borrower has not provided information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law.
+
+(2) The Commissioner may reopen the borrower’s repayment obligation relating to all or any part of a closed-off tax year by taking 1 or more of the following steps:
+
+- (a) steps to reflect the manner in which the Act should have been applied to the borrower, as if the end-of-year repayment obligation for the relevant tax year were calculated as follows:
+
+  10% × (a − b)
+
+  where—
+
+  *a* is the difference between the income of the borrower that should have been used to calculate the borrower’s end-of-year repayment obligation and the income that was used (if a return was filed) or nil (if a return was not filed)
+
+  *b* is the unused part of the borrower’s repayment threshold:
+
+- (b) steps referred to in [clauses 24 to 27](#LMS334201).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 26: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334206"></a>
+
+#### 27 Persons adversely affected
+
+(1) This clause applies if—
+
+- (a) a borrower applies to the Commissioner for the reopening of any repayment obligation relating to all or any part of a closed-off tax year; and
+- (b) the borrower establishes, and the Commissioner considers, that the borrower would be adversely affected if reopening did not occur.
+
+(2) The Commissioner may reopen any repayment obligation for all or any part of a closed-off tax year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 27: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+### Other application, savings, and transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334208"></a>
+
+#### 28 Loans resulting from identity theft, etc
+
+(1) This clause applies to a loan balance that—
+
+- (a) has been transferred to the Commissioner for collection under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) before 1 April 2000; and
+- (b) is in the name of a person—
+  - (i) who did not enter into the loan contract under the student loan scheme from which the loan results; and
+  - (ii) who did not receive the loan.
+
+(2) The Commissioner must reduce the consolidated loan balance to zero, with effect from the day on which the loan was transferred to the Commissioner for collection, if the Commissioner is satisfied that the person who did receive the loan cannot be identified or located.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 28: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS334209"></a>
+
+#### 29 New Zealand-based borrowers and interest in respect of periods on or before 1 April 2020
+
+(1) This clause applies to New Zealand-based borrowers in respect of interest that, without this clause, would be charged—
+
+- (a) on or after 1 April 2020 in relation to periods before that date; and
+- (b) under [section 134](#DLM3818801) and written off under [section 137](#DLM3885564).
+
+(2) The Commissioner must treat [sections 119 to 122](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137049) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 as having commenced on 1 April 2012.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 29: inserted, on 1 April 2020, by [section 80(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296220) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM3885577"></a>
 
@@ -6695,6 +7038,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 2](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217791)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 115–125](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137041)
 
