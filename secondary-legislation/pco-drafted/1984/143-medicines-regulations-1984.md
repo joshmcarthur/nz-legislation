@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 1 April 2020
 
 David Beattie, Governor-General
 
@@ -210,6 +210,29 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 (5) A surgical dressing that is described as conforming to a monograph in a specified publication shall conform to the description and tests set out in that publication for that surgical dressing.
 
 (6) A medical device that is described as conforming to a particular description shall conform to that description.
+
+<a id="LMS332314"></a>
+
+#### 4A Standard for CBD products
+
+(1) The minimum quality standard imposed by [Part 1](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285311) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 applies to a CBD product as if it were both a cannabis-based ingredient and a medicinal cannabis product under those regulations.
+
+(2) However, the minimum quality standard does not apply to a CBD product that is imported by—
+
+- (a) a medical practitioner whose purpose is to prescribe, supply, or administer it for the treatment of a particular patient under their care; or
+- (b) a pharmacist for a prescription to which paragraph (a) applies.
+
+(3) Subclause (4) applies to a CBD product of a type that, at the commencement of this regulation, has been imported into New Zealand by the holder of a licence issued under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
+
+(4) The minimum quality standard does not apply to any of that product of the licence holder during the 6-month period that starts at the commencement of this regulation.
+
+(5) In this regulation, **CBD product** has the meaning given by [section 2A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148483) of the Misuse of Drugs Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 April 2020, by [regulation 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+
+</details>
 
 <a id="DLM96142"></a>
 
@@ -1422,6 +1445,25 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 - Regulation 45A: inserted, on 18 September 2004, by [regulation 4](../2004/300-medicines-amendment-regulations-2004.md#DLM286453) of the Medicines Amendment Regulations 2004 (SR 2004/300).
 - Regulation 45A(1)(b)(i): substituted, on 21 August 2006, by [regulation 4](../2006/188-medicines-fees-amendment-regulations-2006.md#DLM396673) of the Medicines (Fees) Amendment Regulations 2006 (SR 2006/188).
+
+</details>
+
+<a id="LMS332316"></a>
+
+#### 45B Licences that relate to CBD products
+
+(1) A licence to manufacture medicines, to sell medicines by wholesale, to pack medicines, or to operate a pharmacy that is issued under these regulations does not apply to a CBD product (as defined by [section 2A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148483) of the Misuse of Drugs Act 1975) unless expressly authorised by the licence.
+
+(2) The licence must not be issued, or amended, to expressly authorise its application to a CBD product unless the product has been assessed as complying with the minimum quality standard under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+
+(3) A product is assessed as complying with the minimum quality standard under those regulations if—
+
+- (a) an application is made under those regulations to assess the CBD product, in which case those regulations (including the requirement to pay fees) apply for that purpose as if the product were being assessed as a medicinal cannabis product; and
+- (b) the Director-General assesses the evidence in the application and is satisfied that a representative sample of at least 10% of each of 3 batches of the product complied with the minimum quality standard.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45B: inserted, on 1 April 2020, by [regulation 85](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288168) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 
 </details>
 
@@ -5448,6 +5490,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Abortion Legislation Act 2020 (2020 No 6): [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625)
+
+Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165), [85](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288168)
 
 [Medicines Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) (LI 2018/179)
 
