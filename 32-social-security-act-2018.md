@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 28 September 2018
 
@@ -158,7 +158,7 @@ Every person performing or exercising a duty, function, or power under this Act 
 
 **Factors affecting benefits**
 
-(4) [Part 4](#DLM6783484) contains provisions on factors affecting benefits (for example, insurance, entitlement to overseas pensions, failure to assist child support, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in [section 183](#DLM6783486)).
+(4) [Part 4](#DLM6783484) contains provisions on factors affecting benefits (for example, insurance, entitlement to overseas pensions, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in [section 183](#DLM6783486)).
 
 **Enforcement, sanctions, and offences**
 
@@ -188,6 +188,12 @@ Every person performing or exercising a duty, function, or power under this Act 
 - (b) intended to have the same effect as the corresponding provisions of those former enactments.
 
 (11) Subsection (10) is overridden by [section 9(6)](#DLM6783127) (which relates to identified changes in legislation that are specified in [Schedule 11](#DLM6785169), and to amendments to this Act that are made after the beginning of 26 November 2018).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4): amended, on 1 April 2020, by [section 4](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206289) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM6783124"></a>
 
@@ -3206,7 +3212,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 - (a) pre-benefit activities:
 - (b) insurance recovery:
 - (c) entitlement to an overseas pension:
-- (d) failure to assist child support:
+- (d) *\[Repealed\]*
 - (e) shared care of a dependent child:
 - (f) compensation or damages:
 - (g) the grant of a veteran’s entitlement:
@@ -3223,6 +3229,13 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 - (r) an additional dependent child:
 - (s) voluntary unemployment or loss of employment through misconduct, etc:
 - (t) a non-entitlement period, stand down, or 100% suspension of benefit.
+
+<details><summary>Amendment history</summary>
+
+- Section 183(2)(d): repealed, on 1 April 2020, by [section 5](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206290) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+-
+
+</details>
 
 <a id="DLM6783487"></a>
 
@@ -3346,69 +3359,47 @@ MSD may, in accordance with regulations made under [section 434](#DLM6784005), e
 
 ### Factors reducing benefits: failure to assist child support
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2020, by [section 6(b)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206291) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
 <a id="DLM6783508"></a>
 
 #### 192 MSD must reduce rates of benefits for sole parents for failure to assist child support
 
-(1) This section applies to any person (**P**) who—
+<details><summary>Amendment history</summary>
 
-- (a) is a sole parent; and
-- (b) receives one of the following benefits:
-  - (i) sole parent support:
-  - (ii) a supported living payment on the ground of restricted work capacity or total blindness:
-  - (iii) jobseeker support (except jobseeker support granted under [section 25(3) or (4)](#DLM6783157)):
-  - (iv) a young parent payment:
-  - (v) an emergency benefit.
+- Section 192: repealed, on 1 April 2020, by [section 6(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206291) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
-(2) MSD must reduce the benefit in subsection (1)(b) payable to P in respect of each dependent child in P’s care for whom P is not receiving an orphan’s benefit or an unsupported child’s benefit by the prescribed amount (*see* [section 418(1)(i)](#DLM6783988)) if P fails or refuses to do any of the following things:
+</details>
 
-- (a) identify who is in law the other parent of the child:
-- (b) apply for formula assessment of child support as required by [section 9](../1991/142-child-support-act-1991.md#DLM253531) of the Child Support Act 1991:
-- (c) give in evidence, in a proceeding under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), all information that is required of P as a compellable witness under [section 122](../1991/142-child-support-act-1991.md#DLM256002) of that Act.
-
-(3) Subsection (2) is overridden by [section 193](#DLM6783510).
-
-(4) If P’s failure or refusal to do anything referred to in subsection (2) resulted in the reduction of P’s benefit, and P subsequently does that thing, the reduction of benefit under subsection (2) ceases to apply.
-
-1964 No 136 [s 70A(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6783510"></a>
 
 #### 193 No reduction in certain cases
 
-(1) MSD must not reduce a benefit under [section 192(2)](#DLM6783508) if MSD is satisfied that—
-
-- (a) there is insufficient evidence available to establish who is in law the other parent; or
-- (b) the beneficiary is taking active steps to identify who is in law the other parent; or
-- (c) the beneficiary or any of the beneficiary's children would be at risk of violence if the beneficiary did or took steps to do any of the things referred to in [section 192(2)](#DLM6783508); or
-- (d) the child was conceived as a result of incest or sexual violation; or
-- (e) there is some other compelling circumstance for the beneficiary’s failure or refusal to do any of the things referred to in [section 192(2)](#DLM6783508) and in any event there is no real likelihood of child support being collected in the foreseeable future from the other parent or the other parent’s estate.
-
-(2) In subsection (1)(c), **violence** has the same meaning as in [sections 9(2)](46-family-violence-act-2018.md#LMS112966), [10](46-family-violence-act-2018.md#LMS112967), and [11](46-family-violence-act-2018.md#LMS112968) of the Family Violence Act 2018.
-
-1964 No 136 [s 70A(3), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 193(2): replaced, on 1 July 2019, by [section 259(1)](46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 193: repealed, on 1 April 2020, by [section 6(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206291) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6783512"></a>
 
 #### 194 Additional reduction in certain cases
 
-(1) This section applies where MSD has reduced a benefit under [section 192(2)](#DLM6783508).
+<details><summary>Amendment history</summary>
 
-(2) MSD must further reduce the benefit by an additional amount prescribed by regulations made under [section 418(1)(i)](#DLM6783988) if—
+- Section 194: repealed, on 1 April 2020, by [section 6(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206291) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
-- (a) a period of least 13 weeks has elapsed since the benefit was first reduced under [section 192(2)](#DLM6783508); and
-- (b) during that period MSD has given the beneficiary a reasonable opportunity to do the thing that (because of the beneficiary’s refusal or failure to do that thing) resulted in the reduction; and
-- (c) the beneficiary continues to refuse or fail to do that thing.
+</details>
 
-(3) An additional reduction under this section stops when a reduction under [section 192(2)](#DLM6783508) stops.
-
-1964 No 136 [s 70A(5), (6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 ### Factors affecting eligibility for benefit: shared care of dependent child
 
@@ -7290,10 +7281,7 @@ This Part contains provisions on the following matters:
 - (f) [section 152](#DLM6783394), definition of evidential drug test, paragraph (c):
 - (g) [section 152](#DLM6783394), definition of pass, paragraphs (a) and (b):
 - (h) [section 152](#DLM6783394), definition of screening drug test, paragraph (c)(iii):
-
-**Part 4—Factors affecting benefits**
-
-- (i) [sections 192(2)](#DLM6783508) and [194(2)](#DLM6783512) (reduction amount, and additional reduction amount):
+- (i) *\[Repealed\]*
 
 **Part 5—Enforcement: sanctions and offences**
 
@@ -7317,6 +7305,12 @@ This Part contains provisions on the following matters:
 (2) The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1964 No 136 [s 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 418(1)(i): repealed, on 1 April 2020, by [section 7](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206292) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM6783989"></a>
 
@@ -8139,7 +8133,7 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 **earner levies** means the levies payable under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
 
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
@@ -9265,6 +9259,43 @@ A purported winter energy payment made for the winter period for the 2018 calend
 
 </details>
 
+<a id="LMS331047"></a>
+
+## Part 3 Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 April 2020, by [section 10(3)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
+<a id="LMS331046"></a>
+
+#### 79 Effect of repeal of MSD’s duty to reduce rates of benefits for sole parents for failure to assist child support
+
+(1) This clause applies to a benefit referred to in [section 192(1)(b)](#DLM6783508) that a sole parent receives if, at the close of 31 March 2020, MSD—
+
+- (a) has reduced the benefit under [section 192(2)](#DLM6783508); or
+- (b) has reduced the benefit under [section 192(2)](#DLM6783508) and has further reduced the benefit under [section 194](#DLM6783512).
+
+(2) On and after 1 April 2020, the benefit is no longer subject to—
+
+- (a) the reduction under [section 192(2)](#DLM6783508); or
+- (b) the reduction under [section 192(2)](#DLM6783508) and the additional reduction under [section 194](#DLM6783512).
+
+(3) This clause applies even if that reduction, or that reduction and that additional reduction, would be required under the following enactments if they were not repealed or revoked on 1 April 2020:
+
+- (a) [sections 192 to 194](#DLM6783508); and
+- (b) [subpart 5 of Part 4](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96604) of the Social Security Regulations 2018.
+
+(4) However, the repeal or revocation on 1 April 2020 of those enactments does not limit or affect any reduction or additional reduction MSD is required to make under those enactments because of their previous operation (in respect of any period, or periods, before or on 31 March 2020).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 79: inserted, on 1 April 2020, by [section 10(3)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -9660,20 +9691,20 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 1** means that the applicable rate of benefit must be reduced—
 
-- (a) by 30 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $100 a week but not more than $200 a week; and
-- (b) by 70 cents for every $1 of that income that is more than $200 a week
+- (a) by 30 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $115 a week but not more than $215 a week; and
+- (b) by 70 cents for every $1 of that income that is more than $215 a week
 
 **Income Test 2** means that the applicable rate of benefit must be reduced—
 
-- (a) by 15 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $100 a week but not more than $200 a week; and
-- (b) by 35 cents for every $1 of that income that is more than $200 a week
+- (a) by 15 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $115 a week but not more than $215 a week; and
+- (b) by 35 cents for every $1 of that income that is more than $215 a week
 
 **Income Test 3** means that the applicable rate of benefit must be reduced by 70 cents for every $1 of total income of the beneficiary and the beneficiary’s spouse or partner that is more than,—
 
-- (a) if the rate of benefit is a rate of New Zealand superannuation stated in [clause 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM115025) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $100 a week; or
-- (b) in any other case, $80 a week
+- (a) if the rate of benefit is a rate of New Zealand superannuation stated in [clause 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM115025) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
+- (b) in any other case, $90 a week
 
-**Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $80 a week
+**Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $90 a week
 
 **income-tested benefit** is defined in [section 349](#DLM6783836) for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845)
 
@@ -10126,6 +10157,15 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2020, by [clause 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2020, by [clause 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 1** paragraph (b): amended, on 1 April 2020, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 2** paragraph (a): amended, on 1 April 2020, by [clause 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 2** paragraph (a): amended, on 1 April 2020, by [clause 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 2** paragraph (b): amended, on 1 April 2020, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 </details>
@@ -10561,33 +10601,33 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| 1 | (a) | To a single beneficiary under the age of 20 years who is— |  | $145.98 a week, subject to Income Test 3 |  |
+| 1 | (a) | To a single beneficiary under the age of 20 years who is— |  | $175.48 a week, subject to Income Test 3 |  |
 |  |  | (i) | living with a parent (as that term is defined in clause 8); and |  |  |
 |  |  | (ii) | whose benefit commenced on or after 1 July 1998 |  |  |
-|  | (b) | To any other single beneficiary under the age of 25 years without dependent children (*see* clause 7) |  | $182.47 a week, subject to Income Test 3 |  |
-|  | (c) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11), or by clause 10(6) and (8), of Schedule 32 of the Social Security Act 1964 |  | $228.07 a week, subject to Income Test 1 |  |
-|  | (d) | To any other single beneficiary without dependent children |  | $218.98 a week, subject to Income Test 3 |  |
-|  | (e) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 4(a), (b), or (c), and *see also* MSD's discretion (to disregard specified income used to meet the cost of childcare) under clause 5) |  | $339.69 a week, subject to Income Test 1 |  |
-|  | (f) | To any other single beneficiary with 1 or more dependent children |  | $339.69 a week, subject to Income Test 1 |  |
-|  | (g) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act |  | (i) | $182.47 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-|  |  |  |  | (ii) | $195.50 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-|  | (h) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation |  | (i) | $182.47 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-|  |  |  |  | (ii) | $208.53 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-|  | (i) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran's pension |  | (i) | $182.47 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-|  |  |  |  | (ii) | $208.53 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-|  | (j) | To a beneficiary who is in a relationship whose spouse or partner is not granted a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, in the spouse’s or partner’s own right |  | (i) | $364.94 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-|  |  |  |  | (ii) | $391.00 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-| 2 | Maximum increase in respect of a housekeeper |  |  | $182.47 a week |  |
-| 3 | Special rate of benefit (and a rate to be received by the person during the period of non-entitlement of the person’s spouse or partner) for a person who has a spouse or partner who is ineligible for a benefit for a period because of— |  |  | (i) | $182.47 a week subject to Income Test 4 if the beneficiary does not have 1 or more dependent children; or |
-|  | (a) | the application of [sections 225 to 229](#DLM6783595) (which relate to voluntary unemployment or loss of employment through misconduct, etc); or |  | (ii) | $195.50 a week subject to Income Test 4 if the beneficiary has 1 or more dependent children |
+|  | (b) | To any other single beneficiary under the age of 25 years without dependent children (*see* clause 7) |  | $213.10 a week, subject to Income Test 3 |  |
+|  | (c) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11), or by [clause 10(6) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), of Schedule 32 of the Social Security Act 1964 |  | $260.11 a week, subject to Income Test 1 |  |
+|  | (d) | To any other single beneficiary without dependent children |  | $250.74 a week, subject to Income Test 3 |  |
+|  | (e) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 4(a), (b), or (c), and *see also* MSD's discretion (to disregard specified income used to meet the cost of childcare) under clause 5) |  | $375.17 a week, subject to Income Test 1 |  |
+|  | (f) | To any other single beneficiary with 1 or more dependent children |  | $375.17 a week, subject to Income Test 1 |  |
+|  | (g) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  |  |  |  | (ii) | $214.03 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
+|  | (h) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  |  |  |  | (ii) | $227.46 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
+|  | (i) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran's pension |  | (i) | $200.60 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  |  |  |  | (ii) | $227.46 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
+|  | (j) | To a beneficiary who is in a relationship whose spouse or partner is not granted a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, in the spouse’s or partner’s own right |  | (i) | $401.20 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  |  |  |  | (ii) | $428.06 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
+| 2 | Maximum increase in respect of a housekeeper |  |  | $200.60 a week |  |
+| 3 | Special rate of benefit (and a rate to be received by the person during the period of non-entitlement of the person’s spouse or partner) for a person who has a spouse or partner who is ineligible for a benefit for a period because of— |  |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary does not have 1 or more dependent children; or |
+|  | (a) | the application of [sections 225 to 229](#DLM6783595) (which relate to voluntary unemployment or loss of employment through misconduct, etc); or |  | (ii) | $214.03 a week subject to Income Test 4 if the beneficiary has 1 or more dependent children |
 |  | (b) | the application of [sections 234 to 238](#DLM6783620) (which relate to sanctions that may be imposed for failures to comply with work-test or other obligations and work-preparation interviews and exercises); or |  |  |  |
 |  | (c) | a strike, either by the spouse or partner, or by fellow members of the same union at the same place of employment |  |  |  |
 | 4 | A single beneficiary whose youngest dependent child is aged at least 14 years, referred to in clause 1(e), includes, without limitation, any such beneficiary who is— |  |  |  |  |
-|  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by clause 2(6) and (8) of Schedule 32 of the Social Security Act 1964 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |  |
+|  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by [clause 2(6) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |  |
 |  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11) of Schedule 32 of the Social Security Act 1964; or |  |  |  |
 |  | (c) | a beneficiary whose entitlement to jobseeker support arose from applying for it, and being granted it, after 14 July 2013. |  |  |  |
 | 5 | For the purposes of clause 1(e) and of clause 1(f), MSD may disregard up to $20 a week of the beneficiary’s personal earnings used to meet the cost of childcare for any of the beneficiary’s dependent children. |  |  |  |  |
-| 6 | A person to whom section 30(1)(e) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 4. |  |  |  |  |
+| 6 | A person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 4. |  |  |  |  |
 | 7 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |  |
 | 8 | In this Part, **living with a parent**, in relation to a person and a parent (which, in this definition, means a parent, a guardian, or a person acting as a parent),— |  |  |  |  |
 |  | (a) | means living in the same home as a parent of the person; but |  |  |  |
@@ -10599,23 +10639,23 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 1 clause 1(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(c): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(d): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(e): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(f): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(g)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(g)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(h)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(h)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(i)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(i)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(j)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 1(j)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 2: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 3(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 1 clause 3(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 1 clause 1(a): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(b): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(d): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(e): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(f): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(g)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(g)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(h)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(h)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(i)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(i)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(j)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(j)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 3(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 3(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10625,14 +10665,14 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |
 | --- |
-| - (1) To a beneficiary with 1 or more dependent children: $339.69 a week, subject to Income Test 1. |
+| - (1) To a beneficiary with 1 or more dependent children: $375.17 a week, subject to Income Test 1. |
 | - (2) For the purposes of clause 1, MSD may disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of childcare for any of the beneficiary's dependent children. |
 | - (3) For the purposes of clause 1, MSD may treat all or any part of the income (including, without limitation, any pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)) of the spouse or partner of an applicant to whom [section 30(1)(b) or (e)](#DLM6783167) applies as if it were income derived by that applicant if MSD—<br>- (a) has had regard to its nature and the means by which it was derived; and<br>- (b) considers that treatment of it to be reasonable in the circumstances. |
 | - (4) In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 2 clause 1: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 2 clause 1: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10642,23 +10682,23 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $221.48 a week, subject to Income Test 1 |  |
-|  | (b) | To any other single beneficiary without dependent children | $273.70 a week, subject to Income Test 1 |  |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $385.60 a week, subject to Income Test 1 |  |
-|  | (d) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act | (i) | $228.07 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $241.10 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (e) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation | (i) | $228.07 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $254.12 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (f) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran’s pension | (i) | $228.07 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $254.12 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (g) | To a beneficiary receiving a supported living payment under [section 34](#DLM6783175) on the ground of restricted work capacity or total blindness who is in a relationship, whose spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $456.14 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $482.20 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (h) | To a beneficiary receiving a supported living payment under [section 40](#DLM6783188) on the ground of caring for another person, if the beneficiary is in a relationship, and the beneficiary’s spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $228.07 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $254.12 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
+| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $253.31 a week, subject to Income Test 1 |  |
+|  | (b) | To any other single beneficiary without dependent children | $307.14 a week, subject to Income Test 1 |  |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $422.50 a week, subject to Income Test 1 |  |
+|  | (d) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act | (i) | $247.61 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+| (ii) | $261.04 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
+|  | (e) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation | (i) | $247.61 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+| (ii) | $274.46 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
+|  | (f) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran’s pension | (i) | $247.61 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+| (ii) | $274.46 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
+|  | (g) | To a beneficiary receiving a supported living payment under [section 34](#DLM6783175) on the ground of restricted work capacity or total blindness who is in a relationship, whose spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $495.22 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+| (ii) | $522.08 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
+|  | (h) | To a beneficiary receiving a supported living payment under [section 40](#DLM6783188) on the ground of caring for another person, if the beneficiary is in a relationship, and the beneficiary’s spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $247.61 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+| (ii) | $274.46 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
 |  | However, in computing the income of any beneficiary receiving a supported living payment under [section 34](#DLM6783175) for the purpose of this schedule, MSD must— |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary’s own efforts. |  |  |
-| 2 | Maximum amount from all sources where subsidy (that is to say, an additional allowance under clause 3) is paid on earnings of a blind beneficiary, in every case |  | $358.07 a week, increased by $45.63 a week if the beneficiary is a single person |  |
+| 2 | Maximum amount from all sources where subsidy (that is to say, an additional allowance under clause 3) is paid on earnings of a blind beneficiary, in every case |  | $392.61 a week, increased by $59.53 a week if the beneficiary is a single person |  |
 | 3 | A person (**P**) who receives a supported living payment in respect of P’s total blindness and who is employed, is entitled to an additional allowance (subsidy) equal to 25% of P’s average earnings for the year. |  |  |  |
 | 4 | However, if payment of that additional allowance would result in the total amount P receives from all sources for P’s own use in any year, including the value of any benefits in kind, exceeding the appropriate amount specified in clause 2, the additional allowance— |  |  |  |
 |  | (a) | must not be paid; or |  |  |
@@ -10669,28 +10709,28 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  | (c) | has not been means assessed under [Part 6](33-residential-care-and-disability-support-services-act-2018.md#LMS41637) of the Residential Care and Disability Support Services Act 2018. |  |  |
 | 6 | A supported living payment payable to the spouse or partner of a person to whom clause 5 applies is payable at the appropriate rate specified in clause 1(b) or (c) if that spouse or partner is not receiving long-term residential care in a hospital or rest home. |  |  |  |
 | 7 | Despite paragraphs (d), (e), (f), and (g) of clause 1, the rate of a supported living payment on the ground of caring for another person under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed— |  |  |  |
-|  | (a) | $228.07 a week if the beneficiary and the spouse or partner of the beneficiary have no dependent children; or |  |  |
-|  | (b) | $254.12 a week if the beneficiary and the spouse or partner of the beneficiary have 1 or more dependent children. |  |  |
+|  | (a) | $247.61 a week if the beneficiary and the spouse or partner of the beneficiary have no dependent children; or |  |  |
+|  | (b) | $274.46 a week if the beneficiary and the spouse or partner of the beneficiary have 1 or more dependent children. |  |  |
 | 8 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 3 clause 1(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(c): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(d)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(d)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(e)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(e)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(f)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(f)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(g)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(g)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(h)(i): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 1(h)(ii): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 2: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 7(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 3 clause 7(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 3 clause 1(a): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(b): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(d)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(d)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(e)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(e)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(f)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(f)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(g)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(g)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(h)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(h)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 7(a): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 7(b): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10700,19 +10740,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $233.71 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $215.53 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $197.27 a week |
-|  | (d) | In respect of a child aged under 5 years | $172.84 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $237.59 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $219.11 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $200.55 a week |
+|  | (d) | In respect of a child aged under 5 years | $175.71 a week |
 | 2 | The amount specified in clause 1 must be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |  |
 | 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under section 363 of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under section 362 of that Act. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 4 clause 1(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 4 clause 1(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 4 clause 1(c): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 4 clause 1(d): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 4 clause 1(a): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(b): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(c): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(d): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10722,19 +10762,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $233.71 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $215.53 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $197.27 a week |
-|  | (d) | In respect of a child aged under 5 years | $172.84 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $237.59 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $219.11 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $200.55 a week |
+|  | (d) | In respect of a child aged under 5 years | $175.71 a week |
 | 2 | The amount specified in clause 1 must be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |  |
 | 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under section 363 of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under section 362 of that Act. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 5 clause 1(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 5 clause 1(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 5 clause 1(c): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 5 clause 1(d): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 5 clause 1(a): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 5 clause 1(b): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 5 clause 1(c): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 5 clause 1(d): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10748,12 +10788,12 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| - (1) For a single young person without dependent children |  | $182.47 a week subject to clause 11 |  |
-| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children |  | $172.03 a week subject to clause 11 |  |
-| - (3) For any other single young person with a dependent child or children |  | $339.69 a week subject to clause 11 |  |
-| - (4) For a young person who is in a relationship and is without dependent children |  | $182.47 a week subject to clause 12 |  |
-| - (5) For a young person who is in a relationship and has a dependent child or children |  | (a) | $208.53 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
-|  | (b) | $195.50 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
+| - (1) For a single young person without dependent children |  | $213.10 a week subject to clause 11 |  |
+| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children |  | $202.34 a week subject to clause 11 |  |
+| - (3) For any other single young person with a dependent child or children |  | $375.17 a week subject to clause 11 |  |
+| - (4) For a young person who is in a relationship and is without dependent children |  | $200.60 a week subject to clause 12 |  |
+| - (5) For a young person who is in a relationship and has a dependent child or children |  | (a) | $227.46 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
+|  | (b) | $214.03 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
 | - (6) In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
 
 <a id="DLM6784871"></a>
@@ -10780,20 +10820,20 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |
 | --- |
-| - (11) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $220.90, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $270.90. |
-| - (12) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $220.90, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $320.90. |
+| - (11) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $224.58, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $274.58. |
+| - (12) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $224.58, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $324.58. |
 | - (13) For the purposes of clause 11 or 12 and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 6 clause 1: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 2: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 3: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 4: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 5(a): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 5(b): amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 11: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 6 clause 12: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 6 clause 1: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 3: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 4: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 5(a): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 5(b): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 11: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 6 clause 12: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -10988,9 +11028,9 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | 1 | The rates of winter energy payment are as follows: |  |  |  |
-|  | (a) | to a person who is single and has no dependent children |  | $450 per winter period |
-|  | (b) | to a person who is single and has 1 or more dependent children |  | $700 per winter period |
-|  | (c) | to a person who is in a relationship, and who is the 1 spouse or partner who is entitled under [section 72(3)](#LMS4444) |  | $700 per winter period |
+|  | (a) | to a person who is single and has no dependent children |  | $900 per winter period |
+|  | (b) | to a person who is single and has 1 or more dependent children |  | $1,400 per winter period |
+|  | (c) | to a person who is in a relationship, and who is the 1 spouse or partner who is entitled under [section 72(3)](#LMS4444) |  | $1,400 per winter period |
 | 2 | For the purposes of clause 1(a) and (b), **dependent child**, in relation to a person, means any other person who— |  |  |  |
 |  | (a) | is a child— |  |  |
 |  |  | (i) | whose care is primarily the responsibility of the person; and |  |
@@ -11000,21 +11040,29 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  | (c) | may be, but need not be, a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid; and |  |  |
 |  | (d) | is not a child in respect of whom a young parent payment is being paid in relation to a person who is not the child’s parent or step-parent. |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 4 clause 1(a): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(b): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(c): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+
+</details>
+
 <a id="DLM6784880"></a>
 
 ## Part 9 Child disability allowance and disability allowance
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | Rate of child disability allowance | $48.45 a week |
-| 2 | Maximum rate of disability allowance under [section 85](#DLM6783280) | $64.29 a week |
-| 3 | Rate of special disability allowance under [section 89](#DLM6783285) | $40.10 a week |
+| 1 | Rate of child disability allowance | $49.26 a week |
+| 2 | Maximum rate of disability allowance under [section 85](#DLM6783280) | $65.36 a week |
+| 3 | Rate of special disability allowance under [section 89](#DLM6783285) | $40.77 a week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 9 clause 1: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 9 clause 2: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 9 clause 3: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 9 clause 1: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 9 clause 2: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 9 clause 3: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11024,15 +11072,15 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $339.69 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $228.07 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $375.17 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $260.11 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, MSD may disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of childcare for any of the beneficiary's dependent children. |  |
 | 4 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 10 clause 1: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 10 clause 2: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 10 clause 1: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 10 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11042,15 +11090,15 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $339.69 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $228.07 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $375.17 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $260.11 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, MSD may disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of childcare for any of the beneficiary's dependent children. |  |
 | 4 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 11 clause 1: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 4 Part 11 clause 2: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 11 clause 1: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 11 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11060,12 +11108,12 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a person without dependent children who is in a relationship, or a single person, who is receiving a main benefit under this Act | $45.28 a week |
+| 1 | To a person without dependent children who is in a relationship, or a single person, who is receiving a main benefit under this Act | $46.03 a week |
 | 2 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 12 clause 1: amended, on 1 April 2019 (applying to benefits payable on and after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 4 Part 12 clause 1: amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11081,17 +11129,17 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | For a single person without dependent children | $1,095.16 |
-| 2 | For a person who is in a relationship with or without dependent children | $1,824.83 |
-| 3 | For a sole parent with 1 dependent child | $1,437.99 |
-| 4 | For any other sole parent | $1,544.68 |
+| 1 | For a single person without dependent children | $1,113.36 |
+| 2 | For a person who is in a relationship with or without dependent children | $1,855.15 |
+| 3 | For a sole parent with 1 dependent child | $1,461.89 |
+| 4 | For any other sole parent | $1,570.35 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 1 clause 1: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 1 clause 2: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 1 clause 3: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 1 clause 4: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 5 Part 1 clause 1: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 1 clause 2: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 1 clause 3: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 1 clause 4: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11101,19 +11149,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children | $500.23 |
-| 6 | For any other single person without dependent children | $574.91 |
-| 7 | For a person who is in a relationship with or without dependent children | $835.04 |
-| 8 | For a sole parent with 1 dependent child | $697.63 |
-| 9 | For any other sole parent | $734.99 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $508.54 |
+| 6 | For any other single person without dependent children | $584.46 |
+| 7 | For a person who is in a relationship with or without dependent children | $848.92 |
+| 8 | For a sole parent with 1 dependent child | $709.22 |
+| 9 | For any other sole parent | $747.20 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2 clause 5: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 2 clause 6: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 2 clause 7: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 2 clause 8: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 2 clause 9: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 5 Part 2 clause 5: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 2 clause 6: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 2 clause 7: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 2 clause 8: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 2 clause 9: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -11123,19 +11171,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children | $540.59 |
-| 11 | For any other single person without dependent children | $661.30 |
-| 12 | For a person who is in a relationship with or without dependent children | $983.12 |
-| 13 | For a sole parent with 1 dependent child | $753.94 |
-| 14 | For any other sole parent | $794.34 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $549.57 |
+| 11 | For any other single person without dependent children | $676.61 |
+| 12 | For a person who is in a relationship with or without dependent children | $1,006.82 |
+| 13 | For a sole parent with 1 dependent child | $766.47 |
+| 14 | For any other sole parent | $807.54 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 3 clause 10: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 3 clause 11: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 3 clause 12: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 3 clause 13: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
-- Schedule 5 Part 3 clause 14: amended, on 1 April 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 5 Part 3 clause 10: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 3 clause 11: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 3 clause 12: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 3 clause 13: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 5 Part 3 clause 14: amended, on 1 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -14522,14 +14570,14 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) (LI 2020/14)
+
+Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md), and [6(1), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) (as amended by [Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) (LI 2020/49))
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [Part 1](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206318)
 
 [Social Security (Winter Energy Payment) Amendment Act 2019](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165786) (2019 No 13)
 
-Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
-
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 20](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104718)
-
-Family Violence Act 2018 (2018 No 46): [section 259(1)](46-family-violence-act-2018.md#LMS113400)
