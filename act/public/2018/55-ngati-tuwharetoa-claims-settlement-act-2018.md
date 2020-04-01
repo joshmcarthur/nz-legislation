@@ -9,11 +9,19 @@ assent: "2018-12-18"
 
 # Ngāti Tūwharetoa Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2020
 
 **Assent:** 18 December 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2917,7 +2925,7 @@ In this subpart and [Schedule 5](#DLM7382302),—
 
 - (a) any Collective RFR property; and
 - (b) any Ngāti Tūrangitukua RFR property; and
-- (c) Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Campus, Horomatangi Street, Taupo.
+- (c) Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Limited Campus, Horomatangi Street, Taupo.
 
 (3) Land ceases to be RFR land if—
 
@@ -2939,6 +2947,12 @@ In this subpart and [Schedule 5](#DLM7382302),—
 **Ngāti Tūrangitukua RFR property** means a property described in section 5 of the Deed of Settlement between Her Majesty the Queen in right of New Zealand and Ngāti Tūrangitukua dated 26 September 1998
 
 **Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Campus, Horomatangi Street, Taupo** means the property being 1.6192 hectares, more or less, being Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, and 16 Block XIX Town of Taupo. All *Gazette* 1951, p 1840.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(2)(c): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 ### Restrictions on disposal of RFR land
 
@@ -4504,18 +4518,20 @@ An appointer must provide technical support to Te Kōpua Kānapanapa to the exte
 - (a) a material change should be made to Te Kaupapa Kaitiaki, the amendment must be prepared and approved in accordance with [clauses 18 to 21](#DLM7382338); and
 - (b) a non-material change should be made to Te Kaupapa Kaitiaki, Te Kōpua Kānapanapa may approve the amendment and give public notice of the document (as amended) in accordance with clause 20(5)(a).
 
-**Legislative history**
+**Reprints notes**
 
-2017-08-01 Introduction (Bill 289–1)
+### 1 General
 
-2017-12-19 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāti Tūwharetoa Claims Settlement Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-06-19 Reported from Māori Affairs Committee (Bill 289–2)
+### 2 Legal status
 
-2018-07-26 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-12-13 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2018-12-18 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
