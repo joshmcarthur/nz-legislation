@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Misuse of Drugs (Industrial Hemp) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/163/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/163/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 April 2020
 
 Dame Sian Elias, Administrator of the Government
 
@@ -58,7 +58,7 @@ In these regulations, unless the context otherwise requires,—
 
 **approved cultivar** means a cultivar of hemp approved under [regulation 5](#DLM389457)
 
-**approved laboratory** means the Institute of Environmental Science and Research Limited or any other laboratory approved by the Director-General for the purpose of testing samples of hemp under these regulations
+**approved laboratory** means the New Zealand Institute for Public Health and Forensic Science Limited or any other laboratory approved by the Director-General for the purpose of testing samples of hemp under these regulations
 
 **authorised person** means a person authorised in writing by the Director-General to exercise the powers specified in these regulations
 
@@ -117,6 +117,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 **approved laboratory**: editorial change made by the PCO, on 15 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Regulation 4 **Director-General**: replaced, on 12 November 2018, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
 - Regulation 4 **hemp product**: replaced, on 12 November 2018, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
 - Regulation 4 **hemp seed food product**: inserted, on 12 November 2018, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
@@ -184,6 +185,22 @@ A research and breeding licence authorises the licence holder to undertake, in a
 - (d) the conduct of research into the suitability of cultivars and varieties of hemp referred to in paragraphs (b) and (c) for industrial uses:
 - (e) the supply, within New Zealand, of specified cultivars and varieties of hemp that are not approved cultivars, but only to holders of research and breeding licences:
 - (f) the possession of specified cultivars and varieties of hemp that are not approved cultivars for the purposes of the activities specified in the licence.
+
+<a id="LMS332333"></a>
+
+#### 8A Limited supply of hemp for medicinal cannabis products
+
+(1) This regulation applies to a licence holder of 1 or more licences (whether a general or a research and breeding licence) that authorise the supply within New Zealand of industrial hemp.
+
+(2) The licence holder is also authorised to supply, within New Zealand, no more than 50 seeds and 20 plants of industrial hemp to each holder of a medicinal cannabis licence for a cultivation activity under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+
+(3) However, a licence issued under these regulations does not authorise the licence holder to carry out any activity for which a medicinal cannabis licence is required under those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 1 April 2020, by [regulation 91](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285407) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+
+</details>
 
 <a id="DLM389462"></a>
 
@@ -1093,5 +1110,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulation 91](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285407)
 
 [Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) (LI 2018/217)
