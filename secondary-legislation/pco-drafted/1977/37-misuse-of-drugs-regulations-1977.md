@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2018
+**Version as at:** 1 April 2020
 
 Denis Blundell, Governor-General
 
@@ -225,6 +225,22 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 </details>
 
+<a id="LMS332340"></a>
+
+#### 3C Application to medicinal cannabis products
+
+A licence to cultivate a prohibited plant, or to possess controlled drugs, must not be issued under these regulations in respect of any of the following, as defined by the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242):
+
+- (a) any starting material:
+- (b) a cannabis-based ingredient:
+- (c) a medicinal cannabis product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3C: inserted, on 1 April 2020, by [regulation 87](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+
+</details>
+
 <a id="DLM55331"></a>
 
 #### 4 Dealers' licences
@@ -322,10 +338,17 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 (8) Every licence to import and every licence to export controlled drugs shall cease to have effect on the expiration of the period stated therein as the period within which importation or exportation must be effected.
 
+(9) A licence to import, or a licence to export, controlled drugs must not be granted in respect of any starting material, cannabis-based ingredient, or medicinal cannabis product (all as defined by the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242)) unless—
+
+- (a) the applicant holds a medicinal cannabis licence (as defined by those regulations); or
+- (b) the applicant is a medical practitioner whose purpose is to import the controlled drugs to prescribe, supply, or administer them for the treatment of particular patients under their care, and the Minister gives written approval to the grant of the licence; or
+- (c) the applicant is a pharmacist whose purpose is to import the controlled drugs for a prescription to which paragraph (b) applies.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 7(2): replaced, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 7(2A): inserted, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 7(9): inserted, on 1 April 2020, by [regulation 88](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285402) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 
 </details>
 
@@ -704,11 +727,16 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 - (a) cocaine, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436582) of Schedule 1 of the Act for the time being applies in relation to cocaine:
 - (b) morphine or opium, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436594) of Part 1 of Schedule 2 of the Act for the time being applies in relation to morphine or opium.
+- (c) any of the following that have been assessed as complying with the minimum quality standard, and specified in a medicinal cannabis licence accordingly, under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242):
+  - (i) a consignment of starting material for export:
+  - (ii) a cannabis-based ingredient:
+  - (iii) a medicinal cannabis product.
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: replaced, on 11 October 2001, by regulation 9 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 22(2)(c): inserted, on 1 April 2020, by [regulation 89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285403) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 - Regulation 22(2)(c): revoked, on 18 December 2018, by [section 12(4)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
@@ -1723,6 +1751,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 87–89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401)
 
 Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54): [section 12](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730)
 
