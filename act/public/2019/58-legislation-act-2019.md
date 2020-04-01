@@ -9,11 +9,19 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2019-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2020
 
 **Assent:** 28 October 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Parliamentary Counsel Office.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3136,13 +3144,13 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 | Customs and Excise Act 2018 | [cl 23](../2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3 | Only if the order increases a rate of duty |
 | Education Act 1989 | [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
 | Education Act 1989 | [159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
+| Education Act 1989 | [501(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
 | Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |  |
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
 | Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |  |
 | Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |  |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
-| Industry Training and Apprenticeships Act 1992 | [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) and [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |  |
@@ -3167,6 +3175,12 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 | Waste Minimisation Act 2008 | [41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) |  |
 | Wine Act 2003 | [89](../2003/114-wine-act-2003.md#DLM223241) |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
+
 <a id="DLM7298611"></a>
 
 ### Part 2 Legislation that has no previous effect if not confirmed by deadline
@@ -3180,20 +3194,20 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 | Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |
 | Veterans’ Support Act 2014 | [190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) |
 
-**Legislative history**
+**Reprints notes**
 
-2017-06-20 Introduction (Bill 275–1)
+### 1 General
 
-2017-12-05 First reading and referral to Justice Committee
+This is a reprint of the Legislation Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-06-01 Reported from Justice Committee (Bill 275–2)
+### 2 Legal status
 
-2019-10-15 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-10-16 Committee of the whole House (Divided from Bill 275–2 as Bill 275–3)
+### 3 Editorial and format changes
 
-2019-10-22 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-10-28 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Parliamentary Counsel Office.
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
