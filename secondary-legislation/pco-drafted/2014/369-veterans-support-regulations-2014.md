@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2020-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 January 2020
+**Version as at:** 1 April 2020
 
 Jerry Mateparae, Governor-General
 
@@ -952,25 +952,79 @@ For the purposes of [section 153(5)](../../../act/public/2014/56-veterans-suppor
 
 #### 42 Rates of veteran’s pension
 
-(1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of the Act).
+(1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [regulation 42A](#LMS334969)).
 
-(2) The single living alone rate is $475.42 per week.
+(2) The single living alone rate is $490.73 per week.
 
-(3) The single sharing accommodation rate is $437.14 per week.
+(3) The single sharing accommodation rate is $451.29 per week.
 
-(4) The relationship rate is $360.42 per week.
+(4) The relationship rate is $372.27 per week.
 
-(5) The relationship (partner not receiving superannuation or pension) rate is $682.86 per week.
+(5) The relationship (partner not receiving superannuation or pension) rate is $705.26 per week.
 
-(6) The relationship (partner not receiving superannuation or pension) legacy rate is $720.84 per week.
+(6) The relationship (partner not receiving superannuation or pension) legacy rate is $744.54 per week.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42(2): amended, on 1 April 2019 (immediately after being amended by [regulation 4(1)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(6)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
-- Regulation 42(3): amended, on 1 April 2019 (immediately after being amended by [regulation 4(2)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(7)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
-- Regulation 42(4): amended, on 1 April 2019 (immediately after being amended by [regulation 4(3)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(8)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
-- Regulation 42(5): amended, on 1 April 2019 (immediately after being amended by [regulation 4(4)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(9)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
-- Regulation 42(6): amended, on 1 April 2019 (immediately after being amended by [regulation 4(5)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(10)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 42(1): amended, on 1 April 2020, by [regulation 4](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans’ Support (Abatement) Amendment Regulations 2020 (LI 2020/27).
+- Regulation 42(2): amended, on 1 April 2020 (immediately after being amended by [regulation 4(1)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504)), by [regulation 4(6)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans' Support Amendment Regulations 2020 (LI 2020/26).
+- Regulation 42(3): amended, on 1 April 2020 (immediately after being amended by [regulation 4(2)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504)), by [regulation 4(7)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans' Support Amendment Regulations 2020 (LI 2020/26).
+- Regulation 42(4): amended, on 1 April 2020 (immediately after being amended by [regulation 4(3)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504)), by [regulation 4(8)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans' Support Amendment Regulations 2020 (LI 2020/26).
+- Regulation 42(5): amended, on 1 April 2020 (immediately after being amended by [regulation 4(4)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504)), by [regulation 4(9)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans' Support Amendment Regulations 2020 (LI 2020/26).
+- Regulation 42(6): amended, on 1 April 2020 (immediately after being amended by [regulation 4(5)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504)), by [regulation 4(10)](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310504) of the Veterans' Support Amendment Regulations 2020 (LI 2020/26).
+
+</details>
+
+<a id="LMS334969"></a>
+
+#### 42A Abatement of veteran’s pension
+
+(1) The amount payable to a veteran who is entitled to a veteran’s pension under—
+
+- (a) [section 161](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209616) of the Act is subject to abatement in accordance with subclause (2), if the veteran receives the veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate:
+- (b) [section 164](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537734) of the Act is subject to abatement in accordance with subclause (3), if the veteran receives the veteran’s pension at the relationship rate, the single living alone rate, or the single sharing accommodation rate:
+- (c) [section 164](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537734) of the Act is subject to abatement in accordance with subclause (4), if the veteran receives the veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate.
+
+(2) VANZ must, in calculating the veteran’s pension payable to a veteran to whom this subclause applies, reduce the amount of the pension payable,—
+
+- (a) for the period starting on 1 April 2020 and ending on 31 March 2021, by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that exceeds $115 per week; and
+- (b) for the period starting on 1 April 2021 and ending on 31 March 2022, by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that exceeds $120 per week; and
+- (c) for the period starting on 1 April 2022 and ending on 31 March 2023, by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that exceeds $125 per week; and
+- (d) for the period starting on 1 April 2023 and ending on 31 March 2024, by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that exceeds $130 per week.
+
+(3) VANZ must, in calculating the veteran’s pension payable to a veteran to whom this subclause applies, reduce the amount of the pension payable,—
+
+- (a) for the period starting on 1 April 2020 and ending on 31 March 2021, by—
+  - (i) 30 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $115 per week, but does not exceed $215 per week; and
+  - (ii) 70 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $215 per week; and
+- (b) for the period starting on 1 April 2021 and ending on 31 March 2022, by—
+  - (i) 30 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $120 per week, but does not exceed $220 per week; and
+  - (ii) 70 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $220 per week; and
+- (c) for the period starting on 1 April 2022 and ending on 31 March 2023, by—
+  - (i) 30 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $125 per week, but does not exceed $225 per week; and
+  - (ii) 70 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $225 per week; and
+- (d) for the period starting on 1 April 2023 and ending on 31 March 2024, by—
+  - (i) 30 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $130 per week, but does not exceed $230 per week; and
+  - (ii) 70 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that exceeds $230 per week.
+
+(4) VANZ must, in calculating the veteran’s pension payable to a veteran to whom this subclause applies, reduce the amount of the pension payable,—
+
+- (a) for the period starting on 1 April 2020 and ending on 31 March 2021, by—
+  - (i) 30 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $115 per week, but does not exceed $215 per week; and
+  - (ii) 70 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $215 per week; and
+- (b) for the period starting on 1 April 2021 and ending on 31 March 2022, by—
+  - (i) 30 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $120 per week, but does not exceed $220 per week; and
+  - (ii) 70 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $220 per week; and
+- (c) for the period starting on 1 April 2022 and ending on 31 March 2023, by—
+  - (i) 30 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $125 per week, but does not exceed $225 per week; and
+  - (ii) 70 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $225 per week; and
+- (d) for the period starting on 1 April 2023 and ending on 31 March 2024, by—
+  - (i) 30 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $130 per week, but does not exceed $230 per week; and
+  - (ii) 70 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner that exceeds $230 per week.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 1 April 2020, by [regulation 5](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310506) of the Veterans’ Support (Abatement) Amendment Regulations 2020 (LI 2020/27).
 
 </details>
 
@@ -2461,6 +2515,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans’ Support (Abatement) Amendment Regulations 2020](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310497) (LI 2020/27)
+
+[Veterans' Support Amendment Regulations 2020](../2020/26-veterans-support-amendment-regulations-2020.md#LMS311169) (LI 2020/26)
 
 [Veterans’ Support Amendment Regulations (No 4) 2019](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286116) (LI 2019/312)
 
