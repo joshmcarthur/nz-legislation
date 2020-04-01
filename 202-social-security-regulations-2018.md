@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2020
+**Version as at:** 1 April 2020
 
 Patsy Reddy, Governor-General
 
@@ -415,7 +415,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
   - (ii) if the beneficiary has 1 or more dependent children, the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 years under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; plus
   - (iii) the maximum weekly rate of jobseeker support that would have been payable in respect of the beneficiary’s spouse or partner.
 
-1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of base rate, [cl 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of base rate, cl 4A
 
 <a id="LMS96265"></a>
 
@@ -1027,13 +1027,13 @@ A payment made under [section 90](../../../act/public/2018/32-social-security-ac
 
 #### 55 Funeral grants: amounts
 
-A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,093.31, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
+A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,128.10, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
 
 1964 No 136 [ss 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55: amended, on 1 April 2019, by [regulation 4](../2019/28-social-security-amendment-regulations-2019.md#LMS157380) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 55: amended, on 1 April 2020, by [regulation 4](../2020/15-social-security-amendment-regulations-2020.md#LMS312259) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 
 </details>
 
@@ -1528,13 +1528,20 @@ SR 2005/334 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (d) the Special Transfer Allowance Programme 2000:
 - (e) the Canterbury Earthquake TAA Programme (as defined in [regulation 57](#LMS96392)):
 - (f) the Families Package (Transitional Assistance) Programme:
-- (g) the Employment Readiness and Work Assistance Programme.
+- (g) the Employment Readiness and Work Assistance Programme:
+- (h) the Income Support Package (Transitional Assistance) Programme.
 
 (6) In calculating the amount of a person’s chargeable income, MSD must disregard any deduction or reduction of the amount of any item of that income made or imposed by or under any statutory power, or under any deduction notice or attachment order or otherwise, on account of any debt, liability, sanction, penalty, child support payment, or student loan repayment.
 
 (7) Subclause (6) overrides subclauses (1) to (5).
 
 SR 2005/334 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(5)(h): inserted, on 1 April 2020, by [regulation 5](../2020/15-social-security-amendment-regulations-2020.md#LMS312260) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+
+</details>
 
 <a id="LMS96431"></a>
 
@@ -1560,26 +1567,26 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (3) The kinds of expenses and limits referred to in subclause (2) are as follows:
 
-- (a) the person’s accommodation costs (as defined in subclause (5)) less $26.49:
+- (a) the person’s accommodation costs (as defined in subclause (5)) less $26.93:
 - (b) agreed period payments (as defined in subclause (6)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount ($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 31.19 |
-  | Combined refrigerator-freezer | 1 | 24.68 |
+  | Beds (including mattresses) |  | 31.71 |
+  | Combined refrigerator-freezer | 1 | 25.09 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 24.68 in total if separate items |
-  | Dining suite | 1 | 31.19 |
-  | Lounge suite | 1 | 31.19 |
-  | Portable heaters |  | 16.88 |
-  | Washing machine | 1 | 24.68 |
-  | Stove | 1 | 24.68 |
-  | Television set | 1 | 23.38 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 25.09 in total if separate items |
+  | Dining suite | 1 | 31.71 |
+  | Lounge suite | 1 | 31.71 |
+  | Portable heaters |  | 17.16 |
+  | Washing machine | 1 | 25.09 |
+  | Stove | 1 | 25.09 |
+  | Television set | 1 | 23.77 |
 
 - (c) revolving credit payments (as defined in subclause (7)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with subclause (4) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $24.68 per week:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $25.09 per week:
 - (e) disability costs (as defined in [regulation 57](#LMS96392)),—
   - (i) including any disability costs that are payments to which subclause (9) or (10) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act:
@@ -1587,14 +1594,14 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
   - (i) claimed by the person; and
   - (ii) treated by MSD as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (g) running costs, at a per kilometre rate set by MSD, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in subclause (6)) not exceeding $66.71 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in subclause (6)) not exceeding $67.82 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and the applicant’s spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of the applicant’s family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $66.71 per week:
+- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $67.82 per week:
 - (j) the costs of public transport of the applicant and the applicant’s spouse or partner to and from their places of employment:
 - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in subclause (12), minus any childcare assistance payable under [section 77](../../../act/public/2018/32-social-security-act-2018.md#DLM6783265) of the Act or by way of special assistance under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or the applicant’s spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -1639,9 +1646,9 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (8) The **maximum monthly payment**, in relation to an item to which subclause (3)(c) or (i) or (10) applies, means 5% of the cash price of the item.
 
-(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $24.68 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $25.09 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
-(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $24.68 per week.
+(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $25.09 per week.
 
 (11) In subclause (3)(f) and (m), **telephone rental costs**—
 
@@ -1657,16 +1664,16 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(3)(a): amended, on 1 April 2019, by [regulation 5(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Regulation 71(3)(b) table: replaced, on 1 April 2019, by [regulation 5(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Regulation 71(3)(d): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Regulation 71(3)(h): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Regulation 71(3)(i): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(3)(a): amended, on 1 April 2020, by [regulation 6(1)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Regulation 71(3)(b) table: replaced, on 1 April 2020, by [regulation 6(2)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Regulation 71(3)(d): amended, on 1 April 2020, by [regulation 6(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Regulation 71(3)(h): amended, on 1 April 2020, by [regulation 6(4)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Regulation 71(3)(i): amended, on 1 April 2020, by [regulation 6(4)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 - Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
-- Regulation 71(9): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Regulation 71(10): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(9): amended, on 1 April 2020, by [regulation 6(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Regulation 71(10): amended, on 1 April 2020, by [regulation 6(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312262) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 
 </details>
 
@@ -2344,9 +2351,15 @@ SR 1998/270 [r 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) [subpart 2](#LMS96540) ([regulations 113 to 117](#LMS96531)) deals with the effect of insurance recovery:
 - (c) [subpart 3](#LMS96553) ([regulations 118 to 123](#LMS96547)) deals with the effect of an entitlement to overseas pensions:
 - (d) [subpart 4](#LMS96601) ([regulations 124 to 136](#LMS96572)) deals with overseas pension deduction:
-- (e) [subpart 5](#LMS96604) ([regulations 137 and 138](#LMS96602)) prescribes a reduction amount and an additional reduction amount related to a failure to assist child support:
+- (e) *\[Revoked\]*
 - (f) [subpart 6](#LMS96652) ([regulations 139 to 153](#LMS96628)) deals with factors affecting benefits: absence from New Zealand:
 - (g) [subpart 7](#LMS96664) ([regulations 154 to 162](#LMS96654)) deals with beneficiaries excluded from provisions about the effect of a warrant for a beneficiary’s arrest.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108(e): revoked, on 1 April 2020, by [section 13(2)(a)](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="LMS96525"></a>
 
@@ -2935,21 +2948,35 @@ SR 1996/317 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 ### Subpart 5 Factors affecting benefits: failure to assist child support
 
+<details><summary>Amendment history</summary>
+
+- Subpart 5: revoked, on 1 April 2020, by [section 13(2)(b)](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
 <a id="LMS96602"></a>
 
 #### 137 Reduction amount
 
-The prescribed amount for the purposes of [section 192(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783508) of the Act is $22.
+<details><summary>Amendment history</summary>
 
-1964 No 136 [s 70A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- Section 137: revoked, on 1 April 2020, by [section 13(2)(b)](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS96603"></a>
 
 #### 138 Additional reduction amount
 
-The prescribed additional amount for the purposes of [section 194(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783512) of the Act is $6.
+<details><summary>Amendment history</summary>
 
-1964 No 136 [s 70A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- Section 138: revoked, on 1 April 2020, by [section 13(2)(b)](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS96652"></a>
 
@@ -6251,38 +6278,38 @@ In this Part, **Amendment Regulations** means the [Social Security (COVID-19—T
 | --- | --- | --- | --- |
 | **Item** | **Caregiver** |  | **Rate** |
 | 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $800 a week | $5.22 per hour |
-|  | (b) | $800 or more but less than $1,200 a week | $4.16 per hour |
-|  | (c) | $1,200 or more but less than $1,300 a week | $2.91 per hour |
-|  | (d) | $1,300 or more but less than $1,400 a week | $1.62 per hour |
+|  | (a) | less than $800 a week | $5.31 per hour |
+|  | (b) | $800 or more but less than $1,200 a week | $4.23 per hour |
+|  | (c) | $1,200 or more but less than $1,300 a week | $2.96 per hour |
+|  | (d) | $1,300 or more but less than $1,400 a week | $1.65 per hour |
 |  | (e) | $1,400 or more a week | Nil |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $920 a week | $5.22 per hour |
-|  | (b) | $920 or more but less than $1,380 a week | $4.16 per hour |
-|  | (c) | $1,380 or more but less than $1,490 a week | $2.91 per hour |
-|  | (d) | $1,490 or more but less than $1,600 a week | $1.62 per hour |
+|  | (a) | less than $920 a week | $5.31 per hour |
+|  | (b) | $920 or more but less than $1,380 a week | $4.23 per hour |
+|  | (c) | $1,380 or more but less than $1,490 a week | $2.96 per hour |
+|  | (d) | $1,490 or more but less than $1,600 a week | $1.65 per hour |
 |  | (e) | $1,600 or more a week | Nil |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,030 a week | $5.22 per hour |
-|  | (b) | $1,030 or more but less than $1,540 a week | $4.16 per hour |
-|  | (c) | $1,540 or more but less than $1,670 a week | $2.91 per hour |
-|  | (d) | $1,670 or more but less than $1,800 a week | $1.62 per hour |
+|  | (a) | less than $1,030 a week | $5.31 per hour |
+|  | (b) | $1,030 or more but less than $1,540 a week | $4.23 per hour |
+|  | (c) | $1,540 or more but less than $1,670 a week | $2.96 per hour |
+|  | (d) | $1,670 or more but less than $1,800 a week | $1.65 per hour |
 |  | (e) | $1,800 or more a week | Nil |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 1(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 1(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 1(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 2(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 2(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 2(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 2(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 3(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 3(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 3(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
-- Schedule 2 item 3(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 1(a): amended, on 1 April 2020, by [regulation 7(1)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 1(b): amended, on 1 April 2020, by [regulation 7(2)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 1(c): amended, on 1 April 2020, by [regulation 7(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 1(d): amended, on 1 April 2020, by [regulation 7(4)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 2(a): amended, on 1 April 2020, by [regulation 7(1)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 2(b): amended, on 1 April 2020, by [regulation 7(2)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 2(c): amended, on 1 April 2020, by [regulation 7(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 2(d): amended, on 1 April 2020, by [regulation 7(4)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 3(a): amended, on 1 April 2020, by [regulation 7(1)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 3(b): amended, on 1 April 2020, by [regulation 7(2)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 3(c): amended, on 1 April 2020, by [regulation 7(3)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
+- Schedule 2 item 3(d): amended, on 1 April 2020, by [regulation 7(4)](../2020/15-social-security-amendment-regulations-2020.md#LMS312263) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 
 </details>
 
@@ -6912,11 +6939,13 @@ In this Part, unless the context otherwise requires,—
   - (vii) payments received on or after 1 April 2017 but before the close of 31 March 2018, $3.46 per hour:
   - (viii) payments received on or after 1 April 2018 but before the close of 31 March 2019, $3.51 per hour; and
   - (ix) payments received on or after 1 April 2019 but before the close of 31 March 2020, $3.57 per hour; and
+  - (x) payments received on or after 1 April 2020 but before the close of 31 March 2021, $3.63 per hour; and
 - (b) the educator’s actual expenses per hour of providing a home-based education and care service to that child in accordance with the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500), verified by receipts and supporting documents that are needed to calculate those expenses and that are provided by the educator in a form acceptable to MSD.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 18(2)(a)(ix): inserted, on 1 April 2019, by [regulation 7(7)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 8 clause 18(2)(a)(x): inserted, on 1 April 2020, by [regulation 8](../2020/15-social-security-amendment-regulations-2020.md#LMS312264) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 
 </details>
 
@@ -7542,6 +7571,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311259) (LI 2020/20)
 
+[Social Security Amendment Regulations 2020](../2020/15-social-security-amendment-regulations-2020.md#LMS312252) (LI 2020/15)
+
 [Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274685) (LI 2019/264)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
@@ -7549,6 +7580,8 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../..
 [Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250425) (LI 2019/215)
 
 [Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209282) (LI 2019/128)
+
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [section 13](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316)
 
 [Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204474) (LI 2019/115)
 
