@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 13 August 1996
 
@@ -16565,26 +16565,6 @@ COC7A
 
 COC7B
 
-CRA1
-
-CRA2
-
-CRA3
-
-CRA4
-
-CRA5
-
-CRA6
-
-CRA7
-
-CRA8
-
-CRA9
-
-CRA10
-
 LFE11
 
 LFE12
@@ -16633,6 +16613,7 @@ SFE17
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5A: amended, on 1 April 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319958) of the Fisheries (Schedule 5A—Rock Lobster) Order 2020 (LI 2020/37).
 - Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 5A: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 8(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
@@ -18981,6 +18962,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Schedule 5A—Rock Lobster) Order 2020](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319953) (LI 2020/37)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
