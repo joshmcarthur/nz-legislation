@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 4 December 2006
 
@@ -2834,17 +2834,20 @@ The Minister must present a copy of the annual report given to him or her under 
 
 <a id="DLM397764"></a>
 
-#### 157 Minister may require output agreement to include matters relating to Board’s relationship with industry training organisation
+#### 157 Minister may require output agreement to include matters relating to Board’s relationship with workforce development council
 
-(1) The Minister may require the output agreement referred to in [section 156](#DLM397763) to include matters relating to the Board’s relationship with any industry training organisation.
+(1) The Minister may require the output agreement referred to in [section 156](#DLM397763) to include matters relating to the Board’s relationship with any workforce development council.
 
-(2) The purpose of the matters referred to in subsection (1) is to assist the Board and the industry training organisation to clarify, align, and manage their respective expectations and responsibilities in relation to their respective functions and powers.
+(2) The purpose of the matters referred to in subsection (1) is to assist the Board and the workforce development council to clarify, align, and manage their respective expectations and responsibilities in relation to their respective functions and powers.
 
-(3) In this section, **industry training organisation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992.
+(3) In this section, **workforce development council** means a workforce development council established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Section 157(3): amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 157 heading: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 157(1): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 157(2): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 157(3): replaced, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -3735,6 +3738,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+
 Statutes Amendment Act 2019 (2019 No 56): [Part 31](../2019/56-statutes-amendment-act-2019.md#LMS59044)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
@@ -3744,8 +3749,6 @@ Statutes Amendment Act 2018 (2018 No 27): [Part 23](../2018/27-statutes-amendmen
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
-
-Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
