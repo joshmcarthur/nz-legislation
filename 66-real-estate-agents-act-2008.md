@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 16 September 2008
 
@@ -255,11 +255,11 @@ This section establishes the Real Estate Agents Authority.
 
 (2) The Authority may, where it considers it appropriate to do so, consult with representatives of the real estate industry about any matter that relates to the functions of the Authority.
 
-(3) For the avoidance of doubt, nothing in subsection (1) affects the role of an industry training organisation for the time being recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) as an industry training organisation for the real estate industry.
+(3) To avoid doubt, nothing in subsection (1) affects the role of a workforce development council established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 for the real estate industry.
 
 <details><summary>Amendment history</summary>
 
-- Section 12(3): amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 12(3): replaced, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -638,7 +638,7 @@ The functions of the Registrar are to—
 (1) The following persons are not eligible to hold a licence:
 
 - (a) a person who has been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding the application for a licence:
-- (b) a person who has been convicted of an offence under sections [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [14](../1986/121-fair-trading-act-1986.md#DLM96911), [17](../1986/121-fair-trading-act-1986.md#DLM96942) to 22, or [24](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
+- (b) a person who has been convicted of an offence under sections [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [14](../1986/121-fair-trading-act-1986.md#DLM96911), [17 to 22](../1986/121-fair-trading-act-1986.md#DLM96942), or [24](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
 - (c) a person whose licence or certificate of approval has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md):
 - (d) a person—
   - (i) whose licence has, within the preceding 5 years, been cancelled under [section 54(c) to (h)](#DLM1152031); or
@@ -3171,6 +3171,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+
 Statutes Amendment Act 2019 (2019 No 56): [Part 34](../2019/56-statutes-amendment-act-2019.md#LMS59069)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 16](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374532)
@@ -3182,8 +3184,6 @@ Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
-
-Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
