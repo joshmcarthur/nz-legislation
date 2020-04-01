@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 1 April 2020
 
 Silvia Cartwright, Governor-General
 
@@ -814,6 +814,51 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+<a id="LMS330751"></a>
+
+#### 18D Exemptions for COVID-19 from provisions relating to consumer credit contracts
+
+(1) A consumer credit contract is exempt from the application of the provisions of the Act that are listed in subclause (2) if—
+
+- (a) a registered bank is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements; and
+- (b) the borrower is experiencing, or reasonably expects to experience, financial difficulties due to the economic or health effects of COVID-19; and
+- (c) the contract is either—
+  - (i) an existing contract that is varied (or proposed to be varied) for the purpose of reducing those difficulties; or
+  - (ii) a replacement contract that is entered into (or proposed to be entered into) for the purpose of reducing those difficulties.
+
+(2) The provisions of the Act referred to in subclause (1) are as follows:
+
+- (a) if an existing contract is being varied, [section 9C(2)(a)(iii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318), but only to the extent that that provision may require the creditor to be satisfied that it is likely that the borrower will continue to make the payments under the agreement without suffering substantial hardship:
+- (b) if the contract is a replacement contract, [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) (lenders must make reasonable inquiries, before entering into the agreement with a borrower, so as to be satisfied that it is likely that the borrower will make the payments under the agreement without suffering substantial hardship):
+- (c) [sections 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757), [22(2) and (4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212764), and [26(3)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212769) to the extent of the time limits for making disclosure and giving or sending terms:
+- (d) [section 57A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502097) (which relates to the obligations of creditors in relation to hardship applications).
+
+(3) The exemption from [sections 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757), [22(2) and (4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212764), and [26(3)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212769) is subject to the condition that the registered bank must, as soon as is reasonably practicable, make the disclosure, and give or send the terms, required under the relevant section.
+
+(4) The exemption from [section 57A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502097) is subject to the condition that the registered bank must, as soon as is reasonably practicable after receiving an application for a change to the contract on grounds of unforeseen hardship,—
+
+- (a) decide whether to agree to change the contract in accordance with the application; and
+- (b) give the borrower the notice and summary required by [section 57A(1)(c)(ii) and (iii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502097) (that is, written notice of the decision and, if the creditor does not agree to change the contract in accordance with the application, written notice setting out the registered bank’s reasons for that decision and a clear summary of the borrower’s rights under [section 58](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213122) of the Act).
+
+(5) In this regulation,—
+
+**borrower** includes any debtor as that term is defined in the Act
+
+**registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+
+**replacement contract** means a contract (where a registered bank is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements) with a borrower that replaces (in whole or in part) an existing contract—
+
+- (a) with the same registered bank; or
+- (b) that is managed by the same registered bank in any of those circumstances.
+
+(6) This regulation applies only to consumer credit contracts entered into or varied on or before the close of 31 October 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18D: inserted, on 1 April 2020, by [regulation 4](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330480) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020 (LI 2020/55).
+
+</details>
+
 ### Other circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -1038,6 +1083,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330466) (LI 2020/55)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 35](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85597)
 
