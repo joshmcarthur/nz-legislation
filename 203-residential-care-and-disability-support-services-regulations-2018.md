@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2020-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2020
+**Version as at:** 1 April 2020
 
 Patsy Reddy, Governor-General
 
@@ -141,13 +141,13 @@ SR 2005/183 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April of each year to both classes of persons specified in [section 71(a) and (b)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41676) of the Act.
 
-(2) The clothing allowance is $283.97.
+(2) The clothing allowance is $288.69.
 
 SR 2005/183 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): amended, on 1 April 2019, by [regulation 4](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157317) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+- Regulation 8(2): amended, on 1 April 2020, by [regulation 4](../2020/16-residential-care-and-disability-support-services-amendment-regulations-2020.md#LMS312319) of the Residential Care and Disability Support Services Amendment Regulations 2020 (LI 2020/16).
 
 </details>
 
@@ -377,13 +377,13 @@ SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 19 Personal allowance
 
-The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $45.28 per week.
+The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $46.03 per week.
 
 SR 2005/183 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19: amended, on 1 April 2019, by [regulation 5](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157318) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+- Regulation 19: amended, on 1 April 2020, by [regulation 5](../2020/16-residential-care-and-disability-support-services-amendment-regulations-2020.md#LMS312320) of the Residential Care and Disability Support Services Amendment Regulations 2020 (LI 2020/16).
 
 </details>
 
@@ -1294,6 +1294,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020](../2020/33-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS319971) (LI 2020/33)
+
+[Residential Care and Disability Support Services Amendment Regulations 2020](../2020/16-residential-care-and-disability-support-services-amendment-regulations-2020.md#LMS312312) (LI 2020/16)
 
 [Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250392) (LI 2019/216)
 
