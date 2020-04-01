@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2020
+**Version as at:** 1 April 2020
 
 **Assent:** 20 December 1994
 
@@ -228,6 +228,8 @@ as the context requires
 
 **consideration**, in [section 91](#DLM353604), has the same meaning as in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**contact address** in [schedule 3](#LMS195576), tables 1 and 2, [schedule 4](#LMS195583), tables 2 and 3, and [schedule 6](#LMS336832), table 1 has the meaning given in [section 14G](#DLM6866175)
+
 **contested act of assistance** is defined in [section 173B](#DLM357927)
 
 **contract payment**, for the purpose of [section 141AA](#DLM356425), has the meaning given by [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -315,8 +317,6 @@ under a tax law
 
 **disqualifying penalty** is defined in [section 141FB(3)](#DLM356488) for the purpose of [section 141FB](#DLM356488)
 
-**dividend treated as interest**, in [sections 25](#DLM350728) and [51](#DLM351555) of this Act, has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
 **document** means—
 
 - (a) a thing that is used to hold, in or on the thing and in any form, items of information:
@@ -360,8 +360,6 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (b) is defined in [section 89L(3)](#DLM353304) for the purposes of that section:
 - (c) is defined in [section 138D(2)](#DLM355933) for the purposes of that section
 
-**exempt person** is defined in [section 53(1)](#DLM351576) for the purposes of that section and [section 27(2)](#DLM350763)
-
 **exploratory well**, in [section 91(1)(e)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **exploratory well expenditure**, in [section 91(1)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -396,7 +394,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **gift-exempt body**, in [sections 18K](#DLM353134), [32](#DLM350796), and [58](#DLM351594), means—
 
 - (a) any society, institution, association, organisation, trust, or fund specifically named in [Schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393) of the Income Tax Act 2007; or
-- (b) any other person issued with an RWT exemption certificate under [section 32E](#DLM1258114) as a result of an application made claiming the basis for exemption set out in [section 32E(2)(k) or (l)](#DLM1258114), in relation to any tax year in which such person holds the certificate
+- (b) any other person who has RWT-exempt status following an application made under [section 32E(2)(k) or (l)](#DLM1258114) in relation to a tax year in which they have that status
 
 **government agency**,—
 
@@ -457,6 +455,10 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **interest period** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
+**investment income** is defined in [section 25C](#LMS336625) for the purposes of [subpart 3E](#LMS195342), [sections 142G](#DLM356681), and [227E](#LMS195558), and [schedule 6](#LMS336832)
+
+**investment income information** is defined in [section 25D](#LMS336627) for the purposes of [subpart 3E](#LMS195342), [sections 32H](#DLM1258124), [57](#DLM351590), [57B](#DLM351593), [139AA](#DLM356131), [142G](#DLM356681), and [227E](#LMS195558), [schedule 6](#LMS336832), and [sections RA 11](../2007/97-income-tax-act-2007.md#DLM1519747), [RA 12](../2007/97-income-tax-act-2007.md#DLM1519751), and [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428) of the Income Tax Act 2007
+
 **issuing officer** is defined in [section 17D(6)](#LMS181072) for the purposes of that section
 
 **large multinational group**, for an income year or a period set by the Commissioner under [section 78G](#LMS57673), means a consolidated accounting group that, in the income year or period,—
@@ -513,8 +515,6 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
   - (ii) their social policy entitlements and obligations; and
 - (b) is treated by the Commissioner as a nominated person; and
 - (c) does not later have their status as a nominated person disallowed by the Commissioner
-
-**non-exempt person** is defined in [section 53(1)](#DLM351576) for the purposes of that section and [section 27](#DLM350763)
 
 **non-filing taxpayer**, for a person and a tax year, means—
 
@@ -590,7 +590,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **PAYE period** means **first payment period** or **second payment period**, as applicable
 
-**payment**, in [sections 67](#DLM351841) and [120U](#DLM355395), has a corresponding meaning to paragraph (a) of the definition of pay in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**payment**, in [section 120U](#DLM355395), and for the purposes of [section 25G](#LMS336630) and [schedule 6](#LMS336832), table 1, row 18, has a corresponding meaning to paragraph (a) of the definition of pay in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **payroll software** is defined in [section 23P](#LMS191851) for the purposes of that section and [section 23F](#LMS191840)
 
@@ -673,14 +673,12 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **ratio instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**reconciliation statement** means a reconciliation statement under [section 49](#DLM351544)
-
 **record**—
 
 - (a) is defined in [section 152(18)](#DLM356959) for the purposes of that section:
-- (b) is defined in [section 22(7)](#DLM350462) for the purposes of that section and [section 26](#DLM350752)
+- (b) is defined in [section 22(7)](#DLM350462) for the purposes of that section and [section 22AAB](#LMS336533)
 
-**record holder** is defined in [section 220(18)](#DLM359096) for the purposes of that section and [section 26](#DLM350752)
+**record holder** is defined in [section 220(18)](#DLM359096) for the purposes of that section
 
 **registered person** has the meaning given by [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
@@ -710,6 +708,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **request**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
 
+**research and development certificate** means a research and development certificate described in [section 124ZI](#LMS337356)
+
 **resident foreign trustee** means a person who,—
 
 - (a) either alone or jointly with another person, acts as a trustee of a foreign trust; and
@@ -736,8 +736,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **revenue law** is defined in [section 16C(1)](#DLM350195) for the purposes of Part 3, [subpart 3A](#LMS179474) and [schedule 7](#LMS185719)
 
 **revenue officer** is defined in [section 16C(4)](#DLM350195) for the purposes of Part 3, [subpart 3A](#LMS179474)
-
-**RWT exemption certificate** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **RWT rate**, for a person and resident passive income, means the basic rate for RWT given by the Income Tax Act 2007, in [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), Part D, for the person and the resident passive income
 
@@ -773,6 +771,13 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 - (aa) income tax:
 - (a) GST:
+- (abb) PAYE:
+- (abc) employees’ child support deducted by employers:
+- (abd) salary or wage deductions (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
+- (abe) KiwiSaver deductions made by employers under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006:
+- (abf) compulsory employer contributions made by employers under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006:
+- (abg) ESCT:
+- (abh) RSCT:
 - (ab) WFF tax credits:
 - (ac) tax credits under [section 41A](#DLM351302):
 - (b) FBT:
@@ -814,7 +819,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (x) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) *\[Repealed\]*
   - (xii) is a tax prescribed in [section 173D](#DLM357939):
-  - (xiii) the amount of a subsidy payable under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 to a listed PAYE intermediary:
+  - (xiii) *\[Repealed\]*
   - (xiv) a fee described in [section 226C](#DLM3997080):
 - (ab) for the purposes of the application of this Act in relation to a regulation made under [section CV 8](../2007/97-income-tax-act-2007.md#DLM1513101) of the Income Tax Act 2007, includes an Australian wine producer rebate:
 - (b) for the purposes of [section 4A](#DLM350116) and [Parts 7](#DLM354985), [8](#DLM355624), [8A](#DLM355922), [9](#DLM356110), [10](#DLM356976), and [11](#DLM358317), also includes a civil penalty:
@@ -896,8 +901,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (kb) the use of the AIM method for provisional tax and the software product of an approved AIM provider:
 - (l) whether the taxpayer must provide information to the Commissioner on the income other than reportable income that they derive for a tax year:
 - (m) the application of [Part 3](#DLM350180), [subpart 3B](#LMS191574):
-- (n) a right to a tax credit:
-- (o) the amount of a subsidy claimed under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 to a listed PAYE intermediary
+- (n) a right to a tax credit
+- (o) *\[Repealed\]*
 
 **tax recovery agreement** is defined in [section 173B](#DLM357927)
 
@@ -1056,6 +1061,7 @@ under the tax law
 - Section 3(1) **competent objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(9)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **consideration**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **consideration**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **contact address**: inserted, on 1 April 2020, by [section 261(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **contested act of assistance**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **contested tax**: repealed, on 8 December 2009, by [section 128](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 3(1) **contract payment**: inserted, on 21 December 2004, by [section 88(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -1099,7 +1105,7 @@ under the tax law
 - Section 3(1) **disqualifying offence**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **disqualifying penalty**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **dividend**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(17)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **dividend treated as interest**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **dividend treated as interest**: repealed, on 1 April 2020, by [section 261(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **document**: inserted, on 29 August 2011, by [section 142(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **due date**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(18)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **duty of the Commissioner**: repealed, on 18 March 2019, by [section 5(16)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1115,7 +1121,7 @@ under the tax law
 - Section 3(1) **ESS deferral date**: inserted, on 1 April 2019, by [section 261(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **exceptional circumstance**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(20)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **excess tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(21)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **exempt person**: amended (with effect on 1 April 1995), on 29 March 2018, by [section 261(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 3(1) **exempt person**: repealed, on 1 April 2020, by [section 261(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **exploratory well**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **exploratory well expenditure**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **family certificate of entitlement**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1144,8 +1150,7 @@ under the tax law
 - Section 3(1) **full and complete inspection** paragraph (b): amended, on 18 March 2019, by [section 5(23)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **gift-exempt body**: amended, on 1 April 2019, by [section 5(24)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **gift-exempt body** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **gift-exempt body** paragraph (b): replaced, on 1 April 2020, by [section 261(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **government agency**: replaced (with effect on 17 March 2020), on 25 March 2020, by [section 32](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327223) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section 3(1) **government screen production payment**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 126(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **GST**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(24)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1183,6 +1188,8 @@ under the tax law
 - Section 3(1) **interest instalment date**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **interest paid to a taxpayer**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **interest period**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **investment income**: inserted, on 1 April 2020, by [section 261(10)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 3(1) **investment income information**: inserted, on 1 April 2020, by [section 261(10)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **IR5 taxpayer**: repealed, on 24 February 2016, by [section 245(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **issuer**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **issuing officer**: replaced, on 18 March 2019, by [section 5(31)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1207,6 +1214,7 @@ under the tax law
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **nominated person**: inserted, on 18 March 2019, by [section 5(35)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **non-exempt person**: repealed, on 1 April 2020, by [section 261(12)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **non-filing taxpayer**: inserted, on 1 April 2019, by [section 5(36)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **non-qualifying objection** paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1230,8 +1238,8 @@ under the tax law
 - Section 3(1) **passive income**: inserted, on 1 July 2017, by [section 9(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **payday**: inserted, on 1 April 2019, by [section 261(13)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **PAYE period**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **payment**: amended, on 1 April 2020, by [section 261(14)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **payment**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(40)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **payroll software**: inserted, on 1 April 2019, by [section 261(15)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **penal tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(41)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **penalty**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(42)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1282,8 +1290,10 @@ under the tax law
 - Section 3(1) **qualifying tax in dispute**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(48)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **ratio instalment date**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **ratio instalment date**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **reconciliation statement**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **reconciliation statement**: repealed, on 1 April 2020, by [section 261(16)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **record** paragraph (a): amended, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(49)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **record** paragraph (b): amended, on 1 April 2020, by [section 261(17)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 3(1) **record holder**: amended, on 1 April 2020, by [section 261(18)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **Regional Controller of Inland Revenue** or **Regional Controller**: repealed, on 10 April 1995, by section 3(6) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **registered person**: replaced, on 29 March 2018, by [section 261(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **registration Act**: inserted, on 25 November 2003, by [section 103(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman, Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -1296,6 +1306,7 @@ under the tax law
 - Section 3(1) **reportable unpaid tax**: replaced, on 18 March 2019, by [section 5(52)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **representative**: inserted, on 18 March 2019, by [section 5(53)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **research and development certificate**: inserted, on 1 April 2020, by [section 43(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110364) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (a): amended, on 1 April 2019, by [section 5(54)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1310,7 +1321,7 @@ under the tax law
 - Section 3(1) **revenue information**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **revenue law**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **revenue officer**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **RWT exemption certificate**: repealed, on 1 April 2020, by [section 261(21)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **RWT rate**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 126(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **second instalment date**: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **second PAYE period**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1338,6 +1349,13 @@ under the tax law
 - Section 3(1) **START tax type**: inserted, on 1 April 2018, by [section 261(23)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **START tax type** paragraph (aa): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **START tax type** paragraph (a): replaced, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **START tax type** paragraph (abb): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abc): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abd): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abe): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abf): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abg): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 3(1) **START tax type** paragraph (abh): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 3(1) **START tax type** paragraph (ab): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **START tax type** paragraph (ac): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **status ruling**: inserted, on 20 May 1999 (applying on or after 20 May 1999), by [section 62(1)(g)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -1355,8 +1373,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(x): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax** paragraph (a)(xi): repealed, on 1 April 2019, by [section 5(62)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax** paragraph (a)(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 3(1) **tax** paragraph (a)(xiii): inserted, on 3 April 2006, by [section 210(15)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) **tax** paragraph (a)(xiii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax** paragraph (a)(xiii): repealed, on 1 April 2020, by [section 261(24)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax** paragraph (a)(xiv): inserted, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **tax** paragraph (ab): inserted, on 21 December 2005, by [section 9](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018) of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) **tax** paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1409,8 +1426,7 @@ under the tax law
 - Section 3(1) **tax position** paragraph (m): replaced, on 1 April 2019, by [section 5(64)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax position** paragraph (n): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (n): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax position** paragraph (o): inserted, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) **tax position** paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax position** paragraph (o): repealed, on 1 April 2020, by [section 261(27)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax recovery agreement**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **tax return**: replaced, on 1 July 2014, by [section 151(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **tax return** paragraph (a): amended, on 2 June 2016, by [section 76(12)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -4144,6 +4160,39 @@ and shall retain all such records for a period of at least 7 years after the end
 
 </details>
 
+<a id="LMS336533"></a>
+
+#### 22AAB Records to be kept by payers of passive income
+
+(1) This section applies when a person—
+
+- (a) is liable under the RWT rules to withhold RWT for resident passive income paid to or derived by another person:
+- (b) is liable under the NRWT rules to withhold NRWT for non-resident passive income paid to or derived by another person.
+
+(2) The person must keep proper records in English or te reo Maori relating to the income paid by them, and RWT or NRWT withheld by them, or liable to be withheld by them, sufficient to enable the Commissioner to ascertain readily at any time the information set out in [schedule 3](#LMS195576), table 2.
+
+(3) A person referred to in subsections (1) and (2) must take reasonable steps to ensure the safe-keeping of their records for a period of not less than 7 years after the making of the payments to which the records relate, except to the extent to which—
+
+- (a) the Commissioner has notified the person that retention of the records is not required; or
+- (b) the records are required by law to be delivered to a person other than the Commissioner; or
+- (c) the person is a company that has been liquidated.
+
+(4) The Commissioner may, before the end of the 7-year period referred to in subsection (3), notify the person that they are required to retain records specified by the Commissioner for a further period of up to 3 years after the end of the 7-year period if—
+
+- (a) the affairs of the person are or have been under audit or investigation by the Commissioner; or
+- (b) the affairs of a person to whom the records relate are or have been under audit or investigation by the Commissioner; or
+- (c) the Commissioner intends to conduct, or is actively considering, an audit or investigation before the end of the extended retention period.
+
+(5) On application by the person, the Commissioner may authorise the keeping of records under this section in a language other than English or te reo Maori.
+
+<details><summary>Amendment history</summary>
+
+- Section 22AAB: inserted, on 1 April 2020, by [section 273](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175663) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 22AAB(2): amended, on 1 April 2020, by [section 195(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS225744) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22AAB(5): amended, on 1 April 2020, by [section 195(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS225744) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM350716"></a>
 
 #### 22AAC Keeping of returns where information transmitted electronically
@@ -4249,7 +4298,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **What this subpart does**
 
-(1) This subpart provides the administrative settings that underpin an individual’s obligations under [sections BB 2](../2007/97-income-tax-act-2007.md#DLM1512322), [BC 1 to BC 6](../2007/97-income-tax-act-2007.md#DLM1512331), and [BC 8](../2007/97-income-tax-act-2007.md#DLM1512355) of the Income Tax Act 2007 to calculate and satisfy their income tax liability for a tax year. It sets out the requirements for the provision of information about an individual’s income, including—
+(1) This subpart provides the administrative settings that underpin an individual’s obligations under [sections BB 2](../2007/97-income-tax-act-2007.md#DLM1512322), [BC 1 to BC 8](../2007/97-income-tax-act-2007.md#DLM1512331) of the Income Tax Act 2007 to calculate and satisfy their income tax liability for a tax year. It sets out the requirements for the provision of information about an individual’s income, including—
 
 - (a) the obligations of individuals to provide certain income information to the Commissioner:
 - (b) what is meant by certain key terms such as reportable income, other income, pre-populated account, and final account:
@@ -4286,6 +4335,7 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 22C: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22C(1): amended, on 1 April 2020, by [section 196](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321747) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -4295,7 +4345,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Meaning of individual**
 
-(1) For the purposes of this subpart and [sections 22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [38](#DLM351171), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), **individual**—
+(1) For the purposes of this subpart and [sections 22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [38](#DLM351171), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [142AC](#LMS337552), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), **individual**—
 
 - (a) means a natural person; and
 - (b) includes a natural person who is non-resident, other than a person whose only income for the corresponding income year is non-residents’ foreign-sourced income; and
@@ -4316,9 +4366,12 @@ and shall retain all such records for a period of at least 7 years after the end
   - (i) a PAYE income payment:
   - (ii) a payment of resident passive income:
   - (iii) a payment of non-resident passive income:
-  - (iv) a benefit under an employee share scheme described in [schedule 4](#LMS195583), table 1, rows 4 and 7; and
+  - (iv) a benefit under an employee share scheme described in [schedule 4](#LMS195583), table 1, rows 4 and 7:
+  - (v) attributed PIE income; and
 - (b) for which the person paying the amount has been provided the individual’s tax file number, however this requirement does not apply if the amount is income derived jointly with another person and the Commissioner is able to allocate an amount to the individual for the income year; and
-- (c) in relation to which information must be provided under this Act to the Commissioner by 31 May in the next tax year.
+- (c) in relation to which information must be provided under this Act to the Commissioner by—
+  - (i) for the items referred to in paragraph (a)(i) to (iv), 31 May in the next tax year:
+  - (ii) for the item referred to in paragraph (a)(v), the date referred to in [section 25K](#LMS336634).
 
 **Meaning of other income**
 
@@ -4326,7 +4379,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Meaning of pre-populated account**
 
-(5) For the purposes of this subpart, and [sections 4A](#DLM350116), [106](#DLM354673), and [CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
+(5) For the purposes of this subpart, and [sections 4A](#DLM350116), [106](#DLM354673), [142AC](#LMS337552), and [CX 27](../2007/97-income-tax-act-2007.md#DLM1513389) of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
 
 - (a) provided by the Commissioner for the tax year; and
 - (b) containing the income information held by the Commissioner, including any income information provided by the individual, quantifying—
@@ -4340,6 +4393,11 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 22D: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22D(1): amended, on 1 April 2020, by [section 197(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)(a)(iv): amended, on 1 April 2020, by [section 197(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)(a)(v): inserted, on 1 April 2020, by [section 197(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)(c): replaced, on 1 April 2020, by [section 197(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(5): amended, on 1 April 2020, by [section 197(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22D(5): amended, on 23 March 2020, by [section 197(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
@@ -5545,11 +5603,448 @@ The Commissioner may vary the requirements of [section 24B](#DLM1252632) and [sc
 
 <a id="LMS195342"></a>
 
-### Subpart 3E RWT rates, certificates, and records
+### Subpart 3E Investment income information
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3E heading: inserted, on 1 April 2019, by [section 284](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175707) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Subpart 3E heading: replaced, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336602"></a>
+
+#### 25B Investment income information: outline of provisions
+
+**What this subpart does**
+
+(1) This subpart sets out the information that a person who makes a payment of investment income is required to provide to the Commissioner and, in particular,—
+
+- (a) what is meant for reporting purposes by investment income and investment income information:
+- (b) who must provide investment income information to the Commissioner:
+- (c) when investment income information must be provided and how it must be delivered:
+- (d) when information is required in relation to certain types of investment:
+- (e) the correction of errors:
+- (f) when information may be filed in non-electronic form.
+
+**Meaning of payer and payee**
+
+(2) In this subpart, and in [schedule 6](#LMS336832),—
+
+- (a) a person who makes a payment of investment income is called the **payer**:
+- (b) a person who derives or receives a payment of investment income is called the **payee**.
+
+**Related provisions**
+
+(3) For the provisions related to—
+
+- (a) the use of inconsistent RWT rates, *see* [section 26B](#DLM2878422):
+- (b) RWT withholding certificates, *see* [section 26C](#DLM350728):
+- (c) shareholder dividend statements, *see* [section 29](#DLM350771):
+- (d) Maori authority notices, *see* [section 31](#DLM350791):
+- (e) notification requirements for multi-rate PIEs, *see* [section 31C](#DLM2878441):
+- (f) further requirements for multi-rate PIEs, *see* [section 57B](#DLM351593):
+- (g) non-electronic filing penalties, *see* [section 139AA](#DLM356131).
+
+**Custodial institutions**
+
+(4) For the purposes of subsection (2), a custodial institution that pays on or transfers an amount of investment income to an end investor is treated as a payer.
+
+<details><summary>Amendment history</summary>
+
+- Section 25B: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25B(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25B(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25B(3) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25B(4) heading: inserted, on 1 April 2020, by [section 199](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263018) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25B(4): inserted, on 1 April 2020, by [section 199](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263018) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS336625"></a>
+
+#### 25C Investment income
+
+For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6](#LMS336832), **investment income** means—
+
+- (a) resident passive income under [section RE 2(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1520194) of the Income Tax Act 2007, subject to the withholding obligations set out in [sections RE 3](../2007/97-income-tax-act-2007.md#DLM1520198) and [RE 4](../2007/97-income-tax-act-2007.md#DLM1520200) of that Act:
+- (b) non-resident passive income under [section RF 2(1)](../2007/97-income-tax-act-2007.md#DLM1520312) of that Act:
+- (c) attributed income of investors in portfolio investment entities under [sections CP 1](../2007/97-income-tax-act-2007.md#DLM1512872), [CX 56](../2007/97-income-tax-act-2007.md#DLM1513477), and [CX 56B](../2007/97-income-tax-act-2007.md#DLM2891825) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 25C: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336627"></a>
+
+#### 25D Investment income information
+
+**Meaning of investment income information**
+
+(1) **Investment income information** means the items of information listed in [schedule 6](#LMS336832), table 1 relating to an amount of investment income, that a payer referred to in [section 25E](#LMS336628) must either provide to the Commissioner under this subpart or retain under [section 22AAB](#LMS336533).
+
+**Not cumulative**
+
+(2) The information must be provided for each relevant reporting period rather than on a cumulative basis.
+
+**Joint ownership**
+
+(3) If an investment is owned jointly by 2 or more investors, and the payer of the investment income holds the relevant information, the payer must include in their investment income information the information set out in [schedule 6](#LMS336832), table 1, row 16 in relation to each owner.
+
+**When requirements for joint owners do not apply**
+
+(4) Subsection (3) does not apply to a payer in relation to a payment to or for joint owners that is received in their capacity as—
+
+- (a) beneficiaries of a trust:
+- (b) shareholders in a company:
+- (c) partners in a partnership, unless the partnership is not required to file a separate return.
+
+**When information obtained before April 2018**
+
+(5) Despite subsection (1), if the following items of information have been obtained before 1 April 2018, the requirement to include the item in investment income information provided to the Commissioner applies only when it is held in electronic form:
+
+- (a) a person’s date of birth:
+- (b) for joint owners, the names, tax file numbers, dates of birth, and contact addresses.
+
+<details><summary>Amendment history</summary>
+
+- Section 25D: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25D(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25D(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25D(3) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25D(4) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25D(4)(c): amended, on 1 April 2020, by [section 27](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145057) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25D(5) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS336628"></a>
+
+#### 25E Who must provide investment income information to Commissioner
+
+**Persons**
+
+(1) The persons who must provide their investment income information to the Commissioner by the relevant date set out in this subpart are—
+
+- (a) a person who is required to withhold an amount of tax for a payment of interest, *see* [section 25F](#LMS336629):
+- (b) a person who chooses under [section 32M](#DLM1264423) to pay approved issuer levy in relation to a debt, other than a debt in relation to which the interest payments are administered by an offshore paying agent:
+- (c) a company that pays a taxable dividend to a person, including a dividend described in [section RE 9](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007, *see* [section 25G](#LMS336630):
+- (d) a person who pays a royalty to a non-resident person, *see* [section 25H](#LMS336631):
+- (e) a Maori authority that makes a taxable distribution to a member of the authority, other than a retirement scheme contribution, *see* [section 25I](#LMS336632):
+- (f) a multi-rate PIE, other than a superannuation fund or retirement savings scheme, that attributes income to an investor or a proxy for an investor, *see* [section 25J](#LMS336633):
+- (g) a multi-rate PIE that is a superannuation fund or retirement savings scheme that attributes income to an investor or a proxy for an investor, *see* [section 25K](#LMS336634):
+- (h) a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* [section 25L](#LMS336635):
+- (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
+- (ib) a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* [section 25MB](#LMS337495):
+- (j) a person who would be liable to pay an amount referred to in paragraph (a) but for the circumstances described in subsection (2).
+
+**Circumstances when withholding not required**
+
+(2) The circumstances referred to in subsection (1)(j) are that a person who pays interest for which RWT is not required to be withheld because—
+
+- (a) the amount—
+  - (i) is not paid by the person in the course or furtherance of a taxable activity; or
+  - (ii) is an amount to which [section RE 10](../2007/97-income-tax-act-2007.md#DLM1520220) of the Income Tax Act 2007 applies; and
+- (b) the amount is allowed as a deduction under that Act; and
+- (c) the amount is paid to a person other than a person with RWT-exempt status.
+
+(3) If a person who has an obligation under this section to provide investment income information to the Commissioner makes a payment to a custodial institution referred to in subsection (1)(ib), whether or not the institution pays on or transfers the amount to an end investor, the person must, for the purposes of this subpart, treat the institution as a payee.
+
+<details><summary>Amendment history</summary>
+
+- Section 25E: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25E(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25E(1)(ib): inserted, on 1 April 2020, by [section 200(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25E(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25E(3): inserted, on 1 April 2020, by [section 200(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS336629"></a>
+
+#### 25F Information on interest
+
+**Delivery of investment income information**
+
+(1) A payer referred to in [section 25E(1)(a) and (b)](#LMS336628) must deliver the investment income information for the payment of interest as set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 16, 21, and 22, as applicable, to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by the 20th of the month following the month in which the amount of investment income is paid to or derived by the payee.
+
+**Nominees**
+
+(2) Despite subsection (1), when an investor is a nominee, the investment income information required from a payer referred to in [section 25E(1)(b)](#LMS336628) is limited to information held in relation to the nominee unless the payer has access to information on the ultimate investor.
+
+<details><summary>Amendment history</summary>
+
+- Section 25F: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25F(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25F(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS336630"></a>
+
+#### 25G Information on dividends
+
+A payer referred to in [section 25E(1)(c)](#LMS336628) must deliver the investment income information for the payment of the dividend as set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, and 16 to 22, as applicable, to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by the 20th of the month following the month in which the amount of investment income is paid to or derived by the payee.
+
+<details><summary>Amendment history</summary>
+
+- Section 25G: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336631"></a>
+
+#### 25H Information on royalties paid to non-residents
+
+A payer referred to in [section 25E(1)(d)](#LMS336628) must deliver the investment income information for the payment of the royalty as set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 16, 21, and 22, as applicable, to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by 31 May after the end of the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25H: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336632"></a>
+
+#### 25I Information on Maori authority distributions
+
+A payer referred to in [section 25E(1)(e)](#LMS336628) must deliver the investment income information for the payment of a Maori authority distribution as set out in [schedule 6](#LMS336832), table 1, rows 1 to 10, 15, 16, 21, and 22, as applicable, to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by the 20th of the month following the month in which the amount of investment income is paid to or derived by the payee.
+
+<details><summary>Amendment history</summary>
+
+- Section 25I: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336633"></a>
+
+#### 25J Information on attributed PIE income: non-locked-in funds
+
+A payer referred to in [section 25E(1)(f)](#LMS336628) must deliver the investment income information for the relevant attributed PIE income as set out in [schedule 6](#LMS336832), table 1, rows 1 to 10, 12, 13, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by the following relevant date:
+  - (i) 15 May after the end of the tax year, if the PIE has a corresponding income year that does not end after the end of the tax year:
+  - (ii) the end of the second month after that in which the PIE’s corresponding income year ends, if the PIE has a corresponding income year that ends after the end of the tax year:
+  - (iii) the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25J: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336634"></a>
+
+#### 25K Information on attributed PIE income: locked-in funds
+
+A payer referred to in [section 25E(1)(g)](#LMS336628) must deliver the investment income information for the relevant attributed PIE income as set out in [schedule 6](#LMS336832), table 1, rows 1 to 10, 12, 13, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by the following relevant date:
+  - (i) 30 June after the end of the tax year, if the PIE has a corresponding income year that does not end after the end of the tax year:
+  - (ii) the end of the second month after that in which the PIE’s corresponding income year ends, if the PIE has a corresponding income year that ends after the end of the tax year:
+  - (iii) the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25K: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336635"></a>
+
+#### 25L Information from public unit trusts
+
+A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investment income information set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, 16, 21, and 22 for a tax year—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) by 15 May after the end of the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25L: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336636"></a>
+
+#### 25M Information from emigrating companies
+
+A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investment income information set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) within 3 months after the time of emigration.
+
+<details><summary>Amendment history</summary>
+
+- Section 25M: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS337495"></a>
+
+#### 25MB Information from custodial institutions
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person who is a custodial institution receives a payment of investment income; and
+- (b) the institution pays on or transfers the amount received to an end investor.
+
+**Specified operators of designated settlement systems**
+
+(2) Despite subsection (1) and [section 25E(1)](#LMS336628), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
+
+**Providing investment income information**
+
+(3) The custodial institution must provide investment income information relating to the payment of investment income to the Commissioner under [section 25E(1)](#LMS336628).
+
+**Agreements to transfer reporting obligations: outsourcing obligations**
+
+(4) The custodial institution may, before the date on which the payment is received by the institution, enter into an agreement with another person (**person B**) for person B to provide to the Commissioner the information referred to in subsection (3). However, if person B does not provide the information to the Commissioner, the reporting obligation remains with the custodial institution.
+
+**Agreements to transfer reporting obligations: passing up information**
+
+(5) When a payment of investment income is paid on or transferred through interposed custodial institutions before being paid to an end investor, the custodial institution that is last in the chain may enter into an agreement with another custodial institution that precedes them in the chain, for the latter institution to provide to the Commissioner the information referred to in subsection (3). In this case, the reporting obligation passes to the latter institution, and the final custodial institution’s obligation is discharged.
+
+**Limited information**
+
+(6) Despite subsection (3),—
+
+- (a) when an end investor is a non-resident custodial institution, the information required under [section 25E](#LMS336628) may be aggregated:
+- (b) the investment income information set out in [schedule 6](#LMS336832), rows 9 (in relation to approved issuer levy), 17, and 20 that a custodial institution is required to provide is limited to information held by the institution.
+
+**Meaning of custodial institution**
+
+(7) For the purposes of this subpart, a **custodial institution** means an entity—
+
+- (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
+- (b) whose activities,—
+  - (i) for a resident entity, are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+  - (ii) for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under the corresponding legislation in the relevant jurisdiction, or under legislation that is substantially similar.
+
+**Meaning of end investor**
+
+(8) For the purposes of this subpart, an **end investor** —
+
+- (a) means an investor to whom a payment of investment income is made who is—
+  - (i) a direct investor, whether resident or non-resident, who is the beneficial owner of the investment:
+  - (ii) a non-resident custodial institution, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand; and
+- (b) includes a trustee, PIE, or PIE proxy if the person or entity has an obligation to provide investment income information to the Commissioner under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 25MB: inserted, on 1 April 2020, by [section 201](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263031) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS336637"></a>
+
+#### 25N Information from payers with no withholding obligation
+
+A payer referred to in [section 25E(1)(j)](#LMS336628) must deliver the investment income information described in [schedule 6](#LMS336832), table 1, rows 4 to 8, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) with their return of income for the corresponding income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25N: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336638"></a>
+
+#### 25O Correction of errors in investment income information
+
+An adjustment may be made under [section RA 11](../2007/97-income-tax-act-2007.md#DLM1519747) or [RA 12](../2007/97-income-tax-act-2007.md#DLM1519751) of the Income Tax Act 2007 to correct certain errors that a payer has made in relation to an amount of tax for RWT or NRWT.
+
+<details><summary>Amendment history</summary>
+
+- Section 25O: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336639"></a>
+
+#### 25P Non-electronic filing of investment income information
+
+**Exemption**
+
+(1) Despite [sections 25F to 25N](#LMS336629), the Commissioner may exempt a payer from the requirement to deliver their investment income information in electronic form and by means of an electronic communication. The Commissioner must provide a statement of reasons for the exemption.
+
+**Relevant considerations**
+
+(2) In determining whether to exempt a payer under subsection (1), the Commissioner must have regard to—
+
+- (a) the nature and availability of digital services to the payer, including the reliability of those services for the purposes of the payer; and
+- (b) the capability of the payer relating to the use of computers; and
+- (c) the costs that the payer would incur in complying with the requirements, if those costs would be unreasonable in the circumstances.
+
+**Valid until cancellation**
+
+(3) Subject to subsection (4), an exemption under this section remains valid until the Commissioner notifies the payer that the exemption is to be cancelled. The exemption expires on the date that is 6 months after that given in the Commissioner’s notice.
+
+**Time limits**
+
+(4) In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting a time limit.
+
+**Legislative treatment**
+
+(5) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 25P: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25P(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(3) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(4) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(5) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS336640"></a>
+
+#### 25Q Setting electronic and non-electronic filing requirements
+
+For the delivery of investment income information, the Commissioner—
+
+- (a) must prescribe—
+  - (i) an electronic form and means of electronic communication:
+  - (ii) a form or mode of delivery other than by electronic means:
+- (b) may from time to time set specifications for software for use in the delivery of that information.
+
+<details><summary>Amendment history</summary>
+
+- Section 25Q: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336604"></a>
+
+#### 25R Investment income information: variation of requirements
+
+The Commissioner may vary the requirements set out in [subpart 3E](#LMS195342) and [schedule 6](#LMS336832) for a person or a class of persons, and the requirements apply as varied.
+
+<details><summary>Amendment history</summary>
+
+- Section 25R: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -5561,9 +6056,21 @@ The Commissioner may vary the requirements of [section 24B](#DLM1252632) and [sc
 
 </details>
 
+<a id="DLM350752"></a>
+
+#### 26 Records to be kept for RWT purposes
+
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 1 April 2020, by [section 288](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175732) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM2878422"></a>
 
-#### 25A Use of unsuitable RWT rates
+#### 26B Use of unsuitable RWT rates
 
 (1) If the Commissioner considers that a more suitable or more accurate RWT rate could have been used in relation to a payment of resident passive income consisting of interest, the Commissioner—
 
@@ -5574,18 +6081,19 @@ The Commissioner may vary the requirements of [section 24B](#DLM1252632) and [sc
 
 <details><summary>Amendment history</summary>
 
-- Section 25A: replaced, on 1 April 2019, by [section 25](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55350) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 26B (former section 25A): renumbered, on 1 April 2020, by [section 285(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175708) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26B: replaced, on 1 April 2019, by [section 25](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55350) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM350728"></a>
 
-#### 25 RWT withholding certificates
+#### 26C RWT withholding certificates
 
-(1) Subsection (1B) applies when a person withholds RWT for resident passive income paid to or derived by any other person that is—
+(1) Subsection (1B) applies for a tax year when a payer withholds RWT for resident passive income for the following amounts paid to or derived by a payee who has not provided the payer with their tax file number:
 
-- (a) interest; or
-- (b) a dividend treated as interest; or
+- (a) interest:
+- (b) a dividend treated as interest:
 - (c) a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies.
 
 (1B) The person must prepare an RWT withholding certificate that contains the information set out in subsection (6).
@@ -5599,14 +6107,14 @@ and in either case shall provide the RWT withholding certificate to the recipien
 
 (3) Notwithstanding subsection (2), the recipient may at any time during the relevant year notify the payer that they are required to prepare and provide an RWT withholding certificate in relation to RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement has matured, been remitted, or been disposed of by the recipient, and in such event the payer shall prepare the withholding certificate and provide it to the recipient not later than 20 working days after the receipt by the payer of the notice.
 
-(4) Notwithstanding subsection (2), where any person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) in any month—
+(4) Notwithstanding subsection (2), where any person (not being a person with RWT-exempt status notwithstanding the cessation in carrying on a taxable activity) in any month—
 
 - (a) ceases to carry on any taxable activity in respect of which that person has been required to withhold RWT; or
 - (b) ceases to carry on any such taxable activity in New Zealand,—
 
 that person shall prepare and provide to the recipients an RWT withholding certificate required to be prepared by that person with respect to that taxable activity not later than the 20th of the following month.
 
-(5) Notwithstanding subsection (2), where any person in any month ceases to be a person holding an RWT exemption certificate issued to that person (not being a person who continues to be required to withhold RWT by virtue of making payments in the course of or furtherance of a taxable activity notwithstanding such cessation in holding an RWT exemption certificate) that person shall prepare and provide to the recipients an RWT withholding certificate required to be prepared by that person not later than the 20th of the following month.
+(5) Notwithstanding subsection (2), where any person in any month ceases to be a person with RWT-exempt status (not being a person who continues to be required to withhold RWT by virtue of making payments in the course of or furtherance of a taxable activity despite the ending of the person’s RWT-exempt status) that person shall prepare and provide to the recipients an RWT withholding certificate required to be prepared by that person not later than the 20th of the following month.
 
 (6) An RWT withholding certificate must include the following:
 
@@ -5647,110 +6155,45 @@ unless the person is notified by the recipient of the interest that they require
 
 <details><summary>Amendment history</summary>
 
-- Section 25 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(2): amended (with effect on 1 April 2008), on 29 March 2018, by [section 286(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 25(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 25(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(3): amended, on 2 June 2016, by [section 93(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 25(3): amended, on 2 June 2016, by [section 93(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 25(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(6): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(6)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(6)(d): replaced (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(6)(d)(iii): amended, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 25(6)(e): inserted, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 25(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(7): amended, on 2 June 2016, by [section 93(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 25(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 25(7)(a): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 64(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28936) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 25(7)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(7)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 25(7)(a): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 74(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 25(7)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(9): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(10): replaced, on 2 June 2016, by [section 93(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 25(11): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-
-</details>
-
-<a id="DLM350752"></a>
-
-#### 26 Records to be kept for RWT purposes
-
-(1) Every person required, in accordance with the RWT rules, to pay RWT for resident passive income paid to or derived (as applicable) by any other person shall keep in English or te reo Maori proper records sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each amount of resident passive income:
-
-- (a) the amount of the resident passive income before withholding RWT:
-- (b) the amount of RWT withheld:
-- (c) the date on which the RWT was required to be withheld:
-- (d) the full name and last known address of the recipient of the payment or the person deriving the resident passive income, as applicable:
-- (e) in the case of a payment of interest, any number used by the person to identify the financial arrangement in relation to which the interest was paid:
-- (f) such other information as the Commissioner may require.
-
-(2) Every person liable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to pay RWT for an amount of resident passive income paid to or derived (as applicable) by any other person had that other person not held an RWT exemption certificate given under [section RE 27](../2007/97-income-tax-act-2007.md#DLM1520294) of that Act shall keep in English or te reo Maori proper records in relation to such amount sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each such amount:
-
-- (a) the amount and the date upon which the payment of RWT would have been required; and
-- (b) the full name and last known address of the other person; and
-- (c) the other person's tax file number.
-
-(3) Every person required to keep records by virtue of the application of subsections (1) and (2) shall record at the end of each year, in relation to each recipient to whom interest or dividends treated as interest were paid by that person during that year, sufficient information to enable the Commissioner to ascertain readily—
-
-- (a) the total amount of interest and dividends treated as interest paid; and
-- (b) details of all other financial arrangements under which interest has been paid by that person to that recipient at any time during that year.
-
-(4) Every person required by [section 52](#DLM351570) or [section 54](#DLM351582) to provide information to the Commissioner shall keep in English or te reo Maori proper records to allow verification readily by the Commissioner of such information.
-
-(5) Every person required by this section to retain records shall—
-
-- (a) take all reasonable precautions for the safe custody of all records that the person is required to keep under this section; and
-- (b) retain those records for not less than 7 years after the end of the year in which were made the payments to which they relate, except to the extent that—
-  - (i) the Commissioner has given notice that retention is not required; or
-  - (ii) those records are required by law to be delivered to any other person; or
-  - (iii) the person is a company which has been liquidated; and
-- (c) where the Commissioner so notifies the person in accordance with subsection (7), retain such of those records as may be specified by the Commissioner for such further period as the Commissioner may specify under that subsection.
-
-(6) The Commissioner may, on application made in that behalf, authorise any person, by notice, to keep such records required by this section as the Commissioner determines in a language other than English or te reo Maori.
-
-(7) The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (5), require a person to retain any records specified by the Commissioner for a further period not exceeding 3 years following the expiry of the 7-year period where—
-
-- (a) the affairs of the person are or have been under audit or investigation by the Commissioner; or
-- (b) the affairs of any person to whom the records relate are or have been under audit or investigation by the Commissioner; or
-- (c) the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
-
-1976 No 65 s 327P; 1994 No 76 s 52
-
-<details><summary>Amendment history</summary>
-
-- Section 26 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1): amended, on 26 June 2019, by [section 97(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 26(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(2): amended, on 26 June 2019, by [section 97(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 26(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(4): amended, on 26 June 2019, by [section 97(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 26(5)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 26(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 26(6): amended, on 26 June 2019, by [section 97(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 26(6): amended, on 2 June 2016, by [section 94](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516142) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 26(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 26(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26C (former section 25): renumbered, on 1 April 2020, by [section 286(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(1): replaced, on 1 April 2020, by [section 286(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(2): amended (with effect on 1 April 2008), on 29 March 2018, by [section 286(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26C(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(3): amended, on 2 June 2016, by [section 93(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 26C(3): amended, on 2 June 2016, by [section 93(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 26C(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(4): amended, on 1 April 2020, by [section 286(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(5): amended, on 1 April 2020, by [section 286(5)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C(5): amended, on 1 April 2020, by [section 286(5)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175709) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26C(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(6): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(6)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 26C(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 26C(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 26C(6)(d): replaced (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 26C(6)(d)(iii): amended, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 26C(6)(e): inserted, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 26C(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(7): amended, on 2 June 2016, by [section 93(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 26C(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26C(7)(a): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 64(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28936) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 26C(7)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(7)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26C(7)(a): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 74(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 26C(7)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(9): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26C(10): replaced, on 2 June 2016, by [section 93(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 26C(11): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -6230,9 +6673,11 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 
 <a id="DLM1258114"></a>
 
-#### 32E Applications for RWT exemption certificates
+#### 32E Applications for RWT-exempt status
 
-(1) A person listed in subsection (2) may apply to the Commissioner for an RWT exemption certificate.
+(1A) A person who is registered as a charitable trust under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is treated as having RWT-exempt status for the duration of the registration.
+
+(1) A person listed in subsection (2) may apply to the Commissioner for RWT-exempt status.
 
 (2) The persons are—
 
@@ -6273,6 +6718,10 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 <details><summary>Amendment history</summary>
 
 - Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32E heading: amended, on 1 April 2020, by [section 293(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32E(1A): inserted, on 1 April 2020, by [section 98](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS176349) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 32E(1A): amended, on 1 April 2020, by [section 202](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS227032) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 32E(1): amended, on 1 April 2020, by [section 293(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)(d): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 32E(2)(ec): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(ed): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6307,13 +6756,13 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 32G Evidence of annual gross income and consequences of failure to meet threshold
 
-(1) This section applies when a person’s application for an RWT exemption certificate is based on their meeting the requirements in [section 32E(2)(j)](#DLM1258114).
+(1) This section applies when a person’s application for RWT-exempt status is based on their meeting the requirements in [section 32E(2)(j)](#DLM1258114).
 
 (2) The person must provide evidence to satisfy the Commissioner of their annual gross income for the accounting year. They must provide the evidence within the 3-month period after the end of the accounting year.
 
 (3) For the purposes of subsection (2), the Commissioner may require further evidence, and also for the purposes of [section 32L](#DLM1258117).
 
-(4) If the person’s annual gross income for the tax year referred to in [section 32E(2)(j)](#DLM1258114) is less than $2,000,000, they are liable for late payment penalties in relation to an amount received or derived by them that would have been withheld under the RWT rules, had they not held an RWT exemption certificate. [Section 139B](#DLM356138) applies to the person as if—
+(4) If the person’s annual gross income for the tax year referred to in [section 32E(2)(j)](#DLM1258114) is less than $2,000,000, they are liable for late payment penalties in relation to an amount received or derived by them that would have been withheld under the RWT rules, had they not had RWT-exempt status. [Section 139B](#DLM356138) applies to the person as if—
 
 - (a) they had failed to withhold an amount of tax; and
 - (b) the default occurred on each day on which they received or derived a payment from which RWT would otherwise have been withheld.
@@ -6322,7 +6771,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (6) Despite subsection (5), in the calculation of the annual gross income of a company for the purposes of this section, an amount of income derived by them or another company in the same group of companies from a transaction or series of related or connected transactions with another company in the group is excluded.
 
-(7) Despite subsections (2) and (4), the Commissioner may provide an RWT exemption certificate to, or allow it to be retained by, a person who does not meet the requirements of [section 32E(2)(j)](#DLM1258114) if the Commissioner considers that the failure is solely a consequence of extraordinary circumstances that are—
+(7) Despite subsections (2) and (4), the Commissioner may provide RWT-exempt status to, or allow RWT-exempt status to be retained by, a person who does not meet the requirements of [section 32E(2)(j)](#DLM1258114) if the Commissioner considers that the failure is solely a consequence of extraordinary circumstances that are—
 
 - (a) beyond the person’s reasonable control; and
 - (b) unlikely to be repeated in later accounting years.
@@ -6334,44 +6783,41 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32G: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32G(1): amended, on 1 April 2020, by [section 294(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175739) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32G(4): amended, on 1 April 2020, by [section 294(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175739) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32G(7): amended, on 1 April 2020, by [section 294(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175739) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1258124"></a>
 
-#### 32H Providing RWT exemption certificate when person meets requirements
+#### 32H RWT-exempt status when persons meet requirements
 
-(1) This section applies when the Commissioner has received an application for an RWT exemption certificate from a person who meets the requirements of [section 32E](#DLM1258114).
+(1) When a person who meets the requirements of [section 32E](#DLM1258114) applies to the Commissioner for RWT-exempt status, the Commissioner must—
 
-(2) The Commissioner must provide the certificate to the person, setting out the person’s tax file number. The certificate is valid on and after the starting date set out in the certificate, and is valid for an unlimited period if no end date is specified under subsection (3).
+- (a) publish the person’s tax file number and the start date and, if applicable, the end date on the electronic register of persons with RWT-exempt status; and
+- (b) notify the person of the issue of the status, and the start and end date, as applicable.
 
-(3) An end date—
+(2) A person’s RWT-exempt status takes effect on the start date provided in the electronic register.
 
-- (a) must be set out in the certificate by the Commissioner if the person is described in [section 32E(2)(j)](#DLM1258114):
-- (b) may be set out in the certificate by the Commissioner in exceptional circumstances.
-
-(4) The Commissioner may provide a replacement certificate if an original certificate is lost or destroyed.
-
-2004 No 35 [s NF 9(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(3) For the purposes of the provisions relating to investment income information, if a person has been issued with, or holds, or retains, or is allowed to retain, an RWT exemption certificate that remains current, they are treated as having RWT-exempt status if their details appear on the electronic register referred to in subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 32H: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 32H(2): amended, on 1 April 2017, by [section 106(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912643) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 32H(3): replaced, on 1 April 2017, by [section 106(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912643) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 32H: replaced, on 1 April 2020, by [section 295](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175740) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1261607"></a>
 
-#### 32I Providing RWT exemption certificate to person who does not meet requirements
+#### 32I Providing RWT-exempt status to person who does not meet requirements
 
-(1) Despite [section 32H](#DLM1258124), the Commissioner may provide an RWT exemption certificate for a period, including an unlimited period, to a person who does not meet the requirements in [section 32E(2)](#DLM1258114) if the person—
+(1) Despite [section 32H](#DLM1258124), the Commissioner may provide RWT-exempt status to the person when they do not meet the requirements in [section 32E(2)](#DLM1258114) if the person—
 
 - (a) will, or is likely to, have for the period, total deductions under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that are not less than the total amount of assessable income of the person for the period; or
 - (b) would have, or would likely have, in a part of a tax year that falls in the period, total tax credits under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) of the Income Tax Act 2007 for resident passive income that are more than the income tax liability of the person for the tax year by an amount not less than $500.
 
-(2) Despite subsection (1), the Commissioner may not provide an RWT exemption certificate to a person unless they have applied as described in [section 32E(3)](#DLM1258114), and include in the application a set of budgeted accounts with details, for the period, of the person’s projected—
+(2) Despite subsection (1), the Commissioner may not provide RWT-exempt status to a person unless they have applied as described in [section 32E(3)](#DLM1258114), and include in the application a set of budgeted accounts with details, for the period, of the person’s projected—
 
 - (a) total amount of assessable income:
 - (b) total deductions:
@@ -6380,38 +6826,38 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (3) For the purposes of subsection (2), the Commissioner may require the person to provide further information.
 
-(4) A certificate provided under this section is cancelled under [section 32L](#DLM1258117) at the end date set out in the certificate, or at the date notified to the person by the Commissioner if no end date is set out in the certificate.
+(4) *\[Repealed\]*
 
-(5) If a person provided with a certificate under this section notifies another person that they hold the certificate, the notification must include a copy of the certificate.
+(5) *\[Repealed\]*
 
 2004 No 35 [s NF 9(12)–(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 32I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 32I(1): amended, on 1 April 2017, by [section 107(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034427) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 32I heading: amended, on 1 April 2020, by [section 296(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175742) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32I(1): amended, on 1 April 2020, by [section 296(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175742) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32I(2): amended, on 1 April 2020, by [section 296(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175742) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32I(2): amended, on 2 June 2016, by [section 104](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516152) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 32I(4): amended, on 1 April 2017, by [section 107(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034427) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 32I(4): repealed, on 1 April 2020, by [section 296(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175742) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32I(5): repealed, on 1 April 2020, by [section 296(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175742) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1264417"></a>
 
-#### 32J RWT exemption certificates for unincorporated bodies
+#### 32J RWT-exempt status for unincorporated bodies
 
-(1) This section applies when the Commissioner provides an RWT exemption certificate to an unincorporated body under [section RE 30](../2007/97-income-tax-act-2007.md#DLM1520300) of the Income Tax Act 2007.
+(1) When the Commissioner provides RWT-exempt status to an unincorporated body described in [section RE 30](../2007/97-income-tax-act-2007.md#DLM1520300) of the Income Tax Act 2007,—
 
-(2) The certificate must name the body as the holder. If the body is a trustee, the certificate must name the trust as the holder.
+- (a) the named body has the RWT-exempt status; and
+- (b) no member of the body may have RWT-exempt status in relation to a taxable activity carried on by the body.
 
-(3) No member of the body can be provided with an RWT exemption certificate in relation to the taxable activity carried on by the body.
-
-(4) For the purposes of the RWT rules, a notice to the body as holder is treated as served on the body and on each member of the body.
-
-2004 No 35 [s NF 10(1)(a), (d), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(2) For the purposes of the RWT rules and RWT-exempt status, a notice to the body is treated as served on the body and on each member of the body.
 
 <details><summary>Amendment history</summary>
 
-- Section 32J: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32J: replaced, on 1 April 2020, by [section 297](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175743) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6419,61 +6865,49 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 32K Failing to meet basis of exemption
 
-(1) This section applies when a holder of an RWT exemption certificate no longer meets the requirements on which their exemption is based.
+(1) This section applies when a person who has RWT-exempt status no longer meets the requirements on which their exemption is based.
 
-(2) If the holder becomes aware that they no longer meet the requirements, they must notify the Commissioner within a period of 5 days after the day on which they became aware, and they must deliver the certificate to the Commissioner.
+(2) If the person becomes aware that they no longer meet the requirements, they must notify the Commissioner within a period of 5 days after the day on which they become aware.
 
-(3) The Commissioner may ask the holder to provide the full name and last known address of all persons to whom they have shown the certificate for the purposes of obtaining an exemption from withholding the amount of tax from a payment of resident passive income. The person must respond to the Commissioner’s request within 5 days.
+(3) The Commissioner may ask the person to provide the full name and last known address of all persons to whom they have advised their RWT-exempt status for the purposes of obtaining an exemption from withholding the amount of tax from a payment of resident passive income. The person must respond to the Commissioner’s request within 5 days.
 
 2004 No 35 [s NF 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 32K: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32K(1): amended, on 1 April 2020, by [section 298(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175745) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32K(2): replaced, on 1 April 2020, by [section 298(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175745) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 32K(3): amended, on 1 April 2020, by [section 298(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175745) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1258117"></a>
 
-#### 32L Cancellation of RWT exemption certificates
+#### 32L Revocation of RWT-exempt status
 
-(1) The Commissioner may cancel a person’s RWT exemption certificate at any time, and notify any person of the fact of the cancellation, when—
+(1) The Commissioner may revoke a person’s RWT-exempt status at any time if—
 
-- (a) the Commissioner reasonably believes the person no longer meets the requirements on which their exemption is based; or
-- (b) the person did not meet the requirements on which their exemption was based and obtained the certificate through misleading information; or
-- (c) the person should not have been provided with the certificate; or
-- (d) the person’s exemption was based on a ground set out in [section 32E(2)(i) or (j)](#DLM1258114), and the evidence provided under [section 32G](#DLM1258130)—
+- (a) the Commissioner reasonably believes that the person no longer meets the requirements on which their exemption is based; or
+- (b) the person did not meet the requirements on which their exemption was based, having acquired the status through misleading information; or
+- (c) the person should not have been provided with RWT-exempt status; or
+- (d) the person’s RWT-exempt status was based on a ground set out in [section 32E(2)(i) or (j)](#DLM1258114), and the evidence provided under [section 32G](#DLM1258130)—
   - (i) shows the person did not meet the threshold; or
   - (ii) is unsatisfactory; or
   - (iii) is materially incorrect or misleading; or
 - (e) the person is liable for income tax that remains unpaid by the due date for payment.
 
-(2) If the Commissioner cancels a certificate under subsection (1), the Commissioner must notify the person who must deliver the certificate to the Commissioner within a period of 5 days after the date of notification. The person must also comply with a request under [section 32K(3)](#DLM1258132) if asked by the Commissioner.
+(2) The Commissioner must notify the person whose status has been revoked within 30 working days of the revocation. The Commissioner may also make a request under [section 32K(3)](#DLM1258132) with which the person must comply.
 
-(3) Despite subsection (1), if the Commissioner considers that a person referred to in subsection (1)(a) to (d) is a person to whom [section 32G](#DLM1258130) applies and who has a further basis of exemption apart from that set out in the certificate, the Commissioner must not cancel the certificate except to provide a substitute certificate that has immediate effect.
+(3) Despite subsection (1), if the Commissioner considers that a person referred to in subsection (1)(a) to (d) is a person to whom [section 32G](#DLM1258130) applies and has a further basis for RWT-exempt status, the Commissioner must not revoke the status.
 
-(4) A person who receives a notice under subsection (2) must, within a period of 5 days after the date of receipt, notify all persons to whom they have shown the certificate for the purposes of obtaining an exemption under the RWT rules and from whom they expect to receive further payments of resident passive income of the cancellation.
+(4) A person referred to in subsection (2) must, within 5 days of being notified by the Commissioner, notify every person that they have advised of their RWT-exempt status and from whom they expect to receive further payments of resident passive income that their status has been revoked.
 
-(5) The Commissioner must publish in the *Gazette*—
-
-- (a) on or before 30 June in each tax year—
-  - (i) a list of all certificates cancelled in the previous tax year, other than a certificate held by a person before cancellation that was later reissued to the person; and
-  - (ii) a list of all certificates provided during the previous tax year to a person who had previously held a certificate, other than a certificate provided to a person who previously held a certificate that was cancelled; and
-- (b) in April, July, October, and January (the **month of publication**)—
-  - (i) a list of all certificates cancelled during the 3-month period immediately before the month of publication, other than a certificate held by a person before cancellation that was later reissued to the person in the 3-month period; and
-  - (ii) a list of all certificates provided during the 3-month period immediately before the month of publication to a person who had previously held a certificate, other than a certificate provided to a person who previously in the 3-month period held a certificate that was cancelled.
-
-(6) The Commissioner may publish a list referred to in subsection (5) by electronic means at any time after the publication referred to in that subsection.
-
-(7) A person who is required to deliver an RWT exemption certificate to the Commissioner must deliver all original certificates provided to them by the Commissioner.
-
-(8) An RWT exemption certificate ceases to be valid on the 5th working day after the date of publication in the *Gazette* referred to in subsection (5). For a person who is notified of a cancellation by the Commissioner or by the previous holder of a certificate, a certificate ceases to be valid after a period of 5 working days from the date of notification.
-
-2004 No 35 [s NF 11(2)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(5) The Commissioner must publish on an electronic register, a list of all persons whose RWT-exempt status has been revoked.
 
 <details><summary>Amendment history</summary>
 
-- Section 32L: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32L: replaced, on 1 April 2020, by [section 299](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175746) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6774,13 +7208,13 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 
 #### 36AB Electronic return requirements for multi-rate PIEs
 
-The Commissioner must prescribe 1 or more electronic formats in which a return required under [section 57B](#DLM351593) must be provided by a multi-rate PIE or a proxy for an investor in the PIE. The Commissioner may specify conditions relating to the format, either general or in a particular case.
-
 <details><summary>Amendment history</summary>
 
-- Section 36AB: replaced, on 1 April 2010 (applying for 2009–10 and later income years), by [section 621(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 36AB: repealed, on 1 April 2020, by [section 304](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175752) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351137"></a>
 
@@ -6798,12 +7232,13 @@ The Commissioner must prescribe 1 or more electronic formats in which a return r
 
 #### 36BB Electronic format for details required for tax pooling intermediaries
 
-The Commissioner may prescribe 1 or more electronic formats in which details that must be provided under [sections RP 17 to RP 21](../2007/97-income-tax-act-2007.md#DLM1520536) of the Income Tax Act 2007, and [sections 15N to 15S](#DLM1253866) may be provided by electronic means.
+The Commissioner may prescribe 1 or more electronic formats in which details that must be provided under [sections RP 17 to RP 21](../2007/97-income-tax-act-2007.md#DLM1520536) of the Income Tax Act 2007, and [sections 124S to 124W](#DLM1253868) and [124ZF](#DLM1253866) may be provided by electronic means.
 
 <details><summary>Amendment history</summary>
 
 - Section 36BB: inserted, on 1 April 2003, by [section 92](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186705) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36BB heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 36BB: amended, on 1 April 2020, by [section 203](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217883) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 36BB: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -6841,7 +7276,7 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 - (b) the capability of the person or persons in the class relating to the use of computers; and
 - (c) the costs that the person or persons in the class would incur in complying with the requirements if those costs would be unreasonable in the circumstances.
 
-(5) Subject to subsection (6), an exemption under this section remains valid until the Commissioner notifies the employer that the exemption is to be cancelled. The exemption expires on the date that is 6 months after that given in the Commissioner’s notice.
+(5) Subject to subsection (6), an exemption under this section remains valid until the Commissioner notifies the registered person that the exemption is to be cancelled. The exemption expires on the date that is 6 months after that given in the Commissioner’s notice.
 
 (6) In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting the limit.
 
@@ -6850,6 +7285,7 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 <details><summary>Amendment history</summary>
 
 - Section 36BD: inserted, on 29 March 2018, by [section 306](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175754) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 36BD(5): amended, on 1 April 2020, by [section 35](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55358) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -7231,9 +7667,14 @@ unadjusted business net × year days ÷ income year days.
 
 (13) A refund under subsection (1), to the extent to which it is more than the correct amount of refund, is recoverable as an excess tax credit under [section 142D](#DLM356673).
 
-(14) [Part 7](#DLM354985) does not apply to a refund or an excess refund made under this section.
+(14) The Commissioner must publish, from time to time, in a publication chosen by the Commissioner, a list of the names of entities that—
 
-(15) [Part 9](#DLM356110) applies to applications made under this section.
+- (a) have provided the information required under subsection (16):
+- (b) the Commissioner considers appropriate to include on the list (for example, an entity registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)).
+
+(15) Despite subsection (14), the name of an entity must not be published on the list if the Commissioner determines that the entity is not described in [section LD 3(2)(a), (ab), (b), (c), or (d)](../2007/97-income-tax-act-2007.md#DLM1518022) of the Income Tax Act 2007.
+
+(16) An entity may request that their name is included on the list by providing information to the Commissioner in the form prescribed by the Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -7254,6 +7695,9 @@ unadjusted business net × year days ÷ income year days.
 - Section 41A(6B): inserted, on 1 April 2019, by [section 39(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(14): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(15): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(16): inserted, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -7968,291 +8412,73 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 
 #### 49 NRWT withholding certificates and annual reconciliations
 
-(1) Subsection (1B) applies when a person in a year—
-
-- (a) withholds, or is required by the NRWT rules to withhold, NRWT for non-resident passive income paid to or derived by any other person; or
-- (b) pays to, or is required to pay to, the Commissioner under [section RF 10](../2007/97-income-tax-act-2007.md#DLM1520345) of the Income Tax Act 2007 NRWT for non-resident passive income that is a dividend.
-
-(1B) The person must prepare and provide to the Commissioner, no later than 15 May in the following year, in the form approved by the Commissioner,—
-
-- (a) an NRWT withholding certificate for all NRWT withheld or paid in relation to each recipient during the year; and
-- (b) an annual reconciliation statement for all NRWT withheld or paid during the year.
-
-(2) Every NRWT withholding certificate shall include the following information:
-
-- (a) the full name, relevant address, and tax file number of the person withholding or paying the NRWT:
-- (b) the full name, last known address, and tax file number of the recipient of the payment (except where, after making reasonable inquiries, the payer is unable to obtain such details of the recipient):
-- (c) the country code of the recipient:
-- (d) the year in which the NRWT to which the certificate relates was withheld:
-- (e) the type of non-resident passive income to which the certificate relates:
-- (f) the amount of NRWT withheld and the amount of non-resident passive income to which it relates:
-- (g) the amount of NRWT paid:
-- (h) the payer's signature and date of signing:
-- (i) such further information as may be required by the Commissioner.
-
-(3) Every annual reconciliation statement shall include such information as the Commissioner may require, whether particularly or in any class or classes of case.
-
-(4) Where in any month a person—
-
-- (a) ceases to carry on any taxable activity in respect of which the person has been required to withhold NRWT; or
-- (b) ceases to carry on any such taxable activity in New Zealand,—
-
-the person must furnish to the Commissioner any NRWT withholding certificates required to be prepared by the person with respect to the taxable activity, and an annual reconciliation statement, as if the end of that month were the end of a year.
-
-(4B) An emigrating company that is treated under [section FL 2(1)](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders must furnish to the Commissioner, as if the time of emigration were the end of a year,—
-
-- (a) any NRWT withholding certificates required to be prepared by the company; and
-- (b) an annual reconciliation statement.
-
-(4C) A company must furnish to the Commissioner the withholding certificates and annual reconciliation statement required under this section for a year—
-
-- (a) by not later than 15 May in the year following the year to which the certificates and statement relate, if paragraphs (b) and (c) do not apply; or
-- (b) before the date that is 40 working days after the end of the month referred to in subsection (4), if that subsection applies and paragraph (c) does not apply; or
-- (c) before the date that is 3 months after the time of emigration, if the company is an emigrating company.
-
-(4D) Despite subsections (1B) and (4C)(a), the information required to be provided for a royalty paid to a non-resident person must be provided by 31 May after the end of the tax year.
-
-(5) The Commissioner may vary any of the requirements of this section in relation to any person or class of persons in such cases and to such extent as the Commissioner thinks fit, and where the Commissioner does so this section shall apply as so varied.
-
 <details><summary>Amendment history</summary>
 
-- Section 49: replaced, on 12 December 1995, by section 5(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
-- Section 49 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(1B): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by [section 317(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 49(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(g): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 219(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370293) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 49(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4B): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 219(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370293) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 49(4B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 219(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370293) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 49(4C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4C)(a): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by [section 317(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 49(4C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(4D): inserted, on 1 April 2018, by [section 317(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 49: repealed, on 1 April 2020, by [section 318](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175764) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351552"></a>
 
 #### 50 Statement of payment of RWT
 
-Every person who at any time is required to make a payment of RWT shall, at the time at which the payment was (or, in the case of a failure to make such a required payment, would have been) required to be paid to the Commissioner or within such further time as the Commissioner may allow, deliver to the Commissioner a statement in a form authorised by the Commissioner showing such details in relation to the payment of RWT as the Commissioner may prescribe.
-
-1976 No 65 s 327E(5)
-
 <details><summary>Amendment history</summary>
 
-- Section 50 heading: replaced (with effect on 21 December 2004), on 21 June 2005, by [section 129(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 50 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 50: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 50: amended (with effect on 21 December 2004), on 21 June 2005, by [section 129(b)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 50: repealed, on 1 April 2020, by [section 318](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175764) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351555"></a>
 
 #### 51 RWT withholding reconciliation statements
 
-(1) Subsection (1B) applies when a person withholds (or is required by the RWT rules to withhold, but fails to do so) RWT for resident passive income paid to or derived by another person that is—
-
-- (a) interest; or
-- (b) a dividend treated as interest; or
-- (c) a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies.
-
-(1B) The person must provide to the Commissioner, in the form prescribed by the Commissioner, the information that the Commissioner may require in relation to the RWT by 15 May after the end of the tax year in which the amount is withheld.
-
-(2) The Commissioner may require the following information in relation to RWT withheld:
-
-- (a) the full name, address and tax file number of the person (the **payer**); and
-- (b) the full name and last known address of the recipient unless, after making reasonable inquiries, the payer is unable to obtain those details; and
-- (c) the tax file number of the recipient, if known to the payer; and
-- (d) whether the resident passive income is interest, a dividend treated as interest, or a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies; and
-- (e) the date on which the RWT was withheld, or if more than 1 amount is withheld, the year in which the amounts were withheld; and
-- (f) the amount of resident passive income and the amount of RWT withheld; and
-- (g) if, for an inflation-indexed instrument, the recipient derives an interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM6201310) of the Income Tax Act 2007, a statement to that effect; and
-- (h) further information that the Commissioner considers relevant.
-
-(2A) If the person has paid interest, a dividend treated as interest, or a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate, the Commissioner may require the following information:
-
-- (a) the full name and last known address of the recipient; and
-- (b) the total interest, dividends treated as interest, or dividends to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies that are paid to the recipient; and
-- (c) the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of [section 32E(2)(a) to (c)](#DLM1258114) applies; and
-- (d) further information that the Commissioner considers relevant.
-
-(2B) Information that may be required under subsection (2) or subsection (2A) must be provided in a form approved by the Commissioner.
-
-(3) Where any person is required to provide any information to the Commissioner under subsection (2) or subsection (2A), that person shall provide such information to the Commissioner—
-
-- (a) in any case where the Commissioner has requested such information not less than 20 working days before the date upon which that person is required to furnish a statement under subsection (1), with that statement; or
-- (b) in any other case, within 20 working days of the request from the Commissioner.
-
-(4) Notwithstanding any provisions of this section, where any person in any month of any year—
-
-- (a) ceases to carry on any taxable activity in relation to which that person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) has been required to withhold RWT from payments made to any other person; or
-- (b) ceases to carry on any such business in New Zealand,—
-
-that person shall provide to the Commissioner the information required to be provided by virtue of the application of this section as if the end of that month were the end of that year.
-
-(5) Notwithstanding the provisions of this section, where any person in any month in any year ceases to be a person holding an RWT exemption certificate issued to that person (not being a person who continues to be required to withhold RWT by virtue of making payments in the course of or furtherance of a taxable activity notwithstanding such cessation in holding an RWT exemption certificate), that person shall provide to the Commissioner the information required to be provided by virtue of the application of this section as if the end of that month were the end of the year.
-
-(5B) An emigrating company that is treated under [section FL 2(1)](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders must provide to the Commissioner the information required under this section, as if the time of emigration were the end of a year.
-
-(5C) A company must furnish to the Commissioner the information required under subsection (4), (5), or (5B)—
-
-- (a) on or before the date that is 40 working days after the end of the month referred to in subsection (4), if that subsection applies and paragraphs (b) and (c) do not apply; or
-- (b) on or before the date that is 40 working days after the end of the month referred to in subsection (5), if that subsection applies and paragraph (c) does not apply; or
-- (c) before the date that is 3 months after the time of emigration, if the company is an emigrating company.
-
-(6) The Commissioner may vary any of the requirements of this section in relation to any person or class of persons in such cases and to such extent as the Commissioner thinks fit, and in every such case this section shall apply as so varied.
-
-(7) In this section, a dividend to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies is treated as being interest.
-
-1976 No 65 s 327I
-
 <details><summary>Amendment history</summary>
 
-- Section 51 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1B): amended, on 1 April 2018, by [section 319](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175765) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 51(2): replaced, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(g): replaced, on 30 June 2014, by [section 156](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736242) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 51(2A): inserted, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(2A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2B): inserted, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(3): amended, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(4): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5B): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(7): inserted (with effect on 21 December 2004), on 21 June 2005, by [section 130](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356051) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 51(7): amended, on 2 November 2012, by [section 187](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505217) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 51(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51: repealed, on 1 April 2020, by [section 320](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175766) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351570"></a>
 
 #### 52 Disclosure of interest payments when no requirement to withhold RWT
 
-A person who in a year pays an amount of resident passive income that is interest,—
-
-- (a) for which RWT is not required to be withheld because—
-  - (i) the payment was not made by the person in the course of or furtherance of a taxable activity; or
-  - (ii) [section RE 10](../2007/97-income-tax-act-2007.md#DLM1520220) of the Income Tax Act 2007 applies; and
-- (b) that is allowed as a deduction for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
-- (c) that is paid to a person other than a person who holds an RWT exemption certificate,—
-
-shall, in the return of income that the payer is required under this Act to furnish in relation to that year, provide the Commissioner with the following information in relation to each person (in this section called the **recipient**) to whom such a payment was made in that year:
-
-- (d) the full name and last known address of the recipient; and
-- (e) the total resident passive income, being interest, paid by the payer to the recipient in that tax year; and
-- (f) the tax file number of the recipient; and
-- (g) such further information as the Commissioner may require.
-
-1976 No 65 s 327J(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 52 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 138(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955218) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 52(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 52: repealed, on 1 April 2020, by [section 320](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175766) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351576"></a>
 
 #### 53 Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc
 
-(1) Where, in relation to any year,—
-
-- (a) any person (in this section and [section 27(1)](#DLM350763) called the **exempt person**) holds at any time during that year an RWT exemption certificate; and
-- (b) the exempt person, during that year,—
-  - (i) acquires a financial arrangement from, or disposes of a financial arrangement to, any other person; or
-  - (ii) makes a redemption payment to any other person in respect of a financial arrangement,—
-
-  and that other person was not either—
-
-  - (iii) a party to the financial arrangement; or
-  - (iv) a person holding at the time of acquisition, disposition, or redemption, as the case may be, an RWT exemption certificate; and
-- (c) the financial arrangement is one in relation to which interest is payable, which interest, if derived by the exempt person, would have been subject to RWT had the exempt person not held an RWT exemption certificate; and
-- (d) in the case of a redemption payment, the redemption payment is a payment from which RWT has not been withheld under [section RE 6](../2007/97-income-tax-act-2007.md#DLM1520206) of the Income Tax Act 2007,—
-
-the exempt person shall, in the return of income which that person is required under this Act to furnish in relation to that year, provide the Commissioner with the following information, in relation to each such other person (in this section and [section 27(1)](#DLM350763) called the **non-exempt person**) and each such acquisition, disposition, or redemption payment made during that year:
-
-- (e) the full name and last known address of the non-exempt person:
-- (f) the date of the acquisition, disposition, or redemption:
-- (g) the consideration paid or received by the exempt person in respect of the acquisition, disposition, or redemption, exclusive of any fees:
-- (h) the tax file number (if any) of the non-exempt person:
-- (i) such further information as the Commissioner may prescribe.
-
-(2) For the purposes of subsection (1), except where the Commissioner otherwise requires, the information specified in paragraphs (f) to (i) of that subsection may, with respect to each such non-exempt person and that year, be provided in the form of—
-
-- (a) summary totals in relation to all such acquisitions:
-- (b) summary totals in relation to all such dispositions:
-- (c) summary totals in relation to all such redemptions.
-
-(3) Where any exempt person is not required under this Act to furnish a return of income in relation to any tax year during which is made an acquisition or disposition to which subsection (1) applies, that exempt person shall furnish to the Commissioner the information described in subsection (1) in such form as the Commissioner may prescribe and within 2 months after the end of that tax year.
-
-1976 No 65 s 327ZB
-
 <details><summary>Amendment history</summary>
 
-- Section 53(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 53(1)(b)(iii): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 69(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28943) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 53(1)(b)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 53(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 53(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 53(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 53: repealed, on 1 April 2020, by [section 320](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175766) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351582"></a>
 
 #### 54 Information in relation to recipients of resident passive income
 
-(1) Any person (in this section called the **payer**) who in any year is required to withhold RWT for an amount of resident passive income paid to or derived (as applicable) by any other person (in this section called the **recipient**) shall in such form and at such time as the Commissioner may require, provide the Commissioner with the following information in relation to each recipient:
-
-- (a) the full name and last known address of the recipient:
-- (b) the total resident passive income of the recipient in the tax year for which RWT was required to be withheld by the payer:
-- (c) the tax file number (if any) of the recipient:
-- (d) such further information as the Commissioner may require.
-
-(2) The Commissioner may exempt any person or persons from any or all of the requirements to furnish information to the Commissioner under this section, and in the case of any such exemption this section shall apply subject to that exemption.
-
-1976 No 65 s 327ZD
-
 <details><summary>Amendment history</summary>
 
-- Section 54 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 54(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 54(1)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 54: repealed, on 1 April 2020, by [section 320](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175766) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6890193"></a>
 
@@ -8365,12 +8591,18 @@ the exempt person shall, in the return of income which that person is required u
 
 Where any person at any time—
 
-- (a) is required in accordance with [section 52](#DLM351570) or [section 53](#DLM351576) or [section 54](#DLM351582) to provide the Commissioner with any other person's tax file number; and
+- (a) is required under the reporting requirements in [sections 25F to 25I](#LMS336629) and [25N](#LMS336637) to provide the Commissioner with any other person's tax file number; and
 - (b) having made reasonable efforts to obtain that tax file number, is unable to do so,—
 
 that person shall, notwithstanding any other provision of the RWT rules, be relieved from that obligation to provide the Commissioner with that tax file number.
 
 1976 No 65 s 327Y
+
+<details><summary>Amendment history</summary>
+
+- Section 55(a): amended, on 1 April 2020, by [section 322](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175767) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="LMS32636"></a>
 
@@ -8423,12 +8655,12 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 
 (3) For the purposes of subsection (2) and the payment of the dividend, the company must provide to the Commissioner information in relation to the dividend in—
 
-- (a) its dividend statement under [section 67](#DLM351841) if it is an ICA company; or
+- (a) its dividend statement under [section 25G](#LMS336630) if it is an ICA company; or
 - (b) if paragraph (a) does not apply, a form approved by the Commissioner, containing the information set out in [section 67(a) to (c) and (f)](#DLM351841) and filed no later than 31 May after the end of the tax year.
 
 (4) The Maori authority making the distribution and withholding the amount of tax under [section RA 6(1)](../2007/97-income-tax-act-2007.md#DLM1519737) of the Income Tax Act 2007 must provide to the Commissioner information in relation to the amount of tax in its annual Maori authority credit account return.
 
-(5) For the purposes of subsection (4) and the making of the distribution, the Maori authority must provide to the Commissioner information in relation to the distribution in the distribution statement prepared under [section 68B](#DLM351852).
+(5) For the purposes of subsection (4) and the making of the distribution, the Maori authority must provide to the Commissioner information in relation to the distribution in the distribution statement prepared under [section 25I](#LMS336632).
 
 2004 No 35 [ss NF 8(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -8438,6 +8670,8 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 - Section 56B: renumbered, on 1 April 2019, by [section 281(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175704) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 56B(1): replaced, on 1 April 2017, by [section 306(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832864) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 56B(2): replaced, on 1 April 2017, by [section 306(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832864) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 56B(3)(a): amended, on 1 April 2020, by [section 281(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175704) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 56B(5): amended, on 1 April 2020, by [section 281(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175704) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -8447,25 +8681,29 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 
 (1) Every year a Maori authority must furnish a return in the prescribed form that is a complete statement of the Maori authority's taxable income for the preceding year.
 
+(1B) [Section 25I](#LMS336632) sets out how and when investment income information for a Maori authority distribution must be delivered to the Commissioner.
+
 (2) The return must be furnished to the Commissioner on or before the date by which returns of income are required under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 57: replaced, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 97(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186711) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 57(1B): inserted, on 1 April 2020, by [section 324](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175770) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM351593"></a>
 
-#### 57B Return requirements for multi-rate PIEs
+#### 57B Requirements for multi-rate PIEs
 
-(1) This section sets out the return requirements for a multi-rate PIE or a proxy for an investor in the PIE.
+(1) This section sets out the responsibilities for a multi-rate PIE or a proxy for an investor in the PIE. [Sections 25J](#LMS336633) and [25K](#LMS336634) set out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
 
 (2) The responsibilities for each period are—
 
-- (a) to file a return in the prescribed form showing—
-  - (i) the amount of the tax liability of the entity for the period; and
-  - (ii) further information that the Commissioner considers relevant; and
+- (a) to file a return in the prescribed form—
+  - (i) showing the amount of the tax liability of the entity for the period; and
+  - (ii) providing the investment income information required under [sections 25J](#LMS336633) and [25K](#LMS336634), as applicable; and
+  - (iii) providing further information that the Commissioner considers relevant; and
 - (b) to pay an amount of tax equal to the PIE’s tax liability for the investor for the period.
 
 (3) If the PIE does not calculate and pay its tax liability using the exit calculation or provisional tax calculation option in [section HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) or [HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 for a tax year, the PIE must carry out their responsibilities for a calculation period in the tax year by the end of the month that follows the month in which the calculation period ends.
@@ -8486,28 +8724,19 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 - (a) the end of the month that follows the month in which the period ends:
 - (b) 15 January after the end of the period, if the period ends in November.
 
-(7) For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
+(7) *\[Repealed\]*
 
-- (a) by the 15 May after the end of the tax year if—
-  - (i) the PIE has a corresponding income year that does not end after the end of the tax year; and
-  - (ii) the PIE is not a superannuation fund or retirement savings scheme; and
-  - (iii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-- (ab) by the 30 June after the end of the tax year if—
-  - (i) the PIE has a corresponding income year that does not end after the end of the tax year; and
-  - (ii) the PIE is a superannuation fund or retirement savings scheme; and
-  - (iii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-- (b) by the end of the second month after that in which the PIE’s corresponding income year ends, if—
-  - (i) the PIE has a corresponding income year that ends after the end of the tax year; and
-  - (ii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-- (c) by the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
+(8) The Commissioner must prescribe 1 or more electronic forms and means of electronic communication in which or by which a return must be provided under this section. The Commissioner may specify conditions relating to the format, either general or in a particular case.
 
 <details><summary>Amendment history</summary>
 
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 57(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 57B(7)(a): replaced, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 57B(7)(a): amended, on 1 April 2018 (applying for the 2018–19 and later tax years), by [section 325(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 57B(7)(ab): inserted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B heading: amended, on 1 April 2020, by [section 325(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(1): replaced, on 1 April 2020, by [section 325(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(2)(a): replaced, on 1 April 2020, by [section 325(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 57B(7): repealed, on 1 April 2020, by [section 325(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(8): inserted, on 1 April 2020, by [section 325(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -8724,7 +8953,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 
 (1B) A resident foreign trustee of a foreign trust who makes the disclosure required by [section 59B](#DLM351802) is exempt from the requirements of subsection (1).
 
-(1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 57B(7)](#DLM351593).
+(1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 25J](#LMS336633) or [25K](#LMS336634), as applicable.
 
 (2) The Commissioner may exempt any person or class of persons from the requirements of subsection (1) where, in the opinion of the Commissioner, disclosure by that person or class or classes of persons is not necessary for the administration of the international tax rules.
 
@@ -8741,6 +8970,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by [section 222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 61(1C): amended, on 1 April 2020, by [section 326](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175772) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -8861,33 +9091,13 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 67 Company dividend statement when ICA company declares dividend
 
-(1) An ICA company that declares any dividend shall, at the time it declares the dividend, complete and retain a company dividend statement in a form approved by the Commissioner showing—
-
-- (a) the number of shares in respect of which the dividend is declared or, in the case of a dividend that is a bonus issue, the number of shares included in the bonus issue:
-- (b) the date the dividend is declared and the date of payment of the dividend:
-- (c) the total amount paid as dividends in respect of the shares or, in the case of a dividend that is a bonus issue, the amount of the bonus issue as determined in accordance with [section CD 7](../2007/97-income-tax-act-2007.md#DLM1512556) or [CD 8](../2007/97-income-tax-act-2007.md#DLM1512558) of the Income Tax Act 2007:
-- (d) the total amount of the imputation credits attached in respect of the dividend (which amount shall be shown as a nil amount where no credits are attached):
-- (e) the imputation ratio of the dividend:
-- (eb) if the dividend was paid in Australian currency by an Australian ICA company, the exchange rate between the New Zealand dollar and the Australian dollar that was used to calculate the imputation ratio:
-- (f) such further information as may be required by the Commissioner.
-
-(2) Every company to which this section applies shall, not later than the time allowed in accordance with [section 37](#DLM351161) for the furnishing of a return of income in respect of an income year, furnish to the Commissioner any company dividend statement required to be completed in the tax year.
-
-1976 No 65 s 394H
-
 <details><summary>Amendment history</summary>
 
-- Section 67 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(1)(eb): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 111](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232679) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 67(1)(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(2): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 226(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370401) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 67(2): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 226(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370401) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 67(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 67: repealed, on 1 April 2020, by [section 328](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175775) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351848"></a>
 
@@ -8917,23 +9127,13 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 68B Distribution statement required when Maori authority makes distribution
 
-(1) A Maori authority that makes a distribution to a member must, at the time it makes the distribution, complete and retain a distribution statement that contains the following:
-
-- (a) the date on which the distribution is made:
-- (b) the total amount of distributions made:
-- (c) the total amount of Maori authority credits attached to the distributions (to be shown as a nil amount if Maori authority credits are not attached):
-- (d) the Maori authority credit ratio of the distribution:
-- (e) such further information as the Commissioner may require.
-
-(2) A Maori authority must, no later than the time allowed by [section 37](#DLM351161) for furnishing a return of income for a tax year, furnish to the Commissioner the distribution statement for the imputation year that corresponds with the tax year.
-
 <details><summary>Amendment history</summary>
 
-- Section 68B: inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 98(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186713) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 68B(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 68B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 68B: repealed, on 1 April 2020, by [section 329](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175777) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351856"></a>
 
@@ -8979,76 +9179,83 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 <a id="LMS200910"></a>
 
-#### 68CB Research and development tax credits: general approval 2019–20 income year pilot
+#### 68CB Research and development tax credits: general approval
 
-(1) This section applies in accordance with [section LY 3(1)(d)](../2007/97-income-tax-act-2007.md#LMS199236) of the Income Tax Act 2007, for the purpose of instituting an in-year approval pilot for a representative group of taxpayers for the 2019–20 income year. For a taxpayer to be part of the in-year approval pilot, the taxpayer and the Commissioner must agree that they are part of it.
-
-(2) A person’s research and development activities are approved for the income year, if the Commissioner approves the activities, as provided by subsections (3) to (7), and—
+(1) For the purposes of [section LY 3(1)(d)](../2007/97-income-tax-act-2007.md#LMS199236) of the Income Tax Act 2007, a person’s research and development activities are approved for the income year, if the Commissioner approves the activities, as provided by subsections (2) to (7), and—
 
 - (a) the person’s application for approval does not contain a material omission or misrepresentation; and
 - (b) the person complies with any conditions in the Commissioner’s approval; and
-- (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of that Act and any associated provisions.
+- (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of that Act and any associated provisions; and
+- (d) if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
 
-(3) The Commissioner may, in accordance with this section, approve a person’s research and development activities for the 2019–20 income year, if the person makes an application in accordance with subsection (4) on or before the date prescribed by the Commissioner for the purpose of the pilot approval scheme.
+(2) The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the **first income year**) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year.
 
-(4) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
+(3) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
 - (a) the activities the person wants the Commissioner to approve; and
-- (b) any other information required by the Commissioner.
+- (b) the income years for which approval is sought; and
+- (c) any other information required by the Commissioner.
 
-(5) The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
+(4) The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
-(6) If the Commissioner approves a person’s activities for the income year, the Commissioner must notify the person what activities of the person the Commissioner approves of as core research and development activities or supporting research and development activities, and any conditions upon which the approval is made.
+(5) If the Commissioner approves a person’s activities for an income year, the Commissioner must notify the person what activities of the person the Commissioner approves of as core research and development activities or supporting research and development activities, for which income years, and any conditions upon which the approval is made.
 
-(7) The Commissioner must notify the person of the intention to decline the application before the application is declined.
+(6) The Commissioner must notify the person of the intention to decline the application before the application is declined.
+
+(7) The Commissioner may vary an approval, upon application, if the variation application meets the requirements in subsection (1)(a), the variation applied for meets the requirements of subsection (4), and the application is made on or before the 7th day of the 2nd month after the end of the relevant income year. If the Commissioner accepts the variation, then the Commissioner must notify the person in accordance with subsection (5).
 
 (8) The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 68CB: inserted, on 1 April 2019, by [section 30](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110348) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 68CB(8): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 205(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254812) (and see [section 205(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254812) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 68CB: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(8): inserted, on 1 April 2020, by [section 206(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) (and see [section 206(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
 <a id="LMS200911"></a>
 
-#### 68CC Research and development tax credits: greater than $2 million approval 2019–20 income year pilot
+#### 68CC Research and development tax credits: greater than $2 million approval
 
-(1) This section applies in accordance with [section LY 3(1)(d)](../2007/97-income-tax-act-2007.md#LMS199236) of the Income Tax Act 2007, for the purpose of instituting an in-year approval pilot for a representative group of taxpayers for the 2019–20 income year. For a taxpayer to be part of the in-year approval pilot, the taxpayer and the Commissioner must agree that they are part of it.
-
-(2) This section applies ignoring, for purposes of this subsection only, [sections HB 1](../2007/97-income-tax-act-2007.md#DLM3676672) and [HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007 (which relate to entity transparency) and substituting as the relevant person the person’s partnership or look-through company, if a person chooses to apply this section, and—
+(1) This section applies ignoring, for purposes of this subsection only, [sections HB 1](../2007/97-income-tax-act-2007.md#DLM3676672) and [HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007 (which relate to entity transparency) and substituting as the relevant person the person’s partnership or look-through company, if a person chooses to apply this section, and—
 
 - (a) has, or reasonably estimates that the person, together with any joint venture of which the person is a member, will have eligible research and development expenditure greater than $2 million for an income year; or
-- (b) is a member of a group of companies that has, or reasonably estimates that they will have, eligible research and development expenditure greater than $2 million for an income year.
+- (b) is a member of a group of companies that has or reasonably estimates that they will have eligible research and development expenditure greater than $2 million for an income year.
 
-(3) A person is approved for the income year to the extent to which the Commissioner approves the person’s criteria and methodologies, as provided by subsections (4) to (8), and—
+(2) For the purposes of [section LY 3(1)(d)](../2007/97-income-tax-act-2007.md#LMS199236) of that Act, a person is approved for the income year to the extent to which—
 
-- (a) the person’s application for approval does not contain a material omission or misrepresentation; and
-- (b) the person complies with any conditions in the Commissioner’s approval; and
-- (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and any associated provisions.
+- (a) *\[Repealed\]*
+- (b) the Commissioner approves the person’s criteria and methodologies, as provided by subsections (3) to (8), and—
+  - (i) the person’s application for approval does not contain a material omission or misrepresentation; and
+  - (ii) the person complies with any conditions in the Commissioner’s approval; and
+  - (iii) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and any associated provisions; and
+  - (iv) has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* [sections 33E](#LMS200698) and [124ZI](#LMS337356)).
 
-(4) The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for the 2019–20 income year, if the person makes an application in accordance with subsection (5) on or before the date prescribed by the Commissioner for the purposes of the pilot.
+(3) The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the **first income year**) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the 7th day of the 2nd month after the end of the first income year.
 
-(5) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
+(4) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
 - (a) the criteria and methodologies the person wants the Commissioner to approve; and
-- (b) any other information required by the Commissioner.
+- (b) the income years for which approval of a criterion or methodology is sought; and
+- (c) any other information required by the Commissioner.
 
-(6) The Commissioner may approve—
+(5) The Commissioner may approve—
 
 - (a) appropriate criteria and methodologies for determining whether an activity is a core research and development activity, a supporting research and development activity, or not a research and development activity at all:
 - (b) appropriate criteria and methodologies for determining whether an amount of expenditure or loss is or is not an amount of eligible research and development expenditure.
 
-(7) If the Commissioner approves a person’s criteria and methodologies for the income year, the Commissioner must notify to the person those criteria and methodologies of the person that the Commissioner approves of, and any conditions upon which the approval is made.
+(6) If the Commissioner approves a person’s criteria and methodologies for an income year, the Commissioner must notify to the person those criteria and methodologies of the person that the Commissioner approves of, for which income years, and any conditions upon which the approval is made.
 
-(8) The Commissioner must notify the person of the intention to decline the application before the application is declined.
+(7) The Commissioner must notify the person of the intention to decline the application before the application is declined.
 
-(9) The Commissioner may revoke an approval, with effect from the beginning of the income year in which the revocation is made, if the Commissioner considers that the person has classified an activity, or an expenditure or loss, in such a way so as to defeat the purpose and application of [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007.
+(8) The Commissioner may vary an approval, upon application, if the variation application meets the requirements in subsection (2)(b), the variation applied for meets the requirements of subsection (5), and the application is made on or before the 7th day of the 2nd month after the end of the relevant income year. If the Commissioner accepts the variation, then the Commissioner must notify the person in accordance with subsection (6).
+
+(9) The Commissioner may revoke an approval, with effect from the beginning of the income year in which the revocation is made, if the Commissioner considers that the person has classified an activity, or an expenditure or loss in such a way so as to defeat the purpose and application of [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 68CC: inserted, on 1 April 2019, by [section 30](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110348) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CC: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CC(2)(a): repealed, on 1 April 2020, by [section 207(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) (and see [section 207(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -9492,7 +9699,7 @@ A taxpayer must provide to the Commissioner, as soon as possible, all relevant i
 
 #### 78D Evidential requirements for tax credits
 
-A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) or [subparts LE](../2007/97-income-tax-act-2007.md#DLM1518025) or [LO](../2007/97-income-tax-act-2007.md#DLM1518260) of the Income Tax Act 2007, must provide the Commissioner with sufficient evidence of the credit, including, as applicable—
+A taxpayer who has not provided their investment income payer with their tax file number and who has a tax credit under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) or [subparts LE](../2007/97-income-tax-act-2007.md#DLM1518025) or [LO](../2007/97-income-tax-act-2007.md#DLM1518260) of the Income Tax Act 2007, must provide the Commissioner with sufficient evidence of the credit, including, as applicable—
 
 - (a) for an imputation credit, a shareholder dividend statement:
 - (b) *\[Repealed\]*
@@ -9505,6 +9712,7 @@ A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2
 <details><summary>Amendment history</summary>
 
 - Section 78D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 78D: amended, on 1 April 2020, by [section 208](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217884) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 78D: amended, on 1 April 2017, by [section 322(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832881) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 78D(b): repealed, on 1 April 2017, by [section 322(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832881) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -10082,13 +10290,14 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 (1) This section applies when—
 
 - (a) the Commissioner pays a person a tax credit by instalment under [section MF 1](../2007/97-income-tax-act-2007.md#DLM1518577) of the Income Tax Act 2007 in a tax year; and
-- (b) in paying a tax credit by instalment in an earlier tax year, the Commissioner has overpaid the tax credit as described in [section MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of that Act.
+- (b) in paying a tax credit by instalment in an earlier tax year, the Commissioner or the chief executive of the administering department has overpaid the tax credit as described in [section MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of that Act.
 
 (2) The Commissioner may use the amount of an instalment payable to the person to satisfy an amount added under [section MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of that Act to the tax payable by the person for the earlier tax year.
 
 <details><summary>Amendment history</summary>
 
 - Section 80KLB: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 636(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178945) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KLB(1)(b): amended, on 1 April 2020, by [section 209(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260606) (and see [section 209(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260606) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -12870,14 +13079,14 @@ In this Part—
 
 (1B) The Commissioner may make a binding ruling on how the record-keeping requirements of this Act apply. The provisions are—
 
-- (a) [section 15M](#DLM1253864):
+- (a) *\[Repealed\]*
 - (b) [section 17G](#LMS181090):
 - (c) [section 22](#DLM350462):
 - (d) [section 22AA](#LMS191640):
-- (e) section 22AAB:
+- (e) [section 22AAB](#LMS336533):
 - (f) [section 22A](#DLM350707):
 - (g) [section 22B](#DLM350712):
-- (h) [section 26](#DLM350752):
+- (h) *\[Repealed\]*
 - (i) [section 32](#DLM350796):
 - (j) [section 87](#DLM353116):
 - (k) [section 152](#DLM356959).
@@ -12918,6 +13127,8 @@ In this Part—
 - Section 91C(1)(f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1B): replaced, on 1 April 2019, by [section 54(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)(a): repealed, on 1 April 2020, by [section 54(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)(h): repealed, on 1 April 2020, by [section 54(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -15696,7 +15907,8 @@ Nothing in this Part applies to—
 - (e) for tax paid, being a deposit to a tax pooling account in accordance with [sections RP 17 to RP 21](../2007/97-income-tax-act-2007.md#DLM1520536) of the Income Tax Act 2007, means the date on which the deposit is made, unless the Commissioner refunds the deposit as required by [section RP 18(5)](../2007/97-income-tax-act-2007.md#DLM1520539) of that Act, in which case there is not a date on which interest starts:
 - (f) for unpaid tax, being terminal tax for the tax year in which a taxpayer dies, the due date for the deceased person's terminal tax, if—
   - (i) each instalment of provisional tax payable by the deceased person for that tax year is paid by the due date under [section RC 6](../2007/97-income-tax-act-2007.md#DLM1519812) for the instalment; and
-  - (ii) the terminal tax payable by the deceased person for that tax year is paid by the due date under [section RA 13](../2007/97-income-tax-act-2007.md#DLM1519757) for the terminal tax
+  - (ii) the terminal tax payable by the deceased person for that tax year is paid by the due date under [section RA 13](../2007/97-income-tax-act-2007.md#DLM1519757) for the terminal tax:
+- (g) for unpaid tax, being terminal tax for which a taxpayer has a new due date for payment of the tax because [section 142AC](#LMS337552) applies, means the day after the date fixed by the Commissioner under [section 142AB(2)](#LMS38192) for the payment of the tax
 
 **interest paid to a taxpayer** means interest credited to, or dealt with in the interests of or on behalf of, the taxpayer; and **interest paid** and **paid** have corresponding meanings
 
@@ -15756,6 +15968,7 @@ Nothing in this Part applies to—
 - Section 120C(1) **date interest starts** paragraph (f): replaced (with effect on 21 June 2005), on 18 December 2006, by [section 195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120C(1) **date interest starts** paragraph (f)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) **date interest starts** paragraph (g): inserted, on 1 April 2020, by [section 220(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) (and see [section 220(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120C(1) **interest period** paragraph (b)(ii): amended, on 7 October 1998, by [section 31(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 120C(1) **interest period** paragraph (b)(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by [section 145(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) **tax paid**: replaced, on 6 October 2009, by [section 662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -16267,6 +16480,8 @@ Despite a provisional taxpayer underpaying an instalment by $20 or less, the pro
 
 (2) If a taxpayer makes a payment, the Commissioner must apply the payment towards the provisional tax that is due on the earliest instalment date on which there is an unpaid amount, and then in order from earliest to latest.
 
+(2B) For the purposes of this section, **provisional tax** includes late payment penalties charged in relation to the provisional tax.
+
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -16275,6 +16490,7 @@ Despite a provisional taxpayer underpaying an instalment by $20 or less, the pro
 - Section 120L(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 244(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370430) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120L(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120L(2): replaced (with effect on 1 April 2018), on 23 March 2020, by [section 224(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) (and see [section 224(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120L(2B): inserted, on 1 April 2020, by [section 224(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) (and see [section 224(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120L(3): repealed (with effect on 1 April 2018), on 23 March 2020, by [section 224(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) (and see [section 224(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217893) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
@@ -16986,11 +17202,11 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 
 <a id="DLM2459370"></a>
 
-#### 124H PAYE intermediaries and listed PAYE intermediaries
+#### 124H PAYE intermediaries
 
 (1) A person who meets the requirements of [section 124K](#DLM1253854) may apply under [section 124I](#DLM2459371) to the Commissioner for approval to become a PAYE intermediary.
 
-(2) A PAYE intermediary may apply under [section 15G](#DLM1247636) to the Commissioner to become a listed PAYE intermediary. To make an application, the PAYE intermediary must meet, on a continuing basis, the requirements for a PAYE intermediary.
+(2) *\[Repealed\]*
 
 2004 No 35 [ss NBA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -16998,7 +17214,9 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 
 - Section 124H: inserted, as section 15C (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 124H: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124H heading: replaced, on 1 April 2020, by [section 85(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55427) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 124H(1): amended, on 18 March 2019, by [section 85(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55427) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124H(2): repealed, on 1 April 2020, by [section 85(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55427) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -17090,71 +17308,37 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 
 #### 124L Application for approval as listed PAYE intermediary
 
-(1) In order to become a listed PAYE intermediary, a PAYE intermediary must—
-
-- (a) meet the requirements of [section 124I](#DLM2459371); and
-- (b) have completed and filed the returns of income required from them; and
-- (c) have paid the required amounts of tax due from them.
-
-(2) A PAYE intermediary is a listed PAYE intermediary only for a period that is no more than the period for which they have been approved as a PAYE intermediary.
-
-(3) On approval of an application under this section and before acting as a listed PAYE intermediary for an employer, the listed PAYE intermediary must inform an employer who contracts their services as a listed PAYE intermediary that the Commissioner does not guarantee payment by the intermediary to an employee of the employer, or the performance of a service provided by them.
-
-(4) The Commissioner may approve a PAYE intermediary as a listed PAYE intermediary for a set period.
-
-2004 No 35 [s NBB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 124L: replaced, as section 15G (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 124L: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 124L(1)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124L: repealed, on 1 April 2020, by [section 86](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55428) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1253857"></a>
 
 #### 124M Grounds for revocation of listing
 
-The Commissioner may revoke the listing of a listed PAYE intermediary if—
-
-- (a) an approval of the person as a PAYE intermediary is revoked:
-- (b) the person no longer meets the requirements of [section 124K](#DLM1253854):
-- (c) the person does not provide a subsidy claim form by the date and in the format required by the Commissioner:
-- (d) the person does not comply with an obligation of a listed PAYE intermediary:
-- (e) the Commissioner considers revocation is necessary in order to protect the integrity of the tax system.
-
-2004 No 35 [s NBB 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 124M: replaced, as section 15H (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 124M: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 124M(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124M: repealed, on 1 April 2020, by [section 86](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55428) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1247634"></a>
 
 #### 124N Procedure for revocation of listing
 
-(1) The Commissioner must notify a listed PAYE intermediary of an intended revocation under [section 124M](#DLM1253857), and must provide reasons for the intended revocation.
-
-(2) If the listed PAYE intermediary who is notified by the Commissioner under subsection (1) does not resolve the matters set out in the notice to the satisfaction of the Commissioner within 30 days of the date on which they are notified, the Commissioner may give 14 days' notice of revocation.
-
-(3) At the end of the 14-day notice period under subsection (2), the listing of the listed PAYE intermediary is revoked.
-
-(4) A decision by the Commissioner under this section is not open to challenge under [Part 8A](#DLM355922).
-
-2004 No 35 [s NBB 4(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 124N: replaced, as section 15I (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 124N: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 124N(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124N: repealed, on 1 April 2020, by [section 86](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55428) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1247638"></a>
 
@@ -17222,22 +17406,13 @@ The PAYE intermediary may provide the amended employment income information rela
 
 #### 124R Subsidy claim forms
 
-(1) A listed PAYE intermediary must file a subsidy claim form within 1 month of the date of filing an employer monthly schedule to which the form relates.
-
-(2) The Commissioner may amend the details in a subsidy claim form to correct an error. The amendment must be made within 2 years of receiving the form.
-
-(3) For the purposes of subsection (2), the Commissioner must give the listed PAYE intermediary 14 days' notice of a proposed amendment.
-
-(4) For the purposes of [section 22](#DLM350462), a listed PAYE intermediary must keep the necessary records to verify the information in a subsidy claim form.
-
-2004 No 35 [ss NBB 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 5(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 124R: replaced, as section 15M (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 124R: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124R: repealed, on 1 April 2020, by [section 88](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55430) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Tax pooling intermediaries
 
@@ -17618,6 +17793,46 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 - Section 124ZH(4)(b): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)(c): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)(d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS337356"></a>
+
+#### 124ZI Certificates for research and development
+
+(1) For the purposes of [section 68CC](#LMS200911), a **research and development certificate** is a certificate, in the form prescribed by the Commissioner, in relation to a person’s research and development tax credit for an income year given to the person by another person who is an accepted research and development certifier that is not associated with the person.
+
+(2) For the purposes of this section, an **accepted research and development certifier** means any person that the Commissioner has approved as an accepted research and development certifier, if the person makes a statutory declaration of the following matters and gives it to the Commissioner, namely a declaration—
+
+- (a) that the person is competent in applying appropriate accounting and legal standards in relation to research and development tax credits; and
+- (b) declaring any other matters required by the Commissioner to be declared for the purposes of assuring the Commissioner that the person has the legal, accounting, and scientific or technical expertise to complete a research and development certificate.
+
+(3) A person may request approval as an accepted research and development certifier by providing information to the Commissioner in the prescribed form. They may also surrender approval.
+
+(4) The Commissioner must not approve a person whose approval—
+
+- (a) would adversely affect the integrity of the tax system:
+- (b) the Commissioner has revoked under subsection (7) in the last 2 years:
+- (c) was surrendered by the person in the last 2 years in anticipation of a revocation.
+
+(5) If the Commissioner approves a person, the Commissioner must notify the person, and publish the approval in a publication chosen by the Commissioner. The approval starts from the date that the person requests approval.
+
+(6) The Commissioner may, at the Commissioner’s discretion, revoke approval as an accepted research and development certifier. If the Commissioner revokes a person’s approval, the Commissioner must notify the person, and publish the revocation in a publication chosen by the Commissioner. The revocation starts from the date that the revocation is published.
+
+(7) The Commissioner must revoke a person’s approval if—
+
+- (a) the person is liable for a promoter penalty under [section 141EB](#DLM356477):
+- (b) the person has given a research and development certificate to another person who has, in the 2 years before the income year,—
+  - (i) been liable to a shortfall penalty under [section 141D](#DLM356459) or [141E](#DLM356469) in relation to research and development tax credits:
+  - (ii) entered into a tax avoidance arrangement in relation to research and development tax credits:
+- (c) the person’s approval would adversely affect the integrity of the tax system.
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZI: inserted, on 1 April 2020, by [section 44](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110366) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 124ZI(4): replaced, on 1 April 2020, by [section 228(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZI(7)(b): replaced, on 1 April 2020, by [section 228(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZI(7)(c): inserted, on 1 April 2020, by [section 228(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -18282,7 +18497,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
   - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 18K](#DLM353134), [33](#DLM351027), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
-  - (iv) any of sections [17F](#LMS181087), [17G](#LMS181090), [18I](#LMS181159), [21B to 23](#DLM5966518), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [68CB](#LMS200910), [68CC](#LMS200911), and [68CD](#LMS200912), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii) and (3)](#DLM353314), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [124ZH](#LMS200914), [Part 7B](#LMS184701), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
+  - (iv) any of sections [17F](#LMS181087), [17G](#LMS181090), [18I](#LMS181159), [21B to 23](#DLM5966518), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [68CB](#LMS200910), [68CC](#LMS200911), and [68CD](#LMS200912), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii) and (3)](#DLM353314), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [124ZH](#LMS200914), [124ZI](#LMS337356), [Part 7B](#LMS184701), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
 
@@ -18306,6 +18521,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Section 138E(1)(e)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)(e)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 87(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 138E(1)(e)(iv): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 225(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138E(1)(e)(iv): amended, on 1 April 2020, by [section 46(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110370) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 138E(1)(e)(iv): amended (with effect on 1 April 2019), on 23 March 2020, by [section 229(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217895) (and see [section 229(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217895) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 138E(1)(e)(iv): amended, on 1 April 2019, by [section 35](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110355) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 138E(1)(e)(iv): amended, on 1 April 2019, by [section 93(2)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55435) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -18799,6 +19015,7 @@ The purposes of this Part are—
 (1) This section applies to—
 
 - (a) an employer who must comply, in a prescribed electronic format, with [section 23E](#LMS191839); and
+- (aba) a person who is required to provide investment income information to the Commissioner under [sections 25F to 25M](#LMS336629) and [25N](#LMS336637); and
 - (ab) a portfolio investment entity; and
 - (ac) a portfolio investor proxy; and
 - (ad) a registered person; and
@@ -18812,11 +19029,19 @@ The purposes of this Part are—
 
 (5) For GST purposes, the non-electronic filing penalty is $250.
 
+(6) For investment income information, the non-electronic filing penalty is $250.
+
+(7) Despite subsection (2), a person is not liable to pay a non-electronic filing penalty if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed. However, the Commissioner’s discretion may be exercised only if—
+
+- (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
+- (b) the taxpayer’s non-compliance is not serious or unreasonable.
+
 <details><summary>Amendment history</summary>
 
 - Section 139AA: inserted, on 7 October 1998 (applying to employer monthly schedules required to be furnished on and after 1 April 1999), by [section 33(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431983) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 139AA(1): replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 120(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 139AA(1)(a): amended, on 1 April 2019, by [section 353(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139AA(1)(aba): inserted, on 1 April 2020, by [section 353(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(1)(ab): inserted, on 1 October 2007, by [section 199(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 139AA(1)(ac): inserted (with effect on 1 October 2007), on 24 February 2016, by [section 265](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391996) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 139AA(1)(ad): inserted, on 29 March 2018, by [section 353(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -18825,6 +19050,8 @@ The purposes of this Part are—
 - Section 139AA(3): amended, on 1 April 2019, by [section 353(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(4): replaced, on 1 April 2019, by [section 353(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(5): inserted, on 29 March 2018, by [section 353(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139AA(6): inserted, on 1 April 2020, by [section 353(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139AA(7): inserted, on 1 April 2020, by [section 353(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -20229,6 +20456,28 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 </details>
 
+<a id="LMS337552"></a>
+
+#### 142AC New due date for payment of terminal tax by certain individuals
+
+(1) This section applies when—
+
+- (a) an individual (**person A**) has, or reasonably expects that they may have, for a period or periods in a tax year, whether the period or periods consist of some or all of the days in the tax year,—
+  - (i) a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
+  - (ii) an entitlement to a tax credit under the family scheme; and
+- (b) person A has met their obligations, if any, under [sections 22F(1)](#LMS191592) and [41](#DLM351186) for the tax year within the time allowed; and
+- (c) person A’s pre-populated account for the tax year cannot be finalised under [section 22H](#LMS191594) until the Commissioner receives information from another individual who is or was the spouse, civil union partner, or de facto partner of person A; and
+- (d) person A’s pre-populated account for the tax year is finalised under [section 22H](#LMS191594) on or after the 30th day before their terminal tax date for the tax year; and
+- (e) person A has terminal tax due for the tax year.
+
+(2) The assessment that person A would be treated as having made under [section 22I(1)](#LMS191595) in the absence of this section is treated, for the purposes of [section 142AB](#LMS38192), as if it were a new assessment of tax for person A made by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AC: inserted, on 1 April 2020, by [section 233(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264845) (and see [section 233(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264845) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM356668"></a>
 
 #### 142B Due date for shortfall penalties
@@ -20326,11 +20575,13 @@ Deferrable tax is due and payable on the day which is the 30th day after the las
 A non-electronic filing penalty under [section 139AA](#DLM356131) is due and payable,—
 
 - (a) for employment income information, 30 days after the end of the month in which the employer is required to provide to the Commissioner the information in the prescribed electronic form or by means of the prescribed electronic communication:
-- (b) for GST purposes, 30 days after the end of the month in which the registered person is required to provide to the Commissioner the GST information in the prescribed electronic form or by means of the prescribed electronic communication.
+- (b) for GST purposes, 30 days after the end of the month in which the registered person is required to provide to the Commissioner the GST information in the prescribed electronic form or by means of the prescribed electronic communication:
+- (c) for investment income information, 30 days after the end of the month in which the payer of investment income is required to provide to the Commissioner the information in the prescribed electronic form or by means of the prescribed electronic communication.
 
 <details><summary>Amendment history</summary>
 
 - Section 142G: replaced, on 1 April 2019, by [section 360(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175806) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142G(c): inserted, on 1 April 2020, by [section 360(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175806) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -23449,8 +23700,8 @@ The Governor-General may, by Order in Council, specify the date from which a typ
 - (c) by way of interest under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (d) *\[Repealed\]*
 - (e) by way of credits of tax under the family scheme; or
-- (f) in accordance with [section RM 8](../2007/97-income-tax-act-2007.md#DLM1520428) of that Act; or
-- (g) in accordance with [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of that Act—
+- (f) in accordance with [section RM 8](../2007/97-income-tax-act-2007.md#DLM1520428) of that Act—
+- (g) *\[Repealed\]*
 
 shall be paid out of a Crown Bank Account without further appropriation than this section.
 
@@ -23468,9 +23719,9 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185(1)(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by [section 270(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392001) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)(d): repealed, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(e): amended, on 1 July 2018, by [section 40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512390) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 185(1)(f): amended, on 1 April 2020, by [section 368(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175812) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 185(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 185(1)(g): inserted, on 3 April 2006, by [section 263](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370454) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 185(1)(g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 185(1)(g): repealed, on 1 April 2020, by [section 368(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175812) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 185(2): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 115(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29336) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 185(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989(1989 No 44).
 
@@ -23499,32 +23750,25 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 
 #### 185C Establishment of Listed PAYE Intermediary Bank Account
 
-An account called the Listed PAYE Intermediary Bank Account is established by this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 185C: inserted, on 3 April 2006, by [section 264](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370455) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 185C: repealed, on 1 April 2020, by [section 369](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175813) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM359012"></a>
 
 #### 185D Payments into, and out of, Listed PAYE Intermediary Bank Account
 
-(1) All payments received by the Commissioner from a listed PAYE intermediary and made under [sections RP 2 to RP 5](../2007/97-income-tax-act-2007.md#DLM1520503) of the Income Tax Act 2007 must be paid into the Listed PAYE Intermediary Bank Account.
-
-(2) Such amount as is necessary to meet the payments required to be made under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 must be paid into the Listed PAYE Intermediary Bank Account.
-
-(3) The money standing to the credit of the Listed PAYE Intermediary Bank Account must be applied in making payments under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007.
-
 <details><summary>Amendment history</summary>
 
-- Section 185D: inserted, on 3 April 2006, by [section 264](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370455) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 185D(1): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 701](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401694) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 185D(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 185D(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 185D: repealed, on 1 April 2020, by [section 369](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175813) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6191600"></a>
 
@@ -24890,7 +25134,7 @@ This section and any unexpired regulations made under this section expire and ar
 
 (1) This section applies for the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to a person who pays an amount of investment income in the period that starts on 1 April 2019 and ends on 31 March 2020 (the **transitional period**).
 
-(2) Despite the commencement provisions in the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) (the **amendment Act**) for the provision of investment income information, a person may choose to apply the provisions of the amendment Act relating to the delivery of investment income information under [subpart 3E](#LMS195342) and the correction of errors under section 25O for the transitional period or a part of it.
+(2) Despite the commencement provisions in the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) (the **amendment Act**) for the provision of investment income information, a person may choose to apply the provisions of the amendment Act relating to the delivery of investment income information under [subpart 3E](#LMS195342) and the correction of errors under [section 25O](#LMS336638) for the transitional period or a part of it.
 
 (3) A person who makes an election under subsection (2) may not revert to the provisions in this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) relating to the returns of income, and must continue to apply the relevant provisions of the amendment Act for the remainder of the transitional period, unless the person and Commissioner agree otherwise.
 
@@ -25122,11 +25366,12 @@ Tax Administration Act 1994
 
 ## Schedule 3 Record-keeping requirements
 
-[ss 22AA](#LMS191640), [25](#DLM350728), [26](#DLM350752), [49](#DLM351544), [51](#DLM351555)
+[ss 22AA](#LMS191640), [22AAB](#LMS336533)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: inserted, on 1 April 2019, by [section 372(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 3 heading: amended, on 1 April 2020, by [section 372(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -25199,6 +25444,7 @@ Tax Administration Act 1994
 |  | c | the amount of salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) |
 |  | d | the amount of employer KiwiSaver contributions made under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), [part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 less ESCT |
 |  | e | the amount of employee KiwiSaver contribution deductions under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), [part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 1 |
+|  | f | the amount of salary or wages, as defined in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006, if required under [section 63B](../2006/40-kiwisaver-act-2006.md#LMS333507) of that Act |
 | 6 | The amount of ESCT payable |  |
 | 7 | Particulars of the following for every former employee who receives a benefit under an employee share scheme when the employer has chosen under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of the Income Tax Act 2007 to withhold an amount of tax for the benefit: |  |
 |  | a | the name of the employee |
@@ -25236,6 +25482,7 @@ Tax Administration Act 1994
 <details><summary>Amendment history</summary>
 
 - Schedule 4 table 1 row 4 item g: amended, on 1 April 2019, by [section 108](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55453) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 4 table 1 row 5 item f: inserted, on 1 April 2020, by [section 238](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217900) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -25569,6 +25816,51 @@ The standard rates of tax for schedular payments are set out in [schedule 4](../
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Part C clause 7: inserted, on 1 April 2019, by [section 372(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS336832"></a>
+
+## Schedule 6 Reporting of investment income information
+
+[ss 3](#DLM348353), [22AAB](#LMS336533), [25B to 25R](#LMS336602), [57B](#DLM351593), [227E](#LMS195558)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 1 April 2020, by [section 372(1)(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+**Table 1—Reporting of investment income information**
+
+| **Row** | **Items** |
+| --- | --- |
+| 1 | The name of the payer |
+| 2 | The tax file number of the payer |
+| 3 | The contact address of the payer |
+| 4 | The name of the investor |
+| 5 | The tax file number of the investor, if held by the payer |
+| 6 | The contact address of the investor and, if the investor is non-resident, the country code of the investor |
+| 7 | The date of birth of the investor, if held by the payer |
+| 8 | The amount and type of income of the investor for the period |
+| 9 | The tax withheld on behalf of, or approved issuer levy paid in relation to, the investor for the period |
+| 10 | The date on which or period in which the tax was withheld or levy paid |
+| 11 | The tax rate of the investor for the period as notified to the payer, if applicable |
+| 12 | The notified investor rate of the investor, if applicable |
+| 13 | Whether the PIE is a superannuation fund or a retirement savings scheme or not |
+| 14 | The imputation credits attached, if applicable |
+| 15 | The Maori authority credits attached, if applicable |
+| 16 | The names, tax file numbers, dates of birth, and contact addresses of persons who are joint owners, if held by the payer |
+| 17 | The number of shares for which the dividend is declared, or in the case of a dividend that is a bonus issue, the number of shares included in the bonus issue |
+| 18 | The date on which the dividend is declared and the payment date of the dividend |
+| 19 | In the case of a dividend that is a bonus issue, the amount of the bonus issue as determined under [section CD 7](../2007/97-income-tax-act-2007.md#DLM1512556) or [CD 8](../2007/97-income-tax-act-2007.md#DLM1512558) of the Income Tax Act 2007 |
+| 20 | If the dividend is paid in Australian currency by an Australian ICA company, the exchange rate between the NZ dollar and the Australian dollar that was used to calculate the imputation ratio |
+| 21 | The total amounts of income, tax withheld, credits, imputation ratio, and Maori authority ratio, as applicable, for the items in rows 8, 9, 14, 15, and 19 |
+| 22 | Further information as required by the Commissioner |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 1 row 6: amended, on 1 April 2020, by [section 110](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145078) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -26750,44 +27042,80 @@ This schedule contains the following parts:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part B: inserted, on 1 April 2019, by [section 111(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 8 Part B: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="LMS198021"></a>
 
-#### Writing off certain amounts of tax payable
+#### 1 Writing off certain amounts of tax payable
 
-(1) Subject to clause 2, the Commissioner must write off the following amounts under [section 22J](#LMS191597):
+Subject to [clause 2](#LMS198022), the Commissioner must write off the following amounts under [section 22J](#LMS191597):
 
 - (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $50:
-- (b) an amount of tax relating to reportable income derived for a tax year by an individual solely from—
+- (b) an amount of tax relating to reportable income that is derived for a tax year by an individual solely from—
   - (i) an income-tested benefit:
   - (ii) an education grant:
   - (iii) a payment of New Zealand superannuation:
-  - (iv) a veteran’s pension.
+  - (iv) a veteran’s pension:
+- (c) an amount of tax relating to the income of an individual for a tax year that arises solely because the individual has an extra pay period in the corresponding income year, being—
+  - (i) 53 pay periods in the income year for a person paid weekly; or
+  - (ii) 27 pay periods in the income year for a person paid fortnightly; or
+  - (iii) 14 pay periods in the income year for a person paid in 4-weekly periods.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 clause 1(a): amended (with effect on 1 April 2019), on 23 March 2020, by [section 240](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217903) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 8 clause 1: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="LMS198022"></a>
 
-#### Exclusion
+#### 2 Exclusions
 
-(2) An amount of tax does not qualify for a write off under clause 1(b) if the amount is derived by an individual who has been assessed in the tax year as receiving an entitlement and a tax credit under the family scheme under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
+(1) An amount of tax does not qualify for a write off under [clause 1(b) and (c)](#LMS198021) if the amount is derived by an individual who has been assessed in the tax year as receiving an entitlement and a tax credit under the family scheme under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
 
-<a id="LMS330532"></a>
+(2) An amount of tax does not qualify for a write off under [clause 1(c)](#LMS198021) if, for the tax year and an amount of income referred to in subclause (3),—
 
-#### Small amounts of tax payable
+- (a) the Commissioner has recommended for the individual, and the individual has consented to, a change of tax code under [section 24DB](#LMS197173) or change of tax rate under section 25A giving the individual a higher tax code or higher RWT rate:
+- (b) the individual has used a tailored tax code under [schedule 5](#LMS195590), part A in relation to the income.
 
-(3) Despite clause 2, the Commissioner may write off an amount of tax under [section 22J](#LMS191597) if the amount is not substantial and represents an underpayment of tax that is attributable to a function or operation of the tax collection rules.
+(3) For the purposes of subclause (2), the income is—
+
+- (a) an amount of income for which the obligations of the individual under the PAYE rules are not met:
+- (b) an amount of investment income from which RWT is withheld at a rate that is lower than the correct rate:
+- (c) an amount from which tax is withheld at a rate that is lower than the correct rate when the amount of income is—
+  - (i) schedular income:
+  - (ii) income from employment that is an extra pay:
+  - (iii) income from employment that is secondary employment earnings:
+- (d) an amount derived by an individual whose annual gross income is more than $48,000 when the amount of income is—
+  - (i) a taxable Maori authority distribution:
+  - (ii) an amount of salary or wages from employment as an election day worker, when the individual has used the EDW code:
+  - (iii) an amount of salary or wages from employment as a casual agricultural employee, when the individual has used the CAE code:
+- (e) an amount of a benefit under an employee share agreement in relation to which an employer has not made an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of the Income Tax Act 2007 to withhold tax.
+
+(4) For the purposes of subclause (3), the **correct rate** is—
+
+- (a) 0.105, if the individual’s annual gross income is $14,000 or less; or
+- (b) 0.175, if the individual’s annual gross income is more than $14,000 and not more than $48,000; or
+- (c) 0.300, if the individual’s annual gross income is more than $48,000 and not more than $70,000; or
+- (d) 0.330, if the individual’s annual gross income is more than $70,000.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 clause 3: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 8 clause 2: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS330532"></a>
+
+#### 3 Small amounts of tax payable
+
+Despite [clause 2](#LMS198022), the Commissioner may write off an amount of tax under [section 22J](#LMS191597) if the amount is not substantial and represents an underpayment of tax that is attributable to a function or operation of the tax collection rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -27755,7 +28083,7 @@ Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): 
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
-Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 23–37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110330)
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 23–37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110330), [43–46](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110364)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [Part 2](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55457)
 
