@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # International Student Contract Dispute Resolution Scheme Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2017-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2017
+**Version as at:** 1 April 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Education.
 
-These rules are made under [section 238M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989—
+These rules are made under [section 238M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Tertiary Education, Skills and Employment made after appropriate consultation.
@@ -400,7 +400,7 @@ In the course of investigating a dispute or resolving a dispute by adjudication,
 
 (2) The annual report must include (but is not limited to) the following information relating to the year in question:
 
-- (a) the number of each of the following (broken down in each category by types of provider, that is, schools, private training establishments, institutes of technology and polytechnics, and universities):
+- (a) the number of each of the following (broken down in each category by types of provider, that is, schools, private training establishments, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and universities):
   - (i) disputes accepted:
   - (ii) disputes not covered:
   - (iii) disputes resolved by negotiation:
@@ -415,6 +415,12 @@ In the course of investigating a dispute or resolving a dispute by adjudication,
 - (h) the result of any independent review completed during the reporting year.
 
 (3) The DRS operator must make copies of its annual report available for inspection by the public without charge, for example, on a website.
+
+<details><summary>Amendment history</summary>
+
+- Rule 28(2)(a): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 <a id="DLM6748781"></a>
 
@@ -452,5 +458,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [International Student Contract Dispute Resolution Scheme Amendment Rules 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) (LI 2017/75)
