@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 April 2020
 
 Jerry Mateparae, Governor-General
 
@@ -69,7 +69,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 - (h) every authorised financial adviser within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
 - (i) every qualifying financial entity within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
 - (j) every registered establishment within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (k) every industry training organisation within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992:
+- (k) *\[Revoked\]*
 - (l) every conveyancing practitioner within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
 - (m) every incorporated conveyancing firm within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
 - (n) every law firm within the meaning of [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
@@ -108,7 +108,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 - Regulation 4(1)(h): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(1)(i): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(1)(j): replaced, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
-- Regulation 4(1)(k): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(1)(k): revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 4(1)(l): replaced, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Regulation 4(1)(m): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Regulation 4(1)(n): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
@@ -321,6 +321,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
 
