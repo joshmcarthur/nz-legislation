@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 1 April 2020
 
 **Assent:** 6 September 2006
 
@@ -132,9 +132,7 @@ This Act is the KiwiSaver Act 2006.
 
 - (a) means an employer’s superannuation contribution made by an employer for an employee’s KiwiSaver scheme or complying superannuation fund; and
 - (b) includes a compulsory employer contribution under [subpart 3A](#DLM1233468) of Part 3; and
-- (c) does not include—
-  - (i) an amount that does not count as a contribution under [section 68(2)](#DLM379042); and
-  - (ii) for the purposes of [section 99](#DLM379097), a compulsory employer contribution to the extent provided by that section
+- (c) does not include an amount that does not count as a contribution under [section 68(2)](#DLM379042)
 
 **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
 
@@ -147,7 +145,7 @@ This Act is the KiwiSaver Act 2006.
 
 **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) for which salary or wages is payable
 
-**employment income information** has the meaning set out in section 23C of the Tax Administration Act 1994
+**employment income information** has the meaning set out in [section 23C](../1994/166-tax-administration-act-1994.md#LMS191837) of the Tax Administration Act 1994
 
 **ESCT rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -248,6 +246,8 @@ This Act is the KiwiSaver Act 2006.
 
 **pay period** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**payday** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **PAYE period** means, as applicable, a first payment period as defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), a second payment period as defined in that Act, or a month in which PAYE is withheld in relation to an employee
 
 **PAYE rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -306,7 +306,7 @@ This Act is the KiwiSaver Act 2006.
 
 (2) References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
-(3) References in this Act to **3 months** are references to a period of 92 days.
+(3) *\[Repealed\]*
 
 (4) An outline provision in this Act is only a guide to the general scheme and effect of the part of the Act that it describes.
 
@@ -337,6 +337,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2019, by [section 374(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer contribution**: inserted, on 1 April 2008, by [section 27(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **employer contribution** paragraph (c): replaced, on 1 April 2020, by [section 4(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **employer monthly schedule**: repealed, on 1 April 2019, by [section 374(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -369,6 +370,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **non-deduction notice**: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 228](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) **Oranga Tamariki guardian**: inserted, on 27 August 2019, by [section 4(3)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145022) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **payday**: inserted, on 1 April 2020, by [section 4(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -406,6 +408,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **umbrella trust**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **workplace savings scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(2): substituted, on 1 April 2008, by [section 27(14)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(3): repealed, on 1 April 2020, by [section 4(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -701,13 +704,13 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
   - (i) accepted by the Commissioner, in the case of a notice given to the Commissioner; or
   - (ii) received by the employer, in the case of a notice given to the employer.
 
-(5) An employer who receives an opt-out notice must give notice of that opt-out to the Commissioner no later than the time the employer is next required to provide their employment income information for payday reporting to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994.
+(5) An employer who receives an opt-out notice from an employee must give notice of that opt-out to the Commissioner no later than the time the employer is next required to deliver employment income information in relation to the employee to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994.
 
 (6) For the purposes of [sections 17 to 20](#DLM378848), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511)of that Act is treated as an employer.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(5): replaced, on 1 April 2019, by [section 375](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175831) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 17(5): replaced, on 1 April 2020, by [section 5](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264285) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 17(6): substituted, on 1 April 2008, by [section 34(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107220) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -726,7 +729,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
   - (iv) events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
   - (v) a mistake described in [section 59A(b)(i)](#DLM1144698) has occurred.
 
-(2) The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 3 months after the date on which the Commissioner receives the first contribution in respect of the employee.
+(2) The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 92 days after the date on which the Commissioner receives the first contribution in respect of the employee.
 
 (3) If an opt-out notice is received by the Commissioner outside the time limit in [section 16](#DLM378847), and the Commissioner does not exercise his or her discretion to accept it under this section, the Commissioner must treat the notice as if it were an application for a savings suspension under [section 102](#DLM379104), if the person could have applied under that provision.
 
@@ -737,6 +740,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 - Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): amended, on 2 June 2016, by [section 211](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516269) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 18(2): amended, on 1 April 2020, by [section 6](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217723) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(3): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -784,7 +788,8 @@ An opt-out notice given in respect of one employment terminates the application 
 
 (1) Every person who starts new employment must give notice to the employer of—
 
-- (a) his or her name and address; and
+- (a) his or her name; and
+- (ab) his or her address; and
 - (b) his or her tax file number; and
 - (c) whether or not he or she is already a member of a KiwiSaver scheme and, if that person is a member, must either—
   - (i) notify his or her employer of their KiwiSaver status; or
@@ -798,6 +803,8 @@ An opt-out notice given in respect of one employment terminates the application 
 <details><summary>Amendment history</summary>
 
 - Section 22 heading: amended, on 7 September 2010, by [section 177(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(1)(a): replaced, on 1 April 2020, by [section 7](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261273) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22(1)(ab): inserted, on 1 April 2020, by [section 7](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261273) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)(c)(i): replaced, on 1 April 2019, by [section 376(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175832) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 22(1)(c)(ii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(1)(c)(ii): amended (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -810,17 +817,24 @@ An opt-out notice given in respect of one employment terminates the application 
 
 <a id="DLM378855"></a>
 
-#### 23 Employers must give information to Commissioner
+#### 23 Employers must give information about new employees to Commissioner
 
-(1) Every employer of a person who starts new employment must give notice to the Commissioner of the information referred to in [section 22(1)(a) and (b)](#DLM378854) that the employee gives the employer, if the employer is satisfied that the employee is subject to the automatic enrolment rules.
+(1) This section applies if—
 
-(2) That information must be given no later than the time that the employer is next required to deliver their employment income information for payday reporting to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994 after the information is given to the employer.
+- (a) a person starts new employment with an employer; and
+- (b) the employer is satisfied that the person is subject to the automatic enrolment rules.
+
+(2) The employer must give notice to the Commissioner of—
+
+- (a) the person’s name; and
+- (b) the person’s tax file number; and
+- (c) the person’s address, if required by the Commissioner.
+
+(3) That information must be given no later than the time that the employer is next required to deliver employment income information in relation to the person to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994 after the information is given to the employer.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): amended, on 1 April 2019, by [section 377(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175833) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 23(2): amended, on 1 April 2019, by [section 377(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175833) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 23(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 23: replaced, on 1 April 2020, by [section 8](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264286) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -981,12 +995,17 @@ A person may opt in at any time provided—
 
 (2) A person who opts in by notifying his or her employer of a change in their KiwiSaver status must give the employer—
 
-- (a) his or her name and address; and
+- (a) his or her name; and
+- (ab) his or her address; and
 - (b) his or her tax file number.
 
-(3) The employer must give notice to the Commissioner of the information that the employee gives the employer under subsection (2), if the employer is satisfied that the employee is eligible to opt in under [section 33](#DLM378872).
+(3) If an employer who receives a notice from a person under this section is satisfied that the person is eligible to opt in under [section 33](#DLM378872), the employer must give notice to the Commissioner of—
 
-(4) That information must be given no later than the time that the employer is next required to deliver their employment income information for payday reporting to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994.
+- (a) the person’s name; and
+- (b) the person’s tax file number; and
+- (c) the person’s address, if required by the Commissioner.
+
+(4) That information must be given no later than the time that the employer is next required to deliver employment income information in relation to the person to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994.
 
 (5) For the purposes of [sections 34 to 37](#DLM378873), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and[RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511) of that Act is treated as an employer.
 
@@ -996,9 +1015,10 @@ A person may opt in at any time provided—
 - Section 34(1): amended, on 7 September 2010, by [section 181(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 34(1)(b): amended, on 1 April 2019, by [section 378(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 34(2): amended, on 1 April 2019, by [section 378(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 34(4): amended, on 1 April 2019, by [section 378(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 34(4): amended, on 1 April 2019, by [section 378(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 34(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 34(2)(a): replaced, on 1 April 2020, by [section 9(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262290) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 34(2)(ab): inserted, on 1 April 2020, by [section 9(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262290) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 34(3): replaced, on 1 April 2020, by [section 9(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262290) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 34(4): replaced, on 1 April 2020, by [section 9(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262290) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 34(5): substituted, on 1 April 2008, by [section 38(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107226) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -1104,21 +1124,31 @@ A person other than an employee who opts in must continue to be a member of a Ki
 - (a) A’s name and address; and
 - (b) A’s tax file number; and
 - (c) the date of the first contribution received by the provider in respect of A (if any); and
-- (d) if A is an employee,—
-  - (i) the name and address of each of A’s employers in respect of whom deductions of contributions are to be made from salary or wages; and
-  - (ii) the contribution rate in relation to each of those employers; and
+- (d) if A is an employee, A’s contribution rate; and
 - (e) the name and address and tax file number of both the provider and the scheme; and
 - (f) any other information that the Commissioner requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(d): replaced, on 1 April 2020, by [section 10(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM378880"></a>
 
 #### 39 Commissioner must give notice to employer if provider gives notice that employee has opted in under section 38
 
-The Commissioner must, as soon as practicable after receiving a notice under [section 38](#DLM378878) in respect of an employee who has opted in, give notice to each of the person’s employers to whom the opt-in notice relates, stating—
+The Commissioner must, as soon as practicable after receiving a notice under [section 38](#DLM378878) in respect of an employee who has opted in, give notice to each of the person’s employers, stating—
 
 - (a) that the employer must start to make deductions of contributions from each payment of the person’s salary or wages that is calculated by the employer after the date on which the employer receives the notice under this section; and
 - (b) the contribution rate; and
 - (c) the person’s name and tax file number.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 1 April 2020, by [section 11(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261232) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 ### Information about overall KiwiSaver scheme that must be provided
 
@@ -1268,7 +1298,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (c) the employee is an employee—
   - (i) to whom the automatic enrolment rules apply; or
   - (ii) who opted in under [section 34(1)(b)](#DLM378873); and
-- (d) more than 3 months have passed since the Commissioner received the first contribution in respect of the employee; and
+- (d) more than 62 days have passed since the Commissioner received the first contribution in respect of the employee; and
 - (e) there is no relevant dispute under [section 212](#DLM379457) or [213](#DLM379458) in relation to [Part 2](#DLM378826) or [3](#DLM379029).
 
 (2) On the first day that this section applies to an employee, the employee is treated, for the purposes of this Act and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), as having—
@@ -1293,6 +1323,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 48(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(1)(d): amended, on 1 April 2020, by [section 12](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217724) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 48(2): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 48(3): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 48(4): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1344,6 +1375,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (a) the Commissioner receives notice under [section 58](#DLM379027) of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
 - (b) the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013 (which relates to transfers to another scheme on a scheme’s winding up) and paragraph (ba) does not apply; or
 - (ba) a scheme winds up, if that winding up is after the Commissioner receives notice under that section; or
+- (bb) *\[Repealed\]*
 - (c) the Commissioner receives notice under [section 131(1)](#DLM379148); or
 - (d) the Commissioner receives notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
 
@@ -1377,8 +1409,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (4) The final allocation date is,—
 
-- (a) in the case of a person referred to in [section 50(1)(a) or (b)](#DLM378898), as soon as practicable after 3 months after the Commissioner receives the first contribution in respect of A:
-- (b) in the case of a person referred to in [section 50(4)(a), (c), or (d)](#DLM378898), 3 months after the date on which the Commissioner receives that notice.
+- (a) in the case of a person referred to in [section 50(1)(a) or (b)](#DLM378898), as soon as practicable after the 62nd day after the Commissioner receives the first contribution in respect of A:
+- (b) in the case of a person referred to in [section 50(4)(a), (c), or (d)](#DLM378898), 62 days after the date on which the Commissioner receives that notice.
 
 (5) However, if a dispute in relation to [Part 2](#DLM378826) or [3](#DLM379029) is underway under [section 212](#DLM379457) or [213](#DLM379458) as at the date which would otherwise be the final allocation date, the final allocation date is the effective date of the notice given by the Commissioner to the effect that the dispute has been resolved or has otherwise been terminated.
 
@@ -1386,7 +1418,9 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 - Section 51(1B): inserted, on 21 December 2010, by [section 174(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51(1B): amended (with effect on 1 December 2014), on 23 March 2020, by [section 13(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217725) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 51(4)(a): amended, on 1 April 2020, by [section 13(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217725) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(4)(b): amended, on 1 April 2020, by [section 13(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217725) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 51(4)(b): amended, on 21 December 2010, by [section 174(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -1499,7 +1533,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
   - (v) *\[Repealed\]*
   - (vi) of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
 
-(4) The provider must comply with subsection (3) within 35 days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
+(4) The provider must comply with subsection (3) within 10 working days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
 
 (5) Despite subsections (3) and (4), in the circumstances described in subsection (6), the provider of the old scheme must not transfer the member’s accumulation to the new scheme other than by way of distributing the assets of the old scheme as the scheme is wound up.
 
@@ -1516,6 +1550,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - Section 56(3)(c)(iv): substituted, on 19 December 2007, by [section 45](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107233) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(v): repealed, on 19 December 2007, by [section 45](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107233) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(vi): added, on 1 July 2007, by [section 63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 56(4): amended, on 1 April 2020, by [section 14](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217726) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 56(5): added, on 1 May 2011, by [section 8](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638152) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(6): replaced, on 1 December 2014, by [section 86](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561383) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -1532,6 +1567,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (a) the Commissioner has received a notice under [section 58](#DLM379027) that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
 - (b) the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013 (which relates to transfers to another scheme on a scheme’s winding-up) and paragraph (ba) of this section does not apply; or
 - (ba) a scheme winds up, if that winding-up is after the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013; or
+- (bb) *\[Repealed\]*
 - (c) the Commissioner receives notice under [section 131(1)](#DLM379148); or
 - (d) the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007.
 
@@ -1541,7 +1577,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (4) The Commissioner must take whatever steps the Commissioner thinks appropriate to ensure that, so far as practicable, the process for an involuntary transfer follows the process for a voluntary transfer under [section 56](#DLM379018).
 
-(5) [Section 56(3) and (4)](#DLM379018) applies to an involuntary transfer, but as if the requirement in section 56(4) referred to 3 months instead of 35 days.
+(5) [Section 56(3) and (4)](#DLM379018) applies to an involuntary transfer, but as if the requirement in section 56(4) referred to 62 days instead of 10 working days.
 
 (6) [Sections 45 to 53](#DLM378889) apply to an involuntary transfer with necessary modifications.
 
@@ -1558,6 +1594,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 719](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178973) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(2): amended, on 1 December 2014, by [section 87(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 57(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 46](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107234) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 57(5): amended, on 1 April 2020, by [section 15](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217727) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1624,9 +1661,12 @@ This subpart applies when, because of a mistake,—
 (2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, or the age requirement for the application of the opt-in rule in [section 34](#DLM378873), for a period—
 
 - (a) starting on the earliest day on which this Act applies, the automatic enrolment rules, or the rule allowing opt-in were applied to the person because of the mistake described in [section 59A](#DLM1144698); and
-- (b) for a person referred to in [section 59A(a), (b)(i), and (d)](#DLM1144698), ending on the earlier of—
-  - (i) 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
-  - (ii) 3 months after the mistake is notified to the provider by the Commissioner or another person:
+- (ab) for a person referred to in [section 59A(a)](#DLM1144698), ending on the earlier of—
+  - (i) the day the mistake is discovered by the person’s KiwiSaver scheme provider:
+  - (ii) the day the mistake is notified to the provider by the Commissioner or another person; and
+- (b) for a person referred to in [section 59A(b)(i), and (d)](#DLM1144698), ending on the earlier of—
+  - (i) the 92nd day after the mistake is discovered by the person’s KiwiSaver scheme provider:
+  - (ii) the 92nd day after the mistake is notified to the provider by the Commissioner or another person:
   - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner; and
 - (c) for a person referred to in [section 59A(b)(ii)](#DLM1144698), ending on the earlier of—
   - (i) the day the person reaches 19 years of age; and
@@ -1636,8 +1676,12 @@ This subpart applies when, because of a mistake,—
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59B(2): amended, on 1 July 2019, by [section 313(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 59B(2)(ab): inserted, on 1 April 2020, by [section 16(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59B(2)(b): amended, on 1 April 2020, by [section 16(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59B(2)(b): amended, on 1 July 2019, by [section 313(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 59B(2)(b): amended, on 2 June 2016, by [section 213(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59B(2)(b)(i): amended, on 1 April 2020, by [section 16(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59B(2)(b)(ii): amended, on 1 April 2020, by [section 16(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59B(2)(b)(iii): amended, on 2 June 2016, by [section 213(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59B(2)(b)(iii): amended, on 1 July 2013, by [section 183](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546438) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59B(2)(c): inserted, on 2 June 2016, by [section 213(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -1648,18 +1692,17 @@ This subpart applies when, because of a mistake,—
 
 #### 59C Confirmed back-dated validation
 
-(1) This section applies if, during the period of initial back-dated validation under [section 59B](#DLM1144699), the person described in [section 59A](#DLM1144698)—
+(1) This section applies if,—
 
-- (a) is a person to whom this Act has been applied because of a mistake described in [section 59A(a)](#DLM1144698), and they meet the requirements of [section 6](#DLM378821) or become a person who meets the requirements of section 6:
-- (b) is a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), and—
-  - (i) they meet the requirements of [section 6](#DLM378821) or become a person who meets the requirements of section 6; and
-  - (ii) they are less than the New Zealand superannuation qualification age; and
-  - (iii) they do not opt out.
+- (a) during the period of initial back-dated validation under [section 59B](#DLM1144699), the person described in [section 59A](#DLM1144698) is a person to whom the automatic enrolment rules were applied because of the mistake described in section 59A(b)(i), and—
+  - (i) they are less than the New Zealand superannuation qualification age; and
+  - (ii) they do not opt out; and
+- (b) the person described in [section 59A](#DLM1144698) is not a person to whom this Act has been applied because of a mistake described in section 59A(a).
 
 (2) The person is treated as a person—
 
-- (a) in relation to whom no mistake described in [section 59A(a) and (b)(i)](#DLM1144698) was made; and
-- (b) who, at the time, met the requirements of [section 6](#DLM378821) or the requirements of the automatic enrolment rules described in [section 59A(b)(i)](#DLM1144698).
+- (a) in relation to whom no mistake described in [section 59A(b)(i)](#DLM1144698) was made; and
+- (b) who, at the time, met the requirements of the automatic enrolment rules described in [section 59A(b)(i)](#DLM1144698).
 
 (3) The Commissioner must notify the provider that this section applies.
 
@@ -1668,8 +1711,10 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59C: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 59C(1)(b): amended, on 2 June 2016, by [section 214(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516272) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59C(1): replaced, on 1 April 2020, by [section 17(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59C(2): replaced, on 2 June 2016, by [section 214(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516272) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59C(2)(a): amended, on 1 April 2020, by [section 17(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59C(2)(b): amended, on 1 April 2020, by [section 17(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1726,7 +1771,8 @@ This subpart applies when, because of a mistake,—
 
 (1) This section applies when—
 
-- (a) in relation to a person described in [section 59C(1)(a) or (b)(i)](#DLM1145300), confirmed backdated validation under section 59C does not occur in the period of initial back-dated validation under [section 59B](#DLM1144699):
+- (aa) in relation to a person described in [section 59A(a)](#DLM1144698), the period described in [section 59B(2)(a) and (ab)](#DLM1144699) has ended:
+- (a) in relation to a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), confirmed backdated validation under [section 59C](#DLM1145300) does not occur in the period of initial back-dated validation under [section 59B](#DLM1144699):
 - (b) in relation to a person described in [section 59CB(1)](#DLM6866927), the person opts out under section 59CB(3).
 
 (2) The relevant provider must immediately—
@@ -1765,6 +1811,8 @@ This subpart applies when, because of a mistake,—
 - Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59D heading: amended, on 2 June 2016, by [section 216(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516275) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59D(1): replaced, on 2 June 2016, by [section 216(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516275) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59D(1)(aa): inserted, on 1 April 2020, by [section 18(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217730) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59D(1)(a): replaced, on 1 April 2020, by [section 18(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217730) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59D(2)(a)(i): amended, on 1 July 2013, by [section 184(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(b): replaced, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(c): inserted, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -1854,6 +1902,21 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 </details>
 
+<a id="LMS333507"></a>
+
+#### 63B Information on salary or wages from which deductions are made
+
+An employer who makes a deduction under this subpart must specify the amount of salary or wages from which the deduction was made in their employment income information for the payment of salary or wages from which the deduction was made, if—
+
+- (a) that amount differs from the information required under [schedule 4](../1994/166-tax-administration-act-1994.md#LMS195583), table 1, row 4, item d of the Tax Administration Act 1994; and
+- (b) the deduction is the first that the employer has made under this subpart for the relevant employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 63B: inserted, on 1 April 2020, by [section 19](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217732) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 ### Deduction rules
 
 <a id="DLM379037"></a>
@@ -1875,7 +1938,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (3B) For a contribution rate under subsection (1)(a), when a change occurs to a rate in this Act, or in regulations made under this Act, affecting the contribution that must be deducted from a payment of salary or wages, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
-(4) An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 3 months apart unless the employer agrees.
+(4) An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 92 days apart unless the employer agrees.
 
 <details><summary>Amendment history</summary>
 
@@ -1886,6 +1949,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 64(2): amended, on 1 April 2019, by [section 314](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55658) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 64(3B): inserted, on 1 April 2018, by [section 381](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175837) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 64(4): amended, on 1 April 2020, by [section 20(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2017,14 +2081,18 @@ The employer must make deductions of contributions from each payment of the empl
 
 (1) This section applies if—
 
-- (a) the Commissioner is satisfied that a deduction has been made in any PAYE period by an employer under this subpart; and
-- (b) the amount of the deduction is not paid to the Commissioner by the employer on or before the date on which an employer is required to pay the deduction to the Commissioner under [section RA 15](../2007/97-income-tax-act-2007.md#DLM1519761) of the Income Tax Act 2007 (as applied by [section 67](#DLM379041) of this Act).
+- (a) an amount is included in employment income information received by the Commissioner as a deduction made by an employer under this subpart; and
+- (b) the Commissioner is satisfied that the employer has deducted the amount under this subpart; and
+- (c) the amount of the deduction is not paid to the Commissioner by the employer on or before the date by which the employer is required to pay the deduction to the Commissioner under [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 (as applied by [section 67](#DLM379041) of this Act).
 
-(2) The amount of the deduction is treated, for the purposes of this Act, as having been received by the Commissioner on the 15th day of the month in which the deduction is made.
+(2) The amount of the deduction is treated, for the purposes of this Act, as having been received by the Commissioner,—
+
+- (a) for employment income information that includes the date of the payday on which the deduction was made, on that date; or
+- (b) otherwise, on the 15th day of the month in which the deduction was made.
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69: replaced, on 1 April 2020, by [section 21](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217735) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2044,11 +2112,17 @@ The employer must make deductions of contributions from each payment of the empl
 
 <a id="DLM379046"></a>
 
-#### 71 Time at which unexplained remittances deemed to be received
+#### 71 Time at which unexplained remittances of deductions deemed to be received
 
 Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is treated, for the purposes of this Act (other than [sections 84 to 91](#DLM379063) (interest on contributions) and [clause 8](#DLM379497) of the KiwiSaver scheme rules (withdrawal for purpose of purchase of first home)), as not having been received by the Commissioner until the day on which the amount attributable to each of the persons from whom an amount has been deducted by the employer has been established to the satisfaction of the Commissioner.
 
 1991 No 142 [s 150](../1991/142-child-support-act-1991.md#DLM256543)
+
+<details><summary>Amendment history</summary>
+
+- Section 71 heading: replaced, on 1 April 2020, by [section 22](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217736) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
 
 <a id="DLM379047"></a>
 
@@ -2066,29 +2140,40 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <a id="DLM379051"></a>
 
-#### 73 Deductions entered in and paid out of holding account
+#### 73 Certain unremitted deductions and employer contributions entered in and paid out of holding account
 
-(1) This section applies to any amount—
+(1) This section applies to any amount that—
 
-- (a) that the Commissioner is satisfied has been deducted from salary or wages under this Act; and
-- (b) that is included in employment income information provided under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 as a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030).
+- (a) is included in employment income information provided under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 as—
+  - (i) a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030); or
+  - (ii) an employer contribution for an employee; and
+- (b) is not received by the Commissioner at the same time as, or before, the Commissioner receives the information described in paragraph (a); and
+- (c) the Commissioner is satisfied,—
+  - (i) for an amount included in the information as a deduction, has been deducted from salary or wages under [subpart 1](#DLM379030):
+  - (ii) for an amount included in the information as an employer contribution, that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay to the Commissioner.
 
-(2) As soon as practicable after receiving that employment income information, the Commissioner must enter that amount in the holding account in respect of the person from whose salary or wages the deduction was made.
+(2) As soon as practicable after receiving employment income information in relation to an amount described in subsection (1), the Commissioner must enter the amount in the holding account in respect of the person, as applicable,—
 
-(3) Subject to [sections 75 to 77](#DLM379053), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme, without further authority than this section.
+- (a) from whose salary or wages the deduction was made; or
+- (b) whom the employer contribution is for.
+
+(3) Subject to [sections 75](#DLM379053) and [77](#DLM379055), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme, without further authority than this section.
 
 (4) Money entered in the holding account under this section is not trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989.
 
-(5) This section is subject to [sections 70](#DLM379044) and [71](#DLM379046).
+(5) This section is subject to [sections 70](#DLM379044), [71](#DLM379046), [95C](#LMS333509), and [95D](#LMS333541).
 
-(6) The Commissioner is entitled, for the purpose of subsection (1)(a), to assume, in the absence of information to the contrary, that amounts included in employment income information have been deducted from salary or wages.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1)(b): amended, on 1 April 2019, by [section 383(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 73(2): amended, on 1 April 2019, by [section 383(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 73 heading: replaced, on 1 April 2020, by [section 23(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(1): replaced, on 1 April 2020, by [section 23(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(2): replaced, on 1 April 2020, by [section 23(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(3): amended, on 1 April 2020, by [section 23(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 73(6): amended, on 1 April 2019, by [section 383(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 73(5): amended, on 1 April 2020, by [section 23(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(6): repealed, on 1 April 2020, by [section 23(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2100,22 +2185,28 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 (2) As soon as practicable after receiving the amount, the Commissioner must enter that amount in the holding account in respect of the person to whom the contribution relates.
 
-(3) Subject to [sections 75 to 77](#DLM379053), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme.
+(3) Subject to [sections 75](#DLM379053) and [77](#DLM379055), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme.
 
 (4) Money entered in the holding account under this section is trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989.
 
+<details><summary>Amendment history</summary>
+
+- Section 74(3): amended, on 1 April 2020, by [section 24](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217738) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM379053"></a>
 
-#### 75 Initial contributions stay in holding account for 3 months
+#### 75 Initial contributions stay in holding account for 62 days
 
-(1) This section applies to all contributions received by the Commissioner in respect of a person in the 3-month period starting on the earlier of—
+(1) This section applies to all contributions received by the Commissioner in respect of a person in the 62-day period starting on the earlier of—
 
 - (a) the day on which the Commissioner receives the first contribution in respect of the person:
 - (b) the day on which the Commissioner is given notice or otherwise knows that the person is a member of a KiwiSaver scheme.
 
 (2) The Commissioner must hold those contributions in the holding account.
 
-(3) The Commissioner must pay those contributions to the provider of the person’s KiwiSaver scheme as soon as practicable after the expiry of that 3 months (without further authority than this section where those contributions meet the requirements of [section 73(1)](#DLM379051)).
+(3) The Commissioner must pay those contributions to the provider of the person’s KiwiSaver scheme as soon as practicable after the expiry of that 62-day period (without further authority than this section where those contributions meet the requirements of [section 73(1)](#DLM379051)).
 
 (4) The Commissioner must give notice to the person as soon as practicable after paying those contributions to the provider of the person’s KiwiSaver scheme.
 
@@ -2125,7 +2216,10 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <details><summary>Amendment history</summary>
 
+- Section 75 heading: amended, on 1 April 2020, by [section 25(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 75(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 52(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 75(1): amended, on 1 April 2020, by [section 25(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 75(3): amended, on 1 April 2020, by [section 25(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 75(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 52(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2134,9 +2228,13 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 #### 76 Employer contributions may stay in holding account until deducted contributions paid
 
-(1) This section applies if the Commissioner receives a contribution under [subpart 3](#DLM379084) (contributions other than deductions from salary or wages) from an employer in respect of a person to whom [subpart 1](#DLM379030) (deductions from salary or wages) also applies.
+<details><summary>Amendment history</summary>
 
-(2) The Commissioner may hold the contribution made under [subpart 3](#DLM379084) in the holding account, and then pay it to the provider of the person’s KiwiSaver scheme at the same time as the contribution that is deducted under [subpart 1](#DLM379030) is paid by the Commissioner to the KiwiSaver scheme.
+- Section 76: repealed, on 1 April 2020, by [section 26](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217740) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379055"></a>
 
@@ -2156,17 +2254,23 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <a id="DLM379056"></a>
 
-#### 78 Treatment of unremitted deductions in holding account
+#### 78 Treatment of certain unremitted deductions and employer contributions in holding account
 
-To the extent that an amount referred to in [section 73(1)(a)](#DLM379051) is not paid to the Commissioner on or before the date on which the employer is required to pay the deduction to the Commissioner under [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007,—
+(1) This section applies to an amount referred to in [section 73(1)](#DLM379051) to the extent to which it is not paid to the Commissioner on or before the date by which the employer is required to pay the deduction or employer contribution to the Commissioner under, as applicable,—
 
-- (a) the Commissioner must pay the amount out of a Crown Bank Account, without further authority than this section; and
-- (b) the amount is treated, for the purposes of [section 73](#DLM379051), as having been received by the Commissioner on the 15th day of the month in which the deduction is made.
+- (a) [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 (as applied by [section 67](#DLM379041) of this Act); or
+- (b) [section 93(3) or (4)](#DLM379086), as applicable.
+
+(2) The Commissioner must pay the amount out of a Crown Bank Account, without further authority than this section.
+
+(3) The amount is treated, for the purposes of [section 73](#DLM379051), as having been received by the Commissioner,—
+
+- (a) for employment income information received by the Commissioner that includes the date of the payday for the payment of salary or wages to which the deduction or employer contribution relates, on that date; or
+- (b) otherwise, on the 15th day of the month in which the payment of salary or wages to which the deduction or employer contribution relates was made.
 
 <details><summary>Amendment history</summary>
 
-- Section 78: amended, on 2 November 2012, by [section 232](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986036) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 78: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 78: replaced, on 1 April 2020, by [section 27](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217742) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2196,17 +2300,22 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 <a id="DLM379059"></a>
 
-#### 81 Refund by provider of amounts paid in excess of required amount of contribution
+#### 81 Refund by provider of amounts paid in excess of required amount of contribution or if member opts out
 
-(1) A provider must refund to the Commissioner no more than the amount of contribution paid to the provider by the Commissioner in respect of a member of that provider’s KiwiSaver scheme that is in excess of the amount that is required to be paid to the provider under the KiwiSaver scheme and this Act.
+(1) A provider must refund to the Commissioner any amount of contribution paid to the provider by the Commissioner in respect of a member of that provider’s KiwiSaver scheme if—
 
-(2) The Commissioner must refund or give credit for the amount refunded under subsection (1) in the manner that the Commissioner thinks fit.
+- (a) the member opts out; or
+- (b) the contribution is in excess of the amount that is required to be paid to the provider under the KiwiSaver scheme and this Act.
+
+(2) The Commissioner must refund or give credit for any amount refunded under subsection (1) in the manner that the Commissioner thinks fit.
 
 (3) However, if a request is made under [section 173L](../1994/166-tax-administration-act-1994.md#DLM357958) of the Tax Administration Act 1994, the Commissioner may apply any amount of that contribution in accordance with that request.
 
 <details><summary>Amendment history</summary>
 
-- Section 81(1): amended, on 19 December 2007, by [section 55](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107253) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 81 heading: replaced, on 1 April 2020, by [section 28(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 81(1): replaced, on 1 April 2020, by [section 28(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 81(2): amended, on 1 April 2020, by [section 28(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2269,18 +2378,26 @@ If the Commissioner can not process an amount held in the holding account in acc
 
 <a id="DLM379064"></a>
 
-#### 85 Time when contributions treated as received for interest purposes
+#### 85 Time when deductions and employer contributions treated as received for interest purposes
 
-(1) Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of the payment of interest, as received by the Commissioner on the 15th day of the month in which the deduction is made.
+(1) This section applies to any amount that—
 
-(2) Subsection (1) applies if the Commissioner is satisfied that a deduction has been made in any month under this Act.
+- (a) is included in employment income information provided under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 as—
+  - (i) a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030); or
+  - (ii) an employer contribution for an employee; and
+- (b) the Commissioner is satisfied,—
+  - (i) for an amount included in the information as a deduction, has been deducted from salary or wages under [subpart 1](#DLM379030):
+  - (ii) for an amount included in the information as an employer contribution, that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay to the Commissioner.
 
-(3) Every amount of employer contribution is treated, for the purpose of the payment of interest, as received by the Commissioner on the first day of the month in which the Commissioner receives the amount of employer contribution.
+(2) The amount is treated, for the purpose of the payment of interest, as received by the Commissioner, as applicable,—
+
+- (a) for employment income information that includes the date of the payday on which the deduction was made, on that date if the Commissioner is satisfied that the deduction has been made on that date; or
+- (b) for employment income information that includes the date of the payday for the payment of salary or wages to which the employer contribution relates, on that date; or
+- (c) otherwise, on the 15th day of the month in which the payment of salary or wages to which the deduction or employer contribution relates was made.
 
 <details><summary>Amendment history</summary>
 
-- Section 85 heading: amended, on 1 April 2008, by [section 57(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107255) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 85(3): added, on 1 April 2008, by [section 57(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107255) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 85: replaced, on 1 April 2020, by [section 29](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217745) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2328,10 +2445,11 @@ where—
 
 #### 88 How and when interest is paid on on-payments
 
-Interest that is payable under [section 84](#DLM379063) on an amount of contribution that is on-paid to a provider must be paid to the provider of the person’s KiwiSaver scheme, in respect of the person, within 3 months of when the amount of contribution is on-paid to the provider.
+Interest that is payable under [section 84](#DLM379063) on an amount of contribution that is on-paid to a provider must be paid to the provider of the person’s KiwiSaver scheme, in respect of the person, within 92 days of when the amount of contribution is on-paid to the provider.
 
 <details><summary>Amendment history</summary>
 
+- Section 88: amended, on 1 April 2020, by [section 30](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217746) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 88: amended, on 2 November 2012, by [section 233](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986037) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -2409,7 +2527,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (4) If the employer is a private domestic worker, the contribution must be paid to the Commissioner within the time prescribed in [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(4)](../2007/97-income-tax-act-2007.md#DLM1519944) of that Act for the payment of tax relating to the payment of salary or wages to which the contribution relates, as if the contribution were tax.
 
-(5) The employer must include details of employer contributions paid in respect of each employee in their employment income information for the payments of salary or wages to which the contribution relates.
+(5) The employer must include details of employer contributions in respect of each employee in their employment income information for the payments of salary or wages to which the contribution relates.
 
 (6) For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), to the extent to which an employer fails to comply with subsection (5) in respect of an amount of employer contribution that the employer must pay to the Commissioner, that amount is treated as a short payment for the PAYE period for which the failure occurs.
 
@@ -2418,6 +2536,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - Section 93: substituted, on 1 April 2008, by [section 60](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107259) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 93(2): amended, on 1 April 2019, by [section 384(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 93(4): amended, on 1 April 2019, by [section 384(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 93(5): amended, on 1 April 2020, by [section 31](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217747) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 93(5): amended, on 1 April 2019, by [section 384(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -2444,9 +2563,60 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 - (b) A’s tax file number; and
 - (c) any other information that the Commissioner may require.
 
+<a id="LMS333508"></a>
+
+#### 95B Unremitted employer contributions
+
+(1) This section applies if—
+
+- (a) an amount is included in employment income information received by the Commissioner as an employer contribution for an employee; and
+- (b) the Commissioner is satisfied that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay the amount of the employer contribution to the Commissioner; and
+- (c) the amount of the employer contribution is not paid to the Commissioner by that employer on or before the date by which that employer is required to pay the amount of employer contribution to the Commissioner under [section 93(3) or (4)](#DLM379086), as applicable.
+
+(2) The amount of the employer contribution is treated, for the purposes of this Act, as having been received by the Commissioner,—
+
+- (a) for employment income information that includes the date of the payday for the payment of salary or wages to which the contribution relates, on that date; or
+- (b) otherwise, on the 15th day of the month in which the payment of salary or wages to which the contribution relates was made.
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 1 April 2020, by [section 32](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217751) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS333509"></a>
+
+#### 95C Unexplained remittances of employer contributions
+
+(1) This section applies if—
+
+- (a) the Commissioner receives an amount (the **received amount**) of employer contributions from an employer; and
+- (b) the employer has failed to supply to the Commissioner the particulars required by the Commissioner in relation to the received amount; and
+- (c) the Commissioner is unable to ascertain to the Commissioner’s satisfaction, in sufficient time prior to the cut-off day for the making of on-payments to the providers of KiwiSaver schemes, the portion of the received amount attributable to each of the persons in relation to whom an employer contribution has been made by the employer.
+
+(2) The Commissioner may, for the purposes of this Part, hold the received amount until the amount attributable to each of the persons in relation to whom an employer contribution has been made by the employer has been established to the satisfaction of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 95C: inserted, on 1 April 2020, by [section 32](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217751) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS333541"></a>
+
+#### 95D Time at which unexplained remittances of employer contributions deemed to be received
+
+Any amount that is held by the Commissioner under [section 95C(2)](#LMS333509) is treated, for the purposes of this Act (other than [sections 84 to 91](#DLM379063) (interest on contributions)), as not having been received by the Commissioner until the day on which the amount attributable to each of the persons in relation to whom an employer contribution has been made by the employer has been established to the satisfaction of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 95D: inserted, on 1 April 2020, by [section 32](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217751) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM379093"></a>
 
-#### 96 What Commissioner must do with contributions received under this subpart
+#### 96 What Commissioner must do with contributions received, or treated as received, under this subpart
 
 (1) The Commissioner must, in accordance with [subpart 2](#DLM379047),—
 
@@ -2457,6 +2627,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 <details><summary>Amendment history</summary>
 
+- Section 96 heading: replaced, on 1 April 2020, by [section 33](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217752) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 96(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -2482,46 +2653,29 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 #### 98 Short payments by employers if not enough money remitted to Commissioner to cover all of employees’ deductions and employer contributions
 
-(1) This section applies if—
-
-- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart in their employment income information; and
-- (b) the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown in the employment income information in respect of those matters.
-
-(2) The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown in their employment income information in respect of total deductions.
-
-(3) In this section, **total deductions** means the total of the following:
-
-- (a) the total amount of combined tax and earner-related payments (within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)); and
-- (b) the total child support deductions; and
-- (c) the total salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
-- (d) the total contributions deducted under [subpart 1](#DLM379030); and
-- (e) employer contributions that are not compulsory employer contributions.
-
 <details><summary>Amendment history</summary>
 
-- Section 98(1)(a): amended, on 1 April 2019, by [section 386(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 98(1)(b): amended, on 1 April 2019, by [section 386(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 98(2): amended, on 1 April 2019, by [section 386(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 98(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 98(3)(d): amended, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 98(3)(e): added, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98: repealed, on 1 April 2020, by [section 34](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217753) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1233462"></a>
 
-#### 98A Quantifying short payments for the purposes of Income Tax Act 2007 and Tax Administration Act 1994
+#### 98A Short payments of employer contributions
 
-For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), an employer is treated as having an amount of short payment for a PAYE period equal to the difference between—
+For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), an employer is treated as having an amount of short payment for a PAYE period equal to the difference between—
 
-- (a) the amount of employer contribution that is treated as received by the Commissioner under [section 98(2)](#DLM379095) of this Act for the PAYE period; and
+- (a) the amount of employer contribution that is received by the Commissioner for the PAYE period; and
 - (b) the amount, for the PAYE period, of employer contribution included in their employment income information in accordance with this subpart.
 
 <details><summary>Amendment history</summary>
 
+- Section 98A heading: replaced, on 1 April 2020, by [section 35(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217754) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 98A: inserted, on 1 April 2008, by [section 62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107262) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98A: amended, on 1 April 2020, by [section 35(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217754) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 98A(a): amended, on 1 April 2020, by [section 35(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217754) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 98A(b): amended, on 1 April 2019, by [section 387](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175844) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -2530,36 +2684,13 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 
 #### 99 Short payments if not enough employer contribution remitted to cover all employees
 
-(1) This section applies if—
-
-- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart in their employment income information in respect of more than 1 of the employer’s employees; and
-- (b) the total amount received by the Commissioner for that PAYE period in respect of employer contribution under this subpart is less than the amounts shown in the employment income information in respect of all of those employees.
-
-(2) For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any one employee is given by the following formula:
-
-a × b ÷ c
-
-where—
-
-- (a) is the total employer contributions received by the Commissioner under this subpart for all of the employer’s employees for the month:
-- (b) is the employer contribution included in their employment income information for the relevant employee for the month referred to in item a:
-- (c) is the total employer contributions included in their employment income information for all the employer’s employees for the month referred to in item a.
-
-(3) Subsection (2) does not prevent the provider of a KiwiSaver scheme from crediting amounts on the basis provided for in the trust deed or other document governing employer contributions, rather than in accordance with the calculation under subsection (2).
-
-(4) For the purposes of this section, **employer contribution** does not include compulsory employer contribution to the extent of the employer’s entitlement to a tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 in relation to the contribution.
-
 <details><summary>Amendment history</summary>
 
-- Section 99(1)(a): amended, on 1 April 2019, by [section 388(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 99(1)(b): amended, on 1 April 2019, by [section 388(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 99(2) formula item a: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 99(2) formula item b: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 99(2) formula item c: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 99(2): amended, on 1 April 2008, by [section 63(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 99(4): added, on 1 April 2008, by [section 63(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 99: repealed, on 1 April 2020, by [section 36](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217755) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379100"></a>
 
@@ -2579,13 +2710,35 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (1) The provider of a KiwiSaver scheme must refund to the Commissioner any amount of employer contribution that was paid under this Act by the Commissioner in excess of the amount of the employer contribution that this Act requires.
 
+(1B) If an employee opts out after an employer contribution is paid to a provider by the Commissioner, the provider must refund the employer contribution to the Commissioner.
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 101(1): amended, on 19 December 2007, by [section 64(1)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 101(1): amended, on 19 December 2007, by [section 64(1)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101(1B): inserted, on 1 April 2020, by [section 37](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217756) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 101(2): repealed, on 19 December 2007, by [section 64(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="LMS333510"></a>
+
+#### 101AA What Commissioner must do with employer contribution refunded by provider
+
+(1) This section applies if an amount of employer contribution is refunded to the Commissioner by a provider under [section 101(1B)](#DLM379101).
+
+(2) The Commissioner must—
+
+- (a) refund the amount to a Crown Bank Account, if—
+  - (i) the amount has been paid out of a Crown Bank Account under [section 78](#DLM379056); and
+  - (ii) the amount has not been paid to the Commissioner by the employer to whom the employer contribution relates; or
+- (b) otherwise, refund the amount to the employer who made the employer contribution.
+
+<details><summary>Amendment history</summary>
+
+- Section 101AA: inserted, on 1 April 2020, by [section 38](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217758) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2668,12 +2821,14 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 - (a) is paid salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund; and
 - (b) is aged 18 or over; and
 - (c) is not entitled to withdraw an amount from a fund or scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause; and
+- (cb) must not have made a withdrawal under [clause 12B](#LMS333528) of the KiwiSaver scheme rules (which relates to life-shortening congenital condition withdrawals); and
 - (d) is not a defined benefit scheme member.
 
 <details><summary>Amendment history</summary>
 
 - Section 101C: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 101C(c): amended, on 1 July 2019, by [section 315](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145208) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 101C(cb): inserted, on 1 April 2020, by [section 39](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259299) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -2943,7 +3098,7 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 - (a) the person’s name and address; and
 - (b) the person’s tax file number; and
-- (c) the name and address of each of the person’s employers to whom the person intends that the suspension will apply; and
+- (c) the name and address of each of the person’s employers to whom the person intends that the suspension will apply, if required by the Commissioner; and
 - (d) the period of time for which the suspension is required; and
 - (e) in the case of an application made under [section 102(a)](#DLM379104), details of the financial hardship; and
 - (f) any other information that the Commissioner requires.
@@ -2952,7 +3107,7 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 - Section 103 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 103(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 103(2)(c): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 103(2)(c): replaced, on 1 April 2020, by [section 40](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261277) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 103(2)(d): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -2963,11 +3118,11 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 (1) The Commissioner must accept an application for a savings suspension, and grant a savings suspension, if the Commissioner is satisfied that the person meets the requirements of [section 102](#DLM379104), and the application is made in accordance with [section 103](#DLM379105).
 
-(2) A savings suspension granted in respect of an application made under [section 102(a)](#DLM379104) must be granted for a period of 3 months, unless the Commissioner agrees to a longer period.
+(2) A savings suspension granted in respect of an application made under [section 102(a)](#DLM379104) must be granted for a period of 92 days, unless the Commissioner agrees to a longer period.
 
 (3) A savings suspension granted in respect of an application made under [section 102(b)](#DLM379104) must be granted for—
 
-- (a) a minimum period of 3 months; and
+- (a) a minimum period of 92 days; and
 - (b) a maximum period of whichever is the shorter of—
   - (i) 1 year; or
   - (ii) the period specified in the application.
@@ -2976,8 +3131,10 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 - Section 104 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 104(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(2): amended, on 1 April 2020, by [section 41(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217759) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 104(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 104(3): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(3)(a): amended, on 1 April 2020, by [section 41(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217759) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 104(3)(b)(i): replaced, on 1 April 2019, by [section 317](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55659) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -2999,7 +3156,7 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
   - (ii) of the names of the relevant employers; and
   - (iii) that deductions of contributions may not be made from the salary or wages paid to the person by the relevant employers during the period of the suspension.
 
-(2) In this section, **relevant employer** means each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply.
+(2) In this section, **relevant employer**, for an application for a savings suspension that was required by the Commissioner to contain the information described in [section 103(2)(c)](#DLM379105), means each employer to whom the person stated, in the application, that the savings suspension was intended to apply.
 
 <details><summary>Amendment history</summary>
 
@@ -3011,7 +3168,7 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 - Section 105(1)(b)(i): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 105(1)(c)(i): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 105(1)(c)(iii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 105(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(2): replaced, on 1 April 2020, by [section 42](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261284) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -3037,28 +3194,31 @@ If an employer is notified under [section 105](#DLM379107), [subpart 1](#DLM3790
 
 A savings suspension granted under this subpart, while it is in force,—
 
-- (a) has effect, subject to [section 108](#DLM379111), in respect of each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply; and
+- (a) has effect, subject to [section 108](#DLM379111), in respect of each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply, if the application was required by the Commissioner to contain the information described in [section 103(2)(c)](#DLM379105); and
 - (b) may be used, if the person chooses, in respect of any other employer.
 
 <details><summary>Amendment history</summary>
 
 - Section 107 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 107: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 107(a): amended, on 1 April 2020, by [section 43(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261464) (and see [section 43(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261464) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 107(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM379111"></a>
 
-#### 108 Savings suspensions have 3-month minimum life
+#### 108 Savings suspensions have 92-day minimum life
 
 (1) The purpose of this section is to prevent employees requesting employers to stop and start deductions of contributions too often.
 
-(2) No savings suspension may be used in respect of an employer for less than 3 months unless the employer agrees.
+(2) No savings suspension may be used in respect of an employer for less than 92 days unless the employer agrees.
 
 <details><summary>Amendment history</summary>
 
+- Section 108 heading: amended, on 1 April 2020, by [section 44(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217760) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 108 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 108(2): amended, on 1 April 2020, by [section 44(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217760) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 108(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -3155,12 +3315,13 @@ The Commissioner must give notice to each affected employer known to the Commiss
 
 (2) The non-deduction notice is valid, for the purposes of [section 62(bb)](#DLM379034), for the first payment of salary or wages after the non-deduction notice is given to the person's employer. It is valid for subsequent payments of salary or wages, until the person revokes that non-deduction notice by giving to the employer another notice (a **revocation notice**), in accordance with subsection (3), stating that the employer must start making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
 
-(3) A person must not give a revocation notice to the employer within 3 months of giving a non-deduction notice to them, unless the employer agrees to receive the revocation notice within those 3 months.
+(3) A person must not give a revocation notice to the employer within 92 days of giving a non-deduction notice to them, unless the employer agrees to receive the revocation notice within those 92 days.
 
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 235](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505237) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 112B(1): amended, on 1 July 2019, by [section 318](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145210) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 112B(3): amended, on 1 April 2020, by [section 45](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217761) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -5716,6 +5877,22 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 </details>
 
+<a id="LMS333512"></a>
+
+#### 221B Commissioner may make certain assumptions
+
+The Commissioner is entitled, in the absence of information to the contrary, to assume the following:
+
+- (a) for the purposes of [sections 69(1)(b)](#DLM379043), [73(1)(c)](#DLM379051), and [85(1)(b)](#DLM379064), that an amount included in employment income information has been deducted from salary or wages:
+- (b) for the purposes of [section 85(2)(a)](#DLM379064), if employment income information includes the date of the payday on which an amount was deducted from salary or wages, that the amount was deducted from salary or wages on that date:
+- (c) for the purposes of [sections 73(1)(c)](#DLM379051), [85(1)(b)](#DLM379064), and [95B(1)(b)](#LMS333508), that an employer to whom an amount included in employment income information relates has sufficient funds available at the relevant time to be able to pay the amount to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 221B: inserted, on 1 April 2020, by [section 46](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217763) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM379472"></a>
 
 #### 222 Role of Commissioner under this Act
@@ -5773,14 +5950,14 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 (1A) The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
-(1B) Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 3-month period that starts on either the date under paragraph (a) or the date under paragraph (b)—
+(1B) Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 62-day period that starts on either the date under paragraph (a) or the date under paragraph (b)—
 
 - (a) the date under this paragraph is the earlier of—
   - (i) the date, decided by the Commissioner, when the Commissioner receives the first contribution in respect of A, if A is a person to whom [subpart 1](#DLM379030) of Part 3 applies:
   - (ii) the date that the Commissioner is given notice or otherwise knows that A is a member of the KiwiSaver scheme:
 - (b) the date under this paragraph is the date, decided by the Commissioner, when A is first a member or must first become a member as provided by [section 15(1)(b)](#DLM378846) or [36(1)(b)](#DLM378875).
 
-(1C) If A has transferred to their first KiwiSaver scheme from a complying superannuation fund, and A was a member of the complying superannuation fund for more than 3 months before transferring, the date for the purposes of subsection (1A) is the day on which the Commissioner is given notice that A has transferred or the day, decided by the Commissioner, that A has transferred.
+(1C) If A has transferred to their first KiwiSaver scheme from a complying superannuation fund, and A was a member of the complying superannuation fund for more than 62 days before transferring, the date for the purposes of subsection (1A) is the day on which the Commissioner is given notice that A has transferred or the day, decided by the Commissioner, that A has transferred.
 
 (2) The provider must use the contribution allocation for A to credit the contribution across the investment products of the KiwiSaver scheme to which A has subscribed or been allocated.
 
@@ -5796,7 +5973,9 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 - Section 226(1): repealed (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 5](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481411) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1B): replaced (with effect on 1 May 2015), on 27 May 2015, by [section 4(2)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481410) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
+- Section 226(1B): amended, on 1 April 2020, by [section 47(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217764) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 226(1C): inserted, on 19 December 2007, by [section 98(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1C): amended, on 1 April 2020, by [section 47(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217764) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 226(1C): amended (with effect on 1 May 2015), on 27 May 2015, by [section 4(3)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481410) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 98(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(2B): inserted, on 19 December 2007, by [section 98(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -5840,12 +6019,15 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 - (g) prescribing the maximum number of persons that the Minister may appoint under [section 132](#DLM379149):
 - (h) specifying information that must be contained in the instrument of appointment referred to in [section 132](#DLM379149):
 - (i) providing for fees or charges that must be treated as fees for the purposes of this Act:
-- (j) prescribing matters that are relevant to a determination or consideration as to whether a fee is unreasonable for the purposes of clause 2 of the KiwiSaver scheme rules or [section 118](#DLM379129):
-- (k) prescribing circumstances in which the purchase of an estate in land enables a withdrawal under clause 8 of the KiwiSaver scheme rules:
-- (l) prescribing circumstances for the purposes of clause 8(3)(a) and (3B)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) and (3B)(c)(ii) of the KiwiSaver scheme rules:
-- (m) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
-- (n) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by clause 14 of the KiwiSaver scheme rules:
+- (j) prescribing matters that are relevant to a determination or consideration as to whether a fee is unreasonable for the purposes of [clause 2](#DLM379489) of the KiwiSaver scheme rules or [section 118](#DLM379129):
+- (k) prescribing circumstances in which the purchase of an estate in land enables a withdrawal under [clause 8](#DLM379497) of the KiwiSaver scheme rules:
+- (l) prescribing circumstances for the purposes of [clause 8(3)(a) and (3B)(a)](#DLM379497) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) and (3B)(c)(ii) of the KiwiSaver scheme rules:
+- (m) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of [clause 11](#DLM379702) of the KiwiSaver scheme rules:
+- (mb) prescribing conditions that are regarded as life-shortening congenital conditions for the purposes of [clause 12B](#LMS333528) of the KiwiSaver scheme rules:
+- (n) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by [clause 14](#DLM379709) of the KiwiSaver scheme rules:
 - (o) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(1B) For the purposes of subsection (1)(mb), **life-shortening congenital condition** means a condition that exists for a person from the date of their birth and is likely to reduce the life expectancy for persons in general with the condition below the New Zealand superannuation qualification age.
 
 (2) Regulations may be made under this section for the purpose of a matter dealt with in [Part 4](#DLM379122) only on the recommendation of the Minister.
 
@@ -5864,6 +6046,8 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 - Section 228: replaced, on 1 December 2014, by [section 100](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561468) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 228(1)(l): replaced, on 1 April 2015, by [section 6](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419300) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 228(1)(mb): inserted, on 1 April 2020, by [section 48(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259309) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 228(1B): inserted, on 1 April 2020, by [section 48(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259309) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -6142,6 +6326,22 @@ Non-compliance with financial markets legislation, as defined in [section 6(1)](
 
 </details>
 
+<a id="LMS333527"></a>
+
+#### 243 Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
+
+Non-compliance with an enactment related to securities is ignored if the non-compliance—
+
+- (a) results from the enactment of [sections 39](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259299), [48](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259309), [50](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765), [83](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382), [103(1) and (3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649), [148](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268382), [167](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259315), and [188](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259326) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020; and
+- (b) relates to a product disclosure statement, or to information lodged on the relevant disclosure register, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
+- (c) comes to an end before 31 January 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 243: inserted, on 1 April 2020, by [section 49](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259311) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6339,15 +6539,18 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 - (a) the date on which the member reaches the New Zealand superannuation qualification age:
 - (b) the 5-year grandparenting date
 
-**grandparented member** means a member for whom 1 of the following dates is before 1 July 2019:
+**grandparented member**—
 
-- (a) the date on which the member first became a member of a KiwiSaver scheme:
-- (b) the date, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
-- (c) the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
+- (a) means a member for whom 1 of the following dates is before 1 July 2019:
+  - (i) the date on which the member first became a member of a KiwiSaver scheme:
+  - (ii) the date, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
+  - (iii) the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
+- (b) does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4: replaced, on 1 July 2019, by [section 320(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 1 clause 4(6) **grandparented member**: replaced, on 1 April 2020, by [section 320(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -6443,7 +6646,10 @@ A manager may reasonably require a member who applies to make a permitted withdr
 - (ab) *\[Repealed\]*
 - (b) the person has been a member of 1 or more KiwiSaver schemes or complying superannuation funds for a combined total period of 3 years or more.
 
-(2) Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
+(2) An amount of contribution that is deducted from salary or wages under this Act is treated, for the purposes of subclause (1)(a), as received by the Commissioner,—
+
+- (a) for employment income information received by the Commissioner that includes the date of the payday on which the deduction was made, on that date; or
+- (b) otherwise, on the 15th day of the month in which the deduction was made.
 
 (3) A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land located in New Zealand (whether alone or as a joint tenant or tenant in common) if—
 
@@ -6511,6 +6717,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 1 clause 8(1)(ab): repealed (with effect on 1 April 2015), on 27 May 2015, by [section 4](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485538) of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
 - Schedule 1 clause 8(1)(b): replaced (with effect on 1 April 2015), on 27 May 2015, by [section 4](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485538) of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
+- Schedule 1 clause 8(2): replaced, on 1 April 2020, by [section 50(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 1 clause 8(3): amended, on 1 April 2015, by [section 8(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(3B): inserted, on 1 April 2015, by [section 8(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(4): replaced, on 1 July 2013, by [section 189(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -6603,13 +6810,55 @@ If a member dies, the manager must,—
 
 </details>
 
+<a id="LMS333528"></a>
+
+#### 12B Withdrawal in cases of life-shortening congenital conditions
+
+(1) A member may apply under this clause for a withdrawal, in addition to a withdrawal on the grounds of serious illness under [clause 11(1)(g)](#DLM379702) or [12](#DLM379705), when the member suffers from a condition that exists from the date of their birth—
+
+- (a) that is identified as a life-shortening congenital condition by a regulation made under [section 228(1)(mb)](#DLM379479) (a **listed condition**); or
+- (b) for which the member has medical evidence to verify that the congenital condition is expected to reduce life expectancy below the New Zealand superannuation qualification age for the member or for persons in general with the condition (a **non-listed condition**).
+
+(2) The member may apply under [clause 13](#DLM379708) for a congenital condition withdrawal to the manager (in the case of a restricted KiwiSaver scheme) or supervisor (in the case of any other KiwiSaver scheme) if,—
+
+- (a) for a listed condition that exists for a person from the date of their birth, the manager or the supervisor, as applicable, is satisfied that a medical certificate issued by a medical practitioner verifies that the member suffers from the condition:
+- (b) for a non-listed condition that exists for a person from the date of their birth, the manager or the supervisor, as applicable, is satisfied that a medical certificate issued by a medical practitioner verifies that—
+  - (i) the condition is a life-shortening congenital condition for the member or for persons in general with the condition; and
+  - (ii) the member suffers from the condition.
+
+(3) The member may choose the amount of the congenital condition withdrawal, which may be up to the value of their accumulation.
+
+(4) For the purposes of the KiwiSaver scheme rules, a member who makes a congenital condition withdrawal is treated as if—
+
+- (a) they are not a grandparented member; and
+- (b) they have reached the New Zealand superannuation qualification age referred to in [clause 4(1)](#DLM379491).
+
+(5) A withdrawal under this clause does not prevent a member continuing in paid employment. However, no Crown contribution or compulsory employer contribution is payable in relation to the member’s continuing contributions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12B: inserted, on 1 April 2020, by [section 50(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
 <a id="DLM379708"></a>
 
-#### 13 Application for withdrawal for significant financial hardship or serious illness
+#### 13 Application for withdrawal for significant financial hardship, serious illness, or life-shortening congenital condition
 
-(1) The application for a withdrawal under [clause 10](#DLM379701) or [12](#DLM379705) must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
+(1) The application for a withdrawal under [clause 10](#DLM379701), [12](#DLM379705), or [12B](#LMS333528) must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
 (1B) The application for a withdrawal under [clause 10](#DLM379701) must include a completed statutory declaration in respect of the member’s assets and liabilities.
+
+(1C) The application by a member for a withdrawal under [clause 12B](#LMS333528) must include—
+
+- (a) a completed statutory declaration by the member to acknowledge that they understand—
+  - (i) first, that their KiwiSaver funds are to be released to them as if they had reached the New Zealand superannuation qualification age; and
+  - (ii) secondly, that after the withdrawal of the funds, they are no longer eligible to receive Crown contributions or compulsory employer contributions in relation to their future contributions, if any; and
+- (b) a medical certificate issued by a medical practitioner that verifies that the member suffers from—
+  - (i) a listed condition:
+  - (ii) a non-listed condition that is a life-shortening congenital condition.
+
+(1D) For the purposes of subclause (1C)(b)(i) and [clause 12B(2)](#LMS333528), **medical practitioner** has the meaning given in the definition set out in the Social Security Act 2018, [schedule 2](../2018/32-social-security-act-2018.md#DLM6784375).
 
 (2) The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
@@ -6618,9 +6867,13 @@ If a member dies, the manager must,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 13 heading: replaced, on 1 April 2020, by [section 50(3)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 1 clause 13(1): amended, on 1 April 2020, by [section 50(3)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 1 clause 13(1): amended, on 1 December 2014, by [section 108(18)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 13(1): amended, on 19 December 2007, by [section 102(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Schedule 1 clause 13(1B): inserted, on 19 December 2007, by [section 102(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 13(1C): inserted, on 1 April 2020, by [section 50(3)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 1 clause 13(1D): inserted, on 1 April 2020, by [section 50(3)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217765) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 1 clause 13(2): amended, on 1 December 2014, by [section 108(19)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -7050,8 +7303,6 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
-
-Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116) (2011 No 8)
 
