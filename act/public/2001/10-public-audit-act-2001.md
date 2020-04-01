@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 1 April 2020
 
 **Assent:** 6 April 2001
 
@@ -1015,6 +1015,8 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 
 [s 5(1)(d)](#DLM88578)
 
+A workforce development council established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
 Armed Forces Canteen Council
 
 Auckland Aotea Centre Board of Management
@@ -1125,6 +1127,7 @@ Winston Churchill Memorial Trust
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by [section 85(c)](../2005/38-registered-architects-act-2005.md#DLM344301) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Arts boards: repealed, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1932,6 +1935,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 124](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831743)
 
