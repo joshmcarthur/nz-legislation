@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2019
+**Version as at:** 1 April 2020
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -2171,41 +2171,41 @@ The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a person at the single living alone rate | $475.42 a week |
-|  | - (b) to a person at the single sharing accommodation rate | $437.14 a week |
-|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $360.42 a week |
+| 1 | - (a) to a person at the single living alone rate | $490.73 a week |
+|  | - (b) to a person at the single sharing accommodation rate | $451.29 a week |
+|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $372.27 a week |
 | - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
-|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $720.84 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
-|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $682.86 a week, subject to Income Test 3 |
-| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $45.28 a week |
-| - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $40.10 per week |
+|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $744.54 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
+|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $705.26 a week, subject to Income Test 3 |
+| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $46.03 a week |
+| - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $40.77 per week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a): amended, on 1 April 2019 (immediately after being amended by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 1(a): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 1(a): amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(b): amended, on 1 April 2019 (immediately after being amended by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 1(b): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 1(b): amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(c): amended, on 1 April 2019 (immediately after being amended by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(a): amended, on 1 April 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 2(a): amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 2(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(b): amended, on 1 April 2019 (immediately after being amended by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 2(b): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 2(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 3: amended, on 1 April 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 3: amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 1 clause 3: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 clause 3: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 3: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 4: replaced, on 1 April 2014, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 1 clause 4: amended, on 1 April 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+- Schedule 1 clause 4: amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
 </details>
 
@@ -3317,13 +3317,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)
+
 [New Zealand Superannuation and Retirement Income Amendment Act 2019](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294679) (2019 No 77)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 27](../2019/56-statutes-amendment-act-2019.md#LMS59029)
 
 Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 1](../2019/10-accident-compensation-amendment-act-2019.md#LMS31112)
-
-Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
 
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45): [Part 1](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26072)
 
