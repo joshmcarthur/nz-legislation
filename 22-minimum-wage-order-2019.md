@@ -10,9 +10,9 @@ gazetted: "2019-02-21"
 
 # Minimum Wage Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/22/en/2019-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/22/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2019
+**Version as at:** 1 April 2020
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Minimum Wage Order 2019: revoked, on 1 April 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) of the Minimum Wage Order 2020 (LI 2020/9).
+
+</details>
 
 This order is made under [sections 4](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174301), and [4B](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174309) of the [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74092) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Workplace Relations and Safety made after complying with [section 5(2)](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74416) of that Act.
 
@@ -178,5 +184,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minimum Wage Order 2020 (LI 2020/9): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md)
 
 [Minimum Wage Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) (LI 2019/131)
