@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 April 2020
 
 **Assent:** 7 August 2014
 
@@ -470,13 +470,13 @@ VANZ must tell a claimant that he or she has the right to apply for a review of 
 
 (6) If the hypothesis is consistent with the statement of principles, the fourth step is to accept the claim, unless there are reasonable grounds for believing that the veteran’s injury, illness, or death was not service-related.
 
-(7) In this section and section [15](#DLM5922607), **statement of principles** means a statement of principles that, under section [22](#DLM5537944)(6) and regulations made under section [265](#DLM5551225), applies for the purposes of this Act.
+(7) In this section and section [15](#DLM5922607), **statement of principles** means a statement of principles that, under section [22(6)](#DLM5537944) and regulations made under section [265](#DLM5551225), applies for the purposes of this Act.
 
 <a id="DLM5922607"></a>
 
 #### 15 Where no statement of principles applies
 
-(1) This section applies if, under section [14](#DLM5922606)(4), there is no applicable statement of principles.
+(1) This section applies if, under section [14(4)](#DLM5922606), there is no applicable statement of principles.
 
 (2) The person deciding whether to accept the claim must decide whether the claim is consistent with an hypothesis that is reasonable.
 
@@ -521,7 +521,7 @@ The process set out in sections [14](#DLM5922606) and [15](#DLM5922607) applies 
 
 #### 18 Application of section 17(4) to veterans with qualifying operational service
 
-(1) Section [17](#DLM5959330)(4) does not preclude the production of evidence (whether strictly legal evidence or not) showing that any conditions that resulted in the disablement or death of the person were possibly service-related.
+(1) Section [17(4)](#DLM5959330) does not preclude the production of evidence (whether strictly legal evidence or not) showing that any conditions that resulted in the disablement or death of the person were possibly service-related.
 
 (2) If that evidence is produced, then (in the absence of evidence to the contrary), the person's condition is to be treated as service-related.
 
@@ -791,7 +791,7 @@ The production in proceedings of a statement of principles or an amendment of a 
 
 (1) The purpose of the Code is to meet the reasonable expectations of veterans and claimants (including the highest practicable standard of service and fairness) about how VANZ should deal with them, by—
 
-- (a) specifying what VANZ will do, in performing its functions and exercising its powers, to ensure that it acts in accordance with the principles in section [10](#DLM5537938)(b); and
+- (a) specifying what VANZ will do, in performing its functions and exercising its powers, to ensure that it acts in accordance with the principles in section [10(b)](#DLM5537938); and
 - (b) conferring rights on veterans and claimants and imposing obligations on VANZ in relation to how VANZ should deal with the veterans and claimants; and
 - (c) providing for the procedure for lodging and dealing with complaints about breaches of the Code by VANZ; and
 - (d) providing—
@@ -822,7 +822,7 @@ The production in proceedings of a statement of principles or an amendment of a 
 
 #### 34 Approval of draft Code by Minister
 
-(1) If the Minister agrees with the draft Code forwarded to him or her under section [33](#DLM5538054)(5), the Minister must,—
+(1) If the Minister agrees with the draft Code forwarded to him or her under section [33(5)](#DLM5538054), the Minister must,—
 
 - (a) by notice in the *Gazette*, approve the Code; and
 - (b) present the Code to the House of Representatives within 12 sitting days after approving the Code; and
@@ -885,7 +885,7 @@ The Code is a disallowable instrument for the purposes of the [Legislation Act 2
   - (iii) before 21 April 1975, in connection with 41 Squadron RNZAF in Vietnam:
 - (b) every spouse, partner, child, and dependant of every veteran referred to in paragraph (a).
 
-(2) This Part also applies in relation to a veteran's claim if VANZ has determined under section [84](#DLM5672901)(2) that the claim is to be dealt with under this Part.
+(2) This Part also applies in relation to a veteran's claim if VANZ has determined under section [84(2)](#DLM5672901) that the claim is to be dealt with under this Part.
 
 <a id="DLM5537948"></a>
 
@@ -1439,7 +1439,7 @@ When a dependant who is receiving a dependant's pension dies, the entitlement to
 
 #### 79 Certain children not entitled to dependant's pension
 
-A child who is receiving a children's pension under section [72](#DLM5537979)(3) or (4) is not entitled to a dependant's pension.
+A child who is receiving a children's pension under section [72(3) or (4)](#DLM5537979) is not entitled to a dependant's pension.
 
 <a id="DLM5998607"></a>
 
@@ -1495,7 +1495,7 @@ This Part—
   - (i) every veteran with qualifying operational service performed on or after 1 April 1974; and
   - (ii) every spouse, partner, child, and dependant of every veteran referred to in subparagraph (i); but
 - (b) does not apply to the following persons:
-  - (i) the veterans referred to in section [38](#DLM5537947)(1)(a)(ii) and (iii); and
+  - (i) the veterans referred to in section [38(1)(a)(ii) and (iii)](#DLM5537947); and
   - (ii) every spouse, partner, child, and dependant of every veteran referred to in subparagraph (i).
 
 <a id="DLM5672901"></a>
@@ -1504,7 +1504,7 @@ This Part—
 
 (1) Subsection (2) applies to a claim that—
 
-- (a) is made by or in relation to a veteran referred to in section [83](#DLM5602201)(a)(i); and
+- (a) is made by or in relation to a veteran referred to in section [83(a)(i)](#DLM5602201); and
 - (b) relates to injury, illness, or death that is attributable in part to circumstances before 1 April 1974 and in part to circumstances on or after 1 April 1974.
 
 (2) This Part applies to the claim unless VANZ determines that the claim should be dealt with under Part [3](#DLM5537946).
@@ -1937,7 +1937,7 @@ Within 13 weeks after VANZ accepts a veteran's claim for entitlements under Part
 (2) VANZ may provide rehabilitation under subsection (1) before—
 
 - (a) any assessment of the veteran is undertaken or completed for the purposes of this Part; or
-- (b) starting or concluding its consideration of the matters specified in section [128](#DLM5602231)(1).
+- (b) starting or concluding its consideration of the matters specified in section [128(1)](#DLM5602231).
 
 (3) To avoid doubt, subsections (1) and (2) do not prevent the provision of treatment before an individual rehabilitation plan is agreed.
 
@@ -2162,7 +2162,7 @@ The purpose of social rehabilitation is to assist in restoring a veteran's indep
 - (b) as a result, obtained employment; but
 - (c) is unable to maintain the employment because of his or her incapacity.
 
-(4) This section is subject to section [128](#DLM5602231)(2) and (3).
+(4) This section is subject to section [128(2) and (3)](#DLM5602231).
 
 <a id="DLM5602233"></a>
 
@@ -2201,8 +2201,8 @@ An occupational assessment must be undertaken by an assessor appointed under sec
 
 (2) The report must—
 
-- (a) identify the types of work for the purposes of section [130](#DLM5602233)(a); and
-- (b) take into account the information, discussions, and comments referred to in section [132](#DLM5602235)(1).
+- (a) identify the types of work for the purposes of section [130(a)](#DLM5602233); and
+- (b) take into account the information, discussions, and comments referred to in section [132(1)](#DLM5602235).
 
 (3) VANZ must provide a copy of the report to the veteran and the medical assessor.
 
@@ -2254,7 +2254,7 @@ A medical assessment must be undertaken by a medical practitioner appointed unde
 
 (2) The report must—
 
-- (a) contain the determination required by section [130](#DLM5602233)(b); and
+- (a) contain the determination required by section [130(b)](#DLM5602233); and
 - (b) take into account the matters referred to in section [136](#DLM5602239).
 
 (3) VANZ must provide a copy of the report to the veteran.
@@ -2338,7 +2338,7 @@ VANZ must establish and administer a veterans' independence programme (the **pro
 Regulations may be made under section [265](#DLM5551225) that specify—
 
 - (a) the services and support provided under the programme:
-- (b) the criteria for the purposes of section [141](#DLM5618928)(2):
+- (b) the criteria for the purposes of section [141(2)](#DLM5618928):
 - (c) the amounts that may be paid under the programme:
 - (d) the circumstances in which and the method by which payments are to be made:
 - (e) the persons to whom payments will be made:
@@ -2591,8 +2591,6 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 **income** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
-**Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that is in excess of $100 per week
-
 **living alone**, in relation to a single person, has the meaning given to it by section [159](#DLM5537728)
 
 **New Zealand superannuation** means New Zealand superannuation paid or payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
@@ -2630,6 +2628,7 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 - Section 158(1) **dependent child** paragraph (d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 158(1) **full-time employment**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) **income**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 158(1) **Income Test 3**: repealed, on 1 April 2020, by [section 18](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206329) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 158(2)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -2814,11 +2813,11 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 #### 165 Veteran’s ability to earn employment income
 
-(1) This section applies to a veteran who is receiving a veteran’s pension under section [164](#DLM5537734)(1).
+(1) This section applies to a veteran who is receiving a veteran’s pension under section [164(1)](#DLM5537734).
 
 (2) The veteran does not cease to be entitled to a veteran’s pension merely because he or she, at any time, is no longer prevented from undertaking employment because of a mental or physical infirmity.
 
-(3) However, if a medical practitioner or nurse practitioner certifies in accordance with section [166](#DLM5538028)(2) that the veteran is not prevented from undertaking full-time employment as a result of a mental or physical infirmity, the veteran's entitlement to a veteran's pension under section [164](#DLM5537734) ceases.
+(3) However, if a medical practitioner or nurse practitioner certifies in accordance with section [166(2)](#DLM5538028) that the veteran is not prevented from undertaking full-time employment as a result of a mental or physical infirmity, the veteran's entitlement to a veteran's pension under section [164](#DLM5537734) ceases.
 
 1954 No 54 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
@@ -2930,26 +2929,31 @@ A veteran’s pension commences on the later of—
 
 <a id="DLM5537722"></a>
 
-#### 171 Abatement of veteran's pension
+#### 171 Abatement of veteran’s pension
 
-(1) The amount payable to a veteran who is entitled to a veteran’s pension under section [161](#DLM6209616) at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate is subject to abatement in accordance with Income Test 3.
+(1) The amount payable to a veteran who is entitled to a veteran’s pension under [section 161](#DLM6209616) or [164](#DLM5537734) is subject to abatement in accordance with regulations made under [section 265](#DLM5551225).
 
-(2) The amount payable to a veteran who is entitled to a veteran’s pension under section [164](#DLM5537734) is subject to abatement in accordance with—
+(2) Regulations made under [section 265](#DLM5551225) may require different abatement (for example, different income tests, abatement rates, and abatement thresholds (for example, amounts, ranges, or both, of income per week)) for—
 
-- (a) subsection (3), if the veteran receives the veteran’s pension at the relationship rate, the single living alone rate, or the single sharing accommodation rate:
-- (b) subsection (4), if the veteran receives the veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate.
+- (a) a veteran’s pension under [section 161](#DLM6209616) and a veteran’s pension under [section 164](#DLM5537734):
+- (b) a veteran’s pension under [section 164](#DLM5537734) if the veteran receives the veteran’s pension at—
+  - (i) the relationship rate, the single living alone rate, or the single sharing accommodation rate:
+  - (ii) the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate.
 
-(3) VANZ must, in calculating the veteran’s pension payable to a veteran to whom this subsection applies, reduce the amount of the pension payable by—
+(3) Regulations made under [section 265](#DLM5551225) that increase an amount of an abatement threshold (prescribed by regulations of that kind) for abatement of a veteran’s pension under [section 161](#DLM6209616) or [164](#DLM5537734)—
 
-- (a) 30 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that is in excess of $100 per week, but not in excess of $200 per week; and
-- (b) 70 cents for every $1 of the employment income derived by the veteran (before the deduction of income tax) that is in excess of $200 per week.
+- (a) must state the date on which they are to have effect (which may be a date before the date on which they were made); and
+- (b) apply to abatement thresholds as applicable on or after the date on which the regulations have effect.
 
-(4) VANZ must, in calculating the veteran’s pension payable to a veteran to whom this subsection applies, reduce the amount of the pension payable by—
+(4) Subsection (3) does not authorise any payment to be made before the date on which the regulations that increase the abatement threshold are made.
 
-- (a) 30 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner in excess of $100 per week, but not in excess of $200 per week; and
-- (b) 70 cents for every $1 of the combined income derived by the veteran and the veteran’s spouse or partner in excess of $200 per week.
+2018 No 32 [s 452](../2018/32-social-security-act-2018.md#DLM6784026)
 
-1954 No 54 s 74D
+<details><summary>Amendment history</summary>
+
+- Section 171: replaced, on 1 April 2020, by [section 19](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206331) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM5640914"></a>
 
@@ -3026,7 +3030,7 @@ A veteran’s pension commences on the later of—
 (3) Subsection (4) applies on the death of the spouse or partner of a veteran if, on the date of death, the spouse or partner is—
 
 - (a) ordinarily resident in New Zealand; and
-- (b) receiving a veteran’s pension under section [162](#DLM5538024)(2).
+- (b) receiving a veteran’s pension under section [162(2)](#DLM5538024).
 
 (4) The amount specified in regulations made under section [265](#DLM5551225) is payable to the surviving veteran.
 
@@ -3130,7 +3134,7 @@ Section [182](#DLM5650812)—
 
 - (a) applies to a country if it is not a country with whose government New Zealand has a reciprocity agreement in force under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) of the Social Security Act 2018, that relates to the veteran's pension; and
 - (b) applies to a person if he or she has left New Zealand at a time when he or she—
-  - (i) was intending to reside for a period longer than 26 weeks in a country (or 2 or more countries) to which this subsection applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of section [190](#DLM5538047)(1)); or
+  - (i) was intending to reside for a period longer than 26 weeks in a country (or 2 or more countries) to which this subsection applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of section [190(1)](#DLM5538047)); or
   - (ii) was intending to travel for a period longer than 26 weeks, but not intending to reside in any country other than New Zealand.
 
 1954 No 54 [s 74J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
@@ -3145,9 +3149,9 @@ Section [182](#DLM5650812)—
 
 #### 182 Entitlement to payments overseas
 
-(1) A person to whom this section applies is entitled to be paid a veteran's pension at the appropriate rate specified in section [183](#DLM5650813)(1),—
+(1) A person to whom this section applies is entitled to be paid a veteran's pension at the appropriate rate specified in section [183(1)](#DLM5650813),—
 
-- (a) in the case of a person who has left New Zealand at a time when he or she was intending to reside for a period longer than 26 weeks in a country (or 2 or more countries) to which this section applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of section [190](#DLM5538047)(1)), until he or she—
+- (a) in the case of a person who has left New Zealand at a time when he or she was intending to reside for a period longer than 26 weeks in a country (or 2 or more countries) to which this section applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of section [190(1)](#DLM5538047)), until he or she—
   - (i) begins to reside in a country that is not a country to which this section applies; or
   - (ii) begins to reside in New Zealand again; or
   - (iii) begins to receive a veteran's pension otherwise than under this section; or
@@ -3175,12 +3179,12 @@ Section [182](#DLM5650812)—
 
 #### 183 Rates of veteran's pension payable overseas
 
-(1) The rates referred to in section [182](#DLM5650812)(1) are,—
+(1) The rates referred to in section [182(1)](#DLM5650812) are,—
 
 - (a) for a single person, a rate that is a proportion (calculated under section [184](#DLM5537756)) of the single sharing accommodation rate:
 - (b) for a person who is married or in a civil union or in a de facto relationship, a rate that is a proportion (calculated under section [184](#DLM5537756)) of the relationship rate.
 
-(2) If section [171](#DLM5537722)(2) applies to a person for whom an amount is specified by subsection (1), the calculation under section [184](#DLM5537756) of the proportion of the amount he or she is entitled to be paid must be made in respect of that amount after it has been abated under that section.
+(2) If section [171(2)](#DLM5537722) applies to a person for whom an amount is specified by subsection (1), the calculation under section [184](#DLM5537756) of the proportion of the amount he or she is entitled to be paid must be made in respect of that amount after it has been abated under that section.
 
 (3) This section is subject to section [186](#DLM5537753).
 
@@ -3190,7 +3194,7 @@ Section [182](#DLM5650812)—
 
 #### 184 Calculation of amount of veteran's pension payable overseas
 
-The proportion referred to in section [183](#DLM5650813)(1) is to be calculated by—
+The proportion referred to in section [183(1)](#DLM5650813) is to be calculated by—
 
 - (a) treating each period during which the person concerned has resided in New Zealand while aged 20 or more and less than 65 as whole calendar months and (where applicable) additional days; and
 - (b) adding the number of additional days (if any), dividing the total by 30, and disregarding any remainder; and
@@ -3409,7 +3413,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
   *b* is the whole number of years the person has resided in New Zealand since turning 20 years:
 
 - (c) in the case of a person who is resident in a specified Pacific country and was, immediately before [section 74P(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 came into force, being paid a veteran’s pension under [section 17BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 as it was immediately before that date, the higher of—
-  - (i) the amount he or she was being paid immediately before that date (subject to abatement under section [171](#DLM5537722)(2) if that section applies to the person); and
+  - (i) the amount he or she was being paid immediately before that date (subject to abatement under section [171(2)](#DLM5537722) if that section applies to the person); and
   - (ii) the appropriate amount payable under paragraph (a) or (b).
 
 (2) For the purposes of this section, the base rate is,—
@@ -3756,14 +3760,14 @@ The Defence Force must, in its annual report,—
 
 - (a) provide a comparison of—
   - (i) the period of time on average that VANZ takes to make decisions on claims for entitlement under this Act during the year; and
-  - (ii) the 30-working-day period specified under section [11](#DLM5922603)(2) (or any shorter period agreed between the Minister and VANZ); and
-- (b) report on the implementation of the systems and procedures referred to in section [199](#DLM5538063)(c).
+  - (ii) the 30-working-day period specified under section [11(2)](#DLM5922603) (or any shorter period agreed between the Minister and VANZ); and
+- (b) report on the implementation of the systems and procedures referred to in section [199(c)](#DLM5538063).
 
 <a id="DLM5587211"></a>
 
 #### 212 Appointment of assessors and examiners
 
-(1) VANZ must appoint as many health practitioners as it considers necessary to do assessments or examinations under sections [27](#DLM5922610)(1)(c) and (2)(c), [124](#DLM5602226), [130](#DLM5602233), and [166](#DLM5538028)(1), and clause [48](#DLM5602403) or [50](#DLM5602406) of Schedule 2.
+(1) VANZ must appoint as many health practitioners as it considers necessary to do assessments or examinations under sections [27(1)(c) and (2)(c)](#DLM5922610), [124](#DLM5602226), [130](#DLM5602233), and [166(1)](#DLM5538028), and clause [48](#DLM5602403) or [50](#DLM5602406) of Schedule 2.
 
 (2) VANZ may appoint a health practitioner to do assessments under the Act generally, or in respect of particular sections of the Act.
 
@@ -3920,7 +3924,7 @@ VANZ may collect information for the following purposes:
 - (b) conduct the review on the papers without a hearing:
 - (c) comply with—
   - (i) the principles of natural justice; and
-  - (ii) the principles specified in section [10](#DLM5537938)(b); and
+  - (ii) the principles specified in section [10(b)](#DLM5537938); and
   - (iii) any other relevant provision of this Act and any regulations made under this Act in accordance with section [216](#DLM5640603).
 
 1954 No 54 [s 15B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
@@ -3971,7 +3975,7 @@ VANZ may collect information for the following purposes:
 - (a) to decline entitlement under this Act on the basis that the service on which the claim for entitlement is based is not qualifying service; or
 - (b) to decline entitlement to a veteran's pension under Part [6](#DLM5537987) on the basis that the service on which a claim for entitlement is based is not qualifying operational service.
 
-(3) The function of the review panel is to conduct the review in accordance with section [219](#DLM5559113)(4).
+(3) The function of the review panel is to conduct the review in accordance with section [219(4)](#DLM5559113).
 
 <a id="DLM5559119"></a>
 
@@ -3990,7 +3994,7 @@ VANZ may collect information for the following purposes:
 
 (1) The review panel may seek and receive any information that the review panel considers reasonably necessary to decide the review from any person with relevant expertise (for example, an historian).
 
-(2) The review panel's ability to seek and receive information under this section is in addition to the ability to require information under section [221](#DLM5559115)(1).
+(2) The review panel's ability to seek and receive information under this section is in addition to the ability to require information under section [221(1)](#DLM5559115).
 
 <a id="DLM5559121"></a>
 
@@ -4054,7 +4058,7 @@ If the members of the review panel are unable to agree how to decide a review, t
 (5) The appeal board must comply with—
 
 - (a) the principles of natural justice; and
-- (b) the principles specified in section [10](#DLM5537938)(b); and
+- (b) the principles specified in section [10(b)](#DLM5537938); and
 - (c) any other relevant provision of this Act and any regulations made under section [265](#DLM5551225) of this Act.
 
 1954 No 54 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); 2013 No 60 [s 14](../2013/60-inquiries-act-2013.md#DLM1566149)
@@ -4448,7 +4452,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (c) all money paid into the fund by way of grants, donations, or gifts:
 - (d) all property held by the Crown as capital of the fund:
 - (e) all money derived from the sale of any property held by the Crown as capital of the fund:
-- (f) all income transferred to capital under section [261](#DLM5538090)(3).
+- (f) all income transferred to capital under section [261(3)](#DLM5538090).
 
 (4) The income of the fund comprises—
 
@@ -4480,7 +4484,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 (1) VANZ must prepare an annual report of the fund, including—
 
 - (a) annual financial statements prepared in accordance with generally accepted accounting practice (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989); and
-- (b) a report on the fund's implementation of the systems and procedures referred to in section [261](#DLM5538090)(4)(b).
+- (b) a report on the fund's implementation of the systems and procedures referred to in section [261(4)(b)](#DLM5538090).
 
 (2) The fund's annual report must include a statement of responsibility in respect of the fund's financial statements and the report on the fund's implementation of the systems and procedures.
 
@@ -4580,6 +4584,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (27) section [157](#DLM5944342) (provision of financial advice):
 - (28) section [169](#DLM5538031) (rates of veteran's pension):
 - (29) section [170](#DLM5538034) (annual adjustment of rates of veteran's pension):
+- (29A) [section 171](#DLM5537722) (abatement of veteran’s pension):
 - (30) section [174](#DLM5538032) (lump sum payment on death):
 - (31) section [208](#DLM5639099) (payments to persons other than claimants):
 - (32) section [212](#DLM5587211) (fees and allowances of assessors):
@@ -4597,6 +4602,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 
 <details><summary>Amendment history</summary>
 
+- Section 265(1)(29A): inserted, on 1 April 2020, by [section 20](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206332) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 265(1)(40): amended, on 21 January 2019, by [section 12](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26079) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
 
 </details>
@@ -4706,7 +4712,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (c) prescribe an assessment tool that in itself may refer to, or incorporate by reference, in whole or in part, any thing referred to in paragraph (a) or (b):
 - (d) do any combination of the things referred to in paragraph (a), (b), or (c):
 - (e) amend the lump sum compensation amounts or independence allowance payable under clause [46](#DLM5602401) of Schedule 2:
-- (f) prescribe calculations and rules for determining the combined effects of injury or illness on a claimant who has suffered more than 1 injury or illness, for the purposes of clause [48](#DLM5602403)(5) of Schedule 2:
+- (f) prescribe calculations and rules for determining the combined effects of injury or illness on a claimant who has suffered more than 1 injury or illness, for the purposes of clause [48(5)](#DLM5602403) of Schedule 2:
 - (g) prescribe calculations and rules for adjusting the whole-person impairment score of a claimant to take into account the effect of injuries suffered before 1 April 2002:
 - (h) prescribe the scale of lump sum compensation amounts or independence allowance payable in respect of different degrees of whole-person impairment under clauses [46](#DLM5602401) and [49](#DLM5602405) of Schedule 2 so that the amount increases exponentially or otherwise as the degree of impairment increases:
 - (i) prescribe such other matters as may be desirable to enable the assessment, calculation, and payment of lump sums or independence allowance.
@@ -4755,7 +4761,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (b) weekly compensation:
 - (c) weekly income compensation:
 - (d) a veteran's pension under—
-  - (i) section [161](#DLM6209616) if the pension is subject to abatement under section [171](#DLM5537722)(1); or
+  - (i) section [161](#DLM6209616) if the pension is subject to abatement under section [171(1)](#DLM5537722); or
   - (ii) section [164](#DLM5537734):
 - (e) a dependant's pension.
 
@@ -5321,7 +5327,7 @@ In this Part,—
 
 (3) When the plan is agreed or finalised, VANZ must implement the plan.
 
-(4) VANZ is responsible for funding the provision to the veteran of the services it has specified under section [118](#DLM5602217)(2)(d).
+(4) VANZ is responsible for funding the provision to the veteran of the services it has specified under section [118(2)(d)](#DLM5602217).
 
 2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 8
 
@@ -6054,7 +6060,7 @@ VANZ must increase the weekly compensation.
 - (c) did have earnings as a shareholder-employee in the relevant year; and
 - (d) had been employed continuously even though the veteran changed from receiving earnings as a shareholder-employee to receiving earnings as a self-employed person.
 
-(2) The veteran's weekly earnings must be calculated under clause [32](#DLM5602354)(2) using the veteran's earnings as a shareholder-employee as if they were the veteran's earnings as a self-employed person in the relevant year.
+(2) The veteran's weekly earnings must be calculated under clause [32(2)](#DLM5602354) using the veteran's earnings as a shareholder-employee as if they were the veteran's earnings as a self-employed person in the relevant year.
 
 2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 38A
 
@@ -6136,7 +6142,7 @@ VANZ must increase the weekly compensation.
 - (c) did have earnings as a self-employed person in the relevant year; and
 - (d) had been employed continuously even though the veteran changed from receiving earnings as a self-employed person to receiving earnings as a shareholder-employee.
 
-(2) The veteran's weekly earnings must be calculated under clause [34](#DLM5602363)(2) using the veteran's earnings as a self-employed person as if they were earnings as a shareholder-employee in the relevant year.
+(2) The veteran's weekly earnings must be calculated under clause [34(2)](#DLM5602363) using the veteran's earnings as a self-employed person as if they were earnings as a shareholder-employee in the relevant year.
 
 2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 40
 
@@ -6312,9 +6318,9 @@ VANZ may recover the difference, either as a debt due to it or by deducting it f
 
 #### 42 Earnings definitions for purposes of clause 44
 
-(1) In clause [44](#DLM5602395)(1), **earnings** includes any payment made on the termination of employment in respect of leave entitlements. VANZ must treat such a payment as having been derived after the termination of employment for a period that is equal to the total period that the veteran could have taken as leave if the veteran had not received the payment.
+(1) In clause [44(1)](#DLM5602395), **earnings** includes any payment made on the termination of employment in respect of leave entitlements. VANZ must treat such a payment as having been derived after the termination of employment for a period that is equal to the total period that the veteran could have taken as leave if the veteran had not received the payment.
 
-(2) In clause [44](#DLM5602395)(1),—
+(2) In clause [44(1)](#DLM5602395),—
 
 - (a) **earnings** includes payments—
   - (i) whether made in New Zealand or overseas:
@@ -6477,8 +6483,8 @@ VANZ may recover the difference, either as a debt due to it or by deducting it f
 
 (2) VANZ must arrange for an assessor to reassess a veteran if—
 
-- (a) the veteran was assessed after VANZ received a certificate under clause [47](#DLM5602402)(1)(b) and before VANZ received a certificate under clause [47](#DLM5602402)(1)(a); and
-- (b) VANZ then receives a certificate under clause [47](#DLM5602402)(1)(a).
+- (a) the veteran was assessed after VANZ received a certificate under clause [47(1)(b)](#DLM5602402) and before VANZ received a certificate under clause [47(1)(a)](#DLM5602402); and
+- (b) VANZ then receives a certificate under clause [47(1)(a)](#DLM5602402).
 
 (3) A reassessment under subclause (2) is not a reassessment for the purposes of subclause (7).
 
@@ -6642,7 +6648,7 @@ For the purposes of this Part, any child of a veteran who is born within 12 mont
 
 (5) The other dependant ceases to be entitled to weekly compensation on the earlier of the following:
 
-- (a) the other dependant has or will have, over a period of 12 months, average earnings per week greater than the rate specified under clause [37](#DLM5602374)(3):
+- (a) the other dependant has or will have, over a period of 12 months, average earnings per week greater than the rate specified under clause [37(3)](#DLM5602374):
 - (b) if clause [60](#DLM5602418) applies to the other dependant, the event occurs under that clause that ends the other dependant's entitlement to weekly compensation.
 
 2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 71
@@ -6879,7 +6885,7 @@ In [section 12J(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 After [section 12J(1)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), insert:
 
-> - (cb) Part [6](#DLM5537987) of the Veterans' Support Act 2014, subject to section [175](#DLM5538042)(2) of that Act; or
+> - (cb) Part [6](#DLM5537987) of the Veterans' Support Act 2014, subject to section [175(2)](#DLM5538042) of that Act; or
 
 In [section 12J(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “section 70 of the War Pensions Act 1954” with “section [164](#DLM5537734) of the Veterans' Support Act 2014”.
 
@@ -7099,7 +7105,7 @@ After [section CW 34(2)(c)](../2007/97-income-tax-act-2007.md#DLM1513243), inser
 
 > - (d) an impairment payment made under subpart 4 of Part 4 of the Veterans' Support Act 2014.
 
-In [section MA 5](../2007/97-income-tax-act-2007.md#DLM1518415), replace “person appointed under section 61A of the Defence Act 1990 for the purposes of the War Pensions Act 1954” with “General Manager of Veterans’ Affairs New Zealand appointed under section [200](#DLM5538064)(1) of the Veterans' Support Act 2014”.
+In [section MA 5](../2007/97-income-tax-act-2007.md#DLM1518415), replace “person appointed under section 61A of the Defence Act 1990 for the purposes of the War Pensions Act 1954” with “General Manager of Veterans’ Affairs New Zealand appointed under section [200(1)](#DLM5538064) of the Veterans' Support Act 2014”.
 
 In [section MA 7(2)(d)](../2007/97-income-tax-act-2007.md#DLM1518419), replace “Accident Compensation Corporation” with “Accident Compensation Corporation, Veterans' Affairs New Zealand, or both,”.
 
@@ -7123,7 +7129,7 @@ In [section RD 5(6)(bb)](../2007/97-income-tax-act-2007.md#DLM1519947), replace 
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **portable veteran’s pension**, replace paragraphs (a) and (b) with:
 
-> - (a) section [182](#DLM5650812)(1)(a) of the Veterans' Support Act 2014, or under section [182](#DLM5650812)(1)(b) where the pensioner is residing in a country to which section [181](#DLM5537700)(a) of that Act applies; or
+> - (a) section [182(1)(a)](#DLM5650812) of the Veterans' Support Act 2014, or under section [182(1)(b)](#DLM5650812) where the pensioner is residing in a country to which section [181(a)](#DLM5537700) of that Act applies; or
 > - (b) section [191](#DLM5537707) of the Veterans' Support Act 2014; or
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **veteran's pension**, replace “Part 6 of the War Pensions Act 1954” with “Part [6](#DLM5537987) of the Veterans' Support Act 2014”.
@@ -7200,7 +7206,7 @@ After [regulation 8(1)(a)](../../../secondary-legislation/pco-drafted/1993/169-h
 
 In [regulation 8(1)(d)(v)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), replace “War Pensions Act 1954” with “Veterans' Support Act 2014”.
 
-In [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), replace “section 74(2) of the War Pensions Act 1954” with “section [172](#DLM5640914)(2)(b) or (c) of the Veterans' Support Act 2014”.
+In [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), replace “section 74(2) of the War Pensions Act 1954” with “section [172(2)(b) or (c)](#DLM5640914) of the Veterans' Support Act 2014”.
 
 After [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
 
@@ -7231,7 +7237,7 @@ Replace [regulation 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 > (4) In this regulation, **specified rate** means the appropriate rate—
 >
 > - (a) set out in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
-> - (b) specified in section [169](#DLM5538031)(2) of the Veterans' Support Act 2014.
+> - (b) specified in section [169(2)](#DLM5538031) of the Veterans' Support Act 2014.
 
 <a id="DLM5551142"></a>
 
@@ -7245,7 +7251,7 @@ In [regulation 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### Social Security (Period of Income Assessment) Regulations 1996 (SR 1996/128)
 
-In the Schedule, clause 1, replace “any rate set out in clause 2 of Schedule 11 of the War Pensions Act 1954 or in respect of any rate set out in clause 1 of that schedule in the case of a veteran’s pension that is subject to abatement under section 74D of that Act” with “any rate specified in section [169](#DLM5538031)(2) of the Veterans' Support Act 2014 that is subject to abatement under section [171](#DLM5537722) of that Act”.
+In the Schedule, clause 1, replace “any rate set out in clause 2 of Schedule 11 of the War Pensions Act 1954 or in respect of any rate set out in clause 1 of that schedule in the case of a veteran’s pension that is subject to abatement under section 74D of that Act” with “any rate specified in section [169(2)](#DLM5538031) of the Veterans' Support Act 2014 that is subject to abatement under section [171](#DLM5537722) of that Act”.
 
 <a id="DLM5551144"></a>
 
@@ -7255,7 +7261,7 @@ In [regulation 6(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 In regulation 8, replace paragraphs (c) and (d) with:
 
-> - (c) is under the age of 65 years, and is receiving veteran's pension payments payable under Part [6](#DLM5537987) of the Veterans' Support Act 2014 pursuant to an election made by his or her spouse or partner under section [172](#DLM5640914)(2) of that Act; or
+> - (c) is under the age of 65 years, and is receiving veteran's pension payments payable under Part [6](#DLM5537987) of the Veterans' Support Act 2014 pursuant to an election made by his or her spouse or partner under section [172(2)](#DLM5640914) of that Act; or
 > - (d) is under the age of 65 years, and is receiving a veteran's pension under section [164](#DLM5537734) of the Veterans' Support Act 2014.
 
 <a id="DLM5551145"></a>
