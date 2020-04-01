@@ -9,9 +9,21 @@ assent: "2002-12-11"
 
 # Industry Training Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/51-industry-training-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/51-industry-training-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/51-industry-training-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/51-industry-training-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/51-industry-training-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/51-industry-training-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/51/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2020
 
 **Assent:** 11 December 2002
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Industry Training Amendment Act 2002: repealed, on 1 April 2020, pursuant to [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,9 +39,9 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) This Act, other than the sections referred to in subsection [(2)](#DLM166484), comes into force on 1 January 2003.
+(1) This Act, other than the sections referred to in subsection (2), comes into force on 1 January 2003.
 
-(2) Sections [4(3)](#DLM166486) and [(4)](#DLM166486), [5(1)](#DLM166493), [(2)](#DLM166493), and [(4)](#DLM166493), [6(1)](#DLM166494) and [(2)](#DLM166494), [7(1)](#DLM166495), [(2)](#DLM166495), and [(4)](#DLM166495), [8](#DLM166497), [9(1)](#DLM166498), [(5)](#DLM166498), [(6)](#DLM166498), and [(7)](#DLM166498), [11](#DLM166900), [12](#DLM166903), [13](#DLM166905), [15](#DLM166907), and [17](#DLM166958) come into force on 1 January 2004.
+(2) [Sections 4(3) and (4)](#DLM166486), [5(1), (2), and (4)](#DLM166493), [6(1) and (2)](#DLM166494), [7(1), (2), and (4)](#DLM166495), [8](#DLM166497), [9(1), (5), (6), and (7)](#DLM166498), [11](#DLM166900), [12](#DLM166903), [13](#DLM166905), [15](#DLM166907), and [17](#DLM166958) come into force on 1 January 2004.
 
 <a id="DLM166485"></a>
 
@@ -41,19 +53,19 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 
 #### 4 Interpretation
 
-(1) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing the definitions of **Agency**, **applicant** **organisation**, and **Board**.
+(1) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing the definitions of **Agency**, **applicant** **organisation**, and **Board**.
 
-(2) Section [2](#DLM166484) of the principal Act is amended by inserting, before the definition of **employment agreement**, the following definition:
+(2) [Section 2](#DLM166484) of the principal Act is amended by inserting, before the definition of **employment agreement**, the following definition:
 
 > **Commission** means the Tertiary Education Commission established by section 159C of the Education Act 1989.
 
-(3) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing the definition of **funding agreement**.
+(3) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing the definition of **funding agreement**.
 
-(4) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after the definition of **Minister**, the following definition:
+(4) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after the definition of **Minister**, the following definition:
 
 > **profile** means a document of the kind described in section 159W of the Education Act 1989.
 
-(5) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, in its appropriate alphabetical order, the following definition:
+(5) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, in its appropriate alphabetical order, the following definition:
 
 > **statement of tertiary education priorities** means the statement of tertiary education priorities issued by the Minister under section 159AC of the Education Act 1989.
 
@@ -61,25 +73,25 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 
 #### 5 Board may recognise certain organisations
 
-(1) The heading to section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
+(1) The heading to [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
 
-(2) Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
+(2) [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
 
-(3) Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following subsection:
+(3) [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding, as subsection (2), the following subsection:
 
 > (2) The Commission may, at the request of an industry training organisation, at any time before that industry training organisation's recognition expires, amend the description of the industry in respect of which that industry training organisation is recognised, by publishing a notice in the *Gazette* specifying the name of the industry training organisation and the amended description of the industry in respect of which it is recognised.
 
-(4) Section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
+(4) [Section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
 
 <a id="DLM166494"></a>
 
 #### 6 Board to be satisfied of organisation's abilities
 
-(1) The heading to section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission to”, and substituting the words “Minister must”.
+(1) The heading to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting the words “Commission to”, and substituting the words “Minister must”.
 
-(2) Section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
+(2) [Section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission”, and substituting the word “Minister”.
 
-(3) Section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding to paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the word “; and” and also by adding the following paragraphs:
+(3) [Section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding to paragraph (b) the word “; and” and also by adding the following paragraphs:
 
 > - (c) provide leadership within the industry on matters relating to skill and training needs by—
 >   - (i) identifying current and future skill needs; and
@@ -91,21 +103,21 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 
 #### 7 Matters to which Board is to have regard before recognising organisations
 
-(1) The heading to section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission is to”, and substituting the words “Minister must”.
+(1) The heading to [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission is to”, and substituting the words “Minister must”.
 
-(2) Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission is to”, and substituting the words “Minister must”.
+(2) [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission is to”, and substituting the words “Minister must”.
 
-(3) Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting paragraph [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following paragraphs:
+(3) [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting paragraph (g), and substituting the following paragraphs:
 
 > - (g) whether the organisation has performed satisfactorily at other times when the organisation has been recognised or provisionally recognised; and
 > - (h) whether the organisation has taken reasonable steps to avoid fragmentation and to provide a clear and representative industry focus for each organisation; and
 > - (i) any other matters in that behalf specified in the Commission's statement of intent.
 
-(4) Section 7(i) of the principal Act is repealed.
+(4) Section [7(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is repealed.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 22 October 2003, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/79-industry-training-amendment-act-2003.md) Industry Training Amendment Act 2003 (2003 No 79) by substituting the expression “7(i)” for the expression “7(j)”.
+- Subsection (4) was amended, as from 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/79-industry-training-amendment-act-2003.md) Industry Training Amendment Act 2003 (2003 No 79) by substituting the expression “7(i)” for the expression “7(j)”.
 
 </details>
 
@@ -113,23 +125,23 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 
 #### 8 Provisional recognition
 
-(1) Section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “applicant organisation”, and substituting the words “organisation seeking recognition”.
+(1) [Section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “applicant organisation”, and substituting the words “organisation seeking recognition”.
 
-(2) Section [8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “enter into funding agreements with”, and substituting the word “fund”.
+(2) [Section 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “enter into funding agreements with”, and substituting the word “fund”.
 
-(3) Section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission may”, and substituting the words “Minister may”.
+(3) [Section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “Commission may”, and substituting the words “Minister may”.
 
 <a id="DLM166498"></a>
 
 #### 9 Expiry and cancellation of recognition
 
-(1) Section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” wherever it occurs, and substituting in each case the word “Minister”.
+(1) [Section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” wherever it occurs, and substituting in each case the word “Minister”.
 
-(2) Section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following paragraph:
+(2) [Section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) if the circumstances in subsection (3A) apply; or.
 
-(3) Section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following subsections:
+(3) [Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after subsection (3), the following subsections:
 
 > (3A) The circumstances referred to in subsection (3)(ab) are that—
 >
@@ -139,28 +151,28 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 >
 > (3B) A notice under subsection (3A) must—
 >
-> > - (a) be in writing; and
-> > - (b) specify—
-> >   - (i) the areas in which the Commission considers the organisation's performance to be inadequate, with reference to the requirements under section 6(a) to (d); and
-> >   - (ii) what actions that the organisation should take to improve its performance; and
-> >   - (iii) the period, which must be a reasonable period, within which the organisation must improve its performance; and
-> >   - (iv) the fact that the Commission may cancel the organisation's recognition, under subsection (3)(ab), if it fails to improve its performance within that period.
+> - (a) be in writing; and
+> - (b) specify—
+>   - (i) the areas in which the Commission considers the organisation's performance to be inadequate, with reference to the requirements under section 6(a) to (d); and
+>   - (ii) what actions that the organisation should take to improve its performance; and
+>   - (iii) the period, which must be a reasonable period, within which the organisation must improve its performance; and
+>   - (iv) the fact that the Commission may cancel the organisation's recognition, under subsection (3)(ab), if it fails to improve its performance within that period.
 
-(4) Section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following subsection:
+(4) [Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing subsection (4), and substituting the following subsection:
 
 > (4) Nothing in this section prevents an organisation whose recognition has expired under subsection (1) or subsection (2), or been cancelled under subsection (3)(a) or (ab), from seeking recognition in accordance with section 5 and being recognised in accordance with that section or section 8(1).
 
-(5) Section [9(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
+(5) [Section 9(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
 
-(6) Section [9(3A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “it considers”, and substituting the words “he or she considers”.
+(6) [Section 9(3A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the words “it considers”, and substituting the words “he or she considers”.
 
-(7) Section [9(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
+(7) [Section 9(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the word “Commission” in both places where it occurs, and substituting in each case the word “Minister”.
 
 <a id="DLM166499"></a>
 
 #### 10 Board may agree with industry training organisation to fund setting of standards and administration of training
 
-(1) Section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraphs:
+(1) [Section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraphs:
 
 > - (c) provide leadership within the industry on matters relating to skill and training needs by—
 >   - (i) identifying current and future skill needs; and
@@ -169,7 +181,7 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 > - (d) develop arrangements for the collective representation of employees in the governance of the organisation; and
 > - (e) receive funding from the Commission for the purpose.
 
-(2) Section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following subsection:
+(2) [Section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) The Commission may enter into a written agreement with an industry training organisation (or 2 or more industry training organisations) providing for the organisation (or organisations) to manage the delivery of industry training to employees of a particular employer, and to receive funding from the Commission for that purpose, even if the employer is not part of the industry specified in the *Gazette* notice published under section 5 relating to that industry training organisation, if—
 >
@@ -181,9 +193,9 @@ The purpose of this Act is to improve the effectiveness and responsiveness of th
 
 <a id="DLM166900"></a>
 
-#### 11 New sections [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and [10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) substituted
+#### 11 New sections 10 and 10A substituted
 
-The principal Act is amended by repealing section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following sections:
+The principal Act is amended by repealing [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following sections:
 
 > #### 10 Industry training organisation's profile must identify activities for which it seeks funding
 >
@@ -229,9 +241,9 @@ The principal Act is amended by repealing section [10](https://github.com/joshmc
 
 <a id="DLM166903"></a>
 
-#### 12 New section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) substituted
+#### 12 New section 11 substituted
 
-The principal Act is amended by repealing section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following section:
+The principal Act is amended by repealing [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), and substituting the following section:
 
 > #### 11 Matters to which Commission must have regard in determining whether to approve profile for funding purposes
 >
@@ -244,15 +256,15 @@ The principal Act is amended by repealing section [11](https://github.com/joshmc
 
 <a id="DLM166905"></a>
 
-#### 13 Section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) repealed
+#### 13 Section 12 repealed
 
-Section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is repealed.
+[Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is repealed.
 
 <a id="DLM166906"></a>
 
 #### 14 Additional functions of Commission
 
-Section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding, after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following paragraph:
+[Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by adding, after paragraph (e), the following paragraph:
 
 > - (f) to exercise the powers and perform the functions of the Commission under Part 5.
 
@@ -260,13 +272,13 @@ Section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 15 Transitional provision relating to recognition
 
-An industry training organisation that, immediately before the commencement of this section, was recognised or provisionally recognised, continues to be recognised or provisionally recognised after the commencement of this section until that recognition expires or is cancelled in accordance with section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md).
+An industry training organisation that, immediately before the commencement of this section, was recognised or provisionally recognised, continues to be recognised or provisionally recognised after the commencement of this section until that recognition expires or is cancelled in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md).
 
 <a id="DLM166908"></a>
 
-#### 16 New Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) inserted
+#### 16 New Part 5 inserted
 
-The principal Act is amended by inserting, after section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following Part:
+The principal Act is amended by inserting, after [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the following Part:
 
 > ## Part 5 Training levies
 >
@@ -570,37 +582,37 @@ The principal Act is amended by inserting, after section [23](https://github.com
 
 #### 17 Collection of levy if person switches industry training organisation
 
-Section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the expression “10(2A)”, and substituting the expression “10A”.
+[Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is amended by omitting the expression “10(2A)”, and substituting the expression “10A”.
 
 <a id="DLM166959"></a>
 
-#### 18 Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) repealed
+#### 18 Part 4 repealed
 
-Part [IV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is repealed.
+[Part IV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the principal Act is repealed.
 
 <a id="DLM166960"></a>
 
-#### 19 New Schedule [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) inserted
+#### 19 New Schedule 4 inserted
 
-The principal Act is amended by inserting the Schedule [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) set out in Schedule [1](#DLM166962).
+The principal Act is amended by inserting the [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) set out in [Schedule 1](#DLM166962).
 
 <a id="DLM166961"></a>
 
 #### 20 Consequential amendments to principal Act
 
-The principal Act is consequentially amended in the manner set out in Schedule [2](#DLM166991).
+The principal Act is consequentially amended in the manner set out in [Schedule 2](#DLM166991).
 
 <a id="DLM166962"></a>
 
-## Schedule 1 New Schedule [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) inserted in principal Act
+## Schedule 1 New Schedule 4 inserted in principal Act
 
-s [19](#DLM166960)
+[s 19](#DLM166960)
 
 <a id="DLM166963"></a>
 
 ## Schedule 4 Matters to be specified in levy orders
 
-ss [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+ss 28, 36
 
 <a id="DLM166964"></a>
 
@@ -732,7 +744,7 @@ The enforcement mechanisms that the industry training organisation receiving the
 
 #### 17
 
-The persons (if any), other than the industry members primarily responsible for paying the levy, who are responsible for collecting the levy in accordance with section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md).
+The persons (if any), other than the industry members primarily responsible for paying the levy, who are responsible for collecting the levy in accordance with section 42.
 
 <a id="DLM166987"></a>
 
@@ -758,77 +770,77 @@ The records to be kept by—
 
 #### 20
 
-The details of the method of arbitration or mediation to apply in the case of disputes, as required by section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md).
+The details of the method of arbitration or mediation to apply in the case of disputes, as required by section 48.
 
 <a id="DLM166991"></a>
 
-## Schedule 2 Consequential amendments to [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+## Schedule 2 Consequential amendments to Industry Training Act 1992
 
-s [20](#DLM166961)
+[s 20](#DLM166961)
 
 <a id="DLM166992"></a>
 
-###### Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 2
 
 Omit, from the definition of funding agreement the words “subsection (1) or subsection (2) of section 10 of this Act” and substitute the words “section 10(1), (2), or (2A)”.
 
 <a id="DLM166993"></a>
 
-###### Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 5 and heading to section 5
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166994"></a>
 
-###### Section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 6 and heading to section 6
 
 Omit the word “Board” in both places where it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166995"></a>
 
-###### Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 7 and heading to section 7
 
 Omit the word “Board” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit, from paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the words “paragraphs (a) and (b) of section 6 of this Act” and substitute the words “section 6(a) to (c)”.
+Omit, from paragraph (d) the words “paragraphs (a) and (b) of section 6 of this Act” and substitute the words “section 6(a) to (c)”.
 
 <a id="DLM166996"></a>
 
-###### Section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 8(1)
 
 Omit the word “Board” in both places where it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166997"></a>
 
-###### Section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 9(3)
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166998"></a>
 
-###### Section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 10 and heading to section 10
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166999"></a>
 
-###### Section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 11 and heading to section 11
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
-Omit from paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the words “Board's charter” and substitute the words “Commission's statement of intent”.
+Omit from paragraph (d) the words “Board's charter” and substitute the words “Commission's statement of intent”.
 
-Omit from paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the words “Board's document of accountability” and substitute the words “Commission's statement of intent”.
+Omit from paragraph (e) the words “Board's document of accountability” and substitute the words “Commission's statement of intent”.
 
 <a id="DLM167400"></a>
 
-###### Section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 12 and heading to section 12
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
 <a id="DLM167401"></a>
 
-###### Section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 13 and heading to section 13
 
 Omit the word “agency” wherever it appears and substitute in each case the word “Commission”.
 
@@ -836,34 +848,42 @@ Omit the words “(and Part XXI of the Education Act 1989 shall have effect acco
 
 Omit from paragraph (b) the words “Board's document of accountability” and substitute the words “Commission's statement of intent”.
 
-Omit from paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the words “document of accountability” and substitute the words “statement of intent”.
+Omit from paragraph (d) the words “document of accountability” and substitute the words “statement of intent”.
 
-Omit from paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the word “Board” and substitute the word “Commission”.
+Omit from paragraph (e) the word “Board” and substitute the word “Commission”.
 
 <a id="DLM167402"></a>
 
-###### Section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 16
 
 Omit the word “Board” and substitute the word “Commission”.
 
 <a id="DLM167403"></a>
 
-###### Section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 17 and heading to section 17
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
-Omit from subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the word “Board's” and substitute the word “Commission's”.
+Omit from subsection (2) the word “Board's” and substitute the word “Commission's”.
 
 <a id="DLM167404"></a>
 
-###### Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) and heading to section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+###### Section 18 and heading to section 18
 
 Omit the word “Board” wherever it appears and substitute in each case the word “Commission”.
 
-Omit from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) the word “Board's” and substitute the word “Commission's”.
+Omit from paragraph (a) the word “Board's” and substitute the word “Commission's”.
 
-**Legislative history**
+**Reprint notes**
 
-3 December 2002 Divided from Tertiary Education Reform Bill (Bill 180-2) as Bill 180-3B
+### 1 General
 
-5 December 2002 Third reading
+This is a reprint of the Industry Training Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
