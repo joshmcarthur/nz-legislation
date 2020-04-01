@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2018-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2018
+**Version as at:** 1 April 2020
 
 Patsy Reddy, Governor-General
 
@@ -664,7 +664,7 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 - (10) hotels, motels, hostels, halls of residence, holiday cabins, groups of pensioner flats, boarding houses, guest houses, and other premises providing accommodation for the public:
 - (11) hospitals, whether public or private, and rest homes:
 - (12) medical and dental surgeries, and medical and paramedical and other primary health care centres:
-- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, polytechnics, and other tertiary institutions:
+- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
 - (14) libraries, museums, art galleries, and other cultural institutions:
 - (15) churches, chapels, and other places of public worship:
 - (16) places of assembly, including auditoriums, theatres, cinemas, halls, sports stadiums, conference facilities, clubrooms, recreation centres, and swimming baths:
@@ -679,6 +679,12 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 - (25) factories and industrial buildings:
 - (26) other buildings to which the public are to be admitted, whether without charge or on payment of a charge:
 - (27) a relevant building.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 paragraph (13): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+</details>
 
 <a id="LMS46433"></a>
 
@@ -786,5 +792,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2018](230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS118468) (LI 2018/230)
