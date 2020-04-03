@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 3 April 2020
 
 **Assent:** 11 April 2011
 
@@ -268,7 +268,8 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) proceedings before the New Zealand Parole Board that—
   - (i) are held under [section 27](../2002/10-parole-act-2002.md#DLM138493), [65](../2002/10-parole-act-2002.md#DLM138890), or [107](../2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002 (which relate to postponement orders, recall orders, and orders under section 107 of that Act); or
   - (ii) otherwise concern an offender who is entitled, under [section 49(3)(c)](../2002/10-parole-act-2002.md#DLM138849) of the Parole Act 2002, to be represented by counsel in the proceeding:
-- (d) proceedings in the High Court on an application under [section 68](../2002/10-parole-act-2002.md#DLM139303) of the Parole Act 2002 (which relates to appeals against postponement orders, [section 107](../2002/10-parole-act-2002.md#DLM139395) orders, and final recall orders).
+- (d) proceedings in the High Court on an application under [section 68](../2002/10-parole-act-2002.md#DLM139303) of the Parole Act 2002 (which relates to appeals against postponement orders, [section 107](../2002/10-parole-act-2002.md#DLM139395) orders, and final recall orders):
+- (e) applications to the Criminal Cases Review Commission under [section 21](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90644) of the Criminal Cases Review Commission Act 2019.
 
 2000 No 42 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -277,6 +278,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 6(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(c): replaced, on 2 September 2013, by [section 5](../2013/43-legal-services-amendment-act-2013.md#DLM3935427) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 6(d): inserted, on 2 September 2013, by [section 5](../2013/43-legal-services-amendment-act-2013.md#DLM3935427) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 6(e): inserted, on 3 April 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 
 </details>
 
@@ -4133,6 +4135,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033)
+
+Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 23](../2019/56-statutes-amendment-act-2019.md#LMS59006)
 
