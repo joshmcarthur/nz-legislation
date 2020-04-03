@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 3 April 2020
 
 **Assent:** 17 December 1982
 
@@ -1546,6 +1546,8 @@ Commerce Commission
 
 Conservation Boards
 
+Criminal Cases Review Commission
+
 Deer Industry New Zealand
 
 Education Authorities (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964)
@@ -1673,6 +1675,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Coal Mining Industries Welfare Council: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Conservation Boards: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Consumer Council: repealed, on 1 January 1989, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/144-consumer-council-act-repeal-act-1988.md) of the Consumer Council Act Repeal Act 1988 (1988 No 144).
+- Schedule 1 Criminal Cases Review Commission: inserted, on 3 April 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 - Schedule 1 Crown Forestry Management Limited: repealed, on 1 January 2003, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Dairy Products Prices Authority: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Deer Industry New Zealand: inserted, on 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/321-official-information-act-schedule-1-order-2006.md#DLM413362) of the Official Information Act (Schedule 1) Order 2006 (SR 2006/321).
@@ -1911,6 +1914,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Abortion Legislation Act 2020 (2020 No 6): [section 18(1)](../2020/6-abortion-legislation-act-2020.md#LMS237625)
+
+Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 28](../2019/56-statutes-amendment-act-2019.md#LMS59033)
 
