@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 9 April 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -21,8 +21,8 @@ These rules are administered by the Ministry of Justice.
 
 These rules—
 
-- (a) are deemed to form part of the Senior Courts Act 2016 under [section 147](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925906) of that Act; but
-- (b) are published as the High Court Rules 2016, as if they were a legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), under [section 154](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925907) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202).
+- (a) are deemed to form part of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202) under [section 147](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925906) of that Act; but
+- (b) are published as the [High Court Rules 2016](#DLM6959800), as if they were a legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), under [section 154](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925907) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202).
 
 **Rules**
 
@@ -114,7 +114,7 @@ the **Crown** has the same meaning as in [section 2(1)](../../../act/public/1950
 
 **expert evidence** means the evidence of an expert based on the specialised knowledge or skill of that expert and includes evidence given in the form of an opinion
 
-to **file**, in relation to any document, means to lodge the document in the form required by these rules in, or to send it by post or electronically in accordance with these rules to, the proper registry of the court, together with the fee (if any) payable for filing it
+to **file**, in relation to any document, means to file the document pursuant to [rule 5.1A](#LMS336489) in the proper registry of the court
 
 **hearing date**, in relation to an interlocutory application or a proceeding, means the date on which, and the time at which, the application or the proceeding is to be heard
 
@@ -191,6 +191,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 - Rule 1.3(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374008) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 - Rule 1.3(1) **court** paragraph (b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) to **file**: replaced, on 9 April 2020, by [rule 4](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332622) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 - Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
@@ -828,13 +829,61 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 <a id="DLM6951249"></a>
 
-#### 3.4 Epidemics and emergencies
+#### 3.4 Emergencies
 
-(1) Despite [rule 3.1](#DLM6951244), a Judge may order that the court and its registries be closed for a period specified in the order (not exceeding 1 week) if an epidemic or emergency exists in the place where the court is located.
+(1) Despite [rule 3.1](#DLM6951244), the Chief High Court Judge may order that the court or one or more of its registries be closed for a period not exceeding one week specified in the order if an emergency exists in the place where the court or one or more of its registries is located.
 
-(2) A Registrar must ensure that an order made under this rule is immediately advertised in the manner the Judge directs.
+(2) For the avoidance of doubt, the Chief High Court Judge may make orders under subclause (1) in respect of consecutive periods of time.
 
-1908 No 89 Schedule 2 r 20
+(3) In these rules, **emergency** includes the existence of a state of danger to the health and wellbeing of persons in a place (including the whole of New Zealand) as a result of the existence of a natural disaster, pandemic, armed conflict, or the like in that place:
+
+provided that, for the purposes of these rules, an emergency exists in a place in respect of which,—
+
+- (a) an epidemic notice has been given pursuant to [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
+- (b) a state of national emergency has been declared pursuant to [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
+- (c) a state of local emergency has been declared pursuant to [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+(4) A Registrar must ensure that an order made under subclause (1) is immediately advertised in the manner the Judge directs.
+
+(5) For the avoidance of doubt, nothing in this rule, or any other provision of these rules, relating to the powers of a Judge in respect of a proceeding in circumstances in which an emergency exists is intended to limit the court’s inherent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.4: replaced, on 9 April 2020, by [rule 5](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332627) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
+
+### Ensuring hearings can proceed with remote participation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 April 2020, by [rule 5](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332627) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
+
+<a id="LMS336481"></a>
+
+#### 3.4A Judge may direct form of participation in hearings and at trials
+
+(1) Where an emergency exists in any part of New Zealand, a Judge may make a direction as to the form of participation by counsel, parties, witnesses, and other persons at any hearing or trial conducted pursuant to these rules, by—
+
+- (a) dispensing with any requirement for a person to be physically present in the court and make provision for an alternative means of complying with any such requirement:
+- (b) directing particular methods of attendance at, and participation in, a hearing or trial (for example, in person, by telephone, or by audio-visual link) that will be permitted, required, or excused:
+- (c) directing where and how any person attending or participating in a hearing or trial in person must conduct themselves in respect of their physical proximity to other persons in attendance:
+- (d) requiring any person attending or participating in a hearing or trial in person to be attired in a particular manner.
+
+(2) No direction may be made under subclause (1) that modifies any requirement imposed by another provision of these rules more than is reasonably necessary to protect the health and wellbeing of those required or compelled to attend or participate in a hearing or trial, having regard also to,—
+
+- (a) the requirements of natural justice; and
+- (b) the rights affirmed by the [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+(3) Subject to subclause (2), the power in subclause (1) may be exercised notwithstanding that it is contrary to any other provision of these rules, regulation, or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.4A: inserted, on 9 April 2020, by [rule 5](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332627) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
 
 <a id="DLM6951250"></a>
 
@@ -2050,6 +2099,84 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 
 </details>
 
+<a id="LMS336489"></a>
+
+#### 5.1A Filing generally
+
+(1) In this rule and in [rule 5.1B](#LMS336491),—
+
+**electronic address** means any method by which a document communicated in electronic form may be directed to the attention of a particular user of an electronic communications or information management, retrieval, or storage system, and includes, without limitation,—
+
+- (a) email addresses; and
+- (b) fax numbers; and
+- (c) remotely accessible locations in file directories located on computer hard-drives, servers, or internet-based servers
+
+**published** means having been made available at all reasonable times on an Internet website maintained by or on behalf of a Registrar.
+
+(2) Subject to subclauses (3) to (8), any document required by these rules to be filed may be filed in the proper registry of the court by—
+
+- (a) delivering it to that registry by hand during registry hours; or
+- (b) sending it by mail to a postal address for that registry published by a Registrar; or
+- (c) sending a copy of that document in electronic form to an electronic address—
+  - (i) to which the person filing the document has been directed by the court or a Registrar to send any documents that are to be filed electronically in a particular proceeding or interlocutory application; or
+  - (ii) where no such direction has been made in respect of the particular proceeding or interlocutory application to which the document relates, to an electronic address published by a Registrar for the purpose of allowing the electronic filing of documents in the proper registry of the court.
+
+(3) Subclause (4) applies where any copy of any document filed by means of an electronic communication pursuant to these rules contains a signature or other mark or writing intended by the person responsible for the inclusion of that signature or other mark or writing in the document to convey their authorisation, certification, endorsement or authentication of any matter contained within the document copied.
+
+(4) In respect of a copy of a document to which this subclause applies, despite any provision in these rules, or in any enactment, regulation or rule of law to the contrary, that copy of a document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
+
+(5) For the avoidance of doubt, parties to proceedings and interlocutory applications are not required to have regard to High Court Practice Note 2019/1 (The Use of Electronic Common Bundles and Electronic Casebooks in the High Court) so far as that practice note requires the delivery of any common bundle or casebook to a registry by hand or by post, provided that parties must have regard to that practice note so far as it regulates the preparation and format of, and technical requirements for, the electronic common bundle or casebook.
+
+(6) A Judge (including an Associate Judge) may, if satisfied that an emergency in the place at which the registry of the court in question is situated means that the filing of documents other than electronically would cause, or risk causing, disruption to the orderly and safe dispatch of the court’s business, require that—
+
+- (a) any document required to be filed by these rules in the proper registry of the court; or
+- (b) any document intended by any person to be filed in a given registry of the court—
+
+  must not be filed pursuant to the provisions of subclause (2)(a) and must instead be filed pursuant to the provisions of either subclause (2)(b) or (c).
+
+(7) Subject to subclause (8), in the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
+
+(8) This rule is subject to [rule 5.1B](#LMS336491).
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.1A: inserted, on 9 April 2020, by [rule 6](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332634) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
+
+<a id="LMS336491"></a>
+
+#### 5.1B When documents filed
+
+(1) Subject to subclause (2), and despite any other provision of these rules or any other enactment or regulation to the contrary, a document—
+
+- (a) delivered by hand to a registry of the court pursuant to [rule 5.1A(2)(a)](#LMS336489) is filed on the day on which it is accepted for filing by the registry and at the time at which the registry receives it:
+- (b) sent by mail to a postal address in accordance with [rule 5.1A(2)(b)](#LMS336489) is filed when the registry receives it:
+- (c) filed by sending it to an electronic address in accordance with [rule 5.1A(2)(c)](#LMS336489)—
+  - (i) is filed when it is received by the relevant electronic communications or information management, retrieval, or storage system, provided the document is received by that system during registry hours; or
+  - (ii) at 9 am on the first day on which the relevant registry of the court is open after the document is received by the relevant electronic communications or information management, retrieval, or storage system.
+
+(2) A document is not filed until the earlier of the time that either—
+
+- (a) any fee prescribed for the filing of that document by a provision of the [High Court Fees Regulations 2013](../2013/226-high-court-fees-regulations-2013.md#DLM5196100) has been paid; or
+- (b) the person responsible for the filing of the document has, in a manner directed by a Registrar, either—
+  - (i) provided a Registrar with a credit card payment authority for a sum equal to the fee payable for the filing of that document; or
+  - (ii) where the court is able to facilitate it, paid a sum equal to the fee payable for the filing of that document by means of electronic bank transfer into an account identified by the Registrar for that purpose; or
+- (c) in any case where the Registrar accepts it is impracticable for the person presenting the document to effect payment of the fee by any other means, and—
+  - (i) there is a solicitor on the record for the party seeking to file the document, by providing together with the document filed that solicitor’s unconditional undertaking to the court to make the payment of the fee for the filing of that document within three working days from the day on which the document has been filed; or
+  - (ii) where the party seeking to file a document is represented by a barrister sole permitted to represent that party without the intervention of an instructing lawyer pursuant to [rules 14.4 to 14.12](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437959) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008, by providing together with the document filed that barrister sole’s unconditional undertaking to the court to make payment of the fee for the filing of that document within three working days from the day on which the document has been filed:
+- provided that in any case where an undertaking under this paragraph has not been fulfilled within the time provided for payment, the court may order that no reliance can be placed on that document or that the document not be used in the proceeding until the payment is received; or
+- (d) the Registrar has determined that the document is to be treated as having been filed despite non-payment of the fee:
+- provided that such a determination may be made only if the court is satisfied that doing so is necessary in the interests of justice, having regard to—
+  - (i) the circumstances of the proceeding or interlocutory application in question; and
+  - (ii) the existence of an emergency in the place at which the registry of the court in question is situated.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.1B: inserted, on 9 April 2020, by [rule 6](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332634) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
+
 <a id="DLM6951396"></a>
 
 ### Subpart 2 Formal requirements for documents
@@ -2100,14 +2227,13 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 
 #### 5.6 Signature to be original
 
-If a document is signed,—
+<details><summary>Amendment history</summary>
 
-- (a) the signature must be an original signature; and
-- (b) immediately below the original signature, the name of the signatory must be—
-  - (i) legibly typed, printed, or stamped; or
-  - (ii) legibly written in the style of printed matter.
+- Rule 5.6: revoked, on 9 April 2020, by [rule 7](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332635) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
-1908 No 89 Schedule 2 r 27
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6951402"></a>
 
@@ -3374,12 +3500,30 @@ If no statement of defence has been filed in the District Court, a statement of 
 
 (3) This rule does not apply if an Act or a rule requires a special and exclusive method of service.
 
+(4) This rule is subject to [rule 6.1A](#LMS336507).
+
 1908 No 89 Schedule 2 r 192
 
 <details><summary>Amendment history</summary>
 
 - Rule 6.1(1)(d): amended, on 11 November 2013, by [rule 8](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618671) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Rule 6.1(1)(e): inserted, on 11 October 2013, by [rule 12](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502009) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Rule 6.1(4): inserted, on 9 April 2020, by [rule 8](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332636) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
+
+<a id="LMS336507"></a>
+
+#### 6.1A Power to limit acceptable methods of service in emergency
+
+Any contrary provision of these rules notwithstanding, a Judge (including an Associate Judge) may, in respect of a proceeding, if satisfied that the existence of an emergency in any part of New Zealand means the service of documents by other than electronic means would cause or risk causing disruption to the orderly and safe dispatch of the court’s business or harm to the health and wellbeing of any person, require that—
+
+- (a) any party that has not already done so specify an electronic address by which documents can be served on that party pursuant to [rule 6.1(1)(d)(iii)](#DLM6951505); or
+- (b) any document required by any person to be served on any other person not be served pursuant to [rules 6.1(1)(a), (b), (c), or (d)(ii)](#DLM6951505) and must instead be served pursuant to [rule 6.1(1)(d)(i) or (iii)](#DLM6951505).
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.1A: inserted, on 9 April 2020, by [rule 9](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332638) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
@@ -4187,11 +4331,12 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (a) on the date that the Judge directs; or
 - (b) if the Judge does not give a direction as to the date on which the conference is to be held, within 25 working days after the date on which the Judge directs the Registrar to convene the conference.
 
-(8) A memorandum under this rule may be filed by fax or email.
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.3: replaced, on 1 September 2017, by [rule 13](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374023) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 7.3(8): revoked, on 9 April 2020, by [rule 10](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332639) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
@@ -4569,15 +4714,22 @@ Any affidavit in support of the application must be filed at the same time as th
 
 #### 7.21 Filing by post
 
-(1) An applicant may post an application and related documents together with the applicable fee to the Registrar at the proper registry of the court.
+(1) *\[Revoked\]*
 
-(2) A posted application is filed when that Registrar receives it with the applicable fee.
+(2) *\[Revoked\]*
 
 (3) The Registrar must acknowledge the receipt of all documents sent by post and notify the applicant of the hearing date (if any) allocated for the application.
 
 (4) If the application is made without notice and does not require any attendance by or on behalf of the applicant, the Registrar must notify the applicant of the result of the application.
 
 1908 No 89 Schedule 2 r 237(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.21(1): revoked, on 9 April 2020, by [rule 11](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332640) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 7.21(2): revoked, on 9 April 2020, by [rule 11](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332640) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
 
 <a id="DLM6951631"></a>
 
@@ -6774,7 +6926,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (4) Every brief—
 
-- (a) must be signed by the witness by whom the brief is provided:
+- (a) *\[Revoked\]*
 - (b) must be in the words of the witness and not in the words of the lawyer involved in drafting the brief:
 - (c) must not contain evidence that is inadmissible in the proceeding:
 - (d) must not contain any material in the nature of a submission:
@@ -6803,7 +6955,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 9.7: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 9.7(4)(a): amended, on 1 September 2017, by [rule 17(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.7(4)(a): revoked, on 9 April 2020, by [rule 12](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332641) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 - Rule 9.7(6): replaced, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 9.7(7): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 9.7(8): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
@@ -6890,7 +7042,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.12 Evidence-in-chief at trial
 
-(1) A brief signed by a witness—
+(1) A brief by a witness—
 
 - (a) must, subject to the terms of an oral evidence direction made under [rule 9.10](#DLM6951854), be read by the witness at the trial as the witness's evidence-in-chief; and
 - (b) is, when read by the witness at the trial, the evidence-in-chief given by the witness at the trial; and
@@ -6903,6 +7055,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 9.12: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.12(1): amended, on 9 April 2020, by [rule 13](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332642) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
@@ -6912,13 +7065,14 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (1) If, by the time that a party opens the party's case, the brief of another party's witness has not been given in evidence, the party may, in opening, refer to that brief only with the leave of the trial Judge.
 
-(2) When any part of the evidence contained in a brief is not given in evidence at the trial by the person who signed the brief, any other party to the proceeding may, unless the trial Judge otherwise directs, put that part of the evidence to that person in cross-examination.
+(2) When any part of the evidence contained in a brief is not given in evidence at the trial by the person to whose evidence that brief relates, any other party to the proceeding may, unless the trial Judge otherwise directs, put that part of the evidence to that person in cross-examination.
 
 1908 No 89 Schedule 2 rr 9.8, 9.9 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.13: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.13(2): amended, on 9 April 2020, by [rule 14](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332643) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
@@ -7623,8 +7777,8 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 (2) The application—
 
-- (a) may state (for the purposes of [rule 9.64(1)](#DLM6951937)) that a hearing is required to determine the application; and
-- (b) may be filed by sending it by fax or email to the registry of the relevant court in which leave to serve the subpoena was given.
+- (a) may state (for the purposes of [rule 9.64(1)](#DLM6951937)) that a hearing is required to determine the application.
+- (b) *\[Revoked\]*
 
 (3) Every application must be made by way of interlocutory application.
 
@@ -7635,10 +7789,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 - (a) must state an address in New Zealand or Australia that is the applicant’s address for service:
 - (b) may state a fax number in New Zealand or Australia to which documents relating to the application may be sent to the applicant.
 
-(6) If the application is filed by fax or email, the Registrar—
-
-- (a) must send by fax or email to the applicant or the applicant’s solicitor, as the case may be, an acknowledgement that the application has been received:
-- (b) may, if the application is not clear or legible, require the applicant or the applicant’s solicitor, as the case may be, to transmit the application by fax or email again.
+(6) *\[Revoked\]*
 
 1908 No 89 Schedule 2 r 502E
 
@@ -7646,7 +7797,8 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 - Rule 9.62(1)(b): amended, on 11 October 2013, by [rule 18(1)](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 9.62(2): replaced, on 11 October 2013, by [rule 18(2)](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
-- Rule 9.62(6): replaced, on 11 October 2013, by [rule 18(3)](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Rule 9.62(2)(b): revoked, on 9 April 2020, by [rule 15](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332644) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 9.62(6): revoked, on 9 April 2020, by [rule 15](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332644) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
@@ -7818,7 +7970,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 #### 9.73 Swearing of affidavits
 
-(1) An affidavit may be read and used in a proceeding only if it complies either with subclause (2) or (3).
+(1) Subject to subclauses (4) to (6), an affidavit may be read and used in a proceeding or in respect of an interlocutory application only if it complies with subclause (2) or (3).
 
 (2) A sworn affidavit must be sworn—
 
@@ -7827,7 +7979,28 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (3) An affirmed affidavit must comply with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
 
-1908 No 89 Schedule 2 r 520
+(4) Subject to subclause (5), a Judge or Registrar may direct that an affidavit that does not comply with either subclause (2) or (3) may—
+
+- (a) be accepted for filing in respect of a proceeding or interlocutory application; and
+- (b) nonetheless be read and used in a proceeding or interlocutory application.
+
+(5) A Judge may make an order, and a Registrar may make a direction, under subclause (4) in respect of an affidavit only if—
+
+- (a) satisfied that, due to the existence of an emergency in any part of New Zealand, requiring the affidavit to comply with either subclause (2) or (3) would—
+  - (i) cause an unacceptable delay in the resolution of the proceeding, having regard to the nature and urgency of that proceeding or any application connected with it; or
+  - (ii) endanger the health and wellbeing of any person; and
+- (b) the affidavit is presented for filing together with a memorandum of counsel—
+  - (i) confirming that the document contains the same evidentiary matter as the affidavit complying with either subclause (2) or (3) that the intending deponent would have sworn to or affirmed had an emergency not existed; and
+  - (ii) undertaking that an affidavit complying with either subclause (2) or (3) containing the same evidentiary matter as that presented for filing will be filed as soon as circumstances reasonably permit; and
+- (c) the affidavit contains, or there is attached to or covering the affidavit a document containing, a statement from the intending deponent to the effect that the matters stated in the affidavit are to the best of his or her knowledge true and correct.
+
+(6) For the avoidance of doubt, in the event of any inconsistency between subclauses (4) and (5) and any other provisions of these rules, subclauses (4) and (5) prevail.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.73: replaced, on 9 April 2020, by [rule 17](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332648) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
 
 <a id="DLM6951954"></a>
 
@@ -9270,7 +9443,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 #### 14.4 Appropriate daily recovery rates
 
-For the purposes of [rule 14.2(c)](#DLM6952105), the appropriate daily recovery rates for the categories referred to in [rule 14.3](#DLM6952106)—
+For the purposes of [rule 14.2(1)(c)](#DLM6952105), the appropriate daily recovery rates for the categories referred to in [rule 14.3](#DLM6952106)—
 
 - (a) are the rates specified in [Schedule 2](#DLM6953317); and
 - (b) must be applied to those categories.
@@ -9281,7 +9454,7 @@ For the purposes of [rule 14.2(c)](#DLM6952105), the appropriate daily recovery 
 
 #### 14.5 Determination of reasonable time
 
-(1) For the purposes of [rule 14.2(c)](#DLM6952105), a reasonable time for a step is—
+(1) For the purposes of [rule 14.2(1)(c)](#DLM6952105), a reasonable time for a step is—
 
 - (a) the time specified for it in [Schedule 3](#DLM6953320); or
 - (b) a time determined by analogy with that schedule, if [Schedule 3](#DLM6953320) does not apply; or
@@ -12148,7 +12321,7 @@ Applications to the court under the following enactments must be made by origina
 - (i) [section 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908:
 - (j) [section 10A](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144495) of the Industrial and Provident Societies Act 1908:
 - (k) [section 172](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016:
-- (l) [sections 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [217](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
+- (l) [sections 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and [sections 142](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731320), [143](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731321), [146](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731324), [175](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731367), and [180](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731372) of the Land Transfer Act 2017:
 - (m) [sections 30](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739), [37](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365748), [52](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365771), [166](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366709), [180](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366723), and [182](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366726) of the Lawyers and Conveyancers Act 2006:
 - (n) [section 9A(3)](../../../act/public/1936/31-law-reform-act-1936.md#DLM219581) of the Law Reform Act 1936:
 - (na) [sections 100](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213439) and [111](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213453) of the Marine and Coastal Area (Takutai Moana) Act 2011:
@@ -12315,7 +12488,7 @@ In the matter of an application by
 
 - (a) [rule 7.19](#DLM6951628) (contents, form, and filing of interlocutory application):
 - (b) [rule 7.20](#DLM6951629) (affidavit to be filed with application):
-- (c) [rule 7.21](#DLM6951630) (filing by post):
+- (c) *\[Revoked\]*
 - (d) [rule 7.22](#DLM6951631) (service of application and supporting affidavit):
 - (e) [rule 7.23](#DLM6951632) (application without notice):
 - (f) [rule 7.24](#DLM6951634) (notice of opposition to application):
@@ -12334,6 +12507,12 @@ In the matter of an application by
 (3) Despite subclause (1), [rule 7.45](#DLM6951658), in its application to a proceeding commenced by originating application, is subject to the Act under which the originating application is made.
 
 1908 No 89 Schedule 2 r 458F
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.10(1)(c): revoked, on 9 April 2020, by [rule 16](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332645) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+
+</details>
 
 <a id="DLM6952421"></a>
 
@@ -12363,7 +12542,7 @@ In the matter of an application by
 
 #### 19.12A Special provisions for service of applications to remove caveats or set aside statutory demands
 
-(1) An originating application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 for the removal of a caveat may be served, in accordance with [rule 6.5](#DLM6951512), at the address for service stated in the caveat.
+(1) An originating application under [section 142](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731320) of the Land Transfer Act 2017 for the removal of a caveat may be served, in accordance with [rule 6.5](#DLM6951512), at the address for service stated in the caveat.
 
 (2) An originating application under [section 290](../../../act/public/1993/105-companies-act-1993.md#DLM321971) of the Companies Act 1993 to set aside a statutory demand may be served, in accordance with [rule 6.5](#DLM6951512), at the address shown in the statutory demand as the creditor's address or the address for payment.
 
@@ -21958,7 +22137,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 **Statement D**
 
 - The other executor is the person named \[*full name*\] in the death certificate that is attached and marked “\[*specify*\]”.
-- (11) I/We\* will faithfully execute the will (including any document/codicil\* changing the will) of which probate is granted in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
+- (11) I/We\* will faithfully execute the will (including any document/codicil\* changing the will†) of which probate is granted in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
   - (a) an accurate inventory of the deceased’s estate; and
   - (b) an account of the deceased’s estate that—
     - (i) is accurate; and
@@ -22235,7 +22414,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | --- |
   | \*Select one. |
 
-- (17) I/We\* will faithfully execute the will (including any document/codicil\* changing the will) annexed to the letters of administration in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
+- (17) I/We\* will faithfully execute the will (including any document/codicil\* changing the will†) annexed to the letters of administration in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
   - (a) an accurate inventory of the deceased’s estate; and
   - (b) an account of the deceased’s estate that—
     - (i) is accurate; and
@@ -22245,8 +22424,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   |  |
   | --- |
   | \*Select one. |
-
-- *The words in the brackets should be included only where such a document or codicil exists*.
+  | †Include words in the brackets only where such a document or codicil exists. |
 
 Severally sworn/affirmed\* by both persons/by all of the persons\* named above at \[*place, date*\]
 
@@ -26374,6 +26552,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court (COVID-19 Preparedness) Amendment Rules 2020](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332612) (LI 2020/59)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
 
