@@ -1,5 +1,5 @@
 ---
-title: "Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003"
+title: "Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003"
 work: "secondary-legislation/pco-drafted/2003/283"
 number: "SR 2003/283"
 made: "2003-10-20"
@@ -8,11 +8,13 @@ gazetted: "2003-10-23"
 
 <a id="DLM219291"></a>
 
-# Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003
+# Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2020-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 16 April 2020
+
+**Former title:** Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +24,19 @@ At Wellington this 20th day of October 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Biosecurity Act 1993, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Order title: amended, on 16 April 2020, by [clause 4](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315339) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -36,7 +44,13 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 #### 1 Title
 
-This order is the Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003.
+This order is the Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 16 April 2020, by [clause 4](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315339) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM219296"></a>
 
@@ -60,10 +74,6 @@ In this order, unless the context otherwise requires,—
 
 **Act** means the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)
 
-**apiary** has the same meaning as in [clause 2(1)](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258625) of the 1998 Order
-
-**apiary levy** means the apiary levy calculated in accordance with [clause 7(3) and (4)](#DLM220136)
-
 **base levy** means the levy referred to in [clause 7(2)](#DLM220136)
 
 **bee** means the honeybee (*Apis mellifera*) including its eggs, larvae, pupae, and semen
@@ -71,6 +81,10 @@ In this order, unless the context otherwise requires,—
 **beehive** means a thing constructed and being used to keep bees; but does not include an introduction cage or a mailing cage
 
 **beekeeper** means a person who owns beehives
+
+**bee colony** has the same meaning as honey bee colony in [clause 2(1)](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258625) of the 1998 Order
+
+**colony levy** means the colony levy calculated in accordance with [clause 7(3)](#DLM220136)
 
 **introduction cage** means a cage used for introducing a queen bee to a beehive
 
@@ -85,21 +99,34 @@ In this order, unless the context otherwise requires,—
 
 **mailing cage** means a cage used for transporting a queen bee and attendant worker bees
 
-**management agency** means the body that on the commencement of this order was known as the National Beekeepers' Association of New Zealand Incorporated
+**management agency** means Apiculture New Zealand Incorporated
 
 **Minister** means the Minister of the Crown who recommended the making of the 1998 Order
 
-**National American Foulbrood Pest Management Plan** means the plan made under the 1998 Order
-
-**registered apiary**—
-
-- (a) means an apiary that is entered on the register of apiaries maintained by the management agency under [clause 23](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258685) of the 1998 Order; and
-- (b) includes an apiary that should be notified to the management agency under [clause 15(1)(b)](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258677) of the 1998 Order.
+**National American Foulbrood Pest Management Plan** means the plan made under the 1998 Order.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3 **apiary**: revoked, on 16 April 2020, by [clause 5(1)(a)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 3 **apiary levy**: revoked, on 16 April 2020, by [clause 5(1)(b)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 3 **bee colony**: inserted, on 16 April 2020, by [clause 5(3)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 3 **colony levy**: inserted, on 16 April 2020, by [clause 5(3)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 3 **management agency**: replaced, on 16 April 2020, by [clause 5(2)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 - Clause 3 **National American Foulbrood Pest Management Plan**: inserted, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 3 **National American Foulbrood Pest Management Strategy**: revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 3 **registered apiary**: revoked, on 16 April 2020, by [clause 5(1)(c)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315350) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS337484"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS337718) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted, on 16 April 2020, by [clause 6](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315352) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 
 </details>
 
@@ -134,16 +161,21 @@ Each levy year, all beekeepers are responsible for paying the levy.
 (1) The levy must be calculated on the basis of—
 
 - (a) a base levy; plus
-- (b) an apiary levy.
+- (b) a colony levy.
 
 (2) The base levy for each beekeeper is a fixed amount.
 
-(3) The apiary levy for each beekeeper is the sum of the number of registered apiaries owned by the beekeeper, as at 31 March of the previous levy year, multiplied by a fixed amount.
+(3) The colony levy for each beekeeper is the sum of the number of bee colonies owned by the beekeeper, as at 31 March of the levy year for which the levy is payable, multiplied by a fixed amount.
 
-(4) For the purposes of subclause (3), the sum of the number of registered apiaries owned by a beekeeper must be treated as 1 if, as at 31 March of the previous levy year, the beekeeper—
+(4) *\[Revoked\]*
 
-- (a) owned fewer than 11 beehives; and
-- (b) had fewer than 4 apiaries.
+<details><summary>Amendment history</summary>
+
+- Clause 7(1)(b): replaced, on 16 April 2020, by [clause 7(1)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 7(3): replaced, on 16 April 2020, by [clause 7(2)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 7(4): revoked, on 16 April 2020, by [clause 7(3)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220137"></a>
 
@@ -151,8 +183,15 @@ Each levy year, all beekeepers are responsible for paying the levy.
 
 The maximum rate of the levy (excluding goods and services tax) is—
 
-- (a) $20 per beekeeper for the base levy; plus
-- (b) $15.17 per apiary for the apiary levy.
+- (a) $40 per beekeeper for the base levy; plus
+- (b) $2.55 per bee colony.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(a): amended, on 16 April 2020, by [clause 8(1)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315354) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 8(b): replaced, on 16 April 2020, by [clause 8(2)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315354) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220138"></a>
 
@@ -164,35 +203,52 @@ The levy must be paid at a single rate.
 
 #### 10 Management agency must fix actual rate
 
-The management agency must fix the actual rate of levy—
+The management agency must fix the actual rate of levy for a levy year after consulting with beekeepers under [clause 16](#DLM220146).
 
-- (a) for the levy year ending on 31 May 2004, by any means by which it may lawfully make decisions:
-- (b) for each subsequent year, after consulting with beekeepers under [clause 16](#DLM220146).
+<details><summary>Amendment history</summary>
+
+- Clause 10: replaced, on 16 April 2020, by [clause 9](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315356) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220140"></a>
 
 #### 11 Rate if no rate fixed before beginning of levy year
 
-If the management agency does not fix the actual rate of levy before 20 January of the previous levy year, the levy for that year is payable at the rate last fixed under [clause 10](#DLM220139).
+If the management agency does not fix the actual rate of levy before 20 January of the levy year for which the levy is payable, the levy for that year is payable at the rate last fixed under [clause 10](#DLM220139).
+
+<details><summary>Amendment history</summary>
+
+- Clause 11: amended, on 16 April 2020, by [clause 10](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315357) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220141"></a>
 
 #### 12 Notification of levy rate
 
-(1) For the levy year ending on 31 May 2004, the management agency must, as soon as practicable after fixing the rate of levy, notify it in the *Gazette*.
+(1) The management agency must notify the rate of levy for a levy year on or before 20 January of that levy year.
 
-(2) For each subsequent year, the management agency, on or before 20 January of the previous levy year,—
+(2) The management agency must notify the rate—
 
-- (a) must notify the rate of levy—
-  - (i) on the management agency's website; and
-  - (ii) by notice in *The New Zealand Beekeeper*; and
-  - (iii) by notice in the *Gazette*; and
-- (b) may notify the rate of levy in the newsletters of groups or associations of hobby and commercial beekeepers that are known to the management agency.
+- (a) on the agency’s Internet site; and
+- (b) by notice in *The New Zealand Beekeeper*; and
+- (c) by notice in the *Gazette*.
+
+(2A) The management agency may also notify the rate of levy in the newsletters of groups or associations of hobby and commercial beekeepers that are known to the agency.
 
 (3) If *The New Zealand Beekeeper* ceases to be published, the levy rate must be notified in—
 
 - (a) any publication that replaces it; or
 - (b) if no publication replaces it, a publication specified for the purposes of this order by the Minister by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(1): replaced, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 12(2): replaced, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 12(2A): inserted, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 ### Payment of levy
 
@@ -200,15 +256,16 @@ If the management agency does not fix the actual rate of levy before 20 January 
 
 #### 13 When levy payable
 
-(1) For the levy year ending on 31 May 2004, the due date for payment of the levy is the date—
+For each levy year,—
 
-- (a) specified by the management agency in an account, to be sent no later than 20 working days after the commencement of this order, to each beekeeper; and
-- (b) that is not less than 14 days after the date on which the account in paragraph (a) is sent.
+- (a) the levy must be paid in a lump sum on or by 1 June of the next levy year; and
+- (b) the management agency must send an account, not less than 28 days before that 1 June, to each beekeeper.
 
-(2) For each subsequent year,—
+<details><summary>Amendment history</summary>
 
-- (a) the levy must be paid in a lump sum, on or by 1 June; and
-- (b) the management agency must send an account, not less than 28 days before 1 June, to each beekeeper.
+- Clause 13: replaced, on 16 April 2020, by [clause 12](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315360) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220144"></a>
 
@@ -328,56 +385,83 @@ The costs of the arbitration (including the arbitrator's remuneration) must, unl
 
 (6) The filing of a notice of appeal does not operate as a stay of any process for the enforcement of the decision appealed against.
 
+<a id="LMS337718"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[cl 3A](#LMS337484)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS337721"></a>
+
+## Part 1 Provisions relating to Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS337719"></a>
+
+#### 1 Levy rate for levy year ending on 31 May 2020
+
+(1) The rate of levy for the levy year ending on 31 May 2020 is—
+
+- (a) $40 per beekeeper for the base levy; plus
+- (b) $1.35 per bee colony for the colony levy.
+
+(2) The rate of levy fixed by this clause applies instead of any rate fixed for the same levy year before this clause came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS337720"></a>
+
+#### 2 How clauses 11 and 12 apply to levy rate fixed by clause 1 of this schedule
+
+The rate of levy fixed by [clause 1](#LMS337719) of this schedule—
+
+- (a) must, for the purposes of [clause 11](#DLM220140), be treated as if it were fixed under [clause 10](#DLM220139); and
+- (b) does not need to be notified under [clause 12](#DLM220141).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 October 2003.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315332) (LI 2020/43)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
