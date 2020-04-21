@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 21 April 2020
 
 **Assent:** 13 September 2013
 
@@ -952,7 +952,7 @@ If both A and B hold a market services licence, both A and B will be wholesale i
 
 - (a) A is a body corporate and B has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attaching to 25% or more of the voting products of the body corporate (or vice versa):
 - (b) A and B are relatives or related bodies corporate:
-- (c) A and B are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies:
+- (c) A and B are partners to whom the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) applies:
 - (d) A is a director or senior manager of B (or vice versa):
 - (e) A and B are acting jointly or in concert:
 - (f) A acts, or is accustomed to act, in accordance with the wishes of B (or vice versa):
@@ -967,6 +967,12 @@ If both A and B hold a market services licence, both A and B will be wholesale i
 - (c) more than half of the voting products (other than voting products that carry no right to participate beyond a specified amount in a distribution of either profits or capital) of each of A and B are held by members of the other (whether directly or indirectly, but other than in a fiduciary capacity); or
 - (d) the businesses of A and B have been so carried on that the separate business of each body corporate, or a substantial part of that business, is not readily identifiable; or
 - (e) there is another body corporate to which A and B are both related.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(c): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
+
+</details>
 
 <a id="DLM4090941"></a>
 
@@ -11649,7 +11655,7 @@ This Part is subject to a declaration under [section 562(1)(d)](#DLM4091827) (FM
 - (b) A holds or controls 5% or more of the voting products of the offeror; or
 - (c) A is a related body corporate of the offeror; or
 - (d) A holds or controls 20% or more of the voting products of a related body corporate of the offeror; or
-- (e) A is a partner of the offeror or of a director of the offeror (under the Partnership Act 1908); or
+- (e) A is a partner of the offeror or of a director of the offeror (under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946)); or
 - (f) A is a spouse, civil union partner, or de facto partner of a person who is a close business associate of the offeror under any of paragraphs (a) to (e) or subclause (3); or
 - (g) A is a child, parent, brother, or sister of a person who is a close business associate of the offeror under any of paragraphs (a) to (f) or subclause (3) (whether or not by a step relationship).
 
@@ -11659,6 +11665,12 @@ This Part is subject to a declaration under [section 562(1)(d)](#DLM4091827) (FM
 - (b) obtain information from the offeror or any other person involved in the offer that will enable A to assess the merits of the offer.
 
 (4) In this clause, **control**, in relation to a voting product, means having, directly or indirectly, effective control of the voting rights attached to the product.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(2)(e): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
+
+</details>
 
 <a id="DLM4092378"></a>
 
@@ -14258,6 +14270,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
