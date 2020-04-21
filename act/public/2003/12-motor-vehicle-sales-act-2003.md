@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 21 April 2020
 
 **Assent:** 9 April 2003
 
@@ -207,7 +207,7 @@ This Act binds the Crown.
 
 **new motor vehicle** means a motor vehicle that is not a used motor vehicle
 
-**partnership** has the meaning set out in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the Partnership Act 1908; and **partner** has a corresponding meaning
+**partnership** has the meaning set out in [sections 8](../2019/53-partnership-law-act-2019.md#LMS205985) and [9](../2019/53-partnership-law-act-2019.md#LMS205986) of the Partnership Law Act 2019; and **partner** has a corresponding meaning
 
 **possession**, in relation to a motor vehicle, includes custody and control of the motor vehicle
 
@@ -308,6 +308,7 @@ This Act binds the Crown.
 - Section 6(1) **motor vehicle** paragraph (b)(vi): amended, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(vii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(viii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) **partnership**: amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section 6(1) **sales by auction**: repealed, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) **specified offence** paragraph (a)(iii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6(1) **transitional period**: repealed, on 24 October 2019, by [section 81](../2019/56-statutes-amendment-act-2019.md#LMS59011) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -3489,6 +3490,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 24](../2019/56-statutes-amendment-act-2019.md#LMS59018)
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 13](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374422)
 
