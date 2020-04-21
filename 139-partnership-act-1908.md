@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Partnership Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 April 2020
 
 **Assent:** 4 August 1908
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Partnership Act 1908: repealed, on 21 April 2020, by [section 85](../2019/53-partnership-law-act-2019.md#LMS206106) of the Partnership Law Act 2019 (2019 No 53).
+
+</details>
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to the law of partnership
 
@@ -986,9 +992,13 @@ Partnership Act 1891 (1891 No 6)
 
 see section 2
 
+<a id="LMS240631"></a>
+
 #### 1 Title
 
 This Act is the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
+
+<a id="LMS240632"></a>
 
 #### 2 Commencement
 
@@ -996,11 +1006,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 2 May 2008, by the [Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92).
+- Section 2: this Act brought into force, on 2 May 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218605) of the Limited Partnerships Act 2008 Commencement Order 2008 (SR 2008/92).
 
 </details>
 
+<a id="LMS240634"></a>
+
 ## Part 4 Miscellaneous
+
+<a id="LMS240633"></a>
 
 #### 122 Transitional provision for special partnerships
 
@@ -1012,9 +1026,13 @@ Part 2 of the Partnerships Act 1908 continues to apply to a special partnership 
 
 see section 2
 
+<a id="LMS240635"></a>
+
 #### 1 Title
 
 This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+<a id="LMS240637"></a>
 
 #### 2 Commencement
 
@@ -1032,6 +1050,8 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 </details>
 
 ### Amendments to Partnership Act 1908
+
+<a id="LMS240639"></a>
 
 #### 111 Transitional provision
 
@@ -1056,6 +1076,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Partnership Law Act 2019 (2019 No 53): [section 85](../2019/53-partnership-law-act-2019.md#LMS206106)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
