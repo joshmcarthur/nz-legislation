@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 21 April 2020
 
 **Assent:** 26 November 2002
 
@@ -275,7 +275,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) a director of a related body corporate of that body corporate (within that same meaning); or
 - (b) person A is a spouse, civil union partner, de facto partner, child, or parent of person B; or
 - (c) *\[Repealed\]*
-- (d) person A is a partner, to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies, of person B; or
+- (d) person A is a partner, to whom the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) applies, of person B; or
 - (e) person A is a nominee or trustee for person B; or
 - (f) person A is a director of a company, or person A holds more than 10% of the control rights in the company, and person A and person B are parties to an agreement or arrangement relating to—
   - (i) the control of that company; or
@@ -320,6 +320,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7(1)(a)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(1)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 7(1)(c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 7(1)(d): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section 7(2) **control right**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(4): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -404,10 +405,10 @@ This Act does not apply to—
 - (a) the contract is renewed for a further term on or after 1 September 2016 (in which case that section applies only in relation to those obligations that are incurred or undertaken on or after 1 September 2016); or
 - (b) the parties agree that [section 6(1A)](#DLM163241) will apply.
 
-(3) [Subpart 2A](#DLM163280) of Part 2 (which relates to retention money) does not apply to a construction contract that was entered into before 31 March 2017 unless—
+(3) [Subpart 2A](#DLM7202401) of Part 2 (which relates to retention money) does not apply to a construction contract that was entered into before 31 March 2017 unless—
 
 - (a) the contract is renewed for a further term on or after 31 March 2017 (in which case that subpart applies only in relation to retention money withheld during the further term); or
-- (b) the parties agree that [subpart 2A](#DLM163280) will apply.
+- (b) the parties agree that [subpart 2A](#DLM7202401) will apply.
 
 <details><summary>Amendment history</summary>
 
@@ -2391,6 +2392,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971890)
 
