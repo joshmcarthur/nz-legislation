@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 21 April 2020
 
 **Assent:** 5 October 2010
 
@@ -102,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 
 **domestic consumer** means a person who purchases or uses electricity in respect of domestic premises
 
-**domestic premises** means premises that are used or intended for occupation by a person principally as a place of residence; but does not include premises that constitute any part of premises described in [section 5(c) to (k)](../1986/120-residential-tenancies-act-1986.md#DLM95000) of the Residential Tenancies Act 1986 (which refers to places such as jails, hospitals, hostels, hotels, and other places providing temporary accommodation)
+**domestic premises** means premises that are used or intended for occupation by a person principally as a place of residence; but does not include premises that constitute any part of premises described in [section 5(1)(c) to (k)](../1986/120-residential-tenancies-act-1986.md#DLM95000) of the Residential Tenancies Act 1986 (which refers to places such as jails, hospitals, hostels, hotels, and other places providing temporary accommodation)
 
 **generation** means the generation of electricity that is fed into the national grid or a network
 
@@ -500,7 +500,7 @@ The objective of the Authority is to promote competition in, reliable supply by,
 
 #### 22 Application of Crown Entities Act 2004
 
-(1) The following provisions of the [Crown Entities Act 2004](../1982/156-official-information-act-1982.md#DLM64784) apply, with all necessary modifications, to or in respect of each member of an advisory group appointed under [section 20](#DLM2634346) or [21](#DLM2634347) (an **advisory group member**) as if the advisory group were a statutory entity:
+(1) The following provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply, with all necessary modifications, to or in respect of each member of an advisory group appointed under [section 20](#DLM2634346) or [21](#DLM2634347) (an **advisory group member**) as if the advisory group were a statutory entity:
 
 - (a) [sections 43](../2004/115-crown-entities-act-2004.md#DLM329970), [48](../2004/115-crown-entities-act-2004.md#DLM329976), [57](../2004/115-crown-entities-act-2004.md#DLM329987), [77](../2004/115-crown-entities-act-2004.md#DLM330313), [120](../2004/115-crown-entities-act-2004.md#DLM330372), [121](../2004/115-crown-entities-act-2004.md#DLM330373), [126](../2004/115-crown-entities-act-2004.md#DLM330378), and [135](../2004/115-crown-entities-act-2004.md#DLM330503):
 - (b) [sections 62 to 72](../2004/115-crown-entities-act-2004.md#DLM329995), as if the disclosure required by those sections must be made to both the relevant advisory group and the Authority.
@@ -853,7 +853,7 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The Minister may amend the Code by including provisions for any of the new matters identified in [section 42(2)](#DLM2634376) if—
 
 - (a) the Minister considers that the Code's provisions for a new matter are not satisfactory; or
-- (b) the Minister considers that, in light of the Authority's report given under [section 42(1)(b)](#DLM2634374), it is necessary or desirable for the Minister to amend the Code to include provisions for the matter in the Code.
+- (b) the Minister considers that, in light of the Authority's report given under [section 42(1)(b)](#DLM2634376), it is necessary or desirable for the Minister to amend the Code to include provisions for the matter in the Code.
 
 (2) The Minister may amend the Code as if he or she were the Authority, and [sections 37 to 40](#DLM2634370) apply accordingly.
 
@@ -1288,7 +1288,7 @@ If an appeal is brought against any decision or order of the Rulings Panel, the 
 
 (4) The court granting leave may, in its discretion, impose any conditions that it thinks fit, whether as to costs or otherwise.
 
-1986 No 5 [s 97](../1986/5-commerce-act-1986.md#DLM89913); 1992 No 122 [s 172KQ](../1992/122-electricity-act-1992.md#DLM283790)
+1986 No 5 [s 97](../1986/5-commerce-act-1986.md#DLM89913); 1992 No 122 [s 172KQ](../1992/122-electricity-act-1992.md#DLM283794)
 
 <details><summary>Amendment history</summary>
 
@@ -2791,7 +2791,7 @@ On and after the commencement date, every reference in a document (other than an
 
 #### 139 Complaints, investigations, etc, transfer to Authority
 
-(1) On and from the commencement date, the Authority takes over responsibility for dealing with every matter, such as a complaint about a breach, or possible breach, of the [Electricity Governance Rules 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), or an investigation, that was before the Electricity Commission immediately before its disestablishment, provided the matter had not, before the commencement date, been referred to the Rulings Panel (*see* section 142).
+(1) On and from the commencement date, the Authority takes over responsibility for dealing with every matter, such as a complaint about a breach, or possible breach, of the Electricity Governance Rules 2003, or an investigation, that was before the Electricity Commission immediately before its disestablishment, provided the matter had not, before the commencement date, been referred to the Rulings Panel (*see* section 142).
 
 (2) The processes, procedures, and rights of appeal set out in this Act and the regulations apply to—
 
@@ -2804,7 +2804,7 @@ On and after the commencement date, every reference in a document (other than an
 
 #### 140 References to Electricity Governance Rules 2003 and certain regulations
 
-Unless the context otherwise requires, a reference in any agreement, contract, or other document to the [Electricity Governance Rules 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) or to any provision of those rules, or to the regulations listed in [section 34(1)](#DLM2634367) or any provision of those regulations, must be read as a reference to the Code or to the corresponding provision of the Code, as the case requires.
+Unless the context otherwise requires, a reference in any agreement, contract, or other document to the Electricity Governance Rules 2003 or to any provision of those rules, or to the regulations listed in [section 34(1)](#DLM2634367) or any provision of those regulations, must be read as a reference to the Code or to the corresponding provision of the Code, as the case requires.
 
 ### Rulings Panel
 
@@ -3489,7 +3489,7 @@ where—
   - (ii) a related body corporate of that body corporate (within the meaning in [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (iii) a director of a related body corporate of that body corporate (within that same meaning); or
 - (b) person A is a spouse, civil union partner, de facto partner, child, or parent of person B; or
-- (c) person A is a partner, to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies, of person B; or
+- (c) person A is a partner, to whom the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) applies, of person B; or
 - (d) person A is a limited partnership or an overseas limited partnership and person B is a general partner or a limited partner who takes part in the management of the limited partnership (within the meaning of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)); or
 - (e) person A is a nominee or trustee for person B in relation to interests in a business; or
 - (f) person A is a director of a company, or holds more than 10% of the control rights in the company, and person A and person B are parties to an agreement relating to—
@@ -3505,6 +3505,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 8(1)(a)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2 clause 8(1)(c): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 
 </details>
 
@@ -4227,7 +4228,7 @@ Agreement between Meridian Energy Limited and Mackenzie Irrigation Company Limit
 
 <a id="DLM2634733"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to Electricity Commission in Part 1 of [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113): repeal.
 
@@ -4235,13 +4236,13 @@ First column of Part 3 of [Schedule 1](../2004/115-crown-entities-act-2004.md#DL
 
 <a id="DLM2634734"></a>
 
-#### [Electricity Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) (2004 No 80)
+#### Electricity Amendment Act 2004 (2004 No 80)
 
 Repeal.
 
 <a id="DLM3019771"></a>
 
-#### [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) (1992 No 56)
+#### Energy Companies Act 1992 (1992 No 56)
 
 [Section 46A](../1992/56-energy-companies-act-1992.md#DLM267781): add:
 
@@ -4249,7 +4250,7 @@ Repeal.
 
 <a id="DLM2634736"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 Heading above [section 43E](../1992/124-gas-act-1992.md#DLM285948): repeal and substitute:
 
@@ -4353,7 +4354,7 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 
 <a id="DLM2634744"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 [Section 6(4)(a)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002 (which defines what are not council-controlled organisations) is repealed and the following paragraph substituted:
 
@@ -4361,7 +4362,7 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 
 <a id="DLM2634745"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2: omit item relating to the Electricity Commission and substitute:
 
@@ -4373,25 +4374,25 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 
 <a id="DLM2634747"></a>
 
-#### [Electricity Governance Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) (SR 2003/374)
+#### Electricity Governance Regulations 2003 (SR 2003/374)
 
 Revoke.
 
 <a id="DLM3019772"></a>
 
-#### [Electricity Governance (Connection of Distributed Generation) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md) (SR 2007/219)
+#### Electricity Governance (Connection of Distributed Generation) Regulations 2007 (SR 2007/219)
 
 Revoke.
 
 <a id="DLM3019773"></a>
 
-#### [Electricity Governance (Security of Supply) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/252-electricity-governance-security-of-supply-regulations-2008.md) (SR 2008/252)
+#### Electricity Governance (Security of Supply) Regulations 2008 (SR 2008/252)
 
 Revoke.
 
 <a id="DLM3019774"></a>
 
-#### [Electricity Industry Reform Act (Fees) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) (SR 1998/276)
+#### Electricity Industry Reform Act (Fees) Regulations 1998 (SR 1998/276)
 
 Revoke.
 
@@ -4416,6 +4417,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 1](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005015)
 
