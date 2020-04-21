@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 21 April 2020
 
 **Assent:** 1 December 1982
 
@@ -2927,13 +2927,13 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 (3) In this section, **enterprise** means any of the following:
 
 - (a) a body corporate:
-- (b) a firm under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md):
+- (b) a firm under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946):
 - (c) the trustee or trustees of a trust.
 
 (4) For the purposes of this section, an enterprise is **related** to a member (**M**) if—
 
 - (a) the enterprise is a body corporate and M has the power, directly or indirectly, to exercise, or to control the exercise of, the rights to vote attaching to 25% or more of the voting products (as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) of the body corporate; or
-- (b) the enterprise is a firm under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) in which M is a partner and—
+- (b) the enterprise is a firm under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) in which M is a partner and—
   - (i) M’s share of the firm’s profits in accordance with the terms of the partnership is 25% or more; or
   - (ii) if M’s share of the firm’s profits cannot be determined in accordance with the terms of the partnership, M’s share of the most recent distribution of the firm’s profits was 25% or more; or
 - (c) the enterprise is the trustee or trustees of a trust and M has, or the members of M’s family (taken together) have, a beneficial entitlement to 25% or more of the trust’s assets.
@@ -2948,6 +2948,8 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 1 April 2019, by [section 28](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25290) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 110(3)(b): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
+- Section 110(4)(b): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 
 </details>
 
@@ -5225,6 +5227,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 [Friendly Societies and Credit Unions (Specified Date) Order 2018](../../../secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md#LMS76615) (LI 2018/169)
 
