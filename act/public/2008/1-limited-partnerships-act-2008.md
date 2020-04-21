@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 21 April 2020
 
 **Assent:** 13 March 2008
 
@@ -49,10 +49,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 3 Purpose of Act
 
-The purpose of this Act is to repeal the special partnership provisions of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) and to establish a modern regulatory regime for limited partnerships that—
+The purpose of this Act is to establish a modern regulatory regime for limited partnerships that—
 
 - (a) gives the business community in New Zealand the option of a flexible and internationally recognised business structure similar to limited partnerships in use in overseas jurisdictions; and
 - (b) facilitates the development of the venture capital industry in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
+
+</details>
 
 <a id="DLM1139110"></a>
 
@@ -170,7 +176,7 @@ A limited partnership is formed only on its registration and continues in existe
 - (b) a general partner that is a limited partnership and that has 1 or more general partners who are natural persons who—
   - (i) live in New Zealand; or
   - (ii) live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (c) a general partner that is a partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) and that has 1 or more partners who are natural persons who—
+- (c) a general partner that is a partnership governed by the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) and that has 1 or more partners who are natural persons who—
   - (i) live in New Zealand; or
   - (ii) live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (d) a general partner that is a company:
@@ -186,6 +192,7 @@ A limited partnership is formed only on its registration and continues in existe
 - Section 8(4): inserted, on 1 September 2014, by [section 5(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156117) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 8(4)(a)(ii): replaced, on 13 January 2020, by [section 100(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 8(4)(b)(ii): replaced, on 13 January 2020, by [section 100(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)(c): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section 8(4)(c)(ii): replaced, on 13 January 2020, by [section 100(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 8(4)(e)(ii): replaced, on 13 January 2020, by [section 100(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 8(5): inserted, on 1 September 2014, by [section 5(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156117) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
@@ -328,13 +335,14 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 
 (1A) Any person may be a limited partner of a limited partnership.
 
-(2) Subject to subsection (1) and [section 8(4)](#DLM1139140), a partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) or an overseas limited partnership may be a partner of a limited partnership.
+(2) Subject to subsection (1) and [section 8(4)](#DLM1139140), a partnership governed by the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) or an overseas limited partnership may be a partner of a limited partnership.
 
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 1 September 2014, by [section 6(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156118) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 18(1): amended, on 1 September 2014, by [section 6(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156118) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 18(1A): inserted, on 1 September 2014, by [section 6(3)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156118) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 18(2): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section 18(2): amended, on 1 September 2014, by [section 6(4)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156118) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 </details>
@@ -2963,6 +2971,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 100–103](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708)
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
