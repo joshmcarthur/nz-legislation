@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 21 April 2020
 
 **Assent:** 1 November 2007
 
@@ -60284,7 +60284,7 @@ close company, company, director, dividend, effective look-through interest, inc
 - (b) the contract is signed by all the parties to it; and
 - (c) in the case of a contract of employment or engagement, each person employed or engaged under the contract is 20 years or older on the date of signing the contract; and
 - (d) in the case of a contract of partnership, each partner is 20 years or older on the date of signing the contract; and
-- (e) the contract is binding for at least 3 years, except for the reasons set out in [sections 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) and [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the Partnership Act 1908; and
+- (e) the contract is binding for at least 3 years, except for the reasons set out in [sections 69](../2019/53-partnership-law-act-2019.md#LMS206086), [70](../2019/53-partnership-law-act-2019.md#LMS206087), [72](../2019/53-partnership-law-act-2019.md#LMS206089), and [73](../2019/53-partnership-law-act-2019.md#LMS206090) of the Partnership Law Act 2019; and
 - (f) in the case of a contract of employment or engagement, each person employed or engaged has real control over their income under the contract; and
 - (g) in the case of a contract of partnership, each partner has—
   - (i) real control over their share of profits under the contract; and
@@ -60297,6 +60297,7 @@ director, income, loss, shareholder, year
 
 <details><summary>Amendment history</summary>
 
+- Section GB 24(2)(e): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section GB 24(2)(h): replaced (with effect on 1 October 2011), on 17 July 2013, by [section 58](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256364) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -108714,7 +108715,7 @@ In this Act, unless the context requires otherwise,—
 
 **partnership** means—
 
-- (a) a group of 2 or more persons who have, between themselves, the relationship described in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the Partnership Act 1908:
+- (a) a group of 2 or more persons who have, between themselves, the relationship described in [section 8(1)](../2019/53-partnership-law-act-2019.md#LMS205985) of the Partnership Law Act 2019:
 - (b) a joint venture, if the joint venturers all choose to be treated as a partnership for the purposes of this Act and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (c) co-owners of property, other than persons who are co-owners only because they are shareholders of the same company, or settlors, trustees, or beneficiaries of the same trust, if the co-owners all choose to be treated as a partnership for the purposes of this Act and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (d) a limited partnership
@@ -109181,7 +109182,7 @@ In this Act, unless the context requires otherwise,—
 - (a) a person (**person A**) makes specified livestock available, without specifying a fee for doing so, to another person (**person B**) who carries on a business in which the livestock are used; and
 - (b) any return or compensation that person A receives for making the livestock available depends on the profits of the business; and
 - (c) person A participates in the profits and losses of the business; and
-- (d) if a partnership between person A and person B arises, person A is bound by the requirements of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) for third parties
+- (d) if a partnership between person A and person B arises, person A is bound by the requirements of the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946) for third parties
 
 **project of limited duration** is defined in [section CW 16B(5)](#DLM6439779) (Accommodation expenditure: out-of-town secondments and projects)
 
@@ -111504,6 +111505,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **partner’s associate**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partner’s interests**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **partnership** paragraph (a): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section YA 1 **partnership share**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership share**: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(41)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **pay** paragraph (bb): inserted, on 6 January 2010, by [section 557(145)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111632,6 +111634,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **profit participation policy** paragraph (b)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 132(35)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **profit participation policy** paragraph (c): added (with effect on 1 July 2010), on 21 December 2010, by [section 132(35)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **profit-related debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(170)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **profit-sharing arrangement** paragraph (d): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section YA 1 **project of limited duration**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(36)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **project of limited duration**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(89)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **project of limited duration**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(87)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -134625,6 +134628,8 @@ Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
 [Income Tax (Minimum Family Tax Credit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/290-income-tax-minimum-family-tax-credit-order-2019.md) (LI 2019/290)
+
+Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 [Income Tax (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259359) (LI 2019/240)
 
