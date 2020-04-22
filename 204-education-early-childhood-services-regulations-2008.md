@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 January 2020
+**Version as at:** 22 April 2020
 
 Anand Satyanand, Governor-General
 
@@ -896,6 +896,62 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 (3) Unless the Secretary gives the court notice to the contrary, a decision or direction appealed against remains in full force until the court has reached its decision.
 
+### Exceptional circumstances
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 April 2020, by [regulation 4](../2020/66-education-early-childhood-services-amendment-regulations-2020.md#LMS337039) of the Education (Early Childhood Services) Amendment Regulations 2020 (LI 2020/66).
+
+</details>
+
+<a id="LMS338438"></a>
+
+#### 39A Powers of Secretary in exceptional circumstances
+
+(1) The purpose of this regulation is to enable the Secretary to respond to and mitigate the practical effects on service providers of a state of emergency or an epidemic notice, while ensuring that the safety of children is not compromised.
+
+(2) This regulation applies in the following periods of time:
+
+- (a) the period beginning on the first day on which a state of emergency is in force and ending 3 months after the day on which the state of emergency expires or is terminated:
+- (b) the period beginning on the first day on which an epidemic notice is in force and ending 3 months after the day on which the epidemic notice expires or is revoked.
+
+(3) The Secretary may exercise 1 or more of the following powers:
+
+- (a) extend, by not more than 3 months, the period for processing an application for a probationary licence under [regulation 11(2)](#DLM1412567):
+- (b) extend, by not more than 3 months, the period for which a probationary licence or temporary relocation licence remains in force, which may exceed the maximum period specified in [regulation 11(3)](#DLM1412567) or [18(3)](#DLM1412577):
+- (c) extend, by not more than 3 months, the date for compliance with any condition of a provisional licence beyond the period specified in [regulation 16(4)](#DLM1412574):
+- (d) extend, by not more than 3 months, the date for compliance with any condition specified under [regulation 31(3)](#DLM1412593) in a notice of suspension:
+- (e) impose additional special conditions on a licence under [regulation 22(5)](#DLM1412583) that apply for a period not exceeding 3 months:
+- (f) suspend, for a period not exceeding 3 months, compliance with 1 or more of the requirements specified in [regulation 28](#DLM1412589) for licensed home-based education and care services:
+- (g) suspend, for a period not exceeding 3 months, compliance with 1 or more criteria prescribed under [regulation 41(1)](#DLM1412606):
+- (h) defer taking action under these regulations that is otherwise required of the Secretary, for a period not exceeding 3 months.
+
+(4) If the Secretary exercises any of the powers, the Secretary must give written notice to the service provider, or class of service providers, affected by the exercise of the powers.
+
+(5) The notice must—
+
+- (a) state the reason for the exercise of the power; and
+- (b) in the case of a power exercised under—
+  - (i) subclause (3)(a) to (d), specify the extended period; and
+  - (ii) subclause (3)(e), specify the additional special conditions and the period for which those conditions will apply; and
+  - (iii) subclause (3)(f), specify the 1 or more requirements and the period for which compliance with those requirements is suspended; and
+  - (iv) subclause (3)(g), specify the 1 or more prescribed criteria and the period for which compliance with the criteria is suspended; and
+  - (v) subclause (3)(h), specify the regulation and the period for which the action under the regulation is deferred.
+
+(6) The Secretary may give more than 1 written notice.
+
+(7) For the purpose of this regulation,—
+
+**epidemic notice** means an epidemic notice under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
+
+**state of emergency** means a state of national emergency or a state of local emergency under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 22 April 2020, by [regulation 4](../2020/66-education-early-childhood-services-amendment-regulations-2020.md#LMS337039) of the Education (Early Childhood Services) Amendment Regulations 2020 (LI 2020/66).
+
+</details>
+
 <a id="DLM1412603"></a>
 
 ## Part 2 Standards
@@ -1211,7 +1267,7 @@ This subpart applies to each licensed service provider.
 
 (1) A licensed hospital-based education and care service is,—
 
-- (a) in relation to any matter covered by requirements in the Health and Disability Services (Safety) Act 2001 (the **HDSS Act**) or standards made under or referred to in that Act that are also covered by the requirements of standards imposed by these regulations, deemed to comply with the standards imposed by these regulations if the service complies with—
+- (a) in relation to any matter covered by requirements in the [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) (the **HDSS Act**) or standards made under or referred to in that Act that are also covered by the requirements of standards imposed by these regulations, deemed to comply with the standards imposed by these regulations if the service complies with—
   - (i) the requirements of the HDSS Act; and
   - (ii) any standards made under or referred to in that Act; but
 - (b) required to comply with standards imposed by these regulations to the extent that they deal with matters not covered in the HDSS Act and any standards made under or referred to in that Act.
@@ -1410,7 +1466,7 @@ The service provider for a licensed hospital-based education and care service mu
 | **Service** | **Number of children attending** |
 | Early childhood education and care centre and hospital-based education and care service | No more than 150 children aged 2 years and over attending at any one time |
 |  | No more than 25 children under 2 years attending at any one time unless otherwise approved by the Secretary under [regulation 22A(3)](#DLM3902717) |
-|  | No more than 50 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under regulation 23(3) |
+|  | No more than 50 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under [regulation 23(3)](#DLM1412584) |
 | Early childhood education and care centre | No more than 16 children attending overnight |
 | Home-based education and care service | No more than 80 children attending at any one time |
 
@@ -1449,7 +1505,7 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  |
 | --- | --- |
 | **Service** | **Activity space required** |
-| Early childhood education and care centre | Indoor—2.5 sq m per child<br>Outdoor—5 sq m per child or a minimum number of sq m per child determined under regulation 54(3) |
+| Early childhood education and care centre | Indoor—2.5 sq m per child<br>Outdoor—5 sq m per child or a minimum number of sq m per child determined under [regulation 54(3)](#DLM1412629) |
 | Home-based education and care service | Indoor—10 sq m in one area<br>Outdoor—must have some outdoor space |
 | Hospital-based education and care service | Indoor space requirement for activity rooms—1 space of at least 20 sq m of usable space that is readily accessible by the children participating in the service that is large enough for 40% of the maximum number of children stated on the service's licence and that gives each child at least 2.5 sq m of space<br>Outdoor—outdoor space is not required |
 
@@ -1531,6 +1587,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Early Childhood Services) Amendment Regulations 2020](../2020/66-education-early-childhood-services-amendment-regulations-2020.md#LMS337026) (LI 2020/66)
 
 [Education (Early Childhood Services) Amendment Regulations 2019](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288074) (LI 2019/306)
 
