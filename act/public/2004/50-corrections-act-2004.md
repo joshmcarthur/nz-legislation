@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 28 April 2020
 
 **Assent:** 3 June 2004
 
@@ -124,7 +124,8 @@ This Act is the Corrections Act 2004.
 **drug** means—
 
 - (a) a controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
-- (b) a prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)
+- (b) a prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
+- (c) a psychoactive substance within the meaning of [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **electronic communication device**—
 
@@ -413,6 +414,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **contract prison**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **Director-General of an intelligence and security agency**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) **drug** paragraph (c): inserted, on 28 April 2020, by [section 4(1)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) **escort duty** paragraph (a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1368,18 +1370,28 @@ SR 2000/81 r 142
 
 #### 42 Certain information to be given to recently received prisoners
 
-(1) The manager of a prison must ensure that, on the reception of a prisoner in the prison, or reasonably promptly after the prisoner is received, the prisoner is given, in writing, relevant information on the operation and rules of the prison made under [section 33](#DLM295437), rules about authorised property made under [section 45A](#DLM5265634), and the entitlements of prisoners.
+(1) The manager of a prison must ensure that, on the reception of a prisoner, or reasonably promptly after the prisoner is received, the prisoner is given, in writing, relevant and sufficient information about—
+
+- (a) the operation of the prison; and
+- (b) the rules of the prison made under [section 33](#DLM295437); and
+- (c) the rules about authorised property made under [section 45A](#DLM5265634); and
+- (d) the entitlements of prisoners; and
+- (e) offences against discipline under [sections 128 to 131](#DLM296503); and
+- (f) the complaints system operating at the prison.
 
 (2) The manager of a prison must ensure that, on the reception into the prison of a prisoner who is a citizen of another country, or promptly after the prisoner is received, the prisoner is given, in writing, advice that—
 
 - (a) the prisoner may require the manager to inform a consular representative of the country of which the prisoner is a citizen of his or her detention; and
 - (b) any correspondence addressed to a representative by the prisoner will be forwarded to that representative without delay.
 
+(3) The manager of a prison must, as far as is practicable, also provide the information and advice in a form and language that are accessible and appropriate to the prisoner.
+
 SR 2000/81 r 34
 
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 4 June 2013, by [section 10](../2013/5-corrections-amendment-act-2013.md#DLM4035943) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 42(1): replaced, on 28 April 2020, by [section 7(1)](../2019/57-corrections-amendment-act-2019.md#LMS23126) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 42(3): inserted, on 28 April 2020, by [section 7(2)](../2019/57-corrections-amendment-act-2019.md#LMS23126) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -1603,10 +1615,18 @@ SR 2000/81 rr 125, 128
 
 #### 49 Prisoners must be assessed on reception and have needs addressed
 
-The chief executive must ensure that—
+(1) The chief executive must ensure that—
 
 - (a) every prisoner is assessed promptly after reception at a prison to identify any immediate physical or mental health, safety, or security needs; and
 - (b) any needs identified by that assessment are addressed.
+
+(2) The assessment under subsection (1)(a) must include an at-risk assessment to determine whether the prisoner is at risk of self-harm.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): inserted, on 28 April 2020, by [section 8](../2019/57-corrections-amendment-act-2019.md#LMS23127) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM295462"></a>
 
@@ -1754,9 +1774,15 @@ SR 2000/81 r 35(2)–(4)
 
 <a id="DLM295472"></a>
 
-#### 57 Segregation
+#### 57 Denial or restriction of prisoner’s opportunity to associate with other prisoners
 
-The opportunity of a prisoner to associate with other prisoners may be restricted or denied in accordance with [sections 58 to 60](#DLM295473).
+The opportunity of a prisoner to associate with other prisoners must not be denied or restricted, except in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: replaced, on 28 April 2020, by [section 10](../2019/57-corrections-amendment-act-2019.md#LMS23130) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM295473"></a>
 
@@ -1818,8 +1844,8 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 (1) A prison manager may direct that the opportunity of a prisoner to associate with other prisoners be restricted or denied if the health centre manager of the prison recommends that a direction of this kind is desirable for either or both of the following reasons:
 
-- (a) in order to assess or ensure the prisoner's physical health:
-- (b) in order to assess or ensure the prisoner's mental health (including, without limitation, the risk of self-harm).
+- (a) in order to assess or ensure the prisoner's physical health, except against the risk of self-harm:
+- (b) in order to assess or ensure the prisoner's mental health.
 
 (1A) Before a health centre manager makes a recommendation under subsection (1) that relates to a matter outside his or her scope of practice, he or she must consult a medical practitioner whose scope of practice includes that matter.
 
@@ -1832,20 +1858,19 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 (4) The prison manager may not revoke a direction under this section unless the health centre manager advises that there has ceased to be any justification, under subsection (1), for continuing to restrict or deny the opportunity of the prisoner to associate with other prisoners.
 
-(5) While a direction under this section is in force, the health centre manager must, unless he or she is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned—
+(5) While a direction under this section is in force, the health centre manager must, unless he or she is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned at least once a day.
 
-- (a) at least once per day; or
-- (b) if the prisoner is assessed to be at risk of self-harm, at least twice per day.
-
-(6) In this section, **scope of practice** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 60(1): amended, on 4 June 2013, by [section 14(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(1)(a): amended, on 28 April 2020, by [section 11(1)](../2019/57-corrections-amendment-act-2019.md#LMS23131) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 60(1)(b): amended, on 28 April 2020, by [section 11(2)](../2019/57-corrections-amendment-act-2019.md#LMS23131) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 60(1A): inserted, on 4 June 2013, by [section 14(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 60(4): amended, on 4 June 2013, by [section 14(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 60(5): replaced, on 4 June 2013, by [section 14(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 60(6): inserted, on 4 June 2013, by [section 14(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(5): replaced, on 28 April 2020, by [section 11(3)](../2019/57-corrections-amendment-act-2019.md#LMS23131) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 60(6): repealed, on 28 April 2020, by [section 11(3)](../2019/57-corrections-amendment-act-2019.md#LMS23131) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -1860,6 +1885,145 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 - (a) differ from the items and features provided in, or the standards required to be met for, accommodation for prisoners who are not subject to a direction under [section 58](#DLM295473), [section 59](#DLM295474), or [section 60](#DLM295475):
 - (b) differ depending on whether the direction was issued under [section 58](#DLM295473), [section 59](#DLM295474), or [section 60](#DLM295475):
 - (c) differ depending on the particular reason for the issue of a direction under any of those sections.
+
+### Prisoners at risk of self-harm
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS338997"></a>
+
+#### 61A Ongoing assessment for risk of self-harm
+
+A prisoner who has been assessed, in accordance with [section 49(2)](#DLM295461), as not at risk of self-harm or whose at-risk assessment has been revoked must be re-assessed if there are material changes in the prisoner’s circumstances that are relevant to the risk of self-harm.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS338998"></a>
+
+#### 61B Initial steps that prison manager and health centre manager must take in respect of at-risk prisoner
+
+The initial steps that must be taken in respect of an at-risk prisoner are—
+
+- (a) the prison manager must ensure that the prisoner is promptly placed in an at-risk cell or alternative accommodation that the prison manager considers adequate to protect the prisoner from self-harm; and
+- (b) the prison manager must ensure that the prisoner is observed by an officer at the intervals that the prison manager specifies; and
+- (c) the health centre manager must ensure that a registered health professional visits the prisoner at least twice per day (unless the health centre manager is satisfied that it is not necessary in the circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Section 61B: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS338999"></a>
+
+#### 61C Confirmation of at-risk prisoner assessment
+
+(1) The prison manager must, in respect of an at-risk prisoner, obtain the advice of the health centre manager within 24 hours after the prisoner’s at-risk assessment.
+
+(2) After considering the advice, the prison manager must—
+
+- (a) reverse the at-risk assessment, if the prison manager considers that the prisoner is not at risk of self-harm; or
+- (b) confirm the at-risk assessment, if the prison manager considers that the prisoner is at risk of self-harm.
+
+<details><summary>Amendment history</summary>
+
+- Section 61C: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS339000"></a>
+
+#### 61D At-risk management plan established
+
+(1) If a prison manager confirms a prisoner’s at-risk assessment, the prison manager must ensure that an at-risk management plan is established for the prisoner as soon as practicable.
+
+(2) The plan must be established in consultation with—
+
+- (a) the health centre manager; and
+- (b) any other person within or outside the department that the prison manager considers has relevant expertise or knowledge.
+
+<details><summary>Amendment history</summary>
+
+- Section 61D: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS339001"></a>
+
+#### 61E Content of at-risk management plan
+
+(1) An at-risk management plan must specify—
+
+- (a) the restrictions (if any) on the opportunity of the prisoner to associate with other prisoners; and
+- (b) the steps to be taken to address the prisoner’s risk of self-harm; and
+- (c) the situations in which the prisoner must be strip searched.
+
+(2) The plan may specify restrictions on the opportunity of the prisoner to associate with other prisoners only to the extent that those restrictions are necessary for the safety of the prisoner or the safety of other prisoners.
+
+(3) If the plan specifies restrictions on the opportunity of the prisoner to associate with other prisoners, the prison manager must ensure that—
+
+- (a) the prisoner is promptly informed in writing of the reasons for the restrictions; and
+- (b) the chief executive is promptly informed in writing of the restrictions and of the reasons for those restrictions.
+
+(4) The chief executive may, at any time, revoke or modify a restriction on the opportunity of a prisoner to associate with other prisoners and amend the plan accordingly.
+
+(5) The plan must be revised as necessary at regular intervals, in accordance with any requirements prescribed by regulations made under this Act and any relevant instructions issued under [section 196](#DLM297114).
+
+<details><summary>Amendment history</summary>
+
+- Section 61E: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS339002"></a>
+
+#### 61F Revocation of confirmed at-risk assessment
+
+(1) The prison manager must revoke the confirmed at-risk assessment of an at-risk prisoner if the prison manager is satisfied, after obtaining the advice of the health centre manager, that the prisoner is no longer at risk of self-harm.
+
+(2) On the revocation of a prisoner’s at-risk assessment by the prison manager, the at-risk management plan for that prisoner ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 61F: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS339003"></a>
+
+#### 61G Health centre manager must consult registered health professional if advice outside scope of practice
+
+A health centre manager must not give advice under [section 61C](#LMS338999) or [61F](#LMS339002) in relation to a matter that is outside his or her scope of practice, unless the health centre manager has first consulted a registered health professional whose scope of practice includes the matter in question.
+
+<details><summary>Amendment history</summary>
+
+- Section 61G: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS339004"></a>
+
+#### 61H Designation of at-risk cell
+
+(1) The prison manager may designate a cell as an at-risk cell.
+
+(2) The designation must be in writing and may be revoked at any time.
+
+(3) An at-risk cell must have items and features, including items and features necessary for the safety of the prisoner, prescribed by regulations made under this Act and must meet prescribed standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 61H: inserted, on 28 April 2020, by [section 12](../2019/57-corrections-amendment-act-2019.md#LMS23141) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 ### Temporary release from custody and temporary removal of prisoners
 
@@ -3074,6 +3238,7 @@ Authority conferred by this Act to search any person includes the authority to d
 
 - (a) immediately before the prisoner is locked in a cell to undergo a penalty of cell confinement imposed under [subpart 5](#DLM296501) of Part 2:
 - (b) on the return of the prisoner to the prison after the prisoner is temporarily released from custody:
+- (ba) on the return of the prisoner to the prison after the prisoner has been outside the prison in the control of an officer, a probation officer, or a staff member who is not an officer:
 - (c) on the return of the prisoner from work or from a part of the prison that is not supervised:
 - (d) immediately before the prisoner leaves the prison:
 - (e) at any time while the prisoner is being transferred to another prison:
@@ -3090,21 +3255,15 @@ Authority conferred by this Act to search any person includes the authority to d
 (7) Every prisoner must be required to undergo a strip search conducted by an officer—
 
 - (a) on first being admitted to a prison; and
-- (b) on the return of the prisoner to the prison—
-  - (i) after the prisoner has been outside the prison in the control of an officer, probation officer, or staff member who is not an officer; but
-  - (ii) not if the prisoner is returning to the prison from work; and
+- (b) *\[Repealed\]*
 - (c) on being received in a prison on transfer from another prison.
 
-(7A) Every prisoner who is subject to a direction under [section 60(1)(b)](#DLM295475) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
+(7A) Every at-risk prisoner must be required to undergo a strip search conducted by an officer—
 
-- (a) when the prisoner is first placed in a segregation area pursuant to the direction; and
-- (b) each time the prisoner is returned to the segregation area after the prisoner has been in a part of the prison that is used by prisoners who are not subject to a segregation direction.
+- (a) each time the prisoner enters an at-risk cell, until an at-risk management plan is established for the prisoner:
+- (b) in the situations set out in the at-risk management plan for the prisoner.
 
-(7B) In this subsection and subsection (7A),—
-
-**segregation area** means any confined area of the prison for the accommodation of prisoners who are subject to a segregation direction
-
-**segregation direction** means any direction under [section 60](#DLM295475).
+(7B) *\[Repealed\]*
 
 (8) A prisoner who is required under [section 124](#DLM296097) (other than in the situation referred to in section 124(2)(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
 
@@ -3118,12 +3277,13 @@ Authority conferred by this Act to search any person includes the authority to d
 <details><summary>Amendment history</summary>
 
 - Section 98(6)(b): amended, on 4 June 2013, by [section 23(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(6)(ba): inserted, on 28 April 2020, by [section 25(1)](../2019/57-corrections-amendment-act-2019.md#LMS23164) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 98(6)(g): amended, on 3 April 2009, by [section 10(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(g)(iv): inserted, on 3 April 2009, by [section 10(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(j): inserted, on 3 April 2009, by [section 10(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(7)(b): replaced, on 4 June 2013, by [section 23(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(7A): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(7B): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7)(b): repealed, on 28 April 2020, by [section 25(2)](../2019/57-corrections-amendment-act-2019.md#LMS23164) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 98(7A): replaced, on 28 April 2020, by [section 25(3)](../2019/57-corrections-amendment-act-2019.md#LMS23164) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 98(7B): repealed, on 28 April 2020, by [section 25(3)](../2019/57-corrections-amendment-act-2019.md#LMS23164) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 98(8): amended, on 3 April 2009, by [section 10(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(8)(a): amended, on 4 June 2013, by [section 23(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8)(b): amended, on 4 June 2013, by [section 23(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
