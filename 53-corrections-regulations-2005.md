@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2019-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2020-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2019
+**Version as at:** 28 April 2020
 
 Silvia Cartwright, Governor-General
 
@@ -1366,25 +1366,54 @@ The manager, or an officer authorised by the manager for the purpose, must at le
 
 SR 2000/81 r 149
 
-### Prescribed segregation facilities
+### Prescribed segregation and at-risk facilities
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 April 2020, by [section 37](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23176) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM316200"></a>
 
-#### 57 Mandatory items, features, and standards for segregation accommodation
+#### 57 Mandatory items, features, and standards for segregation accommodation and at-risk cells
 
-(1) For the purposes of [section 61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction (other than a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm) are the items and features specified in [Part A](#DLM317095) of Schedule 2.
+(1) Cells used to accommodate prisoners subject to a segregation direction must have the items and features specified in [Part A](#DLM317095) of Schedule 2.
 
-(2) For the purposes of [section 61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm are the items and features specified in [Part A](#DLM317095) of Schedule 2 (other than a bed).
+(2) At-risk cells must have the items and features specified in [Part A](#DLM317095) of Schedule 2, other than a bed.
 
-(3) The manager of a prison must ensure that the items and features specified in [Part A](#DLM317095) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
+(3) The prison manager must ensure that the items and features specified in [Part A](#DLM317095) of Schedule 2 that are provided for use in, or form part of, a cell to which this regulation applies are maintained in good working order.
 
-### Additional segregation facilities
+<details><summary>Amendment history</summary>
+
+- Regulation 57: replaced, on 28 April 2020, by [section 37](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23176) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+### Additional segregation and at-risk facilities
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 April 2020, by [section 37](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23176) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM316202"></a>
 
-#### 58 Additional segregation facilities in corrections prisons
+#### 58 Additional segregation and at-risk facilities
 
-A cell used in a corrections prison for the accommodation of a prisoner subject to a segregation direction issued under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), [section 59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or [section 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, must in addition to the items or features described in [regulation 57(1) or regulation 57(2)](#DLM316200) that must be provided in respect of that cell, have natural lighting.
+(1) Natural lighting must be provided in the following cells:
+
+- (a) a cell used in a corrections prison for the accommodation of a prisoner subject to a segregation direction issued under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), [59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or [60](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act:
+- (b) an at-risk cell.
+
+(2) The requirement for natural lighting is in addition to the items or features referred to in [regulation 57(1) or (2)](#DLM316200) that must be provided in respect of that cell.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: replaced, on 28 April 2020, by [section 37](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23176) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM316203"></a>
 
@@ -1411,12 +1440,12 @@ A cell used in a corrections prison for the accommodation of a prisoner subject 
 
 #### 60 Cells for prisoners at risk of self-harm
 
-(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm must, in addition to the items and features described in [regulation 57(2)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
+(1) An at-risk cell must, in addition to the items and features referred to in [regulations 57(2)](#DLM316200) and [58](#DLM316202),—
 
 - (a) have the features and contain the items specified in [Part C](#DLM317097) of Schedule 2; and
 - (b) so far as is practicable in the circumstances, have the feature specified in [Part D](#DLM317098) of Schedule 2.
 
-(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm, the use in a prison of cells that do not comply with subclause (1) if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
+(2) Despite subclause (1), the chief executive may approve cells that do not comply with subclause (1) for designation as at-risk cells if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells as at-risk cells.
 
 (3) An approval under subclause (2)—
 
@@ -1426,16 +1455,23 @@ A cell used in a corrections prison for the accommodation of a prisoner subject 
 
 (4) The manager of a prison must ensure that all features or items specified in [Part C](#DLM317097) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 60(1): replaced, on 28 April 2020, by [section 38](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23177) of the Corrections Amendment Act 2019 (2019 No 57).
+- Regulation 60(2): replaced, on 28 April 2020, by [section 38](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23177) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
 <a id="DLM316205"></a>
 
 #### 61 Cells for the assessment of prisoners' mental health
 
-(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
+(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act  must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
 - (a) have the features and contain the items specified in [Part E](#DLM317099) of Schedule 2; and
 - (b) so far as is practicable in the circumstances, have the features and contain the items specified in [Part F](#DLM317500) of Schedule 2.
 
-(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
+(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
 (3) An approval under subclause (2)—
 
@@ -1446,6 +1482,13 @@ A cell used in a corrections prison for the accommodation of a prisoner subject 
 (4) The manager of a prison must ensure that all features and items specified in [Part E](#DLM317099) or [Part F](#DLM317500) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
 SR 2000/81 r 153
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61(1): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
+- Regulation 61(2): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 <a id="DLM316206"></a>
 
@@ -1463,28 +1506,29 @@ SR 2000/81 r 155
 
 #### 63 Prisoners at risk of self-harm
 
-(1) If a prisoner who is or may be at risk of self-harm is subject to a segregation direction,—
+(1) A suitable registered health professional must keep written notes of each visit to an at-risk prisoner and the notes must be entered on the prisoner’s health record.
 
-- (a) a suitable registered health professional must keep written notes of each visit to the prisoner under [section 60(5)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed on the prisoner's health record; and
-- (b) the health centre manager must visit the prisoner and prepare a report on the prisoner within 24 hours after the direction takes effect, unless a report has been prepared by the health centre manager in connection with the decision to issue that segregation direction.
+(2) Within 24 hours of a prisoner’s assessment as an at-risk prisoner, the health centre manager must visit the prisoner and prepare a report on the prisoner, but this does not apply if the health centre manager has visited the prisoner and written a report when providing advice to the prison manager under [section 61C](../../../act/public/2004/50-corrections-act-2004.md#LMS338999) of the Act.
 
-(2) The health centre manager must—
+(3) The health centre manager must—
 
-- (a) record any recommendation or advice given under [section 60(1) or 60(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act in relation to a prisoner who is or may be at risk of self-harm in the health record of the prisoner concerned; and
-- (b) arrange for a copy of any report prepared under subclause (1)(b) to be put in the health record of the prisoner.
+- (a) record any advice given under [section 61C](../../../act/public/2004/50-corrections-act-2004.md#LMS338999) of the Act in relation to an at-risk prisoner in the health record of the prisoner concerned; and
+- (b) arrange for a copy of any report prepared to be put in the health record of the prisoner.
 
-(3) After visiting a prisoner under subclause (1)(b), a health centre manager must recommend to the prison manager—
+(4) After visiting a prisoner under subclause (2), the health centre manager must recommend to the prison manager—
 
 - (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69, or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
 - (b) whether or not the prisoner should be denied access to any other item (such as clothing).
 
-(4) The health centre manager must record a recommendation under subclause (3) on the prisoner's prison record.
+(5) The health centre manager must record a recommendation under subclause (4) on the prisoner’s prison record.
 
-(5) Before the health centre manager makes a recommendation under subclause (3) that relates to a matter outside his or her scope of practice, he or she must consult a medical practitioner whose scope of practice includes that matter.
+(6) Before the health centre manager makes a recommendation under subclause (4) that relates to a matter outside his or her scope of practice, he or she must consult a registered health professional whose scope of practice includes that matter.
+
+(7) As far as is practicable in the circumstances and consistent with maintaining the prisoner’s safety, an at-risk prisoner must be detained under the same conditions as if he or she were not at risk of self-harm, including access to activities in accordance with his or her management plan and access to authorised property.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 63: replaced, on 4 June 2013, by [regulation 11](../2013/197-corrections-amendment-regulations-2013.md#DLM5191516) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 63: replaced, on 28 April 2020, by [section 40](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23180) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
@@ -4473,13 +4517,25 @@ The schedules set out further provisions and forms for the purposes of these reg
 
 <a id="DLM317094"></a>
 
-## Schedule 2 Items and features of cells for segregated prisoners
+## Schedule 2 Items and features of cells for segregated prisoners and prisoners at risk of self-harm
 
 [rr 57](#DLM316200), [59](#DLM316203), [60](#DLM316204), [61](#DLM316205)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 28 April 2020, by [section 43(1)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23184) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
 <a id="DLM317095"></a>
 
-### Part A Items and features prescribed for the purposes of section 61 of the Act
+### Part A Items and features prescribed for cells for segregated prisoners
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A heading: amended, on 28 April 2020, by [section 43(2)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23184) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
 
 Artificial lighting
 
