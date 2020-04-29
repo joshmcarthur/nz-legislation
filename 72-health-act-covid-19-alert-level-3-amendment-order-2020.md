@@ -10,7 +10,7 @@ gazetted: "2020-04-29"
 
 # Health Act (COVID-19 Alert Level 3) Amendment Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/72/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/72/en/2020-04-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Pursuant to [section 70(1)(f) and (m)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), for the purpose of preventing the outbreak or spread of COVID-19, an infectious disease, Dr Ashley Bloomfield, Director-General of Health, exercising the functions of a Medical Officer of Health for all districts of New Zealand (that is, nationally), in circumstances where a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and there is an epidemic notice in force, makes the following order.
 
@@ -33,6 +33,10 @@ This order comes into force on 30 April 2020.
 #### 3 Principal order
 
 This order amends the [Health Act (COVID-19 Alert Level 3) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) (the **principal order**).
+
+2020-04-30
+
+[Health Act (COVID-19 Alert Level 3) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md)
 
 <a id="LMS340780"></a>
 
@@ -69,7 +73,7 @@ In [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 > | 10 | Veterinary services and animal health and welfare services. |
 > | 11 | Civil defence emergency management services provided by the National Emergency Management Agency and Civil Defence Emergency Management Groups. |
 
-(3) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md), Part 3, item 9, replace “veterinary and animal health or welfare services, including”.
+(3) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md), Part 3, item 9, delete “veterinary and animal health or welfare services, including”.
 
 (4) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md), Part 3, item 11, delete “any small passenger service such as ride-shares or taxis:”.
 
