@@ -10,9 +10,17 @@ gazetted: "2018-02-12"
 
 # Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/8/en/2018-02-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/8/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, the Financial Markets Authority, being satisfied of the matters set out in section 148(2) of that Act, gives the following notice.
+**Version as at:** 29 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), the Financial Markets Authority, being satisfied of the matters set out in section 148(2) of that Act, gives the following notice.
 
 **Notice**
 
@@ -99,6 +107,24 @@ A custodian is exempted from [regulations 9(1) and (2)](https://github.com/joshm
   - (i) a statement of all of the FMCA custodial services provided by the custodian or any sub-custodian appointed by the custodian that are covered by the report (if the report does not include a statement to that effect); and
   - (ii) to the extent that the report addresses matters that are the same as or similar to those set out in [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) of the Regulations, information identifying where in the report those matters are addressed.
 
+<a id="LMS340494"></a>
+
+#### 8 Time frame extended because of outbreak of COVID-19
+
+(1) This clause applies if a custodian who is exempted under [clause 5](#LMS9897) believes, on reasonable grounds, that it is not reasonably practicable for it to comply with [clause 6](#LMS9899) within 4 months after the end of the exempt period because of the outbreak of COVID-19.
+
+(2) The period for compliance in [clause 6](#LMS9899) is extended to 6 months after the end of the exempt period if the custodian gives to the FMA, within 4 months after the end of the exempt period, a written notice that states that the custodian is relying on this clause.
+
+(3) If subclause (2) would otherwise require the notice to be given to the FMA on or before 30 April 2020, the notice must instead be given on or before 15 May 2020.
+
+(4) This clause applies in relation to exempt periods that end on or after 31 December 2019 but before 1 August 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: inserted, on 29 April 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/70-financial-advisers-custodian-assurance-engagement-reliefcovid-19-exemption.md) of the Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020 (LI 2020/70).
+
+</details>
+
 <a id="LMS9906"></a>
 
 ## Schedule Overseas jurisdictions
@@ -129,6 +155,10 @@ Nick Kynoch,<br>General Counsel.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
+
 This notice comes into force on 24 February 2018 and is revoked on 23 February 2022.
 
 This notice exempts certain overseas custodians from the requirements in [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) of the Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014 (the **Regulations**) to obtain an assurance engagement from a New Zealand auditor that covers the New Zealand assurance engagement matters specified in regulation 10 of the Regulations.
@@ -146,8 +176,28 @@ The Financial Markets Authority (the **FMA**), after satisfying itself of the ma
 - if a custodian obtains an assurance engagement that is prepared by an auditor who is registered or licensed to provide assurance engagements in one of those jurisdictions and complies with the regulatory requirements in that jurisdiction, the costs associated with requiring the custodian to also obtain an assurance engagement prepared by a New Zealand auditor in compliance with regulations 9 and 10 of the Regulations would outweigh the benefits to investors and would not be justified by the benefit of compliance:
 - the securities regulators in the jurisdictions listed in the *Schedule* are signatories to the International Organization of Securities Commissions Multilateral Memorandum of Understanding Concerning Consultation and Cooperation and the Exchange of Information, and the audit regulators in those jurisdictions are signatories to the International Forum of Independent Audit Regulators Multilateral Memorandum of Understanding Concerning Co-operation in the Exchange of Information for Audit Oversight. The FMA will therefore be able to seek assistance from relevant regulators if enforcement issues arise.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 February 2018.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Notice 2018 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020 (LI 2020/70): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/70-financial-advisers-custodian-assurance-engagement-reliefcovid-19-exemption.md)
