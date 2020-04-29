@@ -10,9 +10,17 @@ gazetted: "2016-11-17"
 
 # Financial Markets Conduct (Property Schemes—Custody of Assets) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/266/en/2016-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/266-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/266/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 29 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -166,6 +174,24 @@ Every custodian of a property scheme to which the exemption in this clause appli
 
 (3) The conditions in subclause (1) do not apply to a sub-custodian (**A**) if the custodian that appointed A has complied with the condition in respect of the scheme property held by A.
 
+<a id="LMS340661"></a>
+
+#### 13 Time frame extended because of outbreak of COVID-19
+
+(1) This clause applies if a custodian that is exempted under [clause 11](#DLM7033624) believes, on reasonable grounds, that it is not reasonably practicable for it to comply with [clause 12(1)(a)](#DLM7033667) within 4 months after the relevant date because of the outbreak of COVID-19.
+
+(2) The period for compliance in [clause 12(1)(a)](#DLM7033667) is extended to 6 months after the relevant date if the custodian gives to the FMA, within 4 months after the relevant date, a written notice that states that the custodian is relying on this clause.
+
+(3) If subclause (2) would otherwise require the notice to be given to the FMA on or before 30 April 2020, the notice must instead be given on or before 15 May 2020.
+
+(4) This clause applies in relation to relevant periods that end on or after 31 December 2019 but before 1 August 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: inserted, on 29 April 2020, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md) of the Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71).
+
+</details>
+
 Dated at Auckland this 16th day of November 2016.
 
 Nick Kynoch,<br>General Counsel.
@@ -173,6 +199,10 @@ Nick Kynoch,<br>General Counsel.
 <a id="DLM7033670"></a>
 
 ## Statement of reasons
+
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
 
 This notice comes into force on 18 November 2016 and is revoked on the close of 17 November 2021. The notice applies to managed investment schemes that meet the following 2 criteria:
 
@@ -207,8 +237,28 @@ Therefore, the FMA is satisfied that—
   - the annual assurance engagement exemption does not apply to schemes that have a large manager (that is, a manager with more than $200 million total assets under management for registered property schemes); and
   - alternative requirements apply for custodians relying on the exemptions from daily cash reconciliations and annual assurance engagements.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 November 2016.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Property Schemes—Custody of Assets) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71): [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md)
