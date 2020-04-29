@@ -10,9 +10,17 @@ gazetted: "2018-02-12"
 
 # Financial Markets Conduct (Overseas Custodians—Assurance Engagement) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/9/en/2018-02-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/9-financial-markets-conduct-overseas-custodiansassurance-engagement-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/9/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 29 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -96,6 +104,33 @@ This notice is revoked on the close of 23 February 2023.
 
 (2) Subclause (1) must be complied with within 20 working days after the custodian obtains the assurance report for that period (or the last of them, if there is more than 1).
 
+<a id="LMS340587"></a>
+
+#### 8 Time frame extended because of outbreak of COVID-19
+
+(1) This clause applies if a custodian that is exempted under [clause 5](#LMS10070) believes, on reasonable grounds, that it is not reasonably practicable for it to comply with [clause 6](#LMS10072) within 4 months after the end of the exempt period because of the outbreak of COVID-19.
+
+(2) The period for compliance in [clause 6](#LMS10072) is extended to 6 months after the end of the exempt period if the custodian gives to the FMA, within 4 months after the end of the exempt period, a written notice that states that the custodian is relying on this clause.
+
+(3) If subclause (2) would otherwise require the notice to be given to the FMA on or before 30 April 2020, the notice must instead be given on or before 15 May 2020.
+
+(4) This clause—
+
+- (a) applies in relation to exempt periods that end on or after 31 December 2019 but before 1 August 2020; and
+- (b) is revoked on the close of 29 April 2022.
+
+2022-04-30
+
+[Financial Markets Conduct (Overseas Custodians—Assurance Engagement) Exemption Notice 2018](#LMS10054)
+
+Clause 8 is revoked on 30 April 2022
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: inserted, on 29 April 2020, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md) of the Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71).
+
+</details>
+
 <a id="LMS10075"></a>
 
 ## Schedule Overseas jurisdictions
@@ -126,6 +161,10 @@ Nick Kynoch,<br>General Counsel.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
+
 This notice comes into force on 24 February 2018 and is revoked on 23 February 2023.
 
 The notice exempts certain overseas custodians from the requirement in [regulation 87](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293250) of the Financial Markets Conduct Regulations 2014 (the **Regulations**) to obtain an assurance engagement from a New Zealand auditor that covers the New Zealand assurance engagement matters specified in [regulation 88](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293252) of the Regulations.
@@ -143,8 +182,28 @@ The Financial Markets Authority (the **FMA**), after satisfying itself of the ma
 - the FMA is satisfied that granting the exemption is desirable in order to promote a number of purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)—specifically, it will ensure appropriate governance arrangements that allow for effective monitoring, avoid unnecessary compliance costs, and promote flexibility in financial markets:
 - the exemption is limited to overseas custodians obtaining assurance engagements from overseas auditors who are subject to audit oversight that is broadly equivalent to that in New Zealand. The FMA is therefore satisfied that the exemption is not broader than is reasonably necessary to address the matters that give rise to it.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 February 2018.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Overseas Custodians—Assurance Engagement) Exemption Notice 2018 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71): [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md)
