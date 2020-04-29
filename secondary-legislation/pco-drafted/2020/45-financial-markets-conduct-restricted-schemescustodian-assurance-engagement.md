@@ -10,7 +10,15 @@ gazetted: "2020-03-24"
 
 # Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/45/en/2020-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/45/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -177,6 +185,31 @@ An assurance engagement referred to in [clause 6(b)(i)](#LMS325046) must—
   - (ii) was relied on by the custodian in connection with the exemption in [clause 5](#LMS325045):
 - (b) an assurance report is **qualified** if it does not state that, in the opinion of the auditor who prepared it, there is reasonable assurance as mentioned in [clause 7(d)](#LMS325047).
 
+<a id="LMS340646"></a>
+
+#### 10 Time frame extended because of outbreak of COVID-19
+
+(1) This clause applies if a custodian that is exempted under [clause 5](#LMS325045) believes, on reasonable grounds, that it is not reasonably practicable for [clause 6(c)](#LMS325046) to be complied with within 4 months of the relevant date because of the outbreak of COVID-19.
+
+(2) The period for compliance in [clause 6(c)](#LMS325046) is extended to 6 months after the relevant date if the custodian gives to the FMA, within 4 months after the relevant date, a written notice that states that the custodian is relying on this clause.
+
+(3) This clause—
+
+- (a) applies in relation to relevant periods that end on or after 31 March 2020 but before 1 August 2020; and
+- (b) is revoked on the close of 29 April 2022.
+
+2022-04-30
+
+[Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020](#LMS325015)
+
+Clause 10 is revoked on 30 April 2020
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: inserted, on 29 April 2020, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md) of the Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71).
+
+</details>
+
 Dated at Auckland this 18th day of March 2020.
 
 Nick Kynoch,<br>General Counsel at the Financial Markets Authority.
@@ -184,6 +217,10 @@ Nick Kynoch,<br>General Counsel at the Financial Markets Authority.
 <a id="LMS325056"></a>
 
 ## Statement of reasons
+
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
 
 This notice comes into force on 31 March 2020 and is revoked on 30 March 2025.
 
@@ -215,8 +252,28 @@ The FMA, after satisfying itself as to the matters set out in [section 557](../.
 - as such, the FMA is satisfied that the granting of the exemption is desirable in order to promote the purposes of the Act. Specifically, it will ensure that appropriate governance arrangements apply to financial products that allow for effective monitoring and reduce governance risks, while avoiding unnecessary compliance costs; and
 - given that the exemption is only available in relation to a class of restricted schemes for which the benefits of obtaining a custodian assurance engagement are outweighed by its costs, the FMA is satisfied that the exemption is not broader than is reasonably necessary to address the matters that gave rise to it.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 March 2020.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71): [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md)
