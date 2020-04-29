@@ -10,9 +10,17 @@ gazetted: "2016-11-17"
 
 # Financial Markets Conduct (Forestry Schemes) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/265/en/2016-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/265-financial-markets-conduct-forestry-schemes-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/265/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 29 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -90,9 +98,9 @@ The exemptions in [clauses 6](#DLM7033312) and [7](#DLM7033314) apply to a manag
 Every manager of a forestry scheme to which the exemptions in this clause apply is exempted in relation to that forestry scheme from—
 
 - (a) [section 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) of the Act; and
-- (b) [section 127(1)(b)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293362) of the Act to the extent that it requires the governing document to comply with [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) of the Act; and
-- (c) [section 133(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091123) of the Act to the extent that it relates to [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) of the Act; and
-- (d) [clause 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act to the extent that it requires the copy of the governing document lodged with the Registrar to comply with [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) of the Act.
+- (b) [section 127(1)(b)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293362) of the Act to the extent that it requires the governing document to comply with [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091127) of the Act; and
+- (c) [section 133(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091123) of the Act to the extent that it relates to [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091127) of the Act; and
+- (d) [clause 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act to the extent that it requires the copy of the governing document lodged with the Registrar to comply with [sections 135(1) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) and [136](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091127) of the Act.
 
 <a id="DLM7033314"></a>
 
@@ -130,7 +138,7 @@ The exemptions in [clause 10](#DLM7033335) apply to a manager and a supervisor o
 
 (1) Every manager of a forestry scheme to which the exemptions in this clause apply is exempted from [section 127(1)(f)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091112) of the Act to the extent that it requires the scheme’s real property and emissions units to be held by the supervisor or another person who meets the external custodianship requirements in [section 156](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091151) of the Act (to the extent that the property is not held directly by scheme participants).
 
-(2) Every manager of a forestry scheme to which the exemptions in this clause apply is exempted from [section 133(a)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293387) of the Act to the extent that it relates to the requirement referred to in subclause (1).
+(2) Every manager of a forestry scheme to which the exemptions in this clause apply is exempted from [section 133(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091123) of the Act to the extent that it relates to the requirement referred to in subclause (1).
 
 (3) Every supervisor of a forestry scheme to which the exemptions in this clause apply is exempted from [section 156(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091151) of the Act to the extent that that section requires the supervisor to hold the scheme’s real property and emissions units or, if authorised by the governing document, contract the holding of that scheme property to another person who meets the external custodianship requirements in that section (to the extent that the property is not held directly by scheme participants).
 
@@ -259,7 +267,7 @@ Every custodian of a forestry scheme to which the exemption in this clause appli
 (1) A general partner to which the exemptions in this clause apply is exempted from—
 
 - (a) [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of shares in the general partner; and
-- (b) [subpart 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091060) of Part 3, [Part 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073), and [clause 30(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702411) of Schedule 4 of the Act in respect of shares in the general partner to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702347) of Schedule 4 of the Act applies; and
+- (b) [subpart 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091060) of Part 3, [Part 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073), and [clause 30(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702411) of Schedule 4 of the Act in respect of shares in the general partner to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of Schedule 4 of the Act applies; and
 - (c) [Part 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Act.
 
 (2) An offer of shares in the general partner made in reliance on the exemption in subclause (1)(a) is not a regulated offer.
@@ -284,6 +292,32 @@ Every custodian of a forestry scheme to which the exemption in this clause appli
     - (A) the standard regime of the Act relating to disclosure, governance, financial reporting, and auditing will not apply to the shares in the general partner; and
     - (B) the general partner will instead be subject to financial reporting and audit requirements under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
 
+### Time frame extended because of outbreak of COVID-19
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 April 2020, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md) of the Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71).
+
+</details>
+
+<a id="LMS340592"></a>
+
+#### 21 Time frame extended because of outbreak of COVID-19
+
+(1) This clause applies if a custodian that is exempted under [clause 15](#DLM7033350) believes, on reasonable grounds, that it is not reasonably practicable for it to comply with [clause 16(1)(a)](#DLM7033535) within 4 months after the relevant date because of the outbreak of COVID-19.
+
+(2) The period for compliance in [clause 16(1)(a)](#DLM7033535) is extended to 6 months after the relevant date if the custodian gives to the FMA, within 4 months after the relevant date, a written notice that states that the custodian is relying on this clause.
+
+(3) If subclause (2) would otherwise require the notice to be given to the FMA on or before 30 April 2020, the notice must instead be given on or before 15 May 2020.
+
+(4) This clause applies in relation to relevant periods that end on or after 31 December 2019 but before 1 August 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21: inserted, on 29 April 2020, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md) of the Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71).
+
+</details>
+
 Dated at Auckland this 16th day of November 2016.
 
 Nick Kynoch,<br>General Counsel.
@@ -291,6 +325,10 @@ Nick Kynoch,<br>General Counsel.
 <a id="DLM7033543"></a>
 
 ## Statement of reasons
+
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
 
 This notice comes into force on 18 November 2016 and is revoked on 17 November 2021. The notice applies to managed investment schemes that meet the following 2 criteria:
 
@@ -337,8 +375,28 @@ Therefore, the FMA is satisfied that—
   - the quarterly limit break reporting exemption is limited to periods of low activity and the manager will still report on limit breaks that do occur in this period; and
   - the corporate general partner disclosure and financial reporting exemptions apply only to schemes that are limited partnerships where scheme participants hold all the shares in the general partner and sufficient information will be provided to scheme participants through disclosure and financial reporting for managed investment products in the scheme.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 November 2016.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Forestry Schemes) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71): [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md)
