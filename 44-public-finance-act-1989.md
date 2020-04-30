@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 30 April 2020
 
 **Assent:** 26 July 1989
 
@@ -2848,6 +2848,33 @@ The chief executive of a department is responsible for—
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="LMS344085"></a>
+
+#### 41AA Minister may grant extension of time requirement to provide information on strategic intentions: COVID-19
+
+(1) If a department is due to provide information on strategic intentions for a period beginning on 1 July 2020, the responsible Minister may grant the department an extension, of up to 3 months, of the period specified in [section 38(4)(a)](#DLM162408).
+
+(2) However, the responsible Minister must not grant an extension under subsection (1) unless the responsible Minister is satisfied that, as a consequence of the effects of COVID-19,—
+
+- (a) the department is unable to, or will experience significant difficulties if required to, provide the information on or before 1 July 2020; or
+- (b) the department is unable to adequately assess how its future operations will be affected and the extension will enable it to provide better information on strategic intentions than it would be able to if the extension were not granted.
+
+(3) If a department provides its information on strategic intentions after 1 July 2020 in reliance on an extension under this section, the information provided by the department must, despite [section 38(2)(a)](#DLM162408), relate to the then current financial year and at least the following 3 financial years.
+
+(4) As soon as practicable after granting an extension, the responsible Minister must present to the House of Representatives notice of the extension and the responsible Minister’s reasons for granting it.
+
+(5) This section is repealed on 1 October 2020.
+
+2020-10-01
+
+[Public Finance Act 1989](#DLM160808)
+
+<details><summary>Amendment history</summary>
+
+- Section 41AA: inserted, on 30 April 2020, by [section 37](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340991) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -6312,6 +6339,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 37](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340991)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 33](../2019/56-statutes-amendment-act-2019.md#LMS59065)
 
