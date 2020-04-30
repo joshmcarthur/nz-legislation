@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 30 April 2020
 
 **Assent:** 20 December 1994
 
@@ -301,7 +301,9 @@ as the context requires
   - (i) to decline to issue a binding ruling under [Part 5A](#DLM353678); or
   - (ii) that cannot be the subject of an objection under [Part 8](#DLM355624); or
   - (iii) that cannot be challenged under [Part 8A](#DLM355922); or
-  - (iv) to issue a Commissioner's notice of proposed adjustment under [section 89B](#DLM353143), a Commissioner's disclosure notice or statement of position under [section 89M](#DLM353308), or a challenge notice
+  - (iv) to issue a Commissioner's notice of proposed adjustment under [section 89B](#DLM353143), a Commissioner's disclosure notice or statement of position under [section 89M](#DLM353308), or a challenge notice; or
+  - (v) to issue, or to decline to issue, a Commissioner’s COVID-19 response variation under [section 6I](#LMS345516); or
+  - (vi) to grant, or to decline to grant, a loan under the small business cashflow scheme under [section 7AA](#LMS345772)
 
 **disputant** means a person—
 
@@ -1100,6 +1102,9 @@ under the tax law
 - Section 3(1) **disputable decision** paragraph (b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by[section 62(1)(c)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **disputable decision** paragraph (b)(iii): amended, on 1 April 2005, by [section 88(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **disputable decision** paragraph (b)(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **disputable decision** paragraph (b)(iv): amended (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) **disputable decision** paragraph (b)(v): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) **disputable decision** paragraph (b)(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) **disputant**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **disputant's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **disqualifying offence**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -1920,6 +1925,83 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 </details>
 
+### COVID-19 response variations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
+<a id="LMS345515"></a>
+
+#### 6H COVID-19 response: powers to vary provisions of Inland Revenue Acts
+
+**Commissioner’s discretionary power**
+
+(1) [Section 6I](#LMS345516) provides the Commissioner with a discretionary power to extend a due date, deadline, time period, or timeframe set out in an Inland Revenue Act, or to vary a procedural or administrative requirement of an Inland Revenue Act, to apply in certain circumstances and for a limited time.
+
+**Purpose of section 6I**
+
+(2) The purpose of [section 6I](#LMS345516) is to provide the Commissioner with some flexibility to mitigate the effect of a provision of the Inland Revenue Acts when compliance is impossible, impractical, or unreasonable for a person or a class of persons in circumstances arising either from the imposition of COVID-19 response measures or as a consequence of COVID-19.
+
+**Supplementary discretionary power**
+
+(3) The discretionary power to make a variation under [section 6I](#LMS345516) supplements the powers of the Commissioner under the provisions of this Act. The power to vary a provision is intended to be used only when the Commissioner considers that an appropriate outcome is not possible or is difficult to achieve under the terms of an existing provision.
+
+**Application of section 6I**
+
+(4) [Section 6I](#LMS345516) applies in relation to a variation of a provision for some or all of the period starting on 17 March 2020 and ending on 30 September 2021. However, the Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, extend the application of section 6I if it is reasonably necessary in the circumstances because of the continuing impact of COVID-19 related measures or circumstances.
+
+**Extended meaning of Inland Revenue Acts**
+
+(5) For the purpose of this section and [section 6I](#LMS345516), Inland Revenue Acts includes the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422).
+
+<details><summary>Amendment history</summary>
+
+- Section 6H: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
+<a id="LMS345516"></a>
+
+#### 6I COVID-19 response: Commissioner’s variations
+
+**Power to vary**
+
+(1) The Commissioner may vary the application of a provision in an Inland Revenue Act by—
+
+- (a) extending a due date, deadline, time period, or timeframe by, within, or in relation to which—
+  - (i) a person must comply with a requirement set out in the provision:
+  - (ii) a person must make an election under the provision:
+  - (iii) a person’s entitlements, rights, or obligations are affected:
+- (b) modifying a procedural or administrative requirement that a person must meet under the provision, *for example*, modifying the nature or form of information or action required under the provision.
+
+**Person treated as meeting requirements**
+
+(2) A person who complies with a variation made under this section is treated as having met their requirements under the relevant Act.
+
+**General application**
+
+(3) A variation made under subsection (1) applies generally unless it is expressly stated that the variation—
+
+- (a) applies to a particular class of persons or circumstances; or
+- (b) requires certain conditions to be met for the variation to apply.
+
+**Optional application**
+
+(4) Despite subsection (3), a person to whom a variation is available may choose whether or not to apply the variation by taking a tax position, *for example*, in a return of income, or by informing the Commissioner of their election. If the person chooses not to apply a variation, the law applies as if the variation did not apply in relation to the person.
+
+**Publication**
+
+(5) The Commissioner must publish a variation made under this section in a manner chosen by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 6I: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
 <a id="LMS222032"></a>
 
 ### Subpart 2C Functions and powers of Commissioner
@@ -1952,6 +2034,42 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 - Section 7: replaced, on 18 July 2013, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 7(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS345772"></a>
+
+#### 7AA Authorisation to make payments under small business cashflow loan scheme
+
+(1) The Commissioner, on behalf of the Crown, may grant a loan under the small business cashflow scheme (the **scheme**) to a person who—
+
+- (a) meets the eligibility requirements for a loan under the scheme; and
+- (b) makes a loan application to the Commissioner; and
+- (c) enters into a loan contract with the Commissioner.
+
+(2) For the purposes of subsection (1)(b), the Commissioner must publish the eligibility requirements for a loan under the scheme on an internet site administered by the Commissioner.
+
+(3) The person in whose name the loan application is made—
+
+- (a) must provide the information to the Commissioner required by the loan contract; and
+- (b) is bound by the terms of the loan contract and must pay or repay all amounts payable by the person under the loan contract at the times and in the manner provided in the loan contract.
+
+(4) If a person who receives a payment from the Commissioner does not meet the required eligibility requirements, the person must repay the total amount to the Commissioner immediately.
+
+(5) A loan contract under this section is not a credit contract or a consumer credit contract for the purposes of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
+
+(6) For the purposes of this section,—
+
+**loan contract** means a loan contract or agreement that—
+
+- (a) is provided by or on behalf of the Commissioner to a person in whose name a loan application has been made; and
+- (b) records the terms on which a loan under the small business cashflow scheme is, or will be, made
+
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 7AA: inserted, on 30 April 2020, by [section 19](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340950) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -10219,7 +10337,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 (3) The period—
 
 - (a) starts on the day following the day that the chief executive says is the last day that the person is entitled to—
-  - (i) an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
+  - (i) an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit; or
   - (ii) a WFF tax credit paid under [section 80KN](#DLM1258192); and
 - (b) ends on the earlier of—
   - (i) the day before the first day stated in a notice of entitlement that is provided later:
@@ -10247,6 +10365,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 - Section 80KK(2)(a): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(2)(b): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(3)(a)(i): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 80KK(3)(a)(i): amended (with effect on 20 April 2020), on 30 April 2020, by [section 20](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340951) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 80KK(3)(a)(ii): amended, on 1 April 2008, by [section 212(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(4): amended, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(4)(a): inserted, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -15642,6 +15761,23 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 <details><summary>Amendment history</summary>
 
 - Section 113F: inserted, on 23 March 2020, by [section 219](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267666) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS345785"></a>
+
+#### 113G Amended assessments: tax year to which net loss carried back under section IZ 8
+
+(1) This section applies if—
+
+- (a) a person elects to carry back a net loss from a tax year (the **loss year**) to the preceding tax year under section IZ 8 of the Income Tax Act 2007; and
+- (b) the Commissioner amends the assessment for the loss year because the person’s assessment for the loss year is based on an amount for the net loss carried back that does not meet the requirements of that section.
+
+(2) Despite the time bar, the Commissioner may amend the assessment for the tax year preceding the loss year at the same time as the Commissioner amends the assessment for the loss year.
+
+<details><summary>Amendment history</summary>
+
+- Section 113G: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 21](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340953) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -23277,7 +23413,8 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 - (a) the taxpayer’s ability to make a payment required by a tax law on or before the due date for the payment is significantly adversely affected by COVID-19; and
 - (b) the due date for the payment is no earlier than 14 February 2020; and
-- (c) the taxpayer is charged with interest under [Part 7](#DLM354985) for failing to make the payment by the due date.
+- (c) the taxpayer is charged with interest under [Part 7](#DLM354985) for failing to make the payment by the due date; and
+- (d) the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
 
 (2) The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the **interest**) on the payment.
 
@@ -23309,6 +23446,8 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 <details><summary>Amendment history</summary>
 
 - Section 183ABAB: inserted, on 25 March 2020, by [section 33](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327225) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 183ABAB(1)(c): amended (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 183ABAB(1)(d): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -26910,6 +27049,28 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS345795"></a>
+
+#### 45B Social Development: wage subsidy scheme information
+
+(1) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Social Development for the purpose of the administration by the Commissioner of the small business cashflow scheme.
+
+(2) For the purposes of this clause, the chief executive of the Ministry of Social Development may from time to time provide the Commissioner with information relating to the wage subsidy scheme administered by the Ministry.
+
+(3) The Commissioner may use the information supplied under this clause in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under the Inland Revenue Acts.
+
+(4) For the purposes of this section,—
+
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+
+**wage subsidy scheme** means the subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 45B: inserted, on 30 April 2020, by [section 23](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340960) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
 <a id="LMS185712"></a>
 
 #### 46 Business, Innovation, and Employment: parental leave payments
@@ -28076,6 +28237,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 17–23](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940)
 
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [sections 32–34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327223)
 
