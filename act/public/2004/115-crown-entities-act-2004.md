@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2020
+**Version as at:** 30 April 2020
 
 **Assent:** 21 December 2004
 
@@ -2512,6 +2512,40 @@ The purpose of a statement of intent is to promote the public accountability of 
 
 </details>
 
+<a id="LMS344095"></a>
+
+#### 139C Responsible Minister may grant extension of time for requirement to provide statement of intent: COVID-19
+
+(1) If a Crown entity is due to provide a statement of intent for a period beginning on 1 July 2020, the responsible Minister may grant the Crown entity an extension, of up to 3 months, of the period specified in [section 139(3)](#DLM330540).
+
+(2) However, the responsible Minister must not grant an extension unless the responsible Minister is satisfied that, as a consequence of the effects of COVID-19,—
+
+- (a) the Crown entity is unable to, or will experience significant difficulties if required to, provide the information on or before 1 July 2020; or
+- (b) the Crown entity is unable to adequately assess how its future operations will be affected and the extension will enable it to provide a better statement of intent than it would be able to if the extension were not granted.
+
+(3) If the responsible Minister grants an extension under this section,—
+
+- (a) the time for providing a draft statement of intent to the responsible Minister under [section 146(2)(a)(i)](#DLM330547) is extended by the same period; and
+- (b) the entity must (despite [section 146(2)(c)(i)](#DLM330547)) provide the final statement of intent to its responsible Minister as soon as practicable after receiving the responsible Minister’s comments (if any) but before the end of the period of the extension; and
+- (c) the statement of intent must, if provided after 1 July 2020, relate to the then current financial year and at least the following 3 financial years (despite [section 139(2)](#DLM330540)); and
+- (d) the responsible Minister must, as soon as practicable after granting the extension, notify the Crown entity of the extension and the Minister’s reasons for granting it; and
+- (e) the Crown entity must, as soon as practicable after receiving notice under paragraph (d), publish notice of the extension, and the Minister’s reasons for granting it, on an Internet site maintained by or on behalf of the Crown entity; and
+- (f) the Crown entity must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 150](#DLM330552), a statement of the extension and the Minister’s reasons for granting it.
+
+(4) This section is repealed on 1 October 2020.
+
+2020-10-01
+
+[Crown Entities Act 2004](#DLM329630)
+
+This section repealed by s 139C(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 139C: inserted, on 30 April 2020, by [section 39](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340995) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
 <a id="DLM330541"></a>
 
 #### 140 Statement of intent for newly established Crown entities
@@ -2815,6 +2849,39 @@ The purpose of a statement of performance expectations for a Crown entity is to�
 <details><summary>Amendment history</summary>
 
 - Section 149C: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="LMS344097"></a>
+
+#### 149CA Responsible Minister may grant extension of time for obligation to prepare statement of performance expectations: COVID-19
+
+(1) A responsible Minister may grant an extension, of up to 3 months, for a Crown entity to prepare the Crown entity’s statement of performance expectations that is due to be prepared for the financial year beginning on 1 July 2020.
+
+(2) However, the responsible Minister must not grant an extension unless the responsible Minister is satisfied that, as a consequence of the effects of COVID-19,—
+
+- (a) the Crown entity is unable to, or will experience significant difficulties if required to, prepare the statement of performance expectations before 1 July 2020; or
+- (b) the Crown entity is unable to adequately assess how its operations in the forthcoming financial year will be affected and the extension will enable it to provide a better statement of performance expectations than it would be able to if the extension were not granted.
+
+(3) If the responsible Minister grants an extension under this section,—
+
+- (a) the time for providing a draft statement of performance expectations to the responsible Minister under [section 149I(2)(a)(i)](#DLM6176681) is extended by the same period; and
+- (b) the entity must (despite [section 149I(2)(c)(i)](#DLM6176681)) provide the final statement of performance expectations to its responsible Minister as soon as practicable after receiving the responsible Minister’s comments (if any) but before the end of the period of the extension; and
+- (c) the responsible Minister must, as soon as practicable after granting the extension, notify the Crown entity of the extension and the Minister’s reasons for granting it; and
+- (d) the Crown entity must, as soon as practicable after receiving notice under paragraph (c), publish notice of the extension, and the Minister’s reasons for granting it, on an Internet site maintained by or on behalf of the Crown entity; and
+- (e) the Crown entity must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 150](#DLM330552), a statement of the extension and the Minister’s reasons for granting it.
+
+(4) This section is repealed on 1 October 2020.
+
+2020-10-01
+
+[Crown Entities Act 2004](#DLM329630)
+
+This section repealed by s 149CA(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 149CA: inserted, on 30 April 2020, by [section 40](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340997) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -5081,6 +5148,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 39](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340995), [40](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340997)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
