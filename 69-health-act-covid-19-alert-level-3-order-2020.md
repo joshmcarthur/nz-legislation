@@ -10,7 +10,15 @@ gazetted: "2020-04-24"
 
 # Health Act (COVID-19 Alert Level 3) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/69/en/2020-04-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/69/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 April 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 Pursuant to [section 70(1)(f) and (m)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), for the purpose of preventing the outbreak or spread of COVID-19, an infectious disease, Dr Ashley Bloomfield, Director-General of Health, exercising the functions of a Medical Officer of Health for all districts of New Zealand (that is, nationally), in circumstances where a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and there is an epidemic notice in force, makes the following order.
 
@@ -117,7 +125,7 @@ A person is permitted to do any of the following as **essential personal movemen
 - (e) leave their home or place of residence for the purpose of exercise or other recreation if—
   - (i) it is done in an outdoor place appropriate for that kind of exercise or recreation that is readily accessible (including by using their vehicle) from their home or place of residence (and, in any case, is within the same or an adjacent region); and
   - (ii) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 6(1)(b)](#LMS339027)) and the prohibition against congregating (*see* [clause 11](#LMS339040)); and
-  - (iii) it does not involve flying manned aircraft, scuba-diving, hunting in motorised vehicles, or water-based activities involving sailing boats, motorised craft, or motorised equipment; and
+  - (iii) it does not involve flying manned aircraft, scuba-diving, hunting in motorised vehicles, hunting or killing of game birds, or water-based activities involving sailing boats, motorised craft, or motorised equipment; and
   - (iv) it does not involve any other activities that expose the participant to danger (taking account of their experience and abilities):
 
 **Limited customary purposes**
@@ -141,11 +149,12 @@ A person is permitted to do any of the following as **essential personal movemen
 
 **Relocating premises**
 
-- (j) relocate their home or place of residence or business premises, and leave their home or place of residence or business premises for the purpose of arranging and carrying out the relocation (including for inspection of the property):
+- (j) relocate their home or place of residence or business premises, and leave their home or place of residence or business premises for the purpose of arranging and carrying out the relocation (including for inspection of the property or a potential property):
 
 **Accessing medical services, visiting hospitals, accessing courts, emergencies, court orders, etc**
 
 - (k) leave their home or place of residence for the purpose of accessing medical services, or for the purpose of visiting people in hospital care facilities, rest home facilities, or residential disability care facilities (as those terms are defined in the [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)):
+- (ka) leave their home or place of residence to care for their pets or other animals in the same or an adjacent region:
 - (l) leave their home or place of residence to attend a court, tribunal, New Zealand Parole Board hearing, or other judicial institution:
 - (m) leave their home or place of residence if necessary to preserve their own or any other person’s life or safety:
 - (n) change their home or place of residence if necessary to use another temporary or emergency home (for example, for care while sick or to seek refuge in women’s refuge accommodation):
@@ -164,7 +173,16 @@ A person is permitted to do any of the following as **essential personal movemen
 
 **Other**
 
-- (s) leave their home or place of residence to assist another person to travel to carry out essential personal movement or (if a fellow resident) to accompany a person carrying out essential personal movement.
+- (s) leave their home or place of residence to assist another fellow resident to travel to carry out essential personal movement or to accompany a fellow resident carrying out essential personal movement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(e)(iii): amended, on 30 April 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Clause 7(j): amended, on 30 April 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Clause 7(ka): inserted, on 30 April 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Clause 7(s): amended, on 30 April 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+
+</details>
 
 ### Closure of premises
 
@@ -295,6 +313,8 @@ In this order, unless the context otherwise requires,—
 - (a) the same home or place of residence as person A; or
 - (b) another home or place of residence in relation to which person A has an extended bubble arrangement
 
+**game bird** means a game bird specified in [Schedule 1](../../../act/public/1953/31-wildlife-act-1953.md#DLM278547) of the Wildlife Act 1953
+
 **guidance** has the meaning set out in [clause 4(2)](#LMS339023)
 
 **Health Act (Managed Air Arrivals) Order** means the order made under [section 70(1)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Act on 9 April 2020
@@ -335,6 +355,12 @@ In this order, unless the context otherwise requires,—
 
 **vulnerable person** means a person who is at significant risk of serious illness if they contract COVID-19.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **game bird**: inserted, on 30 April 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+
+</details>
+
 <a id="LMS339104"></a>
 
 ## Schedule 2 Businesses and services
@@ -351,12 +377,22 @@ In this order, unless the context otherwise requires,—
 | 2 | Health services of the following kind or delivered by the following providers: |
 |  | - District Health Boards (and all of their facilities), PHARMAC, New Zealand Blood Service, Health Promotion Agency, Health Quality and Safety Commission:<br>- doctors, nurses, midwives, pharmacists, paramedics, medical laboratory scientists, kaiāwhina workers, social workers, aged care and community workers, and other caregivers:<br>- hospitals, primary care clinics, medical laboratories, care facilities (for example, rest homes):<br>- emergency dental and optometry care services:<br>- ambulance services:<br>- Allied health professionals:<br>- services involved with the deceased/tūpāpaku (for example, funeral homes, crematories, and cemeteries):<br>- services producing health sector equipment, medicines, and personal protective equipment. |
 | 3 | Arrest, detention, and custodial services provided by the Crown and the courts of New Zealand (but without limiting the exclusion from the closure of premises in [clause 9(4)(a)](#LMS339034)). |
-| 4 | Emergency services provided by Fire and Emergency New Zealand, the New Zealand Defence Force, New Zealand Police, and the National Emergency Management Agency. |
+| 4 | Emergency services provided by Fire and Emergency New Zealand, the New Zealand Defence Force, and New Zealand Police. |
 | 5 | Services provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and other social services provided to support persons to maintain critical wellbeing and as crisis support for people who are unsafe or homeless. |
 | 6 | Transport services provided by any small passenger service vehicle, rental car services, or car share services. |
 | 7 | Early childhood services and schools. |
 | 8 | New Zealand Police. |
 | 9 | New Zealand Parole Board. |
+| 10 | Veterinary services and animal health and welfare services. |
+| 11 | Civil defence emergency management services provided by the National Emergency Management Agency and Civil Defence Emergency Management Groups. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 4: amended, on 30 April 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Schedule 2 Part 1 item 10: inserted, on 30 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Schedule 2 Part 1 item 11: inserted, on 30 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+
+</details>
 
 <a id="LMS339101"></a>
 
@@ -385,89 +421,46 @@ In this order, unless the context otherwise requires,—
 | 7 | Production, supply, delivery, and sale of fast-moving consumer goods. |
 | 8 | Consumer and business financial services, financial services infrastructure including banking services, financial product markets, broking services, payment and settlement systems, funds management including KiwiSaver, insurance services, financial advice, and support services such as administrators, supervisors and custodians. |
 | 9 | Primary industry services of the following kind: |
-|  | - packaging, production and processing of food and beverage products, whether for domestic consumption or export:<br>- relevant support services, such as food safety and verification, inspection or associated laboratory services, food safety and biosecurity functions:<br>- urgent maintenance and care of turf and nursery plants:<br>- veterinary and animal health or welfare services, including the production of pet food:<br>- pest management services:<br>- any entity whose closure would jeopardise the maintenance of animal health or welfare standards (including the short-term survival of a species). |
+|  | - packaging, production and processing of food and beverage products, whether for domestic consumption or export:<br>- relevant support services, such as food safety and verification, inspection or associated laboratory services, food safety and biosecurity functions:<br>- urgent maintenance and care of turf and nursery plants:<br>- the production of pet food:<br>- pest management services:<br>- any entity whose closure would jeopardise the maintenance of animal health or welfare standards (including the short-term survival of a species). |
 | 10 | Scientific services (including research organisation) of the following kind or provided by the following entities or facilities: |
 |  | - ESR, GNS, GeoNet, NIWA, MetService:<br>- services involved in COVID-19 response, including laboratories and Physical Containment level 3 (PC3) facilities:<br>- services involved in hazard monitoring and resilience:<br>- services involved in diagnostics for critical businesses or services like biosecurity or public health:<br>- other significant research facilities including animal facilities, clinical trials and infrastructure that requires constant attention (eg samples, collections and storage facilities) that are important to New Zealand. |
 | 11 | Transport and logistics services of the following kind or provided by the following entities: |
-|  | - entities listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:<br>- services provided at or through an aerodrome, passenger or freight aviation services, passenger or freight shipping services, road freight services, rail freight services, vehicle recovery services, and public transport services (under contract with a territorial authority):<br>- any small passenger service such as ride-shares or taxis:<br>- support services to keep vehicles operational for purposes of a business or service described in this schedule (for example, vehicle testing, mechanics, tyre services, vehicle washing) and aircraft maintenance:<br>- New Zealand Transport Agency, Civil Aviation Authority (including Aviation Security Service), Maritime New Zealand (including the Rescue Coordination Centre), Airways NZ, MetService, KiwiRail (including Interislander), Transport Accident Investigation Commission, and any entity that is contracted by these entities:<br>- logistics services, including postal operators and courier services:<br>- services related to the maintenance and ongoing operation of critical infrastructure (for example, roads, rail, ports, airports). |
+|  | - entities listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:<br>- services provided at or through an aerodrome, passenger or freight aviation services, passenger or freight shipping services, road freight services, rail freight services, vehicle recovery services, and public transport services (under contract with a territorial authority):<br>- support services to keep vehicles operational for purposes of a business or service described in this schedule (for example, vehicle testing, mechanics, tyre services, vehicle washing) and aircraft maintenance:<br>- New Zealand Transport Agency, Civil Aviation Authority (including Aviation Security Service), Maritime New Zealand (including the Rescue Coordination Centre), Airways NZ, MetService, KiwiRail (including Interislander), Transport Accident Investigation Commission, and any entity that is contracted by these entities:<br>- logistics services, including postal operators and courier services:<br>- services related to the maintenance and ongoing operation of critical infrastructure (for example, roads, rail, ports, airports). |
 | 12 | Utilities and communications of the following kinds or provided by the following entities: |
 |  | - the production, supply, sale, distribution or disposal of electricity, gas, water, wastewater (for example, sanitation), waste (for example, rubbish collection and recycling), liquid and solid fuel, telecommunication services, and connectivity devices:<br>- news (including news production) and broadcast media, including delivery of daily newspapers and non-daily newspapers for communities that are hard to reach due to physical location and with limited access to digital connectivity, or for non-English-language material audiences:<br>- Internet service providers. |
 | 13 | Other services of the following kinds or provided by the following entities: |
 |  | - commercial cleaning services:<br>- fresh produce and grocery delivery services:<br>- land surveying:<br>- locksmiths:<br>- Methanex<br>- prepared food delivery services (if the food is frozen or Meals-on-Wheels):<br>- pulp and paper plants:<br>- security services:<br>- self-service laundries:<br>- self-storage facilities:<br>- Tiwai Point aluminium smelter:<br>- unions:<br>- relocation services. |
 | 14 | A supplier, whether directly or indirectly through another supplier, to another business or service listed in [Part 3](#LMS339103) of this schedule (for example, suppliers of raw materials, recruitment, maintenance, repair, communications or IT equipment, or safety equipment). |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 9: amended, on 30 April 2020, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+- Schedule 2 Part 3 item 11: amended, on 30 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order 2020 (LI 2020/72).
+
+</details>
+
 Dated at Wellington this 24th day of April 2020.
 
 Dr A R Bloomfield,<br>Director-General of Health.
-
-<a id="LMS339105"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which takes effect at 11.59 pm on 27 April 2020, is issued under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956 and puts in place measures for the purpose of preventing the outbreak or spread of COVID-19.
-
-*[Clauses 1](#LMS339019) and [2](#LMS339020)* set out the Title and commencement.
-
-*[Clause 3](#LMS339021)* sets out the background to this order.
-
-*[Clause 4](#LMS339023)* states the purpose of this order, which is to prevent the outbreak or spread of COVID-19 by limiting the movement of people, and contact between people, in New Zealand, in aggregate, while—
-
-- ensuring the provision of services that are needed to respond to COVID-19, ensure the necessities of life for people in New Zealand, and maintain public health, safety, and security:
-- enabling some movement and contact.
-
-*[Clause 5](#LMS339024)* provides that defined terms are set out in *[Schedule 1](#LMS339097)*.
-
-*[Clause 6](#LMS339027)* sets out isolation or quarantine requirements. All persons within all regions of New Zealand must be isolated or quarantined. The main features of this clause are that—
-
-- people must stay at their home or place of residence, except for essential personal movement:
-- people must maintain physical distancing, except where contact is with a fellow resident or for the purpose of accessing or providing businesses or services with the required infection control measures (*see [clause 10](#LMS339037)*):
-- people residing in a mobile home or place of residence must keep that home or place of residence in the same general location:
-- people to whom the Health Act (Managed Air Arrivals) Order or the Health Act (Other Arrivals) Order apply are exempted from this clause.
-
-*[Clause 7](#LMS339029)* sets out the permissions for essential personal movement. The main features of this clause are that people may—
-
-- leave their home or place of residence to access businesses or services that have the relevant infection control measures:
-- leave their home or place of residence to attend any school or other education service with the relevant infection control measures:
-- leave their home or place of residence to provide a business or service, or work at an education service, with the relevant infection control measures (or to do necessary work if the business premises are still closed). Only work for the purposes of a business or service listed in [Part 3](#LMS339103) of Schedule 2 may be done outside the region or adjacent region:
-- leave their home or place of residence for exercise or other recreation if it is limited to exercise or recreation done in an outdoor place that is readily accessible (including by using their vehicle) from their home or place of residence, is done consistently with physical distancing and no-congregation requirements, and is not too risky to their safety (and, in particular, does not include some activities like sailing boats or flying aircraft):
-- leave their home or place of residence for exercising Māori customary rights to fishing and food gathering under similar limits as apply to recreation and exercise:
-- leave their home or place of residence for the purpose of attending a controlled gathering. Controlled gatherings are limited to a funeral, tangihanga, wedding or civil union service at which there are no more than 10 people at any 1 time (including the celebrant) and no food or drink is served. The gathering must be in the same or an adjacent region (if it is a wedding or civil union service) but travel to other regions is permitted for funerals or tangihanga:
-- if they have an extended bubble arrangement (which must be for the purpose of connecting to family or whānau, caregiving, or supporting isolated persons), leave their home or place of residence to visit or stay at a home or place of residence for the other extended bubble arrangement. Children may also leave the extended bubble arrangement of 1 shared caregiver to visit or stay at the extended bubble arrangement of another shared caregiver. Generally, the permission for visiting extended bubble arrangements is restricted to the same or an adjacent region. However, this restriction does not apply to children moving between extended bubble arrangements of their shared caregivers:
-- relocate their home or place of residence or business premises:
-- leave their home or place of residence to access medical services, visit people in hospital or similar facilities, attend courts, respond to emergencies and court orders, and for similar purposes:
-- travel directly to their intended home or place of residence in New Zealand (air arrivals) or travel directly to the airport from which they will leave New Zealand (air departures):
-- leave their home or place of residence to undertake travel for certain compassionate grounds.
-
-To assist users to understand how far the different permissions to travel extend, the *covid19.govt.nz* Internet site contains a map of the different regions (which are consistent with territorial authority areas).
-
-*[Clauses 8 to 10](#LMS339031)*, in effect, close premises unless the relevant infection control measures are in operation. However, even if premises are closed, there is an exemption for persons doing necessary work (for example, cleaning, maintaining stock, and ensuring those who are working remotely can continue to do so). The closure of premises does not apply to private homes (used only as homes and not for business purposes), the parliamentary precincts, courts, or prisons (consistent with [section 70(1A)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956).
-
-*[Clause 10](#LMS339037)* sets out a table showing which infection control measures apply to which premises. The control measures are of the following kinds:
-
-- physical distancing control measures: these apply so far as reasonably practicable taking into account the nature of the service (and require risk mitigations when they are not fully maintained). The exact distances required under the definition of physical distancing differs according to the type of premises and who is on them:
-- measures to support contact tracing:
-- on-premises customer and client prohibition measures: where these measures apply, businesses and services must operate only through “click and collect” services or delivery services:
-- measures requiring food and drink not to be served for consumption on the premises:
-- specific measures for education services, requiring schools to limit students’ physical attendance to years 1 to 10 and requiring there to be appropriately sized and stable groups of children, students, and teachers:
-- a specific measure for venues for gatherings, which ensures they can only operate for controlled gatherings.
-
-*[Clause 11](#LMS339040)* forbids people from congregating in any restricted place (which is an outdoor place of recreation other than a venue for which there are the systems and processes required by *[clause 10](#LMS339037)*). This does not apply to family groups or other groups of people in the same home or place of residence or extended bubble arrangement.
-
-*[Clause 12](#LMS339042)* amends a previous order made on 31 March 2020 under [section 70(1)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956 for arrivals so that, in effect, it applies to maritime arrivals and air arrivals that are not at main airports (most air arrivals are governed by a separate order made on 9 April under the same section).
-
-*[Clause 13](#LMS339043)* revokes 2 previous section 70 orders.
-
-*[Schedule 1](#LMS339097)* contains definitions.
-
-*[Schedule 2](#LMS339104)* contains a list of businesses or services. The list does not restrict who is permitted to open their premises. At Alert level 3, anyone may open their premises if they operate the applicable infection control measures. The list is only relevant for this order for the purposes of—
-
-- determining (in *[Part 1](#LMS339099) and [Part 2](#LMS339101)*) which businesses or services have fewer control measures applying under *[clause 10](#LMS339037)*):
-- determining (in *[Part 3](#LMS339103)*) when people may travel outside their region for work under *[clause 7(c)](#LMS339029)*, as only people working for a business or service listed in *Part 3* of the schedule may carry out interregional travel for that work.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 April 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health Act (COVID-19 Alert Level 3) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health Act (COVID-19 Alert Level 3) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md): (LI 2020/72)
