@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 30 April 2020
 
 **Assent:** 18 December 1991
 
@@ -98,6 +98,8 @@ Title
 - (c) any subsequent year commencing on 1 April and ending with 31 March
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
+**COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under [section 101](../2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018 on 17 April 2020
 
 **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
 
@@ -199,7 +201,9 @@ Title
   - (i) a supported living payment under [section 34](../2018/32-social-security-act-2018.md#DLM6783175) on the ground of restricted work capacity or total blindness:
   - (ii) jobseeker support (other than jobseeker support under [section 25(3) or (4)](../2018/32-social-security-act-2018.md#DLM6783157) of that Act):
   - (iii) young parent payment:
-- (d) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of that Act, but only if granted to a sole parent (within the meaning of that Act)
+- (d) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of that Act, but only if granted to a sole parent (within the meaning of that Act):
+- (e) special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a benefit of a kind specified in paragraph (a), (c), or (d), but only if granted to a sole parent (within the meaning of that Act):
+- (f) special assistance under that programme that corresponds to a benefit of the kind specified in paragraph (b)
 
 **source deduction payment** means a PAYE income payment (as defined in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007)
 
@@ -249,6 +253,7 @@ Title
 - Section 2(1) **child support percentage**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **Commissioner**: amended, on 23 September 1997, by [section 2(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **COVID-19 New Zealanders Stranded Overseas Support Programme**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) **domestic maintenance**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **election period**: repealed, on 1 April 2015, by [section 206](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) **eligible applicant**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -295,6 +300,8 @@ Title
 - Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **social security benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 2(1) **social security benefit** paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) **social security benefit** paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **step-parent**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -597,6 +604,8 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 **sole parent** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
+**unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018
+
 **violence** has the same meaning as in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018.
 
 <details><summary>Amendment history</summary>
@@ -613,6 +622,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 - Section 9(7): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 9(8): inserted, on 2 June 2016, by [section 220(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8) **sole parent**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 9(8) **unsupported child’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 26](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340969) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 9(8) **violence**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
@@ -1045,8 +1055,8 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (4) However, the election does not qualify for acceptance if a recognised carer of child C is, or is expected to be, on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be),—
 
-- (a) a social security beneficiary by virtue of paragraph (a), (c), or (d) of the definition of social security benefit in section 2(1); or
-- (b) a social security beneficiary by virtue of paragraph (b) of that definition where the unsupported child’s benefit is granted in respect of child C.
+- (a) a social security beneficiary by virtue of paragraph (a), (c), (d), or (e) of the definition of social security benefit in section 2(1); or
+- (b) a social security beneficiary by virtue of paragraph (b) or (f) of that definition where the unsupported child’s benefit or special assistance is granted in respect of child C.
 
 (5) In determining whether to accept the election, the Commissioner—
 
@@ -1076,6 +1086,9 @@ Child Support (Assessment) Act 1989 s 151 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 27: replaced, on 25 February 2016, by [section 11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 27(4)(a): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 27(4)(b): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 27(4)(b): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -1312,7 +1325,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 (2) The amount of living allowance is as follows:
 
 - (a) for a person not identified in paragraph (b), the rate set out in clause 1 of [Part 2](../2018/32-social-security-act-2018.md#DLM6784854) of Schedule 4 of the Social Security Act 2018 (ignoring the reference to Income Test 1):
-- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
+- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018, special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to such a payment, or both, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
 
 (3) The version of the appropriate schedule of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
 
@@ -1322,6 +1335,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 - Section 35A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 35A(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 35A(2)(b): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 28](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340971) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 35A(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -6862,6 +6876,8 @@ the Commissioner shall—
 
 (3) This section does not limit the application of [section 137](#DLM256098) to the liable parent.
 
+(4) In this section and [section 143](#DLM256521), **unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018.
+
 <details><summary>Amendment history</summary>
 
 - Section 142 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -6893,6 +6909,7 @@ the Commissioner shall—
 - Section 142(2)(b)(ii)(B): amended, on 1 December 2006, by [section 33(9)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 142(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(3): added, on 1 December 2006, by [section 33(10)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(4): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 29](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340973) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -10720,6 +10737,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 25–29](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 108–113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025)
 
