@@ -9,11 +9,19 @@ assent: "2019-12-19"
 
 # Credit Contracts Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2019-12-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 April 2020
 
 **Assent:** 19 December 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,13 +37,36 @@ This Act is the Credit Contracts Legislation Amendment Act 2019.
 
 (1) [Sections 16(1)](#LMS184212), [17(1)](#LMS184213), [18(1)](#LMS184214), [19](#LMS240952), [22](#LMS184216), [23](#LMS184217), [28](#LMS245328), [30 to 32](#LMS184234), [34(2)](#LMS184238), [35](#LMS184241), [38](#LMS242116), [41 to 43](#LMS184252), [46](#LMS184265), [52](#LMS251587), [53](#LMS184313), and [54](#LMS184314) come into force on the day after the date on which this Act receives the Royal assent.
 
-(2) [Sections 15](#LMS255600), [25](#LMS250721), and [55(1) and (3)](#LMS184316) come into force on 1 June 2020.
+(1A) The following provisions come into force on the day after the date on which the [COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340883) receives the Royal assent:
+
+- (a) [sections 6](#LMS184194) and [7](#LMS184196):
+- (b) [sections 16(2)](#LMS184212), [17(2)](#LMS184213), and [18(2)](#LMS184214):
+- (c) [section 25](#LMS250721) to the extent that it relates to sections 45A, 45C, 45E, 45I, 45J, and 45K of the Credit Contracts and Consumer Finance Act 2003:
+- (d) [sections 34(1)](#LMS184238) and [37](#LMS184246):
+- (e) [section 40(1)](#LMS184251):
+- (f) [section 49](#LMS254522):
+- (g) [section 55(1)](#LMS184316) to the extent that it relates to new paragraphs (na) and (nb) of [Schedule 1](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543) of the Credit Contracts and Consumer Finance Act 2003:
+- (h) [section 55(3)](#LMS184316):
+- (i) [section 69(4)](#LMS184343) to the extent that it relates to regulation 6A of the Credit Contracts and Consumer Finance Regulations 2004.
+
+(2) The following provisions come into force on 1 June 2020:
+
+- (a) [sections 3](#LMS184173), [5(1)](#LMS184175), [8](#LMS184197), [9(2)](#LMS184201), [10(2) and (6)](#LMS184203), [12](#LMS184206), [13](#LMS245325), [14](#LMS184207), [15](#LMS255600), [29](#LMS245330), [44](#LMS184263), [56](#LMS184318), [57](#LMS184319), and [58](#LMS184320):
+- (b) [sections 25](#LMS250721), [55](#LMS184316), and [69(4)](#LMS184343) to the extent that they have not previously been brought into force.
 
 (3) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
 
-(4) To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+(4) To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2023.
 
 (5) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1A): inserted, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(2): replaced, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(4): amended, on 30 April 2020, by [section 33(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
 
 <a id="LMS184317"></a>
 
@@ -53,17 +84,29 @@ This Part amends the [Credit Contracts and Consumer Finance Act 2003](../2003/52
 
 see section 2(1): Sections 16(1), 17(1), 18(1), 19, 22, 23, 28, 30 to 32, 34(2), 35, 38, 41 to 43, 46, 52, 53, and 54 come into force on the day after the date on which this Act receives the Royal assent.
 
+2020-05-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+See section 2(1A). Sections 6, 7, 16(2), 17(2), and 18(2), 25 (but see sec 2(1A)(c)), 34(1) and 37, 40(1), 49, section 55(1) (but see sec 2(1A)(g)), and section 55(3)
+
 2020-06-01
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
-see section 2(2): Sections 15, 25, and 55(1) and (3) come into force on 1 June 2020.
+See section 2(2). Sections 3, 5(1), 8, 9(2), 10(2) and (6), 12, 13, 14, 15, 29, 44. And sections 25 and 55 to the extent that they have not previously been brought into force.
 
-2021-04-01
+OIC LI 2020/204 2021-06-01
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
-May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+refer to clause 2(2)(a) of the LI 2020/204. sections 33, 36, 40(3) and 45 comes into force on 1 June 2021.
+
+OIC LI 2020/204 2021-10-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
 
 <a id="LMS184174"></a>
 
@@ -363,6 +406,12 @@ After [section 26A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 After [section 29(2)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212773), insert:
 
 > (3) Section 27 does not apply to a layby sale agreement.
+
+OIC LI 2020/204 2020-10-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+re section 21 comes into force on 1 October 2020. see clause 2(1) of the LI 2020/204
 
 <a id="LMS184216"></a>
 
@@ -1330,6 +1379,12 @@ After [section 131](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 >
 > 2011 No 5 s 67(3), (4)
 
+OIC LI 2020/204 2021-06-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+refer to clause 2(2)(b) of the LI 2020/204. Section 50 except to the extent that it inserts new sections 131B and 131C of the Credit Contracts and Consumer Finance Act 2003
+
 <a id="LMS184312"></a>
 
 #### 51 New section 132A inserted (Disclosure about debt collection)
@@ -1611,11 +1666,11 @@ In [Schedule 1AA](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#D
 
 This subpart amends the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
-2021-04-01
+2020-06-01
 
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
-May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+see section 2(2)(a)
 
 <a id="LMS184319"></a>
 
@@ -1641,11 +1696,11 @@ After [section 36C(2)](../1986/121-fair-trading-act-1986.md#DLM6156623), insert:
 
 This subpart amends the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
 
-2021-04-01
+OIC LI 2020/204 2021-10-01
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
 
 <a id="LMS184325"></a>
 
@@ -1707,6 +1762,12 @@ After [section 22](../2008/97-financial-service-providers-registration-and-dispu
 >
 > Sections 17(1)(b), 18(2), 19(1), 21(b), and 22(3)(b) apply as if the Commerce Commission were identified in Schedule 2 as a body that is a licensing authority in respect of creditors and mobile traders.
 
+OIC LI 2020/204 2021-06-01
+
+[Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+see clause 2(2)(c) of LI 2020/204
+
 <a id="LMS184332"></a>
 
 #### 65 Section 27 amended (Contents of register)
@@ -1758,11 +1819,11 @@ In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-disput
 >   - (iii) whether the certification is suspended:
 > - (c) whether an exemption from certification applies.
 
-2021-04-01
+OIC LI 2020/204 2021-06-01
 
 [Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md)
 
-May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+Note: clause 2(2)(c) of LI 2020/204 brings this into force on 1 June 2021.
 
 <a id="LMS184343"></a>
 
@@ -1900,11 +1961,23 @@ May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): T
 >
 > (2) For purposes of the definition of **credit provided** in section 45H(5) of the Act, the amount that must be excluded from the unpaid balance is the amount of the costs of borrowing within the meaning of section 45E of the Act that have accrued under the contract.
 
-2021-04-01
+2020-05-01
 
 [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743)
 
-May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): To the extent that it is not previously brought into force under subsections (1) to (3), the rest of this Act comes into force on 1 April 2021.
+section 69(4) to the extent that it relates to regulation 6A of the Credit Contracts and Consumer Finance Regulations 2004 (see section 2(1A)(i))
+
+2020-06-01
+
+[Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743)
+
+section 69(4) to the extent that it has not previously been brought into force (see section 2(2)(b))
+
+OIC LI 2020/204 2021-10-01
+
+[Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743)
+
+refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
 
 <a id="LMS184357"></a>
 
@@ -2071,28 +2144,38 @@ May be brought into force earlier by OIC (s 2(3)), otherwise see section 2(4): T
 
 > ## Part 2 Provision relating to Credit Contracts Legislation Amendment Act 2019
 >
-> #### 4 Creditors registered as financial service providers before 1 April 2021
+> #### 4 Creditors registered as financial service providers before commencement
 >
-> (1) This clause applies to every creditor that is registered under this Act as at the close of 31 March 2021 and that is required to be certified under Part 5A of the Credit Contracts and Consumer Finance Act 2003.
+> (1) This clause applies to every creditor that is registered under this Act as at the close of the day before commencement and that is required to be certified under Part 5A of the Credit Contracts and Consumer Finance Act 2003.
 >
 > (2) The date on and from which the creditor must be certified is the date in clause 12(2) or (5) (as the case may be) of Schedule 1AA of the Credit Contracts and Consumer Finance Act 2003, as amended by the Credit Contracts Legislation Amendment Act 2019.
 >
 > (3) After that date, section 18(1)(a) (which relates to deregistration) applies if the person is not certified.
+>
+> (4) In this clause, **commencement** means the commencement of section 131B of the Credit Contracts and Consumer Finance Act 2003.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2019-04-09 Introduction (Bill 131–1)
+- Schedule 2 new Part 2 clause 4 heading: amended, on 30 April 2020, by [section 34(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340982) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 2 new Part 2 clause 4(1): amended, on 30 April 2020, by [section 34(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340982) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 2 new Part 2 clause 4(4): inserted, on 30 April 2020, by [section 34(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340982) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
-2019-04-30 First reading and referral to Finance and Expenditure Committee
+</details>
 
-2019-11-11 Reported from Finance and Expenditure Committee (Bill 131–2)
+**Reprints notes**
 
-2019-11-21 Second reading
+### 1 General
 
-2019-12-11 Committee of the whole House (Bill 131–3)
+This is a reprint of the Credit Contracts Legislation Amendment Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-12-12 Third reading
+### 2 Legal status
 
-2019-12-19 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 33](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980), [34](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340982)
