@@ -9,9 +9,9 @@ assent: "2015-05-09"
 
 # Animal Welfare Amendment Act (No 2) 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/49/en/2016-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/49-animal-welfare-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/49/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2016
+**Version as at:** 30 April 2020
 
 **Assent:** 9 May 2015
 
@@ -35,10 +35,15 @@ This Act is the Animal Welfare Amendment Act (No 2) 2015.
 
 #### 2 Commencement
 
-(1) [Sections 5(1), (5), and (6)](#DLM5174815), [9](#DLM5174829), [11(2)](#DLM5174832), [13(1)](#DLM5174834), [14 to 19](#DLM6165702), [23 to 25](#DLM5174850), [26](#DLM6165708), [29(1)](#DLM5174855), [56](#DLM5174890), and [68(2)](#DLM5174906) come into force on the earlier of the following:
+(1) [Sections 5(5)](#DLM5174815), [23 to 26](#DLM5174850), and [56](#DLM5174890) come into force on the earlier of the following:
 
 - (a) a date appointed by the Governor-General by Order in Council:
 - (b) 5 years after the date on which this Act receives the Royal assent.
+
+(1A) [Sections 5(1) and (6)](#DLM5174815), [9](#DLM5174829), [11(2)](#DLM5174832), [13(1)](#DLM5174834), [14 to 19](#DLM6165702), [29(1)](#DLM5174855), and [68(2)](#DLM5174906) come into force on the earlier of the following:
+
+- (a) a date appointed by the Governor-General by Order in Council:
+- (b) 9 May 2021.
 
 (2) [Sections 6](#DLM5174826), [8](#DLM5174828), and [41(1), (2), and (4)](#DLM5174866) come into force on 1 January following the second anniversary of the date on which this Act receives the Royal assent.
 
@@ -48,11 +53,14 @@ This Act is the Animal Welfare Amendment Act (No 2) 2015.
 
 (5) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
-(6) One or more Orders in Council may be made under subsection (1) or (2) appointing different dates for different provisions.
+(6) One or more Orders in Council may be made under subsection (1), (1A), or (2) appointing different dates for different provisions.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1)(a): sections 23 to 26 brought into force, on 25 August 2016, by the [Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/172-animal-welfare-amendment-act-no-2-2015-commencement-order-2016.md#DLM6902304) (LI 2016/172).
+- Section 2(1)(a): sections 23 to 26 brought into force, on 25 August 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2016/172-animal-welfare-amendment-act-no-2-2015-commencement-order-2016.md#DLM6902309) of the Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016 (LI 2016/172).
+- Section 2(1): amended, on 30 April 2020, by [section 31(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340977) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1A): inserted, on 30 April 2020, by [section 31(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340977) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(6): amended, on 30 April 2020, by [section 31(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340977) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -62,11 +70,17 @@ This Act is the Animal Welfare Amendment Act (No 2) 2015.
 
 This Act amends the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (the **principal Act**).
 
+2021-05-09
+
+[Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663)
+
+Sections 5(1) and (6), 9, 11(2), 13(1), 14 to 19, 29(1), and 68(2). Can be brought into force earlier by OIC. See section 2(1A).
+
 2020-05-09
 
 [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663)
 
-Sections 5(1), (5), (6), 9, 11(2), 13(1), 14–19, 29(1), 56, 68(2). Can be brought into force earlier by OIC. See section 2(1).
+Sections 5(5), 23 to 26, and 56. Can be brought into force earlier by OIC. See section 2(1).
 
 OIC LI 2016/172 2016-08-25
 
@@ -1413,5 +1427,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 31](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340977)
 
 [Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/172-animal-welfare-amendment-act-no-2-2015-commencement-order-2016.md#DLM6902304) (LI 2016/172)
