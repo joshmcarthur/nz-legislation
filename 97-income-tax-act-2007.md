@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 30 April 2020
 
 **Assent:** 1 November 2007
 
@@ -10732,7 +10732,10 @@ exempt income, pay
 
 (1) The following are exempt income:
 
-- (a) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), except an income-tested benefit:
+- (a) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), except any of the following kinds:
+  - (i) an income-tested benefit:
+  - (ii) a payment of New Zealand superannuation equivalent assistance:
+  - (iii) a payment of veteran’s pension equivalent assistance:
 - (b) a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Accident Compensation Act 2001, of any of the following kinds:
   - (i) a payment to an insured person for treatment or rehabilitation:
   - (ii) an independence allowance:
@@ -10749,16 +10752,18 @@ exempt income, pay
 
 (2) In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
-amount, disabled workshop payment, exempt income, income, income-tested benefit, pay, tax year, trustee
+amount, disabled workshop payment, exempt income, income, income-tested benefit, New Zealand superannuation equivalent assistance, pay, tax year, trustee, veteran’s pension equivalent assistance
 
 2004 No 35 s [CW 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section CW 33(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section CW 33(1)(a): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 4(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)(ba): replaced, on 1 July 2019, by [section 47](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175794) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section CW 33 list of defined terms **New Zealand superannuation equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 4(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section CW 33 list of defined terms **veteran’s pension equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 4(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -19194,6 +19199,7 @@ amount, business, business use, Commissioner, deduction, income year, motor vehi
   - (i) is in the nature of a grant or subsidy to the person; or
   - (ii) is a grant-related suspensory loan to the person; and
 - (c) the payment is not in the nature of an advance or loan other than a grant-related suspensory loan; and
+- (cb) the payment is not an amount of a loan under the small business cashflow scheme under [section 7AA](../1994/166-tax-administration-act-1994.md#LMS345772) of the Tax Administration Act 1994; and
 - (d) the person does not make an election that [section CX 47(4)](#DLM1513448) (Government grants to businesses) apply to the payment.
 
 **When this section does not apply**
@@ -19231,7 +19237,7 @@ amount, business, business use, Commissioner, deduction, income year, motor vehi
 
 (7) This section overrides the general permission.
 
-amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, R&D loss tax credit, time bar
+amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, R&D loss tax credit, small business cashflow scheme, time bar
 
 2004 No 35 s [DF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19239,6 +19245,7 @@ amount, assessment, business, Commissioner, deduction, depreciable property, dep
 
 - Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(1)(cb): inserted, on 30 April 2020, by [section 5(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340894) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section DF 1(1BA) heading: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DF 1(1BA): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -19248,6 +19255,7 @@ amount, assessment, business, Commissioner, deduction, depreciable property, dep
 - Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by [section 87(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400251) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms **large budget screen production grant**: repealed (with effect on 1 October 2009), on 6 October 2009, by [section 87(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400251) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms **R&D loss tax credit**: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DF 1 list of defined terms **small business cashflow scheme**: inserted, on 30 April 2020, by [section 5(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340894) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -39500,7 +39508,8 @@ amount, consideration, income, pay
 - (b) the release occurs under—
   - (i) [section 304](../2006/55-insolvency-act-2006.md#DLM387536) of the Insolvency Act 2006; or
   - (ii) any of the Inland Revenue Acts; or
-  - (iii) a loan described in subsection (2).
+  - (iii) a loan described in subsection (2); or
+  - (iv) the terms of a loan under the small business cashflow scheme under [section 7AA](../1994/166-tax-administration-act-1994.md#LMS345772) of the Tax Administration Act 1994.
 
 **Social assistance suspensory loan**
 
@@ -39518,9 +39527,17 @@ amount, consideration, income, pay
 
 (4) The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
 
-amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, pay
+amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, pay, small business cashflow scheme
 
 2004 No 35 s [EW 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 45(1)(b)(iii): amended, on 30 April 2020, by [section 6(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45(1)(b)(iv): inserted, on 30 April 2020, by [section 6(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45 list of defined terms **small business cashflow scheme**: inserted, on 30 April 2020, by [section 6(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
 
 <a id="DLM1515343"></a>
 
@@ -59575,6 +59592,30 @@ arrangement, company, loss balance, share
 
 2004 No 35 s [GC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS346668"></a>
+
+#### GB 3B Arrangements for carrying back net losses: companies
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a share in a company (the **loss company**) or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the shares; and
+- (b) the arrangement allows the loss company to meet the requirements of [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year); and
+- (c) a purpose of the arrangement is to defeat the intent and application of [section IZ 8](#LMS346687).
+
+**Company treated as not meeting requirements**
+
+(2) The loss company is treated as not meeting the requirements of [section IZ 8](#LMS346687) in relation to the shares.
+
+arrangement, company, share
+
+<details><summary>Amendment history</summary>
+
+- Section GB 3B: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 7](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340898) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
 <a id="DLM1516880"></a>
 
 #### GB 4 Arrangements for grouping tax losses: companies
@@ -59584,16 +59625,23 @@ arrangement, company, loss balance, share
 (1) This section applies when—
 
 - (a) a share in a company (the **offset company**) or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the shares; and
-- (b) the arrangement allows the offset company to meet the requirements of [subparts IC](#DLM1517715) and [IP](#DLM1517775), and [section IZ 7](#DLM1517889) (which relate to the use of tax losses by group companies), as applicable; and
+- (b) the arrangement allows the offset company to meet the requirements of [subparts IC](#DLM1517715) and [IP](#DLM1517775), and [sections IZ 7](#DLM1517889) and [IZ 8](#LMS346687) (which relate to the use of tax losses by group companies), as applicable; and
 - (c) a purpose of the arrangement is to defeat the intent and application of those provisions.
 
 **Company treated as not meeting requirements**
 
-(2) The offset company is treated as not meeting the requirements of [subparts IC](#DLM1517715) and [IP](#DLM1517775) and [section IZ 7](#DLM1517889), as applicable, in relation to the share.
+(2) The offset company is treated as not meeting the requirements of [subparts IC](#DLM1517715) and [IP](#DLM1517775) and [section IZ 7](#DLM1517889) or [IZ 8](#LMS346687), as applicable, in relation to the share.
 
 arrangement, company, share, tax loss
 
 2004 No 35 s [GC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 4(1)(b): amended (with effect on 15 April 2020), on 30 April 2020, by [section 8(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340899) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section GB 4(2): amended (with effect on 15 April 2020), on 30 April 2020, by [section 8(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340899) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
 
 ### Arrangements to defeat continuity provisions
 
@@ -73938,13 +73986,21 @@ amount, company, loss, net income, pay, tax loss, tax year
 
 (3) In subsections (1) and (2), **extended return date** means the 31 March that, for company A and the tax year in which the amount of the tax loss is subtracted, is the latest date to which the time for providing the return of income may be extended under [section 37(5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
 
-amount, Commissioner, company, extended return date, notice, notify, pay, return of income, tax loss, tax year
+**Exception for payment arising from election under section IZ 8**
+
+(4) Despite subsection (3), for a company that is a member of a group of companies and a tax year in which the company uses a tax loss that arises from an election by another group member under [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year) and is made available by the other group member, the extended return date is determined using the tax year in which the net loss affected by the election arises for the other group member.
+
+amount, Commissioner, company, extended return date, group of companies, net loss, notice, notify, pay, return of income, tax loss, tax year
 
 2004 No 35 s [IG 2(2)(g), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section IC 9(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 150(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832507) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IC 9(4) heading: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 9(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340900) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IC 9(4): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 9(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340900) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IC 9 list of defined terms **group of companies**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 9(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340900) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IC 9 list of defined terms **net loss**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 9(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340900) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section IC 9 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -74089,7 +74145,7 @@ business, commonality period, company, group of companies, income
 
 **Consolidated group’s net losses**
 
-(1) A tax loss of a consolidated group of companies is treated as the consolidated group’s tax loss, not the tax loss of a company that is part of the consolidated group. [Subparts IA](#DLM1517684) and [IC](#DLM1517715) (which relate to the general use and grouping of tax losses), as modified by this subpart, apply as if the consolidated group were 1 company.
+(1) A tax loss of a consolidated group of companies is treated as the consolidated group’s tax loss, not the tax loss of a company that is part of the consolidated group. [Subparts IA](#DLM1517684) and [IC](#DLM1517715) (which relate to the general use and grouping of tax losses) and [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year), as modified by this subpart, apply as if the consolidated group were 1 company.
 
 **Ring-fenced tax losses**
 
@@ -74101,6 +74157,7 @@ company, consolidated group, mineral miner, mining company, tax loss
 
 <details><summary>Amendment history</summary>
 
+- Section ID 1(1): amended (with effect on 15 April 2020), on 30 April 2020, by [section 10](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340901) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section ID 1(2): amended, on 1 April 2014, by [section 95(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ID 1 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 95(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
@@ -75585,6 +75642,116 @@ amount, Commissioner, company, tax loss, tax loss component, tax year
 balance date, business, company, double tax agreement, fixed establishment, group of companies, New Zealand, resident in New Zealand, tax loss, tax loss component, tax year
 
 2004 No 35 s [IG 2(2)(c), (d)(ii)(B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS346687"></a>
+
+#### IZ 8 Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year
+
+**Terms used in this section**
+
+(1) This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
+
+- (a) the **offset years**, which refers to the period of 2 years that is affected by the election and begins with either the 2018–19 or the 2019–20 income year:
+- (b) the **taxable income year**, which refers to the first of the offset years:
+- (c) the **initial taxable income**, which refers to the amount of taxable income given by subsection (2)(a) for the person and the taxable income year:
+- (d) the **net loss year**, which refers to the second of the offset years:
+- (e) the **elected amount**, which refers to the amount by which an election under this section reduces both the initial taxable income and the net loss that, in the absence of the election, the person would have in the net loss year:
+- (f) the **offset ownership period**, which refers to the period in the offset years for which a person that is a company meets requirements relating to continuity of ownership for carrying forward loss balances from 1 tax year to the next:
+- (g) the **income ownership period**, which refers to the part of the offset ownership period that occurs in the taxable income year:
+- (h) the **loss ownership period**, which refers to the part of the offset ownership period that occurs in the net loss year:
+- (i) the **group loss excess**, which is the amount of the excess of net loss given by subsection (3)(b) for the members of a wholly-owned group of companies and the loss ownership period.
+
+**Who may make election under this section: general rule**
+
+(2) A person, other than a person who is a member of a wholly-owned group of companies during the offset ownership period, may make an election under this section for the period consisting of 2 income years beginning with the 2018–19 or the 2019–2020 income year if,—
+
+- (a) in the absence of an election under this section, the person would have an amount of taxable income remaining in the taxable income year after subtracting the total amount of charitable donations for which the person has a tax credit for the taxable year under [subpart LD](#DLM1518015) (Tax credits for gifts and donations); and
+- (b) in the absence of an election under this section, the person would have a net loss in the net loss year; and
+- (c) the person is not a qualifying individual, as defined in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
+- (d) when the person is a company, the person meets the requirements relating to continuity of ownership given by [section IA 5](#DLM1517695) or [IP 3](#DLM1517785) (which give the requirements for companies to carry forward loss balances) during the offset ownership period.
+
+**Who may make election under this section: rule for member of wholly-owned group**
+
+(3) A person who is a member of a wholly-owned group of companies during the offset ownership period may make an election under this section for the offset years if,—
+
+- (a) in the absence of an election under this section, the person would have a net loss in the net loss year; and
+- (b) in the absence of an election under this section, an excess of net loss would remain for the loss ownership period if the total amount of the net loss of the person and the other group members were reduced by the total amount of the net income of the person and the other group members for which the other group members have not used non-refundable tax credits to meet income tax liabilities; and
+- (c) the person meets the requirements relating to continuity of ownership given by [section IA 5](#DLM1517695) or [IP 3](#DLM1517785) during the offset ownership period.
+
+**Making election**
+
+(4) The person makes the election by including the elected amount, which must not exceed the amount given for the person by subsection (5), (6), or (7), as an available tax loss in calculating the person’s taxable income for the taxable income year, in—
+
+- (a) a return of income for the taxable income year; or
+- (b) a request that the Commissioner amend under [section 113](../1994/166-tax-administration-act-1994.md#DLM354948) of the Tax Administration Act 1994 the assessment for the taxable income year.
+
+**Effect of election: person other than company**
+
+(5) If the person is not a company, the person’s net loss for the net loss year is reduced, and the person’s available tax loss for the taxable income year is increased, by an amount that is the smallest of—
+
+- (a) the initial taxable income referred to in subsection (2)(a):
+- (b) the amount of the net loss referred to in subsection (2)(b):
+- (c) the elected amount.
+
+**Effect of election: company not in group**
+
+(6) If the person is a company, other than a company that is a member of a group of companies at a time in the offset ownership period, the person’s net loss for the net loss year is reduced, and the person’s available tax loss for the taxable income year is increased, by an amount that is the smallest of—
+
+- (a) the initial taxable income referred to in subsection (2)(a):
+- (b) the amount of the net income of the person for the income ownership period:
+- (c) the amount of the net loss referred to in subsection (2)(b):
+- (d) the amount of the net loss of the person for the loss ownership period:
+- (e) the elected amount.
+
+**Effect of election: member of group of companies**
+
+(7) If the person is a member of a group of companies at a time in the offset ownership period, the person’s net loss for the loss ownership period is reduced, and the person’s available tax loss for the income ownership period is increased, by an amount that is the smallest of—
+
+- (a) the total amount of—
+  - (i) the smaller of the initial taxable income referred to in subsection (2)(a) and the net income of the person for the income ownership period:
+  - (ii) the part of the elected amount that is made available under [subparts IC](#DLM1517715) and [IP](#DLM1517775) (which relate to the use and grouping of tax losses) to other members of the group of companies in the taxable income year:
+- (b) if the person is a member of a wholly-owned group in the loss ownership period, the group loss excess referred to in subsection (3)(b) reduced by the total amount of the reductions in net loss for the period for the other members of the group from elections under this section:
+- (c) the elected amount.
+
+**Application of subparts IC and IP to amounts made available to members of group**
+
+(8) In the application of [subparts IC](#DLM1517715) and [IP](#DLM1517775) to the making available by a person, to another member of a group of companies, of an amount of available tax loss arising for the person under subsection (7),—
+
+- (a) the amount of available tax loss that exceeds the person’s initial taxable income is a tax loss for the taxable income year for the purposes of [section IC 1](#DLM1517717) (Company A making tax loss available to company B):
+- (b) the commonality period referred to in [section IC 6](#DLM1517732) (Common ownership for period) is the period consisting of the offset years:
+- (c) the requirements in [section IP 4(2)(d) and (4)](#DLM1517790) and [section IP 5](#DLM1517792) (which relate to breaches of continuity or commonality requirements) are not applied:
+- (d) the requirements in [section IP 4(2)(a), (ab), and (c)](#DLM1517790) (Breach in income year in which tax loss component arises) are replaced by the requirements given by subsection (9).
+
+**Replacement requirements in applying section IP 4(2)**
+
+(9) The replacement requirements in [section IP 4(2)](#DLM1517790) are—
+
+- (a) the net loss giving rise to the available tax loss arises in the portion of the loss ownership period that is included in the common span; and
+- (b) the amount of the available tax loss is no more than the net income that the group company derives in the portion of the income ownership period that is included in the common span; and
+- (c) the person and the group company provide the Commissioner with adequate financial statements under [section IP 6](#DLM1517795) (Financial statements required).
+
+**When allocation of net loss effective**
+
+(10) The increase in the person’s available tax loss for the taxable income year is not effective until the person—
+
+- (a) files a return of income for the taxable income year that includes a figure for the elected amount or an updated figure replacing a figure for the elected amount; or
+- (b) makes a request that the Commissioner amend under [section 113](../1994/166-tax-administration-act-1994.md#DLM354948) of the Tax Administration Act 1994 the assessment for the taxable income year based on a figure or an updated figure for the elected amount.
+
+**Requests required for some amended assessments**
+
+(11) A person who makes an election under this section must make a request that the Commissioner amend under [section 113](../1994/166-tax-administration-act-1994.md#DLM354948) of the Tax Administration Act 1994 the assessment for the taxable income year if the elected amount used in the most recent assessment of that income year exceeds the amount permitted by this section in the return of income for the net loss year.
+
+**Accounting for part years in ownership continuity period**
+
+(12) If the offset ownership period for a company includes a part, but not all, of an income year, the company must provide to the Commissioner adequate financial statements for the relevant part of the income year complying with the requirements of [sections IP 3(2) and (4)](#DLM1517785) (Continuity breach: tax loss components of companies carried forward) and [IP 6](#DLM1517795).
+
+assessment, available tax loss, Commissioner, company, continuity period, deduction, group of companies, ICA company, imputation credit account, income, income tax liability, income year, multi-rate PIE, net income, net loss, non-refundable tax credit, qualifying individualreturn of income, tax loss, tax returntax year, taxable income, wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section IZ 8: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 11(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) (and see [section 11(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
 
 <a id="DLM1517891"></a>
 
@@ -81796,25 +81963,28 @@ in-work tax credit
 
 **Inclusions**
 
-(2) A child for whom payments are made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, or a child for whom an orphan’s benefit or an unsupported child’s benefit is paid under [section 43](../2018/32-social-security-act-2018.md#LMS5959) or [46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018, is treated as financially dependent on the person.
+(2) A child for whom payments are made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, or a child for whom an orphan’s benefit or an unsupported child’s benefit is paid, is treated as financially dependent on the person.
 
 **Relationship with section MC 8**
 
 (3) Subsection (2) overrides [section MC 8](#DLM1518488) (Continuing requirements).
 
-child, in-work tax credit, principal caregiver
+child, in-work tax credit, orphan’s benefit, principal caregiver, unsupported child’s benefit
 
 2004 No 35 s [KD 2AAA(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section MD 6(1): amended, on 1 April 2008, by [section 471(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6(2): amended (with effect on 20 April 2020), on 30 April 2020, by [section 12(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340905) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section MD 6(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MD 6(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MD 6(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 471(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 6 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 471(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6 list of defined terms **orphan’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 12(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340905) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section MD 6 list of defined terms **unsupported child’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 12(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340905) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -95141,6 +95311,10 @@ amount, assessment, Commissioner, consolidated group, corresponding income year,
 
 (3) On or before an instalment date, the person may choose to revise an estimate made under subsection (2). The amount last estimated is the amount taken into account under [section RC 5(5)](#DLM1519810).
 
+**Exception for person making election under section IZ 8**
+
+(3B) A person, including a person who otherwise does not use the estimation method in the tax year, who makes an election under [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year), and a shareholder-employee of such a person, may make or revise an estimate made under subsection (2), for the tax year corresponding to the income year referred to in section IZ 8 as the taxable income year, before the earlier of the date on which the person files the return of income for the tax year and the date on which the return is due.
+
 **Reasonable care in making and maintaining assessment**
 
 (4) A person who makes an estimate under subsection (2) must take reasonable care in making it, and must revise the estimate for the tax year if, at some time in the tax year, the amount estimated is no longer fair and reasonable.
@@ -95160,19 +95334,25 @@ amount, assessment, Commissioner, consolidated group, corresponding income year,
 
 (7) *\[Repealed\]*
 
-amount, Commissioner, corresponding income year, GST ratio, inform, instalment date, pay, provisional tax, ratio instalment date, residual income tax, tax year
+amount, Commissioner, corresponding income year, GST ratio, income year, inform, instalment date, pay, provisional tax, ratio instalment date, residual income tax, return, return of income, shareholder-employee, tax year
 
 2004 No 35 s [MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RC 7(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 221(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391837) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 7(3B) heading: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) (and see [section 13(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section RC 7(3B): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) (and see [section 13(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section RC 7(6): substituted, on 1 April 2008, by [section 527](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172906) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 7(7) heading: repealed, on 6 October 2009, pursuant to [section 499(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7(7): repealed, on 6 October 2009, by [section 499(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 7 list of defined terms **income year**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section RC 7 list of defined terms **inform**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 7 list of defined terms **qualifying event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 7 list of defined terms **return**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section RC 7 list of defined terms **return of income**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section RC 7 list of defined terms **self-assessed adverse event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 7 list of defined terms **shareholder-employee**: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 13(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340906) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -103139,7 +103319,7 @@ amount, Commissioner, employer, FBT, pay
 
 **Exclusion**
 
-(4) Despite subsection (3), the Commissioner must not apply the amount of a refund under [section LA 7(1)(a)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives) or [RM 8](#DLM1520428) to satisfy a liability of the person.
+(4) Despite subsection (3), the Commissioner must not apply the amount of a refund under [section LA 7(1)(a)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives) or [RM 8](#DLM1520428), or arising from an election under [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year), to satisfy a liability of the person.
 
 amount, amount of tax, ask, Commissioner, Inland Revenue Acts, refundable tax credit, request
 
@@ -103150,10 +103330,10 @@ amount, amount of tax, ask, Commissioner, Inland Revenue Acts, refundable tax cr
 - Section RM 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 543(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 90](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166035) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 543(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10(4): amended (with effect on 15 April 2020), on 30 April 2020, by [section 14](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340907) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section RM 10(4): amended (with effect on 1 April 2015), on 24 February 2016, by [section 228](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391845) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by [section 153](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505167) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 543(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RM 10(4): amended, on 1 April 2008, by [section 546](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172949) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RM 10 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 10 list of defined terms **refundable tax credit**: added (with effect on 1 April 2008), on 6 October 2009, by [section 543(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -105345,7 +105525,8 @@ In this Act, unless the context requires otherwise,—
 - (a) a loss balance carried forward that, under [Part I](#DLM1517683) (Treatment of tax losses), is required to be subtracted from the net income:
 - (b) an amount of another company’s tax loss that, under [Part I](#DLM1517683), the person, if it is a company, is allowed to subtract from the net income:
 - (c) an attributed CFC net loss or FIF net loss carried forward that, under [subpart IQ](#DLM1517800) (Attributed controlled foreign company net losses and foreign investment fund net losses), is required to be subtracted from the net income:
-- (d) the amount of another company's attributed CFC net loss or FIF net loss that, under [subpart IQ](#DLM1517800), is subtracted from the net income
+- (d) the amount of another company's attributed CFC net loss or FIF net loss that, under [subpart IQ](#DLM1517800), is subtracted from the net income:
+- (e) an amount treated as being an amount of available tax loss under [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year) for a tax year referred to in that section as the taxable income year
 
 **balance date**, for the purposes of [sections FG 3](#DLM7219805) (Notional interest) and [RC 10](#DLM1519824) (Calculating amount of instalment under standard and estimation methods) and [subpart RC](#DLM1519798) (Provisional tax), [section RP 17B](#DLM2630341) (Tax pooling accounts and their use), and [schedule 3](#DLM1523249) (Payment of provisional tax and terminal tax) means the date of the annual balance of a person’s financial statements for their tax year
 
@@ -105934,6 +106115,8 @@ In this Act, unless the context requires otherwise,—
 
 **cover review period** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
+**COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under [section 101](../2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018 on 17 April 2020
+
 **credit account continuity provisions** means [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity)
 
 **credit card repayment insurance** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
@@ -106080,7 +106263,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) who is financially dependent on that person:
 - (b) for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, does not include a child in relation to whom—
   - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
-  - (ii) an orphan’s benefit or unsupported child’s benefit is being paid under [section 43](../2018/32-social-security-act-2018.md#LMS5959) or [46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018:
+  - (ii) an orphan’s benefit or unsupported child’s benefit is being paid:
 - (c) despite paragraph (b)(i), for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989,—
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
@@ -106789,7 +106972,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) for any number of hours that is regarded as full-time employment for the purpose of an agreement, award, or contract relating to the employment; or
 - (b) in receipt of a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277) or any regulations in substitution for those regulations; or
 - (c) receiving payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (as the term benefit is defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of that Act); or
-- (d) receiving a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
+- (d) receiving a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; or
+- (e) receiving New Zealand superannuation equivalent assistance or veteran’s pension equivalent assistance
 
 **first business day**, in relation to provisional tax, means—
 
@@ -107385,7 +107569,8 @@ In this Act, unless the context requires otherwise,—
 - (c) supported living payment:
 - (d) youth payment:
 - (e) young parent payment:
-- (f) emergency benefit
+- (f) emergency benefit:
+- (g) main benefit equivalent assistance
 
 **increase in savings**
 
@@ -107961,6 +108146,11 @@ In this Act, unless the context requires otherwise,—
 
 **MACA** means **Maori authority credit account**
 
+**main benefit equivalent assistance** means special assistance granted under—
+
+- (a) clause 9 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a main benefit, as defined in [schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; or
+- (b) clause 11 of that programme
+
 **main deposit** is defined in [section EH 36](#DLM1514902) (Other definitions)
 
 **main home** means, for a person, the 1 dwelling—
@@ -108348,7 +108538,9 @@ In this Act, unless the context requires otherwise,—
 
 **New Zealand superannuation**—
 
-- (a) means New Zealand superannuation payable under [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (a) means any of the following:
+  - (i) New Zealand superannuation payable under [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
+  - (ii) New Zealand superannuation equivalent assistance; and
 - (b) includes—
   - (i) *\[Repealed\]*
   - (ii) *\[Repealed\]*
@@ -108356,6 +108548,8 @@ In this Act, unless the context requires otherwise,—
 - (c) does not include—
   - (i) portable New Zealand superannuation; or
   - (ii) a supplement or benefit paid or payable under any of [sections 65](../2018/32-social-security-act-2018.md#DLM6783242) (accommodation supplement), [85](../2018/32-social-security-act-2018.md#DLM6783280) (disability allowance), [90](../2018/32-social-security-act-2018.md#DLM6783287) (funeral grants, *see also* regulations made under [section 427](../2018/32-social-security-act-2018.md#DLM6783997)), and [96](../2018/32-social-security-act-2018.md#DLM6783290) (temporary additional support) of the Social Security Act 2018
+
+**New Zealand superannuation equivalent assistance** means special assistance granted under clause 9 or 10 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to New Zealand superannuation, ignoring paragraph (a)(ii) of the definition of **New Zealand superannuation**
 
 **New Zealand superannuitant**, for a tax year,—
 
@@ -108650,6 +108844,13 @@ In this Act, unless the context requires otherwise,—
   - (ii) has all of the assets they transferred to the debt funding special purpose vehicle included in consolidated financial statements prepared for financial reporting purposes by the person or a member of a wholly-owned group of companies that includes the person; and
 - (c) is a member of the same wholly-owned group of companies as all other persons who have transferred some or all of their assets to the debt funding special purpose vehicle, if more than 1 person has transferred some or all of their assets to the debt funding special purpose vehicle; and
 - (d) is a New Zealand resident
+
+**orphan’s benefit** means any of the following:
+
+- (a) an orphan’s benefit payable under [section 43](../2018/32-social-security-act-2018.md#LMS5959) of the Social Security Act 2018:
+- (b) orphan’s benefit equivalent assistance
+
+**orphan’s benefit equivalent assistance** means special assistance granted under clause 9 or 12 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an orphan’s benefit payable under [section 43](../2018/32-social-security-act-2018.md#LMS5959) of the Social Security Act 2018
 
 **other amortisation provision** means a provision of this Act that has similar intent and application to [sections EE 1](#DLM1514491) (What this subpart does), [EZ 7](#DLM1516008) (Acquiring patent rights before 1 April 1993), and [EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993)
 
@@ -109970,6 +110171,8 @@ In this Act, unless the context requires otherwise,—
 
 **slice rule** means the rule set out in [section CD 23(3)](#DLM1512614) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+
 **small-business person** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of [subpart RC](#DLM1519798) (Provisional tax)
 
 **small partnership** means a partnership that is not a limited partnership and has 5 or less partners, none of whom are companies or partnerships
@@ -110545,6 +110748,13 @@ In this Act, unless the context requires otherwise,—
 
 **unrepaid PAYE income overpayment** is defined in [section RD 8B(3)](#LMS192761) (Treatment of PAYE-related overpayments)
 
+**unsupported child’s benefit** means any of the following:
+
+- (a) an unsupported child’s benefit payable under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018:
+- (b) unsupported child’s benefit equivalent assistance
+
+**unsupported child’s benefit equivalent assistance** means special assistance granted under clause 9 or 12 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit payable under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018
+
 **unused specified activity net loss** is the amount of specified activity net loss, under [section IZ 1](#DLM1517853) as that section was immediately before its repeal by [section 148](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175399) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, that—
 
 - (a) existed at the close of the 2017–18 income year; and
@@ -110567,7 +110777,12 @@ In this Act, unless the context requires otherwise,—
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in [Schedule 2](../2004/115-crown-entities-act-2004.md#DLM331125) of the Crown Entities Act 2004
 
-**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014
+**veteran’s pension** means any of the following:
+
+- (a) a veteran’s pension, other than a portable veteran’s pension, paid or payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
+- (b) veteran’s pension equivalent assistance
+
+**veteran’s pension equivalent assistance** means special assistance granted under clause 9 or 10 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a veteran’s pension, ignoring paragraph (b) of the definition of **veteran’s pension**
 
 **volunteer** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
 
@@ -110734,6 +110949,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **authorised savings institution**: repealed, on 2 June 2016, by [section 71(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **available tax loss** paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **available tax loss** paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **available tax loss** paragraph (d): amended (with effect on 15 April 2020), on 30 April 2020, by [section 15(2)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **available tax loss** paragraph (e): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 15(2)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **balance date**: amended, on 30 March 2017, by [section 288(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **balance date**: amended, on 29 August 2011, by [section 130(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -110846,6 +111063,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **country-by-country report**: inserted, on 1 July 2018, by [section 49(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **COVID-19 New Zealanders Stranded Overseas Support Programme**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **credit account continuity provisions**: replaced, on 1 April 2017, by [section 288(18)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **credit card repayment insurance**: inserted, on 1 July 2010, by [section 557(35)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by [section 135(3)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -110889,6 +111107,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dependent child** paragraph (b): amended, on 1 July 2018, by [section 23(9)(a)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section YA 1 **dependent child** paragraph (b)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **dependent child** paragraph (b)(ii): amended (with effect on 20 April 2020), on 30 April 2020, by [section 15(4)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **dependent child** paragraph (c): amended, on 1 July 2018, by [section 23(9)(b)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (c)(iii): amended, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (d): inserted, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -111064,6 +111283,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **financially independent** paragraph (c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **financially independent** paragraph (d): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **financially independent** paragraph (d): amended (with effect on 20 April 2020), on 30 April 2020, by [section 15(5)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **financially independent** paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(5)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 117(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **fixed establishment** paragraph (c)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -111187,7 +111408,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income statement**: repealed, on 1 April 2019, by [section 278(15)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **income-tested benefit**: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **income-tested benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **income-tested benefit** paragraph (g): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(6)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **increase in savings**: repealed, on 2 June 2016, by [section 71(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(23)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -111324,6 +111546,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **main benefit equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(7)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **main home**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(9)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **main income equalisation deposit**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 235(29)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **main income equalisation refund**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 235(30)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -111410,10 +111633,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand repatriation amount**: repealed, on 24 February 2016, by [section 235(36)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **New Zealand resident** paragraph (a)(ii): amended, on 23 March 2020, by [section 185(13)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **New Zealand resident** paragraph (b): amended, on 1 July 2018, by [section 23(19)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **New Zealand superannuation** paragraph (a): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 15(8)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (c)(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **New Zealand superannuation equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(9)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **New Zealand superannuitant** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(28)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Niue International Trust Fund**: inserted, on 1 April 2008, by [section 550(32)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -111484,6 +111709,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **operational expenditure**: inserted, on 27 February 2014, by [section 127(40)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **option**: amended, on 2 November 2012, by [section 154(26)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **originator**: inserted, on 18 March 2019, by [section 278(22)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) (and see [section 278(43)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **orphan’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(10)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **orphan’s benefit equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(11)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **other amortisation provision**: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **out-of-town secondment**: inserted, on 1 April 2015, by [section 144(33)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **out-of-town secondment**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(78)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -111830,6 +112057,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholding**: inserted, on 24 February 2016, by [section 235(60)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **small business cashflow scheme**: inserted, on 30 April 2020, by [section 15(12)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **small passenger service vehicle**: inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **social assistance payment**: amended, on 1 July 2018, by [section 23(24)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -111865,11 +112093,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **systematic, investigative, and experimental activities**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(108)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **tax-base property**: amended, on 30 March 2017, by [section 288(110)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax advantage** paragraph (b): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax advantage** paragraph (c): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax advantage** paragraph (f): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax agent**: replaced, on 18 March 2019, by [section 278(38)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **tax-base property**: amended, on 30 March 2017, by [section 288(110)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax charity**: replaced, on 1 April 2019, by [section 278(39)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **tax file number** paragraph (b): replaced, on 1 April 2020, by [section 243(83)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -111936,6 +112164,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unpriced aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(117)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 278(40)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **unsupported child’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(13)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **unsupported child’s benefit equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(14)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **unused specified activity net loss**: inserted, on 1 April 2018, by [section 243(87)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: amended, on 18 March 2019, by [section 278(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -111943,8 +112173,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section YA 1 **veteran's pension**: replaced, on 17 July 2013, by [section 98(41)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **veteran’s pension**: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section YA 1 **veteran’s pension**: replaced (with effect on 20 April 2020), on 30 April 2020, by [section 15(15)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **veteran’s pension equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(16)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **voting interest** paragraph (a): amended, on 2 November 2012, by [section 154(41)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -116616,7 +116846,7 @@ Karaka – National Yearling Sale Series – Book 1 Sale
 
 ## Schedule 18C Breeds and classes of bloodstock
 
-ss EC 39C, [EZ 6B](#LMS178849)
+[ss EC 39C](#LMS304958), [EZ 6B](#LMS178849)
 
 <details><summary>Amendment history</summary>
 
@@ -134618,6 +134848,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [Part 1](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340974)
 
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [Part 1](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327217)
 
