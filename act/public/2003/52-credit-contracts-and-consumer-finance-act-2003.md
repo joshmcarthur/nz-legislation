@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 30 April 2020
 
 **Assent:** 13 October 2003
 
@@ -5807,7 +5807,7 @@ In [clauses 7 to 11](#LMS301566), unless the context otherwise requires,—
 
 **agreement** means any credit contract, security agreement, lease, buy-back transaction, or other contract or arrangement to which the principal Act applies
 
-**commencement**, in relation to any provision of the 2019 Act, means the commencement of that provision
+**commencement**, in relation to any provision of the 2019 Act, or any provision inserted into this Act by the 2019 Act, means the commencement of the relevant provision, as the case may be
 
 **existing agreement** means an agreement entered into before the commencement of the relevant provision
 
@@ -5818,6 +5818,7 @@ In [clauses 7 to 11](#LMS301566), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 6 **commencement**: replaced, on 30 April 2020, by [section 35(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -5887,7 +5888,7 @@ C failed to make initial disclosure. C can rely after commencement on section 95
 
 <a id="LMS301568"></a>
 
-#### 9 Application to existing high-cost consumer credit contracts: 1 June 2020 commencement
+#### 9 Application to existing high-cost consumer credit contracts
 
 (1) The amendments made by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) (new subpart 6A of Part 2) of the 2019 Act apply to an existing agreement as set out in this clause.
 
@@ -5919,6 +5920,7 @@ The first advance of $100 in the pre-commencement contract caps the maximum cost
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 9: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 9 heading: amended, on 30 April 2020, by [section 35(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -5932,7 +5934,7 @@ The first advance of $100 in the pre-commencement contract caps the maximum cost
 
 **Example**
 
-A creditor (**C**) increases the credit limit under an existing consumer credit agreement after 1 April 2021.
+A creditor (**C**) increases the credit limit under an existing consumer credit agreement after commencement.
 
 C must make reasonable inquiries about suitability and affordability before making the change. If C fails to comply, the debtor may seek statutory damages and C may be liable for civil pecuniary penalties as provided in Part 5A.
 
@@ -5956,11 +5958,13 @@ C must make reasonable inquiries about suitability and affordability before maki
 
 A creditor (**C**) and Ms S enter into a consumer credit agreement on 1 July 2019.
 
-C starts debt collection on 1 May 2021. Section 132A will apply to the debt collector.
+C starts debt collection on or after commencement. Section 132A will apply to the debt collector.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 10: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 10(1) example: amended, on 30 April 2020, by [section 35(4)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 1AA clause 10(8) example: amended, on 30 April 2020, by [section 35(5)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -5996,18 +6000,18 @@ C starts debt collection on 1 May 2021. Section 132A will apply to the debt coll
 
 <a id="LMS301573"></a>
 
-#### 12 Creditors registered as financial service providers before 1 April 2021 and mobile traders
+#### 12 Creditors registered as financial service providers before commencement and mobile traders
 
-(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of 31 March 2021 and that is required to be certified under Part 5A of this Act.
+(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B and that is required to be certified under Part 5A of this Act.
 
-(2) Section 131B does not apply until the first due date on or after 1 April 2021 on which the person must supply to the Registrar its annual confirmation of details under [section 28](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+(2) Section 131B does not apply until the first due date on or after commencement of section 131B on which the person must supply to the Registrar its annual confirmation of details under [section 28](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 (3) Subclause (5) applies to every creditor—
 
 - (a) that has made an application to the Commerce Commission in accordance with section 131F no less than 2 months before the first due date referred to in subclause (2); and
-- (b) that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of 31 March 2021.
+- (b) that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B.
 
-(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with section 131F before 1 February 2021.
+(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with section 131F before 2 months before commencement of section 131B.
 
 (5) Section 131B does not apply to that person before the earlier of the following:
 
@@ -6017,6 +6021,11 @@ C starts debt collection on 1 May 2021. Section 132A will apply to the debt coll
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 12: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 12 heading: amended, on 30 April 2020, by [section 35(6)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 1AA clause 12(1): amended, on 30 April 2020, by [section 35(7)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 1AA clause 12(2): amended, on 30 April 2020, by [section 35(8)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 1AA clause 12(3)(b): amended, on 30 April 2020, by [section 35(7)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 1AA clause 12(4): amended, on 30 April 2020, by [section 35(9)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
 
@@ -6537,6 +6546,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 35](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987)
 
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [Part 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184317)
 
