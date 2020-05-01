@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 May 2020
 
 Silvia Cartwright, Governor-General
 
@@ -229,6 +229,70 @@ For the purposes of [section 33](../../../act/public/2003/52-credit-contracts-an
 <details><summary>Amendment history</summary>
 
 - Regulation 6: amended, on 1 April 2005, by [regulation 3](359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md#DLM293456) of the Credit Contracts and Consumer Finance Amendment Regulations 2004 (SR 2004/359).
+
+</details>
+
+### High-cost consumer credit contracts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2020, by [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS347888"></a>
+
+#### 6A High-cost consumer credit contracts for which costs of borrowing must not exceed loan advances
+
+For the purposes of the definition of high-cost consumer credit contract, the weighted average annual interest rate must be calculated as follows:
+
+weighted average annual interest rate = <sup>R</sup>∑<sub>n</sub><sub> = 1</sub> \[(r<sub>n</sub> × U<sub>n</sub>) ÷ U\]
+
+where—
+
+*R* is the number of annual interest rates applying on a day
+
+*r<sub>n</sub>* is each annual interest rate
+
+*U<sub>n</sub>* is the unpaid balance to which r<sub>n</sub> applies
+
+*U* is the total unpaid balance.
+
+**Example**
+
+**Example 1**
+
+Ms C has a credit card that says that the first $1,000 was charged at an interest rate of 20%, and the rest of the unpaid balance (say, the next $2,000) was charged at an annual interest rate of 30%.
+
+R = 2
+
+r<sub>1</sub> = 20%; r<sub>2</sub> = 30%
+
+U<sub>1</sub> = $1,000; U<sub>2</sub> = $2,000
+
+U = $3,000
+
+This gives a weighted average annual interest rate that day of 26.7%. The contract is not a high-cost consumer credit contract.
+
+**Example**
+
+**Example 2**
+
+An interest rate of 40% applies to the first $1,000 of the unpaid balance, and another 45% applies to the entire unpaid balance of $3,000.
+
+R = 2
+
+r<sub>1</sub> = 40%; r<sub>2</sub> = 45%
+
+U<sub>1</sub> = $1,000; U<sub>2</sub> = $3,000
+
+U = $3,000
+
+This gives a weighted average annual interest rate that day of 58.3%—so it will be a high-cost consumer credit contract, even though each individual annual interest rate is below 50%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 May 2020, by [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1085,6 +1149,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330466) (LI 2020/55)
+
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 35](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85597)
 
