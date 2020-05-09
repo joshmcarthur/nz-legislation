@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2020-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 9 May 2020
 
 **Assent:** 14 October 1999
 
@@ -142,7 +142,8 @@ and **hunting or killing** has a corresponding meaning
 **infringement offence** means—
 
 - (a) an offence against [section 36(3)](#DLM50445):
-- (b) any other offence created by or under this Act that is declared by regulations made under this Act to be an infringement offence for the purposes of this Act
+- (b) an offence against [section 156I(1)](#DLM6476163):
+- (c) any other offence created by or under this Act that is declared by regulations made under this Act to be an infringement offence for the purposes of this Act
 
 **inspector** means an inspector appointed under [section 124(1)](#DLM51254) or section 124(2); and includes every constable
 
@@ -274,7 +275,7 @@ requires the declaration to be made.
 - Section 2(1) **cosmetic**: inserted, on 10 May 2015, by [section 5(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **device**: amended, on 10 May 2015, by [section 5(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **device**: amended, on 19 December 2002, by [section 3(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 2(1) **infringement offence**: replaced, on 10 May 2015, by [section 5(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) **infringement offence**: replaced, on 9 May 2020, by [section 5(5)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **inspector**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **substance**: inserted, on 10 May 2015, by [section 5(7)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -3918,9 +3919,12 @@ An appeal under [section 156F](#DLM6476160) or [156G](#DLM6476161) has the follo
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
+(3) An offence against this section is also an infringement offence.
+
 <details><summary>Amendment history</summary>
 
 - Section 156I: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 156I(3): inserted, on 9 May 2020, by [section 56](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174890) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
