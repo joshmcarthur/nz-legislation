@@ -10,9 +10,9 @@ gazetted: "2020-04-24"
 
 # Health Act (COVID-19 Alert Level 3) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/69/en/2020-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/69-health-act-covid-19-alert-level-3-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/69/en/2020-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2020
+**Version as at:** 12 May 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -200,18 +200,21 @@ The purpose of [clauses 9](#LMS339034) and [10](#LMS339037) is to restrict the u
 
 (2) All other restricted premises must be closed.
 
-(3) However, this clause does not prevent a person from undertaking any necessary work in any restricted premises (for example, minimum basic operations required to maintain the condition or value of, or clean, the premises, plant, equipment, or goods, care for animals, receive stock or freight, and enable and support workers to be able to continue to work remotely from their homes).
+(3) However, this clause does not prevent a person from undertaking any necessary work in any restricted premises for either of the following purposes:
 
-**Example**
-
-**Example**
-
-A hairdressing salon stays closed for hairdressing (since that involves close physical contact and so they cannot comply with the relevant infection control measures under clause 10). However, necessary work (for example, fixing leaks) can still be done in the salon under this subclause, despite being closed generally.
+- (a) minimum basic operations required to maintain the condition or value of, or clean, the premises, plant, equipment, or goods, care for animals, receive stock or freight, and enable and support workers to be able to continue to work remotely from their homes:
+- (b) work required to prepare the premises for opening (and meet public health guidance).
 
 (4) For the purposes of this clause and [clause 10](#LMS339037),—
 
 - (a) premises are **restricted** unless they are premises described in [section 70(1A)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Act (for example, private dwellinghouses or courts); and
 - (b) restricted premises are **under the control of** a business or service to the extent those premises are managed or controlled by the person or entity that carries on the business or service.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(3): replaced, at 1 pm on 12 May 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/82-health-act-covid-19-alert-level-3-amendment-order-no-3-2020.md) of the Health Act (COVID-19 Alert Level 3) Amendment Order (No 3) 2020 (LI 2020/82).
+
+</details>
 
 <a id="LMS339037"></a>
 
@@ -472,6 +475,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Health Act (COVID-19 Alert Level 3) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/82-health-act-covid-19-alert-level-3-amendment-order-no-3-2020.md) (LI 2020/82)
+
 [Health Act (COVID-19 Alert Level 3) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/78-health-act-covid-19-alert-level-3-amendment-order-no-2-2020.md) (LI 2020/78)
 
-[Health Act (COVID-19 Alert Level 3) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md): (LI 2020/72)
+[Health Act (COVID-19 Alert Level 3) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/72-health-act-covid-19-alert-level-3-amendment-order-2020.md) (LI 2020/72)
