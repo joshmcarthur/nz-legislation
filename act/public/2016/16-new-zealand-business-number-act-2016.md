@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2020-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 12 May 2020
 
 **Assent:** 15 April 2016
 
@@ -883,6 +883,18 @@ Payment bank account number
 
 Australian Business Number (**ABN**)
 
+For each organisation part that the entity wants recorded on the register—
+
+- (a) unique identifying number, the format of which has been approved by the Registrar
+- (b) name (or if it is not named, an identifying description)
+- (c) purpose or purposes (such as functions, scopes, areas of operation, or intended uses or services)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: amended, on 12 May 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md#LMS341021) of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+
+</details>
+
 <a id="DLM6606317"></a>
 
 ### Part 2 Other primary business data for unincorporated entities
@@ -914,6 +926,18 @@ GST number
 Payment bank account number
 
 Australian Business Number (**ABN**)
+
+For each organisation part that the entity wants recorded on the register—
+
+- (a) unique identifying number, the format of which has been approved by the Registrar
+- (b) name (or if it is not named, an identifying description)
+- (c) purpose or purposes (such as functions, scopes, areas of operation, or intended uses or services)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: amended, on 12 May 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md#LMS341021) of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+
+</details>
 
 <a id="DLM6431609"></a>
 
@@ -1034,6 +1058,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Business Number (Organisation Parts Data) Order 2020](../../../secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md#LMS341016) (LI 2020/79)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
