@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 13 May 2020
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -8651,6 +8651,7 @@ The chief executive may, from time to time, make such grants or provide such fin
 - (b) manslaughter; or
 - (baa) if the young person is aged 17 years, an offence specified in [Schedule 1A](#LMS224218); or
 - (ba) an infringement offence against the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
+- (bb) an infringement offence against the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); or
 - (c) a traffic offence that is an infringement offence; or
 - (d) an infringement offence against the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) or the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347), or section 239A of the Local Government Act 2002.
 
@@ -8663,7 +8664,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - (a) [sections 275](#DLM153422), [276AA to 276AC](#LMS225706), and [276A](#LMS222717) apply; and
 - (b) [sections 274](#DLM153420) and [276](#DLM153423) do not apply.
 
-(5) Notwithstanding subsection (3)(ba) or (c) or (d), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence that is an infringement offence referred to in subsection (3)(c) or an infringement offence referred to in subsection (3)(d), the Youth Court shall hear and determine that charge if—
+(5) Notwithstanding subsection (3)(ba), (bb), (c), or (d), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or an infringement offence against the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) referred to in subsection (3)(bb) or a traffic offence that is an infringement offence referred to in subsection (3)(c) or an infringement offence referred to in subsection (3)(d), the Youth Court shall hear and determine that charge if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before the Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
@@ -8698,16 +8699,14 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 272(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(3)(baa): inserted, on 1 July 2019, by [section 113(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(3)(ba): inserted, on 18 July 2013, by [section 109(2)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 272(3)(bb): inserted, on 13 May 2020, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 - Section 272(3)(c): replaced, on 1 July 2019, by [section 113(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(3)(d): inserted, on 18 December 2013, by [section 416(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(4): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(4A): inserted, on 1 July 2019, by [section 113(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(4A)(a): amended, on 1 July 2019, by [section 9(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189147) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 272(5): amended, on 1 July 2019, by [section 113(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 272(5): amended, on 13 May 2020, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 - Section 272(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 272(5): amended, on 18 December 2013, by [section 416(3)(a)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 272(5): amended, on 18 December 2013, by [section 416(3)(b)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 272(5): amended, on 18 July 2013, by [section 109(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 272(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(6): inserted, on 1 July 2019, by [section 9(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189147) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
@@ -15711,6 +15710,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): [Part 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158683)
 
