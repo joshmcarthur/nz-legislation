@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2020
+**Version as at:** 13 May 2020
 
 Silvia Cartwright, Governor-General
 
@@ -880,7 +880,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 <a id="LMS330751"></a>
 
-#### 18D Exemptions for COVID-19 from provisions relating to consumer credit contracts
+#### 18D Exemptions for banks for COVID-19 from provisions relating to consumer credit contracts
 
 (1) A consumer credit contract is exempt from the application of the provisions of the Act that are listed in subclause (2) if—
 
@@ -920,6 +920,42 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 <details><summary>Amendment history</summary>
 
 - Regulation 18D: inserted, on 1 April 2020, by [regulation 4](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330480) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020 (LI 2020/55).
+- Regulation 18D heading: amended, on 13 May 2020, by [regulation 4](../2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS340715) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations (No 2) 2020 (LI 2020/83).
+
+</details>
+
+<a id="LMS348871"></a>
+
+#### 18E Exemptions for non-bank lenders for COVID-19 from provisions relating to consumer credit contracts
+
+(1) A consumer credit contract is exempt from the application of the provisions of the Act that are listed in subclause (2) if—
+
+- (a) a non-bank lender is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements; and
+- (b) the non-bank lender is not a mobile trader; and
+- (c) the debtor is experiencing, or reasonably expects to experience, financial difficulties due to the economic or health effects of COVID-19; and
+- (d) the contract is either—
+  - (i) an existing contract that is varied (or proposed to be varied) for the purpose of reducing those difficulties; or
+  - (ii) a replacement contract that is entered into (or proposed to be entered into) for the purpose of reducing those difficulties; and
+- (e) the contract is not a high-cost consumer credit contract.
+
+(2) The provisions of the Act referred to in subclause (1) are [sections 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757), [22(2) and (4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212764), and [26(3)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212769) to the extent of the time limits for making disclosure and giving or sending terms.
+
+(3) The exemptions are subject to the condition that the non-bank lender must, as soon as is reasonably practicable, make the disclosure, and give or send the terms, required under the relevant section.
+
+(4) In this regulation,—
+
+**non-bank lender** means a person who is not a registered bank as defined in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+
+**replacement contract** means a contract (where a non-bank lender is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements) with a debtor that replaces (in whole or in part) an existing contract—
+
+- (a) with the same non-bank lender; or
+- (b) that is managed by the same non-bank lender in any of those circumstances.
+
+(5) This regulation applies only to consumer credit contracts entered into or varied on or before the close of 31 October 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18E: inserted, on 13 May 2020, by [regulation 5](../2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS340721) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations (No 2) 2020 (LI 2020/83).
 
 </details>
 
@@ -1147,6 +1183,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations (No 2) 2020](../2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS340708) (LI 2020/83)
 
 [Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330466) (LI 2020/55)
 
