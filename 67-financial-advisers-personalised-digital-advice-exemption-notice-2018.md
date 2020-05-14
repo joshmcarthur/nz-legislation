@@ -10,9 +10,9 @@ gazetted: "2018-05-15"
 
 # Financial Advisers (Personalised Digital Advice) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/67/en/2019-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/67/en/2020-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2019
+**Version as at:** 14 May 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -174,6 +174,8 @@ Kiwi Wealth Limited
 
 Koura Wealth Limited
 
+Milford Private Wealth Limited
+
 National Capital Limited
 
 Nikko Asset Management New Zealand Limited
@@ -184,6 +186,7 @@ Sharesies Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 14 May 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/77-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2020.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2020 (LI 2020/77).
 - Schedule 1: amended, on 16 August 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/197-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-4.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 4) 2019 (LI 2019/197).
 - Schedule 1: amended, on 28 June 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/147-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-3.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 3) 2019 (LI 2019/147).
 - Schedule 1: amended, on 8 May 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/84-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-2.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2019 (LI 2019/84).
@@ -229,6 +232,7 @@ Liam Mason,<br>Director of Regulation,<br><br>Financial Markets Authority.
 
 **Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2020**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 4) 2019**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 3) 2019**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2019**
@@ -271,6 +275,7 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 
 **Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2020**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 4) 2019**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 3) 2019**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2019**
@@ -297,6 +302,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/77-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2020.md) (LI 2020/77)
 
 [Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 4) 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/197-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-4.md) (LI 2019/197)
 
