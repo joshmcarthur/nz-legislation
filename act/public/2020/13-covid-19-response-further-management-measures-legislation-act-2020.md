@@ -9,7 +9,7 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Further Management Measures) Legislation Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/13/en/2020-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/13-covid-19-response-further-management-measures-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/13/en/2020-05-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 May 2020
 
@@ -29,9 +29,9 @@ This Act is the COVID-19 Response (Further Management Measures) Legislation Act 
 
 (1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
 
-(2) Schedule 18, Part 1, [clause 2](#LMS344800) and schedule 18, Part 2, [clause 8](#LMS344811) come into force on 15 April 2020.
+(2) Schedule 18, Part 1, [clause 2](#LMS344800) and Schedule 18, Part 2, [clause 8](#LMS344811) come into force on 15 April 2020.
 
-(3) Schedule 18, Part 1, [clauses 3](#LMS344801) and [4](#LMS344802), and schedule 18, Part 2, [clauses 6](#LMS344805), [7](#LMS344810), [9](#LMS344812), and [10](#LMS344813) come into force on 30 April 2020.
+(3) Schedule 18, Part 1, [clauses 3](#LMS344801) and [4](#LMS344802), and Schedule 18, Part 2, [clauses 6](#LMS344805), [7](#LMS344810), [9](#LMS344812), and [10](#LMS344813) come into force on 30 April 2020.
 
 <a id="LMS339374"></a>
 
@@ -392,7 +392,7 @@ After the cross-heading above [section 292](../1993/105-companies-act-1993.md#DL
 - (b) replace “**specified period**” with “**related party period**”:
 - (c) replace “paragraph (a) or paragraph (b) of section 241(2)” with “section 241(2)(a) or (b)”.
 
-(10) Repeal [section 292(7)](../1993/105-companies-act-1993.md#DLM321975).
+(10) Repeal [section 293(7)](../1993/105-companies-act-1993.md#DLM321989).
 
 <a id="LMS339911"></a>
 
@@ -3306,9 +3306,15 @@ After [section 245](../2007/91-property-law-act-2007.md#DLM969452), insert:
 
 The following sections are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked:
 
-- (a) sections 120A to 120E:
-- (b) sections 129A to 129E:
-- (c) sections 245A to 245E.
+- (a) [sections 120A to 120E](../2007/91-property-law-act-2007.md#LMS350383):
+- (b) [sections 129A to 129E](../2007/91-property-law-act-2007.md#LMS350405):
+- (c) [sections 245A to 245E](../2007/91-property-law-act-2007.md#LMS350450).
+
+2023-04-20
+
+[Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961)
+
+Cited sections are repealed (by section 3 of this Act) immediately after the expiry of the 6–month period that starts on the date on which the which the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked: this date is subject to change. That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <a id="LMS343872"></a>
 
