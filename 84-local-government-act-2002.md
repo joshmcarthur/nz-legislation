@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 24 December 2002
 
@@ -358,6 +358,38 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(3): replaced, on 8 August 2014, by [section 4(7)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(3)(a): amended, on 21 March 2019, by [section 14(4)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+<a id="LMS350203"></a>
+
+#### 5A Temporary definition of public notice as result of outbreak of COVID-19
+
+(1) This section provides a temporary definition of public notice, which applies (instead of the definition in [section 5(1)](#DLM170881)) as a result of the outbreak of COVID-19.
+
+(2) In this Act, unless the context otherwise requires, **public notice**, in relation to a public notice given by a local authority, means a notice that—
+
+- (a) is made publicly available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
+- (b) is published in at least—
+  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
+  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district.
+
+(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
+
+- (a) the cost of publication; and
+- (b) the reduced effectiveness of publication.
+
+(4) This section is repealed on 1 November 2020.
+
+2020-11-01
+
+[Local Government Act 2002](#DLM170872)
+
+Section 5A repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -3092,6 +3124,57 @@ A summary of the information contained in a statement of proposal must—
 
 </details>
 
+<a id="LMS350209"></a>
+
+#### 83B Use of special consultative procedure during outbreak of COVID-19
+
+(1) A local authority that is required, by this Act or any other enactment, to use or adopt the special consultative procedure, may take the modified approach to using the special consultative procedure that is set out in this section.
+
+(2) When making decisions about the timing and manner of consultation steps in the course of using the special consultative procedure, the local authority may rely on 1 or more of the modifications set out in subsection (4).
+
+(3) The local authority may take the modified approach at any relevant point of the special consultative procedure if, and only to the extent that, it is satisfied that to do so is necessary or desirable to support measures taken to contain or mitigate the outbreak of COVID-19 or its effects, including, without limitation, by addressing the impacts and consequences of the outbreak for any aspect of the well-being of the community.
+
+(4) The modifications to the special consultative procedure are as follows:
+
+- (a) the minimum period referred to in [section 83(1)(b)(iii)](#DLM172328) is 7 days:
+- (b) the matters set out in [section 83(1)(d) and (e)](#DLM172328) are highly desirable but not mandatory.
+
+<details><summary>Amendment history</summary>
+
+- Section 83B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350227"></a>
+
+#### 83C Long-term plan commencing on 1 July 2021
+
+[Section 83B](#LMS350209) does not apply to the requirement that a local authority use or adopt the special consultative procedure for the long-term plan that must be adopted under [section 93](#DLM172344) for the period commencing on 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 83C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350228"></a>
+
+#### 83D Repeal of sections 83B and 83C and this section
+
+[Sections 83B](#LMS350209) and [83C](#LMS350227) and this section are repealed on 1 October 2020.
+
+2020-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+Sections 83B, 83C, 83D repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 83D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM172331"></a>
 
 #### 84 Special consultative procedure in relation to long-term plan
@@ -3403,6 +3486,31 @@ The purpose of the consultation document is to provide an effective basis for pu
 
 </details>
 
+<a id="LMS350249"></a>
+
+#### 93DA Amendments to long-term plan during outbreak of COVID-19
+
+(1) This section applies to a local authority using the special consultative procedure in making an amendment to the authority’s current long-term plan.
+
+(2) Despite [section 93D(4)](#DLM6236841), the local authority may adopt a consultation document that does not contain a report from the Auditor-General as required by that provision if—
+
+- (a) the proposed amendment of the long-term plan is necessary or desirable to support measures taken to contain or mitigate the outbreak of COVID-19 or its effects including, without limitation, by addressing the impacts and consequences of the outbreak for any aspect of the well-being of the community; and
+- (b) the local authority is satisfied that obtaining and including the report will prevent the authority from amending the long-term plan by 30 June 2020.
+
+(3) This section is repealed on 1 August 2020.
+
+2020-08-01
+
+[Local Government Act 2002](#DLM170872)
+
+Section 93DA repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 93DA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM6236842"></a>
 
 #### 93E Additional content of consultation document for adoption or amendment of long-term plan where section 97 applies to proposed decision
@@ -3474,6 +3582,35 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 - Section 94(1)(c): repealed, on 27 November 2010, by [section 14(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922433) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 94(2): replaced, on 8 August 2014, by [section 32(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 94(3): amended, on 8 August 2014, by [section 32(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="LMS350253"></a>
+
+#### 94A Long-term plan amended during outbreak of COVID-19
+
+(1) This section applies to a long-term plan that is amended using a special consultative procedure in which the local authority adopts a consultation document of a kind authorised by [section 93DA(2)](#LMS350249).
+
+(2) Despite [section 94(2)](#DLM172346), the amended long-term plan is not required to contain a report by the Auditor-General of the kind required by that provision.
+
+(3) However, the amended long-term plan must contain a statement—
+
+- (a) that the plan incorporates an amendment that has not been audited; and
+- (b) that includes the reasons why the amendment was not audited.
+
+(4) The local authority must include a statement under subsection (3) in the amended long-term plan immediately before the Auditor-General’s report under [section 94(1)](#DLM172346).
+
+(5) This section is repealed on 1 August 2020.
+
+2020-08-01
+
+[Local Government Act 2002](#DLM170872)
+
+Section 94A repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -5503,6 +5640,31 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 <details><summary>Amendment history</summary>
 
 - Section 160A: inserted, on 28 June 2006, by [section 19](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373944) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+
+</details>
+
+<a id="LMS350266"></a>
+
+#### 160B Bylaw revocation postponed as result of outbreak of COVID-19
+
+(1) Subsection (2) applies instead of [section 160A](#DLM173416) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
+
+(2) A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159](#DLM173412), and that is not earlier revoked by the relevant local authority, is revoked on the later of—
+
+- (a) the date that is 2 years after the last date on which the bylaw should have been reviewed under [section 158](#DLM173410) or [159](#DLM173412); and
+- (b) 30 June 2021.
+
+(3) This section is repealed on 1 July 2021.
+
+2021-07-01
+
+[Local Government Act 2002](#DLM170872)
+
+Section 160B repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 160B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -10532,6 +10694,66 @@ The relevant amendments do not apply to a local government reorganisation for wh
 
 </details>
 
+<a id="LMS350282"></a>
+
+## Part 4 Provisions relating to COVID-19 Response (Further Management Measures) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350279"></a>
+
+#### 22 Special consultative procedure commenced before 17 May 2020
+
+(1) Subclause (2) applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority has complied with [section 83(1)(b)(i)](#DLM172328) before 17 May 2020.
+
+(2) [Section 83B](#LMS350209) does not apply and the local authority must continue and conclude the special consultative procedure set out in [section 83](#DLM172328) without modification.
+
+(3) Subclause (4) applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority has not yet complied with [section 83(1)(b)(i)](#DLM172328) before 17 May 2020.
+
+(4) [Section 83B](#LMS350209) applies and the local authority may continue and conclude consultation by using the special consultative procedure as modified by that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350280"></a>
+
+#### 23 Modified special consultative procedure commenced after 17 May but before 1 October 2020
+
+(1) This clause applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority commences the procedure after 17 May 2020 and complies with [section 83(1)(b)(i)](#DLM172328) before 1 October 2020.
+
+(2) Despite [clause 24](#LMS350281) and [section 83D](#LMS350228), the local authority may continue using the special consultative procedure as modified by [section 83B](#LMS350209) until the procedure is concluded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350281"></a>
+
+#### 24 Repeal of this Part
+
+This Part is repealed on 1 October 2020.
+
+2020-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+In Schedule 1AA Part 4 repealed
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM174248"></a>
 
 ## Schedule 1 Acts under which responsibilities, powers, and duties are conferred or imposed on Minister of Local Government and Secretary for Local Government
@@ -13976,11 +14198,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-06-25
+2020-09-24
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by go-2681) now expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -20780,6 +21002,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 3](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327133)
 
