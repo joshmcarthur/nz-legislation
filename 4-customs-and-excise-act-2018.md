@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 29 March 2018
 
@@ -10330,7 +10330,25 @@ A notice issued under [section 9](https://github.com/joshmcarthur/nz-legislation
 
 (1) Any Order in Council that is in force immediately before the specified date under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act continues in force as if it had been made under [section 96](#DLM7039309) of this Act (and may be amended or revoked accordingly).
 
-(2) An order to which subclause (1) applies is revoked at the time at which, apart from this Act, it would have expired under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act (unless the order is revoked earlier).
+(1A) Unless revoked earlier, the following orders continue in force until the close of 30 September 2021, at which time they are revoked:
+
+- (a) [Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md):
+- (b) [Customs Export Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md).
+
+(2) Any other order to which subclause (1) applies is revoked at the time at which, apart from this Act, it would have expired under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act (unless the order is revoked earlier).
+
+2021-10-01
+
+[Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) [Customs Export Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md)
+
+See clause 7(1A)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1 clause 7(2): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="LMS11401"></a>
 
@@ -15578,6 +15596,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
