@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 13 October 2003
 
@@ -830,15 +830,27 @@ This Act binds the Crown.
 
 (2) The notice may state different dates for different provisions, but no date may be before the 28th day after the date on which the notice is published in the *Gazette*.
 
+(2A) Despite subsection (2), a notice that is published in the *Gazette* on or before 14 August 2020 may state a date or dates that is sooner than the 28th day after the date on which the notice is published in the *Gazette*.
+
+(2B) Subsection (2A) and this subsection are repealed on 15 August 2020.
+
 (3) Each provision in the Code comes into force on the date stated in the notice that applies to the provision.
 
 (4) The Code and the notice are each disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (5) The Ministry must ensure that the Code is available at all reasonable times on an Internet site maintained by or on behalf of the Ministry.
 
+2020-08-15
+
+[Credit Contracts and Consumer Finance Act 2003](#DLM211511)
+
+Section 9H(2A) and (2B) repealed on 15 August 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 9H: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9H(2A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 9H(2B): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -6888,6 +6900,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 35](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987)
 
