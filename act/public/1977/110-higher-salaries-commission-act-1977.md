@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 16 May 2020
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -758,6 +758,51 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 </details>
 
+<a id="LMS346632"></a>
+
+#### 19A Temporary reduction determinations (COVID-19)
+
+(1) The Authority may make a determination adjusting the remuneration of an office holder listed in [Schedule 4A](#LMS346636) for the purpose of temporarily reducing the remuneration payable to that person (a **temporary reduction determination**).
+
+(2) No temporary reduction determination may be made after 30 June 2020.
+
+(3) A temporary reduction determination may not reduce the remuneration payable to a person by more than 20%.
+
+(4) A temporary reduction determination must—
+
+- (a) specify the date on which it comes into force (which must be no later than 30 days after the date on which it is made); and
+- (b) specify the determination to which it applies (the **original determination**); and
+- (c) specify the adjusted remuneration payable to the person; and
+- (d) require the remuneration specified in the original determination to be read as the adjusted remuneration specified in the temporary reduction determination until the date on which the temporary reduction determination expires; and
+- (e) specify the date on which it expires (which must be no later than 6 months after the date on which it comes into force).
+
+(5) A temporary reduction determination is a determination for the purposes of the enactment under which the original determination was made, and the provisions of that enactment that relate to the making of a determination apply to the making of a temporary reduction determination.
+
+(6) This section overrides [sections 18A(3)](#DLM2645400), [19(1) and (2)](#DLM16167), and [24](#DLM16194).
+
+(7) The existence of a temporary reduction determination does not prevent the amendment or replacement of an original determination in accordance with the enactment under which the original determination was made.
+
+(8) If the original determination to which a temporary reduction determination applies is amended or replaced, the Authority may amend the temporary reduction determination to specify—
+
+- (a) the replacement determination to which the temporary reduction determination applies:
+- (b) the adjusted remuneration payable (which must implement a percentage adjustment that is the same as the percentage adjustment that was made when the temporary reduction determination came into force).
+
+(9) Subsection (8) applies in addition to [section 19(4)](#DLM16167).
+
+(10) This section and [Schedule 4A](#LMS346636) are repealed on 31 January 2021.
+
+2021-01-31
+
+[Remuneration Authority Act 1977](#DLM15636)
+
+Section 19A and schedule 4A are repealed on 31 January 2021 — see section 19A(10).
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 16 May 2020, by [section 4](../2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md#LMS345162) of the Remuneration Authority (COVID-19 Measures) Amendment Act 2020 (2020 No 18).
+
+</details>
+
 <a id="DLM16174"></a>
 
 #### 20 Interim adjustments
@@ -1347,6 +1392,90 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 </details>
 
+<a id="LMS346636"></a>
+
+## Schedule 4A Office holders in respect of whom temporary reduction determination may be made
+
+[s 19A](#LMS346632)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 16 May 2020, by [section 5](../2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md#LMS345163) of the Remuneration Authority (COVID-19 Measures) Amendment Act 2020 (2020 No 18).
+
+</details>
+
+The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature
+
+The Chief Executive of the Parliamentary Service
+
+The Chief of Air Force
+
+The Chief of Army
+
+The Chief of Defence Force
+
+The Chief of Navy
+
+The Chief Parliamentary Counsel
+
+The Children's Commissioner
+
+The Clerk of the House of Representatives
+
+The Commissioner of Police and the Deputy Commissioner of Police
+
+The Controller and Auditor-General and the Deputy Controller and Auditor-General
+
+The Health and Disability Commissioner
+
+Māori Trustee
+
+Mayors, Deputy Mayors, Chairpersons, Deputy Chairpersons, and members of local authorities
+
+Members and alternate members of the Human Rights Commission and the Director of Human Rights Proceedings or the Director’s alternate
+
+Members and associate members of the Commerce Commission
+
+Members and associate members of the Financial Markets Authority
+
+Members of the Broadcasting Standards Authority
+
+Members of the Climate Change Commission
+
+Members of the Criminal Cases Review Commission
+
+Members of Drug Free Sport New Zealand
+
+Members of the Electoral Commission
+
+Members of the Electricity Authority
+
+Members of the External Reporting Board
+
+Members of the Law Commission
+
+Members of the New Zealand Productivity Commission
+
+Members of Parliament
+
+Members of the Takeovers Panel
+
+Members of the Transport Accident Investigation Commission
+
+The Mental Health Commissioner and the Deputy Health and Disability Commissioners
+
+Ombudsmen (including the Chief Ombudsman)
+
+The Parliamentary Commissioner for the Environment
+
+The Privacy Commissioner and the Deputy Privacy Commissioner
+
+The Retirement Commissioner
+
+The Solicitor-General
+
+The State Services Commissioner and the Deputy State Services Commissioner
+
 <a id="DLM3566701"></a>
 
 ## Schedule 5 Enactments amended
@@ -1476,6 +1605,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Remuneration Authority (COVID-19 Measures) Amendment Act 2020](../2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md#LMS345148) (2020 No 18)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 1](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224005)
 
