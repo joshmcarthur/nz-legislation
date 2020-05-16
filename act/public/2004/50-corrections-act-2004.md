@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 3 June 2004
 
@@ -4358,6 +4358,35 @@ SR 2000/81 r 143
 
 Any hearing or application under any of [sections 133 to 138](#DLM296508) may be conducted or, as the case requires, determined with all or any of the interested persons participating by way of video link, rather than by being present in person.
 
+<a id="LMS349385"></a>
+
+#### 139A Mode of hearing or reaching decisions
+
+(1) This section applies instead of [section 139](#DLM296514), while the Epidemic Preparedness (COVID-19) Notice 2020 is in force.
+
+(2) Any hearing or application under any of [sections 133 to 138](#DLM296508) may be conducted or, as the case requires, determined with all or any of the interested persons participating in one of the following ways, rather than by being present in person:
+
+- (a) by video link; or
+- (b) if it is not reasonably practicable for the participant to attend in person and video link is unavailable or unable to be used, by audio link unless the hearing adjudicator or Visiting Justice considers that it is contrary to the interests of justice to use audio link.
+
+(3) To avoid doubt, a motion to determine whether the use of audio link is contrary to the interests of justice may be made by the participant or the hearing adjudicator or Visiting Justice (as the case may be).
+
+(4) In this section, **audio link**, in relation to an interested person’s appearance at any proceeding, means facilities that enable audio communication between the interested persons when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
+
+(5) This section is repealed on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-09-24
+
+[Corrections Act 2004](#DLM294848)
+
+See s 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM296515"></a>
 
 #### 140 Commencement of penalties
@@ -7604,6 +7633,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 [Corrections Amendment Act 2019](../2019/57-corrections-amendment-act-2019.md#LMS23078) (2019 No 57)
 
