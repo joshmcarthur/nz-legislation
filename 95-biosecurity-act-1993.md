@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 26 August 1993
 
@@ -5731,6 +5731,12 @@ The explanatory note of a levy order made under [section 100L](#DLM4758114) must
 
 This order deemed revoked at the close of 30 June 2021 unless confirmed prior to that date.
 
+2022-01-01
+
+[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362148)
+
+This order deemed revoked at the close of 31 December 2021 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 100S: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -6311,6 +6317,42 @@ This order deemed revoked on close of 31 December 2020 unless confirmed prior to
 [Biosecurity (Readiness and Response—Citrus Fruit Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/324-biosecurity-readiness-and-responsecitrus-fruit-levy-order-2019.md#LMS293795)
 
 This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Readiness and Response—Fresh Vegetables Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/152-biosecurity-readiness-and-responsefresh-vegetables-levy-order-2020.md#LMS362646)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Readiness and Response—Process Vegetables Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/153-biosecurity-readiness-and-responseprocess-vegetables-levy-order-2020.md#LMS362536)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Response—Apples and Pears Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md#LMS362926)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Response—Winegrapes and Grape Wine Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/202-biosecurity-responsewinegrapes-and-grape-wine-levy-order-2020.md#LMS381341)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Readiness and Response—Horses and Horse Germplasm Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/203-biosecurity-readiness-and-responsehorses-and-horse-germplasm-levy-order-2020.md#LMS382329)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+
+2022-01-01
+
+[Biosecurity (Response—Apples and Pears Levy) Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/229-biosecurity-responseapples-and-pears-levy-amendment-order-2020.md#LMS389283)
+
+This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -7479,6 +7521,34 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 - Section 130(2): amended, on 26 November 1997, by [section 89(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(4A): inserted, on 26 November 1997, by [section 89(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(5): replaced, on 8 July 2003, by [section 22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) of the Biosecurity Amendment Act 2003 (2003 No 38).
+
+</details>
+
+<a id="LMS348030"></a>
+
+#### 130A Modifications to section 130 while epidemic notice in force for COVID-19
+
+(1) [Section 130(3)](#DLM316351) is modified as set out in subsections (2) to (5) while the Epidemic Preparedness (COVID-19) Notice 2020 is in force.
+
+(2) An inspector or authorised person may serve a notice declaring a place to be a restricted place by giving notice in accordance with [section 164A(1)](#DLM316747) (which includes delivery by sending the notice by fax or email to the person’s fax number or email address).
+
+(3) The notice must be given by serving a copy on the occupier of each place included in the area of the restricted place or by delivering a copy of the notice to the occupier in accordance with [section 164A(1)](#DLM316747).
+
+(4) However, a notice may be given in accordance with [section 164A(2)](#DLM316747) if the inspector or authorised person cannot with reasonable diligence discover an occupier of the place who can be found quickly.
+
+(5) [Section 164A(3)](#DLM316747), which provides for when a notice delivered by post is deemed to be given or made, applies to a written notice that is delivered in accordance with this section by post.
+
+(6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-09-24
+
+[Biosecurity Act 1993](#DLM314622)
+
+Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 130A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -11811,6 +11881,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
