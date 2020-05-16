@@ -9,11 +9,19 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2019-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 May 2020
 
 **Assent:** 17 June 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,7 +46,13 @@ This Act is the Insolvency Practitioners Regulation Act 2019.
 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
 
-(3) Any provision that is not earlier brought into force under subsection (2) comes into force on the first anniversary of the date of Royal assent.
+(3) Any provision that is not earlier brought into force under subsection (2) comes into force on 1 June 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="LMS205574"></a>
 
@@ -63,17 +77,17 @@ The purpose of this Act is to regulate insolvency practitioners and to establish
 
 - (a) this Part contains preliminary provisions, including purpose and interpretation provisions:
 - (b) [Part 2](#LMS205653) relates to the licensing of insolvency practitioners as follows:
-  - (i) subpart 1 requires a person who acts as an insolvency practitioner to hold a licence, and contains provisions relating to licences:
-  - (ii) subpart 2 relates to the Registrar prescribing licensing and other matters:
-  - (iii) subpart 3 relates to the register of licensed insolvency practitioners:
-  - (iv) subpart 4 relates to accredited bodies:
-  - (v) subpart 5 relates to investigations by the Registrar:
-  - (vi) subpart 6 relates to overseas practitioners, members of recognised bodies, and members of religious societies and orders:
+  - (i) [subpart 1](#LMS205600) requires a person who acts as an insolvency practitioner to hold a licence, and contains provisions relating to licences:
+  - (ii) [subpart 2](#LMS205606) relates to the Registrar prescribing licensing and other matters:
+  - (iii) [subpart 3](#LMS205615) relates to the register of licensed insolvency practitioners:
+  - (iv) [subpart 4](#LMS205636) relates to accredited bodies:
+  - (v) [subpart 5](#LMS205645) relates to investigations by the Registrar:
+  - (vi) [subpart 6](#LMS205652) relates to overseas practitioners, members of recognised bodies, and members of religious societies and orders:
 - (c) [Part 3](#LMS205668) imposes duties and restrictions on licensed insolvency practitioners:
 - (d) [Part 4](#LMS205691) contains the following provisions:
-  - (i) subpart 1 relates to solvent company liquidators, and requires a person who acts as a solvent company liquidator to be a licensed insolvency practitioner, a lawyer, a chartered accountant, or a member of a recognised professional body:
-  - (ii) subpart 2 contains miscellaneous provisions, including a power for the Registrar to act as an accredited body and an offence provision related to false declarations and representations:
-  - (iii) subpart 3 contains regulation-making powers.
+  - (i) [subpart 1](#LMS205671) relates to solvent company liquidators, and requires a person who acts as a solvent company liquidator to be a licensed insolvency practitioner, a lawyer, a chartered accountant, or a member of a recognised professional body:
+  - (ii) [subpart 2](#LMS205685) contains miscellaneous provisions, including a power for the Registrar to act as an accredited body and an offence provision related to false declarations and representations:
+  - (iii) [subpart 3](#LMS205690) contains regulation-making powers.
 
 (2) This section is intended only as a guide to the general scheme and effect of this Act.
 
@@ -391,7 +405,7 @@ An accredited body must send to the Registrar notification of the issue of a lic
 (2) A licence may also be—
 
 - (a) treated as cancelled under [section 47](#LMS205631); or
-- (b) cancelled by the Registrar under subpart 5.
+- (b) cancelled by the Registrar under [subpart 5](#LMS205645).
 
 2011 No 21 [s 20](../2011/21-auditor-regulation-act-2011.md#DLM3231458)
 
@@ -414,7 +428,7 @@ An accredited body must send to the Registrar notification of the issue of a lic
 (3) A licence may also be—
 
 - (a) treated as suspended under [section 47](#LMS205631); or
-- (b) suspended by the Registrar under subpart 5.
+- (b) suspended by the Registrar under [subpart 5](#LMS205645).
 
 2011 No 21 [s 21](../2011/21-auditor-regulation-act-2011.md#DLM3231460)
 
@@ -458,7 +472,7 @@ An accredited body must send to the Registrar notification of the issue of a lic
 - (a) decline to issue a licence to the person; or
 - (b) include conditions under [section 12(1)(b) or (c)](#LMS205585) on the person’s licence or proposed licence (or to act under section 12(3)); or
 - (c) suspend or cancel the person’s licence; or
-- (d) make any other order under subpart 5 in respect of the person.
+- (d) make any other order under [subpart 5](#LMS205645) in respect of the person.
 
 (2) A person may appeal to the court against any decision of a disciplinary body to suspend or cancel the person’s licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the disciplinary body’s decisions.
 
@@ -1651,7 +1665,7 @@ The Registrar may refuse to accept a document under this Act if that document—
 
 The enactments specified in [Schedule 2](#LMS205722) are amended in the manner indicated in that schedule.
 
-2020-06-17
+OIC LI 2020/144 2020-09-01
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Domestic Violence (Public Registers) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md)
 
@@ -1811,12 +1825,20 @@ In this Part,—
 > | --- | --- |
 > | Insolvency Practitioners Regulation Act 2019 | Section 27 |
 
-**Legislative history**
+**Reprints notes**
 
-2019-05-29 Divided from Insolvency Practitioners Bill (Bill 141–3) as Bill 141–4B
+### 1 General
 
-2019-06-12 Third reading
+This is a reprint of the Insolvency Practitioners Regulation Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-06-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
