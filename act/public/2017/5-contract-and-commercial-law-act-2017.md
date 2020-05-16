@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 1 March 2017
 
@@ -3334,6 +3334,98 @@ An electronic communication is taken to be received at—
 - (e) the provisions of enactments that are described in [Part 4](#DLM6844946) of Schedule 5 except to the extent that rules of a court, or guidelines issued with the authority of a court, tribunal, or any other body, specified in that Part of [Schedule 5](#DLM6844926) provide for the use of electronic technology in accordance with this subpart.
 
 2002 No 35 [s 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), (2)
+
+<a id="LMS348222"></a>
+
+#### 218A Temporary modification relating to powers of attorney and outbreak of COVID-19
+
+(1) Despite [section 218(2)(d)](#DLM6844463) and paragraph (e) of [Part 3](#DLM6844945) of Schedule 5, this subpart applies to a deed—
+
+- (a) that creates a power of attorney in connection with a security interest; and
+- (b) that is made during the period specified in [section 218B](#LMS348238).
+
+(2) In subsection (1), **security interest** means an interest in property created or provided for by a transaction that, in substance, secures payment or performance of an obligation, without regard to—
+
+- (a) the form of the transaction; and
+- (b) the identity of the person who has title to the property that is subject to the security interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 218A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS348238"></a>
+
+#### 218B Period for which temporary modification applies
+
+(1) The modification in [section 218A(1)](#LMS348222)—
+
+- (a) applies on and from 21 March 2020; and
+- (b) ceases to apply—
+  - (i) immediately after the expiry of the 6-month period that starts on the day on which this section comes into force; or
+  - (ii) if an order is made under subsection (3), immediately after the expiry of the period specified in that order.
+
+(2) Despite subsection (1)(b), if an order is made under subsection (5), the modification ceases to apply on the date appointed in that order.
+
+(3) The Governor-General may, by Order in Council made on the recommendation of the Ministers, extend the application period by up to 6 months from the end of the initial period.
+
+(4) The application period may be extended under subsection (3) only once.
+
+(5) The Governor-General may, by Order in Council made on the recommendation of the Ministers, appoint a date (within the initial period or, if an order is made under subsection (3), within the further period) on which the modification ceases to apply.
+
+(6) In this section and [section 218C](#LMS348239),—
+
+**initial period** means the initial 6-month period during which the modification applies in accordance with subsection (1)(a) and (b)(i)
+
+**Ministers** means the Minister of Finance and the Minister of Commerce and Consumer Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Section 218B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS348239"></a>
+
+#### 218C Requirements relating to orders made under section 218B
+
+(1) The Ministers must not recommend the making of an order under [section 218B(3)](#LMS348238) extending the application of the modification unless the Ministers are satisfied that the extension—
+
+- (a) is necessary or desirable to address the effects of COVID-19; and
+- (b) is no longer than is reasonably necessary to address those effects.
+
+(2) The Ministers’ reasons for making the recommendation in subsection (1) (including why the order is necessary or desirable) must be published together with the order.
+
+(3) An order made under [section 218B(3)](#LMS348238) must be notified in the *Gazette* at least 7 days before the end of the initial period.
+
+(4) The Ministers must not recommend the making of an order under [section 218B(5)](#LMS348238) unless the Ministers are satisfied that the modification is no longer necessary or desirable to address the effects of COVID-19.
+
+(5) An order under [section 218B(3) or (5)](#LMS348238) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 218C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS348240"></a>
+
+#### 218D Repeal of temporary modification provisions
+
+This section and [sections 218A to 218C](#LMS348222) are repealed on the close of 30 June 2021.
+
+2021-07-01
+
+[Contract and Commercial Law Act 2017](#DLM6844000)
+
+Sections 218A to 218D are repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 218D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM6844464"></a>
 
@@ -7786,6 +7878,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 8](../2019/56-statutes-amendment-act-2019.md#LMS58917)
 
