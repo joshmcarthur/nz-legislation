@@ -9,9 +9,9 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation (Amendments) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 17 June 2019
 
@@ -39,7 +39,13 @@ This Act is the Insolvency Practitioners Regulation (Amendments) Act 2019.
 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
 
-(3) Any provision that is not earlier brought into force under subsection (2) comes into force on the first anniversary of the date of Royal assent.
+(3) Any provision that is not earlier brought into force under subsection (2) comes into force on 1 June 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM2921214"></a>
 
@@ -57,7 +63,7 @@ This Part amends the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM3
 
 Section 56 (see section 2(1))
 
-2020-06-17
+OIC LI 2020/145 2020-09-01
 
 [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
@@ -1298,7 +1304,7 @@ In [Schedule 1AA](../1993/105-companies-act-1993.md#DLM7202218),—
 
 The enactments specified in [Schedule 2](#DLM2921250) are amended in the manner indicated in that schedule.
 
-2020-06-17
+OIC LI 2020/145 2020-09-01
 
 [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) [Companies Act 1993 Liquidation Regulations 1994](../../../secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md#DLM191647)
 
@@ -1314,7 +1320,7 @@ If not brought into force earlier by OIC (see section 2(2) and (3)).
 
 This Part amends the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640).
 
-2020-06-17
+OIC LI 2020/145 2020-09-01
 
 [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640)
 
@@ -1826,5 +1832,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [sections 12](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229792), [31](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869)
