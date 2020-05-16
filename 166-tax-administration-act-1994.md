@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 20 December 1994
 
@@ -834,6 +834,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (ii) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011:
   - (iii) *\[Repealed\]*
 - (cb) for the purposes of [sections 156 to 165](#DLM356978), includes a combined tax and earner-related payment:
+- (cc) for the purposes of [sections 6](#DLM350134), [6A](#DLM350137), [6B](#DLM350139), [156 to 165](#DLM356978), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), and [177A to 177CA](#DLM358350), includes an amount payable in relation to a loan made under the small business cashflow scheme:
 - (d) for the purpose of [sections 176](#DLM358332), [177](#DLM358340), and [177A to 177D](#DLM358350), means—
   - (i) a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
   - (ii) an amount deemed by a tax law to be a tax, levy or duty:
@@ -1387,6 +1388,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (ca)(ii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (ca)(iii): repealed, on 1 April 2019, by [section 5(62)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax** paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax** paragraph (cc): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 3(1) **tax** paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) **tax** paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by [section 73(7)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **tax** paragraph (d)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2056,6 +2058,10 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (4) If a person who receives a payment from the Commissioner does not meet the required eligibility requirements, the person must repay the total amount to the Commissioner immediately.
 
+(4B) For the purposes of this section, the chief executive of the Ministry of Social Development is authorised to provide the Commissioner with any information relating to the wage subsidy scheme administered by the Ministry.
+
+(4C) The Commissioner may use the information provided under subsection (4B) in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under the Inland Revenue Acts.
+
 (5) A loan contract under this section is not a credit contract or a consumer credit contract for the purposes of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
 
 (6) For the purposes of this section,—
@@ -2065,11 +2071,17 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - (a) is provided by or on behalf of the Commissioner to a person in whose name a loan application has been made; and
 - (b) records the terms on which a loan under the small business cashflow scheme is, or will be, made
 
-**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances.
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established and administered by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+
+**wage subsidy scheme** means a subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
 
 <details><summary>Amendment history</summary>
 
 - Section 7AA: inserted, on 30 April 2020, by [section 19](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340950) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 7AA(4B): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(4C): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(6) **small business cashflow scheme**: replaced (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(6) **wage subsidy scheme**: inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -15770,7 +15782,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 (1) This section applies if—
 
-- (a) a person elects to carry back a net loss from a tax year (the **loss year**) to the preceding tax year under section IZ 8 of the Income Tax Act 2007; and
+- (a) a person elects to carry back a net loss from a tax year (the **loss year**) to the preceding tax year under [section IZ 8](../2007/97-income-tax-act-2007.md#LMS346687) of the Income Tax Act 2007; and
 - (b) the Commissioner amends the assessment for the loss year because the person’s assessment for the loss year is based on an amount for the net loss carried back that does not meet the requirements of that section.
 
 (2) Despite the time bar, the Commissioner may amend the assessment for the tax year preceding the loss year at the same time as the Commissioner amends the assessment for the loss year.
@@ -16349,7 +16361,10 @@ The Governor-General may from time to time, by Order in Council,—
 
 - (a) [section 120KE](#DLM355315) does not apply for the person for the tax year (*for example*: a person does not make a required payment, so section 120KE does not apply); and
 - (b) the person is an interest concession provisional taxpayer; and
-- (c) all provisional tax associates of the person that are liable to pay provisional tax are either interest concession provisional taxpayers or use, for the tax year, the GST ratio method described in [section RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007; and
+- (c) the provisional tax associates of the person that are liable to pay provisional tax—
+  - (i) are interest concession provisional taxpayers:
+  - (ii) use, for the tax year, the GST ratio method described in [section RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007:
+  - (iii) use, for the tax year, the estimation method described in [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007, and have elected to use a net loss under [section IZ 8](../2007/97-income-tax-act-2007.md#LMS346687) of that Act for the tax year; and
 - (d) there is no provisional tax interest avoidance arrangement in relation to the person.
 
 (2) If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2) and (2B)](#DLM355312) of this Act,—
@@ -16381,6 +16396,7 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB(1)(c): replaced (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) (and see [section 80(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3)(a): amended (with effect on 1 April 2017), on 23 March 2020, by [section 222(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) (and see [section 222(6)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217892) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -21749,7 +21765,8 @@ but does not include money deposited in any account that is—
 - (f) an amount of unpaid tax subject to [Part 10A](#DLM357923):
 - (g) an amount of unpaid contribution that was payable under [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the KiwiSaver Act 2006:
 - (h) an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
-- (i) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006
+- (i) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006:
+- (j) an amount payable in relation to a loan made under the small business cashflow scheme
 
 **taxpayer**—
 
@@ -21802,6 +21819,8 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (g): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 157(10) **income tax** paragraph (h): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) **income tax** paragraph (i): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) **income tax** paragraph (i): amended (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 157(10) **income tax** paragraph (j): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) **taxpayer**: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -23414,7 +23433,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 - (a) the taxpayer’s ability to make a payment required by a tax law on or before the due date for the payment is significantly adversely affected by COVID-19; and
 - (b) the due date for the payment is no earlier than 14 February 2020; and
 - (c) the taxpayer is charged with interest under [Part 7](#DLM354985) for failing to make the payment by the due date; and
-- (d) the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
+- (d) the requirement for the payment does not arise from an election under [section IZ 8](../2007/97-income-tax-act-2007.md#LMS346687) of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
 
 (2) The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the **interest**) on the payment.
 
@@ -27053,23 +27072,13 @@ This schedule contains the following parts:
 
 #### 45B Social Development: wage subsidy scheme information
 
-(1) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Social Development for the purpose of the administration by the Commissioner of the small business cashflow scheme.
-
-(2) For the purposes of this clause, the chief executive of the Ministry of Social Development may from time to time provide the Commissioner with information relating to the wage subsidy scheme administered by the Ministry.
-
-(3) The Commissioner may use the information supplied under this clause in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under the Inland Revenue Acts.
-
-(4) For the purposes of this section,—
-
-**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
-
-**wage subsidy scheme** means the subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 45B: inserted, on 30 April 2020, by [section 23](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340960) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Schedule 7 clause 45B: repealed (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS185712"></a>
 
@@ -28237,6 +28246,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 17–23](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940)
 
