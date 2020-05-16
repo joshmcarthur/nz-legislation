@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 18 September 2003
 
@@ -587,6 +587,40 @@ The purpose of this Act is to—
 - Section 4(2): repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 4(2A): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(2B): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="LMS350811"></a>
+
+#### 4A Modification of definition of remote interactive gambling during specified period due to effects of COVID-19
+
+(1) The purpose of this section is to enable certain class 3 gambling operators to undertake remote interactive gambling for a specified period due to the effects of COVID-19 on their ability to fund-raise.
+
+(2) This section applies during the period—
+
+- (a) beginning on the day on which this section comes into force; and
+- (b) ending on the close of 31 October 2021.
+
+(3) While this section applies, paragraph (b) of the definition of **remote interactive gambling** in [section 4(1)](#DLM207804) must be read as if the following subparagraph were inserted after subparagraph (iv):
+
+- (“(v) class 3 gambling in the form of a raffle conducted by Countdown Kids Charitable Trust, the National Heart Foundation of New Zealand, or Royal New Zealand Coastguard Incorporated (a **specified operator**), but only where all or any of the following apply:
+  - (A) the specified operator offers tickets, or a person makes a request for a ticket, in the raffle by email or telephone:
+  - (B) payment for a ticket is made via a communication device:
+  - (C) a ticket is issued electronically.”
+
+(4) This section is repealed on the close of 31 October 2021.
+
+(5) The repeal of this section does not otherwise affect the previous operation of the definition of remote interactive gambling (as amended by this section) or anything done under it.
+
+2021-11-01
+
+[Gambling Act 2003](#DLM207496)
+
+Section 4A is repealed on the close of 31 October 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -10367,6 +10401,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
