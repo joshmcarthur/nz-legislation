@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 16 November 2009
 
@@ -703,6 +703,18 @@ In this Act, unless the context otherwise requires,—
 
 - Section 11(1)(c)(ia): inserted, on 7 May 2015, by [section 9(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 11(2): inserted, on 7 May 2015, by [section 9(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="LMS346591"></a>
+
+#### 11A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS347502) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 16 May 2020, by [section 4](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342882) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 
 </details>
 
@@ -1566,10 +1578,54 @@ At any one time, a person may hold only 1 current visa.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding resident visas,—
+
+- (a) vary conditions that would otherwise apply to visas of the relevant types, or that were imposed under this section, that relate to travel to New Zealand:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types, or that were imposed under this section, that relate to employment in New Zealand.
+
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that—
+
+- (a) doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+  - (i) the outbreak of COVID-19; or
+  - (ii) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+  - (iii) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects; and
+- (b) the direction does not materially disadvantage the class or classes of persons to which it relates.
+
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a variation or cancellation of a visa condition applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa concerned:
+- (e) any other type of visa that they have applied for.
+
+(4D) A special direction under subsection (4A)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
 (5) To avoid doubt,—
 
 - (a) subsection (2) applies whether the resident visa was granted as an exception to residence instructions or otherwise:
 - (b) nothing in this section allows the Minister to impose conditions on a permanent resident visa, whether at the time of or subsequent to granting the visa.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 50(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(4A): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4B): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4C): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4D): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4E): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 <a id="DLM1440655"></a>
 
@@ -1604,7 +1660,55 @@ At any one time, a person may hold only 1 current visa.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas,—
+
+- (a) impose further conditions on the visas, whether or not the conditions are specified in the temporary entry instructions in relation to visas of the relevant types:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
+
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that—
+
+- (a) doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+  - (i) the outbreak of COVID-19; or
+  - (ii) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+  - (iii) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects; and
+- (b) the direction—
+  - (i) does not materially disadvantage the class or classes of persons to which it relates; or
+  - (ii) relates to compliance with directions, orders, or requirements of the Minister of Health, the Director-General of Health, any medical officer of health, or a District Court Judge given or imposed—
+    - (A) under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or any other Act (whether enacted before or after the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869)); and
+    - (B) in response to COVID-19.
+
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a further visa condition, or a variation or cancellation of a visa condition, applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa concerned:
+- (e) any other type of visa that they have applied for.
+
+(4D) A special direction under subsection (4A)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
 (5) Nothing in this section applies to a temporary entry class visa that is subject to restricted temporary entry instructions.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 52(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(4A): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4B): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4C): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4D): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4E): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 <a id="DLM1440657"></a>
 
@@ -1629,7 +1733,55 @@ At any one time, a person may hold only 1 current visa.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas subject to restricted temporary entry instructions,—
+
+- (a) impose further conditions on the visas, whether or not the conditions are specified in the restricted temporary entry instructions in relation to visas of the relevant types:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
+
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that—
+
+- (a) doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+  - (i) the outbreak of COVID-19; or
+  - (ii) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+  - (iii) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects; and
+- (b) the direction—
+  - (i) does not materially disadvantage the class or classes of persons to which it relates; or
+  - (ii) relates to compliance with directions, orders, or requirements of the Minister of Health, the Director-General of Health, any medical officer of health, or a District Court Judge given or imposed—
+    - (A) under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or any other Act (whether enacted before or after the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869)); and
+    - (B) in response to COVID-19.
+
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a further visa condition, or a variation or cancellation of a visa condition, applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa concerned:
+- (e) any other type of visa that they have applied for.
+
+(4D) A special direction under subsection (4A)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
 (5) To avoid doubt, subsection (2) applies whether the temporary entry class visa was granted as an exception to temporary entry instructions or otherwise.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 53(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(4A): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4B): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4C): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4D): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4E): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 <a id="DLM1440658"></a>
 
@@ -1710,15 +1862,49 @@ At any one time, a person may hold only 1 current visa.
 
 (2) The applicant must provide his or her contact address and address for service.
 
+(3) The Minister may by special direction waive 1 or more of the prescribed requirements for applying for a visa (whether at an immigration control area or otherwise) in respect of a class or classes of persons.
+
 (3) *\[Repealed\]*
 
+(4) However, the Minister may not make a special direction under subsection (3) unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+
+- (a) the outbreak of COVID-19; or
+- (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+- (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
+
 (4) *\[Repealed\]*
+
+(5) A waiver made in accordance with subsection (3) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the waiver applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa concerned:
+- (e) any other type of visa that they hold or have applied for.
+
+(6) A special direction under subsection (3)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(7) This subsection and subsections (3) to (6) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 57(3) to (7) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 57(2): replaced, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 57(3): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(3): repealed, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 57(4): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(4): repealed, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 57(5): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 57(6): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 57(7): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 
 </details>
 
@@ -1791,6 +1977,58 @@ Where an application for a visa is made by or for a person under 18 years of age
 
 - Section 61(1)(b): amended, on 7 May 2015, by [section 19(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655057) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 61(1)(c): inserted, on 7 May 2015, by [section 19(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655057) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="LMS346726"></a>
+
+#### 61A Grant of visas by special direction
+
+(1) The Minister may at any time of the Minister’s own volition, by special direction, grant a visa of any type to a person who—
+
+- (a) is outside New Zealand; or
+- (b) is in New Zealand and holds a temporary entry class visa.
+
+(2) The Minister may at any time of the Minister’s own volition, by special direction, grant visas of any type to a class or classes of persons who—
+
+- (a) are outside New Zealand; or
+- (b) are in New Zealand and hold temporary entry class visas.
+
+(3) A visa may be granted under subsection (1) or (2) even if the grant is contrary to immigration instructions.
+
+(4) However, the Minister—
+
+- (a) may not make a special direction under subsection (1) unless satisfied that the grant of the visa does not materially disadvantage the person to whom it is granted:
+- (b) may not make a special direction under subsection (2) unless satisfied that—
+  - (i) doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+    - (A) the outbreak of COVID-19; or
+    - (B) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+    - (C) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects; and
+  - (ii) the grant of the visas does not materially disadvantage the class or classes of persons to whom they are granted.
+
+(5) A special direction under subsection (2) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a visa is granted by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) any type of visa that they hold or have applied for.
+
+(6) A special direction under subsection (2)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(7) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 61A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 16 May 2020, by [section 9](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342888) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 
 </details>
 
@@ -2116,6 +2354,10 @@ The holder of a permanent resident visa is entitled—
 - (a) its cancellation:
 - (b) the expiration of 3 months after the day on which the epidemic management notice expires.
 
+(2A) Subsection (2) is subject to any extension of the visa by special direction under [section 78A](#LMS346880).
+
+(2B) This subsection and subsection (2A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
 (3) Subsection (2) does not require—
 
 - (a) the endorsement or modification of the visa; or
@@ -2123,6 +2365,68 @@ The holder of a permanent resident visa is entitled—
 - (c) the grant of a new visa.
 
 1987 No 74 [s 35AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 78(2A) and (2B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(2A): inserted, on 16 May 2020, by [section 10](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342889) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78(2B): inserted, on 16 May 2020, by [section 10](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342889) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS346880"></a>
+
+#### 78A Extension of temporary entry class visa by special direction
+
+(1) The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas, extend the visas by a period of up to 6 months from the date on which they would otherwise expire.
+
+(2) However, the Minister may not make a special direction under subsection (1) unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+
+- (a) the outbreak of COVID-19; or
+- (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+- (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
+
+(3) A visa extended under subsection (1) must, for all purposes, be treated as if it continues to be a current visa allowing a person to travel to New Zealand, apply for entry permission, and stay in New Zealand, until the earlier of the following events:
+
+- (a) the visa’s cancellation:
+- (b) the expiration of the period of the extension.
+
+(4) Subsection (1) does not require—
+
+- (a) the endorsement or modification of the visa; or
+- (b) the issue of a document extending the visa; or
+- (c) the grant of a new visa.
+
+(5) A visa extension under subsection (1) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the extension applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa concerned.
+
+(6) A special direction under subsection (1)—
+
+- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(7) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 78A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 16 May 2020, by [section 11](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342891) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 ### Temporary entry class visas: provisions applying to temporary visas
 
@@ -2280,6 +2584,19 @@ The following persons may apply for a limited visa:
 - (a) classify persons as persons to whom a transit visa waiver applies (whether by reference to the matters referred to in subsection (3)(a) or otherwise):
 - (b) suspend any transit visa waiver specified in regulations for any class or classes of person.
 
+(4A) The Minister may, by special direction,—
+
+- (a) waive, in any individual case, the requirement to hold a transit visa:
+- (b) suspend, in any individual case, a transit visa waiver made by regulations referred to in subsection (2)(a).
+
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+
+- (a) the outbreak of COVID-19; or
+- (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+- (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
+
+(4C) This subsection and subsections (4A) and (4B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
 (5) A special direction made under subsection (4)—
 
 - (a) must be published in the *Gazette* and notified in writing through diplomatic channels to any country concerned; and
@@ -2292,8 +2609,17 @@ The following persons may apply for a limited visa:
 
 1987 No 74 [s 14E(1)–(2D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 86(4A) to (4C) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
 <details><summary>Amendment history</summary>
 
+- Section 86(4A): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4B): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4C): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(5)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)(c): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 86(7): repealed, on 6 November 2015, by [section 22](../2015/48-immigration-amendment-act-2015.md#DLM5655060) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -3040,6 +3366,38 @@ A person who applies for entry permission must provide a contact address and an 
 - (b) the person leaves the arrival hall of the airport or port at which he or she arrived in New Zealand.
 
 (4) A revocation under this section is made by entry on the records of the Department, and takes effect immediately.
+
+<a id="LMS346950"></a>
+
+#### 113A Revocation of deemed entry permission
+
+(1) This section applies if a person’s entry permission is deemed to have been granted under regulations made under this Act.
+
+(2) An immigration officer may revoke the entry permission if permitted or required by, and only in accordance with, immigration instructions certified under [section 22(1)(b)](#DLM1440613).
+
+(3) Subsection (2) applies despite anything in the regulations under which entry permission is deemed to have been granted or in any other provision of this Act.
+
+(4) If the person arrives at an immigration control area, entry permission may be revoked at any time before the person leaves the immigration control area.
+
+(5) If the person arrives in New Zealand other than at an immigration control area, entry permission may be revoked within 72 hours of the person first arriving in New Zealand.
+
+(6) A revocation under this section is made by entry on the records of the Department and takes effect immediately.
+
+(7) Without limiting the generality of [section 22](#DLM1440613), immigration instructions certified under section 22(1)(b) may provide for the revocation of entry permission that is deemed to have been granted under regulations made under this Act.
+
+(8) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 113A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 16 May 2020, by [section 13](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342894) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 ### Turnaround provisions
 
@@ -9815,10 +10173,17 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 (2) The Minister may give in writing a special direction—
 
+- (aaa) varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with [section 50(4A)](#DLM1440653):
+- (aab) imposing, varying, or cancelling conditions of temporary entry class visas in relation to any class of persons, in accordance with [section 52(4A)](#DLM1440656) or [53(4A)](#DLM1440657):
+- (aac) waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons, in accordance with [section 57(3)](#DLM1440666):
+- (aad) granting, at any time and of the Minister’s own volition, visas of any type to any class of persons, in accordance with [section 61A(2)](#LMS346726):
 - (a) waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with [section 69(2)(a)](#DLM1440682):
 - (b) suspending, under [section 69(2)(b)](#DLM1440682), a visa waiver made in accordance with [section 69(1)](#DLM1440682):
+- (ba) extending temporary entry class visas in relation to any class of persons, in accordance with [section 78A(1)](#LMS346880):
 - (c) classifying persons to whom a transit visa waiver applies, in accordance with [section 86(4)(a)](#DLM1440709):
 - (d) suspending, under [section 86(4)(b)](#DLM1440709), a transit visa waiver made in accordance with section 86(2)(a).
+
+(2A) This subsection and subsection (2)(aaa) to (aad) and (ba) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
 
 (3) A special direction comes into force on the day on which it is made, or any later date specified in the direction.
 
@@ -9836,8 +10201,20 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 1987 No 74 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
 <details><summary>Amendment history</summary>
 
+- Section 378(2)(aaa): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2)(aab): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2)(aac): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2)(aad): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2)(ba): inserted, on 16 May 2020, by [section 14(2)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2A) : inserted, on 16 May 2020, by [section 14(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -9862,10 +10239,17 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 - (a) this power of delegation; and
 - (b) the power to certify immigration instructions under [section 22](#DLM1440613); and
 - (c) the powers referred to in [section 33(1) and (2)](#DLM1440632) (which relate to the use of classified information); and
+- (ca) the power to make a special direction under [section 50(4A)](#DLM1440653) (relating to varying or cancelling resident visa conditions in relation to any class of persons); and
+- (cb) the power to make a special direction under [section 52(4A)](#DLM1440656) or [53(4A)](#DLM1440657) (relating to imposing, varying, or cancelling temporary entry class visa conditions in relation to any class of persons); and
+- (cc) the power to make a special direction under [section 57(3)](#DLM1440666) (which relates to waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons); and
+- (cd) the power to make a special direction under [section 61A(2)](#LMS346726) (which relates to granting visas of the Minister’s own volition to any class of persons who are outside New Zealand or who are in New Zealand with temporary entry class visas); and
 - (d) the power to make a special direction under [section 69(2)(a) or (b)](#DLM1440682) (which relates to waiving the requirement for classes of persons to hold a visa permitting travel to New Zealand); and
+- (da) the power to make a special direction under [section 78A(1)](#LMS346880) (which relates to extending temporary entry class visas in relation to any class of persons); and
 - (e) the power to make a special direction under [section 86(4)](#DLM1440709) in relation to transit visas; and
 - (f) the power to certify under [section 163(1)](#DLM1440851) that a person constitutes a threat or risk to security; and
 - (g) the power to make a decision of a kind referred to in [section 139](#DLM1440817) or [199](#DLM1440910) in relation to a protected person who has committed certain crimes or been guilty of certain acts.
+
+(1A) This subsection and subsection (1)(ca) to (cd) and (da) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
 
 (2) The immigration officer to whom a delegation may be made may be an officer referred to by name or the officer who for the time being holds a specified position.
 
@@ -9880,6 +10264,23 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 (7) The fact that any immigration officer exercises any power of the Minister, other than a power referred to in subsection (1), is, in the absence of proof to the contrary, sufficient evidence that the officer has been authorised to do so by a delegation under this section.
 
 1987 No 74 [s 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 380(1)(ca): inserted, on 16 May 2020, by [section 15(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1)(cb): inserted, on 16 May 2020, by [section 15(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1)(cc): inserted, on 16 May 2020, by [section 15(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1)(cd): inserted, on 16 May 2020, by [section 15(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1)(da): inserted, on 16 May 2020, by [section 15(2)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1A): inserted, on 16 May 2020, by [section 15(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 ### Matters relating to chief executive
 
@@ -10643,6 +11044,86 @@ Without limiting [section 400](#DLM1441233), regulations made under that section
 
 </details>
 
+<a id="LMS347466"></a>
+
+#### 401A Regulations relating to suspending ability to make applications for visas and expressions of interest
+
+(1) Without limiting the generality of [section 400](#DLM1441233), regulations made under that section may suspend the ability of all persons, or of any class of persons, who are outside New Zealand to—
+
+- (a) apply for a particular class or type of visa; or
+- (b) submit an expression of interest in obtaining an invitation to apply for a particular class or type of visa.
+
+(2) Subsections (3) to (7) apply to regulations made for the purposes of subsection (1).
+
+(3) The regulations may—
+
+- (a) provide for different periods of suspension for different classes of people and different classes and types of visa; and
+- (b) without limiting the generality of the manner in which persons may be classified, classify persons by reference to all or any of the following:
+  - (i) the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
+  - (ii) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+  - (iii) any other type of visa that they hold or have applied for:
+  - (iv) any other factor that is relevant to containing or mitigating the outbreak of COVID-19 or its effects; and
+- (c) without limiting the generality of the manner in which classes or types of visa may be classified, classify classes or types of visa by reference to all or any of the following:
+  - (i) in the case of a temporary visa, the name and description of the visa as provided in the immigration instructions:
+  - (ii) whether an application for the visa is required by or under the regulations to be made online:
+  - (iii) any specific information or evidence that is required by the regulations or the immigration instructions to be provided in order for an application for the visa to be made.
+
+(4) The Minister must not recommend the making of the regulations unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+
+- (a) the outbreak of COVID-19; or
+- (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+- (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
+
+(5) A suspension may be for a period not exceeding 3 months specified in the regulations.
+
+(6) If the requirements of subsection (4) continue to be met, regulations may from time to time be made under [section 400](#DLM1441233) that extend the period of a suspension already in force for a further period not exceeding 3 months.
+
+(7) An extension referred to in subsection (6) may only be made before the end of the period to be extended.
+
+(8) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 401A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 401A: inserted, on 16 May 2020, by [section 16](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342899) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347470"></a>
+
+#### 401B Provisions relating to regulations made for purposes of section 401A
+
+(1) If the making of an application for a class or type of visa by all persons or by any class of persons is suspended by regulations made for the purposes of [section 401A](#LMS347466), then, despite any other provision of this Act (or any immigration instruction),—
+
+- (a) no person or, as the case may be, no person in the relevant class of persons may apply for a visa of that class or type; and
+- (b) if a person purports to apply for a visa contrary to paragraph (a), the application is deemed not to have been made.
+
+(2) If the ability of all persons or of any class of persons to submit an expression of interest in relation to a class or type of visa is suspended by regulations made for the purposes of [section 401A](#LMS347466), then, despite any other provision of this Act (or any immigration instruction),—
+
+- (a) no person or, as the case may be, no person in the relevant class of persons may submit an expression of interest in obtaining an invitation to apply for a visa of that class or type; and
+- (b) if a person purports to submit an expression of interest in obtaining an invitation to apply for a visa contrary to paragraph (a), the expression of interest is deemed not to have been submitted.
+
+(3) To avoid doubt, no suspension provided for by regulations made for the purposes of [section 401A](#LMS347466) affects the ability of any person to claim refugee or protected person status.
+
+(4) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 401B is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 401B: inserted, on 16 May 2020, by [section 16](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342899) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
 <a id="DLM1441235"></a>
 
 #### 402 Regulations relating to procedures and requirements in relation to arrivals in and departures from New Zealand
@@ -10737,6 +11218,34 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 <details><summary>Amendment history</summary>
 
 - Section 403A: inserted, on 7 May 2015, by [section 107](../2015/48-immigration-amendment-act-2015.md#DLM5655194) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+### Modifications of Act relating to COVID-19 outbreak
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 May 2020, by [section 18](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342904) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347539"></a>
+
+#### 403B Modifications of Act relating to COVID-19 outbreak
+
+(1) The provisions of this Act identified in [Schedule 6](#LMS347545) apply as modified in that schedule.
+
+(2) This section and [Schedule 6](#LMS347545) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+
+2021-05-16
+
+[Immigration Act 2009](#DLM1440300)
+
+Section 403B and Schedule 6 are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 403B: inserted, on 16 May 2020, by [section 18](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342904) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 
 </details>
 
@@ -11814,6 +12323,71 @@ The following section is inserted after [section 141A](https://github.com/joshmc
 The definition of **fine** in [section 141AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is amended by adding the following paragraph:
 
 > - (d) any levy payable under the Sentencing Act 2002
+
+<a id="LMS347502"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 11A](#LMS346591)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 16 May 2020, by [section 17](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342900) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347507"></a>
+
+## Part 1 Provisions relating to Immigration (COVID-19 Response) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 16 May 2020, by [section 17](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342900) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347504"></a>
+
+#### 1 Special directions
+
+(1) Any special direction that is made under a provision of this Act inserted by the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) and that is in force on the date when that provision is repealed (the **repeal date**) is revoked on that date.
+
+(2) However, the repeal of the provisions of this Act that were inserted by the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) and any revocation under subclause (1) do not affect—
+
+- (a) any visa condition imposed, varied, or cancelled under [section 50(4A)](#DLM1440653), [52(4A)](#DLM1440656), or [53(4A)](#DLM1440657) before the repeal date:
+- (b) any visa application made before the repeal date in accordance with a waiver of a prescribed requirement under [section 57(3)](#DLM1440666):
+- (c) any visa granted under [section 61A](#LMS346726) before the repeal date:
+- (d) any extension of a visa under [section 78A(1) or (2)](#LMS346880) by special direction made before the repeal date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 16 May 2020, by [section 17](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342900) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347505"></a>
+
+#### 2 Transitional provision relating to revocation of deemed entry permission
+
+A person’s entry permission may be revoked in accordance with [section 113A(5)](#LMS346950) within 72 hours of the person first arriving in New Zealand even if the person arrived in New Zealand before the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 16 May 2020, by [section 17](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342900) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347506"></a>
+
+#### 3 Suspension of ability to apply for visa or submit expression of interest does not affect existing applications or expressions of interest
+
+Nothing in regulations made under [section 400](#DLM1441233) for the purpose in [section 401A(1)](#LMS347466) applies to any application for a visa made, or an expression of interest submitted, before the regulations come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 16 May 2020, by [section 17](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342900) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
 
 <a id="DLM1441433"></a>
 
@@ -13837,6 +14411,156 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 | Limited purpose permit and limited purpose visa | Limited visa—<br>- (a) allowing stay in New Zealand only for the period or until the date specified in the limited purpose permit granted under the former Act; and<br>- (b) only for the purpose for which the limited purpose permit granted under the former Act was granted; and<br>- (c) subject to conditions equivalent to the conditions of the limited purpose permit granted under the former Act; and<br>- (d) allowing travel to New Zealand—<br>- (i) within the period or until the date specified in the limited purpose visa issued under the former Act; or<br>- (ii) for the number of journeys specified in the limited purpose visa issued under the former Act and within the period or until the date specified in that visa |
 | Temporary permit granted for the purposes of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) | Limited visa—<br>- (a) deemed to be granted under [section 72](#DLM1440687) of this Act; and<br>- (b) allowing stay in New Zealand only for the period or until the date specified in the temporary permit granted under the former Act; and<br>- (c) for the purpose for which the temporary permit granted under the former Act was granted; and<br>- (d) subject to conditions equivalent to the conditions of the temporary permit granted under the former Act |
 
+<a id="LMS347545"></a>
+
+## Schedule 6 Modifications of Act relating to COVID-19 outbreak
+
+[s 403B](#LMS347539)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347548"></a>
+
+#### 1 Modification to section 4 (Interpretation)
+
+[Section 4](#DLM1440311) must be read as if in the appropriate place there were inserted:
+
+“**medical officer of health** has the meaning given to it by section 2(1) of the Health Act 1956”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347549"></a>
+
+#### 2 Modifications to section 50 (Conditions on resident visas)
+
+(1) In [section 50(2)(b)](#DLM1440653), the reference to “subsection (1)” must be read as a reference to “this section”.
+
+(2) In [section 50(4)](#DLM1440653), the reference to “this section” must be read as a reference to “any of subsections (1) to (3)”.
+
+(3) [Section 50](#DLM1440653) must be read as if subsection (5) were replaced with:
+
+> (“(5) To avoid doubt,—
+>
+> - (a) subsection (2) applies whether the resident visa was granted as an exception to residence instructions or otherwise:
+> - (b) subsection (4A) applies whether the resident visas, or any of them, were granted as an exception to residence instructions or otherwise:
+> - (c) nothing in this section allows the Minister to impose conditions on a permanent resident visa, whether at the time of or subsequent to granting the visa.”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347550"></a>
+
+#### 3 Modifications to section 52 (Conditions on temporary entry class visas (other than those subject to restricted temporary entry instructions))
+
+(1) In [section 52(2)(b)](#DLM1440656), the reference to “subsection (1)” must be read as a reference to “this section”.
+
+(2) In [section 52(4)](#DLM1440656), the reference to “this section” must be read as a reference to “any of subsections (1) to (3)”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 3: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347551"></a>
+
+#### 4 Modifications to section 53 (Conditions on temporary entry class visas subject to restricted temporary entry instructions)
+
+(1) In [section 53(2)(b)](#DLM1440657), the reference to “subsection (1)” must be read as a reference to “this section”.
+
+(2) In [section 53(4)](#DLM1440657), the reference to “this section” must be read as a reference to “any of subsections (1) to (3)”.
+
+(3) [Section 53](#DLM1440657) must be read as if subsection (5) were replaced with:
+
+> (“(5) To avoid doubt,—
+>
+> - (a) subsection (2) applies whether the temporary entry class visa was granted as an exception to temporary entry instructions or otherwise:
+> - (b) subsection (4A) applies whether the temporary entry class visas, or any of them, were granted as an exception to temporary entry instructions or otherwise.”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347552"></a>
+
+#### 5 Modification to section 56 (Visa holder must comply with conditions)
+
+[Section 56(4)](#DLM1440661) must be read as if after “section 386A” the words “or if the special direction making them was notified in the *Gazette* in accordance with section 50(4D)(a), 52(4D)(a), or 53(4D)(a)” were inserted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347553"></a>
+
+#### 6 Modification to section 63 (Expiry of visa)
+
+[Section 63](#DLM2386205) must be read as if after subsection (2) the following subsection were inserted:
+
+> (“(3) Subsections (1) and (2) are subject to any extension of the visa under section 78A.”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 6: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347554"></a>
+
+#### 7 Modification to section 66 (Cancellation of temporary entry class or transit visa by Minister or immigration officer)
+
+In [section 66(1)(b)](#DLM1440678), the reference to “section 78” must be read as a reference to “section 78 or 78A”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 7: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347555"></a>
+
+#### 8 Modification to section 86 (Who must obtain transit visa)
+
+[Section 86](#DLM1440709) must be read as if subsection (2) were replaced with:
+
+> (“(2) Subsection (1) applies to the person unless—
+>
+> - (a) he or she is classified, by regulations made under section 400 or special direction of the Minister under subsection (4), as a person to whom a transit visa waiver applies; or
+> - (b) an individual waiver under subsection (4A) applies.”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 8: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
+<a id="LMS347556"></a>
+
+#### 9 Modification to section 400 (Regulations generally)
+
+In [section 400(b)](#DLM1441233), the reference to “section 401” must be read as a reference to “section 401 or 401A”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9: inserted, on 16 May 2020, by [section 19](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342905) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -13852,6 +14576,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) (2020 No 15)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 20](../2019/56-statutes-amendment-act-2019.md#LMS58990)
 
