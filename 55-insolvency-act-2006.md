@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 7 November 2006
 
@@ -2866,16 +2866,78 @@ A reference in this subpart to **5 years** or to **2 years** or to **6 months** 
 
 </details>
 
+<a id="LMS348711"></a>
+
+#### 193A Meaning of related party
+
+(1) In this subpart, a person is **related** to a bankrupt (**A**) if the person is any of the following:
+
+- (a) A’s spouse:
+- (b) A’s grandparent, parent, child, grandchild, brother, sister, nephew, niece, uncle, aunt, or first cousin, whether or not by a step relationship:
+- (c) the spouse of a person who is related to A under paragraph (b):
+- (d) a company of which A is a director or senior manager:
+- (e) a company, if A has a direct or indirect interest in 5 percent or more of any class of the company’s shares:
+- (f) a person with whom A is in partnership in a firm:
+- (g) a close business associate of A:
+- (h) the spouse of a person who is related to A under paragraphs (f) to (g):
+- (i) a parent, child, brother, or sister (whether or not by a step relationship) of a person who is related to A under paragraphs (f) to (g):
+- (j) a trustee of a trust under which A, or a person related to A (under paragraphs (a) to (i)), is a beneficiary who—
+  - (i) is presently entitled to a share of the trust estate or of the income of the trust estate; or
+  - (ii) is, individually or together with other beneficiaries, in a position to control the trustee:
+- (k) a trustee of a trust if—
+  - (i) the trust is a family trust within the meaning of [section 173M(5)](../1994/166-tax-administration-act-1994.md#DLM357961) of the Tax Administration Act 1994; and
+  - (ii) a majority of the individuals who are beneficiaries under the trust are related to A (under paragraphs (a) to (i)):
+- (l) a nominee of a person who is related to A under paragraphs (a) to (k).
+
+(2) In this subpart, a person is a **related party** of A in relation to a transaction or charge if the person is related to A at the time the transaction is made or the charge given.
+
+(3) However, in the case of a transaction referred to in [section 197(a)](#DLM386955), a person is a **related party** of A if the person is related to A at any point during the continuing business relationship.
+
+(4) In this section,—
+
+**close business associate**, in relation to A, means a person who has a close professional or business relationship with A that allows the person to—
+
+- (a) assess the solvency of A; or
+- (b) obtain information from A or any other person involved with A that will enable the person to assess the solvency of A
+
+**company** means a company as defined in [section 3](#DLM385805), but also includes a limited partnership
+
+**director** has the same meaning as in [section 126(1)(a) to (c), (1A), and (4)](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 (applied with all necessary modifications)
+
+**limited partnership** has the meaning set out in [section 6](../2008/1-limited-partnerships-act-2008.md#DLM1139138) of the Limited Partnerships Act 2008
+
+**partnership** and **firm** have the same meanings as in [section 7(1)](../2019/53-partnership-law-act-2019.md#LMS205981) of the Partnership Law Act 2019
+
+**senior manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 193A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 ### Insolvent transactions
 
 <a id="DLM386950"></a>
 
 #### 194 Insolvent transaction may be cancelled
 
-A transaction by the bankrupt may be cancelled on the Assignee's initiative if it—
+(1) A transaction by the bankrupt may be cancelled on the Assignee's initiative if it—
 
 - (a) is an insolvent transaction; and
-- (b) was made within 2 years immediately before the bankrupt's adjudication.
+- (b) was made within 6 months immediately before the bankrupt's adjudication.
+
+(2) A transaction by the bankrupt may be cancelled on the Assignee’s initiative if it—
+
+- (a) is an insolvent transaction; and
+- (b) was made with a related party of the bankrupt within 2 years immediately before the bankrupt’s adjudication.
+
+<details><summary>Amendment history</summary>
+
+- Section 194(1)(b): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 194(2): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM386951"></a>
 
@@ -2923,12 +2985,24 @@ then—
 
 #### 198 Insolvent charge may be cancelled
 
-A charge over any property of a bankrupt may be cancelled on the Assignee's initiative if—
+(1) A charge over any property of a bankrupt may be cancelled on the Assignee's initiative if—
 
-- (a) the charge was given within 2 years immediately before the bankrupt's adjudication; and
+- (a) the charge was given within 6 months immediately before the bankrupt's adjudication; and
+- (b) immediately after the charge was given, the bankrupt was unable to pay his or her due debts.
+
+(2) A charge over any property of a bankrupt may be cancelled on the Assignee’s initiative if—
+
+- (a) the charge was given to a related party of the bankrupt within 2 years immediately before the bankrupt’s adjudication; and
 - (b) immediately after the charge was given, the bankrupt was unable to pay his or her due debts.
 
 1967 No 54 [s 57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1)(a): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 198(2): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM386958"></a>
 
@@ -2936,12 +3010,24 @@ A charge over any property of a bankrupt may be cancelled on the Assignee's init
 
 (1) A charge may not be cancelled under [section 198](#DLM386957) if the charge secures money actually advanced or paid, or the actual price or value of property sold or supplied, or any other valuable consideration given in good faith, by the secured creditor to the bankrupt at the time when, or at any time after, the bankrupt gave the charge.
 
-(2) A charge may not be cancelled under [section 198](#DLM386957) if the charge is a substitute for an existing charge that was given by the bankrupt more than 2 years before adjudication, except to the extent that—
+(2) A charge may not be cancelled under [section 198(1)](#DLM386957) if the charge is a substitute for an existing charge that was given by the bankrupt more than 6 months before adjudication, except to the extent that—
+
+- (a) the amount secured by the substituted charge is greater than the amount that was secured by the existing charge; or
+- (b) the value of the property subject to the substituted charge at the date of substitution was greater than the value of the property subject to the existing charge at that date.
+
+(3) A charge may not be cancelled under [section 198(2)](#DLM386957) if the charge is a substitute for an existing charge that was given by the bankrupt more than 2 years before adjudication, except to the extent that—
 
 - (a) the amount secured by the substituted charge is greater than the amount that was secured by the existing charge; or
 - (b) the value of the property subject to the substituted charge at the date of substitution was greater than the value of the property subject to the existing charge at that date.
 
 1967 No 54 [s 57(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 199(2): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 199(3): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM386959"></a>
 
@@ -2953,11 +3039,20 @@ A bankrupt who gives a charge within 6 months immediately before adjudication is
 
 #### 201 Charge for unpaid purchase price given after sale of property
 
-(1) This section applies if the bankrupt, after purchasing property, has within 2 years immediately before adjudication given the seller a charge over the property.
+(1) This section applies—
+
+- (a) if the bankrupt, after purchasing property, has within 2 years immediately before adjudication given the seller a charge over the property; and
+- (b) to the extent that [section 198](#DLM386957) would otherwise affect the charge.
 
 (2) [Section 198](#DLM386957) does not affect the charge to the extent that it secures unpaid purchase money, whether it is unpaid in relation to the property over which the charge is given or some other property, if the charge was given not more than 15 working days after the date of the sale of the property to the bankrupt.
 
 1967 No 54 [s 57(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(1): replaced, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM386961"></a>
 
@@ -2979,9 +3074,16 @@ A bankrupt who gives a charge within 6 months immediately before adjudication is
 
 #### 203 Charge agreed before specified period may not be cancelled
 
-A charge given by the bankrupt under an agreement to give the charge that was made before the period of 2 years immediately before adjudication may not be cancelled under [section 198](#DLM386957).
+A charge given by the bankrupt under an agreement to give the charge—
 
-1967 No 54 [s 57(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+- (a) may not be cancelled under [section 198(1)](#DLM386957) if the agreement to give the charge was made before the period of 6 months immediately before adjudication:
+- (b) may not be cancelled under [section 198(2)](#DLM386957) if the agreement to give the charge was made before the period of 2 years immediately before adjudication.
+
+<details><summary>Amendment history</summary>
+
+- Section 203: replaced, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 ### Insolvent gifts
 
@@ -7825,6 +7927,30 @@ On and from the commencement date, a reference in this Act, any other enactment,
 
 </details>
 
+<a id="LMS348787"></a>
+
+## Part 3 Provision relating to COVID-19 Response (Further Management Measures) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS348786"></a>
+
+#### 26 Application of changes to subpart 7 of Part 3 (Irregular transactions before adjudication)
+
+(1) The amendments made to [subpart 7](#DLM386946) of Part 3 of this Act by the [COVID-19 Response (Further Management Measures) Legislation Act 2020](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339325) apply only in respect of bankruptcies that commence on or after the date on which those amendments came into force.
+
+(2) [Subpart 7](#DLM386946) of Part 3 of this Act, as in force immediately before those amendments come into force, continues to apply in respect of bankruptcies that commenced before those amendments came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM387876"></a>
 
 ## Schedule 1 Assignee's general powers
@@ -8487,6 +8613,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 50–96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626), [98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705)
 
