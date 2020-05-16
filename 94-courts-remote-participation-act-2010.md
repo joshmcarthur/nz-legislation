@@ -9,9 +9,9 @@ assent: "2010-07-06"
 
 # Courts (Remote Participation) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 16 May 2020
 
 **Assent:** 6 July 2010
 
@@ -164,6 +164,31 @@ A judicial officer or Registrar must also consider, when he or she is required t
 - (a) be made in accordance with the criteria in [section 5](#DLM2600757); and
 - (b) take into account whether or not the parties consent to the use of AVL for the appearance of the participant.
 
+<a id="LMS350171"></a>
+
+#### 7A Use of audio links in civil proceedings
+
+(1) In any circumstances in which a judicial officer or a Registrar would otherwise have determined under [section 7](#DLM2600759) that AVL be used for the appearance of a participant in a civil proceeding, the judicial officer or Registrar may determine that AL be used instead of AVL if—
+
+- (a) the judicial officer or Registrar considers the criteria set out in [section 5](#DLM2600757) (which applies as if the reference to AVL were a reference to AL) in deciding whether the use of AL is appropriate in the circumstances; and
+- (b) the judicial officer or Registrar determines that it is not contrary to the interests of justice to use AL instead of AVL.
+
+(2) For the purposes of this section and [section 8A](#LMS350176), **audio link** or **AL**, in relation to a participant’s appearance at any proceeding, means facilities that enable audio communication between participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
+
+(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2021-12-19
+
+[Courts (Remote Participation) Act 2010](#DLM2600700)
+
+Section 7A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM2600760"></a>
 
 #### 8 Use of audio-visual links in criminal procedural or sentencing matters
@@ -191,6 +216,32 @@ A judicial officer or Registrar must also consider, when he or she is required t
 - Section 8 heading: amended, on 14 November 2018, by [section 108(1)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
 - Section 8(1A): inserted, on 14 November 2018, by [section 108(2)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
 - Section 8(3): amended, on 14 November 2018, by [section 108(3)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS350176"></a>
+
+#### 8A Use of audio links in criminal procedural matters
+
+(1) In any circumstances in which AVL must or may be used in accordance with [section 8](#DLM2600760) for the appearance of a participant in a criminal procedural matter, the judicial officer or Registrar may determine that AL be used instead of AVL if—
+
+- (a) the judicial officer or Registrar considers the criteria set out in [sections 5](#DLM2600757) and [6](#DLM2600758) (which apply as if the reference to AVL were a reference to AL) in deciding whether the use of AL is appropriate in the circumstances; and
+- (b) the defendant is not required to attend the hearing; and
+- (c) the judicial officer or Registrar determines that it is not contrary to the interests of justice to use AL instead of AVL.
+
+(2) To avoid doubt, a motion to determine whether AL is contrary to the interests of justice may be made by the participant or the judicial officer or Registrar (as the case may be).
+
+(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2021-12-19
+
+[Courts (Remote Participation) Act 2010](#DLM2600700)
+
+Section 8A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -322,6 +373,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 3](../2018/50-courts-matters-act-2018.md#LMS38671)
 
