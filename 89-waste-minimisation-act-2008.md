@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 16 May 2020
 
 **Assent:** 25 September 2008
 
@@ -814,6 +814,12 @@ The explanatory note of regulations made under [section 41(1)(e)](#DLM1154618) m
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2022-07-01
+
+[Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474555)
+
+These regulations deemed revoked on close of 30 June 2022 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -1093,6 +1099,28 @@ A territorial authority that provides a service that collects waste, or any pers
 - (b) then at intervals of not more than 10 years after the last review.
 
 (3) For the purposes of subsections (1) and (2), [sections 160](../2002/84-local-government-act-2002.md#DLM173414) and [160A](../2002/84-local-government-act-2002.md#DLM173416) of the Local Government Act 2002 apply, with all necessary modifications.
+
+<a id="LMS351276"></a>
+
+#### 58A Temporary bylaw review process as result of outbreak of COVID-19
+
+(1) Subsection (2) applies instead of [section 58(3)](#DLM1154635) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
+
+(2) For the purposes of [section 58(1) and (2)](#DLM1154635), [sections 160](../2002/84-local-government-act-2002.md#DLM173414) and [160B](../2002/84-local-government-act-2002.md#LMS350266) of the Local Government Act 2002 apply, with all necessary modifications.
+
+(3) This section is repealed on 1 July 2021.
+
+2021-07-01
+
+[Waste Minimisation Act 2008](#DLM999800)
+
+Section 58A is repealed on 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM1154636"></a>
 
@@ -1868,6 +1896,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
