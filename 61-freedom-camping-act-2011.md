@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 29 August 2011
 
@@ -276,6 +276,31 @@ Freedom camping is permitted in any local authority area unless it is restricted
 - (c) a report of any relevant determinations by the local authority under [section 11(2)](#DLM3742864) of this Act.
 
 (6) A bylaw that is not reviewed as required by this section, if not earlier revoked by the local authority concerned, is revoked on the day that is 2 years after the last date on which the bylaw should have been reviewed under this section.
+
+<a id="LMS351119"></a>
+
+#### 13A Bylaw revocation postponed as result of outbreak of COVID-19
+
+(1) Subsection (2) applies instead of [section 13(6)](#DLM3886707) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
+
+(2) A bylaw that is not reviewed as required by [section 13](#DLM3886707), and that is not earlier revoked by the local authority concerned, is revoked on the later of—
+
+- (a) the date that is 2 years after the last date on which the bylaw should have been reviewed under that section; and
+- (b) 30 June 2021.
+
+(3) This section is repealed on 1 July 2021.
+
+2021-07-01
+
+[Freedom Camping Act 2011](#DLM3742803)
+
+Repeal of section 13A
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM3886708"></a>
 
@@ -1249,6 +1274,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
