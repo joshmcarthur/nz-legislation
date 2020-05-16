@@ -9,11 +9,19 @@ assent: "2019-08-30"
 
 # Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/46/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/46/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 May 2020
 
 **Assent:** 30 August 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment and the Reserve Bank of New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,13 +35,19 @@ This Act is the Financial Markets (Derivatives Margin and Benchmarking) Reform A
 
 #### 2 Commencement
 
-(1) Part 1 comes into force on the day after the date of Royal assent.
+(1) [Part 1](#LMS158582) comes into force on the day after the date of Royal assent.
 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council.
 
 (3) One or more orders may be made under subsection (2) bringing different provisions into force on different dates.
 
-(4) Any provision that has not earlier been brought into force comes into force on the expiry of the 12-month period that starts on the date of Royal assent.
+(4) Any provision that has not earlier been brought into force comes into force on 30 August 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(4): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="LMS158582"></a>
 
@@ -657,11 +671,11 @@ Insert the Schedule 1AA set out in [Schedule 6](#LMS240290) of this Act as the f
 
 This Part amends the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (the **principal Act**).
 
-2020-08-30
+OIC LI 2020/314 2021-03-14
 
 [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
-If not earlier brought into force by OIC (See section 2(2), (3), (4)
+Remaining provisions brought into force
 
 <a id="LMS158594"></a>
 
@@ -971,11 +985,11 @@ In Schedule 4, [clause 20(2A)](../2013/69-financial-markets-conduct-act-2013.md#
 
 Amend the enactments specified in [Schedule 7](#LMS200831) as indicated in that schedule.
 
-2020-08-30
+OIC LI 2020/314 2021-03-14
 
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) [Financial Services Legislation Amendment Act 2019](8-financial-services-legislation-amendment-act-2019.md#DLM7386302)
 
-If not earlier brought into force by OIC (See section 2(2), (3), (4)
+Remaining provisions brought into force
 
 <a id="LMS158624"></a>
 
@@ -1133,20 +1147,20 @@ In [section 63(4)](8-financial-services-legislation-amendment-act-2019.md#DLM738
 
 > - (vi) acting as an administrator of a financial benchmark:
 
-**Legislative history**
+**Reprints notes**
 
-2019-02-19 Introduction (Bill 115–1)
+### 1 General
 
-2019-03-07 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-07-02 Reported from Finance and Expenditure Committee (Bill 115–2)
+### 2 Legal status
 
-2019-07-30 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-08-20 Committee of the whole House (Bill 115–3)
+### 3 Editorial and format changes
 
-2019-08-27 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-08-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment and the Reserve Bank of New Zealand.
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
