@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2019-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 28 April 1986
 
@@ -5895,6 +5895,122 @@ Trade Practices Act 1974 s 91(4) (Aust)
 
 </details>
 
+<a id="LMS348997"></a>
+
+#### 65AA Applications during epidemic period
+
+(1) In this section and [sections 65AB to 65AD](#LMS349003), **epidemic period** means a period—
+
+- (a) commencing on the day on which this section comes into force; and
+- (b) ending at the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+(2) A person who wishes to enter into a contract or arrangement, or arrive at an understanding, that the person considers would contain, or may contain, a cartel provision may, during the epidemic period, apply to the Commission for an authorisation to do so and the Commission may grant an authorisation for that person to enter into the contract or arrangement, or arrive at the understanding.
+
+(3) A person who wishes to give effect to a provision of a contract or arrangement or understanding that the person considers would contain, or may contain, a cartel provision, may, during the epidemic period, apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to give effect to the provision of the contract or arrangement or understanding.
+
+(4) Subject to the modifications set out in [sections 65AB](#LMS349003) and [65AC](#LMS349010),—
+
+- (a) an authorisation under subsection (2) is to be treated as if it were an authorisation under [section 58(1)](#DLM89031):
+- (b) an authorisation under subsection (3) is to be treated as if it were an authorisation under [section 58(2)](#DLM89031).
+
+<details><summary>Amendment history</summary>
+
+- Section 65AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS349003"></a>
+
+#### 65AB Modifications in relation to application under section 65AA
+
+(1) The modifications set out in this section apply in relation to an application for an authorisation under [section 65AA(2) or (3)](#LMS348997).
+
+(2) For the purposes of [section 59](#DLM89037), a contract that contains a cartel provision must be treated as if it were a contract to which [section 27](#DLM88263) applies.
+
+(3) [Section 61(6)](#DLM89045) must be treated as if it provides that the Commission shall not make a determination granting an authorisation pursuant to an application under [section 65AA(2) or (3)](#LMS348997) unless it is satisfied that—
+
+- (a) the entering into of the contract or arrangement or the arriving at the understanding; or
+- (b) the giving effect to the cartel provision of the contract, arrangement, or understanding,—
+
+as the case may be, to which the application relates, will in all the circumstances result, or be likely to result, in such a benefit to the public that—
+
+- (c) the entering into of the contract or arrangement or the arriving at the understanding should be permitted; or
+- (d) the giving effect to the cartel provision should be permitted.
+
+(4) For the purpose of subsection (3), it is not necessary for the Commission to determine whether a particular provision is in fact a cartel provision, providing there are reasonable grounds for believing it might be.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AB: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS349010"></a>
+
+#### 65AC Modifications in relation to certain applications made during epidemic period
+
+(1) The modifications set out in this section apply in relation to—
+
+- (a) an application for authorisation under [section 58(1) or (2)](#DLM89031) made during the epidemic period; or
+- (b) an application for an authorisation under [section 65AA(2) or (3)](#LMS348997).
+
+(2) Despite [section 60(1)](#DLM89044), the Commission may, in its discretion, waive all or part of any fee payable for the application.
+
+(3) Despite [section 61(5)](#DLM89045), the Commission may, in its discretion, determine the application without complying with [section 62](#DLM89050).
+
+<details><summary>Amendment history</summary>
+
+- Section 65AC: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS349016"></a>
+
+#### 65AD Provisional authorisations for certain applications made during epidemic period
+
+(1) This section applies if the Commission receives an application under [section 58(1) or (2)](#DLM89031) or [65AA(2) or (3)](#LMS348997) during the epidemic period.
+
+(2) The Commission may make a determination in writing granting a provisional authorisation for an application under [section 58(1) or (2)](#DLM89031) or [65AA(2) or (3)](#LMS348997) if the Commission considers it is appropriate to do so—
+
+- (a) for the purpose of enabling due consideration to be given to the application; or
+- (b) for any other reason.
+
+(3) The Commission is not required to comply with [section 61(5) to (6A)](#DLM89045) before granting a provisional authorisation.
+
+(4) For the purposes of this section, a reference in any of [sections 58A](#DLM89033), [58B](#DLM89035), [59(1)(a) and (2)(a)](#DLM89037), [59A](#DLM89040), [59B](#DLM89042), [61(2)](#DLM89045), [65](#DLM89056), [92](#DLM89905), [100](#DLM89944), [104](#DLM89955), [105](#DLM89957), or [106(10)](#DLM89961) to an authorisation must be treated as if it is a reference to a provisional authorisation.
+
+(5) A provisional authorisation remains in force until—
+
+- (a) the applicant withdraws its application for an authorisation; or
+- (b) the Commission revokes the provisional authorisation under [section 65](#DLM89056); or
+- (c) the Commission declines or grants the application for an authorisation under [section 58(1) or (2)](#DLM89031) or [65AA(2) or (3)](#LMS348997).
+
+(6) Subsection (5) does not limit the Commission’s ability to grant a provisional authorisation for such period as the Commission sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AD: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS349038"></a>
+
+#### 65AE Repeal of sections 65AA to 65AE
+
+This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-12-25
+
+[Commerce Act 1986](#DLM87622)
+
+Sections 65AA to 65AE are repealed six month after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (25 June 2020, UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006))
+
+<details><summary>Amendment history</summary>
+
+- Section 65AE: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM7415570"></a>
 
 #### 65A Commission may give clearances relating to cartel provisions
@@ -8577,6 +8693,31 @@ Former [sections 74A to 74C](#DLM89406) remain in force for the purposes of allo
 - (a) must determine the appeal under [section 93](#DLM89908); and
 - (b) despite [section 94](#DLM89910), must not refer any matter relating to the appeal back to the Commissioners to reconsider.
 
+<a id="LMS349109"></a>
+
+## Part 3 Provision relating to COVID-19 Response (Further Management Measures) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS349297"></a>
+
+#### 12 Application of provisions after repeal
+
+For the purposes of an application that is made during the epidemic period, [sections 65AA to 65AD](#LMS348997) continue to apply as if they remained in force, despite their repeal by [section 65AE](#LMS349038), to the application including in relation to—
+
+- (a) any authorisation or provisional authorisation granted on the application:
+- (b) any appeal in relation to a determination of the Commission on the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM90400"></a>
 
 ## Schedule 1 Classes of merger or takeover proposals requiring prior clearance or authorisation by the Commission
@@ -8973,6 +9114,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 [Commerce Amendment Act 2018](../2018/42-commerce-amendment-act-2018.md#LMS25494) (2018 No 42)
 
