@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 1 December 1982
 
@@ -2097,6 +2097,24 @@ or of his own volition in respect of any particular registered society or branch
 
 </details>
 
+<a id="LMS349001"></a>
+
+#### 90A COVID-19 business debt hibernation may apply
+
+(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a society under clause 3 of that schedule.
+
+(2) This section is repealed on the close of 31 May 2022.
+
+2022-06-01
+
+[Friendly Societies and Credit Unions Act 1982](#DLM59731)
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM60268"></a>
 
 #### 90A Transitional provisions applying to liquidation of societies
@@ -3726,6 +3744,24 @@ Credit Unions Act 1979 s 18 (UK)
 
 </details>
 
+<a id="LMS349008"></a>
+
+#### 138A COVID-19 business debt hibernation may apply
+
+(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a credit union under clause 3 of that schedule.
+
+(2) This section is repealed on the close of 31 May 2022.
+
+2022-06-01
+
+[Friendly Societies and Credit Unions Act 1982](#DLM59731)
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM60877"></a>
 
 #### 138A Transitional provisions applying to liquidation of credit unions
@@ -5227,6 +5263,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
