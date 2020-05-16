@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 1 November 2007
 
@@ -75649,7 +75649,7 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 **Terms used in this section**
 
-(1) This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
+(1) This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
 
 - (a) the **offset years**, which refers to the period of 2 years that is affected by the election and begins with either the 2018–19 or the 2019–20 income year:
 - (b) the **taxable income year**, which refers to the first of the offset years:
@@ -75667,7 +75667,7 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 - (a) in the absence of an election under this section, the person would have an amount of taxable income remaining in the taxable income year after subtracting the total amount of charitable donations for which the person has a tax credit for the taxable year under [subpart LD](#DLM1518015) (Tax credits for gifts and donations); and
 - (b) in the absence of an election under this section, the person would have a net loss in the net loss year; and
-- (c) the person is not a qualifying individual, as defined in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
+- (c) the person is not a qualifying individual, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
 - (d) when the person is a company, the person meets the requirements relating to continuity of ownership given by [section IA 5](#DLM1517695) or [IP 3](#DLM1517785) (which give the requirements for companies to carry forward loss balances) during the offset ownership period.
 
 **Who may make election under this section: rule for member of wholly-owned group**
@@ -75719,7 +75719,7 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 - (a) the amount of available tax loss that exceeds the person’s initial taxable income is a tax loss for the taxable income year for the purposes of [section IC 1](#DLM1517717) (Company A making tax loss available to company B):
 - (b) the commonality period referred to in [section IC 6](#DLM1517732) (Common ownership for period) is the period consisting of the offset years:
-- (c) the requirements in [section IP 4(2)(d) and (4)](#DLM1517790) and [section IP 5](#DLM1517792) (which relate to breaches of continuity or commonality requirements) are not applied:
+- (c) the requirements in [section IP 4(4)](#DLM1517790) and [section IP 5](#DLM1517792) (which relate to breaches of continuity or commonality requirements) are not applied:
 - (d) the requirements in [section IP 4(2)(a), (ab), and (c)](#DLM1517790) (Breach in income year in which tax loss component arises) are replaced by the requirements given by subsection (9).
 
 **Replacement requirements in applying section IP 4(2)**
@@ -75745,11 +75745,15 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 (12) If the offset ownership period for a company includes a part, but not all, of an income year, the company must provide to the Commissioner adequate financial statements for the relevant part of the income year complying with the requirements of [sections IP 3(2) and (4)](#DLM1517785) (Continuity breach: tax loss components of companies carried forward) and [IP 6](#DLM1517795).
 
-assessment, available tax loss, Commissioner, company, continuity period, deduction, group of companies, ICA company, imputation credit account, income, income tax liability, income year, multi-rate PIE, net income, net loss, non-refundable tax credit, qualifying individualreturn of income, tax loss, tax returntax year, taxable income, wholly-owned group of companies
+assessment, available tax loss, Commissioner, company, continuity period, deduction, group of companies, ICA company, imputation credit account, income, income tax liability, income year, multi-rate PIE, net income, net loss, non-refundable tax credit, return of income, tax loss, tax returntax year, taxable income, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section IZ 8: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 11(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) (and see [section 11(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IZ 8(1): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(2)(c): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(8)(c): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8 list of defined terms **qualifying individual**: repealed (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -81287,6 +81291,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 - (h) a grant for the payment of expenses relating to medical treatment or a funeral:
 - (i) a payment under an insurance contract, other than a payment for a loss of income:
 - (j) compensation for a loss other than a loss of income:
+- (jb) a loan made under the small business cashflow scheme:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (kc) a payment under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
@@ -81304,7 +81309,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 
 (3) If, in the absence of this subsection, the total value of payments that would be included under subsection (1) in the family scheme income for the year of the person and the person's spouse, civil union partner, or de facto partner is less than or equal to $5,000, then the payments paid or provided to the person are not included in the person's family scheme income for the income year.
 
-assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority, trustee
+assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority, small business cashflow scheme, trustee
 
 <details><summary>Amendment history</summary>
 
@@ -81316,6 +81321,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(bf): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 137(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736143) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 13(2)(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by [section 210(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391800) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section MB 13(2)(jb): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)(kc): inserted, on 1 July 2019, by [section 70](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175805) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -81324,6 +81330,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(o): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section MB 13 list of defined terms **small business cashflow scheme**: inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13 list of defined terms **trustee**: inserted, on 1 April 2015, by [section 137(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736143) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -106724,6 +106731,7 @@ In this Act, unless the context requires otherwise,—
 - (b) payable under a hire purchase agreement, the definition of which applies, for this purpose, as if it did not contain paragraph (g); or
 - (c) exempt income under [section CW 8](#DLM1513142) (Money lent to government of New Zealand); or
 - (d) payable under a specified lease or a finance lease; or
+- (db) payable in relation to a loan made under the small business cashflow scheme; or
 - (e) payable for bonus bonds or Post Office bonus bonds (as each of those terms is defined in [section 2](../1987/114-post-office-bank-act-1987.md#DLM118764) of the Post Office Bank Act 1987); or
 - (f) payable on an overpaid levy under [section 173](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Accident Compensation Act 2001; or
 - (g) payable by the Commissioner under [section 84](../2006/40-kiwisaver-act-2006.md#DLM379063) of the KiwiSaver Act 2006
@@ -110171,7 +110179,7 @@ In this Act, unless the context requires otherwise,—
 
 **slice rule** means the rule set out in [section CD 23(3)](#DLM1512614) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
-**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established and administered by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
 
 **small-business person** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of [subpart RC](#DLM1519798) (Provisional tax)
 
@@ -111231,6 +111239,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exempt ESS**: inserted, on 29 March 2018, by [section 243(28)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (c): amended, on 1 April 2020, by [section 243(29)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **exempt interest** paragraph (db): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **exemption certificate**: repealed, on 1 April 2019, by [section 243(30)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -112058,6 +112067,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **small business cashflow scheme**: inserted, on 30 April 2020, by [section 15(12)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **small business cashflow scheme**: amended (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **small passenger service vehicle**: inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **social assistance payment**: amended, on 1 July 2018, by [section 23(24)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -134848,6 +134858,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [Part 1](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340974)
 
