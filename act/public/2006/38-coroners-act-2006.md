@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 16 May 2020
 
 **Assent:** 29 August 2006
 
@@ -665,6 +665,31 @@ A coroner is not required to view any body.
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 21 July 2016, by [section 16](../2016/29-coroners-amendment-act-2016.md#DLM6549814) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="LMS350130"></a>
+
+#### 21B Preliminary inspection must include taking of swabs in certain circumstances relating to COVID-19
+
+(1) This section—
+
+- (a) applies on and from the day on which this section comes into force; and
+- (b) ceases to apply immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+(2) If this section applies, a preliminary inspection of a body performed under [section 21A](#DLM6907518) must also include the taking and testing of nasopharyngeal and oropharyngeal swabs in any case where the deceased is suspected to have had COVID-19 at the time of death.
+
+(3) This section is repealed immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2021-01-22
+
+[Coroners Act 2006](#DLM377056)
+
+Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked (currently 23 December 2020 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) - see Explanatory note when notice now expires on 23 December 2020 or is revoked earlier \[new section inserted by COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13)\]
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -3784,6 +3809,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 [Coroners (Access to Body of Dead Person) Amendment Act 2018](../2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md#LMS22769) (2018 No 60)
 
