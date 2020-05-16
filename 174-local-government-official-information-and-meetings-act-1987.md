@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 17 July 1987
 
@@ -137,6 +137,38 @@ and, in both cases, includes—
 - Section 2(4): substituted, on 1 July 1993, by [section 2(3)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(5): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(6): replaced, on 26 March 2015, by [section 4](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403820) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+
+</details>
+
+<a id="LMS351249"></a>
+
+#### 2A Temporary definition of publicly notified as result of outbreak of COVID-19
+
+(1) This section provides a temporary definition of publicly notified, which applies (instead of the definition in [section 2(1)](#DLM122247)) as a result of the outbreak of COVID-19.
+
+(2) In this Act, unless the context otherwise requires, **publicly notified** means made known by means of a notice that—
+
+- (a) is made publicly available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
+- (b) is published in at least—
+  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
+  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district.
+
+(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
+
+- (a) the cost of publication; and
+- (b) the reduced effectiveness of publication.
+
+(4) This section is repealed on 1 November 2020.
+
+2020-11-01
+
+[Local Government Official Information and Meetings Act 1987](#DLM122241)
+
+Section 2A is repealed on 1 November 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -1290,11 +1322,11 @@ The only provisions of this Part that apply to the following local authorities a
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-06-25
+2020-09-24
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1325,11 +1357,11 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-06-25
+2020-09-24
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1437,11 +1469,11 @@ and shall be dealt with by that local authority accordingly.
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-06-25
+2020-09-24
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires on 25 June 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -2040,6 +2072,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327138)
 
