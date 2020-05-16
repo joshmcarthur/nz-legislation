@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 16 May 2020
 
 **Assent:** 13 August 1996
 
@@ -3941,12 +3941,21 @@ then each of person A and person B commits an offence and is liable to the penal
 
 (1) If the total amount of deemed values owed by any commercial fisher exceeds $1,000 and has not been satisfied within the time limit specified in [section 76(5)](#DLM396546), the current fishing permit of the commercial fisher and any person included with the commercial fisher under subsection (5), and any permit subsequently issued to the commercial fisher or included person, are, on the expiration of that time limit, to be treated as being suspended until the total amount of all outstanding deemed values owed by the commercial fisher is $1,000 or less.
 
+(1A) However, the chief executive may cease the suspension if—
+
+- (a) the total amount of deemed values owed by the commercial fisher includes an amount demanded under [section 76](#DLM396546) during the period that begins on 20 April 2020 and ends on 30 September 2021; and
+- (b) the chief executive and the commercial fisher enter into an agreement (a **repayment agreement**) for repayment of the total amount owed within a new specified time limit.
+
+(1B) For the purpose of subsection (1), any amount for which there is a repayment agreement does not count towards the total amount of deemed values owed by a commercial fisher, unless there has been a failure to pay the amount within the time limit specified in the agreement.
+
 (2) The chief executive must—
 
 - (a) notify every suspension or cessation of suspension of a fishing permit under subsection (1) to the commercial fisher concerned and any included person of whom the chief executive is aware; and
 - (b) record on the Permit Register details of any suspension or cessation of suspension of a fishing permit under subsection (1);—
 
 but any delay or failure to give that notification or make that record does not affect the suspension or cessation.
+
+(2A) Subsection (2) also applies to the cessation of suspension of a fishing permit under subsection (1A).
 
 (3) A fishing permit suspended under this section does not authorise any person to take any fish, aquatic life, or seaweed under the authority of that permit, but all other provisions of this Act continue to apply as if the fishing permit had not been suspended.
 
@@ -3969,12 +3978,24 @@ but any delay or failure to give that notification or make that record does not 
 - (b) Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
 - (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
+(7) Subsections (1A), (1B), and (2A) and this subsection are repealed on 1 October 2021.
+
+2021-10-01
+
+[Fisheries Act 1996](#DLM394191)
+
+Repeal of subsections (1A), (1B), (2A), and (7)
+
 <details><summary>Amendment history</summary>
 
 - Section 79: substituted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79(1A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79(1B): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79(2A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 79(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(6)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)(b): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(7): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -4011,6 +4032,8 @@ but any delay or failure to give that notification or make that record does not 
 
 (7) A suspension of a fishing permit under subsection (1) ceases to be of effect once the total amount of all outstanding deemed values owed by the person who incurred the deemed value liability referred to in [section 79(1)](#DLM396575) is $1,000 or less.
 
+(7A) A suspension of a fishing permit under subsection (1) also ceases to be of effect if the chief executive ceases suspension of person A’s licence under [section 79(1A)](#DLM396575).
+
 (8) If—
 
 - (a) a person (**person B**) is, in respect of commercial fishing, in substance the same person as a person (**person A**) whose fishing permit is suspended under [section 79(1)](#DLM396575); and
@@ -4020,9 +4043,19 @@ then each of person A and person B commits an offence and is liable to the penal
 
 (9) If a person (**person B**) knowingly allows another person (**person A**) to conduct commercial fishing under person B's permit for the purpose of assisting person A to fish despite the suspension of person A's permit under [section 79(1)](#DLM396575), and person A does so, then each of person A and person B commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820).
 
+(10) Subsection (7A) and this subsection are repealed on 1 October 2021.
+
+2021-10-01
+
+[Fisheries Act 1996](#DLM394191)
+
+Repeal of subsections (7A), and (10)
+
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79A(7A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79A(10): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -14581,6 +14614,30 @@ made or done before the commencement of the section is deemed to be of no effect
 
 This Act continues to apply, as if [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803) of the Statutes Amendment Act 2016 were not in force, to a notice made under [section 186A](#DLM397974) or [186B](#DLM397977) before the commencement of that Act.
 
+<a id="LMS350355"></a>
+
+### Part 2 Provision relating to COVID-19 Response (Further Management Measures) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350356"></a>
+
+#### 2 Continuation of certain amendments to section 79 while repayment agreements remain in effect
+
+(1) This clause applies if any amount for which there is a repayment agreement under [section 79(1A)(b)](#DLM396575) has not been paid by 1 October 2021.
+
+(2) For the purpose of [section 79(1)](#DLM396575), and until the amount is paid, the amount does not count towards the total amount of deemed values owed by a commercial fisher, unless there has been a failure to pay the amount within the time limit specified in the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM401101"></a>
 
 ## Schedule 1A Agreement for the implementation of the provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks
@@ -18962,6 +19019,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 [Fisheries (Schedule 5A—Rock Lobster) Order 2020](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319953) (LI 2020/37)
 
