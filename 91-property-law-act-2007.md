@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 4 October 2007
 
@@ -2450,6 +2450,114 @@ Any rule of law entitling a mortgagee to foreclose the equity of redemption in m
 
 1952 No 51 [s 92(1A), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<a id="LMS350383"></a>
+
+#### 120A COVID-19 outbreak extension of remedial period: application
+
+**Mortgages to which sections 120B to 120E apply**
+
+(1) [Sections 120B to 120E](#LMS350384) apply to a mortgage in operation in the COVID-19 period (even if it came into operation, was varied, or both, before or in that period) if—
+
+- (a) [section 119(1)](#DLM969290) applies to the mortgage under [sections 75 to 78](#DLM969233), [125](#DLM969296), and [126](#DLM969297); and
+- (b) the current mortgagor has been in default in that period.
+
+**Definitions**
+
+(2) In this section and [sections 120B to 120E](#LMS350384),—
+
+**COVID-19 period** means all or any of the period that—
+
+- (a) starts on 1 April 2020; and
+- (b) ends at the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked
+
+**enforcement action**, for a mortgage, if the current mortgagor has been in default, includes taking 1 or both of the following actions:
+
+- (a) exercising a power specified in [section 119(2)](#DLM969290):
+- (b) seeking payment of amounts secured by the mortgage and payable by any person under an acceleration clause
+
+**remedial period** means the period (under [section 120(1)(c)](#DLM969291), and as extended by [sections 120B and 120C](#LMS350384)) within which the current mortgagor must remedy the default or cause it to be remedied.
+
+<details><summary>Amendment history</summary>
+
+- Section 120A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350384"></a>
+
+#### 120B COVID-19 outbreak extension of remedial period: extension
+
+(1) This section applies to enforcement action taken for reasons that are or include that the current mortgagor has been in default in the COVID-19 period.
+
+(2) For the purposes of that enforcement action, “20 working days” in [section 120(1)(c)](#DLM969291) must be read as “40 working days”.
+
+<details><summary>Amendment history</summary>
+
+- Section 120B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350385"></a>
+
+#### 120C COVID-19 outbreak extension of remedial period: notices
+
+(1) This section applies to a notice under [section 119](#DLM969290)—
+
+- (a) served on or after 1 April 2020 and before the commencement of this section; and
+- (b) based on the remedial period being less than 40 working days; and
+- (c) whether or not the remedial period for the notice as served ended before the commencement of this section.
+
+(2) The notice must be taken to be based on the remedial period being 40 working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 120C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350386"></a>
+
+#### 120D COVID-19 outbreak extension of remedial period: enforcement
+
+(1) Enforcement action must be taken not to comply with [section 119(1)](#DLM969290) if that enforcement action is—
+
+- (a) taken before the commencement of this section; and
+- (b) inconsistent with [sections 120B and 120C](#LMS350384).
+
+(2) However, nothing in this section affects—
+
+- (a) [section 184](#DLM969367) (which provides protection to a person who purchases mortgaged property from a mortgagee or receiver); and
+- (b) [section 51](../2017/30-land-transfer-act-2017.md#DLM6731181) of the Land Transfer Act 2017 (which provides, in the case of a transfer of an estate or interest in land, for title by registration except as provided for by that section); and
+- (c) any other enactment or law that protects, or protects a person claiming through, a person who acquires property for valuable consideration and in good faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 120D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350387"></a>
+
+#### 120E COVID-19 outbreak extension of remedial period: proceedings
+
+(1) This section applies to a proceeding—
+
+- (a) in or before a court or tribunal, or before a person acting judicially; and
+- (b) about, or about matters that include, a mortgage to which this section applies under [section 120A(1)](#LMS350383).
+
+(2) In particular, this section applies even if the proceeding—
+
+- (a) commenced before the commencement of this section; and
+- (b) is not finally determined (at first instance, or on any appeal) on the commencement of this section.
+
+(3) Any relief granted in the proceeding (for example, any leave granted by a court to exercise a power specified in [section 119(2)](#DLM969290)) must be not inconsistent with [sections 120B to 120D](#LMS350384).
+
+<details><summary>Amendment history</summary>
+
+- Section 120E: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM969292"></a>
 
 #### 121 Copy of notice under section 119 must be served on former mortgagor, covenantor, subsequent mortgagee, and caveator
@@ -2599,6 +2707,114 @@ A term has no effect if it—
   - (iv) more than 1 of those things will occur.
 
 (2) A notice required by [section 128(1)](#DLM969299) may specify that the action required to remedy the default includes the payment (whether to the mortgagee or receiver) of a specified amount, being the reasonable costs and disbursements (whether of the mortgagee or receiver) in preparing and serving the notice.
+
+<a id="LMS350405"></a>
+
+#### 129A COVID-19 outbreak extension of remedial period: application
+
+**Mortgages to which sections 129B to 129E apply**
+
+(1) [Sections 129B to 129E](#LMS350411) apply to a mortgage in operation in the COVID-19 period (even if it came into operation, was varied, or both, before or in that period) if—
+
+- (a) [section 128(1)](#DLM969299) applies to the mortgage under [sections 75 to 78](#DLM969233), [135](#DLM969306), and [136](#DLM969307); and
+- (b) the current mortgagor has been in default in that period.
+
+**Definitions**
+
+(2) In this section and [sections 129B to 129E](#LMS350411),—
+
+**COVID-19 period** means all or any of the period that—
+
+- (a) starts on 1 April 2020; and
+- (b) ends at the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked
+
+**enforcement action**, for a mortgage, if the current mortgagor has been in default, includes taking 1 or both of the following actions:
+
+- (a) exercising a power to sell the mortgaged goods:
+- (b) seeking payment of amounts secured by the mortgage and payable by any person under an acceleration clause
+
+**remedial period** means the period (under [section 129(1)(c)](#DLM969300), and as extended by [sections 129B and 129C](#LMS350411)) within which the current mortgagor must remedy the default or cause it to be remedied.
+
+<details><summary>Amendment history</summary>
+
+- Section 129A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350411"></a>
+
+#### 129B COVID-19 outbreak extension of remedial period: extension
+
+(1) This section applies to enforcement action taken for reasons that are or include that the current mortgagor has been in default in the COVID-19 period.
+
+(2) For the purposes of that enforcement action, “10 working days” in [section 129(1)(c)](#DLM969300) must be read as “30 working days”.
+
+<details><summary>Amendment history</summary>
+
+- Section 129B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350412"></a>
+
+#### 129C COVID-19 outbreak extension of remedial period: notices
+
+(1) This section applies to a notice under [section 128(1)](#DLM969299)—
+
+- (a) served on or after 1 April 2020 and before the commencement of this section; and
+- (b) based on the remedial period being less than 30 working days; and
+- (c) whether or not the remedial period for the notice as served ended before the commencement of this section.
+
+(2) The notice must be taken to be based on the remedial period being 30 working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 129C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350413"></a>
+
+#### 129D COVID-19 outbreak extension of remedial period: enforcement
+
+(1) Enforcement action must be taken not to comply with [section 128(1)](#DLM969299) if that enforcement action is—
+
+- (a) taken before the commencement of this section; and
+- (b) inconsistent with [sections 129B and 129C](#LMS350411).
+
+(2) However, nothing in this section affects—
+
+- (a) [section 184](#DLM969367) (which provides protection to a person who purchases mortgaged property from a mortgagee or receiver); and
+- (b) [section 124](../1999/126-personal-property-securities-act-1999.md#DLM47120) of the Personal Property Securities Act 1999 (which provides, in the case of transfer of collateral sold by a secured party, for a purchaser to acquire good title to goods); and
+- (c) any other enactment or law that protects, or protects a person claiming through, a person who acquires property for valuable consideration and in good faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 129D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350414"></a>
+
+#### 129E COVID-19 outbreak extension of remedial period: proceedings
+
+(1) This section applies to a proceeding—
+
+- (a) in or before a court or tribunal, or before a person acting judicially; and
+- (b) about, or about matters that include, a mortgage to which this section applies under [section 129A(1)](#LMS350405).
+
+(2) In particular, this section applies even if the proceeding—
+
+- (a) commenced before the commencement of this section; and
+- (b) is not finally determined (at first instance, or on any appeal) on the commencement of this section.
+
+(3) Any relief granted in the proceeding (for example, any leave granted by a court to exercise any power to sell the mortgaged goods) must be not inconsistent with [sections 129B to 129D](#LMS350411).
+
+<details><summary>Amendment history</summary>
+
+- Section 129E: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM969301"></a>
 
@@ -4682,6 +4898,121 @@ Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 2](https://github.com/joshmcarthu
 (4) The period for remedying the breach specified under subsection (3)(c) may run concurrently with the period specified in subsection (1)(a) in which the rent must be in arrears before the lessor may exercise any right to cancel the lease.
 
 Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) (UK); 1952 No 51 [s 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<a id="LMS350450"></a>
+
+#### 245A COVID-19 outbreak extension of applicable periods: application
+
+**Leases to which sections 245B to 245E apply**
+
+(1) [Sections 245B to 245E](#LMS350456) apply to a lease in operation in the COVID-19 period (even if it came into operation, was varied, or both, before or in that period) if—
+
+- (a) [section 245](#DLM969452) applies to the lease under [section 206](#DLM969395); and
+- (b) the rent has been in arrears in that period.
+
+**Definitions**
+
+(2) In this section and [sections 245B to 245E](#LMS350456),—
+
+**applicable periods** means the following periods (as extended by [sections 245B and 245C](#LMS350456)):
+
+- (a) the arrears period in [section 245(1)(a)](#DLM969452):
+- (b) the notice period in [section 245(3)(c)](#DLM969452)
+
+**COVID-19 period** means all or any of the period that—
+
+- (a) starts on 1 April 2020; and
+- (b) ends at the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked
+
+**enforcement action**, for a lease, if the rent has been in arrears, includes taking all or any of the following actions:
+
+- (a) exercising a right to cancel the lease because of a breach of the covenant to pay rent under the lease:
+- (b) applying to a court for an order for possession of the land:
+- (c) re-entering the land peaceably (and without committing forcible entry under [section 91](../1961/43-crimes-act-1961.md#DLM328569) of the Crimes Act 1961).
+
+<details><summary>Amendment history</summary>
+
+- Section 245A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350456"></a>
+
+#### 245B COVID-19 outbreak extension of applicable periods: extensions
+
+(1) This section applies to enforcement action taken for reasons that are or include a breach of the covenant to pay rent under the lease because the rent has been in arrears in the COVID-19 period.
+
+(2) For the purposes of that enforcement action,—
+
+- (a) “10 working days” in [section 245(1)(a)](#DLM969452) must be read as “30 working days”; and
+- (b) “10 working days” in [section 245(3)(c)](#DLM969452) must be read as “30 working days”.
+
+<details><summary>Amendment history</summary>
+
+- Section 245B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350457"></a>
+
+#### 245C COVID-19 outbreak extension of applicable periods: notices
+
+(1) This section applies to a notice under [section 245(1)(b) or (2)](#DLM969452)—
+
+- (a) served on or after 1 April 2020 and before the commencement of this section; and
+- (b) based on the arrears period in [section 245(1)(a)](#DLM969452), the notice period in section 245(3)(c), or both, being a period of less than 30 working days; and
+- (c) whether or not 1 or both of those applicable periods for the notice as served ended before the commencement of this section.
+
+(2) The notice must be taken to be based on the arrears period in [section 245(1)(a)](#DLM969452), the notice period in section 245(3)(c), or both, being a period of 30 working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 245C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350458"></a>
+
+#### 245D COVID-19 outbreak extension of applicable periods: enforcement
+
+(1) Enforcement action must be taken not to comply with [sections 244](#DLM969451) and [245](#DLM969452) if that enforcement action is—
+
+- (a) taken before the commencement of this section; and
+- (b) inconsistent with [sections 245B and 245C](#LMS350456).
+
+(2) However, nothing in this section affects—
+
+- (a) [section 184](#DLM969367) (which provides protection to a person who purchases mortgaged property from a mortgagee or receiver); and
+- (b) [section 51](../2017/30-land-transfer-act-2017.md#DLM6731181) of the Land Transfer Act 2017 (which provides, in the case of a transfer of an estate or interest in land, for title by registration except as provided for by that section); and
+- (c) any other enactment or law that protects, or protects a person claiming through, a person who acquires property for valuable consideration and in good faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 245D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350459"></a>
+
+#### 245E COVID-19 outbreak extension of applicable periods: proceedings
+
+(1) This section applies to a proceeding—
+
+- (a) in or before a court or tribunal, or before a person acting judicially; and
+- (b) about, or about matters that include, a lease to which this section applies under [section 245A(1)](#LMS350450).
+
+(2) In particular, this section applies even if the proceeding—
+
+- (a) commenced before the commencement of this section; and
+- (b) is not finally determined (at first instance, or on any appeal) on the commencement of this section.
+
+(3) Any relief granted in the proceeding (for example, on an application made under [section 244(1)(a)](#DLM969451) for an order for possession of the land, or otherwise in exercise of the powers conferred by [sections 253 to 264](#DLM969460)) must be not inconsistent with [sections 245B to 245D](#LMS350456).
+
+<details><summary>Amendment history</summary>
+
+- Section 245E: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM969453"></a>
 
@@ -9305,6 +9636,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
