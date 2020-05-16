@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 29 May 2001
 
@@ -283,6 +283,36 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **voting method** paragraph (d): amended, on 9 April 2019, by [section 4](../2019/7-local-electoral-matters-act-2019.md#LMS31181) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 5(1) **ward**: added, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+</details>
+
+<a id="LMS350011"></a>
+
+#### 5AA Temporary definition of public notice as result of outbreak of COVID-19
+
+(1) This section provides a temporary definition of public notice, which applies as a result of the outbreak of COVID-19.
+
+(2) In this Act, unless the context otherwise requires, **public notice** means a notice that—
+
+- (a) is made available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
+- (b) is published in 1 or more newspapers circulating in the region or district of the relevant local authority.
+
+(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
+
+- (a) the cost of publication; and
+- (b) the reduced effectiveness of publication.
+
+(4) This section is repealed on 1 November 2020.
+
+2020-11-01
+
+[Local Electoral Act 2001](#DLM93300)
+
+Repeal of section 5AA
+
+<details><summary>Amendment history</summary>
+
+- Section 5AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -3190,6 +3220,82 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 </details>
 
+<a id="LMS350017"></a>
+
+#### 73AB Adjournment of electoral processes and conduct of polls while epidemic notice in force for COVID-19
+
+(1) The Governor-General may, by Order in Council, in the period during which the Epidemic Preparedness (COVID-19) Notice 2020 is in force, specify a later date for 1 or more of the following in respect of an election to fill an extraordinary vacancy:
+
+- (a) the date by which, or dates during which, a certain qualification entitles an elector to be included on the electoral roll:
+- (b) the nomination day:
+- (c) the voting period:
+- (d) the polling day:
+- (e) the date by which anything else may or must be done under this Act or regulations made under this Act.
+
+(2) The Governor-General may, by Order in Council, in the period during which the Epidemic Preparedness (COVID-19) Notice 2020 is in force, specify a later date for 1 or more of the following in respect of a poll:
+
+- (a) the date by which, or dates during which, a certain qualification entitles an elector to be included on the electoral roll:
+- (b) the voting period:
+- (c) the polling day:
+- (d) the date by which anything else may or must be done under this Act or regulations made under this Act.
+
+(3) A date specified by an order—
+
+- (a) may be outside the period during which the Epidemic Preparedness (COVID-19) Notice 2020 is in force; but
+- (b) must be no more than 6 weeks after the date that would otherwise have applied.
+
+(4) A date may be specified by an order only if the order commences on or before the date that would otherwise have applied.
+
+(5) One or more further orders may be made under this section specifying a later date for a matter that has been the subject of an earlier order.
+
+(6) An order must be made on the recommendation of the Minister.
+
+(7) Before recommending the making of an order, the Minister—
+
+- (a) must be satisfied, on reasonable grounds, that it is necessary to ensure that the adverse effects of COVID-19, or measures related to COVID-19 such as restrictions on the movement of electors, do not deny electors a reasonable opportunity to cast a valid vote in the election or poll, or to nominate a candidate or accept nomination as a candidate for the election; and
+- (b) must have consulted every local authority and electoral officer that will be affected.
+
+(8) On commencement of an order,—
+
+- (a) a date specified in the order has effect in relation to—
+  - (i) the election of members of the 1 or more local authorities, local boards, and community boards to which the order applies; or
+  - (ii) the poll to which the order applies; and
+- (b) this Act and any regulations made under it apply to the election or poll with any necessary modifications.
+
+(9) The relevant electoral officer must, as soon as practicable, give public notice of every change of date made by an order under this section and may give any other notice they consider desirable.
+
+(10) In subsections (3)(b) and (4), **the date that would otherwise have applied**, for a further order relating to a matter that has been the subject of an earlier order, means the date that was specified in that earlier order.
+
+2001 No 35 [s 73A](#DLM5315315)
+
+<details><summary>Amendment history</summary>
+
+- Section 73AB: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350024"></a>
+
+#### 73AC Repeal and revocation
+
+(1) [Section 73AB](#LMS350017) and this section are repealed and any orders made under section 73AB are revoked when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+(2) Those repeals and the revocation of an order made under [section 73AB](#LMS350017) do not affect the completion of anything done or yet to be done under the authority of such an order.
+
+(3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+
+2020-12-23
+
+[Local Electoral Act 2001](#DLM93300)
+
+Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 73AC: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="LMS189033"></a>
 
 #### 73B Electoral officer may abandon voting method
@@ -4926,6 +5032,90 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 
 </details>
 
+<a id="LMS350040"></a>
+
+#### 120A Change of voting period for election to fill extraordinary vacancy in Ōtorohanga District Council during COVID-19 restricted movement period
+
+(1) This section applies—
+
+- (a) to the election underway to fill the current extraordinary vacancy in the Ōtorohanga ward of the Ōtorohanga District Council; and
+- (b) if a COVID-19 restricted movement period is in existence on the day this section comes into force (the **existing COVID-19 period**).
+
+(2) Despite any other provision in this Act, the voting period for that election is a period of 22 and a half days starting at least 10 days after the last day of the existing COVID-19 period but is not to begin earlier than 28 May 2020.
+
+(3) The voting period in subsection (2) may be changed by an Order in Council under [section 73AB](#LMS350017) if 1 or more further COVID-19 restricted movement periods follow the existing COVID-19 period.
+
+(4) The electoral officer for the Ōtorohanga District Council—
+
+- (a) must give public notice, as soon as practicable after this section comes into force, of the effect of subsection (2); and
+- (b) must give public notice, as soon as practicable following the last day of the existing COVID-19 period, of the actual dates for the voting period and polling day (*see also* [section 73AB(9)](#LMS350017) for the requirement for public notice to be given if dates are changed by Order in Council under that section); and
+- (c) may give any other notice they consider desirable.
+
+(5) In this section, **COVID-19 restricted movement period** means a period during which the movement of electors for the election described in subsection (1)(a) is restricted to an extent that may deny them a reasonable opportunity to cast a valid vote in the election, or premises on which functions related to that election will be undertaken are required to be closed, because of—
+
+- (a) an order or other restriction under [section 70(1)](../1956/65-health-act-1956.md#DLM307083) of the Health Act 1956 that relates to COVID-19; or
+- (b) an order under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+2001 No 35 [s 73](#DLM94382)
+
+<details><summary>Amendment history</summary>
+
+- Section 120A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350064"></a>
+
+#### 120B Modification to section 120 if new extraordinary vacancy to be filled by election while epidemic notice in force for COVID-19
+
+(1) Despite [section 120(1)(a)](#DLM94782), if an extraordinary vacancy is to be filled by an election under [section 117(1)](#DLM94773) before the end date, the chief executive of the relevant local authority may defer giving notice of the vacancy to the relevant electoral officer.
+
+(2) Before doing so, the chief executive must consult with the electoral officer and must have regard to—
+
+- (a) the need to ensure the safety of voters and electoral officials, including in relation to public health considerations; and
+- (b) the extent to which the principles in [section 4](#DLM93308) can be met in the circumstances; and
+- (c) the need to ensure that the election process is free from corrupt or illegal practices; and
+- (d) the need to ensure that the election process is concluded in a timely and expeditious manner.
+
+(3) If a chief executive decides to defer notifying an electoral officer under this section, the chief executive must—
+
+- (a) give public notice of the deferment as soon as practicable, and may give any other notice the chief executive considers desirable; and
+- (b) give the notice required by [section 120(1)(a)](#DLM94782) to the electoral officer—
+  - (i) when the chief executive considers it is appropriate to do so having regard to the matters in subsection (2)(a) to (d); but
+  - (ii) no later than as soon as practicable after the end date.
+
+(4) In this section, **end date** means the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+1993 No 87 [s 195C](../1993/87-electoral-act-1993.md#LMS323974); 2001 No 35 [s 73](#DLM94382)
+
+<details><summary>Amendment history</summary>
+
+- Section 120B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS350065"></a>
+
+#### 120C Repeal
+
+(1) [Sections 120A](#LMS350040) and [120B](#LMS350064) and this section are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+(2) Those repeals do not affect the completion of anything done or yet to be done under [section 120A](#LMS350040) or [120B](#LMS350064).
+
+(3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+
+2020-12-23
+
+[Local Electoral Act 2001](#DLM93300)
+
+Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 120C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM94784"></a>
 
 ## Part 7 Offences
@@ -6213,6 +6403,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Local Electoral Matters Act 2019 (2019 No 7): [Part 1](../2019/7-local-electoral-matters-act-2019.md#LMS31187)
 
