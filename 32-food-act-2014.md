@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 16 May 2020
 
 **Assent:** 6 June 2014
 
@@ -10801,6 +10801,45 @@ In this schedule, unless the context otherwise requires,—
 
 (2) On payment of the prescribed fee, the proper authority may renew the registration for a further period determined by the proper authority unless the proper authority is satisfied that any 1 or more of the criteria specified in [section 56](#DLM2996153) or [86(b)](#DLM5416745) or, as the case may be, [section 116](#DLM2996227) are no longer being met.
 
+<a id="LMS350553"></a>
+
+#### 3A Renewal of registrations that expire during, or in 4 weeks after, COVID-19 lockdown period
+
+(1) Despite [clause 3](#DLM2996833), a registration may be renewed under this clause—
+
+- (a) after the expiry of the period during which the registration is effective; and
+- (b) whether the expiry occurs before, on, or after the date on which this clause comes into force.
+
+(2) To avoid doubt, an affected person must not operate the affected business until the registration is renewed.
+
+(3) A registration that expires during a COVID-19 lockdown period may be renewed by paying the prescribed fee (if any) to the proper authority within 1 month after the end of the COVID-19 lockdown period.
+
+(4) A registration that expires during the 4 weeks that immediately follow any COVID-19 lockdown period may be renewed—
+
+- (a) if the proper authority, having considered the impact of the COVID-19 lockdown period on affected persons generally and their ability to meet registration requirements, is satisfied that it is appropriate to extend the deadline for renewal by 1 month; and
+- (b) if the prescribed fee (if any) is paid within 1 month after the date on which the registration expired.
+
+(5) On payment of the prescribed fee, the proper authority may renew the registration for a further period determined by the authority, unless the proper authority is satisfied that any 1 or more of the criteria specified in [section 56](#DLM2996153) or [86(b)](#DLM5416745) or, as the case may be, [section 116](#DLM2996227) are no longer being met.
+
+(6) In this clause, **COVID-19 lockdown period** means the period during which any order or other restriction is in force under [section 70(1)(f), (g), (h), (i), (la), or (m)](../1956/65-health-act-1956.md#DLM307083) of the Health Act 1956, or [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020, that—
+
+- (a) relates to COVID-19; and
+- (b) results in an affected person being unable to operate the affected food business.
+
+(7) This clause is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-08-25
+
+[Food Act 2014](#DLM2995802)
+
+Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked (gazette notice 2020-go1368).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM2996834"></a>
 
 ## Part 3 Suspension of operations
@@ -11993,6 +12032,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 18](../2019/56-statutes-amendment-act-2019.md#LMS169701)
 
