@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 16 May 2020
 
 **Assent:** 15 June 1992
 
@@ -197,6 +197,29 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 </details>
 
+<a id="LMS348123"></a>
+
+#### 2AA Meaning of mental health practitioner during COVID-19 response
+
+In this Act, unless the context otherwise requires,—
+
+**mental health practitioner** means—
+
+- (a) a medical practitioner; or
+- (b) a nurse practitioner; or
+- (c) a registered nurse practising in mental health
+
+**registered nurse practising in mental health** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of the presence of mental disorder as defined under this Act; and
+- (b) holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM262779"></a>
 
 #### 2A Meaning of proposed patient
@@ -212,6 +235,18 @@ A person—
 
 - Section 2A: inserted, on 1 April 2000, by [section 3](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48989) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2A(b): amended, on 31 January 2018, by [section 5](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+
+</details>
+
+<a id="LMS348127"></a>
+
+#### 2B Modification to section 2A during COVID-19 response
+
+In [section 2A(b)](#DLM262779), “health practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -286,6 +321,29 @@ Mental Health Act 1983 s 1(3) (UK)
 
 </details>
 
+<a id="LMS348131"></a>
+
+#### 6A Use of audiovisual links permitted during COVID-19 response
+
+(1) This section applies if—
+
+- (a) a clinician, psychiatrist, or mental health practitioner exercises a power under this Act that requires access to a person; or
+- (b) a Judge, any person directed by a Judge, or a member of a Review Tribunal is required to examine a person under this Act.
+
+(2) If the clinician, psychiatrist, or mental health practitioner considers that it is not practicable for the person to be physically present, the clinician, psychiatrist, or mental health practitioner may use an audiovisual link to access the person to exercise a power under this Act.
+
+(3) If the Judge or member of the Review Tribunal considers that it is not practicable for the person to be physically present for an examination, the Judge, a person directed by a Judge, or a member of a Review Tribunal may use an audiovisual link to examine the person under this Act.
+
+(4) In this section, **audiovisual link**, in relation to the exercise of a power in respect of a person under this Act, means facilities that enable both audio and visual communication with the person.
+
+(5) To avoid doubt, an examination may not be carried out under this section by audio link.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM262789"></a>
 
 #### 7 Obligation to assign patient to responsible clinician
@@ -324,6 +382,18 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 - Section 7A: inserted, on 1 April 2000, by [section 7](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48996) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 7A heading: amended, on 31 January 2018, by [section 6(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 7A(1)(a): amended, on 31 January 2018, by [section 6(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+
+</details>
+
+<a id="LMS348134"></a>
+
+#### 7B Modification to section 7A during COVID-19 response
+
+In [section 7A(1)(a)](#DLM262790), “health practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -424,6 +494,18 @@ An application is made under this section when the Director of Area Mental Healt
 
 </details>
 
+<a id="LMS348138"></a>
+
+#### 8C Modification to section 8B during COVID-19 response
+
+In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263000"></a>
 
 #### 9 Assessment examination to be arranged and conducted
@@ -457,6 +539,20 @@ An application is made under this section when the Director of Area Mental Healt
 - Section 9(2)(e): amended, on 1 April 2000, by [section 9(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 9(3): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 9(4): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+
+</details>
+
+<a id="LMS348142"></a>
+
+#### 9A Modifications to section 9 during COVID-19 response
+
+(1) In [section 9(1)](#DLM263000), “the Director of Area Mental Health Services must make” is modified to “the Director of Area Mental Health Services or duly authorised officer must make”.
+
+(2) In [section 9(1) and (3)](#DLM263000), “health practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -507,6 +603,18 @@ An application is made under this section when the Director of Area Mental Healt
 
 </details>
 
+<a id="LMS348145"></a>
+
+#### 10A Modification to section 10 during COVID-19 response
+
+In [section 10](#DLM263006), “health practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263011"></a>
 
 #### 11 Further assessment and treatment for 5 days
@@ -545,6 +653,18 @@ An application is made under this section when the Director of Area Mental Healt
 - Section 11(1): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 11(2): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 11(2)(b): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+
+</details>
+
+<a id="LMS348149"></a>
+
+#### 11A Modification to section 11 during COVID-19 response
+
+In [section 11(1) and (2)](#DLM263011), “health practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -1211,6 +1331,20 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 </details>
 
+<a id="LMS348153"></a>
+
+#### 38A Modifications to section 38 during COVID-19 response
+
+(1) In [section 38(2)(b), (3), and (4)](#DLM263074), “medical examination” is modified to “examination”.
+
+(2) In [section 38(3) to (6)](#DLM263074), “medical practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263076"></a>
 
 #### 39 Assistance in respect of outpatients and inpatients on leave
@@ -1322,6 +1456,18 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 </details>
 
+<a id="LMS348158"></a>
+
+#### 41A Modification to section 41 during COVID-19 response
+
+In [section 41(3)(b), (4)(a), and (4)(b)(ii)](#DLM263080), “medical examination” is modified to “examination”.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263082"></a>
 
 ## Part 4 Special patients and restricted patients
@@ -1346,6 +1492,18 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+
+</details>
+
+<a id="LMS348161"></a>
+
+#### 42A Modification to section 42 during COVID-19 response
+
+In [section 42(2)(c)](#DLM263084), “medical certificate” is modified to “assessment certificate”.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -1477,6 +1635,18 @@ Subject to the provisions of any other enactment, every special patient shall be
 - Section 45(4)(e): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(5): replaced, on 1 April 2000, by [section 32(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+<a id="LMS348173"></a>
+
+#### 45A Modification to section 45 during COVID-19 response
+
+In [section 45(4)(d)](#DLM263090), “medical practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -2661,6 +2831,18 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 </details>
 
+<a id="LMS348176"></a>
+
+#### 96A Modification to section 96 during COVID-19 response
+
+In [section 96(4) and (5)](#DLM263843), “health practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263847"></a>
 
 #### 97 Extent of inspection
@@ -2680,6 +2862,38 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 - Section 97(1): amended, on 1 April 2000, by [section 51(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49365) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 97(2): amended, on 1 April 2000, by [section 51(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49365) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+
+</details>
+
+<a id="LMS348180"></a>
+
+#### 97A Visitations by remote technology permitted while epidemic notice in force for COVID-19
+
+(1) A district inspector or an official visitor may make a visit required by [section 96](#DLM263843) using remote technology, if the district inspector or official visitor considers that it is not practicable to make the visit in person.
+
+(2) If a district inspector or an official visitor makes a visit required by [section 96](#DLM263843) using remote technology,—
+
+- (a) the hospital or service must provide them with the means to—
+  - (i) visually inspect all areas of the hospital or service; and
+  - (ii) communicate with every person in the hospital or service, whether detained or not; and
+- (b) any information required to be provided under [section 97(2)](#DLM263847) may be provided by electronic means.
+
+(3) In this section, **remote technology** means technology that enables a person to—
+
+- (a) view a place at which they are not physically present; and
+- (b) communicate with a person at that place.
+
+(4) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
+2020-09-24
+
+[Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
+
+Section 97A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 97A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -2987,6 +3201,18 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 </details>
 
+<a id="LMS348266"></a>
+
+#### 109A Modification to section 109 during COVID-19 response
+
+In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263886"></a>
 
 #### 110 Powers of medical practitioner when urgent examination required
@@ -3010,6 +3236,22 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+
+</details>
+
+<a id="LMS348269"></a>
+
+#### 110AA Modifications to section 110 during COVID-19 response
+
+(1) In the heading to [section 110](#DLM263886), “**medical practitioner**” is modified to “**mental health practitioner**”.
+
+(2) In [section 110](#DLM263886), “medical practitioner” is modified to “mental health practitioner” in each place.
+
+(3) In [section 110(1)(a) and (4)](#DLM263886), “medical examination” is modified to “examination”.
+
+<details><summary>Amendment history</summary>
+
+- Section 110AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -3058,6 +3300,20 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 </details>
 
+<a id="LMS348273"></a>
+
+#### 110BA Modifications to section 110B during COVID-19 response
+
+(1) In the heading to [section 110B](#DLM263890), “**medical practitioner**” is modified to “**mental health practitioner**”.
+
+(2) In [section 110B](#DLM263890), “medical practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 110BA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263892"></a>
 
 #### 110C Powers of Police when urgent assistance required
@@ -3087,6 +3343,20 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 </details>
 
+<a id="LMS348276"></a>
+
+#### 110D Modifications to section 110C during COVID-19 response
+
+(1) In [section 110C(1) and (2)](#DLM263892), “medical practitioner” is modified to “mental health practitioner” in each place.
+
+(2) In [section 110C(3)(a)](#DLM263892), “medical examination” is modified to “examination”.
+
+<details><summary>Amendment history</summary>
+
+- Section 110D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM263894"></a>
 
 #### 111 Powers of nurse where urgent assessment required
@@ -3112,6 +3382,18 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
 - Section 111(1): amended, on 1 April 2000, by [section 61(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49384) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 111(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 111(1)(b)(i): amended, on 1 April 2000, by [section 61(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49384) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+
+</details>
+
+<a id="LMS348279"></a>
+
+#### 111A Modification to section 111 during COVID-19 response
+
+In [section 111](#DLM263894), “medical practitioner” is modified to “mental health practitioner” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Section 111A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -3530,6 +3812,18 @@ Every person who commits an offence against this Act, or against any regulations
 
 </details>
 
+<a id="LMS348284"></a>
+
+#### 127A Modification to section 127 during COVID-19 response
+
+In [section 127(8)](#DLM264231), “medical certificates” is modified to “assessment certificates”.
+
+<details><summary>Amendment history</summary>
+
+- Section 127A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM264234"></a>
 
 #### 128 Removal from New Zealand
@@ -3684,6 +3978,18 @@ The responsible clinician shall send to the Director-General of Health, or to su
 
 </details>
 
+<a id="LMS348289"></a>
+
+#### 134A Modification to section 134 during COVID-19 response
+
+In [section 134(1), (2), and (5)](#DLM264246), “medical practitioner” is modified to “mental health practitioner”.
+
+<details><summary>Amendment history</summary>
+
+- Section 134A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM264248"></a>
 
 #### 135 Regulations
@@ -3728,6 +4034,32 @@ Except as expressly provided in this Act, nothing in this Act shall limit or aff
 (1) The enactments specified in [Schedule 2](#DLM264276) are hereby repealed.
 
 (2) The enactments specified in [Schedule 3](#DLM264277) are hereby amended in the manner indicated in that schedule.
+
+<a id="LMS348292"></a>
+
+#### 137A Temporary COVID-19 response provisions repealed
+
+(1) [Sections 2AA](#LMS348123), [2B](#LMS348127), [6A](#LMS348131), [7B](#LMS348134), [8C](#LMS348138), [9A](#LMS348142), [10A](#LMS348145), [11A](#LMS348149), [38A](#LMS348153), [41A](#LMS348158), [42A](#LMS348161), [45A](#LMS348173), [96A](#LMS348176), [109A](#LMS348266), [110AA](#LMS348269), [110BA](#LMS348273), [110D](#LMS348276), [111A](#LMS348279), [127A](#LMS348284), [134A](#LMS348289), and [clauses 3A](#LMS348312) and [8A](#LMS348316) of Schedule 1 are repealed on the earlier of the following:
+
+- (a) 31 October 2021:
+- (b) a date set by the Governor-General by Order in Council on the recommendation of the Minister.
+
+(2) The Minister may recommend the making of an Order in Council under subsection (1)(b) only if the Minister is satisfied that it is unnecessary for the provisions specified in subsection (1) to remain in force because—
+
+- (a) the effects of COVID-19 have diminished to such an extent that it is no longer necessary to rely on the changes made to the law by those provisions; or
+- (b) for any other reason arising since the commencement of those provisions, it is no longer necessary for those provisions to remain in force.
+
+OIC 2021-10-31
+
+[Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
+
+See section 137A(1) for repeal of sections 2AA, 2B, 6A, 7B, 8C, 9A, 10A, 11A, 38A, 41A, 42A, 45A, 96A, 109A, 110AA, 110BA, 110D, 111A, 127A, 134A, and clauses 3A and 8A of Schedule 1
+
+<details><summary>Amendment history</summary>
+
+- Section 137A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
 
 <a id="DLM264251"></a>
 
@@ -3865,6 +4197,35 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
 (2) Without limiting anything in subclause (1), where the patient is present and appears capable of addressing the Tribunal, the Tribunal shall give the patient an opportunity to do so; and, in any such case, the Tribunal may, if it thinks it desirable to do so, require any parent or guardian of the patient, or any other person with whom the patient is living, or any barrister or solicitor representing any such parent, guardian, or other person, to withdraw from the Tribunal while the patient is addressing the Tribunal.
 
+<a id="LMS348312"></a>
+
+#### 3A Attendance by remote technology during COVID-19 response
+
+(1) A Review Tribunal may determine that a participant be permitted to appear at a hearing by remote technology if the Tribunal considers that it is not practicable for the participant to be physically present.
+
+(2) The Tribunal must take into account the following criteria when making a determination:
+
+- (a) the available remote technology must allow, wherever reasonably practicable, the person to be both heard and seen:
+- (b) the potential impact of the use of the technology on the effective maintenance of the rights of the person under [clause 3](#DLM264265), including the right to assess the credibility of witnesses and the reliability of evidence presented to the Tribunal:
+- (c) any other relevant matters.
+
+(3) In this clause,—
+
+- (a) **participant**, in relation to a hearing, means a person who is, in that hearing, any of the following:
+  - (i) a party:
+  - (ii) the patient:
+  - (iii) a person referred to in [clause 2(6)](#DLM264264):
+  - (iv) counsel:
+  - (v) a witness:
+  - (vi) a member of the Review Tribunal; and
+- (b) **remote technology**, in relation to a participant’s appearance at a hearing, means technology that enables communication between participants, when some or all of them are not physically present at the place of the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
 <a id="DLM264266"></a>
 
 #### 4 Tribunal may call for report on patient
@@ -3957,6 +4318,18 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 - Schedule 1 clause 8(2)(b): replaced, on 1 April 2000, by [section 75(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+</details>
+
+<a id="LMS348316"></a>
+
+#### 8A Clause 8 modified during COVID-19 response
+
+In [clause 8(2)(b)(i)](#DLM264272), “medical professions” is modified to “health professions”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -4099,6 +4472,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 8](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887948)
 
