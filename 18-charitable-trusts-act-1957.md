@@ -9,9 +9,9 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 16 May 2020
 
 **Assent:** 4 October 1957
 
@@ -396,6 +396,24 @@ provided that no board incorporated under this Part shall be incorporated under 
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 1 July 1994, by [section 2](../1993/112-charitable-trusts-amendment-act-1993.md#DLM327431) of the Charitable Trusts Amendment Act 1993 (1993 No 112).
+
+</details>
+
+<a id="LMS348948"></a>
+
+#### 25A COVID-19 business debt hibernation may apply
+
+(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a board under clause 3 of that schedule.
+
+(2) This section is repealed on the close of 31 May 2022.
+
+2022-06-01
+
+[Charitable Trusts Act 1957](#DLM308795)
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
 
@@ -1136,6 +1154,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
