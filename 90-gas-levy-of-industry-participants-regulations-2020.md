@@ -1,0 +1,202 @@
+---
+title: "Gas (Levy of Industry Participants) Regulations 2020"
+work: "secondary-legislation/pco-drafted/2020/90"
+number: "LI 2020/90"
+made: "2020-05-18"
+gazetted: "2020-05-21"
+---
+
+<a id="LMS343336"></a>
+
+# Gas (Levy of Industry Participants) Regulations 2020
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/90/en/2020-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Patsy Reddy, Governor-General
+
+**Order in Council**
+
+At Wellington this 18th day of May 2020
+
+Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+These regulations are made under [section 43ZZE](../../../act/public/1992/124-gas-act-1992.md#DLM286278) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411) on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources (made in accordance with [section 43ZZD](../../../act/public/1992/124-gas-act-1992.md#DLM286276) of that Act).
+
+**Regulations**
+
+<a id="LMS343339"></a>
+
+#### 1 Title
+
+These regulations are the Gas (Levy of Industry Participants) Regulations 2020.
+
+<a id="LMS343340"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2020.
+
+<a id="LMS343341"></a>
+
+#### 3 Application
+
+(1) These regulations apply to the 2020/21 financial year.
+
+(2) These regulations provide for a levy to meet the estimated costs referred to in [section 43ZZC](../../../act/public/1992/124-gas-act-1992.md#DLM286274) of the Act.
+
+<a id="LMS343350"></a>
+
+#### 4 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**2020/21 financial year** means the year beginning on 1 July 2020 and ending with 30 June 2021
+
+**Act** means the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411)
+
+**GIC** means Gas Industry Company Limited, being the body that is approved as the industry body for the purposes of [Part 4A](../../../act/public/1992/124-gas-act-1992.md#DLM285903) of the Act by the [Gas (Approval of Industry Body) Order 2004](../2004/476-gas-approval-of-industry-body-order-2004.md#DLM310196)
+
+**GST** means goods and services tax within the meaning of the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+(2) Any term not defined in subclause (1) but defined in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) or [43D](../../../act/public/1992/124-gas-act-1992.md#DLM285914) of the Act has the meaning set out in that section.
+
+### Wholesale gas levy
+
+<a id="LMS343352"></a>
+
+#### 5 Liability to pay wholesale gas levy
+
+(1) Every person who is an industry participant on the first day of any month during the 2020/21 financial year must pay to GIC a wholesale gas levy for that month calculated in accordance with subclause (2).
+
+(2) The levy rate is 1.1164 cents per gigajoule of gas purchased during the previous month by the industry participant from gas producers.
+
+(3) However, an industry participant is not liable to pay a wholesale gas levy on any gas purchased by it from a gas producer who has purchased that gas from another gas producer.
+
+<a id="LMS343353"></a>
+
+#### 6 When wholesale gas levy is due
+
+The wholesale gas levy for a month is due and payable on the 20th day of that month.
+
+<a id="LMS343354"></a>
+
+#### 7 Obligation to supply and keep information relating to wholesale gas levy payment
+
+(1) In order to ensure that the amount of levy paid is correct, the following obligations to supply information apply:
+
+- (a) every industry participant who is liable to pay a wholesale gas levy for a month must supply to GIC a written return stating the total number of gigajoules of gas that the industry participant purchased during the previous month from—
+  - (i) each gas producer; and
+  - (ii) those gas producers, as described in [regulation 5(3)](#LMS343352), who have purchased the gas from other gas producers:
+- (b) every gas producer who has sold gas must supply to GIC a written return stating the total number of gigajoules of gas sold to each of its customers during the previous month.
+
+(2) An industry participant—
+
+- (a) required to make a return under subclause (1)(a) must supply the return no later than the due date for payment of the levy for that month or on any later date agreed by GIC:
+- (b) required to make a return under subclause (1)(b) must supply the return no later than the end of the month in which the levy is due or a later date agreed by GIC.
+
+(3) An industry participant must keep, until 30 June 2022, all of the information that is necessary for the purpose of establishing the correct amount of the levy payable.
+
+(4) An industry participant must supply to GIC any information—
+
+- (a) that it is required to keep under subclause (3); and
+- (b) that GIC requests it to supply on or before 30 June 2022.
+
+### Retail gas levy
+
+<a id="LMS343358"></a>
+
+#### 8 Liability to pay retail gas levy
+
+(1) Every gas retailer who is an industry participant on the last day of any month in the period June 2020 to May 2021 (inclusive) (**date A**) must pay to GIC a retail gas levy for the month that begins on the first day of the following month calculated in accordance with subclause (2).
+
+(2) The levy rate is 43 cents per month for each ICP for which the registry, as at date A, shows—
+
+- (a) that the gas retailer is the responsible retailer; and
+- (b) the status ACTIVE-CONTRACTED.
+
+(3) In this regulation, **ICP** and **registry** have the same meanings as in rule 5.2 of the Gas (Switching Arrangements) Rules 2008 (made under [section 43Q](../../../act/public/1992/124-gas-act-1992.md#DLM285981) of the Act).
+
+<a id="LMS343359"></a>
+
+#### 9 When retail gas levy is due
+
+The retail gas levy for a month is due and payable on the 20th day of that month.
+
+### General provisions
+
+<a id="LMS343361"></a>
+
+#### 10 Confirmation of whether industry participant liable to pay levy
+
+(1) GIC may, by notice in writing, require any industry participant to state whether the industry participant is liable to pay a levy prescribed by these regulations.
+
+(2) The statement by the industry participant must be in writing and be certified as required by [regulation 11](#LMS343362).
+
+<a id="LMS343362"></a>
+
+#### 11 Obligation to certify returns and statements correct
+
+An industry participant must ensure that any returns or statements supplied by it under these regulations are certified as correct by a director of the industry participant or by any other person who is authorised by the industry participant to certify the correctness of the returns or statements.
+
+<a id="LMS343363"></a>
+
+#### 12 Confidentiality
+
+GIC must ensure that any returns, statements, or other information supplied under these regulations (or any other regulations made under [section 43ZZE](../../../act/public/1992/124-gas-act-1992.md#DLM286278) of the Act) is used only for the purposes of collecting the levies prescribed by these regulations or those other regulations, except to the extent that—
+
+- (a) the person who supplied the returns, statements, or information consents otherwise; or
+- (b) GIC is required by law to disclose the returns, statements, or information.
+
+<a id="LMS343364"></a>
+
+#### 13 Levies exclusive of GST
+
+(1) The levies are exclusive of any GST.
+
+(2) If any GST is payable on the amount of any levy, the industry participant liable to pay the levy must pay the amount of GST to GIC together with its payment of the levy amount.
+
+<a id="LMS343365"></a>
+
+#### 14 Revocation
+
+The [Gas (Levy of Industry Participants) Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md) (LI 2018/75) are revoked.
+
+2020-07-01
+
+[Gas (Levy of Industry Participants) Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md)
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="LMS343368"></a>
+
+## Explanatory note
+
+**This note is not part of the regulations, but is intended to indicate their general effect.**
+
+These regulations, which come into force on 1 July 2020, impose levies on gas industry participants for the 2020/21 financial year. The levies fund the costs of the Gas Industry Company Limited (**GIC**) in performing functions and duties and exercising powers, including the cost of collecting the levies. GIC is the approved industry body under the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411).
+
+The 2020/21 levies are—
+
+- a wholesale gas levy of 1.1164 cents for every gigajoule of gas purchased from gas producers, calculated monthly on the basis of the buyer’s purchases in the previous month and payable monthly. The levy is not payable on gas supplied from gas producers who have purchased the gas from other gas producers. This year’s wholesale levy rate is a decrease from the rate of 1.1279 cents per gigajoule that applied in the 2019/20 financial year:
+- a retail gas levy of 43 cents per month (which is the annual levy rate of $5.16 divided by 12) for each installation control point to which the retailer has a contract to supply gas (as recorded on the registry under the Gas (Switching Arrangements) Rules 2008) as at the last day of the previous month. This year’s retail levy rate is a decrease from the rate of 51 cents per month that applied in the 2019/20 financial year.
+
+The levies are exclusive of goods and services tax.
+
+The regulations require various industry participants to supply specified information to GIC each month. This includes an obligation requiring industry participants that are not liable to pay a levy to supply information.
+
+The regulations also require industry participants to keep, until 30 June 2022, all of the information that is necessary for the purpose of establishing the correct amount of the wholesale levy payable, and to supply that information to GIC on request.
+
+**Regulatory impact assessment**
+
+The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment on 24 April 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
+
+A copy of this regulatory impact assessment can be found at—
+
+- https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/gas-market/gas-regulatory-framework/
+- http://www.treasury.govt.nz/publications/informationreleases/ria
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 21 May 2020.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
