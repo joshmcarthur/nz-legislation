@@ -10,7 +10,15 @@ gazetted: "2020-05-13"
 
 # COVID-19 Public Health Response (Alert Level 2) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/84/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/84/en/2020-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 May 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made in accordance with [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) by the Minister of Health.
 
@@ -234,10 +242,8 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 - (c) ensure that no more than 10 customers or clients are seated at a table together; and
 - (d) ensure that adjacent tables are arranged so there is at least a 1-metre separation between the seated customers or clients at adjacent tables; and
 - (e) ensure that only 1 worker serves at any table; and
-- (f) keep records to enable contact tracing of customers or clients who enter the workplace or use its services; and
-- (g) in the case of on-licence premises, ensure that—
-  - (i) customers or clients do not enter any on-licence premises until 8.00 am on 14 May 2020; and
-  - (ii) from 8.00 am on 14 May 2020, no alcohol is supplied on the premises unless the buyer is a customer or client present on the premises to dine.
+- (f) keep records to enable contact tracing of customers or clients who enter the workplace or use its services.
+- (g) *\[Revoked\]*
 
 (3) Nothing in this clause applies to—
 
@@ -248,7 +254,14 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 
 (4) A breach of subclause (2) (as applied by [clause 9](#LMS345266)) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
-(5) In this clause, **on-licence** has the same meaning as in [sections 14 to 16](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339476) of the Sale and Supply of Alcohol Act 2012.
+(5) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(2)(g): revoked, at 8 am on 21 May 2020, by [clause 5](#LMS345259).
+- Clause 12(5): revoked, at 8 am on 21 May 2020, by [clause 5](#LMS345259).
+
+</details>
 
 <a id="LMS345274"></a>
 
@@ -469,63 +482,24 @@ Dated at Wellington this 13th day of May 2020.
 
 Hon Dr David Clark,<br>Minister of Health.
 
-<a id="LMS345308"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is the COVID-19 Public Health Response (Alert Level 2) Order 2020. It comes into force at 12.01 am on 14 May 2020.
-
-The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by putting in place obligations in relation to businesses and services, and gatherings. Accordingly, this order sets out—
-
-- requirements that businesses and services must comply with, and that apply to every person to the extent that they intermingle in the workplace of the business or service (*[clauses 10 to 13](#LMS345268)*); and
-- requirements that apply to gatherings that all people must comply with˙ (*[subpart 3](#LMS345289) of Part 2*).
-
-In all other circumstances, people must comply with the requirements in this order that apply to gatherings (or avoid the need to do so by staying, to the greatest extent possible, 2 metres apart).
-
-This order requires a person to comply with reasonable measures that are put in place by a business or service or by the organiser of a gathering to meet the requirements of this order and that have been notified to, or brought to the attention of, the person. Failure to comply with those measures is an infringement offence.
-
-### How this order applies to businesses and services
-
-*[Clause 10](#LMS345268)* requires that all businesses and services must—
-
-- ensure that—
-  - people who enter the workplace or use its services keep 2 metres away from each other and from (to the greatest extent practicable) except for workers or people who are part of a gathering of friends and whānau:
-  - workers keep 1 metre away from each other (to the greatest extent practicable) unless they are part of a gathering of friends and whānau:
-- mitigate risks that arise if physical distancing requirements are not fully maintained:
-- not permit more than 10 people who are part of a gathering of friends and whānau (at any one time) to be in the workplace and less than 1 metre away from each other:
-- keep records to enable contact tracing of all workers who enter the workplace or carry out work for the business or service:
-- ensure that food and drink is not sold or provided for consumption in the workplace that sells or provides it unless applicable requirements are complied with.
-
-The following businesses, services, and entities must comply with the specific controlled access requirements in *[clause 11](#LMS345269)*:
-
-- businesses or services with a largely consistent group of workers and that usually have a fixed workplace (such as office workplaces and factories):
-- businesses or services with customers or clients that are members of the business or service (such as gyms):
-- public facilities located within a building or structure (such as swimming pools, libraries, and museums):
-- event facilities such as cinemas, theatres, stadiums, concert venues, conference venues, and casinos:
-- courts and tribunals.
-
-Businesses or services with workplaces that customers may enter and where food or drink is sold or provided to be consumed there (such as restaurants, cafes, and soup kitchens) must comply with the specific food and drink requirements in *[clause 12](#LMS345272)*.
-
-Businesses or services that cannot operate without physical contact or close proximity between people (such as massage and hairdressing services, small passenger services, and professional sports) must comply with the specific proximity requirements in *[clause 13](#LMS345274)*.
-
-### Gatherings
-
-*[Subpart 3](#LMS345289) of Part 2* of this order defines 3 permitted kinds of gatherings, namely gatherings of friends and whānau, lower-risk gatherings, and authorised funerals and tangihanga. Any other kind of gathering is a higher-risk gathering and is not permitted. A person who takes part in, organises, or allows a higher-risk gathering commits an infringement offence. Nothing in the subpart prevents people from residing together in their home or place of residence.
-
-### Exclusions, exemptions, and infringement offences
-
-There is an exclusion from the application of this order for assisting in or responding to an emergency in *[clause 20](#LMS345290)*. Other exclusions from the application of this order apply to specified activities and services set out in *[clause 21](#LMS345297)*. People who attend an education entity are also excluded as long as appropriate systems and processes are put in place to enable contact tracing of people and to mitigate the risks that arise where physical distancing is not maintained.
-
-A power to grant exemptions from any provision of this order is conferred on the Minister by *[clause 22](#LMS345298)*, subject to the Minister being satisfied that certain criteria are met.
-
-A power to authorise types of funerals and tangihanga, with conditions, is conferred on the Director-General of Health by *[clause 23](#LMS345299)*.
-
-This order provides for infringement offences for breaches of provisions specified in this order. A breach of a specified provision is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 May 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Alert Level 2) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Alert Level 2) Order 2020 (LI 2020/84): [clause 5](#LMS345259)
