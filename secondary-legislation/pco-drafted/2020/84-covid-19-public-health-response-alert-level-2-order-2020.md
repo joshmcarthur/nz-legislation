@@ -10,9 +10,9 @@ gazetted: "2020-05-13"
 
 # COVID-19 Public Health Response (Alert Level 2) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/84/en/2020-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/84/en/2020-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2020
+**Version as at:** 29 May 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -50,7 +50,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 #### 4 Interpretation
 
-In this order,—
+(1) In this order,—
 
 **businesses** and **services**—
 
@@ -58,29 +58,38 @@ In this order,—
   - (i) voluntary and not-for-profit services; and
   - (ii) both public sector and private sector businesses and services; and
   - (iii) businesses and services that provide space for other businesses and services to operate within, such as shopping malls and marketplaces; and
-  - (iv) businesses and services that provide venues for events that people pay to attend or activities that people pay to do, such as music concerts and ten-pin bowling; and
+  - (iv) businesses and services that provide facilities or venues for events or activities if people pay to attend the event or participate in the activities or pay to hire the facility or venue; and
   - (v) the playing of sports professionally or semi-professionally; but
 - (b) does not include—
   - (i) voluntary or not-for-profit sporting, recreational, social, or cultural activities; or
-  - (ii) households carrying out family activities in their household unit
+  - (ii) households carrying out family activities in their household unit; or
+  - (iii) faith-based gatherings; or
+  - (iv) community club activities (except activities that occur at the same time and place as services provided under a club licence under [section 21](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339483) of the Sale and Supply of Alcohol Act 2012)
 
 **customer** or **client** includes any non-paying customer or client
 
-**gathering of friends and whānau** has the meaning given in [clause 17(1)](#LMS345284)
+**defined space**—
 
-**household unit**—
-
-- (a) means a building or group of buildings, or part of a building or group of buildings, that is—
-  - (i) used, or intended to be used, only or mainly for residential purposes; and
-  - (ii) occupied, or intended to be occupied, exclusively as the home or residence of not more than 1 household; but
-- (b) does not include a hostel or boardinghouse
+- (a) means any single indoor space or outdoor space (*see* subclause (2)); and
+- (b) if there is more than 1 space in any premises, means a space described in paragraph (a) for which there are systems and processes in operation that ensure, to the greatest extent practicable, that persons using the space (other than workers) do not intermingle at a distance closer than 2 metres with other persons using, entering, or leaving the premises
 
 **keep records to enable contact tracing** means collecting and maintaining the following information:
 
 - (a) a person’s full name:
-- (b) their residential address:
+- (b) *\[Revoked\]*
 - (c) an effective means of communicating with them (for example, an active phone number or email address):
 - (d) the date on which, and the times at which, the person arrived and left the relevant place
+
+**organiser of a social gathering** means a person who arranges or organises the social gathering
+
+**person in control**, in relation to a defined space or premises,—
+
+- (a) means a person who manages or controls the defined space or premises; and
+- (b) includes—
+  - (i) any occupier of the defined space or premises; and
+  - (ii) if a facility or venue of a business or service is hired for an event or activity, that business or service
+
+**social gathering** has the meaning given in [clause 15](#LMS345278)
 
 **worker**—
 
@@ -88,6 +97,27 @@ In this order,—
 - (b) to avoid doubt, includes professional and semi-professional sports players
 
 **workplace** has the same meaning as in [section 20](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976855) of the Health and Safety at Work Act 2015.
+
+(2) For the purpose of the definition of **defined space** in subclause (1),—
+
+- (a) an indoor space or outdoor space is a single space if there are walls (whether permanent or temporary) that substantially divide that space from other spaces:
+- (b) an outdoor space is also a single space if there is at least 2 metres between all people in that space and any other people (outside that space).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **businesses** and **services** paragraph (a)(iv): replaced, at 11.59 am on 29 May 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **businesses** and **services** paragraph (b)(iii): inserted, at 11.59 am on 29 May 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **businesses** and **services** paragraph (b)(iv): inserted, at 11.59 am on 29 May 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **defined space**: inserted, at 11.59 am on 29 May 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **gathering of friends and whānau**: revoked, at 11.59 am on 29 May 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **household unit**: revoked, at 11.59 am on 29 May 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **keep records to enable contact tracing** paragraph (b): revoked, at 11.59 am on 29 May 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **organiser of a social gathering**: inserted, at 11.59 am on 29 May 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **person in control**: inserted, at 11.59 am on 29 May 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(1) **social gathering**: inserted, at 11.59 am on 29 May 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 4(2): inserted, at 11.59 am on 29 May 2020, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345259"></a>
 
@@ -121,65 +151,77 @@ See Schedule 1– Clause 12(2)(g) and (5) are revoked at 8am on 21 May 2020. (PJ
 
 #### 7 Guide to requirements in this order
 
-(1) To the extent that people intermingle in the workplace of a business or service, [clauses 10 to 13](#LMS345268) govern the activities of those people.
+(1) To the extent that people intermingle in the workplace of a business or service, [clauses 8](#LMS345265) and [10 to 13](#LMS345268) govern the activities of those people.
 
 (2) In all other circumstances, people must—
 
 - (a) stay, to the greatest extent practicable, 2 metres apart (*see* [clause 15(1)(b)(i)](#LMS345278)); or
-- (b) comply with the requirements of—
-  - (i) a gathering of friends and whānau (*see* [clause 17](#LMS345284)); or
-  - (ii) a lower-risk gathering (*see* [clause 18](#LMS345286)); or
-  - (iii) an authorised funeral or tangihanga gathering (*see* [clause 19](#LMS345288)).
+- (b) comply with the requirements relating to social gatherings in [clauses 8](#LMS345265), [16](#LMS345281), and [17](#LMS345284).
 
 (3) This clause is a guide only to the general scheme of the requirements that apply to people.
 
+<details><summary>Amendment history</summary>
+
+- Clause 7(1): amended, at 11.59 am on 29 May 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 7(2)(b): replaced, at 11.59 am on 29 May 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
+
 <a id="LMS345265"></a>
 
-#### 8 People must comply with COVID-19 measures
+#### 8 People must comply with COVID-19 requirements
 
-(1) A person (**person A**) must comply with reasonable measures that—
+(1) A person (**person A**) who enters a workplace of a business or service, uses its services, or carries out work for the business or service must comply with the requirements described in subclause (2) to the extent that they—
 
-- (a) are put in place by a business or service or by the organiser of a gathering to meet the requirements of this order; and
+- (a) apply to the business or service in relation to person A; and
 - (b) are notified to, or brought to the attention of, person A.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(2) The requirements referred to in subclause (1) are the following (as applied by [clause 9](#LMS345266)):
 
-(3) In this clause, **organiser of a gathering** means a person who arranges or organises—
+- (a) the physical distancing requirements in [clauses 10(2)(a) and (b)](#LMS345268) and [11(2)(a)](#LMS345269):
+- (b) the requirements in [clauses 10(2)(e)](#LMS345268) and [11(2)(b)](#LMS345269) to keep records to enable contact tracing:
+- (c) the requirement in [clause 12(2)(b)](#LMS345272) to ensure that each customer or client is seated at a table except in limited circumstances.
 
-- (a) a gathering of friends and whānau (*see* [clause 17](#LMS345284)); or
-- (b) a lower-risk gathering (*see* [clause 18](#LMS345286)); or
-- (c) an authorised funeral or tangihanga gathering (*see* [clause 19](#LMS345288)).
+(3) A person—
+
+- (a) must not participate in a social gathering that exceeds the number limit in [clause 16(1)](#LMS345281); and
+- (b) must, if participating in a social gathering, comply with the requirements in [clause 17](#LMS345284) to enable contact tracing records to be kept.
+
+(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: replaced, at 11.59 am on 29 May 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345266"></a>
 
 #### 9 Persons that carry on businesses and services must comply with general and specific requirements
 
-(1) Any reference to a requirement applying to a business or service in [clauses 10 to 13](#LMS345268) must be read as a requirement that applies, in accordance with this clause, to the person who is carrying on the business or service.
+(1) Any reference in [clauses 8](#LMS345265) or [10 to 13](#LMS345268) to a requirement applying to a business or service must be read as a requirement that applies, in accordance with this clause, to the person who is carrying on the business or service.
 
 (2) All businesses and services must comply, so far as is reasonably practicable, with—
 
-- (a) the general requirements in [clause 10](#LMS345268); and
-- (b) each of the specific requirements in [clauses 11 to 13](#LMS345269) to the extent that they apply to them or their activities (for example, a business or service that sells food or drink must comply with [clause 10](#LMS345268) (regardless of whether it sells takeaway food or drink or food or drink that is consumed on site), and with [clause 12](#LMS345272) if it sells food or drink that is consumed on site).
+- (a) the general requirements in [clause 10](#LMS345268) or [11](#LMS345269) (or both), to the extent applicable; and
+- (b) each of the specific additional requirements in [clauses 12](#LMS345272) and [13](#LMS345274) to the extent that they apply to their activities.
 
-(3) If there is a difference between the general requirements and the specific requirements that apply to a business or service, the business or service must comply with the specific requirements, except in relation to physical distancing requirements for people who are part of a gathering of friends and whānau (who are permitted, in all circumstances other than circumstances described in [clause 10(2)(d)](#LMS345268), to be less than 1 metre away from each other).
+(3) More than 1 business or service may operate in the same, or a shared, premises (for example, a shopping mall, a marketplace, or a cafe that operates in an office building) provided that each of those businesses and services is able to comply with all of the requirements in [clauses 10 to 13](#LMS345268) to the extent that they apply to them or their activities.
 
-(4) More than 1 business or service may operate in the same, or a shared, space (for example, a shopping mall, a marketplace, or a cafe that operates in an office building) provided that each of those businesses and services is able to comply with all of the requirements in [clauses 10 to 13](#LMS345268) to the extent that they apply to them or their activities.
+(4) However,—
 
-**Example**
+- (a) if there is a gathering of friends and whānau in the workplace at any 1 time,—
+  - (i) those people need not comply with the physical distancing requirements in [clause 10(2)(b)](#LMS345268) or [11(2)(a)](#LMS345269); and
+  - (ii) a business or service need not ensure that they do so:
+- (b) if the facility or venue of a business or service is hired for a social gathering, the business or service must comply with [clauses 16](#LMS345281) and [17](#LMS345284) in relation to the customers or clients (instead of [clauses 10 to 13](#LMS345268)).
 
-**Example**
+(5) In this clause, **gathering of friends and whānau** means a group of customers or clients who confirm that they are, or whom it is otherwise reasonable to believe to be, a group of persons who all know each other and can identify each other for the purpose of contact tracing.
 
-Jess, her husband, and their 3 children meet together with their close friends, Emily, Tessa, George, Wally, and Nicola (the **group**) at the park. They are allowed to be within 1 metre of each other because they are part of a gathering of friends and whānau (*see* [clause 17](#LMS345284)). But they must stay 2 metres away from other people at the park (*see* [clause 15(1)(b)(i)](#LMS345278)).
+<details><summary>Amendment history</summary>
 
-The group walks to the shopping mall and visits some shops in the mall together. The mall is owned and operated by Company A. Company A is required to ensure that the group stays 2 metres away from other people in the mall (*see* [clause 10](#LMS345268)). The general requirements for all businesses and services in clause 10 apply.
+- Clause 9: replaced, at 11.59 am on 29 May 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 
-Each of the different businesses in the shopping mall can operate provided they (and Company A) each comply with all of the requirements for businesses and services in [clauses 10 to 13](#LMS345268) that apply to them.
-
-The group decides to eat at a cafe that is operating in the shopping mall’s concourse and is keeping records to enable contact tracing. They are seated at a table together and served by 1 staff member. The tables in the cafe are arranged so there is at least a 1-metre separation between the group and customers at neighbouring tables. The other specific food and drink requirements for businesses and services also apply (*see* [clause 12](#LMS345272)).
-
-After finishing their meal, the group goes to a hairdresser’s salon. The special proximity requirements for businesses and services apply because cutting and styling someone’s hair requires physical proximity (*see* [clause 13](#LMS345274)).
-
-Wally goes back to the cafe to buy some food to take home. The general requirements for all businesses and services in [clause 10](#LMS345268) apply, but the specific food and drink requirements for businesses and services in [clause 12](#LMS345272) do not apply because the food is not sold for consumption in the cafe (*see* [clause 9(2)(b)](#LMS345266)).
+</details>
 
 <a id="LMS345275"></a>
 
@@ -189,24 +231,34 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 
 #### 10 General requirements for all businesses and services
 
-(1) This clause applies to all businesses and services.
+(1) This clause applies to all businesses and services (except to the extent that [clause 11](#LMS345269) applies to them).
 
 (2) Businesses and services must—
 
 - (a) ensure that all people who enter the workplace or use its services remain 2 metres away from each other and from the workers (to the greatest extent practicable), except—
   - (i) to the extent that paragraph (b) applies; and
-  - (ii) for people who are part of a gathering of friends and whānau; and
-- (b) ensure that all workers who enter the workplace or carry out work for the business or service remain 1 metre away from each other (to the greatest extent practicable), except for workers who are part of a gathering of friends and whānau; and
+  - (ii) *\[Revoked\]*
+- (b) ensure that all workers who enter the workplace or carry out work for the business or service remain 1 metre away from each other (to the greatest extent practicable); and
 - (c) mitigate the risks that arise to the extent that the physical distancing requirements in paragraphs (a) and (b) (or the specific physical distancing requirements in [clauses 11 to 13](#LMS345269) that apply instead) are not fully maintained; and
-- (d) permit no more than 10 people who are part of a gathering of friends and whānau (at any one time) to be in the workplace and less than 1 metre away from each other; and
-- (e) keep records to enable contact tracing of all workers who enter the workplace or carry out work for the business or service; and
-- (f) ensure that food or drink is not sold or provided for consumption in the workplace that sells or provides it, except in accordance with [clause 12](#LMS345272).
+- (d) *\[Revoked\]*
+- (e) keep records to enable contact tracing of all workers who enter the workplace or carry out work for the business or service.
+- (f) *\[Revoked\]*
 
 (3) A breach of subclause (2) (as applied by [clause 9](#LMS345266)) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
+<details><summary>Amendment history</summary>
+
+- Clause 10(1): amended, at 11.59 am on 29 May 2020, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 10(2)(a)(ii): revoked, at 11.59 am on 29 May 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 10(2)(b): amended, at 11.59 am on 29 May 2020, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 10(2)(d): revoked, at 11.59 am on 29 May 2020, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 10(2)(f): revoked, at 11.59 am on 29 May 2020, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
+
 <a id="LMS345269"></a>
 
-#### 11 Specific controlled access requirements for businesses and services and other entities
+#### 11 General controlled access requirements
 
 (1) This clause—
 
@@ -215,16 +267,26 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
   - (ii) businesses and services to the extent that their customers or clients are members of the business or service, such as gyms; and
   - (iii) public facilities that are located within a building or structure, such as swimming pools, libraries, and museums; and
   - (iv) event facilities such as cinemas, theatres, stadiums, concert venues, conference venues, and casinos; and
+  - (iva) businesses and services to the extent to which [clauses 12](#LMS345272) and [13](#LMS345274) apply to them (despite paragraph (b)); and
   - (v) courts and tribunals; but
 - (b) does not apply to retail businesses, such as shopping malls, supermarkets, marketplaces, takeaway-food stores, and retail stores.
 
 (2) The businesses and services and other entities to which this clause applies must—
 
-- (a) ensure that all people who enter the workplace or use its services remain 1 metre away from each other and from workers (to the greatest extent practicable); and
-- (b) keep records to enable contact tracing of people who enter the workplace or use its services; and
-- (c) if they are an event facility of the kind described in subclause (1)(a)(iv), permit no more than 100 customers or clients to be in the workplace at any 1 time (not including workers).
+- (a) ensure that all people who enter the workplace, use its services, or carry out work for the business or service remain at least 1 metre away from each other (to the greatest extent practicable); and
+- (b) keep records to enable contact tracing of people who enter the workplace, use its services, or carry out work for the business or service; and
+- (c) if they are an event facility of the kind described in subclause (1)(a)(iv), permit no more than 100 customers or clients to be in any 1 defined space in the workplace at any 1 time (not including workers); and
+- (d) mitigate the risks that arise to the extent that the physical distancing requirements in paragraph (a) (or the specific physical distancing requirements in [clauses 12](#LMS345272) and [13](#LMS345274) that apply instead) are not fully maintained.
 
 (3) A breach of subclause (2) (as applied by [clause 9](#LMS345266)) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11 heading: replaced, at 11.59 am on 29 May 2020, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 11(1)(a)(iva): inserted, at 11.59 am on 29 May 2020, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 11(2): replaced, at 11.59 am on 29 May 2020, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345272"></a>
 
@@ -237,13 +299,14 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 
 (2) Businesses and services must—
 
-- (a) permit no more than 100 customers or clients to be in the workplace at any 1 time; and
-- (b) ensure that each customer or client is seated at a table (other than when entering, using a toilet or bathroom, paying, or departing); and
-- (c) ensure that no more than 10 customers or clients are seated at a table together; and
-- (d) ensure that adjacent tables are arranged so there is at least a 1-metre separation between the seated customers or clients at adjacent tables; and
-- (e) ensure that only 1 worker serves at any table; and
-- (f) keep records to enable contact tracing of customers or clients who enter the workplace or use its services.
-- (g) *\[Revoked\]*
+- (a) permit no more than 100 customers or clients to be in any 1 defined space in the workplace at any 1 time; and
+- (b) ensure that each customer or client is seated at a table other than when—
+  - (i) entering, using a toilet or bathroom, paying, or departing; or
+  - (ii) ordering or collecting food and drink except in on-licence premises or club licence premises; and
+- (c) ensure that adjacent tables are arranged so there is at least a 1-metre separation between the seated customers or clients at adjacent tables; and
+- (d) ensure, to the greatest extent practicable, that only 1 worker serves at any table; and
+- (e) comply with [clause 11(2)(a)](#LMS345269) in relation to those customers and clients when they are not seated at the table; and
+- (f) otherwise comply with the requirements in [clause 11(2)](#LMS345269) in relation to the activities to which this clause applies.
 
 (3) Nothing in this clause applies to—
 
@@ -254,11 +317,18 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 
 (4) A breach of subclause (2) (as applied by [clause 9](#LMS345266)) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
+(5) In this clause,—
+
+**club licence premises** means premises in which activities are undertaken under a licence under [section 21](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339483) of the Sale and Supply of Alcohol Act 2012
+
+**on-licence** has the same meaning as in [sections 14 to 16](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339476) of the Sale and Supply of Alcohol Act 2012.
+
 (5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Clause 12(2)(g): revoked, at 8 am on 21 May 2020, by [clause 5](#LMS345259).
+- Clause 12(2): replaced, at 11.59 am on 29 May 2020, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 12(5): inserted, at 11.59 am on 29 May 2020, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 - Clause 12(5): revoked, at 8 am on 21 May 2020, by [clause 5](#LMS345259).
 
 </details>
@@ -267,20 +337,35 @@ Wally goes back to the cafe to buy some food to take home. The general requireme
 
 #### 13 Specific proximity requirements for businesses and services
 
-(1) This clause applies to the extent that a business or service cannot operate without physical contact, or close proximity, between people, such as massage and hairdressing services, small passenger services, and professional or semi-professional sports.
+(1) This clause applies to the extent that a business or service cannot operate without physical contact, or close proximity, between people, such as massage and hairdressing services,  and professional or semi-professional sports.
 
 (2) Businesses and services must—
 
-- (a) ensure that all people who enter the workplace or use its services remain 1 metre away from each other and from workers (to the greatest extent practicable), except for workers and the people they are required to have physical contact with, or close proximity to, in order to carry out the activities of that business or service; and
-- (b) keep records to enable contact tracing of people who enter the workplace or use its services.
+- (a) ensure that all people who enter the workplace or use its services remain at least 1 metre away from each other and from workers (to the greatest extent practicable), except to the extent that workers are required to have physical contact with, or close proximity to, people in order to carry out the activities of that business or service; and
+- (b) otherwise comply with the requirements in [clause 11(2)](#LMS345269) in relation to the activities to which this clause applies.
 
 (3) A breach of subclause (2) (as applied by [clause 9](#LMS345266)) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
-(4) In this clause, **small passenger service** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(1): amended, at 11.59 am on 29 May 2020, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 13(2)(a): replaced, at 11.59 am on 29 May 2020, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 13(2)(b): replaced, at 11.59 am on 29 May 2020, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 13(4): revoked, at 11.59 am on 29 May 2020, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345289"></a>
 
-### Subpart 3 Gatherings
+### Subpart 3 Social gatherings
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: replaced, at 11.59 am on 29 May 2020, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345276"></a>
 
@@ -290,89 +375,89 @@ Nothing in this subpart prevents people from residing together in their home or 
 
 <a id="LMS345278"></a>
 
-#### 15 Types of gatherings
+#### 15 Social gathering defined
 
-(1) A **gathering**—
+In this order, **social gathering**—
 
-- (a) means a group of people who are intermingling, and includes both public and private activities; but—
+- (a) means a group of people who are intermingling; but
 - (b) does not include—
-  - (i) activities where people remain 2 metres away from each other to the greatest extent practicable (for example, activities carried out by people who are at a playground, beach, or park):
-  - (ii) activities (other than an authorised funeral or tangihanga gathering) undertaken at a business or service in compliance with [clauses 10 to 13](#LMS345268).
+  - (i) activities where people remain at least 2 metres away from each other to the greatest extent practicable (for example, activities carried out by people who are at a playground, beach, or park):
+  - (ii) activities that are undertaken at a business or service in compliance with [clauses 10 to 13](#LMS345268); but
+- (c) does include a gathering of people if—
+  - (i) the gathering is held at the facilities or venue of a business or service that has been hired for the gathering; but
+  - (ii) the gathering is not held for the purpose of a business or service.
 
-(2) A gathering is one of the following:
+<details><summary>Amendment history</summary>
 
-- (a) a higher-risk gathering (*see* [clause 16](#LMS345281)); or
-- (b) a gathering of friends and whānau (*see* [clause 17](#LMS345284)); or
-- (c) a lower-risk gathering (*see* [clause 18](#LMS345286)); or
-- (d) an authorised funeral or tangihanga gathering (*see* [clause 19](#LMS345288)).
+- Clause 15: replaced, at 11.59 am on 29 May 2020, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345281"></a>
 
-#### 16 Higher-risk gatherings
+#### 16 Number limits for social gatherings
 
-(1) A **higher-risk gathering** is a gathering other than—
+(1) A social gathering that exceeds 100 people in a defined space at any 1 time (the **number limit**) is prohibited.
 
-- (a) a gathering of friends and whānau; or
-- (b) a lower-risk gathering; or
-- (c) an authorised funeral or tangihanga gathering.
+(2) An organiser of a social gathering must ensure that the social gathering does not exceed, and is not likely to exceed, the number limit.
 
-(2) Higher-risk gatherings are not permitted.
+(3) A person in control of any premises, or of any defined space in any premises, in which a social gathering is held must ensure that the social gathering does not exceed, and is not likely to exceed, the number limit.
 
-(3) A person must not be part of a higher-risk gathering.
+(4) Workers who are providing services in relation to a social gathering are not to be counted as part of the number limit.
 
-(4) A person must not organise a higher-risk gathering.
+(5) A breach of subclause (2) or (3) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
-(5) A responsible person must not allow a higher-risk gathering to occur.
+<details><summary>Amendment history</summary>
 
-(6) A **responsible person** is,—
+- Clause 16: replaced, at 11.59 am on 29 May 2020, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 
-- (a) in relation to any gathering at any premises, the person who controls those premises; and
-- (b) in relation to a funeral or tangihanga, the funeral director or other person who arranges or organises the gathering.
-
-(7) A breach of subclause (3), (4), (5), or (6) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+</details>
 
 <a id="LMS345284"></a>
 
-#### 17 Gatherings of friends and whānau
+#### 17 Record-keeping requirements to enable contact tracing
 
-(1) A **gathering of friends and whānau** is a gathering—
+(1) A social gathering in which the requirements in subclause (2) are not met is prohibited.
 
-- (a) where every person who is part of the gathering knows, and can identify for the purposes of contact tracing, every other person who is part of the gathering; and
-- (b) that consists of either—
-  - (i) no more than 10 people; or
-  - (ii) more than 10 people who reside together in their household unit (**household unit A**), which includes—
-    - (A) children in shared custody arrangements who visit or live in household unit A for some of the time, and who visit or live in another household unit for some of the time; and
-    - (B) a shared caregiver (or someone acting on behalf of a shared caregiver) who visits or stays in household unit A for some of the time in order to visit or stay with children who are the subject of the shared caregiving arrangement, and who usually lives in another household unit.
+(2) The organiser of a social gathering, and the person in control of the defined space or premises in which a social gathering is held, must ensure that at least 1 of the following people keep records to enable contact tracing in relation to the social gathering:
 
-(2) A gathering of friends and whānau is permitted.
+- (a) the organiser of the social gathering:
+- (b) the person in control of the defined space or premises where the gathering is held:
+- (c) a participant in the social gathering.
+
+(3) Subclause (2) does not apply if every person at the social gathering knows, and can identify for the purposes of contact tracing, every other person who is a participant in the social gathering.
+
+(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17: replaced, at 11.59 am on 29 May 2020, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345286"></a>
 
 #### 18 Lower-risk gatherings
 
-(1) A **lower-risk gathering** is a gathering—
+<details><summary>Amendment history</summary>
 
-- (a) of no more than 10 people; and
-- (b) where any person who is part of the gathering does not know, or cannot identify for the purposes of contact tracing, every other person who is part of the gathering; and
-- (c) at which a person who is part of the gathering keeps records to enable contact tracing of the people who gather.
+- Clause 18: revoked, at 11.59 am on 29 May 2020, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 
-(2) A lower-risk gathering is permitted.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS345288"></a>
 
 #### 19 Authorised funeral or tangihanga gathering
 
-(1) An **authorised funeral or tangihanga gathering** is a gathering—
+<details><summary>Amendment history</summary>
 
-- (a) that is held for the purposes of a funeral service or tangihanga; and
-- (b) of no more than 50 people (not including workers); and
-- (c) is authorised under [clause 23](#LMS345299); and
-- (d) for which the funeral director or any other person who arranges or organises the funeral service or tangihanga—
-  - (i) registers the funeral service or tangihanga with the Ministry of Health (before it takes place); and
-  - (ii) declares that it is authorised under [clause 23](#LMS345299); and
-  - (iii) keeps records to enable contact tracing of all people who attend the funeral service or tangihanga.
+- Clause 19: revoked, at 11.59 am on 29 May 2020, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 
-(2) An authorised funeral or tangihanga gathering is permitted.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS345300"></a>
 
@@ -393,9 +478,10 @@ Nothing in this order prevents any person from assisting in, or responding to, a
 - (a) to the provision of health services:
 - (b) to people using a service for the carriage of passengers for hire or reward that is contracted or funded by the Ministry of Education, local authorities, or Auckland Transport for the sole or primary purpose of transporting school children to and from school:
 - (c) to people using public transport services:
-- (d) to residences (including care and protection and youth justice residences) established under [section 364](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989:
-- (e) within a corrections prison as defined in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
+- (d) to residential centres (including care and protection and youth justice residences), family homes, and group homes (including family group homes and community-based remand centres) that are approved or recognised for the time being by the Chief Executive of Oranga Tamariki as a place of care or treatment for the purposes of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) within a corrections prison as defined in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004 or any premises managed by or on behalf of the Department of Corrections:
 - (f) to custodial or detention services managed by the New Zealand Police, the Department of Corrections, or the Ministry of Justice, or within a courthouse:
+- (fa) to the administration of sentences and orders by the Department of Corrections, or on its behalf, in accordance with the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848):
 - (g) to people being transported for the purposes of the Department of Corrections and New Zealand Police fulfilling their purposes and performing their functions and duties:
 - (h) to the New Zealand Defence Force:
 - (i) to the New Zealand Police:
@@ -417,7 +503,16 @@ Nothing in this order prevents any person from assisting in, or responding to, a
 
 **health service** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**public transport service** has the same meaning as in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003, but includes air transport that is available to the public generally and excludes small passenger service vehicles (as defined in that Act).
+**public transport service** has the same meaning as in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003, but includes air transport that is available to the public generally.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(1)(d): replaced, at 11.59 am on 29 May 2020, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 21(1)(e): amended, at 11.59 am on 29 May 2020, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 21(1)(fa): inserted, at 11.59 am on 29 May 2020, by [clause 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+- Clause 21(4) **public transport service**: amended, at 11.59 am on 29 May 2020, by [clause 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
+
+</details>
 
 <a id="LMS345298"></a>
 
@@ -439,12 +534,13 @@ Nothing in this order prevents any person from assisting in, or responding to, a
 
 #### 23 Authorisations from this order
 
-(1) The Director-General of Health may, after having had regard to the purposes of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md), authorise, on conditions that the Director-General thinks fit, any class of funerals or tangihanga for the purposes of [clause 19(1)(c)](#LMS345288).
+<details><summary>Amendment history</summary>
 
-(2) The exemption must—
+- Clause 23: revoked, at 11.59 am on 29 May 2020, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020 (LI 2020/97).
 
-- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
-- (b) be notified in the *Gazette*.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS345303"></a>
 
@@ -501,5 +597,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/97-covid-19-public-health-response-alert-level-2-amendment-order-2020.md) (LI 2020/97)
 
 COVID-19 Public Health Response (Alert Level 2) Order 2020 (LI 2020/84): [clause 5](#LMS345259)
