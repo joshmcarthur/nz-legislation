@@ -10,9 +10,9 @@ gazetted: "2003-10-23"
 
 # Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2020-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2020
+**Version as at:** 1 June 2020
 
 **Former title:** Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003
 
@@ -304,7 +304,7 @@ The management agency must spend all levy money paid to it on the administration
 
 <a id="DLM220148"></a>
 
-#### 17 Records
+#### 17 Management agency must keep records
 
 (1) The management agency, or its agent, must, for each levy year, keep records of—
 
@@ -313,6 +313,52 @@ The management agency must spend all levy money paid to it on the administration
 - (c) how the levy money paid to it was spent.
 
 (2) The management agency must ensure that the records referred to in subclause (1) are retained for 7 years after the close of the levy year to which they relate.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17 heading: replaced, on 1 June 2020, by [clause 13](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315361) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS352559"></a>
+
+#### 17A Beekeepers must keep records
+
+(1) A beekeeper must, for each levy year, keep the following records:
+
+- (a) a record of the number of bee colonies owned by the beekeeper on 31 March:
+- (b) if ownership of a bee colony is transferred to or from the beekeeper, a record of—
+  - (i) the date of the transfer; and
+  - (ii) the name and address of the person to or from whom the colony was transferred:
+- (c) a copy of any declaration about bee products intended for export that the beekeeper makes to comply with export requirements specified under [section 60](../../../act/public/1999/93-animal-products-act-1999.md#DLM34835) of the Animal Products Act 1999.
+
+(2) A beekeeper must keep the records for 2 years.
+
+(3) A beekeeper must provide the management agency with any of the records it requests as soon as practicable after receiving the request.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, on 1 June 2020, by [clause 14](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315364) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS352563"></a>
+
+#### 17B Beekeepers must file returns on request
+
+(1) The management agency may, in a levy year, request in writing that a beekeeper file a return setting out the number of bee colonies owned by the beekeeper on 31 March of that levy year.
+
+(2) The beekeeper must—
+
+- (a) file the return as soon as practicable after receiving the request; and
+- (b) file the return in the form (if any) provided to the beekeeper by the management agency; and
+- (c) include the beekeeper’s name and contact details in the return.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17B: inserted, on 1 June 2020, by [clause 14](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315364) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
 
 <a id="DLM220149"></a>
 
