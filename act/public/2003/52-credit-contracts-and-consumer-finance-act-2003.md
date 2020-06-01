@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 June 2020
 
 **Assent:** 13 October 2003
 
@@ -97,7 +97,7 @@ In this Act,—
 - (b) [Part 2](#DLM212746) contains provisions relating to consumer credit contracts, including provisions relating to when a credit contract is a consumer credit contract, when a lease of goods is to be treated as a consumer credit contract (instead of a consumer lease), disclosure, interest charges, fees, payments, and changes to consumer credit contracts on the grounds of unforeseen hardship:
 - (c) [Part 3](#DLM213124) contains provisions relating to consumer leases, credit-related insurance, repayment waivers, extended warranties, and buy-back transactions of land:
 - (ca) [Part 3A](#DLM6501334) contains provisions relating to repossession of consumer goods under consumer credit contracts:
-- (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, and certain provisions concerning the Commerce Commission:
+- (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, enforceable undertakings, pecuniary penalties, and certain provisions concerning the Commerce Commission:
 - (e) [Part 5](#DLM213506) contains provisions relating to the reopening of oppressive credit contracts, consumer leases, and buy-back transactions of land:
 - (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to contracting out, regulations, consequential amendments, and transitional arrangements.
 
@@ -106,6 +106,7 @@ In this Act,—
 - Section 4(ab): inserted, on 6 June 2015, by [section 5(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): inserted, on 6 June 2015, by [section 5(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): amended, on 13 January 2020, by [section 18](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 4(d): amended, on 1 June 2020, by [section 5(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -560,10 +561,11 @@ This Act binds the Crown.
 
 (2) In relation to those principles, this Act provides for—
 
-- (a) the court to make compensation and other orders, or to grant an injunction, in respect of a breach of the principles (*see* [sections 93(aa) and 96(1)(aa)](#DLM213172)):
+- (a) the court to make compensation and other orders, or to grant an injunction, in respect of a breach of the principles (*see* [sections 93(aa)](#DLM213172), [96(1)(aa)](#DLM213176), [98A](#LMS347752), [98B](#LMS347754), and [107A](#LMS301454)):
+- (aa) the debtor to be entitled to recover statutory damages if the creditor breaches certain of the principles (*see* [section 88](#DLM213165)):
 - (b) creditors to make decisions on hardship applications under [section 55](#DLM213108) in compliance with the principles (*see* [section 57A](#DLM6502097)):
 - (c) creditors to comply with the principles in relation to a repossession of consumer goods (*see* [sections 83E(1)(c)](#DLM6501341) and [83Q](#DLM6501366)):
-- (d) the District Court to order persons not to act as creditors, lessors, or transferees if those persons have failed, more than once, to comply with the principles (*see* [section 108(1)(a)(v)](#DLM213193)):
+- (d) the District Court to order persons not to act as creditors, lessors, or transferees if those persons have failed to comply with the principles (*see* [section 108(1)(a)(v)](#DLM213193)):
 - (e) the court to have regard to compliance with the principles when deciding whether to reopen an agreement under [Part 5](#DLM213506) (*see* [section 124(1)(b)](#DLM213514)).
 
 (3) This Part also provides for requirements to make publicly available standard form contract terms and information about the costs of borrowing.
@@ -571,6 +573,9 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9A(2)(a): amended, on 1 June 2020, by [section 8(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9A(2)(aa): inserted, on 1 June 2020, by [section 8(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9A(2)(d): amended, on 1 June 2020, by [section 8(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9A(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -603,7 +608,7 @@ This Act binds the Crown.
 - (a) a creditor under a consumer credit contract:
 - (b) a transferee under a buy-back transaction
 
-**relevant guarantee** means a guarantee given, or proposed to be given, in respect of a consumer credit contract
+**relevant guarantee** means a guarantee given, or proposed to be given, by a natural person in respect of a consumer credit contract, but does not include a guarantee under which the guarantor is a trustee acting in their capacity as a trustee of a family trust or as a partner of a partnership under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
 
 **relevant insurance contract** means, in relation to a lender, a credit-related insurance contract entered into, or to be entered into, by a borrower if—
 
@@ -628,7 +633,7 @@ This Act binds the Crown.
 - Section 9B: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 9B(1) **agreement** paragraph (a): amended, on 13 January 2020, by [section 20(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 9B(1) **lender** paragraph (a): amended, on 13 January 2020, by [section 20(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Section 9B(1) **relevant guarantee**: replaced, on 13 January 2020, by [section 20(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9B(1) **relevant guarantee**: replaced, on 1 June 2020, by [section 9(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -660,7 +665,9 @@ This Act binds the Crown.
   - (i) the credit or finance provided under the agreement will meet the borrower's requirements and objectives; and
   - (ii) the borrower will make the payments under the agreement without suffering substantial hardship; and
 - (b) assist the borrower to reach an informed decision as to whether or not to enter into the agreement and to be reasonably aware of the full implications of entering into the agreement, including by ensuring that—
-  - (i) any advertising is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
+  - (i) any advertising—
+    - (A) complies with the advertising standards set out in the regulations; and
+    - (B) is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
   - (ii) the terms of the agreement are expressed in plain language in a clear, concise, and intelligible manner; and
   - (iii) any information provided by the lender to the borrower is not presented in a manner that is, or is likely to be, misleading, deceptive, or confusing; and
 - (c) assist the borrower to reach informed decisions in all subsequent dealings in relation to the agreement, including by ensuring that—
@@ -701,6 +708,8 @@ This Act binds the Crown.
   - (i) any advertising distributed by the lender is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
   - (ii) any information provided by the lender to the borrower is not presented in a manner that is, or is likely to be, misleading, deceptive, or confusing.
 
+(5A) In subsections (3)(a), (4)(a), and (5)(a), the requirement to make **reasonable inquiries** so as to be satisfied of a matter includes a requirement to comply with regulations made under [section 138(1)(abd)](#DLM213530).
+
 (6) Subsections (3)(b)(iii) and (c)(ii), (4)(b)(ii), and (5)(b)(ii) do not apply to information that is subject to [section 32(1)](#DLM212777).
 
 (7) For the purposes of the inquiries required under subsections (3)(a), (4)(a), and (5)(a), the lender may rely on information provided by the borrower or guarantor unless the lender has reasonable grounds to believe the information is not reliable.
@@ -709,6 +718,8 @@ This Act binds the Crown.
 
 - Section 9C: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 9C(2)(a): replaced, on 13 January 2020, by [section 21](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85590) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9C(3)(b)(i): replaced, on 1 June 2020, by [section 10(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(5A): inserted, on 1 June 2020, by [section 10(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -768,15 +779,16 @@ This Act binds the Crown.
 
 - (a) the nature and extent of inquiries a lender should make before entering into an agreement, before a relevant guarantee is given, or before a relevant insurance contract is entered into:
 - (b) the processes, practices, or procedures that a lender should follow—
-  - (i) to ensure that advertising for providing credit or finance under agreements is not, or is not likely to be, misleading, deceptive, or confusing to borrowers:
-  - (ii) when making reasonable inquiries referred to in [section 9C(3)(a), (4)(a), and (5)(a)](#DLM6501318) so as to be satisfied of the matters referred to in those paragraphs:
-  - (iii) to give the assistance referred to in [section 9C(3)(b) and (c), (4)(b), and (5)(b)](#DLM6501318) (including where the borrower's or guarantor's first language is not English):
+  - (i) to ensure that advertising for providing credit or finance under agreements complies with the advertising standards set in the regulations and is not, or is not likely to be, misleading, deceptive, or confusing to borrowers:
+  - (ii) when making reasonable inquiries referred to in [section 9C(3)(a), (4)(a), and (5)(a)](#DLM6501318) so as to be satisfied of the matters referred to in those paragraphs and to comply with the regulations relating to those requirements:
+  - (iii) to give the assistance referred to in [section 9C(3)(b) and (c), (4)(b), and (5)(b)](#DLM6501318) (including where the borrower or guarantor may not have a good understanding of the language in which the lender is otherwise providing information):
   - (iv) to ensure that the lender treats borrowers, guarantors, and their property (or property in their possession) reasonably and in an ethical manner:
   - (v) in the case of an agreement or a guarantee to which [Part 5](#DLM213506) applies, to ensure that the agreement or guarantee is not oppressive, the lender does not exercise a right or power conferred by the agreement or guarantee in an oppressive manner, and the lender does not induce the borrower to enter into the agreement, or the guarantor to give the guarantee, by oppressive means:
   - (vi) to promote or facilitate compliance with the legal obligations referred to in [section 9C(3)(f) and (4)(e)](#DLM6501318) (for example, by reference to compliance programmes):
   - (vii) to ensure that fees are not unreasonable in terms of [section 41](#DLM212789), [80](#DLM213153), or [82](#DLM213155):
 - (c) the circumstances in which the lender should require or recommend independent legal advice to be obtained:
 - (d) the processes, practices, or procedures that a lender should follow for the purposes of [Part 3A](#DLM6501334):
+- (da) the processes, practices, or procedures that a lender should follow for the purposes of debt collection:
 - (e) any other matter that promotes or facilitates the lender responsibility principles (set out in [section 9C(2)](#DLM6501318)) and that is not inconsistent with any other enactment.
 
 (2) The Code may also contain different provisions in relation to particular—
@@ -789,6 +801,10 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9F: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9F(1)(b)(i): amended, on 1 June 2020, by [section 12(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184206) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9F(1)(b)(ii): amended, on 1 June 2020, by [section 12(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184206) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9F(1)(b)(iii): amended, on 1 June 2020, by [section 12(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184206) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9F(1)(da): inserted, on 1 June 2020, by [section 12(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184206) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -894,11 +910,12 @@ Section 9H(2A) and (2B) repealed on 15 August 2020.
 
 (4) The lender must, immediately after receiving the request of any person, supply a copy of its standard form contract terms, free of charge, to that person (regardless of whether subsection (3) applies).
 
-(5) The lender may, for the purposes of subsection (4), supply the copy by way of an electronic communication if the person who made the request consents to receive the copy in that manner.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 9J: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9J(5): repealed, on 1 June 2020, by [section 13](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS245325) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -986,6 +1003,8 @@ This Part applies to consumer credit contracts.
 
 (1B) The reference to intention in subsections (1)(b) and (1A) is a reference to the debtor's intention.
 
+(1C) An arrangement or a facility is also a consumer credit contract if regulations declare it to be a consumer credit contract.
+
 (2) This section is subject to [sections 14](#DLM212752) and [15](#DLM212753).
 
 Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 6(1) (Qld)
@@ -995,6 +1014,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 6(1) 
 - Section 11(1)(b): replaced, on 6 June 2015, by [section 10(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 11(1A): inserted, on 6 June 2015, by [section 10(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 11(1B): inserted, on 6 June 2015, by [section 10(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 11(1C): inserted, on 1 June 2020, by [section 14](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184207) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1122,6 +1142,26 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 10(1)
 - Section 16(1B): inserted, on 6 June 2015, by [section 14(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109012) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 16(3): inserted, on 6 June 2015, by [section 14(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109012) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 16(4): inserted, on 6 June 2015, by [section 14(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109012) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
+<a id="LMS352884"></a>
+
+#### 16A Mobile trader credit sales treated as consumer credit contract
+
+(1) For the purposes of this Act, a credit sale under which a mobile trader supplies consumer goods to a natural person is to be treated as a credit contract and a consumer credit contract.
+
+(2) If subsection (1) applies,—
+
+- (a) the mobile trader under the credit sale is to be treated as a creditor; and
+- (b) the person to whom the goods are supplied is to be treated as a debtor; and
+- (c) this Act applies with all other necessary modifications as if the credit sale were a credit contract and a consumer credit contract.
+
+(3) This section prevails over [section 15](#DLM212753).
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 1 June 2020, by [section 15](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS255600) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1946,6 +1986,35 @@ The purpose of this subpart is—
 
 </details>
 
+<a id="LMS352900"></a>
+
+#### 45B Outline of this subpart
+
+(1) This subpart provides for rules about the following matters:
+
+- (a) the maximum costs of borrowing that are recoverable under certain high-cost consumer credit contracts and related consumer credit contracts:
+- (b) restrictions on entry into further high-cost consumer credit contracts:
+- (c) the maximum rate of charge that is recoverable under a high-cost consumer credit contract:
+- (d) no compound interest under high-cost consumer credit contracts.
+
+(2) In relation to those matters, this Act provides for—
+
+- (a) compensation, other orders, or injunctions (*see* [sections 93(a)](#DLM213172) and [96(1)(a)](#DLM213176)):
+- (b) statutory damages (*see* [section 88](#DLM213165)):
+- (c) other court orders (*see* [section 94](#DLM213173)):
+- (d) pecuniary penalties (*see* [subpart 5A](#LMS301463) of Part 4).
+
+(3) In addition,—
+
+- (a) [section 48](#DLM212799) applies in some cases:
+- (b) *see* [section 124(1)(ea)](#DLM213514) (guidelines for reopening credit contracts).
+
+<details><summary>Amendment history</summary>
+
+- Section 45B: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 <a id="LMS347717"></a>
 
 #### 45C Meaning of high-cost consumer credit contract
@@ -1971,6 +2040,25 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 45C: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS352904"></a>
+
+#### 45D Power to increase interest rate that defines high-cost consumer credit contract
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, increase the interest rate that defines a high-cost consumer credit contract (the **increase**).
+
+(2) However, the Minister may make a recommendation only if he or she—
+
+- (a) is satisfied that the increase is no greater than is necessary to take account of a rise in market interest rates; and
+- (b) is satisfied that the increase is necessary or desirable in order to avoid harm or disruption to credit markets that would otherwise be caused by the rise in market interest rates (that is, because more credit contracts would be within the bracket than would be the case if the rise in market rates had not occurred); and
+- (c) is satisfied that the increase is not inconsistent with the purpose of this subpart; and
+- (d) has consulted the Reserve Bank of New Zealand and the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 45D: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -2041,6 +2129,75 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 
 </details>
 
+<a id="LMS352910"></a>
+
+#### 45F Certain high-cost consumer credit contracts with other creditors prohibited
+
+(1) No creditor (**C**) may enter into a high-cost consumer credit contract with—
+
+- (a) a debtor who has an unpaid balance on any high-cost consumer credit contract under which the creditor is a person other than C; or
+- (b) a person who has had, at any time within the preceding 15 days, an unpaid balance on any high-cost consumer credit contract under which the creditor is a person other than C.
+
+  **Example**
+
+  **Example**
+
+  In the example above, Ms D would not be able to refinance on 2 March by entering into a further high-cost consumer credit contract with another creditor.
+
+(2) A creditor (**C**) has a defence in connection with a breach of this section if C proves that, before entering into the contract,—
+
+- (a) C complied with [section 9C](#DLM6501318) in respect of the requirement to make reasonable inquiries; and
+- (b) C had reasonable grounds to believe that during the relevant period the person did not have an unpaid balance on any high-cost consumer credit contract under which the creditor is a person other than C.
+
+<details><summary>Amendment history</summary>
+
+- Section 45F: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS352915"></a>
+
+#### 45G High-cost consumer credit contracts with certain repeat debtors prohibited
+
+(1) No creditor (**C**) may enter into a high-cost consumer credit contract with a debtor who has entered into 2 or more high-cost consumer credit contracts at any time within the preceding 90 days.
+
+(2) A creditor (**C**) has a defence in connection with a breach of this section if C proves that, before entering into the contract,—
+
+- (a) C complied with [section 9C](#DLM6501318) in respect of the requirement to make reasonable inquiries; and
+- (b) C had reasonable grounds to believe that the debtor had not entered into 2 or more high-cost consumer credit contracts during the relevant period.
+
+<details><summary>Amendment history</summary>
+
+- Section 45G: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS352922"></a>
+
+#### 45H Rate cap
+
+(1) The maximum rate of charge that is recoverable under a high-cost consumer credit contract is 0.8% per day, calculated in accordance with the regulations as a proportion of the amount of credit provided.
+
+(2) A high-cost consumer credit contract must not provide for an amount to be recoverable that will result in that maximum rate being exceeded or that is capable of resulting in that maximum rate being exceeded.
+
+(3) No person may be a creditor under a high-cost consumer credit contract that contravenes this section or accept a payment, or debit a fee or charge to the debtor’s account, in a way that results in that maximum rate being exceeded.
+
+(4) [Section 48](#DLM212799) also applies if a payment results in that maximum rate being exceeded.
+
+(5) In this section,—
+
+**charge** means the costs of borrowing within the meaning of [section 45E](#LMS347730), excluding default fees
+
+**credit provided** means the unpaid balance excluding any amount that the regulations state must be excluded.
+
+(6) A contract or creditor does not contravene this section if the maximum rate is exceeded only because of a part prepayment or full prepayment.
+
+<details><summary>Amendment history</summary>
+
+- Section 45H: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 <a id="LMS347743"></a>
 
 #### 45I Compound interest prohibited
@@ -2103,6 +2260,33 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 <details><summary>Amendment history</summary>
 
 - Section 45K: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Review of subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS352926"></a>
+
+#### 45L Review of subpart
+
+(1) The Minister must, as soon as practicable after the expiry of 3 years from the commencement of this section,—
+
+- (a) review the operation and effectiveness of this subpart; and
+- (b) prepare a report on that review.
+
+(2) The review must consider, in particular, whether the interest rate that defines a high-cost consumer credit contract should be reduced to a rate between 30% and 50%.
+
+(3) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 45L: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -3759,20 +3943,18 @@ If the right to reinstate the credit contract is exercised under [section 83ZB](
 
 <a id="DLM6501400"></a>
 
-#### 83ZH Extinguishment of creditor's security interest and subordinate security interests on sale
+#### 83ZH Extinguishment of creditor’s security interest and subordinate security interests on sale
 
 (1) If consumer goods have been sold under [section 83Z](#DLM6501387) or [83ZF](#DLM6501398), the following interests are extinguished on the sale of the consumer goods:
 
-- (a) the security interest of the creditor who sold the consumer goods:
-- (b) all security interests in the consumer goods and their proceeds that are subordinate to the security interest of the creditor who sold the consumer goods.
+- (a) the security interest in the consumer goods of the creditor who sold the consumer goods:
+- (b) all security interests in the consumer goods that are subordinate to the security interest of the creditor who sold the consumer goods.
 
-(2) In subsection (1), **proceeds** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999.
-
-1997 No 85 [s 32B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
+(2) *See* the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) in respect of security interests in the proceeds of the consumer goods.
 
 <details><summary>Amendment history</summary>
 
-- Section 83ZH: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83ZH: replaced, on 1 June 2020, by [section 29](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS245330) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -4188,7 +4370,7 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 - (aaa) in the case of a breach of [section 9C(3)(a)](#DLM6501318) (failure to make reasonable inquiries before entering into an agreement), an amount equal to the interest charges, credit fees, and default fees that have become payable under the agreement or, in the case of a breach of section 9C(3)(a) that relates to a material change, an amount equal to the interest charges, credit fees, and default fees that have become payable as a result of the change; and
 - (aab) in the case of a breach of [section 9C(4)(a)](#DLM6501318) (failure to make reasonable inquiries before a guarantee is given), the amount paid by the guarantor in order to comply with the guarantee; and
 - (aac) in the case of a breach of [section 9C(5)(a)](#DLM6501318) (failure to make reasonable inquiries before entering into a relevant insurance contract), the amount paid by the borrower under the contract; and
-- (aad) in the case of a breach of section 45F or 45G, an amount equal to the interest charges, credit fees, and default fees that have become payable under the contract that was entered into in breach of the relevant section; and
+- (aad) in the case of a breach of [section 45F](#LMS352910) or [45G](#LMS352915), an amount equal to the interest charges, credit fees, and default fees that have become payable under the contract that was entered into in breach of the relevant section; and
 - (a) in the case of a breach of [section 18](#DLM212759), an amount equal to the interest charges, credit fees, and default fees payable under the consumer credit contract during the period to which the breach relates; and
 - (b) in the case of a breach of [section 24](#DLM212767), an amount equal to the interest charges, credit fees, and default fees payable under the consumer credit contract during the period commencing on the date that the request for disclosure was received and ending on the earlier of the following:
   - (i) the day on which disclosure was made in accordance with [section 24](#DLM212767):
@@ -5154,22 +5336,19 @@ In any proceedings under this subpart for a pecuniary penalty,—
   - (ii) is, or has been, a creditor under a credit contract that has been reopened under the Credit Contracts Act 1981; or
   - (iii) is, or has been, a creditor under a credit contract, a lessor under a consumer lease, or a transferee under a buy-back transaction that has been reopened under [section 120](#DLM213510); or
   - (iv) is, or has been, a buy-back promoter in connection with a buy-back transaction that has been reopened under [section 120](#DLM213510); or
-  - (v) has failed, more than once, to comply with any of the provisions of this Act (including, to avoid doubt, the lender responsibility principles (*see* [section 9C(2)](#DLM6501318)); or
-  - (vi) was a director or principal officer of a body corporate at the time the body corporate acted in the manner referred to in subparagraphs (i) to (v); and
+  - (v) has failed to comply with any of the provisions of this Act (including, to avoid doubt, the lender responsibility principles (*see* [section 9C(2)](#DLM6501318)); or
+  - (va) has failed to comply with any of the provisions of any of the following Acts or of any equivalent overseas legislation:
+    - (A) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
+    - (B) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
+    - (C) the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111); or
+  - (vi) was a director or principal officer of a body corporate at the time the body corporate acted in the manner referred to in subparagraphs (i) to (va); and
 - (b) in the opinion of the District Court, the person is not a fit and proper person to—
   - (i) enter into consumer credit contracts as a creditor; or
   - (ii) enter into consumer leases as a lessor; or
   - (iii) enter into buy-back transactions as a transferee; or
   - (iv) act as a buy-back promoter in connection with a buy-back transaction.
 
-(1A) However, the District Court may not make an order under subsection (1) on the basis of—
-
-- (a) a conviction referred to in subsection (1)(a)(i) if—
-  - (i) the court is satisfied that the direct and indirect consequences of the order would be out of all proportion to the gravity of the offence for which the person was convicted; and
-  - (ii) the person has no other convictions for an offence against this Act or for a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961):
-- (b) the person being a buy-back promoter referred to in subsection (1)(a)(iv) if—
-  - (i) the court is satisfied that the direct and indirect consequences of the order would be out of all proportion to the gravity of any misconduct of the buy-back promoter in connection with the buy-back transaction; and
-  - (ii) the buy-back promoter has not been connected with any other reopening of a buy-back transaction under [section 120](#DLM213510).
+(1A) *\[Repealed\]*
 
 (2) The matters are—
 
@@ -5186,8 +5365,10 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 - Section 108(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 108(1)(a)(v): replaced, on 6 June 2015, by [section 71(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109192) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 108(1A): inserted, on 6 June 2015, by [section 71(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109192) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 108(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 108(1)(a)(v): amended, on 1 June 2020, by [section 44(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 108(1)(a)(va): inserted, on 1 June 2020, by [section 44(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 108(1)(a)(vi): amended, on 1 June 2020, by [section 44(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 108(1A): repealed, on 1 June 2020, by [section 44(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -5660,7 +5841,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 - (a) declaring that any class of arrangements or facilities are not credit contracts:
 - (b) declaring any class of arrangements or facilities that has, or is intended to have, the effect of a person receiving a loan, or goods or services with deferred payment, to be consumer credit contracts:
-- (c) declaring any class of consumer credit contracts to be high-cost consumer credit contracts or related consumer credit contracts for the purposes of subpart 6A of Part 2 (provisions relating to debtors under high-cost consumer credit contracts).
+- (c) declaring any class of consumer credit contracts to be high-cost consumer credit contracts or related consumer credit contracts for the purposes of [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts).
 
 (2) A power in this section to make regulations may be used only on the recommendation of the Minister, and the Minister may make a recommendation only if the Minister—
 
@@ -5782,8 +5963,8 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (e) prescribing model disclosure statements for the purposes of [section 34](#DLM212779) that comply with [section 32](#DLM212777), and the terms and conditions on which the model disclosure statements may be used:
 - (f) prescribing, for the purposes of [section 33](#DLM212778), the assumptions that may be made when disclosing information that is required to be disclosed under this Act and the terms and conditions (if any) that apply to those assumptions:
 - (fa) providing for the calculation of matters in paragraph (b) or (c) of the definition of **high-cost consumer credit contract**:
-- (fb) prescribing a procedure or procedures for calculating the maximum rate of charge for the purposes of section 45H (rate cap):
-- (fc) prescribing, for the purposes of section 45H, the assumptions that may be made when calculating the maximum rate of charge and the terms and conditions (if any) that apply to those assumptions:
+- (fb) prescribing a procedure or procedures for calculating the maximum rate of charge for the purposes of [section 45H](#LMS352922) (rate cap):
+- (fc) prescribing, for the purposes of [section 45H](#LMS352922), the assumptions that may be made when calculating the maximum rate of charge and the terms and conditions (if any) that apply to those assumptions:
 - (g) prescribing a procedure or procedures for calculating a reasonable estimate of a creditor's loss arising from full prepayment:
 - (h) prescribing, for the purposes of [section 52](#DLM213104), the procedure for calculating a proportionate rebate of any premium paid for any consumer credit insurance product financed under a consumer credit contract:
 - (ha) prescribing, for the purposes of [section 52A](#DLM6502084) or [52B](#DLM6502085), the procedure for calculating a proportionate rebate of any additional consideration paid for a repayment waiver or extended warranty:
@@ -6103,7 +6284,7 @@ In this schedule,—
 
 (1) This clause applies to a credit contract if,—
 
-- (a) immediately before the [Regulatory Systems Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548) came into force, Part 3A applied to the contract; but
+- (a) immediately before the Regulatory Systems Act 2019 came into force, [Part 3A](#DLM6501334) applied to the contract; but
 - (b) the contract is not a consumer credit contract.
 
 (2) The following provisions continue to apply to the contract as if that contract were a consumer credit contract:
@@ -6243,9 +6424,9 @@ The first advance of $100 in the pre-commencement contract caps the maximum cost
 
 **Sections 45F and 45G**
 
-(3) In section 45F (certain high-cost consumer credit contracts with other creditors prohibited), an existing agreement counts in the same way as a new agreement for the purpose of determining whether a person has had an unpaid balance on any high-cost consumer credit contract at any time within the preceding 15 days.
+(3) In [section 45F](#LMS352910) (certain high-cost consumer credit contracts with other creditors prohibited), an existing agreement counts in the same way as a new agreement for the purpose of determining whether a person has had an unpaid balance on any high-cost consumer credit contract at any time within the preceding 15 days.
 
-(4) In section 45G (high-cost consumer credit contracts with certain repeat debtors prohibited), an existing agreement counts in the same way as a new agreement for the purpose of determining whether a person has entered into a high-cost consumer credit contract at any time within the preceding 90 days.
+(4) In [section 45G](#LMS352915) (high-cost consumer credit contracts with certain repeat debtors prohibited), an existing agreement counts in the same way as a new agreement for the purpose of determining whether a person has entered into a high-cost consumer credit contract at any time within the preceding 90 days.
 
 <details><summary>Amendment history</summary>
 
@@ -6440,6 +6621,8 @@ The following information is the key information concerning a consumer credit co
 
   “The total amount that you can be required to pay under this contract is $268. This is the $200 advanced to you plus the $68 maximum amount.”
 
+- (nc) if the contract is a high-cost consumer credit contract, a statement of the rate of charge under the contract, as required to be calculated in accordance with [section 45H](#LMS352922) and the regulations:
+
 **Payments required**
 
 - (o) if more than 1 payment is to be made—
@@ -6474,6 +6657,10 @@ The following information is the key information concerning a consumer credit co
 **Debtor's right to cancel**
 
 - (s) a statement of the debtor's cancellation rights under [section 27](#DLM212771):
+- (saa) if the consumer credit contract is also a layby sale agreement,—
+  - (i) a statement of the debtor’s cancellation rights under [section 36F(1)](../1986/121-fair-trading-act-1986.md#DLM6156626) of the Fair Trading Act 1986; and
+  - (ii) whether or not a cancellation charge under [section 36F(3)](../1986/121-fair-trading-act-1986.md#DLM6156626) of that Act will be imposed; and
+  - (iii) if a cancellation charge will be imposed, the amount of the charge (if a fixed charge will be imposed) or a clear description of how the charge will be calculated:
 
 **Debtor's right to apply for relief on grounds of unforeseen hardship**
 
@@ -6506,10 +6693,12 @@ The following information is the key information concerning a consumer credit co
 - Schedule 1 paragraph (aa): inserted, on 6 June 2015, by [section 80(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (na): inserted, on 1 May 2020, by [section 55(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (nb): inserted, on 1 May 2020, by [section 55(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1 paragraph (nc): inserted, on 1 June 2020, by [section 55(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (q): replaced, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (qa) heading: inserted, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (qa): inserted, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (s): replaced, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule 1 paragraph (saa): inserted, on 1 June 2020, by [section 55(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (sa) heading: inserted, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (sa): inserted, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (ua) heading: inserted, on 6 June 2015, by [section 80(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
