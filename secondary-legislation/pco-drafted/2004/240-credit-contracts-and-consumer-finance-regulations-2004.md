@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2020
+**Version as at:** 1 June 2020
 
 Silvia Cartwright, Governor-General
 
@@ -293,6 +293,48 @@ This gives a weighted average annual interest rate that day of 58.3%—so it wil
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 May 2020, by [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Rate of charge
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2020, by [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS352408"></a>
+
+#### 6B Rate of charge
+
+(1) For the purposes of [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act, the rate of charge must be calculated as follows:
+
+![Rate of charge](240-credit-contracts-and-consumer-finance-regulations-2004/creditr6bg1.jpg)
+
+where—
+
+*c* is the total amount of charges (as defined in [section 45H(5)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act) that is payable under the contract
+
+*r* is the rate of charge (percent)
+
+*T* is the number of days between the first advance under the contract and the final payment made, or anticipated to be made, under the contract
+
+*t* is day t
+
+*U<sub>t</sub>* is the unpaid daily balance on that day excluding the amount of the costs of borrowing within the meaning of [section 45E](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS347730) of the Act that have accrued under the contract.
+
+**Example**
+
+**Example**
+
+A contract provides for a $500 loan with 200% interest pa and a $20 establishment fee with 4 weekly repayments. The contract provides for total interest and fees of $70.80 to be charged under the contract. The rate of charge calculation requires that amount to be divided by the sum of the daily balances of credit provided. In this case, that sum is $9,131.19. So the rate of charge is 0.775%.
+
+(2) For purposes of the definition of **credit provided** in [section 45H(5)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act, the amount that must be excluded from the unpaid balance is the amount of the costs of borrowing within the meaning of [section 45E](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS347730) of the Act that have accrued under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 1 June 2020, by [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
