@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 1 June 2020
 
 **Assent:** 17 December 1986
 
@@ -1645,33 +1645,17 @@ The purpose of this Part is to set out in one place the rules applying to—
 
 (3) For the purposes of subsection (1)(b), a deposit paid by the consumer for the goods is an instalment.
 
-(4) Despite [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003, a layby sale agreement is not a credit contract for the purposes of that Act if no interest charges, and no credit fees, are payable under the layby sale agreement.
+(4) *\[Repealed\]*
 
-(5) In subsection (4) and in this subsection,—
-
-**associated person** has the same meaning as in [section 8A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212740) of the Credit Contracts and Consumer Finance Act 2003
-
-**credit fees**—
-
-- (a) means fees or charges payable by a consumer under a layby sale agreement, or payable by a consumer to, or for the benefit of, the supplier in connection with a layby sale agreement; and
-- (b) includes—
-  - (i) a fee or charge payable on a breach of a layby sale agreement by a consumer or on the enforcement of a layby sale agreement by a supplier:
-  - (ii) a fee or charge payable by a consumer for an amount payable, or to reimburse an amount paid, by the supplier to an associated person of the supplier; but
-- (c) does not include—
-  - (i) a cancellation charge referred to in [section 36F](#DLM6156626):
-  - (ii) charges for an optional service:
-  - (iii) government charges, duties, taxes, or levies:
-  - (iv) a fee or charge payable by a consumer for an amount payable, or to reimburse an amount paid, by the supplier to another person who is not an associated person of the supplier
-
-**interest charge** means a charge that accrues over time and is determined by applying a rate to the whole or any part of the outstanding amount that the consumer is required to pay to the supplier under the layby sale agreement (and includes any additional interest charge payable on a breach of a layby sale agreement by a consumer).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 36B: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 36B(2): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 36B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 36B(4): amended, on 17 June 2014, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 36B(5): inserted, on 17 June 2014, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 36B(4): repealed, on 1 June 2020, by [section 57](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184319) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 36B(5): repealed, on 1 June 2020, by [section 57](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184319) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1700,9 +1684,12 @@ The purpose of this Part is to set out in one place the rules applying to—
 - (b) the total price payable under the agreement is disclosed in the agreement; and
 - (c) the agreement is dated.
 
+(3) This section and [section 36D](#DLM6156624) do not apply to a layby sale agreement that is a consumer credit contract to which [subpart 2](#DLM6156637) of Part 2 of the Credit Contracts and Consumer Finance Act 2003 applies (which relates to required disclosure).
+
 <details><summary>Amendment history</summary>
 
 - Section 36C: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36C(3): inserted, on 1 June 2020, by [section 58](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184320) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -4234,6 +4221,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81): Part 2 [subpart 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184321)
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 5](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85601)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
@@ -4253,8 +4242,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
-
-Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 [Fair Trading Amendment Act 2013](../2013/143-fair-trading-amendment-act-2013.md#DLM3672903) (2013 No 143)
 
