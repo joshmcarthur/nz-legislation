@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 3 June 2020
 
 **Assent:** 20 December 1994
 
@@ -4002,7 +4002,7 @@ An information holder who is required to disclose information in relation to a p
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3AC heading: inserted, on 1 April 2019 (replaced 18 March 2019 (with effect from 1 April 2019), by [section 12](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55317) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5)), by [section 270](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Subpart 3AC heading: inserted, on 1 April 2019 (replaced 18 March 2019 (with effect from 1 April 2019), by [section 12](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55317) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5)), by [section 270](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175659) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -27222,7 +27222,7 @@ This schedule contains the following parts:
 
 Subject to [clause 2](#LMS198022), the Commissioner must write off the following amounts under [section 22J](#LMS191597):
 
-- (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $50:
+- (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $200:
 - (b) an amount of tax relating to reportable income that is derived for a tax year by an individual solely from—
   - (i) an income-tested benefit:
   - (ii) an education grant:
@@ -27236,6 +27236,7 @@ Subject to [clause 2](#LMS198022), the Commissioner must write off the following
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 1: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 8 clause 1(a): amended, on 3 June 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md#LMS349489) of the Tax Administration (Write Off Amount) Order 2020 (LI 2020/102).
 
 </details>
 
@@ -28246,6 +28247,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tax Administration (Write Off Amount) Order 2020](../../../secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md#LMS349484) (LI 2020/102)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
