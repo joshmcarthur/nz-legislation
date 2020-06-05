@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 5 June 2020
 
 **Former title:** Family Courts Rules 2002
 
@@ -246,6 +246,17 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 **DCRs** means the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
 
+**electronic address** means any personal identifier on any electronic messaging system to which a document in electronic form may be directed for the attention of a particular user of that system and includes, without limitation,—
+
+- (a) an email address:
+- (b) a fax number:
+- (c) a remotely accessible location in a file directory on a computer hard drive or server (including an Internet-based server)
+
+**emergency** means a disruption that arises from—
+
+- (a) a state of emergency declared under [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (b) an epidemic notice given under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
+
 **family law Act** means an Act that provides for proceedings to be heard and determined by a court
 
 **fee** means a court fee prescribed by the [Family Courts Fees Regulations 2009](../2009/88-family-courts-fees-regulations-2009.md#DLM1847800)
@@ -336,6 +347,8 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **court**: replaced, on 1 July 2019, by [rule 47(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **DCRs**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **electronic address**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 8(1) **emergency**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **HCRs** or **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -414,10 +427,16 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 (4) An order made by a Judge may be signed by a Registrar in his or her own name and description.
 
+(5) In the event that there is an emergency in the area in which a court office is situated and an order made by a Registrar or Judge in that office is to be transmitted electronically, a Registrar of the office, or any other office, may sign the order electronically if the electronic signature—
+
+- (a) adequately identifies the Registrar; and
+- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the signature is required.
+
 <details><summary>Amendment history</summary>
 
 - Rule 12(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 12(2)(a): amended, on 1 July 2005, by [rule 4](../2005/101-family-courts-amendment-rules-2005.md#DLM326610) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 12(5): inserted, on 5 June 2020, by [rule 5](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349051) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 
 </details>
 
@@ -1861,13 +1880,19 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 - (a) by either of the ways specified in subclause (1); or
 - (b) by sending it to an electronic system used by the court.
 
+(2A) If there is an emergency in the area in which a court office is situated and a Registrar is satisfied that presenting a document for filing at the court office in either of the ways specified in subclause (1) would cause, or risk causing, disruption to the orderly and safe dispatch of court business, the Registrar may require that the document be presented for filing in the court office by sending it to an electronic system used by the court.
+
 (3) Where a document has been presented for filing in accordance with subclause (2)(b), a Registrar may require that document to also be presented for filing in either of the ways specified in subclause (1).
+
+(4) If a document has been presented for filing in accordance with subclause (2A), a Registrar may require the document to be subsequently presented for filing in either of the ways specified in subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Rule 76: replaced, on 1 March 2014, by [rule 6](../2014/3-family-courts-amendment-rules-2014.md#DLM5883470) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 76(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 76(2A): inserted, on 5 June 2020, by [rule 6(1)](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349052) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 - Rule 76(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 76(4): inserted, on 5 June 2020, by [rule 6(2)](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349052) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 
 </details>
 
@@ -2766,6 +2791,25 @@ SR 1989/295 [r 37(1)(b)](../1989/295-children-young-persons-and-their-families-r
 
 </details>
 
+<a id="LMS353211"></a>
+
+#### 107A Personal service during emergency
+
+(1) Despite [rule 107](#DLM145615), personal service of a document may be effected during an emergency by transmitting a copy of the document to an electronic address of the recipient.
+
+(2) The electronic address must be known by the person effecting service to be an electronic address regularly used by the recipient.
+
+(3) In this rule, **recipient**—
+
+- (a) means the person to be served; and
+- (b) includes the person’s representative referred to in [rule 107(3)(a), (4), or (5)](#DLM145615).
+
+<details><summary>Amendment history</summary>
+
+- Rule 107A: inserted, on 5 June 2020, by [rule 7](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349055) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+
+</details>
+
 <a id="DLM145616"></a>
 
 #### 108 Personal service on spouse or partner
@@ -3206,6 +3250,22 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 - Rule 127(4): amended, on 1 September 2017, by [rule 16](../2017/189-family-court-amendment-rules-2017.md#DLM7377222) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 127(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Rule 127(5): amended, on 1 July 2019, by [rule 32](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194003) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS353214"></a>
+
+#### 127A Proof of personal service by electronic transmission during emergency
+
+Despite [rule 127](#DLM145648), if during an emergency personal service of a document is effected by electronic transmission under [rule 107A](#LMS353211), service of the document is treated as being effected on the recipient at the time the document was sent, and in proving service it is sufficient to prove that—
+
+- (a) the document was properly addressed to the recipient’s electronic address; and
+- (b) at the time of service, the recipient regularly used that electronic address; and
+- (c) the document was sent to that address.
+
+<details><summary>Amendment history</summary>
+
+- Rule 127A: inserted, on 5 June 2020, by [rule 8](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349057) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 
 </details>
 
@@ -3982,6 +4042,43 @@ SR 1992/109 [r 511](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) Nothing in this rule affects [rule 160](#DLM145693) or [rule 161](#DLM145694).
 
 SR 1992/109 [r 512](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<a id="LMS353219"></a>
+
+#### 162A Unsigned affidavit
+
+(1) This rule applies despite [rule 168](#DLM146701).
+
+(2) An affidavit that does not comply with [rule 158(1)(c)](#DLM145691) or [159(1)(c)](#DLM145692) may be filed in proceedings during an emergency if—
+
+- (a) compliance with those rules during the emergency would—
+  - (i) cause an unacceptable delay in the determination of the proceedings having regard to the nature and urgency of the proceedings; or
+  - (ii) endanger the health or wellbeing of any person; and
+- (b) the affidavit includes a statement by the person making the affidavit (the **deponent**) that the matters stated in the affidavit are to the best of their knowledge true and correct.
+
+(3) However, an affidavit filed under subclause (2) may only be read and used in proceedings if—
+
+- (a) a Judge is satisfied as to either of the matters in subclause (2)(a); and
+- (b) the affidavit includes a statement referred to in subclause (2)(b).
+
+(4) If the deponent is represented by a lawyer, the lawyer must, when filing the affidavit, file a memorandum—
+
+- (a) that confirms—
+  - (i) the affidavit is the same as the affidavit the deponent would have signed had there not been an emergency; and
+  - (ii) the lawyer has advised the deponent that they must sign and file the affidavit as soon as circumstances reasonably permit; and
+- (b) that includes an undertaking that, as soon as circumstances reasonably permit,—
+  - (i) the deponent will sign the affidavit; and
+  - (ii) the affidavit will then be filed.
+
+(5) If the deponent is not represented by a lawyer, the affidavit must state at the end that the deponent will sign and file the affidavit as soon as circumstances reasonably permit.
+
+(6) In this rule, **proceedings** includes interlocutory proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 162A: inserted, on 5 June 2020, by [rule 9](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349061) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+
+</details>
 
 <a id="DLM145696"></a>
 
@@ -4877,11 +4974,17 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the date on which, under [rule 197(3) or (4)](#DLM146746), the judgment is given; and
 - (b) the date on which it is sealed.
 
+(4) In the event that there is an emergency in the area in which a court office is situated and a judgment given in that office is to be transmitted electronically, a Registrar of the office, or any other office, may seal the judgment electronically if the electronic seal—
+
+- (a) adequately identifies the Registrar; and
+- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the seal is required.
+
 SR 1992/109 [rr 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [290(3), (4),](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 198(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 198(4): inserted, on 5 June 2020, by [rule 10](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349062) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 
 </details>
 
@@ -9376,7 +9479,7 @@ In this Part, unless the context otherwise requires,—
 - (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or directed by a Judge to proceed as if the proceedings were commenced by an application made without notice (*see* [section 7A(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act) or on an interim order or orders made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018 and required to be dealt with as if the proceedings were commenced by an application made without notice (*see* [rule 316B](#LMS228222)):
 - (c) simple track—for uncontested proceedings (ie, for proceedings commenced by an application for a consent order and proceedings in which no notice of response is filed) (*see* [rule 416V](#DLM6024583)).
 
-(4) There are 5 kinds of conferences, none of which are mandatory. No more than 1 of each should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
+(4) There are 5 kinds of conferences. Except as provided in [rule 416U(2)](#DLM6024582) (which is subject to rule 416U(6)), none of the conferences are mandatory. No more than 1 of each kind of conference should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
 
 (5) The kinds of conference available are—
 
@@ -9399,6 +9502,7 @@ In this Part, unless the context otherwise requires,—
 
 - Rule 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416C(3)(b): amended, on 1 July 2019, by [rule 38](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194053) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416C(4): replaced, on 5 June 2020, by [rule 11](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349063) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 - Rule 416C(5): replaced, on 1 September 2017, by [rule 24](../2017/189-family-court-amendment-rules-2017.md#DLM7377233) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -9854,10 +9958,13 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (5) The only conferences that can be held for proceedings on the without notice track are a directions conference and a case management conference.
 
+(6) Subclause (2) does not apply if there is an emergency and the Judge does not consider it appropriate in the circumstances to hold a directions conference.
+
 <details><summary>Amendment history</summary>
 
 - Rule 416U: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416U(5): replaced, on 1 September 2017, by [rule 30](../2017/189-family-court-amendment-rules-2017.md#DLM7377241) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416U(6): inserted, on 5 June 2020, by [rule 12](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349064) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 
 </details>
 
@@ -22662,6 +22769,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Court (Emergency) Amendment Rules 2020](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349039) (LI 2020/105)
 
 [Family Court Amendment Rules 2019](../2019/230-family-court-amendment-rules-2019.md#LMS255121) (LI 2019/230)
 
