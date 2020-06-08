@@ -10,9 +10,9 @@ gazetted: "2018-09-27"
 
 # Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2020-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 8 June 2020
 
 **Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
@@ -68,6 +68,15 @@ These regulations come into force on 1 October 2018.
 
 **cash assets** has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018
 
+**COVID-19 income relief payment** means all or a portion of a payment under the COVID-19 Income Relief Payment Programme
+
+**COVID-19 Income Relief Payment Programme** means—
+
+- (a) that programme as approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018; or
+- (b) if that programme is revoked, a programme—
+  - (i) also approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act; and
+  - (ii) that, with or without modification, replaces, or that corresponds to, that programme
+
 **Crown** means all or any of the following:
 
 - (a) the Sovereign in right of New Zealand:
@@ -96,6 +105,8 @@ These regulations come into force on 1 October 2018.
 
 - Regulation 3(1) **Act**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 3(1) **cash assets**: amended, on 30 November 2018, by [regulation 4(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 3(1) **COVID-19 income relief payment**: inserted, on 8 June 2020, by [regulation 4](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348418) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+- Regulation 3(1) **COVID-19 Income Relief Payment Programme**: inserted, on 8 June 2020, by [regulation 4](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348418) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
 - Regulation 3(1) **dependent child** paragraph (b): amended, on 30 November 2018, by [regulation 4(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
 - Regulation 3(1) **income-tested benefit**: amended, on 30 November 2018, by [regulation 4(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
 
@@ -178,10 +189,17 @@ For the purpose of [section 110(1)(a)](../../../act/public/1992/76-housing-restr
 
 - (a) the appropriate weekly proportion of every amount or payment received as—
   - (i) an income-tested benefit other than an orphan’s benefit or an unsupported child’s benefit; or
+  - (ia) a COVID-19 income relief payment; or
   - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran’s pension under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014; or
   - (iii) a study grant; and
 - (b) amounts received under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) as weekly compensation for loss of earnings or potential earning capacity; and
 - (c) any minimum family tax credit that the person is eligible for under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(a)(ia): inserted, on 8 June 2020, by [regulation 5](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348419) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
 
 <a id="LMS84484"></a>
 
@@ -238,7 +256,72 @@ For the purpose of [section 113](../../../act/public/1992/76-housing-restructuri
 
 ## Part 1 Provisions relating to these regulations as made
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: replaced, on 8 June 2020, by [regulation 6](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348420) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
+
+<a id="LMS353420"></a>
+
+#### 1 No transitional, savings, or related provisions
+
 There are no transitional, savings, or related provisions relating to these regulations as made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: replaced, on 8 June 2020, by [regulation 6](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348420) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
+
+<a id="LMS353426"></a>
+
+## Part 2 Provisions relating to Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: inserted, on 8 June 2020, by [regulation 6](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348420) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
+
+<a id="LMS353424"></a>
+
+#### 2 Revocations
+
+(1) This clause takes effect when the COVID-19 Income Relief Payment Programme is revoked and not replaced.
+
+(2) In regulation 3(1), revoke the definitions of **COVID-19 income relief payment** and **COVID-19 Income Relief Payment Programme**.
+
+(3) Revoke [regulation 13(a)(ia)](#LMS84482).
+
+(4) In this clause, **COVID-19 Income Relief Payment Programme** has the meaning in [regulation 4](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348418) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020.
+
+This clause takes effect when the COVID-19 Income Relief Payment Programme is revoked and not replaced. 2021-02-11
+
+[Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](#LMS84446)
+
+see https://www.msd.govt.nz/documents/about-msd-and-our-work/about-msd/legislation/20200529-covid-19-income-relief-payment-programme-v2.9-clean-version.pdf (Gazetted on 2 June 2020)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2: inserted, on 8 June 2020, by [regulation 6](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348420) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
+
+<a id="LMS353425"></a>
+
+#### 3 Effect of revocation of provision ensuring COVID-19 income relief payment is income
+
+The revocation of [regulation 13(a)(ia)](#LMS84482) does not affect its operation—
+
+- (a) on or after 8 June 2020; and
+- (b) before it is revoked by [clause 2](#LMS353424).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3: inserted, on 8 June 2020, by [regulation 6](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348420) of the Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020 (LI 2020/98).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -261,6 +344,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020](../2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md#LMS348407) (LI 2020/98)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136), [34(4)](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS194689)
 
