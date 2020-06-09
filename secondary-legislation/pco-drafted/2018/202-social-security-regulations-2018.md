@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 9 June 2020
 
 Patsy Reddy, Governor-General
 
@@ -3722,14 +3722,14 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 
 <a id="LMS324163"></a>
 
-#### 179A Exemptions from stand down: coronavirus COVID-19
+#### 179A Exemptions from stand down: COVID-19
 
 (1) This regulation applies to a benefit if—
 
 - (a) the applicant became entitled to receive it on or after 23 March 2020 and before 23 November 2020; and
 - (b) the application for it was received on or after 23 March 2020 and before 23 November 2020.
 
-(2) The benefit commences on the date on which the applicant became entitled to receive it if the application for it was received within 28 days after that date and the benefit is—
+(1A) The benefit commences under subclause (2) only if the application for the benefit was received within 28 days after the date on which the applicant became entitled to receive it and the benefit is—
 
 - (a) sole parent support; or
 - (b) a supported living payment; or
@@ -3739,14 +3739,24 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 - (f) a youth payment; or
 - (g) a young parent payment.
 
-(3) If the benefit does not commence under subclause (2), the benefit commences on whichever of the following occurs later:
+(2) The benefit commences on whichever of the following occurs later:
 
 - (a) the date on which the applicant became entitled to receive it:
-- (b) the date on which the application for it was received.
+- (b) the day after the date on which the applicant’s employment ceased.
+
+(3) If the benefit does not commence under subclause (2), the benefit commences on whichever of the following occurs last:
+
+- (a) the date on which the applicant became entitled to receive it:
+- (b) the day after the date on which the applicant’s employment ceased:
+- (c) the date on which the application for it was received.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 179A: inserted, on 13 March 2020, by [regulation 4](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322986) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
+- Regulation 179A heading: amended, on 9 June 2020, by [regulation 4(1)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
+- Regulation 179A(1A): inserted, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
+- Regulation 179A(2): replaced, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
+- Regulation 179A(3): replaced, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
 
 </details>
 
@@ -3930,20 +3940,20 @@ SR 2013/251 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) For the purpose of subclause (2), the original benefit is,—
 
-- (a) for a beneficiary who transferred to sole parent support on 15 July 2013 under [clause 2(6) to (8) or (9) and (11) of Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, either a domestic purposes benefit under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a widow’s benefit under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act, as the case may be; and
+- (a) for a beneficiary who transferred to sole parent support on 15 July 2013 under [clause 2(6) to (8) or (9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, either a domestic purposes benefit under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a widow’s benefit under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act, as the case may be; and
 - (b) for any other beneficiary, sole parent support.
 
 **Exception: if transferred from unemployment benefit on 15 July 2013**
 
-(4) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of an unemployment benefit by [clause 7(6) to (8) of Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s unemployment benefit commenced, or as the case may be, last commenced.
+(4) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of an unemployment benefit by [clause 7(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s unemployment benefit commenced, or as the case may be, last commenced.
 
 **Exception: if transferred from sickness benefit on 15 July 2013**
 
-(5) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of a sickness benefit by [clause 8(5) to (7) of Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s sickness benefit commenced, or as the case may be, last commenced.
+(5) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of a sickness benefit by [clause 8(5) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s sickness benefit commenced, or as the case may be, last commenced.
 
 **Exception: if transferred from DPB for women alone on 15 July 2013**
 
-(6) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of domestic purposes benefit for women alone by [clause 10(6) to (8) of Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s domestic purposes benefit for women alone commenced, or as the case may be, last commenced.
+(6) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of domestic purposes benefit for women alone by [clause 10(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s domestic purposes benefit for women alone commenced, or as the case may be, last commenced.
 
 SR 2013/251 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
 
@@ -3953,7 +3963,7 @@ SR 2013/251 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) The expiry date for sole parent support for the purposes of [sections 331 to 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act is,—
 
-- (a) in the case of a beneficiary receiving sole parent support to which the beneficiary was transferred on 15 July 2013 under [clause 2(6) to (8) or (9) and (11) of Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, the 12-month anniversary of the date on which the beneficiary’s original benefit commenced or, as the case may be, last commenced; and
+- (a) in the case of a beneficiary receiving sole parent support to which the beneficiary was transferred on 15 July 2013 under [clause 2(6) to (8) or (9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, the 12-month anniversary of the date on which the beneficiary’s original benefit commenced or, as the case may be, last commenced; and
 - (b) in any other case, the 12-month anniversary of the date on which the beneficiary’s sole parent support commenced or, as the case may be, last commenced.
 
 (2) For the purposes of subclause (1)(a), the **beneficiary’s original benefit** means the benefit that the beneficiary was receiving immediately before 15 July 2013 that was either—
@@ -7562,6 +7572,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353491) (LI 2020/111)
 
 [Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328709) (LI 2020/53)
 
