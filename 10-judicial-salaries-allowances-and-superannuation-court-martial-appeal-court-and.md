@@ -10,9 +10,9 @@ gazetted: "2019-01-31"
 
 # Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/10/en/2019-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/10-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/10/en/2020-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2019
+**Version as at:** 11 June 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,14 +20,14 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2019: expired, on 31 December 2019, by [clause 3](#LMS152610).
+- Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2019: revoked (with effect on 1 January 2020, after expiring on 31 December 2019), on 11 June 2020, by [clause 7](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353383) of the Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116).
 
 </details>
 
 Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and,—
 
-- (a) in relation to the appointed Judges of the Court Martial Appeal Court, [section 12B(1)(aa)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [section 3(3B)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283228) of the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966); and
-- (b) in relation to the Chief Judge and other Judges of the Court Martial, [section 12B(1)(ba)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [section 20](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001947) of the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889),—
+- (a) in relation to the appointed Judges of the Court Martial Appeal Court, [section 12B(1)(aa)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the Remuneration Authority Act 1977 and [section 3(3B)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283228) of the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966); and
+- (b) in relation to the Chief Judge and other Judges of the Court Martial, [section 12B(1)(ba)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the Remuneration Authority Act 1977 and [section 20](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001947) of the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889),—
 
 the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -177,7 +177,7 @@ The [Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Cou
 
 ## Schedule 3 Salaries and allowances of Deputy Chief Judge and other Judges of Court Martial
 
-[cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/29-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md)
+[cl 7](#LMS152624)
 
 |  |  |  |
 | --- | --- | --- |
@@ -256,5 +256,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116): [clause 7](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353383)
 
 Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2019 (LI 2019/10): [clause 3](#LMS152610)
