@@ -10,9 +10,9 @@ gazetted: "2019-12-19"
 
 # Judicial Officers Salaries and Allowances (2019/20) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2020
+**Version as at:** 11 June 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -21,7 +21,9 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and,—
 
 - (a) in relation to the Chief Justice and the other Judges of the Supreme Court, the President of the Court of Appeal and the other Judges of the Court of Appeal, and the Chief High Court Judge and the other Judges of the High Court, to [section 135(a) and (b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759486) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202):
+- (aa) in relation to the appointed Judges of the Court Martial Appeal Court, to [section 3(3B)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283228) of the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966):
 - (b) in relation to the Chief District Court Judge, each principal Judge, and the other District Court Judges, to [section 34(a) and (b)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942318) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200):
+- (ba) in relation to the Chief Judge and other Judges of the Court Martial, to [section 20](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001947) of the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889):
 - (c) in relation to the Chief Judge of the Employment Court and the other Judges of the Employment Court, to [section 206(1)(a) and (b)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61410) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316):
 - (d) in relation to the Chief Judge of the Māori Land Court, the Deputy Chief Judge of the Māori Land Court, and the other Judges of the Māori Land Court, to [section 13(1)(a) and (b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290539) of [Te Ture Whenua Māori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
 - (e) in relation to the coroners, to [section 110(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056),—
@@ -30,6 +32,8 @@ the Remuneration Authority makes the following determination (to which is append
 
 <details><summary>Amendment history</summary>
 
+- Enacting statement paragraph (aa): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+- Enacting statement paragraph (ba): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
 - Enacting statement paragraph (e): amended (with effect on 1 January 2020), on 5 March 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
 
 </details>
@@ -48,12 +52,13 @@ This determination is the Judicial Officers Salaries and Allowances (2019/20) De
 
 (1) This determination is deemed to have come into force on 1 October 2019 (except as provided in subclause (2)).
 
-(2) [Clauses 7 to 7B](#LMS297163) and [Part 2](#LMS321912) of the [Schedule](#LMS297167) are deemed to have come into force on 1 January 2020.
+(2) [Clauses 7 to 7E](#LMS297163) and [Parts 2](#LMS321912) and [3](#LMS355690) of the Schedule are deemed to have come into force on 1 January 2020.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2(1): amended (with effect on 1 January 2020), on 5 March 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
 - Clause 2(2): inserted (with effect on 1 January 2020), on 5 March 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+- Clause 2(2): amended (with effect on 1 January 2020), on 11 June 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
 
 </details>
 
@@ -79,7 +84,13 @@ This determination expires on 30 September 2020.
 
 #### 5 Principal allowance for general expenses of judicial officers included in salary
 
-An amount representing a principal allowance for general expenses is included within the salary payable to judicial officers specified in the [Schedule](#LMS297167) and no separate principal allowance for general expenses is payable.
+An amount representing a principal allowance for general expenses is included within the salary payable to judicial officers specified in [Part 1](#LMS321907) of the Schedule and no separate principal allowance for general expenses is payable.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: amended (with effect on 1 January 2020), on 11 June 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+
+</details>
 
 <a id="LMS297162"></a>
 
@@ -150,6 +161,65 @@ The chief coroner, the deputy chief coroner, and each coroner must be paid a tax
 
 </details>
 
+<a id="LMS355681"></a>
+
+#### 7C Definitions for purposes of clause 7D
+
+In [clause 7D](#LMS355695), unless the context otherwise requires,—
+
+**appointed Judge of the Court Martial Appeal Court** means a Judge of the Court Martial Appeal Court appointed under [section 3(1)(b)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283228) of the Court Martial Appeals Act 1953
+
+**Judge of the Court Martial** includes a Deputy Chief Judge but does not include the Chief Judge of that court
+
+**year** means a period of 12 months ending on 31 December.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7C: inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+
+</details>
+
+<a id="LMS355695"></a>
+
+#### 7D Salaries and allowances of appointed Judge of Court Martial Appeal Court and Judge of Court Martial
+
+(1) The salaries and allowances payable to an appointed Judge of the Court Martial Appeal Court and a Judge of the Court Martial are set out in [Part 3](#LMS355690) of the Schedule.
+
+(2) An appointed Judge of the Court Martial Appeal Court or a Judge of the Court Martial is presumed to act on a part-time basis unless the Judge performs the functions of the Judge’s office for 226 or more full working days in a calendar year.
+
+(3) For the purpose of calculating the salary payable for a period during which an appointed Judge of the Court Martial Appeal Court or a Judge of the Court Martial acts on a part-time basis, the daily rate is the yearly rate of salary applicable to that Judge divided by 226 pro-rated in proportion to the amount of the day worked.
+
+(4) This clause does not apply to a District Court Judge who is also appointed a Judge of the Court Martial.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7D: inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+
+</details>
+
+<a id="LMS355696"></a>
+
+#### 7E Salary and allowance of Chief Judge of Court Martial
+
+(1) The Chief Judge of the Court Martial must be paid $168,100 (which is four-and-a-half-tenths of the yearly salary rate set out in [Part 3](#LMS355690) of the Schedule).
+
+(2) The allowance payable to the Chief Judge is set out in [Part 3](#LMS355690) of the Schedule.
+
+(3) If the Chief Judge performs the functions of that office for more than 101.7 days (being four-and-a-half-tenths of 226 full working days in a calendar year), then, in addition to the salary payable under subclause (1), salary is payable to the Chief Judge at a daily rate of $1,650 (which is the yearly rate set out in [Part 3](#LMS355690) of the Schedule divided by 226) pro-rated in proportion to the amount of the day worked.
+
+(4) The maximum amount of salary payable under subclauses (1) and (3) is the yearly rate set out in [Part 3](#LMS355690) of the Schedule.
+
+(5) A District Court Judge who holds the office of Chief Judge of the Court Martial must be paid the higher of the following:
+
+- (a) the salary payable to the Chief Judge under this clause:
+- (b) the salary payable to a District Court Judge provided for in this determination.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7E: inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+
+</details>
+
 <a id="LMS297164"></a>
 
 #### 8 Revocation
@@ -164,11 +234,11 @@ The [Judicial Salaries and Allowances (2018/19) Determination 2018](https://gith
 
 ## Schedule Salaries and principal allowances
 
-[cls 4](#LMS297158), [5](#LMS297159), [7A](#LMS321815)
+[cls 4](#LMS297158), [5](#LMS297159), [7A](#LMS321815), [7D](#LMS355695), [7E](#LMS355696)
 
 <details><summary>Amendment history</summary>
 
-- Schedule heading: amended (with effect on 1 January 2020), on 5 March 2020, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020 (LI 2020/29).
+- Schedule heading: amended (with effect on 1 January 2020), on 11 June 2020, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
 
 </details>
 
@@ -219,6 +289,25 @@ The [Judicial Salaries and Allowances (2018/19) Determination 2018](https://gith
 | Deputy chief coroner | 303,100 |
 | Coroner | 283,100 |
 
+<a id="LMS355690"></a>
+
+### Part 3 Salaries and allowances payable on and after 1 January 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) of the Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020 (LI 2020/115).
+
+</details>
+
+| **Judicial officer** | **Yearly rate of salary payable on and after 1 January 2020 ($)** | **Hourly rate of allowance payable on and after 1 January 2020 ($)** |
+| --- | --- | --- |
+| Appointed Judge of the Court Martial Appeal Court | 462,000 | 75 |
+| Chief Judge of the Court Martial | 373,600 | – |
+| Deputy Chief Judge of the Court Martial | 347,700 | – |
+| Judge of the Court Martial | 347,700 | – |
+| Deputy Chief Judge acting under [section 13(3)](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001940) of the Court Martial Act 2007 | – | 45 |
+| Deputy Chief Judge or Judge when acting on a part-time basis | – | 75 |
+
 Dated at Wellington this 13th day of December 2019.
 
 Fran Wilde,<br>Chairperson.
@@ -233,6 +322,7 @@ Geoff Summers,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020**
 - **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
@@ -283,6 +373,7 @@ We have applied the second part of the salary adjustments initiated in 2018 to A
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020**
 - **Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -304,5 +395,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) (LI 2020/115)
 
 [Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) (LI 2020/29)
