@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2019-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 January 2019
+**Version as at:** 16 June 2020
 
 Silvia Cartwright, Governor-General
 
@@ -108,6 +108,118 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 4 July 2016, by [regulation 5](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845758) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
+
+<a id="LMS357398"></a>
+
+## Part 1AA Matters relating to terms defined in Act
+
+<details><summary>Amendment history</summary>
+
+- Part 1AA: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357395"></a>
+
+#### 3B Sensitive information
+
+(1) This regulation prescribes classes of information that are not sensitive information for the purposes of the definition of **sensitive information** in [section 6(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356891) of the Act.
+
+**Genetic information**
+
+(2) Genetic information is not sensitive information unless it is information about an individual’s inherited or acquired genetic characteristics resulting from the analysis of a biological sample.
+
+**Biometric information**
+
+(3) Biometric information is not sensitive information unless it is—
+
+- (a) biometric information as defined in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018; or
+- (b) information relating to an individual’s behavioural indicators.
+
+**Health information**
+
+(4) Health information is not sensitive information unless it is information about an individual’s mental or physical health history or their history of addiction or substance abuse.
+
+**Financial information**
+
+(5) Financial information is not sensitive information unless it is information used to determine an individual’s financial position or credit score.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357396"></a>
+
+#### 3C Strategically important businesses
+
+(1) This regulation prescribes classes of businesses that are SIBs for the purposes of the definition of SIB or strategically important business in [section 6(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356891) of the Act.
+
+**Ports and airports**
+
+(2) A business that is involved in ports or airports is a SIB if it is a lifeline utility listed in clauses 2 to 6 of Part A of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+**Electricity**
+
+(3) A business that is involved in electricity generation, distribution, metering, or aggregation is a SIB if it—
+
+- (a) is a generator (as defined in [section 5](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634242) of the Electricity Industry Act 2010) with a total capacity (as defined in [section 73](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634418) of that Act) exceeding 250MW; or
+- (b) provides electricity lines services (as defined in [section 54C](../../../act/public/1986/5-commerce-act-1986.md#DLM1940014) of the Commerce Act 1986).
+
+**Water**
+
+(4) A business that is involved in drinking-water, waste water, or storm water infrastructure is a SIB if the business—
+
+- (a) provides a large drinking-water supply or a medium drinking-water supply (as defined in [section 69G](../../../act/public/1956/65-health-act-1956.md#DLM1409680) of the Health Act 1956); or
+- (b) provides a waste water or sewerage network that services 5,000 or more people; or
+- (c) disposes of sewage or storm water for 5,000 or more people.
+
+**Telecommunications**
+
+(5) A business that is involved in telecommunications infrastructure or services is a SIB if it provides telecommunications services (as defined in [section 3](../../../act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013).
+
+**Irrigation**
+
+(6) A business that is involved in an irrigation scheme is a SIB if—
+
+- (a) the scheme involves a water supply system for the collection and storage or reticulation (or both) of water primarily for agricultural production; and
+- (b) the business has 1 or more resource consents under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) to take (in total) more than 25 million cubic meters of water per year.
+
+**Business that develops, produces, maintains, or otherwise has access to sensitive information**
+
+(7) A business is a SIB if it develops, produces, maintains, or otherwise has access to—
+
+- (a) sensitive information in connection with the supply by the business of services to 1 or more of the following:
+  - (i) an intelligence or security agency:
+  - (ii) the Department of the Prime Minister and Cabinet:
+  - (iii) the Ministry of Foreign Affairs and Trade; or
+- (b) data sets of sensitive information relating to 30,000 or more individuals.
+
+(8) However, subclause (7) does not apply until [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 has come into force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3C: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357397"></a>
+
+#### 3D Transactions of national interest
+
+(1) This regulation is made under [section 127(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS359910) of the Act for the purposes of [section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) of the Act (transactions of national interest).
+
+(2) A transaction that would otherwise be a transaction of national interest under [section 20A(1)(a) or (b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) of the Act is not a transaction of national interest if—
+
+- (a) in the case of a transaction of a kind described in [section 12(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) or [13(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, the only property acquired is an estate or interest in residential (but not otherwise sensitive) land:
+- (b) in the case of a transaction of a kind described in [section 12(b)(i) or (ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017), the only estate or interest in land owned or controlled by A is in residential (but not otherwise sensitive) land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3D: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 
 </details>
 
@@ -769,9 +881,9 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 **Transactions within group where 1 overseas person owns 95% of group**
 
-- (a) the acquisition by an overseas person (**A**) of property—
-  - (i) from another member of the same group, being a group that comprises A and persons that are directly or indirectly at least 95% owned by A, as part of a reconstruction or reorganisation of that group; or
-  - (ii) from an overseas person that directly or indirectly owns at least 95% of A:
+- (a) the acquisition by an overseas person of property—
+  - (i) from another member of the same group, being a group that comprises an overseas person and persons that are directly or indirectly at least 95% owned by that overseas person, as part of a reconstruction or reorganisation of that group; or
+  - (ii) from an overseas person that directly or indirectly owns at least 95% of that overseas person:
 
 **Other acquisitions if no increase in ultimate ownership and control by overseas persons**
 
@@ -801,6 +913,7 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 - Regulation 37: replaced, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 37 regulation number: replaced, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 37(1)(a): replaced, on 16 June 2020, by [regulation 5](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345190) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 
 </details>
 
@@ -1780,6 +1893,80 @@ So, after the acquisition by Overseas Custodian A of the remaining 70% of shares
 
 </details>
 
+<a id="LMS357487"></a>
+
+## Part 2A National security and public order risks management regime
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357484"></a>
+
+#### 64A Overseas investment covered by the emergency notification regime
+
+(1) For the purposes of [section 82(2)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358451) of the Act, an acquisition of property used in carrying on a business is of a value that effectively amounts to a change in control of the business if the value of property acquired is more than 25% of the value of all property owned by the person from whom the property was acquired immediately before the acquisition.
+
+(2) In determining the value of property,—
+
+- (a) regard may be had to—
+  - (i) the most recent financial statements of the business or person prepared for the purposes of any enactment:
+  - (ii) the accounting records of the business or person:
+  - (iii) all other circumstances that affect, or may affect, the value of the property:
+- (b) reliance may be placed on valuations of the property that are reasonable in the circumstances.
+
+(3) This clause is repealed when [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 comes into force.
+
+2022-06-02
+
+[Overseas Investment Regulations 2005](#DLM341365)
+
+subclause (3): See section 2(2)(b) of Overseas Investment (Urgent Measures) Amendment Act 2020 — section 53 commences by OIC or 2 years after date of assent
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64A: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357485"></a>
+
+#### 64B Exemption from requirements under emergency notification regime
+
+The requirements under the emergency notification regime do not apply in relation to a call-in transaction if—
+
+- (a) the transaction—
+  - (i) is a transaction that requires consent; and
+  - (ii) is exempt from that requirement under—
+    - (A) [Schedule 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111248) of the Act; or
+    - (B) a provision of [Part 2](#DLM341943) or [4](#LMS109860); or
+    - (C) any other regulation made under [section 61C](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112018) of the Act; or
+    - (D) any exemption granted under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act; or
+- (b) the transaction—
+  - (i) would be a transaction that requires consent if it met the monetary thresholds under [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act; and
+  - (ii) would then be exempt from that requirement under a provision referred to in paragraph (a)(ii)(A), (B), or (C); or
+- (c) the transaction does not require consent because it relates to the acquisition of an estate or interest in land that is an exempted interest.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64B: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357486"></a>
+
+#### 64C Interim direction orders
+
+For the purposes of [section 91(4)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358773) of the Act, the specified date is the last day of the period (specified in [regulation 69A](#LMS357492)) within which the Minister must take a risk management action in the relation to the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64C: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
 <a id="LMS109725"></a>
 
 ## Part 3 Miscellaneous
@@ -1998,6 +2185,79 @@ A’s consent also relates to other interests in securities.
 <details><summary>Amendment history</summary>
 
 - Regulation 69: inserted, on 22 October 2018, by [regulation 18](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77223) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+
+</details>
+
+<a id="LMS357495"></a>
+
+### Subpart 3 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 3 subpart 3: inserted, on 16 June 2020, by [regulation 7](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345222) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357492"></a>
+
+#### 69A Time frame for taking risk management action
+
+(1) This regulation sets time frames under [section 37B(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357721) of the Act for the purposes of [section 84](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358551).
+
+(2) The Minister must take a risk management action in relation to a transaction notified to the regulator under [section 85](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) no later than 40 working days after the regulator receives the notification.
+
+(3) The Minister may extend the time limit under subclause (2), once, for a further period of up to 30 working days.
+
+(4) The Minister may only do so if satisfied that the extension is necessary in order to adequately consider which risk management action should be taken.
+
+(5) The Minister must give notice of the extension to the person who gave the notification before the initial time limit expires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69A: inserted, on 16 June 2020, by [regulation 7](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345222) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+
+</details>
+
+<a id="LMS357494"></a>
+
+#### 69B Land owned or managed by governance entity of collective group of Māori
+
+(1) This regulation prescribes enactments for the purposes of—
+
+- (a) table 2 in Part 1 of [Schedule 1](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358552) of the Act (as amended by the Overseas Investment Amendment Act (No 3) 2020) (**Table 2**); and
+- (b) the standing consent in clause 32 of [Schedule 1AA](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111985) of the Act.
+
+**Land owned by governance entity of collective group of Māori under specified enactments**
+
+(2) The following enactments are specified for the purposes of row 10 of Table 2:
+
+- (a) [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md#DLM210308):
+- (b) [Maori Purposes Act 1934](../../../act/public/1934/37-native-purposes-act-1934.md#DLM217510):
+- (c) [Mauao Historic Reserve Vesting Act 2008](../../../act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037700):
+- (d) [Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014](../../../act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322300):
+- (e) [Ngāi Tahu (Tūtaepatu Lagoon Vesting) Act 1998](../../../act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425352):
+- (f) [Reserves and Other Lands Disposal Act 1956](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304358):
+- (g) [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md#DLM396126):
+- (h) [Tutae-Ka-Wetoweto Forest Act 2001](../../../act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99419):
+- (i) [Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009](../../../act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md#DLM1569900).
+
+**Reserves managed by governance entity of collective group of Māori under specified enactments**
+
+(3) The following enactments are specified for the purposes of row 11 of Table 2:
+
+- (a) [Maori Purposes Act 1934](../../../act/public/1934/37-native-purposes-act-1934.md#DLM217510):
+- (b) [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md#DLM210308):
+- (c) [Mauao Historic Reserve Vesting Act 2008](../../../act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037700):
+- (d) [Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014](../../../act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322300):
+- (e) [Ngāi Tahu (Tūtaepatu Lagoon Vesting) Act 1998](../../../act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425352):
+- (f) [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md#DLM396126):
+- (g) [Reserves and Other Lands Disposal Act 1956](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304358):
+- (h) [Tutae-Ka-Wetoweto Forest Act 2001](../../../act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99419):
+- (i) [Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009](../../../act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md#DLM1569900).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69B: inserted, on 16 June 2020, by [regulation 7](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345222) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 
 </details>
 
@@ -2576,17 +2836,6 @@ In this subpart, **Singaporean investor**—
 
 **non-NZ enterprise** means an enterprise that is neither constituted nor organised under the law of New Zealand
 
-**non-NZ government investor** means—
-
-- (a) the government, or any part of the government (including regional or local government), of—
-  - (i) a territory other than New Zealand; or
-  - (ii) a part of a territory other than a part of New Zealand; or
-- (b) a relevant government enterprise; or
-- (c) a person who is acting—
-  - (i) as an agent, a trustee, or a representative of a non-NZ government investor; or
-  - (ii) in any way on behalf of a non-NZ government investor; or
-  - (iii) subject to the direction, control, or influence of a non-NZ government investor
-
 **NZ branch** means a branch of an enterprise if the branch is located in New Zealand
 
 **NZ individual** means—
@@ -2597,8 +2846,6 @@ In this subpart, **Singaporean investor**—
 **ownership and control test** is to be read in accordance with regulation 86
 
 **P4 Agreement** is to be read in accordance with [regulation 84(3)(f)](#LMS151192)
-
-**relevant government enterprise** is to be read in accordance with [regulation 87](#LMS151287)
 
 **relevant investor**, in relation to a transaction, means—
 
@@ -2666,6 +2913,8 @@ In this subpart, **Singaporean investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
@@ -2732,33 +2981,13 @@ In this subpart, **Singaporean investor**—
 
 #### 87 Definition of relevant government enterprise
 
-(1) In this Part, **relevant government enterprise** means—
-
-- (a) a body corporate (**W**), if a relevant government investor or investors have, directly or indirectly,—
-  - (i) a beneficial entitlement to, or a beneficial interest in, 25% or more of W’s securities; or
-  - (ii) the power to control the composition of 25% or more of W’s governing body; or
-  - (iii) the right to exercise, or to control the exercise of, 25% or more of the voting power at a meeting of W; or
-- (b) a trust (**X**) that is not a unit trust, if—
-  - (i) 25% or more of X’s governing body are relevant government investors; or
-  - (ii) a relevant government investor or investors have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, 25% or more of X’s trust property; or
-  - (iii) 25% or more of the persons having, directly or indirectly, the right to amend, or to control the amendment of, X’s trust deed are relevant government investors; or
-  - (iv) 25% or more of the persons having, directly or indirectly, the right to control the composition of X’s governing body are relevant government investors; or
-- (c) a unit trust (**Y**), if—
-  - (i) the manager or trustee (or both) is a relevant government investor; or
-  - (ii) a relevant government investor or investors have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, 25% or more of Y’s trust property; or
-- (d) a partnership, an unincorporated joint venture, or any other unincorporated body of persons (**Z**), if Z is not a trust and—
-  - (i) 25% or more of Z’s partners or members are relevant government investors; or
-  - (ii) a relevant government investor or investors have, directly or indirectly,—
-    - (A) a beneficial entitlement to, or a beneficial interest in, 25% or more of Z’s profits or assets (including on Z’s winding up); or
-    - (B) the right to exercise, or to control the exercise of, 25% or more of the voting power at a meeting of Z.
-
-(2) In subclause (1), **relevant government investor** means a non-NZ government investor or an associate of a non-NZ government investor, subject to [regulation 98(2)](#LMS151348).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 87: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 87: revoked, on 16 June 2020, by [regulation 9](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345216) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS151327"></a>
 
@@ -3460,6 +3689,32 @@ Despite [clause 3](#LMS110425), these regulations, as amended by the [Overseas I
 
 The amendments to these regulations made by the [Overseas Investment (CPTPP) Amendment Regulations 2018](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119473) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of those regulations.
 
+<a id="LMS358143"></a>
+
+## Part 5 Provisions relating to Overseas Investment (Urgent Measures) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 16 June 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) of the Overseas Investment (Transitional Matters) Amendment Regulations 2020 (LI 2020/117).
+
+</details>
+
+<a id="LMS358142"></a>
+
+#### 6 Clause 15(2) of Schedule 1AA of the Act applies with additions
+
+(1) Clause 15(2)(a) of Schedule 1AA of the Act applies whether or not an application for consent was made before, on, or after commencement.
+
+(2) However, clause 15(2) of Schedule 1AA of the Act does not apply (and therefore clause 15(4) does apply) to transactions for which consent was given before commencement, even if they are entered into, or given effect to, after commencement.
+
+(3) In this clause, **commencement** has the meaning given in clause 14 of Schedule 1AA of the Act.
+
+(4) This clause will be revoked at the close of 16 June 2021, unless revoked sooner (*see* clause 26(4) of Schedule 1AA of the Act).
+
+2021-06-17
+
+[Overseas Investment Regulations 2005](#DLM341365)
+
 <a id="DLM341958"></a>
 
 ## Schedule 1 Form of advertisement
@@ -3559,7 +3814,7 @@ The fees in this Part apply to transactions that will result in an overseas inve
 
 ## Part 3 Other applications relating to transaction in category of overseas investment in sensitive land only
 
-The fees in this Part apply to transactions that will result in an overseas investment in sensitive land only, and to which [Parts 1](#DLM1761000) and [2](#DLM1761001) do not apply.
+The fees in this Part apply to transactions that will result in an overseas investment in sensitive land only, and to which [Parts 1](#LMS110444) and [2](#LMS110446) do not apply.
 
 |  | **Application** |  | **Determination by relevant Ministers or by regulator under delegation** |  | **($)** |
 | --- | --- | --- | --- | --- | --- |
@@ -4033,6 +4288,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Overseas Investment (Transitional Matters) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) (LI 2020/117)
+
+[Overseas Investment Amendment Regulations 2020](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345183) (LI 2020/110)
 
 [Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140734) (LI 2018/252)
 
