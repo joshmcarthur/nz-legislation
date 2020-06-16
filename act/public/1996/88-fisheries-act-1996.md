@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 16 June 2020
 
 **Assent:** 13 August 1996
 
@@ -2658,12 +2658,13 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 (2) In relation to the overseas investment fishing provisions,—
 
 - (a) the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) incorporates those provisions as if they were part of that Act, so that a reference in that Act to **this Act** includes a reference to those provisions; and
-- (b) the terms associate, give effect to an overseas investment, overseas person, securities, transaction, and 25% or more ownership or control interest, and any other term or expression that is defined in the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) and used in those provisions, has the same meaning as in that Act; and
+- (b) any term or expression that is defined in the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) and used in those provisions has the same meaning as in that Act; and
 - (c) a term or expression that is defined in this Act and that is used in those provisions (and is not defined in the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)) has the same meaning in those provisions.
 
 <details><summary>Amendment history</summary>
 
-- Section 57A: substituted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57A: replaced, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57A(2)(b): replaced, on 16 June 2020, by [section 60](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342579) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -2700,14 +2701,12 @@ A transaction requires consent under the overseas investment fishing provisions 
 An **overseas investment in fishing quota** is the acquisition by an overseas person, or an associate of an overseas person, of—
 
 - (a) an interest in fishing quota; or
-- (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an interest in fishing quota and, as a result of the acquisition,—
-  - (i) the overseas person or the associate (either alone or together with its associates) has a 25% or more ownership or control interest in A; or
-  - (ii) the overseas person or the associate (either alone or together with its associates) has an increase in an existing 25% or more ownership or control interest in A; or
-  - (iii) A becomes an overseas person.
+- (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an interest in fishing quota and, as a result of the acquisition, 1 or more of the things referred to in [section 12(b)(i) to (iii)](../2005/82-overseas-investment-act-2005.md#DLM358017) of the Overseas Investment Act 2005 happens.
 
 <details><summary>Amendment history</summary>
 
 - Section 57D: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57D(b): replaced, on 16 June 2020, by [section 61](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342581) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -2743,13 +2742,14 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 (2) The relevant Ministers may determine which 1 or more of the following categories of persons are the **individuals with control of the relevant overseas person** for an overseas investment:
 
-- (a) the individual or individuals who each have a 25% or more ownership or control interest in the relevant overseas person:
+- (a) the individual or individuals who each have a more than 25% ownership or control interest in the relevant overseas person:
 - (b) the member or members of the governing body of the relevant overseas person:
 - (c) the individual or body of individuals who the Ministers consider to have that control (whether directly or indirectly).
 
 <details><summary>Amendment history</summary>
 
 - Section 57F: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57F(2)(a): amended, on 16 June 2020, by [section 62](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342582) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -2765,14 +2765,16 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 - (d) all the individuals with control of the relevant overseas person are of good character:
 - (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 - (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
-- (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316).
+- (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316):
+- (h) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* section 20C of the Overseas Investment Act 2005).
 
 (2) *See* [section 57I](#DLM396318) in relation to subsection (1)(d) and (e).
 
 <details><summary>Amendment history</summary>
 
 - Section 57G: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 57G(1)(e): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 57G(1)(e): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 57G(1)(h): inserted, on 16 June 2020, by [section 63(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -19019,6 +19021,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 2](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342584)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
