@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2020
+**Version as at:** 16 June 2020
 
 **Assent:** 20 December 1994
 
@@ -26799,6 +26799,28 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS356757"></a>
+
+#### 39B Regulator under Overseas Investment Act 2005
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner from disclosing sensitive revenue information to any officer or employee of the regulator under the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) (the **OIA**) if the officer or employee is authorised by the regulator to receive the information and if the regulator has reasonable grounds to believe that the disclosure of that information is necessary for all or any of the following purposes:
+
+- (a) enabling the regulator to consider whether an investor meets the investor test under the OIA:
+- (b) managing national security and public order risks associated with transactions by overseas persons:
+- (c) any purpose set out in [section 41(1A)](../2005/82-overseas-investment-act-2005.md#DLM358055) of the OIA.
+
+(2) Information provided for the purpose in subclause (1)(a) may include, for example, information on tax defaults, tax-related penalties, and tax settlement agreements made with the Commissioner.
+
+(3) [Section 18](#DLM350412) does not prevent the regulator from disclosing sensitive revenue information to any officer or employee of an agency referred to in section 126(2) of the OIA, if the officer or employee is authorised by the agency to receive the information and the regulator has reasonable grounds to believe that the disclosure of that information is necessary for the purpose of managing national security and public order risks associated with transactions by overseas persons.
+
+(4) Despite subclause (1), the Commissioner may disclose information to the regulator only where it is reasonable and practical to do so, the information is readily available, and it is not undesirable to disclose the information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 39B: inserted, on 16 June 2020, by [section 65](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342590) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+</details>
+
 <a id="LMS185713"></a>
 
 ### Subpart 2 Disclosures in provisions related to exchanges of information
@@ -27678,6 +27700,7 @@ income year, tax
 
 <details><summary>Amendment history</summary>
 
+- Section A 2(1B) heading: inserted, on 1 April 2008, by [section 307](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section A 2(1B): inserted, on 1 April 2008, by [section 307](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -28247,6 +28270,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 3](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342591)
 
 [Tax Administration (Write Off Amount) Order 2020](../../../secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md#LMS349484) (LI 2020/102)
 
