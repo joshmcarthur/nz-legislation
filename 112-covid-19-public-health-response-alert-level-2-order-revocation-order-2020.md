@@ -10,7 +10,21 @@ gazetted: "2020-06-08"
 
 # COVID-19 Public Health Response (Alert Level 2) Order Revocation Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/112/en/2020-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/112-covid-19-public-health-response-alert-level-2-order-revocation-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/112/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 June 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Alert Level 2) Order Revocation Order 2020: revoked, on the close of 15 June 2020, by [clause 4](#LMS353785).
+
+</details>
 
 This order is made in accordance with [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) by the Minister of Health.
 
@@ -70,4 +84,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 8 June 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Alert Level 2) Order Revocation Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Alert Level 2) Order Revocation Order 2020 (LI 2020/112): [clause 4](#LMS353785)
