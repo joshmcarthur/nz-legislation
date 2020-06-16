@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 16 June 2020
 
 **Assent:** 16 October 2009
 
@@ -3495,6 +3495,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (n) the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
 - (o) the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363):
 - (p) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+- (pa) the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880):
 - (q) the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
 - (r) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md):
 - (s) the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900):
@@ -3511,6 +3512,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 140(2)(pa): inserted, on 16 June 2020, by [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -4385,6 +4387,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 1](../2019/56-statutes-amendment-act-2019.md#LMS58874)
 
