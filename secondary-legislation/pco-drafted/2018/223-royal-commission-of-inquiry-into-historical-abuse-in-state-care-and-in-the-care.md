@@ -10,9 +10,9 @@ gazetted: "2018-11-12"
 
 # Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2019-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2020-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2019
+**Version as at:** 18 June 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -26,8 +26,9 @@ To—
 
 - Ali’imuamua Sandra Alofivae, MNZM, of South Auckland, lawyer, former Families Commissioner, and Pacific community leader,
 - Dr Andrew Erueti, of Auckland, lawyer and senior lecturer at the University of Auckland Law School,
-- Paul Gibson, of Wellington, disability adviser, advocate, and community leader, and former Human Rights (Disability Rights) Commissioner, and
-- Her Honour Judge Coral Shaw, of Te Awamutu, former lawyer, District Court Judge, Employment Court Judge, and Judge of the United Nations Dispute Tribunal:
+- Paul Gibson, of Wellington, disability adviser, advocate, and community leader, and former Human Rights (Disability Rights) Commissioner,
+- Her Honour Judge Coral Shaw, of Te Awamutu, former lawyer, District Court Judge, Employment Court Judge, and Judge of the United Nations Dispute Tribunal, and
+- Julia Anne Steenson, of Whangamatā, lawyer, director and elected leader of Ngāti Whātua Ōrākei:
 
 Greeting!
 
@@ -60,6 +61,7 @@ It is declared that this Order in Council constituting Our Commission is made—
 
 <details><summary>Amendment history</summary>
 
+- Preamble: amended, on 18 June 2020, by [clause 4](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354412) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020 (LI 2020/118).
 - Preamble: amended, on 15 November 2019, by [clause 4](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265390) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019 (LI 2019/268).
 
 </details>
@@ -102,11 +104,13 @@ The following persons are appointed to be the members of the Royal Commission to
 - (b) Ali’imuamua Sandra Alofivae, MNZM:
 - (c) Dr Andrew Erueti:
 - (d) Paul Gibson:
-- (e) Her Honour Judge Coral Shaw.
+- (e) Her Honour Judge Coral Shaw:
+- (f) Julia Anne Steenson.
 
 <details><summary>Amendment history</summary>
 
 - Clause 5(a): revoked, on 15 November 2019, by [clause 5](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265391) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019 (LI 2019/268).
+- Clause 5(f): inserted, on 18 June 2020, by [clause 5](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354413) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020 (LI 2020/118).
 
 </details>
 
@@ -385,5 +389,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354404) (LI 2020/118)
 
 [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265382) (LI 2019/268)
