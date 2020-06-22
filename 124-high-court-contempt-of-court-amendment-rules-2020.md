@@ -10,7 +10,7 @@ gazetted: "2020-06-25"
 
 # High Court (Contempt of Court) Amendment Rules 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/124/en/2020-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/124/en/2020-06-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -396,7 +396,7 @@ Replace [rule 25.40](../2016/225-high-court-rules-2016.md#DLM6952777) with:
 
 ## Schedule 2 Form E 10 of Schedule 1 replaced
 
-r 18(2)
+[r 19(2)](#LMS355467)
 
 > ### E 10 Sequestration order
 >
@@ -425,7 +425,7 @@ r 18(2)
 
 ## Schedule 3 Form AD 10 of Schedule 1 replaced
 
-r 18(3)
+[r 19(3)](#LMS355467)
 
 > ### AD 10 Notice by Registrar of arrest of property
 >
