@@ -9,17 +9,17 @@ assent: "2008-09-25"
 
 # Climate Change Response (Emissions Trading) Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 23 June 2020
 
 **Assent:** 25 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -55,7 +55,9 @@ This Act amends the [Climate Change Response Act 2002](../2002/40-climate-change
 
 OIC
 
-[ss 165 and 182 of Principal, inserted by s 50](../2002/40-climate-change-response-act-2002.md#DLM158583)
+[Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)
+
+ss 165 and 182 of Principal, inserted by s 50
 
 2008-09-26
 
@@ -353,15 +355,11 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 >
 > **year** means a calendar year ending on 31 December
 
-.
-
 (3) The definition of **assigned amount unit** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by omitting “(or AAU)”.
 
 (4) The definition of **cancel** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is repealed and the following definition substituted:
 
 > **cancel**, in relation to a unit, means the transfer of the unit to a cancellation account in the Registry with the effect specified in section 18CA(1)
-
-.
 
 (5) The definition of **carbon dioxide equivalent** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by omitting “metric” in each place where it appears.
 
@@ -388,15 +386,11 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 
 > **inventory agency** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of Part 3
 
-.
-
 (15) The definition of **long-term certified emission reduction unit** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by omitting “(or lCER)”.
 
 (16) The definition of **overseas registry** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by adding the following paragraph:
 
 > - (c) any other prescribed registry
-
-.
 
 (17) Paragraph (b) of the definition of **relevant commitment period** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by inserting “Kyoto” after “account or”.
 
@@ -408,8 +402,6 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 
 > **retire**, in relation to a Kyoto unit, means the transfer of that Kyoto unit to a retirement account in the Registry with the effect specified in section 18CA(2)
 
-.
-
 (21) The definition of **retirement account** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by inserting “Kyoto” after “of holding”.
 
 (22) The definition of **temporary certified emission reduction unit** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by omitting “(or tCER)”.
@@ -417,8 +409,6 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 (23) The definition of **units** in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) is repealed and the following definition substituted:
 
 > **unit** means a Kyoto unit, a New Zealand unit, or an approved overseas unit
-
-.
 
 (24) [Section 4](../2002/40-climate-change-response-act-2002.md#DLM158592) is amended by adding the following subsections:
 
@@ -450,8 +440,6 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 
 > - (vii) a surrender account:
 > - (viii) a conversion account:
-
-.
 
 (2) [Section 7(1)(d)](../2002/40-climate-change-response-act-2002.md#DLM159524) is amended by inserting “, subject to any prescribed restriction or prohibition,” after “transfer”.
 
@@ -564,8 +552,6 @@ The following section is inserted after [section 2](../2002/40-climate-change-re
 (2) [Section 18(3)](../2002/40-climate-change-response-act-2002.md#DLM159540) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) indivisible with respect to the issue, holding, transfer, retirement, replacement, surrender, carry-over, cancellation, and conversion of a unit within the unit register; and
-
-.
 
 <a id="DLM1370142"></a>
 
@@ -818,8 +804,6 @@ The following section is inserted after [section 23](../2002/40-climate-change-r
 > - (ii) the international transaction log (if required to do so); and
 > - (iii) an overseas registry (if required to do so).
 
-.
-
 <a id="DLM1370147"></a>
 
 #### 30 Unit register must be open for search
@@ -914,8 +898,6 @@ The following section is inserted after [section 23](../2002/40-climate-change-r
 
 > - (ia) an overseas registry; or
 > - (ib) a third party; or
-
-.
 
 <a id="DLM1131098"></a>
 
@@ -1070,8 +1052,6 @@ The following heading and sections are inserted after [section 30D](../2002/40-c
 The subpart 3 heading above [section 31](../2002/40-climate-change-response-act-2002.md#DLM159573) is repealed and the following heading substituted:
 
 > ## Part 3 Inventory agency
-
-.
 
 <a id="DLM1370152"></a>
 
@@ -4314,9 +4294,13 @@ The following Parts are inserted after [section 53](../2002/40-climate-change-re
 
 #### 51 Regulations upon which consultation has been undertaken before commencement of this section
 
-(1) Any consultation undertaken before the commencement of [section 50](#DLM1131123) in respect of the making of any order or regulations or any other matter requiring consultation under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) is to be treated as consultation for the purposes of that Act.
+<details><summary>Amendment history</summary>
 
-(2) However, section 166(1) and (3) of the Climate Change Response Act 2002 do not apply to any regulations that come into force after the commencement of [section 50](#DLM1131123) but are based on consultation undertaken prior to the commencement of section 50.
+- Section 51: repealed, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1131291"></a>
 
@@ -4347,8 +4331,6 @@ The Schedules 3 and 4 set out in the [Schedule](#DLM1131460) of this Act are add
 (2) [Section 67Y(1)](../1949/19-forests-act-1949.md#DLM257116) is amended by inserting the following paragraph after paragraph (j):
 
 > - (ja) prescribe the persons or organisations, or classes of persons or organisations, who have been recognised under section 92 of the Climate Change Response Act 2002 as being able to carry out verification functions under that Act, and who may carry out verification functions in relation to a forest sink or forest sink covenant:
-
-.
 
 (3) [Section 67Y](../1949/19-forests-act-1949.md#DLM257116) is amended by inserting the following subsection after subsection (2):
 
@@ -4453,8 +4435,6 @@ After [section CB 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 >
 > amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender
 
-.
-
 <a id="DLM1131303"></a>
 
 #### 59 New section CW 3B inserted
@@ -4480,8 +4460,6 @@ After [section CW 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >
 > amount, ETS unit, excluded income, exempt income, income, pre-1990 forest land, pre-1990 forest land unit, surrender
 
-.
-
 <a id="DLM1131306"></a>
 
 #### 60 New section CX 44F inserted
@@ -4499,8 +4477,6 @@ After [section CX 44E](https://github.com/joshmcarthur/nz-legislation/blob/guide
 > (2) An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
 >
 > amount, excluded income, income, post-1989 forest land unit
-
-.
 
 <a id="DLM1131309"></a>
 
@@ -4552,8 +4528,6 @@ After [section DB 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > (2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
 >
 > amount, post-1989 forest land, pre-1990 forest land unit, surrender
-
-.
 
 <a id="DLM1131318"></a>
 
@@ -4611,8 +4585,6 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 >
 > amount, convert, ETS unit, surrender
 
-.
-
 <a id="DLM1131322"></a>
 
 #### 66 Definitions
@@ -4623,8 +4595,6 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > **convert**, for a New Zealand unit, is defined in section 4(1) of the Climate Change Response Act 2002
 
-.
-
 (3) After the definition of **estimated useful life**, the following is inserted:
 
 > **ETS unit** means:
@@ -4633,25 +4603,17 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > - (b) an approved overseas unit, as defined in section 4(1) of the Climate Change Response Act 2002:
 > - (c) a Kyoto unit
 
-.
-
 (4) After the definition of **foreign withholding tax**, the following is inserted:
 
 > **forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
-
-.
 
 (5) After the definition of **KiwiSaver scheme**, the following is inserted:
 
 > **Kyoto unit** is defined in section 4(1) of the Climate Change Response Act 2002
 
-.
-
 (6) After the definition of **New Zealand tax**, the following is inserted:
 
 > **New Zealand unit** is defined in section 4(1) of the Climate Change Response Act 2002
-
-.
 
 (7) After the definition of **possession**, the following is inserted:
 
@@ -4662,8 +4624,6 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > - (a) issued to the person under section 64 of the Climate Change Response Act 2002 for removals for post-1989 forest land; and
 > - (b) held continuously by the person since the issue
 
-.
-
 (8) After the definition of **pre-1983 mortgage repayment insurance policy**, the following is inserted:
 
 > **pre-1990 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
@@ -4672,8 +4632,6 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 >
 > - (a) issued to the person under an allocation plan under section 73 of the Climate Change Response Act 2002; and
 > - (b) held continuously by the person since the issue
-
-.
 
 (9) After the definition of **replaced area fraction**, the following is inserted:
 
@@ -4684,19 +4642,13 @@ After [section GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > - (c) the person has not, since the disposal, acquired another ETS unit that replaces the unit disposed of; and
 > - (d) when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land ETS unit disposed of at the same time
 
-.
-
 (10) In the definition of **revenue account property**, paragraph (b), “or event))” is replaced by “or event)); or”, and the following is added:
 
 > - (c) an ETS unit of the person
 
-.
-
 (11) After the definition of **surplus refundable credits**, the following is inserted:
 
 > **surrender**, for an ETS unit, is defined in section 4(1) of the Climate Change Response Act 2002
-
-.
 
 <a id="DLM1131355"></a>
 
@@ -4756,8 +4708,6 @@ After [section CB 35](../2007/97-income-tax-act-2007.md#DLM1618778), the followi
 >
 > amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender
 
-.
-
 <a id="DLM1131360"></a>
 
 #### 69 New section CW 3B inserted
@@ -4783,8 +4733,6 @@ After [section CW 3](../2007/97-income-tax-act-2007.md#DLM1513131), the followin
 >
 > amount, ETS unit, exempt income, income, pre-1990 forest land, pre-1990 forest land unit, surrender
 
-.
-
 <a id="DLM1131363"></a>
 
 #### 70 New section CX 48B inserted
@@ -4802,8 +4750,6 @@ After [section CX 48](../2007/97-income-tax-act-2007.md#DLM1513450), the followi
 > (2) An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
 >
 > amount, excluded income, income, post-1989 forest land unit
-
-.
 
 <a id="DLM1131366"></a>
 
@@ -4855,8 +4801,6 @@ After [section DB 59](../2007/97-income-tax-act-2007.md#DLM1513755), the followi
 > (2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
 >
 > amount, post-1989 forest land, pre-1990 forest land unit, surrender
-
-.
 
 <a id="DLM1370236"></a>
 
@@ -4916,8 +4860,6 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 >
 > amount, convert, ETS unit, surrender
 
-.
-
 <a id="DLM1131379"></a>
 
 #### 76 Definitions
@@ -4928,8 +4870,6 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 
 > **convert**, for a New Zealand unit, is defined in section 4(1) of the Climate Change Response Act 2002
 
-.
-
 (3) After the definition of **estimated useful life**, the following is inserted:
 
 > **ETS unit** means:
@@ -4938,25 +4878,17 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 > - (b) an approved overseas unit, as defined in section 4(1) of the Climate Change Response Act 2002:
 > - (c) a Kyoto unit
 
-.
-
 (4) After the definition of **foreign withholding tax**, the following is inserted:
 
 > **forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
-
-.
 
 (5) After the definition of **KiwiSaver scheme**, the following is inserted:
 
 > **Kyoto unit** is defined in section 4(1) of the Climate Change Response Act 2002
 
-.
-
 (6) After the definition of **New Zealand tax**, the following is inserted:
 
 > **New Zealand unit** is defined in section 4(1) of the Climate Change Response Act 2002
-
-.
 
 (7) After the definition of **possession**, the following is inserted:
 
@@ -4967,8 +4899,6 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 > - (a) issued to the person under section 64 of the Climate Change Response Act 2002 for removals for post-1989 forest land; and
 > - (b) held continuously by the person since the issue
 
-.
-
 (8) After the definition of **pre-1983 investments**, the following is inserted:
 
 > **pre-1990 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
@@ -4977,8 +4907,6 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 >
 > - (a) issued to the person under an allocation plan under section 73 of the Climate Change Response Act 2002; and
 > - (b) held continuously by the person since the issue
-
-.
 
 (9) After the definition of **replaced area fraction**, the following is inserted:
 
@@ -4989,19 +4917,13 @@ After [section GC 4](../2007/97-income-tax-act-2007.md#DLM1517078), the followin
 > - (c) the person has not since the disposal acquired another ETS unit that replaces the unit disposed of; and
 > - (d) when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land unit disposed of at the same time
 
-.
-
 (10) In the definition of **revenue account property**, paragraph (b), “acquiring asset)” is replaced by “acquiring asset); or”, and the following is added:
 
 > - (c) an ETS unit of the person
 
-.
-
 (11) After the definition of **supply**, the following is inserted:
 
 > **surrender**, for an ETS unit, is defined in section 4(1) of the Climate Change Response Act 2002
-
-.
 
 <a id="DLM1585523"></a>
 
@@ -5026,8 +4948,6 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 > - (c) an approved overseas unit as defined in section 4(1) of the Climate Change Response Act 2002
 >
 > **New Zealand unit** means a New Zealand unit as defined in section 4(1) of the Climate Change Response Act 2002
-
-.
 
 <a id="DLM1585529"></a>
 
@@ -5062,8 +4982,6 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 
 > **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
-.
-
 (3) The definition of **investment security** in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) means—
@@ -5073,8 +4991,6 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 >     - (C) an entry in the records maintained for that purpose by or on behalf of the issuer; or
 >     - (D) an entry in the records maintained for that purpose by or on behalf of the nominee:
 >   - (ii) an emissions unit; but
-
-.
 
 (4) [Section 18(1)](../1999/126-personal-property-securities-act-1999.md#DLM46194) is amended by omitting “takes possession of an investment security” and substitutes “takes possession of an investment security, other than an emissions unit,”.
 
@@ -5287,50 +5203,23 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 > - (b) for the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals; and
 > - (c) where the total number of animals, or emissions from those animals, exceeds the prescribed amount.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change Response (Emissions Trading) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change Response (Emissions Trading) Amendment Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
