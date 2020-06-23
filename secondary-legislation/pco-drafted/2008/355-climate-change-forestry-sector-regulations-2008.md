@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 23 June 2020
 
 Anand Satyanand, Governor-General
 
@@ -90,7 +90,7 @@ These regulations apply on and after 1 January 2008.
 - (a) [regulation 16(c)](#DLM1633719), if the forest land is pre-1990 forest land; or
 - (b) [regulation 22(c)](#DLM1633702), if the forest land is post-1989 forest land
 
-**mandatory emissions return period** has the same meaning as in [section 189(9)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act
+**mandatory emissions return period** has the same meaning as in [section 4(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act
 
 **non-FMA participant** means a post-1989 forest land participant who is not an FMA participant
 
@@ -103,9 +103,9 @@ These regulations apply on and after 1 January 2008.
 - (a) a participant-specific forest carbon stock table:
 - (b) a participant-specific residual carbon stock table
 
-**post-1989 forest land participant** means a person who is a participant under section [54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act
+**post-1989 forest land participant** means a person who is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act
 
-**pre-1990 forest land participant** means a person who is a participant under section [54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act
+**pre-1990 forest land participant** means a person who is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act
 
 **predominant forest species**, in relation to an area of forest land, means the particular forest species with the greatest total basal area
 
@@ -166,6 +166,7 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **FMA participant**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **forest type**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **mandatory emissions return period**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **mandatory emissions return period**: amended, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 4(1) **non-FMA participant**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **participant-specific forest carbon stock table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **participant-specific residual carbon stock table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
@@ -2466,6 +2467,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
