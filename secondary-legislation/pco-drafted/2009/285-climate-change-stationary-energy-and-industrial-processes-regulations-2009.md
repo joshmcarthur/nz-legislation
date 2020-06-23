@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 23 June 2020
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -365,9 +365,15 @@ where—
 
 #### 9 Application of regulations 10 and 11
 
-(1) A person must comply with [regulations 10](#DLM2390309) and [11](#DLM2390311) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of mining coal where the volume of coal mined exceeds 2 000 tonnes in a year.
+(1) A person must comply with [regulations 10](#DLM2390309) and [11](#DLM2390311) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of mining coal.
 
 (2) [Regulations 10](#DLM2390309) and [11](#DLM2390311) apply in relation to mined coal only if the coal is mined by the person on or after 1 January 2010.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
 
 <a id="DLM2390309"></a>
 
@@ -2849,6 +2855,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2019](../2019/237-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS255936) (LI 2019/237)
 
