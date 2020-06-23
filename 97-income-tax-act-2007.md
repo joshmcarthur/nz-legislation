@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 23 June 2020
 
 **Assent:** 1 November 2007
 
@@ -2225,7 +2225,7 @@ amount, income, partner, partnership
 (6) The person is treated as selling a post-1989 forest land emissions unit or forest sink emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than—
 
 - (a) for emissions in relation to post-1989 forest land:
-- (b) by a transfer to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949.
+- (b) by a transfer to the Crown required by a permanent forestry scheme.
 
 **Surrender of unit: free unit other than forest land unit**
 
@@ -2236,10 +2236,24 @@ amount, income, partner, partnership
 
 **Converted unit treated as sold**
 
-(8) If a person converts a New Zealand emissions unit, other than a forest land emissions unit, into a Kyoto unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002, the person is treated as having sold the converted unit for an amount equal to—
+(8) If a person converts a New Zealand emissions unit, other than a forest land emissions unit, into something else under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583), the person is treated as having sold the converted unit for an amount equal to—
 
 - (a) the unit's value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
 - (b) the unit's cost, otherwise.
+
+**Cancellation of historic approved overseas unit and replacement with New Zealand emissions unit**
+
+(8B) If a person transfers an approved overseas unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002 for cancellation under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 14(2) of that Act and is transferred a New Zealand emissions unit under schedule 1AA, clause 14(3) of that Act, the person is treated as having sold the approved overseas unit for an amount equal to—
+
+- (a) the unit’s value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
+- (b) the unit’s cost, otherwise.
+
+**Surrender of forest sink emissions unit for entitlement to New Zealand emissions unit**
+
+(8C) If a person surrenders a forest sink emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 30(2) of the Climate Change Response Act 2002 and receives an entitlement to a New Zealand emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 30(4) of that Act, the person is treated as having sold the forest sink emissions unit for an amount equal to—
+
+- (a) the unit’s value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
+- (b) the unit’s cost, otherwise.
 
 **Excluded income: pre-1990 forest land emissions unit**
 
@@ -2249,7 +2263,7 @@ amount, income, partner, partnership
 
 (10) [Section CX 51C](#DLM3227607) (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender
+amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, permanent forestry scheme, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender
 
 <details><summary>Amendment history</summary>
 
@@ -2259,13 +2273,20 @@ amount, convert, emissions unit, fishing quota emissions unit, forest land emiss
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6)(b): replaced, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 27](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123482) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CB 36(8): amended, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8B) heading: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8B): inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8C) heading: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8C): inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by [section 6(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by [section 6(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 6(5)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms **Kyoto emissions unit**: repealed (with effect on 1 January 2009), on 27 February 2014, by [section 5](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CB 36 list of defined terms **permanent forestry scheme**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -17807,7 +17828,7 @@ deduction, general limitations, general permission, lease, trading stock
 (1) This section applies when an emissions unit is transferred to a person for a price of zero—
 
 - (a) under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494), or Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498), of the Climate Change Response Act 2002:
-- (b) in relation to a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 entered by the person.
+- (b) under a permanent forestry scheme.
 
 **No deduction**
 
@@ -17817,12 +17838,14 @@ deduction, general limitations, general permission, lease, trading stock
 
 (3) Subsection (2) overrides the general permission.
 
-amount, emissions unit, general permission, loss
+amount, emissions unit, general permission, loss, permanent forestry scheme
 
 <details><summary>Amendment history</summary>
 
 - Section DB 60: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 80](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911603) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 60(1): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 20](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546324) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60(1)(b): replaced, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section DB 60 list of defined terms **permanent forestry scheme**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -17835,7 +17858,7 @@ amount, emissions unit, general permission, loss
 (1) This section applies when a person incurs a liability—
 
 - (a) under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) for emissions relating to post-1989 forest land or pre-1990 forest land:
-- (b) to transfer emissions units to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 entered by the person.
+- (b) to transfer emissions units to the Crown under a permanent forestry scheme.
 
 **No deduction**
 
@@ -17845,13 +17868,15 @@ amount, emissions unit, general permission, loss
 
 (3) Subsection (2) overrides the general permission.
 
-amount, deduction, emissions unit, general permission, post-1989 forest land, pre-1990 forest land
+amount, deduction, emissions unit, general permission, permanent forestry scheme, post-1989 forest land, pre-1990 forest land
 
 <details><summary>Amendment history</summary>
 
 - Section DB 60B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 81(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178452) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 60B(1): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 21(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546325) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60B(1)(b): replaced, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section DB 60B list of defined terms **emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 21(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546325) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60B list of defined terms **permanent forestry scheme**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -32852,7 +32877,7 @@ amount, income tax, tax credit
 (1) **Income from forestry**—
 
 - (a) means income derived from either or both of the disposals described in subsection (2) in the circumstances described in subsection (3):
-- (b) includes PFSI forestry income.
+- (b) includes permanent forestry income.
 
 **Disposals**
 
@@ -32868,7 +32893,7 @@ amount, income tax, tax credit
 - (a) the income is derived by a person who is the owner of land in New Zealand on which timber is grown, not including a person whose interest in the land is that of a licensee; and
 - (b) the timber the subject of the disposal is standing or cut or fallen timber in its natural state grown on the land.
 
-income, income from forestry, New Zealand, own, person, PFSI forestry income, timber
+income, income from forestry, New Zealand, own, permanent forestry income, person, timber
 
 2004 No 35 s [EH 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -32876,12 +32901,14 @@ income, income from forestry, New Zealand, own, person, PFSI forestry income, ti
 
 - Section EH 34(1): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 18(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516221) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EH 34(1)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EH 34(1)(b): replaced, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section EH 34(2) heading: replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EH 34(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EH 34(2)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EH 34(2)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EH 34(3)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EH 34 list of defined terms **PFSI forestry income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EH 34 list of defined terms **permanent forestry income**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section EH 34 list of defined terms **PFSI forestry income**: repealed, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -61796,7 +61823,7 @@ financial arrangement, life insurance, life insurer, property, trading stock
 (2) [Section GC 1](#DLM1517069) does not apply to a disposal of an emissions unit if the disposal is—
 
 - (a) the surrender of the unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
-- (b) the transfer of the unit to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949:
+- (b) the transfer of the unit to the Crown under a permanent forestry scheme:
 - (c) the transfer of a forest land emissions unit—
   - (i) from the person (the **transferor**) who receives the unit from the Crown; and
   - (ii) to a person (the **transferee**) as a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448); and
@@ -61807,6 +61834,7 @@ dispose, emissions unit, trading stock
 <details><summary>Amendment history</summary>
 
 - Section GC 3B: inserted (with effect on 26 September 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 56(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955140) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section GC 3B(2)(b): amended, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section GC 3B list of defined terms **disposal**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GC 3B list of defined terms **dispose**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -106041,7 +106069,7 @@ In this Act, unless the context requires otherwise,—
 
 **controlling shareholder** is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section
 
-**convert**, for a New Zealand emissions unit, means convert as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+**convert**, for a New Zealand emissions unit, means convert as defined in regulations made under [section 30G](../2002/40-climate-change-response-act-2002.md#DLM1661794) of the Climate Change Response Act 2002
 
 **convertible credit**
 
@@ -108995,6 +109023,20 @@ In this Act, unless the context requires otherwise,—
 
 **permanent establishment** is defined in [section YD 4B](#LMS65015) (Meaning of permanent establishment)
 
+**permanent forestry business** means the forestry activities, as defined in the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583), carried on in relation to land by a person having entitlements and obligations relating to the land under a permanent forestry scheme
+
+**permanent forestry income**, for a person, means the income for a permanent forestry business—
+
+- (a) relating to a permanent forestry scheme; and
+- (b) derived by the person from—
+  - (i) receiving an emissions unit under the permanent forestry scheme; or
+  - (ii) entering into a transaction in relation to an emissions unit received under the permanent forestry scheme
+
+**permanent forestry scheme** means—
+
+- (a) the permanent forest sink initiative under which an owner of post-1989 forest land who entered into a forest sink covenant that was registered under [section 67ZD](../1949/19-forests-act-1949.md#DLM257126) of the Forests Act 1949 in relation to the land was entitled under the covenant to receive emissions units, other than under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002, for the land and was liable under the covenant to surrender emissions units to the Crown when required:
+- (b) the scheme under which a person who is registered under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) as a participant in permanent forestry relating to post-1989 forest land is entitled to receive emissions units for the land and is liable to surrender emissions units to the Crown when required by that Act
+
 **permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **permit area** means an area of land, and may include more than 1 area, of, as applicable,—
@@ -109078,14 +109120,9 @@ In this Act, unless the context requires otherwise,—
 
 **petroleum-related depreciable property** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
-**PFSI forestry business** means the forestry activities carried on by a person who, as landowner, is subject to obligations under a forest sink covenant referred to in [section 67X](../1949/19-forests-act-1949.md#DLM256699) of the Forests Act 1949 in relation to the land specified in the covenant
+**PFSI forestry business**
 
-**PFSI forestry income**, for a person, means the income from a PFSI forestry business—
-
-- (a) relating to a forest sink covenant entered into by the person; and
-- (b) derived by the person from—
-  - (i) receiving an emissions unit under the covenant; or
-  - (ii) entering into a transaction in relation to an emissions unit received under the covenant
+**PFSI forestry income**
 
 **physical cost of production** is defined in [section DZ 11(3)](#DLM1514234) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
@@ -111059,6 +111096,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **control group**: inserted, on 1 July 2018, by [section 49(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **controlled petroleum mining holding company** paragraph (b)(i): replaced, on 1 April 2018, by [section 243(10)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **convert**: amended, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 **convertible credit**: repealed, on 1 April 2017, by [section 288(17)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **conveyancer**: inserted, on 1 July 2016, by [section 50(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **core research and development activity**: inserted, on 1 April 2019, by [section 21(6)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -111765,6 +111803,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **period of continuous work**: repealed (with effect on 1 April 2015), on 30 March 2017, by [section 288(84)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **period of restriction**: repealed, on 29 March 2018, by [section 243(56)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **permanent establishment**: inserted, on 1 July 2018, by [section 49(20)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **permanent forestry business**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 **permanent forestry income**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 **permanent forestry scheme**: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 **permit area**: replaced, on 1 April 2014, by [section 127(42)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **permit area** paragraph (b): amended (with effect on 1 April 2014), on 24 February 2016, by [section 235(43)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -111778,8 +111819,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **petroleum mining development**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(149)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **petroleum mining operations**: substituted, on 1 April 2008, by [section 550(39)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **petroleum permit**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years except, for the purposes of applying section DT 2 (Arrangement for petroleum exploration expenditure and sale of property), for a person and for an arrangement to which the exception in section 235(68) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016, relating to the meaning of **petroleum exploration expenditure**, applies in relation to the person and a tax position; and for which the Commissioner has not issued to the person a binding ruling that is consistent with the definition of **petroleum permit** in section 235(45) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by [section 235(45)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **PFSI forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(17)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **PFSI forestry income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(17)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **PFSI forestry business**: repealed, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 **PFSI forestry income**: repealed, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 **PIE**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PIE rules**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PIE rules** paragraph (a)(v): amended, on 29 August 2011, by [section 130(12)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -134858,6 +134899,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
