@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2015-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2015
+**Version as at:** 23 June 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 30G](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661794) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 30G](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661794) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -54,10 +54,36 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
+**CDM registry** means the registry established and maintained as the clean development mechanism registry under Article 12 of the Protocol
+
+**certified emission reduction unit** means a unit derived from a clean development mechanism project, issued by the CDM registry, and designated as a certified emission reduction unit by the CDM registry
+
+**clean development mechanism project** means a project undertaken under Article 12 of the Protocol for the benefit of a Party not listed in Annex I of the Convention
+
+**conversion account** means an account in the Registry used for the purpose of converting New Zealand units into New Zealand assigned amount units
+
+**convert**, in relation to a New Zealand unit, means the transfer of the unit to a conversion account in the Registry with the effect specified in [regulation 11E](#LMS362495)
+
 **crime involving dishonesty** means—
 
 - (a) any crime specified in [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) of the Crimes Act 1961 other than the crimes specified in [sections 267 to 272](../../../act/public/1961/43-crimes-act-1961.md#DLM330497) of that Act; and
 - (b) any equivalent crime under the law of a jurisdiction other than New Zealand
+
+**emission reduction unit** means a unit that—
+
+- (a) is derived from a joint implementation project, meaning a project aimed at reducing the human-induced emissions of greenhouse gases by sources or enhancing the human-induced removals by sink activities of a Party listed in Annex I of the Convention that is undertaken under Article 6 of the Protocol; and
+- (b) is issued by converting a New Zealand assigned amount unit, an imported assigned amount unit, or a removal unit, and is designated as an emission reduction unit by—
+  - (i) the Registry; or
+  - (ii) a registry of a Party listed in Annex B of the Protocol (other than New Zealand)
+
+**imported assigned amount unit** means an assigned amount unit that is issued out of the initial assigned amount of a Party other than New Zealand
+
+**New Zealand assigned amount unit** means a unit that is—
+
+- (a) issued out of New Zealand’s allowance of emissions of greenhouse gas, measured in tonnes of carbon dioxide equivalent and calculated under Articles 3.7 and 3.8 of the Protocol; and
+- (b) designated as an assigned amount unit by the Registry
+
+**Party** means a Party to the Protocol
 
 **qualified person** means a person—
 
@@ -86,24 +112,91 @@ In these regulations, unless the context otherwise requires,—
     - (C) is subject to statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263); or
     - (D) has a director or an officer who is not qualified to open a holding account; or
     - (E) has a shareholder who holds more than a simple majority of the shares in the entity and is not qualified to open a holding account; or
-    - (F) has been convicted of an offence under any of [sections 377](../../../act/public/1993/105-companies-act-1993.md#DLM323244) to [380](../../../act/public/1993/105-companies-act-1993.md#DLM323247) of the Companies Act 1993 or a crime involving dishonesty; and
+    - (F) has been convicted of an offence under any of [sections 377 to 380](../../../act/public/1993/105-companies-act-1993.md#DLM323244) of the Companies Act 1993 or a crime involving dishonesty; and
   - (iii) is not, under the law of a jurisdiction other than New Zealand, an entity that—
     - (A) is subject to management equivalent to statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263); or
     - (B) has been convicted of an offence equivalent to an offence under any of [sections 377 to 380](../../../act/public/1993/105-companies-act-1993.md#DLM323244) of the Companies Act 1993 or a crime involving dishonesty
 
 **Registrar** means the Registrar appointed under [section 11](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159532) of the Act
 
+**removal unit** means a unit that is—
+
+- (a) derived from a Party's sink activities that result in a net removal of greenhouse gases; and
+- (b) designated as a removal unit by—
+  - (i) the Registry; or
+  - (ii) a registry of a Party listed in Annex B of the Protocol (other than New Zealand)
+
 **unit register** means the register specified in [section 18](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159540) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **CDM registry**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **certified emission reduction unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **clean development mechanism project**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **conversion account**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **convert**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **Crown holding account**: revoked, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **emission reduction unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **imported assigned amount unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **New Zealand assigned amount unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **Party**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **qualified person** paragraph (a): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (ab): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (ba): inserted, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3 **qualified person** paragraph (c)(ii)(F): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Regulation 3 **registry user name**: revoked, on 1 January 2015, by [regulation 4](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283201) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 3 **removal unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+### Approved overseas units, overseas registries, and international transaction body
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362488"></a>
+
+#### 3A Approved overseas units prescribed
+
+Each of the following units that is issued as defined by [section 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act may be transferred to accounts in the Registry (and is therefore an approved overseas unit under section 4 of the Act):
+
+- (a) a New Zealand assigned amount unit:
+- (b) an imported assigned amount unit:
+- (c) a certified emission reduction unit:
+- (d) an emission reduction unit:
+- (e) a removal unit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362489"></a>
+
+#### 3B Overseas registry prescribed
+
+The overseas registry, for the purposes of [section 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act, is the CDM registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362490"></a>
+
+#### 3C International transaction body prescribed
+
+The international transaction body, for the purposes of [section 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act, is the international log established and maintained by the Secretariat to confirm the validity of transactions, including the issue of units and the transfer of units between registries and between accounts in the Registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3C: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -238,6 +331,23 @@ The Registrar may require an applicant to provide any additional information rea
 
 ### Restrictions on certain transactions
 
+<a id="LMS362471"></a>
+
+#### 8AA Prohibition on ability to export New Zealand units
+
+(1) An account holder may not apply to the Registrar to convert a New Zealand unit held by that person into a unit for the purposes of transferring that unit to an account in an overseas registry or international transaction body.
+
+(2) The Registrar must not transfer to an account in an overseas registry or international transaction body under [section 18C](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159543) of the Act—
+
+- (a) New Zealand units; or
+- (b) units that have been converted from New Zealand units before the commencement of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8AA: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
 <a id="DLM1313031"></a>
 
 #### 8 Temporary certified emission reduction units
@@ -368,9 +478,56 @@ An account holder may not transfer temporary certified emission reduction units 
 
 <a id="DLM1634236"></a>
 
-#### 11 New Zealand units may only be transferred to certain overseas registries
+#### 11 Effect of retirement
 
-New Zealand units may not be transferred from the unit register to an overseas registry unless the overseas registry is a registry prescribed in regulations made under the Act.
+A unit that is transferred to a retirement account may not be further transferred, retired, surrendered, or cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362474"></a>
+
+#### 11AA New Zealand units may not be retired
+
+New Zealand units may not be retired.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11AA: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362491"></a>
+
+#### 11AB Retirement of approved overseas units
+
+(1) This regulation applies if the Registrar receives an application to transfer approved overseas units held in an account holder's holding account to a retirement account.
+
+(2) The Registrar must—
+
+- (a) seek a direction from the Minister of Finance as to whether the units may be transferred to the retirement account; and
+- (b) transfer the units only if directed to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11AB: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362492"></a>
+
+#### 11AC Imported assigned amount units not to be surrendered
+
+No participant may surrender, or permit to be surrendered, an imported assigned amount unit to meet the participant’s obligations under [section 63](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662493) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11AC: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
 
 ### Carry-over of units
 
@@ -415,6 +572,86 @@ An account holder may not, on or after 1 June 2015, repay certified emission red
 <details><summary>Amendment history</summary>
 
 - Regulation 11C: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
+
+### Conversion of New Zealand units into certain units
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362493"></a>
+
+#### 11D Conversion of New Zealand units into New Zealand assigned amount units for cancellation
+
+(1) An account holder may apply to the Registrar to convert a New Zealand unit held by that person into a New Zealand assigned amount unit held for the purposes of transferring that assigned amount unit to the general cancellation account.
+
+(2) The account holder must—
+
+- (a) submit the prescribed form to the Registrar specifying the New Zealand units that the account holder wishes to convert; and
+- (b) submit an application under [section 18C](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159543) of the Act for the transfer of an equivalent number of New Zealand assigned amount units (into which the account holder is converting the New Zealand units) to the general cancellation account.
+
+(3) On receipt of the application, the Registrar must, as soon as practicable,—
+
+- (a) transfer the New Zealand units specified in the application from the account holder’s account to the conversion account; and
+- (b) transfer to the account holder’s account an equivalent number of New Zealand assigned amount units; and
+- (c) subject to [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act, register the transaction applied for under subclause (2)(b).
+
+(4) The Registrar's obligations under subclause (3) apply only if, and to the extent that, there are sufficient New Zealand assigned amount units to meet a request under subclause (2) to convert New Zealand units.
+
+(5) If the Registrar receives notification from an overseas registry or international transaction body under [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act that there is a discrepancy in the transaction relating to the application submitted under subclause (2)(b), the Registrar must—
+
+- (a) comply with [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act; and
+- (b) reverse the transfers in subclause (3)(a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11D: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+### Effect of conversion or surrender of certain units
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362495"></a>
+
+#### 11E Effect of conversion of unit
+
+A unit that is transferred to a conversion account may not be surrendered, cancelled, or otherwise further transferred except as required by [regulation 11D(5)(b)](#LMS362493).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11E: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS362496"></a>
+
+#### 11F Effect of surrendering imported assigned amount units despite prohibition
+
+(1) This regulation applies if at any time the Registrar discovers that an imported assigned amount unit has been transferred to a surrender account.
+
+(2) The Registrar must—
+
+- (a) reverse the transfer; and
+- (b) notify the participant and the EPA that the transfer has been reversed.
+
+(3) If the transfer is reversed,—
+
+- (a) the EPA must treat the transfer as if it never took place for the purpose of assessing whether a participant has surrendered the required number of units by the due date as required under any section of the Act; and
+- (b) if the EPA considers that the person has not surrendered the required number of units by the due date, give a notice to the participant under [section 134(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662703) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11F: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -693,6 +930,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
 [Climate Change (Unit Register) Amendment Regulations 2014](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282800) (LI 2014/364)
 
