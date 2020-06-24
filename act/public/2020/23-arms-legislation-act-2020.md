@@ -9,7 +9,7 @@ assent: "2020-06-24"
 
 # Arms Legislation Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/23-arms-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/23-arms-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/23-arms-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/23/en/2020-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/23-arms-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/23-arms-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/23-arms-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/23/en/2020-06-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 June 2020
 
@@ -1900,7 +1900,7 @@ After [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (3) The provisions of Part 4 of the Search and Surveillance Act 2012 (apart from subpart 3) apply.
 >
-> 1989 No 80 s 319; 2002 No 40 s 39
+> 1989 No 80 s 319B; 2002 No 40 s 39
 >
 > #### 38V Improvement notices
 >
@@ -1959,7 +1959,7 @@ After [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > **import and export information**, in relation to a licence holder, means details relating to—
 >
-> - (a) any permit to import issued to the licence holder under section 18(2) or (3):
+> - (a) any permit to import issued to the licence holder under section 18(2) or (4):
 > - (b) any class or classes of arms items exported by the licence holder
 >
 > **licence holder** means—
@@ -2673,7 +2673,7 @@ Replace [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 > (4) Subsection (5) applies if—
 >
 > - (a) an application for a firearms licence has been refused on the ground set out in section 24(2); or
-> - (b) a firearms licence has been revoked on the ground set out in section 27(1).
+> - (b) a firearms licence has been revoked on the ground set out in section 27(2).
 >
 > (5) If this subsection applies, the District Court Judge may, even though the Judge finds that ground established, vary or reverse the decision appealed against if satisfied that, since the decision was given, adequate measures have been taken to deny access to the firearm to the person whose likelihood of access to it was the basis of the refusal or revocation.
 >
@@ -2685,7 +2685,7 @@ Replace [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >
 > (3) No person is excused from complying with any of the provisions of this Act on the ground that—
 >
-> - (a) the person has applied for a review under section 62B and the review is pending; or
+> - (a) the person has applied for a review under section 62 and the review is pending; or
 > - (b) the person has appealed under section 62B and the appeal or the decision on the appeal is pending.
 
 <a id="LMS300739"></a>
@@ -2708,9 +2708,9 @@ In [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="LMS256818"></a>
 
-#### 94 Cross-heading above section 66 replaced
+#### 94 Cross-heading above section 65I replaced
 
-Replace the cross-heading above [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) with:
+Replace the cross-heading above [section 65I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) with:
 
 > ### Other miscellaneous provisions
 
@@ -2754,7 +2754,7 @@ After [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (1) If any person who is not the holder of a firearms licence or a dealer’s licence is in possession of an airgun or antique firearm, a commissioned officer of Police may, by notice in writing served on that person, require that person to surrender the airgun or antique firearm to a member of the Police, if that officer is of the opinion that that person is not a fit and proper person to be in possession of the airgun or antique firearm.
 >
-> (2) If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and section 28(3) to (5) applies accordingly with all necessary modifications.
+> (2) If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and section 28(4) to (7) applies accordingly with all necessary modifications.
 >
 > (3) Any person required under this section to surrender an airgun or antique firearm may appeal under section 62B against the requirement, and that section applies accordingly with all necessary modifications.
 >
@@ -3167,7 +3167,7 @@ After [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 > (3) If the Police have been notified by a health practitioner under subsection (2), the Commissioner may require a licence holder to undergo a further medical assessment by a health practitioner who is independent from the practitioner who made the initial assessment and, in that case, the licence holder must either—
 >
 > - (a) undergo the further assessment; or
-> - (b) surrender their licence under section 27(2).
+> - (b) surrender their licence under section 27(1).
 >
 > (4) Regulations made under section 74(1)(jb) (if any) apply in relation to any notice given for the purpose of this section and to any action required under subsection (3).
 >
@@ -3446,7 +3446,7 @@ Re r 22(1)(a); see section 2(4)(d)
 >
 > (2) On and after the commencement of Part 6, the incorporated pistol shooting club is to be treated as if the club has been issued with a certificate of approval under section 38G.
 >
-> (3) In the case of any other shooting club that existed as a shooting club immediately before the commencement of Part 6, an application under section 38B must be made within 12 months after the date of commencement of Part 6.
+> (3) In the case of any other shooting club that existed as a shooting club immediately before the commencement of Part 6, an application under section 38D must be made within 12 months after the date of commencement of Part 6.
 >
 > (4) If an application for certification of the club is made within that 12-month period, the club is to be treated, as from the time the Commissioner receives the application until the application has been decided, as if the club has been issued with a certificate of approval under section 38G.
 >
@@ -3461,7 +3461,7 @@ Re r 22(1)(a); see section 2(4)(d)
 >   - (i) the date of cancellation of the Commissioner’s approval of the shooting range given before the commencement of Part 6:
 >   - (ii) the date that is 5 years after the date of commencement of Part 6.
 >
-> (3) In the case of any other shooting range that existed as a shooting range immediately before the commencement of Part 6, an application under section 38L must be made within 12 months after the commencement of Part 6.
+> (3) In the case of any other shooting range that existed as a shooting range immediately before the commencement of Part 6, an application under section 38M must be made within 12 months after the commencement of Part 6.
 >
 > (4) If an application for certification of the range is made within that 12-month period, the range is to be treated, as from the time the Commissioner receives the application until the application has been decided, as if the range has been issued with a certificate under section 38P.
 >
@@ -3663,4 +3663,4 @@ In [Part 9](../../../secondary-legislation/pco-drafted/2017/131-health-and-safet
 
 2020-06-24 Royal assent
 
-This Act is administered by the New Zealand Police.
+This Act is administered by the Ministry of Justice.
