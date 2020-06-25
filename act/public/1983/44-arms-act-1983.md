@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2020-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 25 June 2020
 
 **Assent:** 29 November 1983
 
@@ -23,7 +23,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the New Zealand Police.
 
-An Act to consolidate and amend the law relating to firearms and to promote both the safe use and the control of firearms and other weapons
+Title
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 25 June 2020, by [section 4](../2020/23-arms-legislation-act-2020.md#LMS256583) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72626"></a>
 
@@ -32,6 +38,36 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 (1) This Act may be cited as the Arms Act 1983.
 
 (2) This Act shall come into force on 1 June 1984.
+
+<a id="LMS364371"></a>
+
+## Part 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 25 June 2020, by [section 5](../2020/23-arms-legislation-act-2020.md#LMS256586) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS364370"></a>
+
+#### 1A Purposes of this Act
+
+(1) The purposes of this Act are to—
+
+- (a) promote the safe possession and use of firearms and other weapons; and
+- (b) impose controls on the possession and use of firearms and other weapons.
+
+(2) The regulatory regime established by this Act to achieve those purposes reflects the following principles:
+
+- (a) that the possession and use of arms is a privilege; and
+- (b) that persons authorised to import, manufacture, supply, sell, possess, or use arms have a responsibility to act in the interests of personal and public safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 25 June 2020, by [section 5](../2020/23-arms-legislation-act-2020.md#LMS256586) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72627"></a>
 
@@ -45,22 +81,57 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 - (b) any air pistol; and
 - (c) any weapon from which, by the use of gas or compressed air (and not by force of explosive), any shot, bullet, missile, or other projectile can be discharged
 
+**air pistol carbine conversion kit**—
+
+- (a) means a frame or kit that may be used to convert an air pistol that is designed or adapted to be held and fired with 1 hand into an airgun that may be fired from the shoulder; but
+- (b) does not include a pistol carbine conversion kit
+
+**ammunition seller**—
+
+- (a) means a person who is responsible for the day-to-day management of a business that includes selling or supplying ammunition; but
+- (b) does not include—
+  - (i) a licensed dealer; and
+  - (ii) a member of a shooting club, if the member sells ammunition—
+    - (A) to a club member, or on club premises, with the approval of the management committee of the club or a majority vote of club members; and
+    - (B) the sales revenue is used for the benefit of the club
+
 **anti-personnel mine** has the meaning given to it by [section 3](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17835) of the Anti-Personnel Mines Prohibition Act 1998
 
-**antique firearm** means—
+**antique firearm**—
 
-- (a) any firearm that—
-  - (i) is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
-  - (ii) is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
-- (b) any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act
+- (a) means—
+  - (i) any firearm that—
+    - (A) is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
+    - (B) is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
+  - (ii) any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act; but
+- (b) does not include any firearm manufactured after 1899
 
-**arms office** means any Police station or Police office appointed as such by the Commissioner
+**arms item** means an item of any of the following classes:
+
+- (a) firearms (including prohibited firearms):
+- (b) magazines (including prohibited magazines):
+- (c) parts (including prohibited parts):
+- (d) airguns:
+- (e) pistols:
+- (f) restricted weapons:
+- (g) pistol carbine conversion kits
+
+**blank-firing gun**—
+
+- (a) means anything that—
+  - (i) has the shape of a firearm or restricted weapon, or otherwise resembles a firearm or restricted weapon; and
+  - (ii) is capable of firing blank cartridges, but incapable of discharging any shot, bullet, missile, or other projectile; and
+- (b) includes a starting pistol that fires a blank cartridge or a cap
 
 **cluster munition** has the meaning given to it by [section 6](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2453500) of the Cluster Munitions Prohibition Act 2009
 
 **Commissioner** means the Commissioner of Police
 
-**exempt person** means a person listed in [section 4A(1)](#LMS187102)
+**Customs officer** has the meaning given in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
+**dealer activity** means any activity of a kind specified in [section 5(1)](#DLM72687)
+
+**exempt person** means a person listed in [section 4A(1)](#LMS187102) or described in [section 4A(1A), (1B), or (1C)](#LMS187102)
 
 **explosive**—
 
@@ -80,22 +151,57 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 
 **firearms licence** means a firearms licence issued under [section 24](#DLM72923)
 
+**health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
 **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
+
+**improvement notice** means a notice issued under [section 60](#DLM73311)
 
 **kea gun** means a single shot pistol that is chambered for a .410 inch shot cartridge
 
 **licensed dealer** means a holder of a dealer's licence issued under this Act
 
+**manufacture**, in relation to an item, includes the assembly of that item
+
 **member of the Police** means a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**part**—
+**non-prohibited ammunition** means ammunition that is not prohibited ammunition
 
-- (a) in relation to a pistol or a restricted weapon, includes any thing, such as a butt, stock, magazine, silencer, or sight, that, although not essential for the discharge by a pistol or a restricted weapon of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the pistol or restricted weapon; and
-- (b) in relation to a prohibited firearm, includes any thing, such as a butt, stock, magazine (other than a prohibited magazine), silencer, or sight, that, although not essential for the discharge by the prohibited firearm of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the prohibited firearm; and
-- (c) in relation to any firearm (other than a pistol, restricted weapon, or prohibited firearm), means the action for that firearm and, if relevant, includes the upper receiver and lower receiver, whether together or individually; and
-- (d) in relation to any firearm, includes any thing, such as bolt carrier group parts, trigger group parts, lower parts kits, barrel, gas block, gas tube, folding or telescoping stock, magazine loader, sub-calibre conversion kits, and carbine stock
+**non-prohibited firearm** means a firearm that is not—
 
-**pistol** means any firearm that is designed or adapted to be held and fired with 1 hand; and includes any firearm that is less than 762 millimetres in length
+- (a) a prohibited firearm; or
+- (b) a pistol; or
+- (c) a restricted weapon
+
+**non-prohibited magazine** means a magazine that is not a prohibited magazine
+
+**non-prohibited part** means a part that is not a prohibited part
+
+**part**, in relation to any firearm or restricted weapon,—
+
+- (a) means—
+  - (i) any component that, of itself, is essential to the discharge of any shot, bullet, missile, or other projectile from the firearm or restricted weapon; and
+  - (ii) any component that is exclusively designed to be, or is intended to be, an integral part of the firearm or restricted weapon (for example, a butt, stock, magazine, or other component that feeds or contributes to feeding ammunition to the firearm or restricted weapon); and
+- (b) includes the following components or accessories that can be fitted to, or adapted to fit, a firearm or restricted weapon:
+  - (i) grips:
+  - (ii) frames:
+  - (iii) chassis systems:
+  - (iv) magazine adapters:
+  - (v) magazine couplers:
+  - (vi) magazine loaders:
+  - (vii) flash suppressors:
+  - (viii) silencers:
+  - (ix) folding or telescoping stocks; but
+- (c) does not include the following:
+  - (i) pistol carbine conversion kits:
+  - (ii) air pistol carbine conversion kits
+
+**pistol** means a firearm (other than a prohibited firearm or restricted weapon) that is designed or adapted to be held and fired with 1 hand, and includes any firearm (other than a prohibited firearm or restricted weapon) that is less than 762 millimetres in length
+
+**pistol carbine conversion kit**—
+
+- (a) means a frame or kit that may be used to convert a pistol (not being an air pistol) that is designed or adapted to be held and fired with 1 hand and that has an overall length of no more than 400 millimetres into a firearm that may be fired from the shoulder; and
+- (b) includes a frame or kit described in paragraph (a) that is also capable of being used as an air pistol carbine conversion kit
 
 **prohibited ammunition** has the meaning given in [section 2D](#LMS187179)
 
@@ -108,6 +214,8 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 **prohibited part** has the meaning given in [section 2C](#LMS187177)
 
 **public place** has the meaning given to it by [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
+
+**registry** means the registry kept and operated under section 93
 
 **restricted airgun** means an airgun that,—
 
@@ -129,7 +237,33 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 - (a) fires a cartridge and ejects its case; and
 - (b) (unless all cartridges loaded have been fired) chambers another cartridge
 
+**semi-automatic pistol** means a firearm that is designed or adapted to be held and fired with 1 hand, including any firearm that is less than 762 millimetres in length and that when loaded, with each pull of the trigger,—
+
+- (a) fires a cartridge and ejects the cartridge case; and
+- (b) automatically loads another cartridge in the firearm’s chamber (unless all loaded cartridges have been fired)
+
+**senior manager**, in relation to a body corporate, means a person who occupies a position that allows the person to exercise significant influence over the management or administration of the body corporate (for example, a chief executive)
+
+**shooting club** has the meaning given in section 38A
+
+**small semi-automatic pistol** means a semi-automatic pistol that—
+
+- (a) has an overall length of 400 millimetres or less, excluding any silencer, pistol carbine conversion kit, or other muzzle-fitting attachment; and
+- (b) has a barrel length of 101 millimetres or more; and
+- (c) is capable of firing specified ammunition only at a muzzle velocity of 1,600 feet per second or less; and
+- (d) is suitable for shooting on a certified pistol range
+
 **specially dangerous airgun** means any airgun declared by the Governor-General, by Order in Council made under [section 4](#DLM72685), to be a specially dangerous airgun
+
+**specified ammunition** means ammunition of a type specified in the rules of the pistol target shooting disciplines that are administered by the national pistol target shooting controlling body known as Pistol New Zealand Incorporated and that are conducted on ranges approved by the Commissioner
+
+**theatrical armourer** means a person who holds a firearms licence or dealer’s licence that bears a current endorsement under [section 30(1)(c)](#DLM72938) or [30B(3)](#DLM72942) allowing them to possess, use, or supervise the use of any of the following items in making a broadcast or in theatrical, cinematic, television film, or video recording productions:
+
+- (a) firearms:
+- (b) prohibited magazines:
+- (c) restricted weapons
+
+**visitor** means a visitor to New Zealand who intends to be in New Zealand for less than 1 year
 
 **working day** means any day of the week other than—
 
@@ -143,24 +277,49 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **air pistol carbine conversion kit**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **ammunition seller**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **anti-personnel mine**: inserted, on 9 December 1998, by [section 28](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17879) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 2(1) **antique firearm**: substituted, on 1 November 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) **antique firearm**: replaced, on 25 June 2020, by [section 6(2)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **arms item**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **arms office**: repealed, on 25 June 2020, by [section 6(3)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **blank-firing gun**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **cluster munition**: inserted, on 1 August 2010, by [section 20(2)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 2(1) **Customs officer**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **dealer activity**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **exempt person**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) **exempt person**: amended, on 25 June 2020, by [section 6(4)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) **health practitioner**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **improvement notice**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **manufacture**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **member of the Police**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **military style semi-automatic firearm**: repealed, on 12 April 2019, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 2(1) **part**: replaced, on 12 April 2019, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) **non-prohibited ammunition**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **non-prohibited firearm**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **non-prohibited magazine**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **non-prohibited part**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **part**: replaced, on 25 June 2020, by [section 6(5)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **pistol**: replaced, on 25 June 2020, by [section 6(6)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **pistol carbine conversion kit**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **prohibited ammunition**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **prohibited firearm**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **prohibited item**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **prohibited magazine**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **prohibited part**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) **registry**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **restricted airgun**: inserted, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) **restricted airgun** paragraph (a): amended, on 12 April 2019, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **restricted airgun** paragraph (b): amended, on 12 April 2019, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **semi-automatic firearm**: inserted, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **semi-automatic pistol**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **senior manager**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **shooting club**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **small semi-automatic pistol**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **specified ammunition**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **sporting configuration**: repealed, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **theatrical armourer**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **visitor**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **working day**: added, on 1 November 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): inserted, on 11 December 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
@@ -172,19 +331,34 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 
 #### 2A Meaning of prohibited firearm
 
-In this Act, unless the context otherwise requires, **prohibited firearm**—
+(1) In this Act, unless the context otherwise requires, **prohibited firearm**—
 
 - (a) means any of the following firearms:
-  - (i) a semi-automatic firearm (except a pistol), other than—
-    - (A) a semi-automatic firearm that is capable of firing only 0.22 calibre or lower rimfire cartridges and that has a magazine, whether or not detachable or otherwise externally fed, that is capable of holding no more than 10 cartridges commensurate with that firearm’s chamber size:
+  - (i) a semi-automatic firearm, other than—
+    - (A) a specified semi-automatic firearm:
     - (B) a semi-automatic shotgun with a non-detachable tubular magazine or magazines that are capable of holding no more than 5 cartridges commensurate with that firearm’s chamber size:
+    - (C) a small semi-automatic pistol:
+    - (D) a semi-automatic pistol (not being a small semi-automatic pistol) in the possession or under the control of a person referred to in subsection (3):
   - (ii) a pump-action shotgun that is capable of being used with a detachable magazine:
   - (iii) a pump-action shotgun that has a non-detachable tubular magazine or magazines that are capable of holding more than 5 cartridges commensurate with that firearm’s chamber size:
+  - (iv) a centrefire pump-action rifle that is capable of being used with a detachable magazine:
+  - (v) a centrefire pump-action rifle that has 1 or more non-detachable magazines (tubular or otherwise) that are capable of holding more than 10 cartridges commensurate with that firearm’s chamber size; and
 - (b) includes any other firearm declared by Order in Council made under [section 74A](#DLM5829962) to be a prohibited firearm for the purposes of this Act.
+
+(2) In subsection (1)(a)(i)(A), **specified semi-automatic firearm** means a semi-automatic firearm—
+
+- (a) that is capable of firing only 0.22 calibre or lower rimfire cartridges; and
+- (b) that has a magazine, whether or not detachable or otherwise externally fed, that is capable of holding no more than 10 cartridges commensurate with the firearm’s chamber size; and
+- (c) that does not have a lower receiver that is able to be attached to a centrefire upper receiver so as to result in a firearm that is able to function.
+
+(3) For the purposes of subsection (1)(a)(i)(D), the person is a person who—
+
+- (a) has a firearms licence that bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess the semi-automatic pistol in the capacity referred to in [section 29(2)(b), (c), (d), or (e)](#DLM72934); and
+- (b) has been issued with a permit to import the pistol (under [section 18](#DLM72906)) or a permit to possess the pistol (under [section 35](#DLM72961)).
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, on 12 April 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2A: replaced, on 25 June 2020, by [section 7](../2020/23-arms-legislation-act-2020.md#LMS300081) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -195,7 +369,7 @@ In this Act, unless the context otherwise requires, **prohibited firearm**—
 In this Act, unless the context otherwise requires, **prohibited magazine**,—
 
 - (a) in relation to a shotgun, means a magazine, whether or not detachable, that is capable of holding more than 5 cartridges commensurate with that shotgun’s chamber size:
-- (b) in relation to any other firearm (except a pistol),—
+- (b) in relation to any other firearm (except a pistol described in [section 2A(1)(a)(i)(C) or (D)](#LMS187084)),—
   - (i) means any detachable magazine—
     - (A) that is capable of holding 0.22 calibre or lower rimfire cartridges and that is capable of holding more than 10 of those cartridges:
     - (B) that is capable of holding more than 10 cartridges and being used with a semi-automatic or fully automatic firearm:
@@ -205,6 +379,7 @@ In this Act, unless the context otherwise requires, **prohibited magazine**,—
 <details><summary>Amendment history</summary>
 
 - Section 2B: inserted, on 12 April 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2B(b): amended, on 25 June 2020, by [section 8](../2020/23-arms-legislation-act-2020.md#LMS300083) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -241,38 +416,71 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
 
 (1) Subject to subsections (2) and (3), this Act binds the Crown.
 
-(2) Nothing in this Act renders unlawful the carriage or possession of firearms, airguns, pistols, magazines, parts, restricted weapons, ammunition, or explosives—
+(2) Nothing in this Act renders unlawful the carriage or possession of arms items, ammunition, or explosives—
 
 - (a) by any person in the course of that person's duties as—
   - (i) a member of the New Zealand Defence Force or a member of the Cadet Forces; or
   - (ia) a member of a visiting force under the [Visiting Forces Act 2004](../2004/59-visiting-forces-act-2004.md#DLM302479); or
-  - (ii) a member of the Police or an armourer employed by the Police; or
+  - (ii) a member of the Police or an armourer employed or engaged by the Police; or
   - (iii) a person employed by the Police to provide firearms training to members of the Police; or
   - (iv) an officer as defined by [section 4](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17837) of the Anti-Personnel Mines Prohibition Act 1998; or
   - (iva) an officer as defined by [section 7](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171664) of the Cluster Munitions Prohibition Act 2009; or
-  - (v) a person authorised by the Commissioner to provide training to members of the Police in the use of a restricted weapon that is a gas or some other disabling substance, or a device designed to discharge such a substance; or
+  - (v) a person authorised by the Commissioner or the Chief of Defence Force to provide training to members of their respective organisations referred to in this paragraph in the use of any arms item, ammunition, or explosive; or
+  - (va) a civilian employee of the Ministry of Defence, so long as the person carries or possesses any firearms or other items regulated by or under this Act under the direct supervision of a member of the New Zealand Defence Force; or
+  - (vb) a Customs officer; or
   - (vi) an employee of the body that, immediately before the commencement of the [Arms Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) was known as the Institute of Environmental Science and Research Ltd; or
   - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police:
 - (ab) by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
-- (b) by any other person authorised pursuant to regulations made under this Act to carry or possess firearms, airguns, pistols, magazines, parts, restricted weapons, ammunition, or explosives belonging to the Crown.
+- (b) by any other person authorised pursuant to regulations made under this Act to carry or possess arms items, ammunition, or explosives belonging to the Crown.
 
 (3) Nothing in this Act renders unlawful—
 
-- (a) the importation by the Crown of firearms, airguns, pistols, magazines, parts, restricted weapons, ammunition, or explosives; or
-- (b) the sale or supply by the Crown or to the Crown of firearms, airguns, pistols, magazines, parts, restricted weapons, ammunition, or explosives.
+- (a) the importation by the Crown of arms items, ammunition, or explosives; or
+- (aa) the importation or possession by any agent of the Crown of arms items, ammunition, or explosives imported on behalf of the Crown, so long as the importation or possession is within the scope of the agent’s written authority; or
+- (ab) the manufacture by the Crown, or on behalf of the Crown by any agent of the Crown, of any arms items, ammunition, or explosives, so long as any assembly or manufacture by an agent is within the scope of the agent’s written authority; or
+- (b) the sale or supply by the Crown or to the Crown of arms items, ammunition, or explosives.
+
+(4) Nothing in this Act makes unlawful the importation, carriage, or possession of any firearm or other item regulated by or under this Act by any person who is a visiting law enforcement officer from another country and is authorised by the Commissioner to import the firearm or other item into New Zealand or to carry or possess the firearm or other item while in New Zealand.
+
+(5) The following requirements of this Act do not apply in relation to any arms items, ammunition, or explosives, or other items regulated by or under this Act that are owned by the Crown, except to the extent provided by regulations made under [section 74](#DLM73366):
+
+- (a) any requirement to notify or report any event or circumstance to the Police:
+- (b) any requirement to mark any firearm or other item with an identifying marking:
+- (c) any requirement to provide any particulars to the Police for inclusion in the registry:
+- (d) any requirement to record any particulars, whether in the registry or elsewhere.
+
+(6) No prosecution for an offence against any of [sections 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), and [55G](#LMS368842) may be commenced or continued against any constable in respect of any act committed by them at a time or during a period when they were acting as an undercover officer, except with the leave of the Attorney-General.
+
+(7) In subsection (6), **undercover officer**—
+
+- (a) means a constable whose identity is for the time being concealed for the purpose of a particular investigation of any suspected offence against any of [sections 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), and [55G](#LMS368842); and
+- (b) includes any other constable who is for the time being directing or assisting that constable in the course of that investigation.
+
+(8) A certificate signed by the Commissioner to the effect that, at any specified time or during any specified period, the constable named in the certificate was acting as an undercover officer is, for the purposes of subsection (6), conclusive evidence of that fact.
 
 1958 No 21 s 26; 1974 No 68 s 9
 
 <details><summary>Amendment history</summary>
 
-- Section 3(2): amended, on 12 April 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 3(2): amended, on 25 June 2020, by [section 9(1)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(a): substituted, on 15 November 2000, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
 - Section 3(2)(a)(ia): inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
+- Section 3(2)(a)(ii): amended, on 25 June 2020, by [section 9(2)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(a)(iva): inserted, on 1 August 2010, by [section 20(3)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 3(2)(a)(v): replaced, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(2)(a)(va): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(2)(a)(vb): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(ab): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 3(2)(b): amended, on 12 April 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 3(3)(a): amended, on 12 April 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 3(3)(b): amended, on 12 April 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 3(2)(b): amended, on 25 June 2020, by [section 9(4)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(3)(a): amended, on 25 June 2020, by [section 9(5)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(3)(aa): inserted, on 25 June 2020, by [section 9(6)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(3)(ab): inserted, on 25 June 2020, by [section 9(6)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(3)(b): amended, on 25 June 2020, by [section 9(5)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(4): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(5): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(6): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(7): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(8): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -309,11 +517,11 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 
 <a id="LMS187102"></a>
 
-#### 4A Persons who may apply to import, sell, supply, possess, or use prohibited items
+#### 4A Persons who may apply to import, manufacture, sell, supply, possess, or use prohibited items
 
 (1) Only the following persons may apply to import, sell, supply, possess, or use a prohibited item in accordance with the provisions of this Act and in their capacity as—
 
-- (a) a licensed dealer or an employee or agent of a licensed dealer:
+- (a) a licensed dealer:
 - (b) a bona fide collector of firearms:
 - (c) a person to whom the prohibited item has special significance as an heirloom or a memento:
 - (d) a director or curator of a bona fide museum:
@@ -321,7 +529,14 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 - (f) a person who is employed or engaged by the Department of Conservation and involved in operations for the purpose of controlling wild animals or animal pests in accordance with a specified Act (subject to prescribed limits, if any):
 - (g) a person who is the holder of a concession granted by the Minister of Conservation to undertake wild animal recovery operations in accordance with a specified Act (subject to prescribed limits, if any):
 - (h) a person who is employed or engaged by a management agency as defined in [section 100](../1993/95-biosecurity-act-1993.md#DLM316044) of the Biosecurity Act 1993 and involved in operations for the purpose of controlling wild animals or animal pests in accordance with that Act (subject to prescribed limits, if any):
-- (i) a person whose sole business, or a substantial part of whose business, is providing services to control any prescribed wild animals or animal pests, or a person employed or engaged by that person for that purpose (subject to prescribed limits, if any).
+- (i) a person whose sole business, or a substantial part of whose business, is providing services to control any prescribed wild animals or animal pests, or a person employed or engaged by that person for that purpose (subject to prescribed limits, if any):
+- (j) a person who is the owner or manager, or is an employee, of an agricultural, a horticultural, or a silvicultural business, if there is a real possibility that the commercial viability of the business would be detrimentally affected to a significant extent by the presence of prescribed wild animals or animal pests on any land used for that business (subject to prescribed limits, if any).
+
+(1A) A person who before 12 April 2019 was in the business of manufacturing prohibited parts for the purposes of permitted supply is an exempt person in their capacity as a manufacturing business if the person continues, for the purposes of permitted supply, to manufacture prohibited parts.
+
+(1B) A person who before 12 April 2019 was in the business of permitted supply is an exempt person in their capacity as a permitted supply business if the person continues, for the purposes of carrying out permitted supply, to use prohibited items to test and demonstrate prohibited parts.
+
+(1C) A person employed or engaged by a person referred to in subsection (1A) or (1B) is an exempt person for the purpose of carrying out their duties in accordance with their contract of employment or engagement.
 
 (2) In subsection (1)(f) and (g), **specified Act** means—
 
@@ -330,13 +545,42 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 - (c) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (d) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
 
+(3) In this section, **permitted supply** means—
+
+- (a) the supply of prohibited parts to the Crown that is permitted under [section 3(2) or (3)](#DLM72679):
+- (b) the export of prohibited parts to any person that is permitted or authorised under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
+- (c) the supply of prohibited parts to other persons expressly permitted or authorised under this Act to possess prohibited parts (other than by [clause 5](#LMS187625) of Schedule 1).
+
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 12 April 2019, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 4A heading: amended, on 25 June 2020, by [section 10(1)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(1)(a): amended, on 25 June 2020, by [section 10(2)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(1)(j): inserted, on 25 June 2020, by [section 10(3)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(1A): inserted, on 25 June 2020, by [section 10(4)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(1B): inserted, on 25 June 2020, by [section 10(4)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(1C): inserted, on 25 June 2020, by [section 10(4)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 4A(3): inserted, on 25 June 2020, by [section 10(5)](../2020/23-arms-legislation-act-2020.md#LMS256617) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS364471"></a>
+
+## Part 2 Licensed dealers
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: inserted, on 25 June 2020, by [section 11](../2020/23-arms-legislation-act-2020.md#LMS256619) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 ### Licensed dealers
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 June 2020, by [section 11](../2020/23-arms-legislation-act-2020.md#LMS256619) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72687"></a>
 
@@ -370,6 +614,20 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 
 </details>
 
+<a id="LMS364474"></a>
+
+#### 5C On-site theatrical armourers to supervise firearms use in certain cases
+
+(1) This section applies if a holder of a dealer’s licence hires out firearms for use by a bona fide theatre company or society or cinematic or television film production company or video recording production company.
+
+(2) The use of those firearms by members of the company or society must be supervised by an on-site theatrical armourer.
+
+<details><summary>Amendment history</summary>
+
+- Section 5C: inserted, on 25 June 2020, by [section 12](../2020/23-arms-legislation-act-2020.md#LMS256624) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM72689"></a>
 
 #### 6 Dealer's licence to be personal to holder
@@ -380,20 +638,25 @@ A dealer's licence shall be personal to the person to whom it is issued, and sha
 
 #### 6A Conditions of dealer’s licence
 
-(1) Every dealer’s licence is issued subject to the conditions that any person who is in possession of a pistol, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine by virtue of that licence must—
+(1) Every dealer’s licence is issued subject to the conditions that any person who is in possession of a pistol, pistol carbine conversion kit, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine by virtue of that licence must—
 
-- (a) produce that pistol, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine to any member of the Police on demand; and
-- (b) permit the member of the Police to inspect the pistol, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine and the place where it is kept, and, for that purpose, to enter at all reasonable times upon the premises where the place is situated.
+- (a) produce that pistol, pistol carbine conversion kit, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine to any member of the Police on demand; and
+- (b) permit the member of the Police to inspect the pistol, pistol carbine conversion kit, restricted weapon (other than an air pistol), prohibited firearm, or prohibited magazine and the place where it is kept, and, for that purpose, to enter at all reasonable times upon the premises where the place is situated.
 
 (2) It is the duty of every member of the Police exercising any power conferred by subsection (1)—
 
-- (a) to identify themselves to the person in possession of the pistol, restricted weapon, prohibited firearm, or prohibited magazine; and
-- (b) to tell the person in possession of the pistol, restricted weapon, prohibited firearm, or prohibited magazine that the power is being exercised under subsection (1); and
+- (a) to identify themselves to the person in possession of the pistol, pistol carbine conversion kit, restricted weapon, prohibited firearm, or prohibited magazine; and
+- (b) to tell the person in possession of the pistol, pistol carbine conversion kit, restricted weapon, prohibited firearm, or prohibited magazine that the power is being exercised under subsection (1); and
 - (c) if they are not in uniform, to produce on initial entry, and, if requested, at any subsequent time, evidence that they are a member of the Police.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 12 April 2019, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 6A(1): amended, on 25 June 2020, by [section 13(1)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 6A(1)(a): amended, on 25 June 2020, by [section 13(2)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 6A(1)(b): amended, on 25 June 2020, by [section 13(3)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 6A(2)(a): amended, on 25 June 2020, by [section 13(4)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 6A(2)(b): amended, on 25 June 2020, by [section 13(4)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -401,91 +664,214 @@ A dealer's licence shall be personal to the person to whom it is issued, and sha
 
 #### 7 Place of business
 
-A dealer's licence shall be issued in respect of 1 place of business only.
+(1) A dealer’s licence may be issued in respect of 1 place of business only, and that place of business must be specified in the licence.
 
-1958 No 21 s 3(2)
+(2) Subsection (1) is subject to subsections (3) to (5).
+
+(3) A dealer may be issued with a dealer’s licence authorising the dealer to operate from more than 1 place of business if, at each of those places of business, there is a manager holding a dealer’s licence.
+
+(4) Any firearms, prohibited magazines, and restricted weapons in the possession of a dealer may be handled at any site in addition to the place of business specified in the dealer’s licence if the dealer hires out those items for use by a broadcaster, bona fide theatre company or society or cinematic or television film production company or video recording production company and—
+
+- (a) the handling and secure storage of the items at that site are supervised by a theatrical armourer; and
+- (b) the armourer has a firearms licence endorsed under [section 30(1)(c)](#DLM72938) or [30B(3)](#DLM72942) and the endorsement specifies—
+  - (i) that the items may be handled at sites other than the dealer’s place of business; and
+  - (ii) that the armourer must hold written consent from a member of the Police that specifies the location of the site and the duration and description of the theatrical production at that site.
+
+(5) A dealer may, on an occasional basis, carry on dealer activities from places additional to the place of business specified in their dealer’s licence if a condition to which their licence is subject permits them to do so.
+
+(6) For the purpose of subsection (4)(b), a dealer’s licence may be issued with a condition described in that provision and other conditions necessary to provide for the safe use and secure storage of the firearms concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 25 June 2020, by [section 15](../2020/23-arms-legislation-act-2020.md#LMS294237) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72691"></a>
 
 #### 7A Gun shows
 
-(1) Notwithstanding anything in [sections 6](#DLM72689) and [7](#DLM72690), a dealer's licence may, with the consent of a commissioned officer of Police, apply from time to time, for a period not exceeding 5 days at any one time, in respect of a place of business other than the place of business in respect of which the dealer's licence was issued.
+(1) Notwithstanding anything in [section 7](#DLM72690), a dealer's licence may, with the consent of a commissioned officer of Police, apply from time to time, for a period not exceeding 5 days at any one time, in respect of a place of business other than the place of business in respect of which the dealer's licence was issued.
 
 (2) A commissioned officer of Police may give his or her consent under subsection (1) only if satisfied—
 
 - (a) that the licensed dealer will, during the period in respect of which the consent is sought, use the place of business in respect of which the consent is sought only for the purposes of conducting a gun show; and
 - (b) that the security of the place of business in respect of which the consent is sought will be sufficient.
 
-(3) Any consent given under subsection (1) shall be given subject to the condition specified in subsection (4) and to such other conditions (if any) as are specified by the commissioned officer of Police.
+(3) Any consent given under subsection (1) may be given subject to any conditions specified by the commissioned officer of Police.
 
-(4) It shall be a condition of any consent given under subsection (1) that the licensed dealer close, for the duration of the period in respect of which the consent is given, the place of business in respect of which the dealer's licence was issued.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 November 1992, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 7A(1): amended, on 25 June 2020, by [section 16(1)](../2020/23-arms-legislation-act-2020.md#LMS256627) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 7A(3): replaced, on 25 June 2020, by [section 16(2)](../2020/23-arms-legislation-act-2020.md#LMS256627) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 7A(4): repealed, on 25 June 2020, by [section 16(3)](../2020/23-arms-legislation-act-2020.md#LMS256627) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72693"></a>
 
-#### 8 Duration of dealer's licence
+#### 8 Duration of dealer’s licence
 
-A dealer's licence, unless sooner revoked under [section 9](#DLM72694), shall continue in force for 1 year from the date on which it is issued, and may from time to time be renewed for the next succeeding year.
+(1) A dealer’s licence comes into force on the date it is issued.
 
-SR 1959/5 r 6
+(2) A dealer’s licence expires 12 months after the date it comes into force unless it is surrendered or revoked earlier.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 25 June 2020, by [section 17](../2020/23-arms-legislation-act-2020.md#LMS314418) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS364489"></a>
+
+#### 8A Renewal of dealer’s licence
+
+(1) A dealer’s licence may from time to time be renewed.
+
+(2) An application for renewal of a dealer’s licence must be made before the licence expires.
+
+(3) Sections 5A, 5B, and [6 to 8](#DLM72689) apply to an application for renewal of a dealer’s licence as if the application were an application for a new dealer’s licence.
+
+(4) If an application for renewal of a dealer’s licence has been made but not determined before the date on which the licence would otherwise expire, the licence continues in force until the application is determined.
+
+(5) The renewal of a licence takes effect from the date of expiry of the previous licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 25 June 2020, by [section 17](../2020/23-arms-legislation-act-2020.md#LMS314418) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367219"></a>
+
+#### 8B Surrender of dealer’s licence
+
+A dealer may at any time surrender their dealer’s licence to a member of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 25 June 2020, by [section 17](../2020/23-arms-legislation-act-2020.md#LMS314418) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367220"></a>
+
+#### 8C Effect of expiry or surrender of dealer’s licence
+
+(1) If a dealer’s licence expires or is surrendered,—
+
+- (a) the dealer ceases to be licensed to carry on any dealer activity; and
+- (b) an employee of the dealer may not carry on or assist with the carrying on of any dealer activity on behalf of the dealer; and
+- (c) the dealer must immediately surrender to a member of the Police all records they are required by [section 12](#DLM72697) to keep that have not been entered in the registry.
+
+(2) A dealer commits an offence and is liable on conviction to a term of imprisonment not exceeding 6 months, or to a fine not exceeding $10,000, if the dealer, without reasonable excuse, contravenes this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 25 June 2020, by [section 17](../2020/23-arms-legislation-act-2020.md#LMS314418) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72694"></a>
 
-#### 9 Revocation of dealer's licence
+#### 9 Revocation of dealer’s licence
 
-A dealer's licence may be revoked at any time by the Commissioner.
+(1) A dealer’s licence is immediately revoked if the holder’s firearms licence is revoked.
 
-1958 No 21 s 3(3)
+(2) A dealer’s licence may be revoked at any time by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: replaced, on 25 June 2020, by [section 18](../2020/23-arms-legislation-act-2020.md#LMS314504) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS364496"></a>
+
+#### 9A Revocation of suspended dealer’s licence
+
+(1) A commissioned officer of Police may, by notice in writing to the holder of a dealer’s licence that is temporarily suspended under section 60A, revoke the licence if the commissioned officer of Police—
+
+- (a) has considered any submissions made by the holder before the day stated in the notice of suspension on whether the licence should be revoked on the ground stated in that notice; and
+- (b) is satisfied that the licence should be revoked on that ground.
+
+(2) A commissioned officer of Police must give the holder written notice of a decision on whether to revoke a dealer’s licence temporarily suspended under section 60A promptly after the decision is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 25 June 2020, by [section 18](../2020/23-arms-legislation-act-2020.md#LMS314504) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367221"></a>
+
+#### 9B Effect of revocation of dealer’s licence
+
+(1) When a dealer’s licence is revoked,—
+
+- (a) the dealer ceases to be licensed to carry on any dealer activity and must immediately surrender their dealer’s licence to a member of the Police; and
+- (b) an employee of the dealer may not carry on or assist with the carrying on of any dealer activity on behalf of the dealer; and
+- (c) the dealer must immediately surrender to a member of the Police all records they are required by [section 12](#DLM72697) to keep that have not been entered in the registry.
+
+(2) A dealer commits an offence and is liable on conviction to a term of imprisonment not exceeding 6 months, or to a fine not exceeding $10,000, if the dealer, without reasonable excuse, contravenes this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 25 June 2020, by [section 18](../2020/23-arms-legislation-act-2020.md#LMS314504) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM72695"></a>
 
-#### 10 Restriction on possession of pistol, prohibited items, or restricted weapon by licensed dealer
+#### 10 Restriction on possession of prohibited firearms, prohibited magazines, pistols, restricted weapons, and pistol carbine conversion kits
 
-(1) No licensed dealer may take a pistol, prohibited firearm, prohibited magazine, or restricted weapon into their possession for sale unless the licensed dealer obtains it—
+(1) A licensed dealer may not take an arms item that is a prohibited firearm, prohibited magazine, pistol, restricted weapon, or pistol carbine conversion kit into their possession for the purpose of carrying on a dealer activity unless the licensed dealer—
 
-- (a) pursuant to a permit issued for the purposes of [section 16(1)](#DLM72903) or under [section 35](#DLM72961) or [35A](#LMS187287); and
+- (a) is the holder of a dealer’s licence that—
+  - (i) specifies that the dealer may carry on that activity in respect of a prohibited firearm, prohibited magazine, pistol, restricted weapon, or pistol carbine conversion kit; and
+  - (ii) bears an appropriate endorsement made under [section 30](#DLM72938) or [30B](#DLM72942); and
 - (b) either—
-  - (i) from a holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) or [30B](#DLM72942); or
-  - (ii) from another licensed dealer.
+  - (i) obtains the arms item under—
+    - (A) a permit to import issued under [section 18](#DLM72906) or [18AA](#LMS366949); or
+    - (B) a permit to possess issued under [section 35](#DLM72961), [35A](#LMS187287), or [35AAA](#LMS367014); or
+  - (ii) manufactures it with the written approval of the Commissioner under section 6B(2).
 
-(2) No licensed dealer may take a prohibited part into their possession for sale unless the licensed dealer obtains it—
+(2) A licensed dealer may not take a prohibited part into their possession for the purpose of carrying on a dealer activity unless the dealer obtains it—
 
-- (a) from a holder of a firearms licence that bears an endorsement made under [section 30B](#DLM72942); or
-- (b) pursuant to a permit issued for the purposes of [section 16(1)](#DLM72903); or
-- (c) from another licensed dealer.
+- (a) from a holder of a firearms licence that bears an endorsement made under [section 30B](#DLM72942) permitting the holder to possess a prohibited firearm; or
+- (b) under a permit issued under [section 18](#DLM72906); or
+- (c) from another licensed dealer whose dealer’s licence bears an endorsement made under [section 30B](#DLM72942) permitting the dealer to possess a prohibited firearm.
 
-(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes subsection (1) or (2).
 
 (4) Subsection (3) is subject to [section 59A(1)](#LMS187501).
 
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 12 April 2019, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 10 heading: replaced, on 25 June 2020, by [section 19(1)](../2020/23-arms-legislation-act-2020.md#LMS256629) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 10(1): replaced, on 25 June 2020, by [section 19(2)](../2020/23-arms-legislation-act-2020.md#LMS256629) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 10(2): replaced, on 25 June 2020, by [section 19(2)](../2020/23-arms-legislation-act-2020.md#LMS256629) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 10(3): replaced, on 25 June 2020, by [section 19(3)](../2020/23-arms-legislation-act-2020.md#LMS256629) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72696"></a>
 
-#### 11 Dealers and their employees and agents to hold firearms licences
+#### 11 Employees of licensed dealer to hold firearms licence bearing appropriate endorsements
 
-(1) No natural person, being—
+(1) An employee of a licensed dealer must not assist with carrying on any dealer activity unless the employee holds a firearms licence.
 
-- (a) a licensed dealer; or
-- (b) an employee or agent of a licensed dealer,—
+(2) If the employee’s duties include the carrying on of a dealer activity in respect of pistols, pistol carbine conversion kits, restricted weapons, prohibited firearms, or prohibited magazines, the employee’s firearms licence must also bear appropriate endorsements made under [section 30](#DLM72938) or [30B](#DLM72942) that authorise the employee to possess any such items in connection with their duties as an employee of the licensed dealer.
 
-shall sell any firearm, airgun, pistol, prohibited item, or restricted weapon unless he is the holder of a firearms licence.
-
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
+(3) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person, without reasonable excuse, contravenes this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 12 April 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 11: replaced, on 25 June 2020, by [section 20](../2020/23-arms-legislation-act-2020.md#LMS256631) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -522,11 +908,11 @@ shall sell any firearm, airgun, pistol, prohibited item, or restricted weapon un
 
 <a id="DLM72698"></a>
 
-#### 13 Seizure of firearms, ammunition, airguns, pistols, prohibited items, and restricted weapons held by licensed dealers
+#### 13 Seizure of items held by licensed dealer
 
-(1) Any member of the Police may, on being authorised to do so by warrant under the hand of the Commissioner, seize and take possession of all or any firearms, ammunition, airguns, pistols, prohibited items, or restricted weapons in the possession of or under the control of a licensed dealer.
+(1) Any member of the Police may, on being authorised to do so by warrant under the hand of the Commissioner, seize and take possession of all or any arms items and ammunition in the possession of or under the control of a licensed dealer.
 
-(2) For the purpose of executing a warrant issued under subsection (1), the member of the Police authorised by that warrant may enter into or upon any land or building in or upon which any such firearms, ammunition, airguns, pistols, prohibited items, or restricted weapons may be, and in so doing may use such force as may be necessary.
+(2) For the purpose of executing a warrant issued under subsection (1), the member of the Police authorised by that warrant may enter into or upon any land or building in or upon which any such arms items and ammunition may be, and in so doing may use such force as may be necessary.
 
 (3) It is the duty of everyone executing a warrant issued under subsection (1)—
 
@@ -534,57 +920,72 @@ shall sell any firearm, airgun, pistol, prohibited item, or restricted weapon un
 - (b) to produce it on initial entry and, if requested, at any subsequent time; and
 - (c) if he is not in uniform, to produce on initial entry and, if requested, at any subsequent time, evidence that he is a member of the Police.
 
-(4) Subject to [section 14](#DLM72900), all firearms, ammunition, airguns, pistols, prohibited items, or restricted weapons seized under this section may be detained by the Police for such period as the Commissioner thinks fit, or may, in the discretion of the Minister of Police, become the property of the Crown, free and discharged from all right, title, estate, or interest possessed in respect thereof by any other person.
+(4) Subject to [section 14](#DLM72900), all arms items and ammunition seized under this section may be detained by the Police for such period as the Commissioner thinks fit, or may, in the discretion of the Minister of Police, become the property of the Crown, free and discharged from all right, title, estate, or interest possessed in respect thereof by any other person.
 
-(5) Where any firearms, ammunition, airguns, pistols, prohibited items, or restricted weapons have become the property of the Crown pursuant to subsection (4), the Minister of Finance shall pay compensation therefor out of a Crown Bank Account.
+(5) The Minister of Finance must pay out of a Crown Bank Account compensation in respect of all arms items and ammunition seized under this section that have become the property of the Crown.
 
 1958 No 21 s 5
 
 <details><summary>Amendment history</summary>
 
-- Section 13 heading: amended, on 12 April 2019, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 13(1): amended, on 12 April 2019, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 13(2): amended, on 12 April 2019, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 13(4): amended, on 12 April 2019, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 13(5): amended, on 12 April 2019, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 13(5): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 13 heading: replaced, on 25 June 2020, by [section 22(1)](../2020/23-arms-legislation-act-2020.md#LMS256633) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 13(1): amended, on 25 June 2020, by [section 22(2)](../2020/23-arms-legislation-act-2020.md#LMS256633) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 13(2): amended, on 25 June 2020, by [section 22(2)](../2020/23-arms-legislation-act-2020.md#LMS256633) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 13(4): amended, on 25 June 2020, by [section 22(2)](../2020/23-arms-legislation-act-2020.md#LMS256633) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 13(5): replaced, on 25 June 2020, by [section 22(3)](../2020/23-arms-legislation-act-2020.md#LMS256633) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72900"></a>
 
-#### 14 Disposal of firearms, ammunition, airguns, pistols, prohibited items, and restricted weapons of dealer whose licence is revoked
+#### 14 Disposal of items of dealer if licence expires or is surrendered or revoked
 
-Where a dealer's licence is revoked under [section 9](#DLM72694), the dealer may, within 3 months thereafter or within such longer period as the Commissioner may allow, sell, or otherwise dispose of, to persons approved for the purpose by a commissioned officer of Police the firearms, ammunition, airguns, pistols, prohibited items, and restricted weapons in his possession or under his control at the date of the revocation of the licence.
+(1) If a dealer’s licence has expired or has been surrendered or revoked, the dealer may, within 3 months or any longer period that the Commissioner may allow, sell, or otherwise dispose of, any arms item or ammunition in their possession or under their control at the date of the expiry, surrender, or revocation of their licence.
+
+(2) The sale or disposal of any arms item or ammunition must be to a person approved for the purpose by a commissioned officer of Police.
 
 <details><summary>Amendment history</summary>
 
-- Section 14 heading: amended, on 12 April 2019, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 14: amended, on 12 April 2019, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 14: replaced, on 25 June 2020, by [section 23](../2020/23-arms-legislation-act-2020.md#LMS320279) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72901"></a>
 
-#### 15 Offence for licensed dealer to carry on business following revocation of his licence
+#### 15 Offence to carry on dealer activities following expiry, surrender, or revocation of dealer's licence
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, being a person whose dealer's licence has been revoked under [section 9](#DLM72694),—
+(1) If a person’s dealer’s licence expires or is surrendered or revoked, the person may not—
 
-- (a) sells by way of business; or
-- (b) has any business interest in—
+- (a) carry on any dealer activity; or
+- (b) have any business interest in any arms item or ammunition.
 
-any firearm, ammunition, airgun, pistol, prohibited item, or restricted weapon.
+(2) If the person referred to in subsection (1) is a senior manager authorised to carry on dealer activities on behalf of a body corporate, the body corporate may not carry on any dealer activity at any place of business.
 
-(2) Nothing in subsection (1) applies in respect of—
+(3) However,—
 
-- (a) any firearms, ammunition, airguns, pistols, prohibited items, or restricted weapons being sold or otherwise disposed of in accordance with [section 14](#DLM72900); or
-- (b) any person who, after the revocation or the last revocation, as the case may be, of his dealer's licence, has again been issued with a dealer's licence.
+- (a) nothing in subsection (1) applies to any person who—
+  - (i) sells or otherwise disposes of any of the kinds of items specified in [section 14](#DLM72900) in accordance with that section; or
+  - (ii) after the expiry, surrender, or revocation of their dealer’s licence is, at any subsequent time, issued with another dealer’s licence; and
+- (b) nothing in subsection (2) applies to a body corporate—
+  - (i) that sells or otherwise disposes of any of the kinds of items specified in [section 14](#DLM72900) in accordance with that section; or
+  - (ii) if, after the expiry, surrender, or revocation of the senior manager’s licence, the senior manager is, at any subsequent time, issued with another dealer’s licence on behalf of the body corporate; or
+  - (iii) if another senior manager of the body corporate is issued with a dealer’s licence authorising that senior manager to carry on 1 or more dealer activities on behalf of the body corporate.
+
+(4) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year, or to a fine not exceeding $15,000, if the person, without reasonable excuse, contravenes this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 12 April 2019, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 15(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 15(2)(a): amended, on 12 April 2019, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 15: replaced, on 25 June 2020, by [section 24](../2020/23-arms-legislation-act-2020.md#LMS256636) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS366710"></a>
+
+## Part 3 Permits to import
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: inserted, on 25 June 2020, by [section 25](../2020/23-arms-legislation-act-2020.md#LMS256638) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -592,7 +993,7 @@ any firearm, ammunition, airgun, pistol, prohibited item, or restricted weapon.
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 12 April 2019, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Heading: repealed, on 25 June 2020, by [section 25](../2020/23-arms-legislation-act-2020.md#LMS256638) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -602,25 +1003,23 @@ any firearm, ammunition, airgun, pistol, prohibited item, or restricted weapon.
 
 (1) A person must have a permit to bring or cause to be brought or sent into New Zealand any of the following items:
 
-- (a) a firearm (other than a prohibited firearm), pistol, starting pistol, restricted airgun, or restricted weapon:
-- (b) any part of a firearm (other than a prohibited firearm), pistol, starting pistol, or restricted weapon:
-- (c) a prohibited item.
+- (a) a firearm (other than a prohibited firearm), pistol, restricted airgun, restricted weapon, or blank-firing gun:
+- (b) any part of a firearm (other than a prohibited firearm), pistol, restricted weapon, or blank-firing gun:
+- (c) non-prohibited ammunition (other than projectiles for airguns):
+- (d) a pistol carbine conversion kit:
+- (e) an air pistol carbine conversion kit:
+- (f) a prohibited item:
+- (g) prohibited ammunition that is authorised or permitted expressly by or pursuant to this Act to be possessed.
 
-(2) In this section **New Zealand** does not include the harbours and other territorial waters of New Zealand.
+(2) In subsection (1), **New Zealand** does not include the harbours and other territorial waters of New Zealand.
 
-(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000 or to both who acts in contravention of subsection (1)(a) or (b).
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year, or to a fine not exceeding $15,000, if the person, without reasonable excuse, contravenes subsection (1)(a), (b), (c), (d), or (e).
 
-(4) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who acts in contravention of subsection (1)(c).
-
-1958 No 21 s 6(1), (5), (6); 1974 No 68 s 3(a); 1976 No 151 s 3(1); SR 1959/5 r 11A; SR 1970/13 r 2
+(4) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years if the person, without reasonable excuse, contravenes subsection (1)(f) or (g).
 
 <details><summary>Amendment history</summary>
 
-- Section 16 heading: replaced, on 12 April 2019, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 16(1): replaced, on 12 April 2019, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 16(3): amended, on 12 April 2019, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 16(4): inserted, on 12 April 2019, by [section 18(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 16: replaced, on 25 June 2020, by [section 26](../2020/23-arms-legislation-act-2020.md#LMS256641) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -628,13 +1027,15 @@ any firearm, ammunition, airgun, pistol, prohibited item, or restricted weapon.
 
 #### 16A Offence to import prohibited ammunition
 
-(1) A person must not, without reasonable excuse, bring or cause to be brought or sent into New Zealand any prohibited ammunition.
+(1) A person must not, without reasonable excuse, bring or cause to be brought or sent into New Zealand any prohibited ammunition that is not authorised or permitted expressly by or pursuant to this Act to be possessed.
 
-(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who acts in contravention of subsection (1).
+(2) In subsection (1), **New Zealand** does not include the harbours and other territorial waters of New Zealand.
+
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years if the person contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 16A: inserted, on 12 April 2019, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 16A: replaced, on 25 June 2020, by [section 27](../2020/23-arms-legislation-act-2020.md#LMS256644) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -642,63 +1043,161 @@ any firearm, ammunition, airgun, pistol, prohibited item, or restricted weapon.
 
 #### 17 Burden of proof
 
-In any proceedings against any person in respect of any offence against [section 16(1)(a) or (b)](#DLM72903) in which it is proved that he did any act in relation to a firearm, pistol, starting pistol, restricted airgun, or restricted weapon (or a part of a firearm, pistol, starting pistol, or restricted weapon) which would have amounted to an offence if that act were not done pursuant to a permit issued to him by a member of the Police, the burden of proving that he did that act pursuant to any such permit shall lie on him.
-
-1958 No 21 s 6(6)
-
 <details><summary>Amendment history</summary>
 
-- Section 17: amended, on 12 April 2019, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 17: amended, on 11 December 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 17: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17: repealed, on 25 June 2020, by [section 28](../2020/23-arms-legislation-act-2020.md#LMS256645) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM72906"></a>
 
-#### 18 Issue of permit to import
+#### 18 Issue of permit to import firearms, etc
 
-(1) A member of the Police to whom an application is made for the issue of a permit for the purposes of [section 16(1)](#DLM72903) may require the applicant to produce for examination and testing samples of any firearms, pistols, starting pistols, restricted airguns, prohibited magazines, prohibited parts, or restricted weapons of any kind referred to in the application that the member of the Police considers necessary.
+(1) A member of the Police to whom an application is made for the issue of a permit to import any item described in [section 16(1)(a) to (g)](#DLM72903) may require the applicant to produce for examination and testing samples of any item of the kind referred to in the application that the member of the Police considers necessary.
 
-(2) A member of the Police may grant an application for the issue of a permit for the purposes of [section 16(1)](#DLM72903) in respect of the following items:
+(2) A member of the Police, if satisfied of the matters in subsection (3), must grant an application for the issue of a permit to import any of the following items:
 
-- (a) any firearm (other than a firearm referred to in subsection (2A)) or starting pistol; or
-- (b) any part of an item described in paragraph (a).
+- (a) a non-prohibited firearm:
+- (b) a blank-firing gun:
+- (c) any part of an item described in paragraph (a) or (b):
+- (d) any non-prohibited ammunition.
 
-(2A) The Commissioner may grant an application for the issue of a permit for the purposes of [section 16(1)](#DLM72903) in respect of the following items:
+(3) The matters referred to in subsection (2) are that—
 
-- (a) a pistol, prohibited item, restricted airgun, or restricted weapon; or
-- (b) any part of a pistol or restricted weapon.
+- (a) the applicant is lawfully able to possess the item; and
+- (b) one of the following applies:
+  - (i) the applicant has complied with any previous requirement to provide a sample of the item for examination and testing and the sample was approved by a member of the Police:
+  - (ii) a sample of the item is not required to be produced for examination and testing:
+  - (iii) if the application is made for the issue of a permit to import a sample of an item, the applicant will—
+    - (A) import no more than 1 sample; and
+    - (B) comply with the requirements in [section 18B](#DLM72911).
 
-(2B) The Commissioner may issue a permit under subsection (2A) only if—
+(4) The Commissioner may grant an application for the issue of a permit to import any of the following items:
 
-- (a) the Commissioner is satisfied that there are special reasons why the item should be allowed into New Zealand; and
-- (b) in case of an application by—
-  - (i) a licensed dealer in respect of a prohibited item, the Commissioner is satisfied that the dealer is acting as an agent for a person who is the holder of a firearms licence that bears an endorsement made under [section 30B](#DLM72942) that permits the person to possess the prohibited item; or
-  - (ii) a person other than a licensed dealer in respect of a prohibited item, the person is the holder of a firearms licence that bears an endorsement under [section 30B](#DLM72942) that permits the person to possess the prohibited item.
+- (a) a prohibited firearm:
+- (b) a prohibited magazine:
+- (c) a prohibited part:
+- (d) a pistol:
+- (e) a restricted airgun:
+- (f) a restricted weapon:
+- (g) any part of a pistol or restricted weapon:
+- (h) any prohibited ammunition that is authorised or permitted expressly by or pursuant to this Act to be possessed.
 
-(2C) If the application for the issue of a permit for the purposes of [section 16(1)](#DLM72903) is in relation to a prohibited part that may be used by a licence holder on or with a firearm that is not a prohibited firearm (a **non-prohibited firearm**), the Commissioner—
+(5) The Commissioner may issue a permit under subsection (4) in respect of an item only if—
+
+- (a) the Commissioner is satisfied that there are special reasons why the item should be allowed in New Zealand; and
+- (b) in the case of an application for the issue of a permit under subsection (4)(a), (b), (d), or (f), the application is made by—
+  - (i) the holder of a dealer’s licence that bears an endorsement made under [section 30](#DLM72938) or [30B](#DLM72942) permitting the dealer to possess the item; or
+  - (ii) the holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) or [30B](#DLM72942) permitting the person to possess the item; and
+- (c) in the case of an application for the issue of a permit under subsection (4)(h), the applicant—
+  - (i) is a person permitted by regulations made under this Act to possess prohibited ammunition; and
+  - (ii) is the holder of a firearms licence.
+
+(6) If an application for the issue of a permit is made under subsection (4)(c) in relation to a prohibited part that may be used by a licence holder on or with a non-prohibited firearm, the Commissioner—
 
 - (a) must be satisfied that the part will only be used by the licence holder with or on a non-prohibited firearm; and
-- (b) may impose conditions on the permit that enable the Police to verify the use of that part.
+- (b) may impose conditions on the permit that enables a member of the Police to verify the use of the part.
 
-(3) Any permit issued for the purposes of [section 16(1)](#DLM72903) is personal to the person to whom it is issued and may not be transferred to any other person.
+(7) A permit issued under this section is personal to the person to whom it is issued and may not be transferred to any other person.
 
-(4) Any permit issued for the purposes of [section 16(1)](#DLM72903) may be at any time revoked by a commissioned officer of Police.
-
-(5) A permit for the purposes of [section 16(1)](#DLM72903) is in no case to be granted in respect of an anti-personnel mine or a cluster munition.
+(8) A permit may in no case be issued under this section in respect of an anti-personnel mine or cluster munition.
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 18 heading: replaced, on 12 April 2019, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(1): replaced, on 12 April 2019, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(2): replaced, on 12 April 2019, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(2A): inserted, on 12 April 2019, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(2B): inserted, on 12 April 2019, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(2C): inserted, on 12 April 2019, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18(5): added, on 9 December 1998, by [section 30(2)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 18(5): amended, on 1 August 2010, by [section 20(5)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 18: replaced, on 25 June 2020, by [section 29](../2020/23-arms-legislation-act-2020.md#LMS304770) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS366949"></a>
+
+#### 18AA Issue of permit to import pistol carbine conversion kits
+
+(1) A member of the Police to whom an application is made for the issue of a permit to import a pistol carbine conversion kit may require the applicant to produce for examination and testing samples of any pistol carbine conversion kit of the kind referred to in the application that the member of the Police considers necessary.
+
+(2) The Commissioner may grant an application for the issue of a permit to bring or cause to be brought or sent into New Zealand a pistol carbine conversion kit only if—
+
+- (a) the Commissioner is satisfied that—
+  - (i) there are special reasons why the pistol carbine conversion kit should be allowed into New Zealand; and
+  - (ii) the pistol carbine conversion kit specifically enables a pistol that has an overall length of no more than 400 millimetres and is capable of firing specified ammunition only at a muzzle velocity of 1,600 feet per second or less to be fired from the shoulder; and
+  - (iii) the pistol carbine conversion kit does not modify the pistol in any way other than as specified in subparagraph (ii); and
+- (b) the application is made by the holder of a firearms licence—
+  - (i) whose licence bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess a pistol; and
+  - (ii) who has been issued with a permit to import a pistol (under [section 18](#DLM72906)) or a permit to possess a pistol (under [section 35](#DLM72961)).
+
+(3) However, if an application is made by an applicant in the applicant’s capacity referred to in [section 29(2)(b), (c), (d), or (e)](#DLM72934), the Commissioner may grant the application without being satisfied of the matters in subsection (2)(a)(ii) and (iii).
+
+(4) If the applicant has appointed a dealer to import a pistol carbine conversion kit as their agent, the dealer must hold—
+
+- (a) a firearms licence; and
+- (b) a dealer’s licence that bears an endorsement made under [section 30](#DLM72938) permitting the dealer to possess a pistol.
+
+(5) Any permit issued under this section is personal to the person to whom it is issued and may not be transferred to any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AA: inserted, on 25 June 2020, by [section 30](../2020/23-arms-legislation-act-2020.md#LMS300715) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367222"></a>
+
+#### 18AAB Issue of permit to import air pistol carbine conversion kits
+
+(1) A member of the Police to whom an application is made for the issue of a permit to import an air pistol carbine conversion kit may require the applicant to produce for examination and testing samples of any air pistol carbine conversion kit of the kind referred to in the application that the member of the Police considers necessary.
+
+(2) The Commissioner may grant an application for the issue of a permit to bring or cause to be brought or sent into New Zealand an air pistol carbine conversion kit only if the Commissioner is satisfied that the application is made by an applicant who intends to personally use the kit as a member of an airsoft or paintball club that is affiliated with a national airsoft or paintball organisation.
+
+(3) Any permit issued under this section is personal to the person to whom it is issued and may not be transferred to any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AAB: inserted, on 25 June 2020, by [section 30](../2020/23-arms-legislation-act-2020.md#LMS300715) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367223"></a>
+
+#### 18AAC Revocation and validity of permit to import
+
+(1) A permit issued under [section 18](#DLM72906), [18AA](#LMS366949), or [18AAB](#LMS367222) may be revoked at any time by a commissioned officer of Police.
+
+(2) A permit issued under [section 18](#DLM72906) or [18AA](#LMS366949) is automatically revoked if—
+
+- (a) the permit was issued to a licensed dealer and the dealer’s licence, or any endorsement on the dealer’s licence required for the issue of the permit, is revoked or suspended or has expired or been surrendered; or
+- (b) the permit was issued to any other person who, for the purposes of the issue of the permit, was required to hold a firearms licence, and that person’s firearms licence, or any endorsement on the firearms licence required for the issue of the permit, is revoked or suspended or has expired or been surrendered.
+
+(3) Subsection (4) applies if—
+
+- (a) a permit is issued under [section 18](#DLM72906) or [18AA](#LMS366949) to a licensed dealer permitting the dealer to import 1 or more items on behalf of a person; and
+- (b) any person referred to in paragraph (a) who is required to hold a firearms licence, or a firearms licence bearing an endorsement, to possess an item being imported on their behalf—
+  - (i) has their licence or endorsement revoked or suspended; or
+  - (ii) allows their licence or endorsement to expire; or
+  - (iii) surrenders their licence.
+
+(4) If this subsection applies, the permit issued to the licensed dealer is invalid to the extent that it permits the importation of an item on behalf of a person referred to in subsection (3)(b) in respect of which the person required the licence or endorsement.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AAC: inserted, on 25 June 2020, by [section 30](../2020/23-arms-legislation-act-2020.md#LMS300715) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367224"></a>
+
+#### 18AAD Permit to import issued for items to be brought or sent into New Zealand in single consignment or multiple consignments
+
+(1) A permit may be issued under [section 18](#DLM72906), [18AA](#LMS366949), or [18AAB](#LMS367222) only in relation to items that are to be brought or sent into New Zealand—
+
+- (a) in a single consignment at the same time; or
+- (b) in multiple consignments, with a period of not more than 30 days between the arrival of the first and last consignments.
+
+(2) If, after the issue of a permit referred to in subsection (1), any item to which the permit relates is not included in a consignment referred to in subsection (1), the permit ceases to apply in relation to that item.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AAD: inserted, on 25 June 2020, by [section 30](../2020/23-arms-legislation-act-2020.md#LMS300715) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -717,23 +1216,50 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 
 <a id="DLM72911"></a>
 
-#### 18B Samples
+#### 18B Production of samples
 
-(1) Where an applicant is, pursuant to a requirement made under [section 18(1)(a)](#DLM72906) by a member of the Police, required to produce for examination and testing a sample of any firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon, the applicant shall, as soon as practicable, produce that sample in accordance with that requirement and shall ensure that the sample has not been modified in any way before it is so produced.
+(1) If an applicant is required, under [section 18(1)](#DLM72906), [18AA(1)](#LMS366949), or [18AAB(1)](#LMS367222), to produce for examination and testing a sample, the applicant must produce the sample as soon as practicable.
 
-(2) Where any firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon which is brought into New Zealand pursuant to a permit issued for the purposes of [section 16(1)](#DLM72903) and which is required by its description in that permit to correspond with a sample produced to a member of the Police does not so correspond and is not otherwise approved for importation into New Zealand, the person who brought the firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon into New Zealand or caused it to be brought or sent into New Zealand shall, within 12 months after being informed in writing by a member of the Police that it does not so correspond and that it is not otherwise approved for importation into New Zealand, export it, or cause it to be exported, from New Zealand.
+(2) Before producing a sample, an applicant must ensure it has not been modified in any way.
 
-(3) If any firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon to which subsection (2) relates is not exported from New Zealand within the period of 12 months specified in that subsection, that firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon may be disposed of in such manner as the Commissioner may direct.
+(3) The Crown is not liable to pay compensation in respect of any damage caused to a sample resulting from the examination and testing of the sample.
+
+(4) If, following examination and testing, the sample is not approved, the applicant who produced it must, within 12 months after being informed in writing by a member of the Police that the sample is not approved,—
+
+- (a) export the sample from New Zealand; or
+- (b) cause the sample to be exported from New Zealand.
+
+(5) If the sample is not exported as required by subsection (4), the sample must be disposed of or dealt with in the manner that the Commissioner directs.
 
 <details><summary>Amendment history</summary>
 
-- Section 18B: inserted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 18B(1): amended, on 12 April 2019, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18B(1): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 18B(2): amended, on 12 April 2019, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18B(2): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 18B(3): amended, on 12 April 2019, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 18B(3): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18B: replaced, on 25 June 2020, by [section 31](../2020/23-arms-legislation-act-2020.md#LMS256650) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS366956"></a>
+
+#### 18C Export of specified items not corresponding with sample or otherwise approved for importation
+
+(1) This section applies if—
+
+- (a) a specified item is brought into New Zealand under a permit issued for the purposes of [section 16(1)](#DLM72903); and
+- (b) the specified item—
+  - (i) does not correspond with a sample produced to a member of the Police as required by the description of the specified item in the permit; or
+  - (ii) is not otherwise approved for importation into New Zealand.
+
+(2) If this subsection applies, the person who brought the specified item into New Zealand or caused it to be brought or sent into New Zealand must, within 12 months after being informed in writing by a member of the Police that the specified item does not correspond with the sample or is not otherwise approved for importation into New Zealand, export or cause to be exported from New Zealand—
+
+- (a) the specified item; and
+- (b) the sample.
+
+(3) If a specified item or sample to which subsection (2) relates is not exported as required by that subsection, the specified item or sample must be disposed of or dealt with in the manner that the Commissioner directs.
+
+(4) In this section, **specified item** means any firearm, pistol, prohibited item, restricted airgun, restricted weapon, blank-firing gun, pistol carbine conversion kit, air pistol carbine conversion kit, or non-prohibited ammunition.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 25 June 2020, by [section 31](../2020/23-arms-legislation-act-2020.md#LMS256650) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -741,41 +1267,148 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 
 #### 19 Seizure of illegally imported items
 
-(1) A member of the Police or officer of the Customs who suspects on reasonable grounds that a firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon (or a part of a firearm, pistol, prohibited item, starting pistol, or restricted weapon) has been brought into New Zealand in breach of [section 16(1)](#DLM72903), or has been brought into the harbours or other territorial waters of New Zealand and is intended to be brought into New Zealand in breach of section 16(1),—
+(1) Subsection (2) applies if a member of the Police or a Customs officer suspects on reasonable grounds that an item referred to in [section 16](#DLM72903)—
 
-- (a) may seize and detain it; and
-- (b) in effecting its seizure, may use any reasonably necessary force.
+- (a) has been brought into New Zealand without a permit issued under [section 18](#DLM72906), [18AA](#LMS366949), or [18AAB](#LMS367222); or
+- (b) has been brought into the harbours or other territorial waters of New Zealand and is intended to be brought into New Zealand without a permit issued under [section 18](#DLM72906), [18AA](#LMS366949), or [18AAB](#LMS367222).
 
-(2) A member of the Police or an officer of the New Zealand Customs Service who suspects on reasonable grounds that any prohibited ammunition has been brought or sent into New Zealand in breach of [section 16A](#LMS187154)—
+(2) If this subsection applies, the member of the Police or the Customs officer may—
 
-- (a) may seize and detain the prohibited ammunition; and
-- (b) in effecting the seizure, may use any reasonably necessary force.
+- (a) seize and detain the item; and
+- (b) use any reasonable necessary force to seize the item.
+
+(3) If an item is seized and detained under subsection (2), [sections 65](#DLM73326) and [70](#DLM73358) apply, with all necessary modifications, in respect of that item.
 
 <details><summary>Amendment history</summary>
 
-- Section 19: replaced, on 11 December 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 19(1): amended, on 12 April 2019, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 19(2): inserted, on 12 April 2019, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 19: replaced, on 25 June 2020, by [section 32](../2020/23-arms-legislation-act-2020.md#LMS256651) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS366960"></a>
+
+## Part 4 General restrictions
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: inserted, on 25 June 2020, by [section 33](../2020/23-arms-legislation-act-2020.md#LMS256656) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### General restrictions on possession of firearms, airguns, magazines, parts, and ammunition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 33](../2020/23-arms-legislation-act-2020.md#LMS256656) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS366961"></a>
+
+#### 19A Restriction on possession of prohibited firearms and prohibited magazines
+
+(1) No person may have in their possession a prohibited firearm or prohibited magazine unless the person is—
+
+- (a) the holder of a dealer’s licence that bears an endorsement made under [section 30B](#DLM72942) and who obtains the prohibited firearm or prohibited magazine in any of the ways specified in [section 10(1)(b)](#DLM72695); or
+- (b) the holder of a firearms licence that bears an endorsement that—
+  - (i) is made under [section 30B](#DLM72942) permitting the holder to possess a prohibited firearm or prohibited magazine; and
+  - (ii) is made specific to the prohibited firearm or prohibited magazine by—
+    - (A) a permit to import issued under [section 18](#DLM72906); or
+    - (B) a permit to possess issued under [section 35A](#LMS187287).
+
+(2) This section does not apply to an employee of a licensed dealer when—
+
+- (a) acting in their capacity as an employee; and
+- (b) assisting with the carrying on of a dealer activity (if they are qualified under [section 11](#DLM72696) to do so).
+
+(3) A person who contravenes this section commits an offence under [section 50A](#LMS187383) or [50B](#LMS187497) (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 25 June 2020, by [section 33](../2020/23-arms-legislation-act-2020.md#LMS256656) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367225"></a>
+
+#### 19B Restriction on possession of prohibited parts
+
+(1) No person may have in their possession a prohibited part unless the person—
+
+- (a) is an exempt person of or over the age of 18 years; and
+- (b) either—
+  - (i) is the holder of a dealer’s licence that bears an endorsement made under [section 30B](#DLM72942) permitting the holder to possess a prohibited firearm or prohibited magazine and the holder has obtained the prohibited part in any of the ways specified in [section 10(2)](#DLM72695); or
+  - (ii) is the holder of a firearms licence that bears an endorsement made under [section 30B](#DLM72942) that permits the holder to possess a prohibited firearm.
+
+(2) This section does not apply to an employee of a licensed dealer when—
+
+- (a) acting in their capacity as an employee; and
+- (b) assisting with the carrying on of a dealer activity (if they are qualified under [section 11](#DLM72696) to do so).
+
+(3) A person who contravenes this section commits an offence under [section 50C](#LMS187498).
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 25 June 2020, by [section 33](../2020/23-arms-legislation-act-2020.md#LMS256656) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367226"></a>
+
+#### 19C Restriction on possession of pistols and restricted weapons
+
+(1) No person may have in their possession a pistol or restricted weapon unless the person is—
+
+- (a) the holder of a dealer’s licence that bears an endorsement that—
+  - (i) is made under [section 30](#DLM72938) permitting the holder to possess a pistol or restricted weapon; and
+  - (ii) is made specific to the pistol or restricted weapon by—
+    - (A) a permit to import issued under [section 18](#DLM72906); or
+    - (B) a permit to possess issued under [section 35](#DLM72961); or
+- (b) the holder of a firearms licence that bears an endorsement that—
+  - (i) is made under [section 30](#DLM72938) permitting the holder to possess a pistol or restricted weapon; and
+  - (ii) is made specific to the pistol or restricted weapon by—
+    - (A) a permit to import issued under [section 18](#DLM72906); or
+    - (B) a permit to possess issued under [section 35](#DLM72961).
+
+(2) This section does not apply to an employee of a licensed dealer when—
+
+- (a) acting in their capacity as an employee; and
+- (b) assisting with the carrying on of a dealer activity (if they are qualified under [section 11](#DLM72696) to do so).
+
+(3) A person who contravenes this section commits an offence under [section 50](#DLM72996).
+
+<details><summary>Amendment history</summary>
+
+- Section 19C: inserted, on 25 June 2020, by [section 33](../2020/23-arms-legislation-act-2020.md#LMS256656) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 ### General restrictions on possession of firearms and airguns
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 June 2020, by [section 34](../2020/23-arms-legislation-act-2020.md#LMS256657) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM72916"></a>
 
-#### 20 Restrictions on possession of firearms
+#### 20 Restriction on possession of non-prohibited firearms
 
-(1) Except as provided in this Act or as otherwise provided in regulations made under this Act, no person shall have a firearm in his possession unless he is of or over the age of 16 years and is the holder of a firearms licence.
+(1) Except as provided in this Act or as otherwise provided in regulations made under this Act, no person shall have a non-prohibited firearm in his possession unless he is of or over the age of 16 years and is the holder of a firearms licence.
 
-(2) The holding of a firearms licence shall not in itself entitle any person to have a pistol, prohibited item, or restricted weapon in that person's possession.
+(2) The holding of a firearms licence shall not in itself entitle any person to have a pistol or restricted weapon in that person's possession.
 
-(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year, or to a fine not exceeding $15,000, if the person, without reasonable excuse, contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 20 heading: replaced, on 25 June 2020, by [section 35(1)](../2020/23-arms-legislation-act-2020.md#LMS256658) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 20(1): amended, on 25 June 2020, by [section 35(2)](../2020/23-arms-legislation-act-2020.md#LMS256658) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 20(2): substituted, on 1 May 1993, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 20(2): amended, on 25 June 2020, by [section 35(3)](../2020/23-arms-legislation-act-2020.md#LMS256658) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 20(2): amended, on 12 April 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 20(3): replaced, on 25 June 2020, by [section 35(4)](../2020/23-arms-legislation-act-2020.md#LMS256658) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -788,13 +1421,13 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 - (a) he is of or over the age of 18 years; or
 - (b) he is between 16 years and 18 years of age and is the holder of a firearms licence.
 
-(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who acts in contravention of subsection (1).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $1,000 if the person, without reasonable excuse, contravenes subsection (1).
 
 (3) Nothing in this section applies in relation to the possession of specially dangerous airguns.
 
 <details><summary>Amendment history</summary>
 
-- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 21(2): replaced, on 25 June 2020, by [section 36](../2020/23-arms-legislation-act-2020.md#LMS256659) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -829,6 +1462,91 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 <details><summary>Amendment history</summary>
 
 - Section 22(2)(a): amended, on 12 April 2019, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+
+</details>
+
+### Restrictions on possession of pistol carbine conversion kits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367227"></a>
+
+#### 22C Restrictions on possession of pistol carbine conversion kits
+
+(1) A person must not have in their possession a pistol carbine conversion kit unless the person is—
+
+- (a) the holder of a dealer’s licence that bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess a pistol and has been issued with—
+  - (i) a permit to import issued under [section 18AA](#LMS366949); or
+  - (ii) a permit to possess issued under [section 35AAA](#LMS367014); or
+- (b) the holder of a firearms licence—
+  - (i) whose licence bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess a pistol; and
+  - (ii) who has been issued with—
+    - (A) a permit, under [section 18](#DLM72906), to import a pistol; or
+    - (B) a permit, under [section 35](#DLM72961), to possess a pistol; and
+  - (iii) who has been issued with—
+    - (A) a permit, under [section 18AA](#LMS366949), to import a pistol carbine conversion kit; or
+    - (B) a permit, under [section 35AAA](#LMS367014), to possess a pistol carbine conversion kit.
+
+(2) This section does not apply to an employee of a licensed dealer when—
+
+- (a) acting in their capacity as an employee; and
+- (b) assisting with the carrying on of a dealer activity (if they are qualified under [section 11](#DLM72696) to do so).
+
+(3) A person who contravenes this section commits an offence under [section 50AA](#LMS368550).
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Restriction on ownership of firearms and restricted weapons by visitors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367228"></a>
+
+#### 22F Visitors may not take ownership of firearm or restricted weapon
+
+(1) A visitor who holds a firearms licence may not, during their stay in New Zealand, acquire ownership of any firearm or restricted weapon for possession in New Zealand.
+
+(2) If a person contravenes subsection (1), that person’s firearms licence is immediately revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 22F: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Restriction on manufacture of prohibited items
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS367229"></a>
+
+#### 22G Restriction on manufacture of prohibited items
+
+(1) No person may manufacture a prohibited item.
+
+(2) Subsection (1) does not apply to an exempt person described in [section 4A(1A)](#LMS187102).
+
+(3) A person who contravenes this section commits an offence under [section 50A](#LMS187383), [50B](#LMS187497), or [50C](#LMS187498) (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 22G: inserted, on 25 June 2020, by [section 37](../2020/23-arms-legislation-act-2020.md#LMS256669) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -872,16 +1590,23 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 
 #### 25 Duration of firearms licence
 
-(1) Every firearms licence shall come into force on a date to be specified in the licence and, unless sooner revoked or surrendered, shall continue in force for the period of 10 years beginning on that date.
+(1) A firearms licence comes into force on the date specified in the licence and, unless revoked or surrendered earlier,—
 
-(2) Despite subsection (1), if a licence is granted to a person who states in the application form for the licence that he or she is a visitor to New Zealand and intends to reside in New Zealand for 1 year or less, the licence may be granted subject to a condition that it expires 1 year from the date of issue or expires on any earlier date specified in the licence.
+- (a) expires 5 years from that date in the case of—
+  - (i) a licence issued to a person who has never previously held a firearms licence; or
+  - (ii) a licence issued to a person whose previous licence was revoked or surrendered; or
+  - (iii) a licence issued to a person who allowed their previous licence to expire without applying for a new licence before the expiry date:
+- (b) expires 10 years from that date in any other case.
+
+(2) Despite subsection (1), if a licence is granted to a person who states in the application form for the licence that he or she is a visitor, the licence may be granted subject to a condition that it expires 1 year from the date of issue or expires on any earlier date specified in the licence.
 
 (3) If a licence has been granted subject to a condition referred to in subsection (2), the licence expires on the date of expiry referred to or specified in the licence, or on the date the person to whom the licence is granted leaves New Zealand, whichever occurs first.
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1): substituted, on 1 November 1992, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 25(1): replaced, on 25 June 2020, by [section 43(1)](../2020/23-arms-legislation-act-2020.md#LMS256685) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 25(2): added, on 15 November 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
+- Section 25(2): amended, on 25 June 2020, by [section 43(2)](../2020/23-arms-legislation-act-2020.md#LMS256685) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 25(3): added, on 15 November 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
 
 </details>
@@ -907,24 +1632,23 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 
 <a id="DLM72928"></a>
 
-#### 27 Revocation and surrender of firearms licence
+#### 27 Surrender and revocation of firearms licence
 
-(1) Where, in the opinion of a commissioned officer of Police,—
+(1) A person may at any time surrender their firearms licence to a member of the Police.
 
-- (a) any person who has been issued with a firearms licence is not a fit and proper person to be in possession of a firearm or airgun; or
-- (b) access to any firearm or airgun in the possession of the person to whom a firearms licence has been issued is reasonably likely to be obtained by any person—
-  - (i) whose application for a firearms licence or for a permit under section 7 of the Arms Act 1958, or for a certificate of registration under section 9 of the Arms Act 1958 has been refused on the ground that he is not a fit and proper person to be in possession of a firearm or airgun; or
-  - (ii) whose certificate of registration as the owner of a firearm has been refused under section 10 of the Arms Act 1958 on the ground that he is not a fit and proper person to be in possession of a firearm; or
-  - (iii) whose firearms licence has been revoked on the ground that he is not a fit and proper person to be in possession of a firearm or airgun; or
-  - (iv) who, in the opinion of a commissioned officer of Police, is not a fit and proper person to be in possession of a firearm or airgun—
+(2) A commissioned officer of Police may, by written notice, revoke a firearms licence if, in the opinion of the officer,—
 
-the commissioned officer of Police may, by notice in writing under his hand, revoke the firearms licence, and the person to whom that firearms licence has been issued shall upon demand surrender the licence to a member of the Police.
+- (a) the holder of the licence is not a fit and proper person to be in possession of a firearm or an airgun; or
+- (b) the holder of the licence has failed or refused to secure any arms item or ammunition in the person’s possession, in accordance with regulations made under this Act; or
+- (c) access to any firearm or airgun in the possession of the holder of the licence is reasonably likely to be obtained by any person—
+  - (i) whose firearms licence has been revoked on the ground that they are not a fit and proper person to be in possession of a firearm or airgun; or
+  - (ii) who, in the opinion of a commissioned officer of Police, is not a fit and proper person to be in possession of a firearm or airgun.
 
-(2) Any person may at any time surrender a firearms licence held by him.
+<details><summary>Amendment history</summary>
 
-(3) Where a licence is revoked under subsection (1) or surrendered under subsection (2), the person to whom the licence has been issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
+- Section 27: replaced, on 25 June 2020, by [section 44](../2020/23-arms-legislation-act-2020.md#LMS304774) of the Arms Legislation Act 2020 (2020 No 23).
 
-1958 No 21 s 10(2); 1976 No 151 s 6
+</details>
 
 <a id="DLM72929"></a>
 
@@ -951,26 +1675,34 @@ the commissioned officer of Police may, by notice in writing under his hand, rev
 
 #### 28 Effect of revocation or surrender of firearms licence
 
-(1) On the revocation or surrender of a firearms licence, the person who was the holder of that licence shall, on demand, deliver every firearm, pistol, prohibited magazine, prohibited part, or restricted weapon in his possession or under his control to a member of the Police.
+(1) A person whose firearms licence is revoked must immediately surrender their licence to a member of the Police.
 
-(2) Any person whose firearms licence is revoked or surrendered may, at any time within 3 months thereafter or such longer period as the Commissioner may allow, sell or otherwise dispose of any firearm, pistol, prohibited magazine, prohibited part, or restricted weapon owned by him to a person approved for the purpose by a member of the Police.
+(2) On the revocation or surrender of a firearms licence, the holder of the licence—
 
-(3) Subject to subsection (2), all firearms, pistols, prohibited magazines, prohibited parts, or restricted weapons delivered to a member of the Police pursuant to this section may be detained for such period as the Commissioner thinks fit, or may, in the discretion of the Minister of Police, become the property of the Crown, free and discharged from all right, title, or interest possessed in respect thereof by any other person.
+- (a) ceases to be licensed to possess any arms item or ammunition under the licence or any endorsement on it; and
+- (b) must, on demand, deliver any arms item or ammunition in their possession or under their control to a member of the Police.
 
-(4) The Minister of Finance shall pay out of a Crown Bank Account compensation for the value of all firearms, pistols, prohibited magazines, prohibited parts, or restricted weapons delivered to a member of the Police under this section and which have become the property of the Crown as hereinbefore provided.
+(3) A person whose firearms licence is revoked or surrendered may at any time within 3 months, or any longer period that the Commissioner may allow, sell or otherwise dispose of any arms item or ammunition in their possession or under their control to a person approved for the purpose by a member of the Police.
 
-(5) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+(4) Subject to subsection (3), any arms item or ammunition delivered to a member of the Police under this section may be detained for any period that the Commissioner thinks fit, or may, in the discretion of the Minister of Police, become the property of the Crown, free and discharged from any right, title, or interest possessed by any other person.
 
-1958 No 21 s 11; 1974 No 68 s 5(3)
+(5) The Minister of Finance must pay out of a Crown Bank Account compensation in respect of any arms item or ammunition that is delivered to a member of the Police under this section and that has become the property of the Crown.
+
+(6) If a person whose firearms licence is revoked or surrendered also holds a dealer’s licence, their dealer's licence is immediately revoked and must be surrendered with the person’s firearms licence.
+
+(7) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes subsection (1) or (2)(b).
 
 <details><summary>Amendment history</summary>
 
-- Section 28(1): amended, on 12 April 2019, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 28(2): amended, on 12 April 2019, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 28(3): amended, on 12 April 2019, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 28(4): amended, on 12 April 2019, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 28(4): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
-- Section 28(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28: replaced, on 25 June 2020, by [section 47](../2020/23-arms-legislation-act-2020.md#LMS314514) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Endorsements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 48](../2020/23-arms-legislation-act-2020.md#LMS256693) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -978,14 +1710,9 @@ the commissioned officer of Police may, by notice in writing under his hand, rev
 
 #### 29 Application for endorsements in respect of pistol or restricted weapon
 
-(1) Any person, being—
+(1) *\[Repealed\]*
 
-- (a) an applicant for a firearms licence or a holder of a firearms licence; and
-- (b) a person who has been the registered owner of a kea gun since before 1 January 1984,—
-
-may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of that kea gun.
-
-(2) Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
+(2) Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply to a member of the Police for an endorsement on their firearms licence permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
 
 - (a) a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of this section; or
 - (b) a bona fide collector of firearms; or
@@ -994,18 +1721,28 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 - (e) an approved employee or approved member of any body, being—
   - (i) a broadcaster within the meaning of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364); or
   - (ii) a bona fide theatre company or society or cinematic or television film production company or video recording production company; or
-- (f) a licensed dealer or an agent or employee of a licensed dealer; or
+- (f) an employee of a licensed dealer; or
 - (g) a person of a class specified for the purposes of this section by regulations made under this Act.
+
+(2A) An applicant for a dealer’s licence or the holder of a dealer’s licence may apply to a member of the Police for an endorsement on their dealer’s licence permitting them to possess a pistol or restricted weapon (other than an anti-personnel mine or a cluster munition) in their capacity as a licensed dealer.
+
+(2B) A person described in subsection (2)(b), (c), (d), or (e) who is an applicant for a firearms licence or a holder of a firearms licence may apply to a member of the Police under this section for an endorsement permitting that person to have possession of a semi-automatic pistol.
 
 (3) For the purposes of subsection (2)(e), **approved**, in relation to any employee or member, means approved in writing for the purposes of that subsection by the chief executive officer of the body by which he is employed or of which he is a member.
 
-(4) Every application under subsection (1) or subsection (2) shall be made on a form provided by a member of the Police.
+(4) An application under subsection (2), (2A), or (2B) must be made on a form provided by a member of the Police.
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): repealed, on 25 June 2020, by [section 49(1)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 29(2): amended, on 25 June 2020, by [section 49(2)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2): amended, on 1 August 2010, by [section 20(6)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by [section 30(3)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 29(2)(e): substituted, on 1 November 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 29(2)(f): replaced, on 25 June 2020, by [section 49(4)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 29(2A): inserted, on 25 June 2020, by [section 49(5)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 29(2B): inserted, on 25 June 2020, by [section 49(5)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 29(4): replaced, on 25 June 2020, by [section 49(6)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1022,15 +1759,22 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
   - (ii) producing or staging a play; or
   - (iii) filming a cinematic production or television film or making a video recording.
 
-(2) A person whose firearms licence bears an endorsement made under this section is not entitled to lawfully possess a pistol or restricted weapon until—
+(2) A person whose firearms licence or dealer’s licence bears an endorsement made under this section is not entitled to lawfully possess a pistol or restricted weapon until—
 
 - (a) the person is issued with a permit for the purposes of [section 16(1)](#DLM72903) to bring or cause to be brought or sent into New Zealand a pistol or restricted weapon; or
 - (b) the endorsement is made specific to the pistol or restricted weapon in respect of which a permit has been issued under [section 35](#DLM72961).
+
+(3) A person whose firearms licence or dealer’s licence bears an endorsement made under this section is not entitled to lawfully possess a pistol carbine conversion kit until—
+
+- (a) the person is issued with a permit under [section 18AA](#LMS366949) for the purposes of [section 16(1)(g)](#DLM72903) to bring or cause to be brought or sent into New Zealand a pistol carbine conversion kit; or
+- (b) the person holds a permit issued under [section 35AAA](#LMS367014) to possess the pistol carbine conversion kit.
 
 <details><summary>Amendment history</summary>
 
 - Section 30(1)(c)(iii): amended, on 1 November 1992, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 30(2): inserted, on 12 April 2019, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 30(2): amended, on 25 June 2020, by [section 50(1)](../2020/23-arms-legislation-act-2020.md#LMS256695) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 30(3): inserted, on 25 June 2020, by [section 50(2)](../2020/23-arms-legislation-act-2020.md#LMS256695) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1038,20 +1782,22 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 
 #### 30A Application for endorsement in respect of prohibited firearm or prohibited magazine
 
-(1) An exempt person who is of or over the age of 18 years, and who is a holder of a firearms licence or is applying for a firearms licence, may apply for an endorsement on their licence permitting them to possess a prohibited firearm or prohibited magazine in their capacity as an exempt person.
+(1) An exempt person described in any of paragraphs (b) to (j) of [section 4A(1)](#LMS187102) who is of or over the age of 18 years, and who is the holder of a firearms licence or is applying for a firearms licence, may apply for an endorsement on their firearms licence permitting them to possess a prohibited firearm or prohibited magazine in their capacity as an exempt person.
 
-(2) Every application under subsection (1) shall be made on a form provided by a member of the Police.
+(2) A person who is of or over the age of 18 years, and who is the holder of a dealer’s licence or is applying for a dealer’s licence, may apply for an endorsement on their dealer’s licence permitting them to possess a prohibited firearm or prohibited magazine in their capacity as a licensed dealer.
 
-(2A) An application must state in which capacity referred to in [section 4A(1)](#LMS187102) the applicant is an exempt person.
+(3) A person who is of or over the age of 18 years, and who is the employee of a licensed dealer, may apply for an endorsement on their firearms licence permitting them to possess a prohibited firearm or prohibited magazine in their capacity as an employee of the licensed dealer.
 
-(3) Every applicant shall permit a member of the Police to take, or to cause to be taken, for the purposes of the application, a photograph or photographs of the applicant.
+(4) An application under this section must—
+
+- (a) be made on a form provided by a member of the Police; and
+- (b) state in which capacity referred to in subsection (1), (2), or (3) the applicant is making the application.
+
+(5) An applicant must permit a member of the Police to take, or cause to be taken, for the purposes of the application, 1 or more photographs of the applicant.
 
 <details><summary>Amendment history</summary>
 
-- Section 30A: inserted, on 1 November 1992, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 30A heading: replaced, on 12 April 2019, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 30A(1): replaced, on 12 April 2019, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 30A(2A): inserted, on 12 April 2019, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 30A: replaced, on 25 June 2020, by [section 51](../2020/23-arms-legislation-act-2020.md#LMS256697) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1059,7 +1805,7 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 
 #### 30B Power to make endorsement in respect of prohibited firearm or prohibited magazine
 
-(1) On receiving an application under section 30A, a member of the Police may, subject to any direction of the Commissioner, make an endorsement on the applicant’s firearms licence permitting the applicant to possess a prohibited firearm or prohibited magazine if the member of the Police is satisfied that—
+(1) On receiving an application under [section 30A](#DLM72940), a member of the Police may, subject to any direction of the Commissioner, make an endorsement on the applicant’s firearms licence or dealer’s licence permitting the applicant to possess a prohibited firearm or prohibited magazine if the member of the Police is satisfied that—
 
 - (a) the applicant is a fit and proper person to possess a prohibited firearm or prohibited magazine to which the application relates; and
 - (b) it is appropriate for the applicant, in their capacity as an exempt person, to possess a prohibited firearm or prohibited magazine.
@@ -1077,14 +1823,14 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
   - (ii) producing or staging a play; or
   - (iii) filming a cinematic production or television film or making a video recording.
 
-(4) In the case of an application made by an exempt person described in [section 4A(1)(f), (g), (h), or (i)](#LMS187102), the member of the Police must, before making an endorsement, be satisfied—
+(4) In the case of an application made by an exempt person described in [section 4A(1)(f), (g), (h), (i), or (j)](#LMS187102), the member of the Police must, before making an endorsement, be satisfied—
 
 - (a) of the matters in subsection (1); and
 - (b) that the exempt person has a genuine need to possess the prohibited firearm or prohibited magazine; and
 - (c) that the prohibited firearm or prohibited magazine will be used by the exempt person solely for the purpose of controlling wild animals or animal pests; and
 - (d) that that purpose cannot effectively be achieved by the use of a non-prohibited firearm or non-prohibited magazine.
 
-(5) A person whose firearms licence bears an endorsement made under this section is not entitled to lawfully possess a prohibited firearm or prohibited magazine until—
+(5) A person whose firearms licence or dealer’s licence bears an endorsement made under this section is not entitled to lawfully possess a prohibited firearm or prohibited magazine until—
 
 - (a) the person is issued with a permit for the purposes of [section 16(1)](#DLM72903) to bring or cause to be brought or sent into New Zealand a prohibited firearm or prohibited magazine; or
 - (b) the endorsement is made specific to the prohibited firearm or prohibited magazine in respect of which a permit has been issued under [section 35A](#LMS187287).
@@ -1092,6 +1838,9 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 <details><summary>Amendment history</summary>
 
 - Section 30B: replaced, on 12 April 2019, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 30B(1): amended, on 25 June 2020, by [section 52(1)](../2020/23-arms-legislation-act-2020.md#LMS256698) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 30B(4): amended, on 25 June 2020, by [section 52(2)](../2020/23-arms-legislation-act-2020.md#LMS256698) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 30B(5): amended, on 25 June 2020, by [section 52(3)](../2020/23-arms-legislation-act-2020.md#LMS256698) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1099,7 +1848,7 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 
 #### 31 Possession of firearm, pistol, prohibited item, or restricted weapon for stage, film, or television purposes
 
-Notwithstanding anything in this Act, a person who is not entitled under this Act to have possession of a firearm or pistol or prohibited item or restricted weapon may have possession of that firearm or pistol or prohibited item or restricted weapon for the purpose of making a broadcast or producing or staging a play or filming a cinematic production or television film if—
+Notwithstanding anything in this Act, a person who is not entitled under this Act to have possession of a firearm or pistol or prohibited item or restricted weapon may have possession of that firearm or pistol or prohibited item or restricted weapon for the purpose of making a broadcast or a theatrical, cinematic, television film, or video recording production if—
 
 - (a) that person is under the immediate supervision of a person who is entitled under this Act to have possession of that firearm or pistol or prohibited item or restricted weapon; and
 - (b) that person has possession of that firearm or pistol or prohibited item or restricted weapon only during the broadcast or the production or staging of the play or the filming of the cinematic production or television film; and
@@ -1109,6 +1858,7 @@ Notwithstanding anything in this Act, a person who is not entitled under this Ac
 
 - Section 31: substituted, on 1 November 1992, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 31 heading: amended, on 12 April 2019, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 31: amended, on 25 June 2020, by [section 53](../2020/23-arms-legislation-act-2020.md#LMS324203) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 31: amended, on 12 April 2019, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 31(a): amended, on 12 April 2019, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 31(b): amended, on 12 April 2019, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -1221,23 +1971,53 @@ that commissioned officer may, by notice in writing signed by that commissioned 
 
 </details>
 
+<a id="LMS367004"></a>
+
+#### 33C Duration of endorsements
+
+(1) An endorsement made under [section 30](#DLM72938) or [30B](#DLM72942) on a firearms licence held by an employee of a licensed dealer for the purposes of their employment with the dealer continues in force for 1 year after the date on which the endorsement was made, unless one of the following first occurs:
+
+- (a) the employee’s firearms licence expires:
+- (b) the employee’s firearms licence is surrendered or revoked:
+- (c) the licensed dealer’s licence expires:
+- (d) the licensed dealer’s licence is surrendered or revoked:
+- (e) the relevant endorsement made under [section 30](#DLM72938) or [30B](#DLM72942) on the licensed dealer’s licence is revoked:
+- (f) the employee ceases to be employed by the licensed dealer.
+
+(2) However, unless earlier revoked or surrendered, an endorsement made under [section 30B](#DLM72942) at any time after 12 April 2019 on a firearms licence held by a person described in [section 4A(1)(f), (g), (h), (i), or (j)](#LMS187102) continues in force until the earlier of the following dates:
+
+- (a) the date that is 2 years and 6 months after the date on which the endorsement was made:
+- (b) the date on which the licence—
+  - (i) is surrendered or revoked; or
+  - (ii) expires.
+
+(3) Unless earlier revoked or surrendered, an endorsement made under [section 30](#DLM72938) or [30B](#DLM72942) on a firearms licence held by any other person, or on a dealer’s licence, continues in force for so long as the licence continues in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 25 June 2020, by [section 54](../2020/23-arms-legislation-act-2020.md#LMS256700) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM72952"></a>
 
 #### 34 Notification of change of address
 
-(1) Every holder of a firearms licence who changes his address shall, within 30 days after doing so, give notice in writing thereof to the Arms Office nearest to his new address.
+(1) A holder of a firearms licence who changes their address must, within 30 days after doing so, give written notice of the change to a member of the Police.
 
-(2) Every holder of a firearms licence, being a licence that bears an endorsement permitting the holder to have possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon, who intends to change his address, shall notify an Arms Office of the arrangements made for the safe custody of the pistol, prohibited firearm, prohibited magazine, or restricted weapon during its shift to the new address.
+(2) Every holder of a firearms licence, being a licence that bears an endorsement permitting the holder to have possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon, who intends to change his address, must notify a member of the Police of the arrangements made for the safe custody of the pistol, prohibited firearm, prohibited magazine, or restricted weapon during its shift to the new address.
 
-(3) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1) or subsection (2).
+(3) A person commits an offence and is liable on conviction to a fine not exceeding $2,000 if the person, without reasonable excuse, contravenes subsection (1) or (2).
 
 SR 1959/5 rr 19, 20; SR 1976/143 r 5
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): replaced, on 25 June 2020, by [section 55(1)](../2020/23-arms-legislation-act-2020.md#LMS256701) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 34(2): amended, on 25 June 2020, by [section 55(2)](../2020/23-arms-legislation-act-2020.md#LMS256701) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 34(2): amended, on 12 April 2019, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 34(2): amended, on 1 November 1992, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 34(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3): replaced, on 25 June 2020, by [section 55(3)](../2020/23-arms-legislation-act-2020.md#LMS256701) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1272,19 +2052,20 @@ Regulations made under this Act or a member of the Police may require an applica
 Without limiting the generality of the provisions of [sections 5](#DLM72687), [9](#DLM72694), [24](#DLM72923), [27](#DLM72928), [29](#DLM72934), [30A](#DLM72940), [33B](#DLM72950), and [36](#DLM72964), it is hereby declared that a commissioned officer of Police may, under any of those provisions, refuse an application or revoke a licence or an endorsement if that commissioned officer of Police is satisfied, that the applicant or licence holder—
 
 - (a) has wilfully failed to comply with any requirements imposed by or under this Act in relation to the affixing to dealers' licences or firearms licences of photographs of licence holders or to the imaging into such licences of such photographs; or
-- (b) has, on having his or her firearms licence called in by the Commissioner under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992, wilfully failed to deliver his or her firearms licence to an Arms Office in accordance with a notice given to that licence holder under that section.
+- (b) has, on having his or her firearms licence called in by the Commissioner under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992, wilfully failed to deliver his or her firearms licence to a Police station in accordance with a notice given to that licence holder under that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 34B: inserted, on 1 November 1992, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 34B(b): amended, on 25 June 2020, by [section 56](../2020/23-arms-legislation-act-2020.md#LMS256702) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
-### Permits to possess pistols, restricted weapons, prohibited firearms, and prohibited magazines
+### Permits to possess pistols, restricted weapons, prohibited firearms, prohibited magazines, and pistol carbine conversion kits
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 12 April 2019, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Heading: replaced, on 25 June 2020, by [section 57](../2020/23-arms-legislation-act-2020.md#LMS300719) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1296,8 +2077,10 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 (2) A permit to possess a pistol or restricted weapon may be issued if the member of the Police to whom the application is made is satisfied—
 
-- (a) that the person to whom it is issued is a licensed dealer; or
-- (b) that the person to whom it is issued is the holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) and that, by virtue of that licence and its endorsement, that person is permitted to have possession of the pistol or restricted weapon, as the case may be.
+- (a) that the applicant holds a dealer’s licence that bears an endorsement made under [section 30](#DLM72938); or
+- (b) that the applicant holds a firearms licence that bears an endorsement made under [section 30](#DLM72938) and that, by virtue of that licence and endorsement, the applicant is permitted to have possession of the pistol or restricted weapon, as the case may be.
+
+(2A) A permit may not be issued under this section to an applicant acting in their capacity as an employee of a licensed dealer.
 
 (3) Every permit issued under this section shall, unless sooner revoked, remain in force for such period, not exceeding 1 month, as may be specified in the permit.
 
@@ -1311,12 +2094,46 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 - Section 35 heading: replaced, on 12 April 2019, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 35(1): amended, on 12 April 2019, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 35(1): amended, on 12 April 2019, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2): amended, on 12 April 2019, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2): amended, on 12 April 2019, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2)(b): amended, on 12 April 2019, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2)(b): amended, on 12 April 2019, by [section 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 35(2): replaced, on 25 June 2020, by [section 58](../2020/23-arms-legislation-act-2020.md#LMS256703) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 35(2A): inserted, on 25 June 2020, by [section 58](../2020/23-arms-legislation-act-2020.md#LMS256703) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 35(5): added, on 9 December 1998, by [section 30(4)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 35(5): amended, on 1 August 2010, by [section 20(7)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+
+</details>
+
+<a id="LMS367014"></a>
+
+#### 35AAA Issue of permit to possess pistol carbine conversion kit
+
+(1) A permit to possess a pistol carbine conversion kit may be issued to an applicant only by a member of the Police acting under a direction of the Commissioner.
+
+(2) A permit to possess a pistol carbine conversion kit may be issued if the member of the Police to whom the application is made is satisfied—
+
+- (a) that the applicant—
+  - (i) is the holder of a dealer’s licence that bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess a pistol; and
+  - (ii) has been issued with—
+    - (A) a permit, under [section 18](#DLM72906), to import a pistol; or
+    - (B) a permit, under [section 35](#DLM72961), to possess a pistol; or
+- (b) that the applicant (not being an employee of a licensed dealer)—
+  - (i) is the holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) permitting the holder to possess a pistol; and
+  - (ii) has been issued with—
+    - (A) a permit, under [section 18](#DLM72906), to import a pistol; or
+    - (B) a permit, under [section 35](#DLM72961), to possess a pistol.
+
+(3) The member of the Police to whom the application is made must also be satisfied that—
+
+- (a) the pistol carbine conversion kit specifically enables a pistol that has an overall length of no more than 400 millimetres and is capable of firing specified ammunition at a muzzle velocity of 1,600 feet per second or less to be fired from the shoulder; and
+- (b) the pistol carbine conversion kit does not modify the pistol in any way other than as specified in paragraph (a).
+
+(4) However, if an application is made by an applicant in the applicant’s capacity referred to in [section 29(2)(b), (c), (d), or (e)](#DLM72934), the Commissioner may grant the application without being satisfied of the matters in subsection (3).
+
+(5) Unless sooner revoked, a permit issued under this section remains in force for the period specified in the permit, which must not exceed 1 month.
+
+(6) A permit may at any time be revoked by a commissioned officer of Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 35AAA: inserted, on 25 June 2020, by [section 59](../2020/23-arms-legislation-act-2020.md#LMS300721) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1326,13 +2143,9 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 (1) A permit to possess a prohibited firearm or prohibited magazine may be issued only by a member of the Police acting under a direction of the Commissioner.
 
-(2) A permit to possess a prohibited firearm or prohibited magazine may be issued if—
+(2) A permit to possess a prohibited firearm or prohibited magazine may be issued if the applicant holds a dealer’s licence or firearms licence that bears an endorsement made under [section 30B](#DLM72942) permitting the applicant to possess a prohibited firearm or prohibited magazine and the member of the Police is satisfied that it is appropriate for the applicant to possess the prohibited firearm or prohibited magazine.
 
-- (a) the applicant is the holder of a dealer’s licence; or
-- (b) the applicant is not the holder of a dealer’s licence, but—
-  - (i) is the holder of a firearms licence; and
-  - (ii) that licence bears an endorsement made under [section 30B](#DLM72942) that permits the applicant to possess a prohibited firearm or prohibited magazine; and
-  - (iii) the member of the Police to whom the application is made is satisfied that it is appropriate for the applicant to possess the prohibited firearm or prohibited magazine.
+(2A) A permit may not be issued under this section to an applicant acting in their capacity as an employee of a licensed dealer.
 
 (3) Unless sooner revoked, a permit issued under this section remains in force for the period specified in the permit, which must not exceed 1 month.
 
@@ -1341,20 +2154,22 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 12 April 2019, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 35A(2): replaced, on 25 June 2020, by [section 60](../2020/23-arms-legislation-act-2020.md#LMS256704) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 35A(2A): inserted, on 25 June 2020, by [section 60](../2020/23-arms-legislation-act-2020.md#LMS256704) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72964"></a>
 
-#### 36 Offence to carry pistol or restricted weapon without authority
+#### 36 Offence to carry pistol, prohibited firearm, prohibited magazine, or restricted weapon without authority
 
-(1) No person shall carry a pistol or restricted weapon in any place beyond the curtilage of his dwelling, save under and in accordance with the conditions endorsed on his firearms licence by a member of the Police.
+(1) No person shall carry a pistol, prohibited firearm, prohibited magazine, or restricted weapon in any place beyond the curtilage of his dwelling, save under and in accordance with the conditions endorsed on his firearms licence by a member of the Police.
 
 (2) Any such endorsement may be at any time revoked by any commissioned officer of Police.
 
-(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 or to both who carries a pistol or restricted weapon contrary to the provisions of subsection (1).
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes subsection (1).
 
-(4) In any prosecution for an offence against subsection (3), in which it is proved that the defendant carried a pistol or restricted weapon in any place beyond the curtilage of his dwelling, the burden of proving that the pistol or restricted weapon carried by the defendant was carried by him under and in accordance with the conditions endorsed on his firearms licence by a member of the Police shall lie upon the defendant.
+(4) *\[Repealed\]*
 
 (5) It is a good defence to a prosecution for an offence against subsection (3) if the defendant proves—
 
@@ -1367,7 +2182,10 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 <details><summary>Amendment history</summary>
 
-- Section 36(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36 heading: replaced, on 25 June 2020, by [section 61(1)](../2020/23-arms-legislation-act-2020.md#LMS256705) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 36(1): amended, on 25 June 2020, by [section 61(2)](../2020/23-arms-legislation-act-2020.md#LMS256705) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 36(3): replaced, on 25 June 2020, by [section 61(3)](../2020/23-arms-legislation-act-2020.md#LMS256705) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 36(4): repealed, on 25 June 2020, by [section 61(4)](../2020/23-arms-legislation-act-2020.md#LMS256705) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1403,9 +2221,12 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 #### 38 Removal of pistol, prohibited firearm, prohibited magazine, or restricted weapon out of New Zealand
 
-(1) Every holder of a firearms licence who intends to remove any pistol, prohibited firearm, prohibited magazine, or restricted weapon out of New Zealand shall give not less than 4 days' notice of the intended removal to an Arms Office and shall deliver to that office his firearms licence for amendment of the endorsement.
+(1) A holder of a firearms licence who intends to remove any pistol, prohibited firearm, prohibited magazine, or restricted weapon from New Zealand must—
 
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
+- (a) give not less than 4 days’ notice of the intended removal to a member of the Police; and
+- (b) deliver to a Police station their firearms licence for amendment of the endorsement.
+
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $2,000 if the person, without reasonable excuse, contravenes subsection (1).
 
 SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
@@ -1413,9 +2234,8 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
 - Section 38 heading: substituted, on 1 November 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 38 heading: amended, on 12 April 2019, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 38(1): amended, on 12 April 2019, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 38(1): amended, on 1 November 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 38(1): replaced, on 25 June 2020, by [section 62(1)](../2020/23-arms-legislation-act-2020.md#LMS256706) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38(2): replaced, on 25 June 2020, by [section 62(2)](../2020/23-arms-legislation-act-2020.md#LMS256706) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1423,7 +2243,7 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 12 April 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Heading: repealed, on 25 June 2020, by [section 64](../2020/23-arms-legislation-act-2020.md#LMS256769) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1431,96 +2251,95 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
 #### 39 Loss, theft, or destruction
 
-(1) This section applies if—
-
-- (a) a firearm, pistol, prohibited magazine, prohibited part, or restricted weapon is lost or stolen; or
-- (b) a firearm, pistol, prohibited magazine, prohibited part, or restricted weapon is destroyed.
-
-(1A) The owner of the firearm, pistol, prohibited magazine, prohibited part, or restricted weapon must—
-
-- (a) immediately give written notice of the loss, theft, or destruction to a member of the Police; and
-- (b) give all information in their possession relating to the loss, theft, or destruction to a member of the Police.
-
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
-
-SR 1959/5 r 21
-
 <details><summary>Amendment history</summary>
 
-- Section 39(1): replaced, on 12 April 2019, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 39(1A): inserted, on 12 April 2019, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 39: repealed, on 25 June 2020, by [section 64](../2020/23-arms-legislation-act-2020.md#LMS256769) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM72971"></a>
 
 #### 40 Person in possession of firearm, etc, must give identifying information to Police
 
-(1) Every person in possession of any firearm, airgun, pistol, prohibited magazine, prohibited part, or restricted weapon shall, on demand, give his full name, address, and date of birth to any member of the Police who is in uniform or who produces evidence that he is a member of the Police.
-
-(2) If any person refuses to give his name, address, or date of birth or gives false particulars thereof, any member of the Police—
-
-- (a) may caution that person; and
-- (b) if that person persists in such refusal or fails or continues to fail to give the correct particulars,—
-
-may arrest him without warrant.
-
-(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, in response to a demand under subsection (1), refuses to give his name, address, or date of birth or gives false particulars thereof to any member of the Police.
-
 <details><summary>Amendment history</summary>
 
-- Section 40 heading: replaced, on 12 April 2019, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 40(1): amended, on 12 April 2019, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40: repealed, on 25 June 2020, by [section 64](../2020/23-arms-legislation-act-2020.md#LMS256769) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM72972"></a>
 
 #### 41 Powers of Police to require surrender of airguns or antique firearms
 
-(1) Where any person who is not the holder of a firearms licence or a dealer's licence is in possession of an airgun or an antique firearm, a commissioned officer of Police may, by notice in writing served on that person, require that person to surrender the airgun or antique firearm to a member of the Police, if that officer is of the opinion that that person is not a fit and proper person to be in possession of the airgun or antique firearm.
+<details><summary>Amendment history</summary>
 
-(2) Where any person is served with a notice pursuant to subsection (1), that person shall, on demand, deliver the airgun or antique firearm to a member of the Police and subsections (2) to (4) of [section 28](#DLM72932) shall apply accordingly with all necessary modifications.
+- Section 41: repealed, on 25 June 2020, by [section 64](../2020/23-arms-legislation-act-2020.md#LMS256769) of the Arms Legislation Act 2020 (2020 No 23).
 
-(3) Any person required, under this section, to surrender an airgun or antique firearm may appeal under [section 62](#DLM73319) against the requirement, and that section shall apply accordingly with all necessary modifications.
+</details>
 
-(4) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who fails to comply with a notice given to him pursuant to subsection (1).
+*\[Repealed\]*
 
-1958 No 21 s 11A; 1968 No 21 s 4; 1976 No 151 s 7
+<a id="LMS368160"></a>
+
+#### 41A Marking of firearms
+
+(1) This section applies to all firearms, parts, pistol carbine conversion kits, and magazines possessed by firearms licence holders, including those manufactured in or imported into New Zealand, but does not apply to antique firearms.
+
+(2) Firearms, parts, pistol carbine conversion kits, and magazines to which this section applies must be marked to the extent provided in, and in accordance with, requirements set out in regulations made under [section 74](#DLM73366).
+
+(3) The Crown is not liable to pay compensation in respect of—
+
+- (a) the loss of value in the case of any firearm, part, pistol carbine conversion kit, or magazine that results from it being marked in accordance with the regulations; or
+- (b) the cost of marking the firearm, part, pistol carbine conversion kit, or magazine.
 
 <details><summary>Amendment history</summary>
 
-- Section 41(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41A: inserted, on 25 June 2020, by [section 65](../2020/23-arms-legislation-act-2020.md#LMS256771) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368162"></a>
+
+## Part 8 Offences
+
+<details><summary>Amendment history</summary>
+
+- Part 8 heading: inserted, on 25 June 2020, by [section 66](../2020/23-arms-legislation-act-2020.md#LMS256773) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 ### Offences
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 June 2020, by [section 66](../2020/23-arms-legislation-act-2020.md#LMS256773) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM72974"></a>
 
 #### 42 Offences in respect of licences
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
+A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $20,000, if the person,—
 
-- (a) adds to a licence any words or figures extraneous to the licence as issued; or
-- (b) alters on or erases from any licence any words or figures; or
-- (c) uses or retains any licence—
-  - (i) to which have been added any words or figures extraneous to the licence as issued; or
-  - (ii) from which any words or figures have been erased from the licence as issued; or
-  - (iii) on which any words or figures on the licence as issued have been altered; or
-- (d) being the holder of a licence, parts with possession of that licence in order that it may be used by any other person; or
-- (e) uses or attempts to use a licence issued in the name of another to procure possession of any firearm, airgun, pistol, or restricted weapon; or
-- (f) supplies particulars or answers in any application for a licence under this Act, knowing them to be incorrect or misleading.
-
-(2) Nothing in paragraph (a) or paragraph (b) of subsection (1) applies in respect of any addition, alteration, or erasure made by a member of the Police acting pursuant to this Act or by any other person acting under regulations made under this Act.
-
-(3) It is not an offence against paragraph (c) of subsection (1) to use or retain a licence if the only addition, alteration, or erasure to it was made by a member of the Police acting under this Act or by any other person acting under regulations made under this Act.
+- (a) with intent to deceive,—
+  - (i) adds to a licence any words or figures extraneous to the licence as issued; or
+  - (ii) alters on or erases from any licence any words or figures; or
+  - (iii) uses or retains any licence—
+    - (A) to which have been added any words or figures extraneous to the licence as issued; or
+    - (B) from which any words or figures have been erased from the licence as issued; or
+    - (C) on which any words or figures on the licence as issued have been altered; or
+- (b) being the holder of a licence, wilfully parts with possession of that licence in order that it may be used by another person; or
+- (c) uses or attempts to use a licence issued in the name of another person with the intention of procuring the possession of any firearm, airgun, pistol, restricted weapon, magazine, or ammunition; or
+- (d) supplies particulars or answers in any application for a licence under this Act, knowing them to be incorrect or misleading.
 
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42: replaced, on 25 June 2020, by [section 67](../2020/23-arms-legislation-act-2020.md#LMS256775) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1528,75 +2347,76 @@ may arrest him without warrant.
 
 #### 43 Selling or supplying firearm or airgun to unlicensed person
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $20,000, if the person—
 
-- (a) sells or supplies a firearm (other than a pistol, prohibited item, or restricted weapon) to any person who is not the holder of a firearms licence or a dealer's licence or a permit issued for the purposes of [section 16(1)](#DLM72903); or
-- (b) sells or supplies an airgun to any natural person who is under the age of 18 years and is not the holder of a firearms licence.
+- (a) sells or supplies a firearm (other than a pistol, prohibited item, or restricted weapon) to any person who is not the holder of a firearms licence, a dealer’s licence, or a permit issued for the purposes of [section 16(1)](#DLM72903); or
+- (b) sells or supplies an airgun to any individual who is under the age of 18 years and is not the holder of a firearms licence.
 
-(2) In any prosecution for an offence against subsection (1) in which it is proved,—
+(2) It is a defence to a prosecution for an offence against subsection (1)(a) if the defendant proves—
 
-- (a) in the case of a prosecution for an offence against paragraph (a) of that subsection, that the defendant sold or supplied a firearm to any person, the burden of proving that that person was the holder of a firearms licence shall lie on the defendant; and
-- (b) in the case of a prosecution for an offence against paragraph (b) of that subsection, that the defendant sold or supplied an airgun (not being a specially dangerous airgun) to a person under the age of 18 years, the burden of proving that that person was the holder of a firearms licence shall lie on the defendant.
+- (a) that the defendant took reasonable steps to ascertain whether the person to whom they sold or supplied the firearm (**A**) was the holder of a firearms licence; or
+- (b) that—
+  - (i) the firearm was sold or supplied to A for use under the immediate supervision of another person, not being a visitor, who holds a firearms licence (**B**); and
+  - (ii) at all times, while A was in possession of the firearm, A was under the immediate supervision of B.
 
-(3) It is a good defence to a prosecution for an offence against paragraph (a) or paragraph (b) of subsection (1) if the defendant proves,—
+(3) It is a defence to a prosecution for an offence against subsection (1)(b) if—
 
-- (a) in the case of a prosecution relating to the possession of a firearm (not being a pistol, prohibited item, or restricted weapon) by any person,—
-  - (i) that the firearm was in the possession of that person for use under the immediate supervision of the holder of a firearms licence; and
-  - (ii) that at all times while that person was in possession of the firearm, that person was under the immediate supervision of the holder of a firearms licence; or
-- (b) in the case of a prosecution relating to the possession of an airgun (not being a specially dangerous airgun),—
-  - (i) that the airgun was in the possession of that person for use under the immediate supervision of either a person of or over the age of 18 years or the holder of a firearms licence; and
-  - (ii) that at all times while that person was in possession of the airgun, that person was under the immediate supervision of either a person of or over the age of 18 years or the holder of a firearms licence.
-
-(4) A defendant may, in the case of a prosecution relating to the sale or supply of a firearm or airgun to any person, discharge the burden of proof placed on him by subsection (2) by proving that he took reasonable steps to ascertain whether that person was the holder of a firearms licence or was of or over the age of 18 years, as the case may require.
-
-1958 No 21 ss 7(2), (4), 7B; 1976 No 151 s 5
+- (a) the defendant proves that the defendant took reasonable steps to ascertain whether the individual to whom they sold or supplied the airgun (not being a specially dangerous airgun) (**C**) was the holder of a firearms licence and was a person of or over the age of 18 years; or
+- (b) the defendant proves—
+  - (i) that the airgun was sold or supplied to C for use under the immediate supervision of another person (**D**) who holds a firearms licence and was a person of or over the age of 18 years; and
+  - (ii) that at all times while C was in possession of the airgun, C was under the immediate supervision of D.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43(1)(a): amended, on 12 April 2019, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 43(1)(a): amended, on 1 November 1992, by [section 20(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 43(3)(a): amended, on 12 April 2019, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 43(3)(a): amended, on 1 November 1992, by [section 20(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43: replaced, on 25 June 2020, by [section 68](../2020/23-arms-legislation-act-2020.md#LMS256777) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="LMS187300"></a>
 
-#### 43AA Possessing, selling, or supplying prohibited ammunition
+#### 43AA Selling or supplying prohibited ammunition
 
-Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years who, without reasonable excuse,—
-
-- (a) possesses prohibited ammunition; or
-- (b) sells or supplies prohibited ammunition.
+A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years if the person, without reasonable excuse, sells or supplies prohibited ammunition.
 
 <details><summary>Amendment history</summary>
 
-- Section 43AA: inserted, on 12 April 2019, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 43AA: replaced, on 25 June 2020, by [section 69](../2020/23-arms-legislation-act-2020.md#LMS304784) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM72977"></a>
 
-#### 43A Mail order sale of firearm or ammunition
+#### 43A Mail order or Internet sale of arms items or ammunition
 
-(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who sells by mail order a firearm or any ammunition for a firearm or restricted weapon otherwise than pursuant to a written order—
+(1) A person must not sell by mail order or on the Internet any item specified in subsection (2), otherwise than under a written order—
 
 - (a) signed by the purchaser; and
-- (b) bearing an endorsement signed by a member of the Police and stating that the member of the Police—
-  - (i) has inspected the purchaser's firearms licence; and
-  - (ii) is satisfied that the purchaser is a fit and proper person to purchase that firearm or ammunition.
+- (b) signed by a member of the Police stating that the member of the Police—
+  - (i) has inspected the purchaser’s firearms licence; and
+  - (ii) has inspected, in the case of an item specified in subsection (2)(d), the permit issued to the purchaser under [section 35AAA](#LMS367014); and
+  - (iii) is satisfied that the purchaser is a fit and proper person to purchase the item; and
+- (c) recording, in the case of the sale of an item specified in subsection (2)(a), (b), (c), or (d), the marking on the item.
 
-(2) Nothing in this section applies in relation to—
+(2) The items referred to in subsection (1) are—
 
-- (a) any pistol, restricted weapon, or prohibited item; or
-- (b) any ammunition for a firearm to which paragraph (a) or paragraph (b) or paragraph (c) of [section 22(1)](#DLM72919) applies.
+- (a) non-prohibited firearms:
+- (b) non-prohibited magazines:
+- (c) non-prohibited parts:
+- (d) pistol carbine conversion kits:
+- (e) airguns (other than an airgun for use in airsoft or paintball sports):
+- (f) ammunition (other than ammunition for a firearm of the kind described in [section 22(1)(a), (b), or (c)](#DLM72919).
+
+(3) A person must not sell by mail order or on the Internet any prohibited item, pistol, or restricted weapon, unless—
+
+- (a) the purchaser has obtained an endorsement on their dealer’s licence or firearms licence that authorises them to possess a prohibited item, pistol, or restricted weapon; and
+- (b) the purchaser has, in the case of a prohibited firearm, prohibited magazine, pistol, or restricted weapon, obtained a permit to possess that prohibited firearm, prohibited magazine, pistol, or restricted weapon; and
+- (c) the prohibited item, pistol, or restricted weapon is delivered by a courier specified in the permit referred to in paragraph (b) or, in the case of a prohibited part, a form specified by the Police.
+
+(4) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes subsection (1) or (3).
 
 <details><summary>Amendment history</summary>
 
-- Section 43A: inserted, on 1 November 1992, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 43A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43A(2)(a): amended, on 12 April 2019, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 43A: replaced, on 25 June 2020, by [section 70](../2020/23-arms-legislation-act-2020.md#LMS256779) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1637,44 +2457,53 @@ shall lie on the defendant.
 
 <a id="DLM72981"></a>
 
-#### 44 Selling or supplying pistol or restricted weapon to person who does not hold permit to possess
+#### 44 Selling or supplying pistol or restricted weapon to person who does not hold permit to import or permit to possess
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol or restricted weapon to any person other than a person who is authorised—
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years, or to a fine not exceeding $30,000, if the person sells or supplies a pistol or restricted weapon to any person other than a person who is authorised—
 
 - (a) by a permit issued for the purposes of [section 16(1)](#DLM72903) to bring or cause to be brought or sent into New Zealand that pistol or restricted weapon; or
-- (b) by a permit issued under [section 35](#DLM72961) to procure that pistol or restricted weapon.
+- (b) by a permit issued under [section 35](#DLM72961) to possess that pistol or restricted weapon.
 
-(2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant sold or supplied a pistol or a restricted weapon to any person, the burden of proving that that person was the holder of—
+(2) It is a defence to a prosecution for an offence against subsection (1) if—
 
-- (a) a permit which was issued for the purposes of [section 16(1)](#DLM72903) and which authorised that person to bring or cause to be brought or sent into New Zealand that pistol or restricted weapon; or
-- (b) a permit which was issued under [section 35](#DLM72961) and which authorised that person to procure that pistol or restricted weapon,—
-
-shall lie on the defendant.
-
-(3) It is a good defence to a prosecution for an offence against subsection (1) if the defendant proves, in the case of a prosecution relating to the supply of a pistol to any person,—
-
-- (a) that the pistol was supplied to that person for use both—
-  - (i) on the range of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of [section 29](#DLM72934); and
-  - (ii) under the immediate supervision of the holder of a firearms licence bearing an endorsement permitting that person to have possession of that pistol or a pistol of that kind; and
-- (b) that at all times while that person was in possession of the pistol he was both on such a range and under the immediate supervision of the holder of such a firearms licence.
-
-(4) A defendant may, in the case of a prosecution relating to the sale or supply of a pistol or restricted weapon to any person, discharge the burden of proof placed on him by subsection (2) by proving that he took reasonable steps to ascertain whether that person was the holder of a permit of the kind described in paragraph (a) or paragraph (b) of subsection (1).
-
-1958 No 21 s 7B; 1976 No 151 s 5
+- (a) the defendant proves that they took reasonable steps to ascertain whether the person to whom they sold or supplied the pistol or restricted weapon (**A**) was the holder of a permit of the kind described in subsection (1)(a) or (b); or
+- (b) the defendant proves, in the case of a prosecution relating to the sale or supply of a pistol,—
+  - (i) that the pistol was supplied to A for use—
+    - (A) on a range of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of [section 29](#DLM72934); and
+    - (B) under the immediate supervision of another person (**B**) who holds a firearms licence bearing an endorsement permitting them to have that pistol or a pistol of that kind; and
+  - (ii) that, at all times while A was in possession of the pistol, A was—
+    - (A) on a range of the kind described in subparagraph (i)(A); and
+    - (B) under the immediate supervision of B.
 
 <details><summary>Amendment history</summary>
 
-- Section 44 heading: replaced, on 12 April 2019, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(1): substituted, on 1 November 1992, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 44(1): amended, on 12 April 2019, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 44(1)(a): amended, on 12 April 2019, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(1)(b): amended, on 12 April 2019, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(2): substituted, on 1 November 1992, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 44(2): amended, on 12 April 2019, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(2)(a): amended, on 12 April 2019, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(2)(b): amended, on 12 April 2019, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 44(4): amended, on 12 April 2019, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 44: replaced, on 25 June 2020, by [section 72](../2020/23-arms-legislation-act-2020.md#LMS256783) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368196"></a>
+
+#### 44AA Unlawful sale or supply of pistol carbine conversion kit
+
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years, or to a fine not exceeding $30,000, if the person sells or supplies a pistol carbine conversion kit to any person other than a person who is authorised—
+
+- (a) by a permit issued under [section 18AA](#LMS366949) for the purposes of [section 16(1)(d)](#DLM72903) to bring or cause to be brought or sent into New Zealand that pistol carbine conversion kit; or
+- (b) by a permit issued under [section 35AAA](#LMS367014) to possess that pistol carbine conversion kit.
+
+(2) It is a defence to a prosecution for an offence against subsection (1) if the defendant proves that they took reasonable steps to ascertain whether the person to whom they sold or supplied the pistol carbine conversion kit was the holder of a permit of the kind described in subsection (1)(a) or (b).
+
+(3) It is also a defence to a prosecution for an offence against subsection (1) if the defendant proves—
+
+- (a) that the pistol carbine conversion kit was supplied to a person (**A**) for use—
+  - (i) on a certified pistol range; and
+  - (ii) under the immediate supervision of another person (**B**) who holds a firearms licence that bears an endorsement made under [section 30](#DLM72938) permitting B to possess a pistol; and
+- (b) that, at all times while A was in possession of the pistol carbine conversion kit, A was—
+  - (i) on a certified pistol range; and
+  - (ii) under the immediate supervision of B.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AA: inserted, on 25 June 2020, by [section 72](../2020/23-arms-legislation-act-2020.md#LMS256783) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1682,14 +2511,20 @@ shall lie on the defendant.
 
 #### 44A Offence to sell or supply prohibited firearm or prohibited magazine
 
-Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, without reasonable excuse, sells or supplies a prohibited firearm or prohibited magazine to a person other than a person who holds—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, without reasonable excuse, sells or supplies a prohibited firearm or prohibited magazine to a person other than a person who holds—
 
 - (a) a permit issued for the purposes of [section 16(1)](#DLM72903) to bring or cause to be brought or sent into New Zealand that prohibited firearm or prohibited magazine; or
 - (b) a permit issued under [section 35A](#LMS187287) to possess that prohibited firearm or prohibited magazine.
 
+(2) It is not an offence against this section to sell or supply a semi-automatic pistol to a person in the person’s capacity referred to in [section 29(2)(b), (c), (d), or (e)](#DLM72934), if that person has been issued with—
+
+- (a) a permit, under [section 18](#DLM72906), to import a pistol; or
+- (b) a permit, under [section 35](#DLM72961), to possess a pistol.
+
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 12 April 2019, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 44A(2): inserted, on 25 June 2020, by [section 73](../2020/23-arms-legislation-act-2020.md#LMS305915) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1735,17 +2570,13 @@ any firearm, airgun, pistol, prohibited magazine, restricted weapon, or explosiv
 
 #### 46 Carrying of imitation firearm, except for lawful, proper, and sufficient purpose
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $4,000 or to both who, except for some lawful, proper, and sufficient purpose, carries an imitation firearm.
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year, or to a fine not exceeding $4,000, if the person, except for some lawful, proper, and sufficient purpose, carries an imitation firearm.
 
-(2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant was carrying an imitation firearm, the burden of proving the existence of some lawful, proper, and sufficient purpose shall lie on the defendant.
-
-1958 No 21 s 16(1A), (3); 1976 No 151 s 9
+(2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant was carrying an imitation firearm, the defendant has the burden of proving the existence of some lawful, proper, and sufficient purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 46(1): amended, on 1 August 1987, by section 2(2) of the Arms Amendment Act 1987 (1987 No 166).
-- Section 46(1): amended, on 8 March 1985, by section 2 of the Arms Amendment Act 1985 (1985 No 5).
+- Section 46: replaced, on 25 June 2020, by [section 74](../2020/23-arms-legislation-act-2020.md#LMS256785) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1768,19 +2599,14 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 #### 48 Discharging firearm, airgun, pistol, or restricted weapon in or near dwellinghouse or public place
 
-Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $3,000 or to both who, without reasonable cause, discharges a firearm, airgun, pistol, or restricted weapon in or near—
+A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, discharges a firearm, airgun, pistol, or restricted weapon in or near a dwellinghouse or a public place so as to—
 
-- (a) a dwellinghouse; or
-- (b) a public place,—
-
-so as to endanger property or to endanger, annoy, or frighten any person.
-
-1958 No 21 s 16(2B), (3); 1964 No 36 s 6(1)
+- (a) endanger property; or
+- (b) endanger, annoy, or frighten any person.
 
 <details><summary>Amendment history</summary>
 
-- Section 48: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 48: amended, on 1 November 1992, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 48: replaced, on 25 June 2020, by [section 75](../2020/23-arms-legislation-act-2020.md#LMS256787) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1864,6 +2690,28 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="LMS368550"></a>
+
+#### 50AA Unlawful possession of pistol carbine conversion kit
+
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000, or both, if the person—
+
+- (a) is in possession of a pistol carbine conversion kit; and
+- (b) is not a person authorised or permitted, expressly or by implication, by or under this Act to be in possession of that pistol carbine conversion kit.
+
+(2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant was in possession of a pistol carbine conversion kit, the defendant has the burden of proving that they were authorised or permitted, expressly or by implication, by or under this Act to be in possession of the pistol carbine conversion kit.
+
+(3) It is a defence to a prosecution for an offence against subsection (1) if the defendant proves that the pistol carbine conversion kit was in their possession for use—
+
+- (a) on a certified range; and
+- (b) under the immediate supervision of another person who holds a firearms licence bearing an endorsement made under [section 30](#DLM72938) permitting them to possess a pistol.
+
+<details><summary>Amendment history</summary>
+
+- Section 50AA: inserted, on 25 June 2020, by [section 76](../2020/23-arms-legislation-act-2020.md#LMS300724) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="LMS187383"></a>
 
 #### 50A Unlawful possession of prohibited firearm
@@ -1906,15 +2754,31 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="LMS368552"></a>
+
+#### 50CA Unlawful possession of prohibited ammunition
+
+A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years if the person—
+
+- (a) is in possession of prohibited ammunition; and
+- (b) is not authorised or permitted expressly by or pursuant to this Act to be in possession of the prohibited ammunition.
+
+<details><summary>Amendment history</summary>
+
+- Section 50CA: inserted, on 25 June 2020, by [section 77](../2020/23-arms-legislation-act-2020.md#LMS304811) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="LMS187499"></a>
 
 #### 50D Unlawfully carrying or possessing prohibited firearm in public place
 
-Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, without lawful purpose, carries or possesses a prohibited firearm in a public place.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, without lawful purpose, carries or possesses a prohibited firearm in a public place.
 
 <details><summary>Amendment history</summary>
 
 - Section 50D: inserted, on 12 April 2019, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 50D: amended, on 25 June 2020, by [section 78](../2020/23-arms-legislation-act-2020.md#LMS256788) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1958,16 +2822,18 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 #### 52 Presenting firearm, airgun, pistol, or restricted weapon at other person
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful and sufficient purpose, presents a firearm (other than a prohibited firearm), airgun, pistol, or restricted weapon (whether or not the firearm, airgun, pistol, or restricted weapon is loaded or capable at the time of the offence of discharging any shot, bullet, missile, or other projectile) at any other person.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, who, except for some lawful and sufficient purpose, presents a firearm (other than a prohibited firearm), airgun, pistol, or restricted weapon (whether or not the firearm, airgun, pistol, or restricted weapon is loaded or capable at the time of the offence of discharging any shot, bullet, missile, or other projectile) at any other person.
 
-(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful or sufficient purpose, presents at any person anything which, in the circumstances, is likely to lead that person to believe that it is a firearm (other than a prohibited firearm), airgun, pistol, or restricted weapon.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, who, except for some lawful or sufficient purpose, presents at any person anything which, in the circumstances, is likely to lead that person to believe that it is a firearm (other than a prohibited firearm), airgun, pistol, or restricted weapon.
 
 1958 No 21 s 18; 1964 No 36 s 7
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1): amended, on 25 June 2020, by [section 79](../2020/23-arms-legislation-act-2020.md#LMS256789) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 52(1): amended, on 12 April 2019, by [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 52(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 52(2): amended, on 25 June 2020, by [section 79](../2020/23-arms-legislation-act-2020.md#LMS256789) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 52(2): amended, on 12 April 2019, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 52(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2006,21 +2872,22 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 - (a) themselves:
 - (b) any other person.
 
-(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, at the time of committing an offence punishable by imprisonment for a term of 3 years or more, possesses a prohibited firearm.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, at the time of committing an offence punishable by imprisonment for a term of 3 years or more, possesses a prohibited firearm.
 
 (3) It is a defence to a prosecution for an offence against subsection (2) if the defendant proves that they possessed the prohibited firearm for a lawful purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 12 April 2019, by [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 53A(2): amended, on 25 June 2020, by [section 80](../2020/23-arms-legislation-act-2020.md#LMS256790) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
 <a id="DLM73303"></a>
 
-#### 54 Use or attempted use of firearm, etc, to resist or prevent arrest or commit offence
+#### 54 Use or attempted use of airgun, etc, to resist or prevent arrest or commit offence
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who makes or attempts to make any use whatsoever of any restricted weapon, imitation firearm, ammunition, or explosive with intent to resist or prevent the lawful arrest or detention of himself or another person.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who makes or attempts to make any use whatsoever of any airgun, restricted weapon, imitation firearm, ammunition, or explosive with intent to resist or prevent the lawful arrest or detention of himself or another person.
 
 (2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, at the time of his committing an offence punishable by imprisonment for a term of 3 years or more, has in his possession any firearm (other than a prohibited firearm), airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive.
 
@@ -2031,6 +2898,8 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 <details><summary>Amendment history</summary>
 
 - Section 54 heading: replaced, on 12 April 2019, by [section 57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 54 heading: amended, on 25 June 2020, by [section 81(1)](../2020/23-arms-legislation-act-2020.md#LMS256791) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 54(1): amended, on 25 June 2020, by [section 81(2)](../2020/23-arms-legislation-act-2020.md#LMS256791) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 54(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(1): amended, on 28 October 1986, by section 7 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 54(2): amended, on 12 April 2019, by [section 57(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -2086,9 +2955,9 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 <a id="LMS187500"></a>
 
-#### 55B Offence of failing to produce firearm, etc, on demand or to permit inspection of firearm, etc
+#### 55B Offence of failing to produce prohibited firearm, etc, on demand or to permit inspection of prohibited firearm, etc
 
-Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $1,000, or both, who, having a dealer’s licence or firearms licence endorsed under [section 30](#DLM72938) or [30B](#DLM72942), fails to—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, or both, who, having a dealer’s licence or firearms licence endorsed under [section 30](#DLM72938) or [30B](#DLM72942), fails without reasonable excuse to—
 
 - (a) produce a pistol, restricted weapon, prohibited firearm, or prohibited magazine in their possession to any member of the Police upon demand; or
 - (b) permit any member of the Police to inspect the pistol, restricted weapon, prohibited firearm, or prohibited magazine, or the place where it is kept, or to enter that place.
@@ -2096,6 +2965,162 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 <details><summary>Amendment history</summary>
 
 - Section 55B: inserted, on 12 April 2019, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 55B heading: amended, on 25 June 2020, by [section 82(1)](../2020/23-arms-legislation-act-2020.md#LMS256792) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 55B: amended, on 25 June 2020, by [section 82(2)](../2020/23-arms-legislation-act-2020.md#LMS256792) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 55B: amended, on 25 June 2020, by [section 82(3)](../2020/23-arms-legislation-act-2020.md#LMS256792) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 55B: amended, on 25 June 2020, by [section 82(4)](../2020/23-arms-legislation-act-2020.md#LMS256792) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368580"></a>
+
+#### 55C Offence of failing to produce firearm other than pistol, restricted weapon, or prohibited firearm on demand or to permit inspection of firearm
+
+A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person, without reasonable excuse, fails to—
+
+- (a) produce a firearm (other than a pistol, restricted weapon, or prohibited firearm) in their possession to a member of the Police on demand; or
+- (b) permit a member of the Police to inspect a firearm (other than a pistol, restricted weapon, or prohibited firearm) or the place where it is kept, or to enter that place.
+
+<details><summary>Amendment history</summary>
+
+- Section 55C: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368839"></a>
+
+#### 55D Offences relating to illegal manufacturing of certain arms items
+
+(1) A person commits an offence if the person—
+
+- (a) intentionally manufactures or assembles a firearm or restricted weapon using parts that have been illegally manufactured, imported, or trafficked; or
+- (b) intentionally enters into a contract or an arrangement, or arrives at an understanding, to manufacture or assemble a firearm or restricted weapon using parts that have been illegally manufactured, imported, or trafficked; or
+- (c) does not hold a dealer’s licence, but intentionally manufactures for sale, transfer, rental, or other supply—
+  - (i) a firearm, pistol, prohibited firearm, or restricted weapon; or
+  - (ii) a part of a firearm, pistol, prohibited firearm, or restricted weapon; or
+  - (iii) a pistol carbine conversion kit; or
+- (d) does not hold a dealer’s licence, but intentionally enters into a contract or an arrangement, or arrives at an understanding, to manufacture for sale, transfer, rental, or other supply—
+  - (i) a firearm, pistol, prohibited firearm, or restricted weapon; or
+  - (ii) a part of a firearm, pistol, prohibited firearm, or restricted weapon; or
+  - (iii) a pistol carbine conversion kit; or
+- (e) intentionally fails to mark a firearm, part of a firearm, or pistol carbine conversion kit manufactured by the person in accordance with this Act or regulations made under [section 74](#DLM73366).
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+(3) For the purposes of this section, anything that purports to be, or is intended to have the effect of, a contract, an arrangement, or an understanding must be treated as a contract, an arrangement, or an understanding (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 55D: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368840"></a>
+
+#### 55E Offences relating to illegal trafficking of firearms, parts, or ammunition
+
+(1) A person commits an offence if the person intentionally—
+
+- (a) moves, delivers, sends, or transfers any firearm, pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, or any part or ammunition, into New Zealand without lawful authority, or if the item is not marked in accordance with this Act and regulations made under [section 74](#DLM73366), whether or not the person intends to export the item from New Zealand; or
+- (b) moves, delivers, sends, or transfers any firearm, pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, or any part or ammunition, from New Zealand to another country, without lawful authority, or if the item is not marked in accordance with this Act and regulations made under [section 74](#DLM73366); or
+- (c) moves, delivers, sends, or transfers any firearm, pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, or any part or ammunition, through or across New Zealand to another country without lawful authority; or
+- (d) moves, delivers, sends, or transfers any firearm, pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, or any part or ammunition, into another country from or through New Zealand without lawful authority.
+
+(2) A person commits an offence if the person intentionally enters into a contract or an arrangement, or arrives at an understanding, to do anything described in subsection (1)(a) to (d).
+
+(3) A person who commits an offence against subsection (1) or (2) is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+(4) For the purposes of this section, anything that purports to be, or is intended to have the effect of, a contract, an arrangement, or an understanding must be treated as a contract, an arrangement, or an understanding (as the case may be).
+
+(5) Any firearm, pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, or any part or ammunition, that is imported within the meaning of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and that arrives in New Zealand in any manner in contravention of this section, must be treated, on importation, as a prohibited good for the purposes of the Customs and Excise Act 2018, except [sections 388](../2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../2018/4-customs-and-excise-act-2018.md#DLM7039858) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 55E: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368841"></a>
+
+#### 55F Offences relating to falsifying firearm markings
+
+(1) A person commits an offence if the person intentionally—
+
+- (a) marks a complete firearm, or a complete but unassembled firearm, with any false identifying markings at the time of manufacture; or
+- (b) marks an imported firearm with any false identifying markings.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 55F: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368842"></a>
+
+#### 55G Offences relating to removing or altering firearm markings
+
+(1) A person commits an offence if the person, without reasonable excuse, obliterates, removes, or alters a marking on a firearm or part.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 years.
+
+(3) If any mark is removed for a lawful and proper purpose, the firearm or part must be re-marked in accordance with the marking requirements of this Act and regulations made under [section 74](#DLM73366).
+
+<details><summary>Amendment history</summary>
+
+- Section 55G: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368843"></a>
+
+#### 55H Extraterritorial jurisdiction for offences against section 55D, 55E, 55F, or 55G
+
+(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against [section 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842)—
+
+- (a) if the person to be charged—
+  - (i) is a New Zealand citizen; or
+  - (ii) is ordinarily resident in New Zealand; or
+  - (iii) has been found in New Zealand and has not been extradited; or
+  - (iv) is an entity incorporated or registered under the law of New Zealand; or
+- (b) if any of the acts or omissions are alleged to have occurred on board—
+  - (i) a ship registered, or required to be registered, under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
+  - (ii) a ship used as a ship of the New Zealand Defence Force; or
+  - (iii) an aircraft registered, or required to be registered, in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+  - (iv) an aircraft for the time being used as an aircraft of the New Zealand Defence Force; or
+  - (v) an aircraft that is leased to a lessee whose principal place of business is in New Zealand, or who is a New Zealand citizen or a person ordinarily resident in New Zealand.
+
+(2) The following sections do not apply to an offence against [section 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842):
+
+- (a) [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Act 1961 (which relates to jurisdiction in respect of crimes on ships or aircraft beyond New Zealand):
+- (b) [section 400](../1961/43-crimes-act-1961.md#DLM332165) of the Crimes Act 1961 (which requires the consent of the Attorney-General to proceedings in certain cases for offences on ships or aircraft).
+
+(3) Nothing in this section limits—
+
+- (a) the application of [section 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842) to acts or omissions that occurred wholly in New Zealand; or
+- (b) the application of [section 7](../1961/43-crimes-act-1961.md#DLM328024) of the Crimes Act 1961 to the occurrence in New Zealand of—
+  - (i) an act or omission forming part of an offence; or
+  - (ii) an event necessary to the completion of an offence; or
+- (c) the application of [section 8A](../1961/43-crimes-act-1961.md#DLM328042) of the Crimes Act 1961.
+
+<details><summary>Amendment history</summary>
+
+- Section 55H: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368844"></a>
+
+#### 55I Attorney-General’s consent required
+
+(1) No charging document may be filed against any person in relation to an offence against [section 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842) committed outside New Zealand unless the Attorney-General consents to the filing of the charging document.
+
+(2) A person alleged to have committed an offence against [section 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842) may be arrested without a warrant or a warrant for their arrest may be issued and executed, and they may be remanded in custody or on bail, even though the consent of the Attorney-General has not yet been obtained under subsection (1), but no further or other proceedings may be taken until the consent has been obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 55I: inserted, on 25 June 2020, by [section 83](../2020/23-arms-legislation-act-2020.md#LMS256800) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2161,7 +3186,7 @@ When an offence against this Act punishable by imprisonment (whether or not it i
 
 may appeal under [section 62](#DLM73319) against the requirement, and that section shall apply accordingly with all necessary modifications.
 
-(4) Every owner of a firearm or pistol commits an offence and is liable on conviction to a fine not exceeding $500 who fails to comply with a notice given to him under subsection (2) in respect of that firearm or pistol.
+(4) An owner of a firearm or pistol commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the owner, without reasonable excuse, fails to comply with a notice given to them under subsection (2) in respect of that firearm or pistol.
 
 (5) Nothing in this section applies in respect of an antique firearm.
 
@@ -2169,7 +3194,17 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 <details><summary>Amendment history</summary>
 
-- Section 59(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 59(4): replaced, on 25 June 2020, by [section 85](../2020/23-arms-legislation-act-2020.md#LMS256803) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368589"></a>
+
+## Part 9 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 9 heading: inserted, on 25 June 2020, by [section 86](../2020/23-arms-legislation-act-2020.md#LMS256805) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2185,13 +3220,25 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 #### 59A Surrender by licensed dealer of firearms, etc
 
-(1) A licensed dealer does not contravene [section 10](#DLM72695) if, on obtaining possession of any pistol, restricted weapon, or prohibited item from any person, the licensed dealer immediately surrenders the pistol, restricted weapon, or prohibited item to the nearest Arms Office for inspection and inquiries.
+(1) A licensed dealer does not contravene [section 10](#DLM72695) if, on obtaining possession of any of the following items from any person, the licensed dealer surrenders the item within 5 working days to the nearest Police station for inspection and inquiries:
 
-(2) A licensed dealer does not contravene [section 12](#DLM72697) if the licensed dealer does not record the particulars of a firearm that is received by that dealer and, within 5 working days, surrenders it to the nearest Arms Office for inspection and inquiries.
+- (a) a pistol:
+- (b) a pistol carbine conversion kit:
+- (c) a restricted weapon:
+- (d) a prohibited item.
+
+(2) A licensed dealer does not contravene [section 12](#DLM72697) if the licensed dealer does not record the particulars of any of the following items that is received by that dealer and, within 5 working days, surrenders the item to the nearest Police station for inspection and inquiries:
+
+- (a) a firearm:
+- (b) an airgun:
+- (c) a pistol:
+- (d) a pistol carbine conversion kit:
+- (e) a prohibited item:
+- (f) a restricted weapon.
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: inserted, on 12 April 2019, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 59A: replaced, on 25 June 2020, by [section 87](../2020/23-arms-legislation-act-2020.md#LMS300726) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2199,15 +3246,16 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 #### 59B Voluntary delivery to Police of firearms, etc
 
-(1) If any firearm, airgun, restricted weapon, prohibited item, or prohibited ammunition is delivered to the Police by a person who is not authorised to be in possession of it, it is affirmed that the Police have the discretion not to prosecute where the offence is considered to be one of possession only and there is no public interest in proceeding with the prosecution.
+(1) If any arms item or ammunition is delivered to the Police by a person who is not authorised to be in possession of the item or ammunition, it is affirmed that the Police have the discretion not to prosecute in any case where—
 
-(2) *See* *also* [Schedule 1](#DLM73377) (which contains amnesty provisions).
+- (a) the offence is considered to be one of possession only; and
+- (b) there is no public interest in proceeding with the prosecution.
 
-1961 No 43 s 59(4)
+(2) *See also* [Parts 1](#LMS187628) and [2](#LMS369060) of Schedule 1 (which contain amnesty provisions).
 
 <details><summary>Amendment history</summary>
 
-- Section 59B: inserted, on 12 April 2019, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 59B: replaced, on 25 June 2020, by [section 88](../2020/23-arms-legislation-act-2020.md#LMS305916) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2317,12 +3365,13 @@ the District Court Judge may, notwithstanding that he finds any such ground esta
 
 #### 63 Appeal to District Court Judge in respect of compensation
 
-The amount of compensation payable under any of the provisions of this Act in respect of any firearm, airgun, pistol, imitation firearm, prohibited magazine, prohibited part, restricted weapon, ammunition, explosive, or other property shall not in any case exceed the actual market value thereof, and in case of dispute shall be determined, upon application by way of originating application by a District Court Judge, whose decision, subject to [section 64](#DLM73324), shall be final.
+The amount of compensation payable under any of the provisions of this Act in respect of any firearm, airgun, pistol, pistol carbine conversion kit, imitation firearm, prohibited magazine, prohibited part, restricted weapon, ammunition, explosive, or other property shall not in any case exceed the actual market value thereof, and in case of dispute shall be determined, upon application by way of originating application by a District Court Judge, whose decision, subject to [section 64](#DLM73324), shall be final.
 
 1958 No 21 s 15
 
 <details><summary>Amendment history</summary>
 
+- Section 63: amended, on 25 June 2020, by [section 91](../2020/23-arms-legislation-act-2020.md#LMS300739) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 63: amended, on 12 April 2019, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -2348,12 +3397,13 @@ The amount of compensation payable under any of the provisions of this Act in re
 
 #### 65 Restoration of articles seized
 
-On application by way of originating application, a District Court Judge may make such order as he thinks just and expedient for the restoration of any firearm, airgun, pistol, imitation firearm, restricted weapon, prohibited magazine, ammunition, or explosive seized and detained in pursuance of the right of search, seizure, or detention conferred by this Act.
+On application by way of originating application, a District Court Judge may make such order as he thinks just and expedient for the restoration of any firearm, airgun, pistol, pistol carbine conversion kit, imitation firearm, restricted weapon, prohibited magazine, ammunition, or explosive seized and detained in pursuance of the right of search, seizure, or detention conferred by this Act.
 
 1958 No 21 s 28; 1976 No 151 s 13
 
 <details><summary>Amendment history</summary>
 
+- Section 65: amended, on 25 June 2020, by [section 93](../2020/23-arms-legislation-act-2020.md#LMS300740) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 65: amended, on 12 April 2019, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -2470,7 +3520,13 @@ On application by way of originating application, a District Court Judge may mak
 
 </details>
 
-### Miscellaneous provisions
+### Other miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 25 June 2020, by [section 94](../2020/23-arms-legislation-act-2020.md#LMS256818) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="LMS350711"></a>
 
@@ -2539,6 +3595,103 @@ For the purposes of this Act every person in occupation of any land or building 
 
 </details>
 
+<a id="LMS368602"></a>
+
+#### 66A Loss, theft, or destruction of firearm, etc
+
+(1) This section applies if—
+
+- (a) a firearm, prohibited magazine, prohibited part, or restricted weapon is lost, stolen, or destroyed; or
+- (b) a non-prohibited part or non-prohibited magazine that is required to be recorded in the registry is lost, stolen, or destroyed.
+
+(2) The owner of the firearm, magazine, part, or restricted weapon must—
+
+- (a) immediately notify a member of the Police of the loss, theft, or destruction; and
+- (b) give all information in their possession relating to the loss, theft, or destruction to the member of the Police.
+
+(3) A notification under subsection (2) must be given in the form or manner, or both the form and manner, approved by the Commissioner.
+
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person, without reasonable excuse, contravenes subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 25 June 2020, by [section 95](../2020/23-arms-legislation-act-2020.md#LMS256831) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368845"></a>
+
+#### 66B Person in possession of firearm, etc, must give identifying information to Police
+
+(1) A person in possession of any arms item or ammunition must, on demand, give their full name, address, and date of birth to any member of the Police who is in uniform or who produces evidence that they are a member of the Police.
+
+(2) If any person refuses to give their name, address, or date of birth, or gives false particulars about their name, address, or date of birth, a constable—
+
+- (a) may caution that person; and
+- (b) if that person persists in the refusal or fails or continues to refuse to give the correct particulars, may arrest the person without warrant.
+
+(3) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, in response to a demand under subsection (1) or (2),—
+
+- (a) without reasonable excuse, refuses to give their name, address, or date of birth; or
+- (b) willingly gives false particulars about their name, address, or date of birth.
+
+<details><summary>Amendment history</summary>
+
+- Section 66B: inserted, on 25 June 2020, by [section 95](../2020/23-arms-legislation-act-2020.md#LMS256831) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368846"></a>
+
+#### 66C Powers of Police to require surrender of airguns or antique firearms
+
+(1) If any person who is not the holder of a firearms licence or a dealer’s licence is in possession of an airgun or antique firearm, a commissioned officer of Police may, by notice in writing served on that person, require that person to surrender the airgun or antique firearm to a member of the Police, if that officer is of the opinion that that person is not a fit and proper person to be in possession of the airgun or antique firearm.
+
+(2) If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and [section 28(4) to (7)](#DLM72932) applies accordingly with all necessary modifications.
+
+(3) Any person required under this section to surrender an airgun or antique firearm may appeal under section 62B against the requirement, and that section applies accordingly with all necessary modifications.
+
+(4) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, fails to comply with a notice given to them under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 66C: inserted, on 25 June 2020, by [section 95](../2020/23-arms-legislation-act-2020.md#LMS256831) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368855"></a>
+
+#### 66D Obligations of owner or operator of craft temporarily visiting New Zealand and carrying firearms, etc
+
+(1) If a craft arriving from a foreign country is, at any time, temporarily berthed, moored, or anchored in any harbour or territorial waters of New Zealand, and has on board any arms items that are not being off-loaded, the owner or operator of the craft must—
+
+- (a) include details of all arms items on board the craft—
+  - (i) in an advance notice of arrival that is required to be provided to the New Zealand Customs Service by [section 12](../2018/4-customs-and-excise-act-2018.md#DLM7039203) of the Customs and Excise Act 2018; or
+  - (ii) in an inward report that is required to be provided to the New Zealand Customs Service by [section 24](../2018/4-customs-and-excise-act-2018.md#DLM7039216) of the Customs and Excise Act 2018; and
+- (b) comply with any directions given by the New Zealand Customs Service or a member of the Police relating to the secure storage of those arms items, which may include a direction that the arms items be temporarily surrendered to a member of the Police or a Customs officer.
+
+(2) If the owner or operator of a craft does not comply with any direction given under subsection (1)(b), a member of the Police or a Customs officer may—
+
+- (a) board the craft; and
+- (b) seize and detain the arms items; and
+- (c) in effecting the seizure and detention of the arms items, use any reasonably necessary force.
+
+(3) In this section,—
+
+**arms items** means any firearms, pistols, restricted airguns, prohibited items, restricted weapons, pistol carbine conversion kits, or ammunition
+
+**craft** has the meaning given in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
+**operator** has the meaning given in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
+**owner** has the meaning given in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 66D: inserted, on 25 June 2020, by [section 95](../2020/23-arms-legislation-act-2020.md#LMS256831) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM73355"></a>
 
 #### 67 Liability of principal for acts of agent, etc
@@ -2565,19 +3718,20 @@ Where an offence is committed against this Act or against any regulation made un
 
 #### 69 Forfeitures
 
-(1) When any person is convicted of using, carrying, or being in possession of any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive in breach of this Act, the convicting court may, as part of the conviction, order that any such firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive shall be forfeited to the Crown.
+(1) If a person is convicted of an offence of using, carrying, or being in possession of any specified item, the convicting court must, as part of the sentencing, order that the specified item be forfeited to the Crown.
 
-(2) Any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive ordered, under subsection (1) to be forfeited to the Crown—
+(2) However, subsection (1) does not apply and the convicting court need not make an order under that provision if the court considers that, given the circumstances of the offending, it would be unjust to make that order.
 
-- (a) shall thereupon become forfeited to the Crown accordingly; and
-- (b) may be disposed of in such manner as the Commissioner directs.
+(3) Any specified item ordered under subsection (1) to be forfeited to the Crown—
 
-1958 No 21 s 29; 1976 No 151 s 14
+- (a) is forfeited to the Crown accordingly; and
+- (b) may be disposed of in any manner that the Commissioner directs.
+
+(4) In this section, **specified item** means any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited item, pistol carbine conversion kit, ammunition, or explosive.
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1): amended, on 12 April 2019, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 69(2): amended, on 12 April 2019, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 69: replaced, on 25 June 2020, by [section 96](../2020/23-arms-legislation-act-2020.md#LMS256834) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2585,15 +3739,17 @@ Where an offence is committed against this Act or against any regulation made un
 
 #### 70 Authorising disposal of firearms, etc, detained by Police
 
-(1) Without limiting the operation of any other provisions of this Act as to the disposal of any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive seized or detained under this Act, any such firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive that has been detained for not less than 12 months may be disposed of in such manner as the Commissioner may direct.
+(1) Without limiting the operation of any other provisions of this Act as to the disposal of any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, pistol carbine conversion kit, ammunition, or explosive seized or detained under this Act, any such firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, pistol carbine conversion kit, ammunition, or explosive that has been detained for not less than 12 months may be disposed of in such manner as the Commissioner may direct.
 
-(2) Nothing in this section limits the authority of a District Court Judge to make an order for the restoration of any such firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, ammunition, or explosive on application made under [section 65](#DLM73326).
+(2) Nothing in this section limits the authority of a District Court Judge to make an order for the restoration of any such firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited magazine, prohibited part, pistol carbine conversion kit, ammunition, or explosive on application made under [section 65](#DLM73326).
 
 1958 No 21 s 30; 1976 No 151 s 15
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 25 June 2020, by [section 97](../2020/23-arms-legislation-act-2020.md#LMS300741) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 70(1): amended, on 12 April 2019, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 70(2): amended, on 25 June 2020, by [section 97](../2020/23-arms-legislation-act-2020.md#LMS300741) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 70(2): amended, on 12 April 2019, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -2639,7 +3795,8 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 
 - (a) delivered to that person; or
 - (b) left at that person's usual or last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
-- (c) posted in a letter addressed to that person by name at that person's last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act.
+- (c) posted in a letter addressed to that person by name at that person's last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
+- (d) made available to that person electronically through the registry, so long as an email is sent to an address supplied by the person to tell them that the notice or other document has been made available and the person has agreed to receive notices or documents in that way.
 
 (2) Without limiting the provisions of subsection (1), any notice or other document required or authorised by this Act to be served on or given to any person shall be deemed to have been duly served on or given to that person if it is given—
 
@@ -2663,6 +3820,7 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 1 November 1992, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 72A(1)(d): inserted, on 25 June 2020, by [section 98](../2020/23-arms-legislation-act-2020.md#LMS256835) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 72A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72A(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -2674,14 +3832,16 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 
 (1) Notwithstanding anything in this Act, but subject to any prohibitions, limitations, restrictions, or conditions imposed by or pursuant to any regulations made under this Act,—
 
-- (a) any carrier may have possession of a firearm, an airgun, a pistol, an imitation firearm, a restricted weapon, a prohibited magazine, a prohibited part, ammunition, or an explosive in the course of carriage under a contract of carriage:
-- (b) any person who seizes any article, being a firearm, an airgun, a pistol, an imitation firearm, a restricted weapon, a prohibited magazine, a prohibited part, ammunition, or an explosive, in the exercise of a power conferred on him by any Act may have possession of that article so long as he is acting in the exercise of that power and in connection with his official duties.
+- (a) any carrier may have possession of a firearm, an airgun, a pistol, an imitation firearm, a restricted weapon, a magazine, a part, a pistol carbine conversion kit, ammunition, or an explosive in the course of carriage under a contract of carriage:
+- (b) any person who seizes any article, being a firearm, an airgun, a pistol, an imitation firearm, a restricted weapon, a magazine, a part, a pistol carbine conversion kit, ammunition, or an explosive, in the exercise of a power conferred on him by any Act may have possession of that article so long as he is acting in the exercise of that power and in connection with his official duties.
 
 (2) In subsection (1)(a), **carrier** includes any postal operator within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257).
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1)(a): amended, on 25 June 2020, by [section 99](../2020/23-arms-legislation-act-2020.md#LMS300742) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 73(1)(a): amended, on 12 April 2019, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 73(1)(b): amended, on 25 June 2020, by [section 99](../2020/23-arms-legislation-act-2020.md#LMS300742) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 73(1)(b): amended, on 12 April 2019, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 73(2): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 
@@ -2694,51 +3854,122 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 (1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) regulating the issue, renewal, and replacement of permits and licences and the granting of endorsements:
-- (b) prescribing the manner and content of applications for permits, licences, and endorsements and of other applications under this Act, and requiring such applications to be supported by statutory declarations and by such other documents or information as may be prescribed:
+- (b) prescribing the manner and content of applications for permits, licences, certificates of approval, certifications, and endorsements and of other applications under this Act, and requiring such applications to be supported by statutory declarations and by such other documents or information as may be prescribed:
 - (ba) providing for photographs of licence holders to be affixed to or imaged into dealers’ licences or firearms licences or both and prescribing requirements in relation to those photographs:
+- (bb) providing criteria, not inconsistent with this Act, for finding that a person is not a fit and proper person to be in possession of a firearm or an airgun:
+- (bc) providing criteria, not inconsistent with this Act, for finding that a person is a fit and proper person to be in possession of a firearm or an airgun:
 - (c) providing for applicants for firearms licences to pass theoretical and practical tests as to their ability to handle firearms safely or to undergo courses of training designed to teach them to handle firearms safely:
 - (d) exempting applicants or classes of applicants for firearms licences from passing tests prescribed under paragraph (c):
-- (e) prescribing conditions to which permits, licences, and endorsements shall be subject, or authorising the Commissioner to prescribe conditions of that kind:
-- (f) prescribing or providing for the fixing of fees payable in respect of any licence, application, or other matter under this Act, the manner of assessing any such fee, and the other matters in respect of which fees are to be payable:
+- (e) prescribing conditions to which permits, licences, certificates of approval, certifications, and endorsements shall be subject, or authorising the Commissioner to prescribe conditions of that kind:
+- (ea) extending the expiry date of licences and endorsements in the event of a pandemic, an epidemic, or an emergency being declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (f) *\[Repealed\]*
 - (g) prescribing forms of applications, permits, licences, endorsements, registers, notices, and other documents required for the purposes of this Act, or authorising the Commissioner to prescribe or approve such forms, and requiring the use of such forms:
+- (ga) prescribing the details that persons carrying on business are required under section 22E to enter in the registry relating to the sale or supply of ammunition:
+- (gb) prescribing the particulars that are required to be included in annual reports of shooting clubs, including (but not limited to) finances, storage, safety, discipline, training, competitions, office holders, membership, participating non-members, attendance, and ratios of members who are licence holders, endorsement holders, or trained range officers to those who are not:
+- (gc) prescribing the information and documents required to support an application under section 38D for approval of a shooting club:
+- (gd) prescribing the information and documents required to support an application under section 38M for certification of a shooting range, including the types of firearms and ammunition for which the range is certified:
 - (h) prescribing the particulars to be recorded by licensed dealers:
 - (ha) making provision for the secure storage of a vital part removed from a prohibited firearm or restricted weapon to render it inoperable and prescribing precautions to be taken to prevent the theft or misuse of vital parts in the possession of any person or class of persons:
-- (i) making provision for the security of any premises at which a licensed dealer carries on business and prescribing precautions to be taken to prevent the theft or misuse of firearms, airguns, pistols, prohibited items, restricted weapons, ammunition, and explosives in the possession of licensed dealers:
-- (j) making provision for the security of premises at which any firearm or class of firearm is kept, and prescribing precautions to be taken to prevent the theft or misuse of firearms, airguns, pistols, prohibited items, restricted weapons, ammunition, and explosives in the possession of any person or class of persons:
+- (i) making provision for the security of any premises at which a licensed dealer carries on business and prescribing precautions to be taken to prevent the theft or misuse of firearms, airguns, pistols, prohibited items, restricted weapons, pistol carbine conversion kits, ammunition, and explosives in the possession of licensed dealers:
+- (ia) making provision for the security of any premises at which an ammunition seller carries on business and prescribing precautions to be taken to prevent the theft or misuse of ammunition in the possession of ammunition sellers:
+- (j) making provision for the security of premises at which any firearm or class of firearm is kept, and prescribing precautions to be taken to prevent the theft or misuse of firearms, airguns, pistols, prohibited items, restricted weapons, pistol carbine conversion kits, ammunition, and explosives in the possession of any person or class of persons:
+- (ja) providing for 1 or more of the following in relation to the sale or hiring of any arms item and ammunition:
+  - (i) material that must be included in any advertising, promotion, or display of any arms item and ammunition:
+  - (ii) advice that must be provided about legal conditions and requirements that apply to the purchase, possession, and use of arms items and ammunition (such as the legal age of purchase, licence or endorsement requirements, safe handling, transport, and storage):
+  - (iii) different requirements for different types of sale or hire activities carried out by dealers:
+- (jb) providing for 1 or more of the following in relation to notices given by health practitioners for the purposes of section 92:
+  - (i) the information that the Police must provide to a licence holder when notifying the holder that a report has been received from a health practitioner:
+  - (ii) the period within which a licence holder must undergo a further assessment or surrender their licence, for the purposes of section 92(3):
+  - (iii) the kinds or classes of health practitioners who may make a further assessment under section 92 and any time limits or other requirements that apply to the assessment:
+  - (iv) the responsibilities of a health practitioner who makes a further assessment:
 - (k) specifying for the purposes of [section 29](#DLM72934) classes of persons who may be permitted to obtain endorsements permitting them to have possession of pistols or restricted weapons:
-- (l) making provision for the marking of firearms, magazines, and parts with identifying marks before the issue of a licence or permit:
+- (l) making provisions that relate to any marking required for any firearms, magazines, and parts with identifying markings:
 - (la) declaring any firearm to be an antique firearm for the purposes of this Act:
-- (lb) prescribing limits for the purposes of [section 4A(1)(f) to (i)](#LMS187102):
-- (lc) prescribing wild animals or animal pests for the purposes of [section 4A(1)(i)](#LMS187102):
+- (lb) prescribing limits for the purposes of [section 4A(1)(f) to (j)](#LMS187102):
+- (lc) prescribing wild animals or animal pests for the purposes of [section 4A(1)(i) and (j)](#LMS187102):
 - (m) defining firearms either generally or for the purposes of any particular provisions of this Act:
 - (n) applying any of the provisions of this Act to rifles, guns, or pistols of any calibre that are not firearms properly so called:
 - (o) excluding any firearms or ammunition or parts of firearms or restricted weapons from any of the provisions of this Act:
 - (p) enabling the Commissioner to direct that only certain members of the Police may issue permits or licences or grant endorsements under this Act:
+- (pa) providing for any matters necessary or desirable for the efficient operation of the registry, including provisions that—
+  - (i) require licence holders or other persons to provide specified information to the Police for inclusion in the registry and specify the circumstances in which the requirement applies:
+  - (ii) specify the manner or form in which information is required to be provided to the Police for inclusion in the registry:
+  - (iii) impose additional requirements to be met for the purposes of the registry by persons described in [section 4A](#LMS187102) who apply for—
+    - (A) consent to conduct business at a gun show under [section 7A](#DLM72691); or
+    - (B) a permit to import under [section 18](#DLM72906); or
+    - (C) an endorsement under [section 30B](#DLM72942) to possess a prohibited firearm; or
+    - (D) a permit to possess under [section 35A](#LMS187287):
+  - (iv) impose different requirements for different kinds of licences, conditions, or endorsements:
+- (pb) without limiting paragraph (pa)(i), requiring specified persons to provide specified information to the Police in accordance with the regulations in relation to firearms, parts, and magazines that are not required to be marked with identifying markings (for example, antique firearms and firearms exempted from or not covered by regulations made under paragraph (l)):
+- (pc) requiring specified particulars to be recorded in the registry for the purpose of section 94(1)(f):
 - (q) conferring or providing for exemptions from any provision of any regulation made under this Act:
-- (r) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $400:
+- (r) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $2,000:
 - (ra) providing, for the purposes of the orderly implementation of any Order in Council made under [section 74A](#DLM5829962), for—
   - (i) any exemptions from any provisions of this Act or the regulations made under this Act (subject to terms or conditions, if any); and
   - (ii) any other transitional or savings matters:
+- (rb) providing for matters not inconsistent with this Act that relate to the operation of the advisory group appointed under [section 88](#LMS368866), including provisions that—
+  - (i) state the quorum necessary for the transaction of the group’s business:
+  - (ii) require members to disclose any direct or indirect interest in a matter on which the group is providing advice:
+  - (iii) prohibit members from disclosing any information provided to them in confidence in their capacity as members of the group:
+  - (iv) enable the appointment of subcommittees:
+- (rc) providing for matters not inconsistent with this Act that relate to the operation of the review process under [section 62](#DLM73319), including provisions that prescribe, or authorise the Commissioner to prescribe, the form of applications for a review under section 62:
+- (rd) without limiting any class of persons who are authorised to do so under [section 3](#DLM72679), providing for other persons to be authorised to carry or possess firearms, airguns, pistols, prohibited magazines, prohibited parts, restricted weapons, pistol carbine conversion kits, ammunition, or explosives belonging to the Crown:
+- (re) providing that any requirements mentioned in [section 3(5)(a) to (d)](#DLM72679) do apply in relation to any firearms or other items regulated by or under this Act that are owned by the Crown, to the extent provided in the regulations:
 - (s) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(2) Notwithstanding the provisions of any regulations made under this Act, the Commissioner may dispense with the payment of any fee payable under any such regulations.
+(2) *\[Repealed\]*
+
+(3) Regulations under subsection (1)(pa) may be made only on the recommendation of the Minister of Police after being satisfied that the Commissioner has consulted the Privacy Commissioner about the proposed regulations.
+
+(4) Subject to subsection (3), regulations may be made under this section only on the recommendation of the Minister of Police after being satisfied that the Commissioner has done everything reasonable to consult persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the regulations, except where the Minister is satisfied that in the circumstances it was not practicable to consult to that extent or to carry out any consultation.
+
+(5) No regulations made under subsection (1)(ja) may come into force earlier than 3 months after the date of their notification in the *Gazette* unless the Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
 
 1958 No 21 s 32; 1966 No 18 s 3(3); 1968 No 21 s 5; 1971 No 46 s 5; 1974 No 68 s 5(4); 1976 No 151 s 17
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1)(b): amended, on 25 June 2020, by [section 100(1)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(ba): inserted, on 1 November 1992, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 74(1)(bb): inserted, on 25 June 2020, by [section 100(2)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(bc): inserted, on 25 June 2020, by [section 100(2)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(e): amended, on 25 June 2020, by [section 100(3)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(e): amended, on 12 April 2019, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(ea): inserted, on 25 June 2020, by [section 100(4)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(f): repealed, on 25 June 2020, by [section 100(5)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(ga): inserted, on 25 June 2020, by [section 100(6)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(gb): inserted, on 25 June 2020, by [section 100(6)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(gc): inserted, on 25 June 2020, by [section 100(6)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(gd): inserted, on 25 June 2020, by [section 100(6)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(ha): inserted, on 12 April 2019, by [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(i): amended, on 25 June 2020, by [section 100(7)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(i): amended, on 12 April 2019, by [section 69(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(ia): inserted, on 25 June 2020, by [section 100(8)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(j): substituted, on 15 November 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
+- Section 74(1)(j): amended, on 25 June 2020, by [section 100(7)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(j): amended, on 12 April 2019, by [section 69(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 74(1)(l): amended, on 12 April 2019, by [section 69(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(ja): inserted, on 25 June 2020, by [section 100(9)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(jb): inserted, on 25 June 2020, by [section 100(9)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(l): replaced, on 25 June 2020, by [section 100(10)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(la): inserted, on 1 November 1992, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 74(1)(lb): inserted, on 12 April 2019, by [section 69(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(lb): amended, on 25 June 2020, by [section 100(11)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(lc): inserted, on 12 April 2019, by [section 69(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(lc): amended, on 25 June 2020, by [section 100(12)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(o): amended, on 1 November 1992, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 74(1)(pa): inserted, on 25 June 2020, by [section 100(13)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(pb): inserted, on 25 June 2020, by [section 100(13)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(pc): inserted, on 25 June 2020, by [section 100(13)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(r): amended, on 25 June 2020, by [section 100(14)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)(ra): inserted, on 12 April 2019, by [section 69(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74(1)(rb): inserted, on 25 June 2020, by [section 100(15)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(rc): inserted, on 25 June 2020, by [section 100(15)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(rd): inserted, on 25 June 2020, by [section 100(15)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)(re): inserted, on 25 June 2020, by [section 100(15)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(2): repealed, on 25 June 2020, by [section 100(5)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(3): inserted, on 25 June 2020, by [section 100(16)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(4): inserted, on 25 June 2020, by [section 100(16)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(5): inserted, on 25 June 2020, by [section 100(16)](../2020/23-arms-legislation-act-2020.md#LMS256836) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2748,15 +3979,17 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister of Police,—
 
-- (a) amend the description in [section 2A](#LMS187084) of a semi-automatic firearm (except a pistol) or pump-action shotgun that is a prohibited firearm:
+- (a) amend the description in [section 2A](#LMS187084) of a semi-automatic firearm (except a small semi-automatic pistol) or pump-action shotgun that is a prohibited firearm:
 - (b) amend the description in [section 2B](#LMS187175) of a magazine that is a prohibited magazine:
-- (c) declare any semi-automatic firearm (except a pistol) or pump-action shotgun of a stated name or description to be a prohibited firearm for the purposes of this Act:
+- (c) declare any semi-automatic firearm (except a small semi-automatic pistol) or pump-action firearm of a stated name or description to be a prohibited firearm for the purposes of this Act:
 - (d) declare any magazine of a stated name or description to be a prohibited magazine for the purposes of this Act:
 - (e) declare any ammunition to be prohibited ammunition for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 74A: replaced, on 12 April 2019, by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74A(a): replaced, on 25 June 2020, by [section 101(1)](../2020/23-arms-legislation-act-2020.md#LMS300757) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74A(c): replaced, on 25 June 2020, by [section 101(2)](../2020/23-arms-legislation-act-2020.md#LMS300757) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2770,23 +4003,11 @@ The explanatory note of an Order in Council made under [section 74A](#DLM5829962
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2021-01-01
-
-[Arms (Prohibited Ammunition) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/248-arms-prohibited-ammunition-amendment-order-2019.md)
-
-This order is revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
-
 2020-07-01
 
 [Arms (Military Style Semi-automatic Firearms) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/55-arms-military-style-semi-automatic-firearms-order-2019.md)
 
 This order is revoked at the close of 30 June 2020 unless earlier confirmed by an Act of Parliament
-
-2021-01-01
-
-[Arms (Prohibited Magazine) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/289-arms-prohibited-magazine-order-2019.md)
-
-This order is revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
@@ -2796,7 +4017,7 @@ This order is revoked at the close of 31 December 2020 unless earlier confirmed 
 
 <a id="LMS187495"></a>
 
-#### 74C Regulations providing for transitional matters
+#### 74C Regulations providing for transitional matters relating to Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Police, make regulations—
 
@@ -2813,13 +4034,65 @@ This order is revoked at the close of 31 December 2020 unless earlier confirmed 
 - (a) this section is repealed; and
 - (b) any regulations made under it are revoked.
 
-(4) To avoid doubt, [regulations 28E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) and [28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) (and the cross-heading above regulation 28E) of the Arms Regulations 1992, as inserted by [section 74](#DLM73366) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the amendment Act, may be amended or revoked by regulations made under this section as if they had been inserted by regulation.
+(4) To avoid doubt, [regulations 28E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) and [28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) (and the cross-heading above regulation 28E) of the Arms Regulations 1992, as inserted by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the amendment Act, may be amended or revoked by regulations made under this section as if they had been inserted by regulation.
 
 (5) In this section, **amendment Act** means the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md).
+
+2021-01-01
+
+[Arms Act 1983](#DLM72621)
+
+Section 74C is repealed and any regulations made under it are revoked
 
 <details><summary>Amendment history</summary>
 
 - Section 74C: inserted, on 12 April 2019, by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 74C heading: amended, on 25 June 2020, by [section 102](../2020/23-arms-legislation-act-2020.md#LMS305917) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368770"></a>
+
+#### 74D Regulations providing for transitional matters relating to Arms Legislation Act 2020
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Police, make regulations—
+
+- (a) providing transitional and savings provisions concerning the coming into force of the amendment Act that may be in addition to, or in substitution for, the transitional and savings provisions in [Part 2](#LMS369060) of Schedule 1:
+- (b) providing that (subject to any conditions specified in the regulations), during a specified transitional period,—
+  - (i) specified provisions of this Act (including definitions or transitional and savings provisions) do not apply (or apply with modifications or additions):
+  - (ii) specified provisions repealed, revoked, or amended by the amendment Act continue to apply (or continue to apply with modifications or additions):
+  - (iii) specified terms have the meanings given to them by regulations:
+  - (iv) conditions for the possession and use of a specified item apply during the amnesty period:
+- (c) providing for any other matters necessary for facilitating or ensuring an orderly transition from the legislative regime that applies under this Act before the amendment Act comes fully into force to the legislative regime that applies when the amendment Act comes fully into force.
+
+(2) On the close of 31 December 2025,—
+
+- (a) this section is repealed; and
+- (b) any regulations made under it are revoked.
+
+(3) In this section,—
+
+**amendment Act** means the [Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569)
+
+**amnesty period** has the meaning given in [clause 8](#LMS369046) of Schedule 1
+
+**specified item** has the meaning given in [clause 8](#LMS369046) of Schedule 1.
+
+2026-01-01
+
+[Arms Act 1983](#DLM72621)
+
+Section 74D is repealed and any regulations made under it are revoked
+
+2026-01-01
+
+[Arms Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/309-arms-amendment-regulations-2020.md)
+
+Section 74D is repealed and any regulations made under it are revoked
+
+<details><summary>Amendment history</summary>
+
+- Section 74D: inserted, on 25 June 2020, by [section 103](../2020/23-arms-legislation-act-2020.md#LMS301065) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2876,7 +4149,347 @@ shall, subject to [section 27](#DLM72928) of this Act, be deemed, until the clos
 - (b) as if he had been lawfully in possession of a firearm, pistol, or unlawful weapon immediately before the commencement of this Act:
 - (c) as if certain conditions were not, immediately before the commencement of this Act, conditions of his licence or permit.
 
-(9) The Acts Interpretation Act 1924 shall apply subject to this section.
+(9) The [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md) shall apply subject to this section.
+
+### Cost recovery
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368856"></a>
+
+#### 79 Purpose of sections 80 to 86
+
+The purpose of [sections 80 to 86](#LMS368857) is to enable the Police to recover its costs in respect of certain activities undertaken by the Police under this Act.
+
+2008 No 72 [s 79A](../2008/72-policing-act-2008.md#DLM7027801)
+
+<details><summary>Amendment history</summary>
+
+- Section 79: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368857"></a>
+
+#### 80 Activities that may be subject to cost recovery
+
+(1) The Minister of Police may recommend the making of a regulation under [section 86](#LMS368819) only if satisfied that the fee or charge concerned relates to an activity undertaken by the Police in accordance with this Act in relation to a person, shooting club, or shooting range.
+
+(2) The activities for which fees or charges may be imposed under [section 86](#LMS368819)—
+
+- (a) include—
+  - (i) processing an application for a firearms or dealer’s licence, including assessing whether the applicant is a fit and proper person:
+  - (ii) providing training and testing services in relation to obtaining a firearms licence:
+  - (iii) issuing any licence under this Act:
+  - (iv) processing any application for an endorsement, a permit to possess, or permit to import:
+  - (v) issuing any endorsement, a permit to possess, or permit to import:
+  - (vi) undertaking inspections and compliance checks, including checks relating to any licence, endorsement, permit, certification, conditions, or improvement notices:
+  - (vii) providing testing of samples in relation to firearms, firearm parts, restricted weapons, parts of restricted weapons, magazines, pistol carbine conversion kits, air pistol carbine conversion kits, blank-firing guns, or ammunition:
+  - (viii) processing any application for approval or certification of a club or range:
+  - (ix) approving the manufacture for sale of arms items:
+- (b) do not include—
+  - (i) the response of the Police to calls relating to potential offending; or
+  - (ii) the conduct of criminal investigations; or
+  - (iii) the prosecution of criminal offences.
+
+2008 No 72 [s 79B](../2008/72-policing-act-2008.md#DLM7027802)
+
+<details><summary>Amendment history</summary>
+
+- Section 80: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368858"></a>
+
+#### 81 Criteria for cost recovery
+
+The Minister of Police may recommend that regulations be made under [section 86](#LMS368819) only if the Minister is satisfied that,—
+
+- (a) subject to the provisions of [section 86](#LMS368819), the fee or charge recovers no more than the actual and reasonable costs (including both direct and indirect costs) of the activity to which the fee or charge relates; and
+- (b) the fee or charge for the activity or class of activities to which the fee or charge relates is generally obtained from the users or beneficiaries of the service or class of services to which the activity relates at a level commensurate, as far as practicable, with their use of the service; and
+- (c) the costs of the activity to which the fee or charge relates are efficiently incurred; and
+- (d) the relationship between the costs of the activity to which the fee or charge relates and the nature and duration of the activity is clear.
+
+2008 No 72 [s 79C](../2008/72-policing-act-2008.md#DLM7027804)
+
+<details><summary>Amendment history</summary>
+
+- Section 81: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368818"></a>
+
+#### 82 Consultation
+
+(1) The Minister of Police may recommend that regulations be made under [section 86](#LMS368819) only if the Minister is satisfied that the Commissioner has done everything reasonable on the Commissioner’s part to consult the persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the fee or charge.
+
+(2) The process for consultation must, to the extent practicable in the circumstances, include—
+
+- (a) the giving of appropriate notice of the intention to make the regulation and of the contents of the proposed regulation; and
+- (b) a reasonable opportunity for interested persons to make submissions; and
+- (c) the adequate and appropriate consideration of those submissions.
+
+(3) A failure to comply with this section does not affect the validity of any regulations made under [section 86](#LMS368819).
+
+2008 No 72 [s 79D](../2008/72-policing-act-2008.md#DLM7027805)
+
+<details><summary>Amendment history</summary>
+
+- Section 82: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368859"></a>
+
+#### 83 Methods of cost recovery
+
+(1) Regulations for the recovery of costs may provide for the following:
+
+- (a) fixed fees or charges:
+- (b) fees or charges based on a scale or formula or at a rate determined on an hourly or other unit basis:
+- (c) the recovery by way of a fee or charge of estimated actual and reasonable costs expended in, or associated with, the performance of an activity:
+- (d) fees or charges based on costs incurred from charges by third parties:
+- (e) any combination of the above.
+
+(2) Without limiting the way in which a fee or charge may be set, a fee or charge may be set at a level or in a way that—
+
+- (a) is determined by calculations that involve an averaging of costs or potential costs:
+- (b) takes into account costs or potential costs of activities that are not services to be provided directly to the person who pays the fee or charge, but are an indirect or potential cost arising from the undertaking of the activity in question in relation to a class of persons or all persons who use the service or class of services to which the activity relates:
+- (c) takes into account indirect costs, which include the costs and potential costs of support, maintenance, and development associated with provision of the activity.
+
+2008 No 72 [s 79E](../2008/72-policing-act-2008.md#DLM7027806)
+
+<details><summary>Amendment history</summary>
+
+- Section 83: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368860"></a>
+
+#### 84 Payment of fee or charge
+
+(1) A fee or charge prescribed by regulations made under [section 86](#LMS368819) is payable at the time prescribed in respect of a particular activity, whether that time is before, during, or after completion of the relevant activity.
+
+(2) All fees and charges prescribed by regulations made under [section 86](#LMS368819) and received by the Police or any other government agency must be paid into a departmental bank account.
+
+2008 No 72 [s 79F](../2008/72-policing-act-2008.md#DLM7027807)
+
+<details><summary>Amendment history</summary>
+
+- Section 84: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368861"></a>
+
+#### 85 Exemptions, waivers, and refunds
+
+(1) Regulations made under [section 86](#LMS368819) may provide for exemptions from, or waivers or refunds of, any fee or charge prescribed by regulations made under this Act, in whole or in part, in any class of case.
+
+(2) Regulations made under [section 86](#LMS368819) may authorise the Commissioner, as the Commissioner thinks fit in the circumstances specified in those regulations, to exempt, waive, or refund the whole or any part of a fee or charge prescribed by the regulations.
+
+2008 No 72 [s 79G](../2008/72-policing-act-2008.md#DLM7027808)
+
+<details><summary>Amendment history</summary>
+
+- Section 85: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368819"></a>
+
+#### 86 Regulations relating to cost recovery
+
+The Governor-General may, by Order in Council on the recommendation of the Minister of Police made after consultation in accordance with [section 82](#LMS368818),—
+
+- (a) make regulations prescribing fees or charges for specified activities in accordance with [sections 79 to 83](#LMS368856):
+- (b) make regulations for the purposes of [section 84](#LMS368860):
+- (c) make regulations for the purposes of [section 85](#LMS368861).
+
+2008 No 72 [s 102A](../2008/72-policing-act-2008.md#DLM7027809)
+
+<details><summary>Amendment history</summary>
+
+- Section 86: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Guidance notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368863"></a>
+
+#### 87 Guidance notices
+
+(1) The Commissioner may issue notices that provide guidance or details of an administrative nature that relate to 1 or more of the following:
+
+- (a) the requirements of regulations made under [section 74(1)(i)](#DLM73366) that relate to the security of licensed dealer premises:
+- (b) the requirements of regulations made under [section 74(1)(j)](#DLM73366) that relate to the security of premises where firearms are kept:
+- (c) the issuing of identifying markings for firearms and magazines manufactured in or imported into New Zealand:
+- (d) the approval of any shooting club or certification of any shooting range:
+- (e) how to demonstrate the positive behaviours, skills, and knowledge that are expected of a fit and proper person:
+- (f) how to manage specific situations where non-licensed persons come into possession of a firearm:
+- (g) matters that health practitioners consider when determining whether to notify the Police under section 92:
+- (h) generally, about any aspect of the Act or regulations made under this Act where the Commissioner thinks further guidance or detail is useful.
+
+(2) The Commissioner must consult the Arms Advisory Group, and may consult any other person or organisation that the Commissioner thinks appropriate, before issuing any notice.
+
+(3) The Commissioner must—
+
+- (a) publish the notice in the *Gazette*; or
+- (b) notify in the *Gazette* the fact that the notice has been made and state in that notification where members of the public can access a copy of the notice in electronic form.
+
+(4) A notice issued under this section is neither a disallowable instrument nor a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 87: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Arms Advisory Group
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368866"></a>
+
+#### 88 Arms Advisory Group
+
+(1) The Minister of Police must establish an Arms Advisory Group (the **advisory group**) comprising a chairperson and up to 8 other members.
+
+(2) The purpose of the advisory group is to advise the Minister on matters that contribute to achieving the objectives of this Act, in particular, the safe use and control of firearms.
+
+(3) The advisory group may provide advice on any matter relating to firearms in New Zealand, including legislative proposals, policies for regulating New Zealand’s firearms regime, and the promotion of firearms safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368867"></a>
+
+#### 89 Operations of advisory group
+
+(1) The members of the advisory group must appoint a deputy chairperson from among their number at their first meeting.
+
+(2) The advisory group may determine its own procedure, subject to compliance with any relevant provisions of this Act and regulations made under this Act.
+
+(3) The advisory group must, as soon as practicable after the end of each financial year, provide the Minister of Police with an annual report of its proceedings and operations during that year.
+
+(4) The Commissioner must provide the resources and administrative support necessary to enable the advisory group to perform its functions.
+
+(5) The members of the advisory group are immune from liability in civil proceedings for good-faith actions or omissions in pursuance, or intended pursuance, of the duties, functions, or powers of the group.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368869"></a>
+
+#### 90 Provisions relating to appointment of members of advisory group
+
+(1) The membership of the advisory group must comprise a balance of people from both the firearm-owning and the non-firearm-owning community, including people who are concerned about the mitigation of harm from firearms from a health perspective.
+
+(2) In appointing any member of the advisory group, the Minister of Police must have regard to the need for the advisory group to possess knowledge and experience in some or all of the following areas:
+
+- (a) New Zealand and international firearms regulatory systems:
+- (b) public health and safety, particularly as it relates to firearms:
+- (c) firearms research:
+- (d) firearms safety and the use of firearms:
+- (e) membership of any community organisation or group involved in firearms awareness, safety, or law reform:
+- (f) any other matters the Minister considers relevant.
+
+(3) A member may be appointed for a term of up to 3 years as specified in the notice of appointment and be reappointed in the same manner.
+
+(4) The Minister of Police must, by notice in the *Gazette*, notify the appointment of members and their terms of office.
+
+(5) A member is entitled to be—
+
+- (a) paid remuneration at a rate and of a kind determined in accordance with the fees framework; and
+- (b) reimbursed for actual and reasonable travelling and other expenses in accordance with the fees framework.
+
+(6) In this section, **fees framework** means the framework determined by the Government for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 90: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368871"></a>
+
+#### 91 Removal of members of advisory group
+
+(1) The Minister of Police may, if satisfied that there is just cause to do so, remove from office any member of the advisory group.
+
+(2) The removal must be made by written notice to the member.
+
+(3) The notice must state—
+
+- (a) the day on which the removal takes effect, which must not be earlier than the day on which the notice is received; and
+- (b) the reasons for the removal.
+
+(4) For the purposes of subsection (1), **just cause** includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the determinations of the group regarding its operations and procedures (depending on the seriousness of the breach).
+
+<details><summary>Amendment history</summary>
+
+- Section 91: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Review of operation of this Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS368873"></a>
+
+#### 96 Review of this Act
+
+(1) The Minister of Police must—
+
+- (a) review the operation of this Act when all of the provisions of the amendment Act, except sections 106 and 108, have been in force for 3 years; and
+- (b) prepare a report on that review, including recommendations for amendments to this Act.
+
+(2) The review must include reviewing—
+
+- (a) the operation of the registry; and
+- (b) all offences and penalties in this Act; and
+- (c) the impact of the amendment Act.
+
+(3) The review must be completed within 18 months after all of the provisions of the amendment Act, except sections 106 and 108, have been in force for 3 years.
+
+(4) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
+
+(5) In this section, **amendment Act** means the [Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569).
+
+<details><summary>Amendment history</summary>
+
+- Section 96: inserted, on 25 June 2020, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM73377"></a>
 
@@ -3050,6 +4663,225 @@ In this Part,—
 
 </details>
 
+<a id="LMS369060"></a>
+
+## Part 2 Provisions relating to Arms Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369046"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569)
+
+**amnesty period** means the period—
+
+- (a) beginning on the commencement date; and
+- (b) ending on—
+  - (i) the date that is 6 months after the first date on which regulations made under [clause 19](#LMS369059) come into force; or
+  - (ii) any later date prescribed by Order in Council
+
+**commencement date** means the day after the date on which the amendment Act receives the Royal assent
+
+**specified item** means—
+
+- (a) a specified prohibited firearm:
+- (b) a pistol carbine conversion kit
+
+**specified prohibited firearm** means—
+
+- (a) a semi-automatic firearm that—
+  - (i) is capable of firing only 0.22 calibre or lower rimfire cartridges; and
+  - (ii) has a magazine, whether or not detachable or otherwise externally fed, that is capable of holding no more than 10 cartridges commensurate with the firearm’s chamber size; and
+  - (iii) has a lower receiver that is able to be attached to a centrefire upper receiver so that the resulting firearm is able to function:
+- (b) a semi-automatic pistol that is not—
+  - (i) a small semi-automatic pistol:
+  - (ii) a semi-automatic pistol held by a person referred to in [section 2A(3)](#LMS187084):
+- (c) a centrefire pump-action rifle that is capable of being used with a detachable magazine:
+- (d) a centrefire pump-action rifle that has 1 or more non-detachable magazines (tubular or otherwise) capable of holding more than 10 cartridges commensurate with that firearm’s chamber size.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369047"></a>
+
+#### 9 Duration of firearms licences issued or applied for before commencement date
+
+(1) If a firearms licence is issued on or after 10 February 2020 on an application made on or after that date but before the commencement date, the licence is treated as having effect only for 5 years in the case of an applicant who—
+
+- (a) has never previously held a firearms licence; or
+- (b) has had their previous licence revoked or has surrendered their previous licence; or
+- (c) has allowed their previous licence to expire without applying for a new licence before the expiry date.
+
+(2) Nothing in the amendment Act affects the duration of any other firearms licence applied for before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369048"></a>
+
+#### 10 Disqualification from holding firearms licence
+
+(1) This clause applies to a person who is the holder of a firearms licence immediately before the date of commencement of section 22H.
+
+(2) The holder is not disqualified under section 22H from holding the firearms licence even if the holder has, within the previous 10-year period ending on the date of commencement of section 22H,—
+
+- (a) been convicted of any of the offences specified in that section; or
+- (b) been released from custody after being convicted of any of those offences; or
+- (c) had a protection order made against them under—
+  - (i) [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018; or
+  - (ii) [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369049"></a>
+
+#### 11 Kea guns
+
+(1) This clause applies to a person who—
+
+- (a) is the registered owner of a kea gun; and
+- (b) has a firearms licence that bears an endorsement made under [section 29(1)](#DLM72934) (as it read immediately before its repeal by [section 49(1)](#DLM72993) of the amendment Act).
+
+(2) The person must, within 6 months after the commencement of [section 49(1)](#DLM72993) of the amendment Act,—
+
+- (a) obtain an endorsement under [section 30](#DLM72938) permitting the person to have possession of the kea gun in a capacity specified in [section 29(2)(b), (c), or (d)](#DLM72934); or
+- (b) surrender the kea gun to a member of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369054"></a>
+
+#### 15 Permits to import issued for purposes of section 16(1) of Act before commencement date revoked
+
+(1) A permit issued for the purposes of [section 16(1)](#DLM72903) of this Act (as in force immediately before the commencement date) is revoked to the extent that it authorises the importation of a firearm that,—
+
+- (a) after the commencement date, is a specified prohibited firearm; and
+- (b) before the commencement date, has not been brought or sent into New Zealand.
+
+(2) This clause does not apply to permits issued for the purposes of enabling persons referred to in [section 3(2)](#DLM72679) of this Act to carry out their duties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369056"></a>
+
+#### 16 Specified prohibited firearms subject to the control of Customs at commencement date
+
+(1) This clause applies to a specified prohibited firearm that is subject to the control of the New Zealand Customs Service at the commencement date.
+
+(2) The specified prohibited firearm is to be treated as specified prohibited goods under [section 98](../2018/4-customs-and-excise-act-2018.md#DLM7039332) of the Customs and Excise Act 2018 and the chief executive of the New Zealand Customs Service may, under [section 85(1)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7039295) of that Act, authorise the delivery of the specified prohibited firearm to the Police.
+
+(3) At the time of that delivery, the specified prohibited firearm ceases to be subject to the control of Customs.
+
+(4) In this clause, **subject to the control of Customs** has the same meaning as in [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369057"></a>
+
+#### 17 Temporary amnesty for persons possessing specified items before commencement date
+
+(1) This clause applies to a person who, before the commencement date, lawfully possesses a specified item.
+
+(2) The person does not commit an offence under [section 50A](#LMS187383) or [50AA](#LMS368550) of this Act for the continued possession of the specified item if the person does not use the specified item during the amnesty period.
+
+(3) Subclause (2)—
+
+- (a) ceases to have effect at the end of the amnesty period; and
+- (b) is subject to any other conditions (if any) set by regulations.
+
+(4) *See also* the provisions governing surrender and voluntary delivery of prohibited items in [sections 59A](#LMS187501) and [59B](#LMS187456) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369058"></a>
+
+#### 18 Compensation for specified items delivered to Police
+
+(1) This clause applies in respect of a specified item that, on or after the commencement date, is delivered or otherwise surrendered to a member of the Police.
+
+(2) The specified item becomes the property of the Crown, free and discharged from all right, title, or interest possessed by any person in respect of that item.
+
+(3) Compensation may be paid in respect of the specified item in accordance with any regulations made under [clause 19](#LMS369059).
+
+(4) However, nothing in this Act or the amendment Act otherwise confers any right to compensation, or is to be relied on in any proceedings as a basis for a claim to compensation, except and to the extent authorised by regulations made under [clause 19](#LMS369059).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS369059"></a>
+
+#### 19 Regulations establishing compensation for delivery of specified items to Police
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Police, make regulations establishing 1 or more schemes for the purpose of paying compensation in respect of a specified item that, during the amnesty period or any other specified period or periods, is delivered or otherwise surrendered to a member of the Police or meets any other prescribed requirements.
+
+(2) Regulations made under subclause (1) may—
+
+- (a) apply to 1 or more classes of licence holders or other persons who, before the commencement date, lawfully possessed the specified item:
+- (b) apply to 1 or more classes of specified items:
+- (c) confer the right to compensation only if specified criteria or conditions are met:
+- (d) limit the right to compensation in specified circumstances (for example, the maximum number of pistol carbine conversion kits for which compensation may be paid to a person):
+- (e) provide for the Commissioner to determine the amount of compensation to be paid in respect of a specified item or a class of specified items (whether that item or class of items is of a specified type, make, model, description, or condition, or a combination of them), including—
+  - (i) by issuing a schedule of those amounts:
+  - (ii) by determining the method by which the amount of compensation to be paid in respect of a specified item is calculated, which may include—
+    - (A) the maximum amount of compensation payable in respect of an item:
+    - (B) the minimum amount of compensation payable in respect of an item:
+    - (C) the proportion of a specified amount of compensation payable in respect of an item:
+- (f) impose conditions on any payment of compensation:
+- (g) specify the criteria that the Commissioner may apply when determining or assessing the compensation payable in respect of a specified item:
+- (h) confer and make any provisions with respect to rights of review or appeal against any compensation determined or assessed in respect of a specified item.
+
+(3) Regulations made under subclause (1) may make different provision with respect to different persons, specified items, or circumstances or different classes of persons, specified items, or circumstances.
+
+(4) To avoid doubt, regulations made under subclause (1) need not include compensation for—
+
+- (a) any economic loss; or
+- (b) any consequential loss; or
+- (c) any loss for business interruption; or
+- (d) any loss attributable to intrinsic or sentimental value.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 25 June 2020, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 **Arms Amendment Act 1992**
 
 1992-10-27
@@ -3161,6 +4993,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Arms Legislation Act 2020 (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
@@ -3204,8 +5038,6 @@ Domestic Violence Act 1995 (1995 No 86): [section 130(1)](https://github.com/jos
 [Arms Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) (1992 No 95)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
-
-Arms Amendment Act 1987 (1987 No 166)
 
 Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
