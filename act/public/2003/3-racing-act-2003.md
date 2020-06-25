@@ -9,9 +9,9 @@ assent: "2003-03-10"
 
 # Racing Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2020-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 25 June 2020
 
 **Assent:** 10 March 2003
 
@@ -199,7 +199,7 @@ The purpose of this Act is—
 
 **totalisator racing betting** means a form of betting in which bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races, and in which the dividends payable are determined in the manner prescribed by the relevant racing betting rules.
 
-**transition period** means the period commencing on 1 July 2019 and ending with the close of 30 June 2020 or any later date specified by Order in Council made under [section 68A](#LMS223215).
+**transition period** means the period commencing on 1 July 2019 and ending with the close of 30 June 2021 or any later date specified by Order in Council made under [section 68A](#LMS223215).
 
 (2) A reference in this Act to a named body is a reference to the body in existence with that name immediately before the commencement of this Act, whether or not the body subsequently changes its name, and nothing in this Act prevents the body changing its name.
 
@@ -230,6 +230,7 @@ The purpose of this Act is—
 - Section 5(1) **territorial authority district**: inserted, on 19 September 2003, by [section 374](51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 5(1) **totalisator racing betting**: amended, on 17 May 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/66-racing-amendment-act-2005.md) of the Racing Amendment Act 2005 (2005 No 66).
 - Section 5(1) **transition period**: inserted, on 1 July 2019, by [section 5(2)](../2019/32-racing-reform-act-2019.md#LMS201181) of the Racing Reform Act 2019 (2019 No 32).
+- Section 5(1) **transition period**: the transition period is extended to 30 June 2021, on 25 June 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/104-racing-extension-of-transition-period-order-2020.md) of the Racing (Extension of Transition Period) Order 2020 (LI 2020/104).
 
 </details>
 
@@ -4025,6 +4026,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Racing (Extension of Transition Period) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/104-racing-extension-of-transition-period-order-2020.md) (LI 2020/104)
 
 [Racing Reform Act 2019](../2019/32-racing-reform-act-2019.md#LMS201150) (2019 No 32)
 
