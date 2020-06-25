@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2020-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2019
+**Version as at:** 25 June 2020
 
 Catherine A Tizard, Governor-General
 
@@ -133,7 +133,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 (1A) An application in writing in hard copy form must be—
 
 - (a) signed by the applicant; and
-- (b) delivered to the Arms Office nearest to the place of business named in the application.
+- (b) delivered to the Police Station nearest to the place of business named in the application.
 
 (2) The application shall state—
 
@@ -151,6 +151,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 
 - Regulation 3(1): replaced, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 3(1A): inserted, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 3(1A)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -190,7 +191,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 (1A) An application in writing in hard copy form must be—
 
 - (a) signed by the applicant; and
-- (b) delivered to the Arms Office nearest to the place at which the gun show is to be held.
+- (b) delivered to the Police Station nearest to the place at which the gun show is to be held.
 
 (2) The application shall state—
 
@@ -204,6 +205,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 
 - Regulation 6(1): replaced, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 6(1A): inserted, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 6(1A)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 6(3): revoked, on 17 January 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
@@ -328,7 +330,7 @@ Every dealer’s licence shall be subject to the following conditions:
 (2) An application in writing in hard copy form must be—
 
 - (a) signed by the applicant; and
-- (b) delivered to the Arms Office nearest to—
+- (b) delivered to the Police Station nearest to—
   - (i) the applicant’s place of business; or
   - (ii) the applicant’s residence; or
   - (iii) the place at which the item proposed to be imported is to be landed in New Zealand.
@@ -355,6 +357,7 @@ Every dealer’s licence shall be subject to the following conditions:
 - Regulation 10 heading: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 10(1): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 10(1): amended, on 21 June 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 10(2)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 10(3)(c)(i): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 10(3)(c)(ii): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 10(3)(e): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -377,20 +380,24 @@ Every dealer’s licence shall be subject to the following conditions:
 
 #### 12 Identification numbers
 
-(1) Every person who imports into New Zealand a pistol, prohibited firearm, restricted airgun, or restricted weapon (other than a pistol, prohibited firearm, restricted airgun, or restricted weapon that is an antique firearm) that does not bear a serial number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of that pistol, prohibited firearm, restricted airgun, or restricted weapon, within 30 days after the day on which it is imported, a number by which that pistol, prohibited firearm, restricted airgun, or restricted weapon may be identified.
+(1) Every person who imports into New Zealand a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon (other than a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon that is an antique firearm) that does not bear a serial number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of that firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon, within 30 days after the day on which it is imported, a number by which that firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon may be identified.
 
 (1A) Every person who imports into New Zealand a prohibited magazine that does not bear a serial number must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a number by which the magazine may be identified.
+
+(1B) Every person who manufactures or assembles a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon (other than a pistol, prohibited firearm, restricted airgun, or restricted weapon that is an antique firearm) must stamp or engrave identifying markings on it at the time of manufacture (if it does not already bear one).
 
 (2) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1) or (1A).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 12(1): amended, on 21 June 2019, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 12(1): amended, on 21 June 2019, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 12(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 12(1): amended, on 11 December 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 12(1A): inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 12(1A): amended, on 21 June 2019, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 12(1B): inserted, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 12(2): amended, on 21 June 2019, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -407,7 +414,7 @@ Every dealer’s licence shall be subject to the following conditions:
 
 (1A) Every person to whom this regulation applies must, within 30 days after the date on which the item is imported, notify the Police of the matters specified in subclause (2) by—
 
-- (a) delivering a notice in writing in hard copy form to the Arms Office from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
+- (a) delivering a notice in writing in hard copy form to the Police Station from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
 - (b) lodging a notice electronically through an Internet site if the application for the permit to import the item was made electronically through an Internet site.
 
 (2) The matters that must be notified are—
@@ -429,6 +436,7 @@ Every dealer’s licence shall be subject to the following conditions:
 - Regulation 13(1)(a): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 13(1)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 13(1A): inserted, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(1A)(a): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 13(2): amended, on 17 January 2019, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(2)(d): replaced, on 17 January 2019, by [regulation 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(2)(e): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -496,12 +504,14 @@ Every applicant for a firearms licence shall, unless a commissioned officer of P
 
 - (a) signed by the applicant; and
 - (b) delivered to—
-  - (i) the Arms Office nearest to the applicant’s place of employment; or
-  - (ii) the Arms Office nearest to the applicant’s place of residence.
+  - (i) the Police Station nearest to the applicant’s place of employment; or
+  - (ii) the Police Station nearest to the applicant’s place of residence.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: replaced, on 17 January 2019, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 16(2)(b)(i): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 16(2)(b)(ii): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1074,30 +1084,23 @@ The Commissioner may prescribe conditions on—
 
 <a id="LMS188128"></a>
 
-#### 28E Definitions for regulations 28F and 28G
+#### 28E Definitions for regulation 28G
 
-In [regulations 28F](#LMS188119) and [28G](#LMS215938),—
+In [regulation 28G](#LMS215938),—
 
 **amnesty period** has the meaning given to it in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act
 
-**commencement** means the date on which the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) comes into force
-
-**existing manufacturing business** means a person that, before commencement, is in the business of manufacturing prohibited magazines or prohibited parts (or both) for the purposes of permitted supply
-
-**existing supply business** means a person that, before commencement, is in the business of permitted supply
-
-**permitted supply** means—
-
-- (a) supply of prohibited magazines or prohibited parts (or both) to the Crown that is permitted under [section 3(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
-- (b) export of prohibited magazines or prohibited parts (or both) to any person that is permitted or authorised under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920):
-- (c) supply of prohibited magazines or prohibited parts (or both) to other persons expressly permitted or authorised under the Act to possess prohibited magazines or prohibited parts (other than by [clause 5 of Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act).
+**commencement** means the date on which the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) comes into force.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28E: inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 28E heading: amended, on 21 June 2019, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 28E: amended, on 21 June 2019, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28E heading: replaced, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 28E: amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 28E **amnesty period**: inserted, on 21 June 2019, by [regulation 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28E **existing manufacturing business**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 28E **existing supply business**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 28E **permitted supply**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -1105,20 +1108,13 @@ In [regulations 28F](#LMS188119) and [28G](#LMS215938),—
 
 #### 28F Existing businesses involved in permitted supply of prohibited magazines or prohibited parts are exempt persons
 
-(1) [Section 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (and the definition of **exempt person** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act) apply as if section 4A were modified to also list the following persons in their capacity as—
-
-- (a) an existing manufacturing business that, for the purposes of permitted supply, manufactures prohibited magazines or prohibited parts (or both) and uses prohibited items to test and demonstrate its prohibited magazines or prohibited parts (or a person employed or engaged by that business):
-- (b) an existing supply business that carries out permitted supply and uses prohibited items to test and demonstrate prohibited magazines or prohibited parts (or both) for that purpose (or a person employed or engaged by that business).
-
-(2) [Section 5(3B)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Act does not apply to a person referred to in subclause (1)(a) in that capacity.
-
-(3) This regulation applies on and from commencement until the close of 31 December 2020.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28F: inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 28F: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS215938"></a>
 
@@ -2096,12 +2092,13 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 A person who wishes to apply for a member of the Police to endorse a written order for a firearm or ammunition for the purposes of [section 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act may submit the order—
 
-- (a) by delivering it in hard copy form to an Arms Office; or
+- (a) by delivering it in hard copy form to a Police Station; or
 - (b) electronically through an Internet site.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29A: inserted, on 17 January 2019, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 29A(a): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -2314,6 +2311,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) (LI 2019/288)
 
