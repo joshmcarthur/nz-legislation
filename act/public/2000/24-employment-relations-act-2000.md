@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 27 June 2020
 
 **Assent:** 19 August 2000
 
@@ -225,6 +225,11 @@ In this Act, unless the context otherwise requires,—
 
 **compliance order** means an order made by the Authority or the court under [section 137](#DLM60387) or [section 139](#DLM60396)
 
+**controlling third party** means a person—
+
+- (a) who has a contract or other arrangement with an employer under which an employee of the employer performs work for the benefit of the person; and
+- (b) who exercises, or is entitled to exercise, control or direction over the employee that is similar or substantially similar to the control or direction that an employer exercises, or is entitled to exercise, in relation to the employee
+
 **court** means the Employment Court constituted under this Act
 
 **coverage clause**,—
@@ -338,6 +343,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **agreed hours of work**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 5 **controlling third party**: inserted, on 27 June 2020, by [section 4](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427108) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
@@ -6137,6 +6143,11 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 (3) In subsection (1)(b), unjustifiable action by the employer does not include an action deriving solely from the interpretation, application, or operation, or disputed interpretation, application, or operation, of any provision of any employment agreement.
 
+(4) For the purposes of [sections 103B](#LMS363779), [115A](#LMS363789), and [123A](#LMS363793), the provisions of this Act that describe, define terms relating to, and provide for the application of the grounds for a personal grievance under subsection (1) apply with all necessary modifications as if—
+
+- (a) references to the employer were references to the controlling third party; and
+- (b) references to the employee’s employment included work the employee has performed under the control or direction of a controlling third party.
+
 1991 No 22 s 27
 
 <details><summary>Amendment history</summary>
@@ -6150,6 +6161,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73) (as amended by the Employment Relations Amendment Act 2016 (2016 No 9)).
+- Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 
 </details>
 
@@ -6178,6 +6190,36 @@ An employee who believes that he or she has a personal grievance may pursue that
 <details><summary>Amendment history</summary>
 
 - Section 103A: substituted, on 1 April 2011, by [section 15](../2010/125-employment-relations-amendment-act-2010.md#DLM3172530) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="LMS363779"></a>
+
+#### 103B Joining controlling third party to personal grievance
+
+(1) This section applies if—
+
+- (a) an employee has—
+  - (i) raised a personal grievance in accordance with [section 114](#DLM60354); and
+  - (ii) applied to the Authority to resolve a personal grievance with the employee’s employer; and
+- (b) the personal grievance relates to an action that is alleged to have occurred while the employee was working under the control or direction of a controlling third party.
+
+(2) The employee or the employer, or both, may apply to the Authority or the court to join the controlling third party to the proceedings to resolve the personal grievance.
+
+(3) The Authority or the court must grant the application to join a controlling third party if the Authority or the court is satisfied—
+
+- (a) that the requirement to notify the controlling third party in accordance with [section 115A](#LMS363789) has been complied with; and
+- (b) that an arguable case has been made out—
+  - (i) that the party to be joined to the proceedings is a controlling third party; and
+  - (ii) that the party’s actions caused or contributed to the personal grievance.
+
+(4) The Authority or the court may, at any stage of the proceedings, of its own motion join a controlling third party to the proceedings by order.
+
+(5) If the Authority or the court joins the controlling third party to the proceedings, the Authority or the court must consider whether to direct the employer, the employee, and the controlling third party to use mediation services to seek to resolve the personal grievance.
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 27 June 2020, by [section 6](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124497) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 
 </details>
 
@@ -6504,6 +6546,43 @@ For the purposes of [section 114(4)(a)](#DLM60354), exceptional circumstances in
 - (c) where the employee's employment agreement does not contain the explanation concerning the resolution of employment relationship problems that is required by [section 54](#DLM59115) or [section 65](#DLM59157), as the case may be; or
 - (d) where the employer has failed to comply with the obligation under [section 120(1)](#DLM60360) to provide a statement of reasons for dismissal.
 
+<a id="LMS363789"></a>
+
+#### 115A Notifying controlling third party of personal grievance
+
+(1) For the purposes of [section 103B](#LMS363779), this section is **complied with**—
+
+- (a) when an employee—
+  - (i) considers that the actions of a controlling third party caused or contributed to the personal grievance; and
+  - (ii) notifies the controlling third party of that fact within the 90-day employee notification period; or
+- (b) when an employer—
+  - (i) considers that the actions of a controlling third party caused or contributed to the personal grievance; and
+  - (ii) notifies the controlling third party of that fact within the 90-day employer notification period; or
+- (c) if the controlling third party has consented to being notified under subsection (2); or
+- (d) if the Authority has granted leave to notify the controlling third party under subsection (4).
+
+(2) Subsection (1)(a) or (b) does not apply if the controlling third party consents to being notified after the expiration of the relevant 90-day notification period.
+
+(3) If the controlling third party does not consent to being notified after the relevant 90-day notification period, the employee or the employer may apply to the Authority for leave to notify the controlling third party after the expiration of that period.
+
+(4) On an application under subsection (3), the Authority, after giving the controlling third party an opportunity to be heard, may grant leave accordingly, subject to any conditions that it thinks fit, if the Authority considers it just to do so.
+
+(5) In any case where the Authority grants leave under subsection (4), the Authority must direct the employee, the employer, and the controlling third party to use mediation to seek to resolve the personal grievance.
+
+(6) In this section,—
+
+**90-day employee notification period** means the period of 90 days beginning with the date on which the action alleged to amount to a personal grievance occurred or came to the notice of the employee, whichever is later
+
+**90-day employer notification period** means the period of 90 days beginning with the date on which the employer’s employee raised the personal grievance with the employer
+
+**relevant 90-day notification period** means the 90-day employee notification period or the 90-day employer notification period.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 27 June 2020, by [section 7](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124535) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+
+</details>
+
 <a id="DLM60356"></a>
 
 #### 116 Special provision where sexual harassment alleged
@@ -6616,6 +6695,32 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 - Section 123(1)(d): replaced, on 1 April 2019, by [section 11](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50952) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 123(1)(d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 123(2): added, on 1 December 2004, by [section 42(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+<a id="LMS363793"></a>
+
+#### 123A Remedies where controlling third party caused or contributed to personal grievance
+
+(1) This section applies if the Authority or the court—
+
+- (a) determines that an employee has a personal grievance; and
+- (b) has, under [section 103B](#LMS363779), joined a controlling third party to the proceedings to resolve the personal grievance; and
+- (c) determines that the actions of the controlling third party caused or contributed to the situation that gave rise to the personal grievance.
+
+(2) The Authority or the court may, if satisfied that it is just to do so, order the controlling third party to provide to the employee either or both of the remedies in [section 123(1)(b) and (c)](#DLM60364).
+
+(3) The Authority or the court must consider the extent to which the actions of the controlling third party caused or contributed to the situation that gave rise to the personal grievance.
+
+(4) The Authority or the court must award any remedies against the employer under [section 123](#DLM60364) and against the controlling third party under subsection (2) in a way that reflects the extent to which the actions of each contributed to the situation that gave rise to the personal grievance.
+
+(5) The Authority or the court may, if making an order under subsection (2), order payment to the employee by instalments, but only if the financial position of the controlling third party requires it.
+
+(6) Subsection (2) applies subject to subsections (3) to (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 27 June 2020, by [section 8](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124536) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 
 </details>
 
@@ -7890,6 +7995,8 @@ The object of this Part is to establish procedures and institutions that—
 
 (1) The chief executive must employ or engage persons to provide mediation services to support all employment relationships.
 
+(1A) For the purposes of this section, **employment relationships** include those between an employer and an employee employed by the employer where the work performed is under the control or direction of a controlling third party.
+
 (2) Those mediation services may include—
 
 - (a) the provision of general information about employment rights and obligations:
@@ -7897,6 +8004,12 @@ The object of this Part is to establish procedures and institutions that—
 - (c) other services that assist the smooth conduct of employment relationships:
 - (d) other services (of a type that can address a variety of circumstances) that assist persons to resolve, promptly and effectively, their employment relationship problems:
 - (e) services that assist persons to resolve any problem with the fixing of new terms and conditions of employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(1A): inserted, on 27 June 2020, by [section 9](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS128977) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+
+</details>
 
 <a id="DLM60910"></a>
 
@@ -8385,6 +8498,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (dab) determining whether an employer has complied with [section 69ABE](#LMS186657) (including, without limitation, whether the employer has avoided non-compliance with section 69ABE, as that term is defined in [section 69ABA](#LMS186652)):
 - (da) investigating bargaining under [section 69O](#DLM59654) and, if necessary, determining redundancy entitlements under that section:
 - (e) personal grievances:
+- (ea) joining a controlling third party to a personal grievance under [section 103B](#LMS363779):
 - (f) matters about whether the good faith obligations imposed by this Act (including those that apply where a union and an employer bargain for a collective agreement) have been complied with in a particular case:
 - (g) matters about the recovery of wages or other money under [section 131](#DLM60376):
 - (ga) determining the apportionment of liability for the costs of service-related entitlements under [section 69LB(4)](#DLM6407604):
@@ -8431,6 +8545,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(dab): inserted, on 1 April 2019, by [section 14(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50955) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 161(1)(da): inserted, on 1 December 2004, by [section 55(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 161(1)(ea): inserted, on 27 June 2020, by [section 10](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS121832) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
@@ -11547,6 +11662,28 @@ A trial provision contained in an employment agreement entered into before the c
 
 (3) Subclause (2) applies irrespective of whether the action alleged to amount to a personal grievance occurred or came to the notice of the employee before, on, or after the commencement of [section 47](../2018/53-employment-relations-amendment-act-2018.md#LMS8205) of the 2018 Act.
 
+<a id="LMS363802"></a>
+
+## Part 3 Provision relating to Employment Relations (Triangular Employment) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+
+</details>
+
+<a id="LMS363801"></a>
+
+#### 16 Application of sections 103(4), 103B, 115A, and 123A
+
+[Sections 103(4)](#DLM60322), [103B](#LMS363779), [115A](#LMS363789), and [123A](#LMS363793) apply if the date on which the action alleged to amount to a personal grievance occurred or came to the notice of the employee, whichever is later, after the commencement of the [Employment Relations (Triangular Employment) Amendment Act 2019](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427100).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+
+</details>
+
 <a id="DLM61702"></a>
 
 ## Schedule 1 Essential services
@@ -13733,6 +13870,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 1](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83686)
+
+[Employment Relations (Triangular Employment) Amendment Act 2019](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427100) (2019 No 36)
 
 [Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110) (2018 No 53)
 
