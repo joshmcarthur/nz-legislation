@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Employment Relations (Prescribed Matters) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/2015-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/2020-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2015
+**Version as at:** 28 June 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -51,6 +51,14 @@ These regulations come into force on 2 October 2000.
 (1) In these regulations, **Act** means the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316).
 
 (2) In these regulations, a reference to a numbered form is a reference to the form so numbered in the [Schedule](#DLM7964).
+
+(3) Any term or expression that is defined in the Act and used, but not defined, in these regulations (for example, lockout, strike, and union) has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(3): inserted, on 28 June 2020, by [regulation 4](../2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md#LMS348461) of the Employment Relations (Prescribed Matters) Amendment Regulations 2020 (LI 2020/108).
+
+</details>
 
 <a id="DLM7960"></a>
 
@@ -127,11 +135,13 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 [Section 98(a)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM59998), Employment Relations Act 2000
 
-###### Instructions for completing this form
+<a id="LMS370032"></a>
 
-- (1) Complete 1 form for each full strike, partial strike, or lockout.
-- (2) If the full strike, partial strike, or lockout was in more than 1 location, complete 1 form for each location.
-- (3) When you have completed this form, return it within 1 month after the end of each strike or lockout to:
+###### Instructions to employer for completing this form
+
+- (1) Complete 1 form for each strike or lockout.
+- (2) If the strike or lockout was in more than 1 location, complete 1 form for each location.
+- (3) Return the completed form within 1 month after the end of each strike or lockout to:
 
   strike.notices@mbie.govt.nz
 
@@ -143,43 +153,44 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
   PO Box 1473
 
-  Wellington
+  Wellington 6140
+
+<a id="LMS370033"></a>
 
 ###### Information to be provided
 
-- (1) Name of your business:
-- (2) Main industry of your business:
-- (3) What type of industrial action was involved? (tick the type that applies and use a separate form for each type)
-  - (□) a full strike (*see* notes below)
-  - (□) a partial strike (*see* notes below)
-  - (□) lockout (*see* notes below)
-- (4) If the industrial action was a partial strike, what type or types of action was involved? (tick as appropriate)
-  - (□) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees’ normal duties, eg, a ban on particular types of work, an overtime ban, or similar
-  - (□) a reduction in the employees’ normal performance of work, normal output, or normal rate of work, eg, a “go slow”, a “work to rule”, or similar
+- (1) Name of the business:
+- (2) Main industry of the business:
+- (3) What type of industrial action was involved? *(tick the type that applies and use a separate form for each type)*
+  - (□) a strike (*see* notes below)
+  - (□) a lockout (*see* notes below)
+- (4) If the industrial action was a strike involving partial non-compliance with employees’ terms and conditions of employment, what type or types of action were involved? *(tick as appropriate)*
+  - (□) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees’ normal duties, for example, a ban on particular types of work, an overtime ban, or similar
+  - (□) a reduction in the employees’ normal performance of work, normal output, or normal rate of work, for example, a “go slow”, a “work to rule”, or similar
   - (□) employees breaking their employment agreement, whether or not that act involves any reduction in the employees’ normal performance of work, normal output, or normal rate of work
-- (5) Where did the strike or lockout take place? \[*state nearest city or town*\]
-- (6) How many employees were involved in the strike or lockout? \[*state number, including non-striking employees suspended because of the unavailability of normal work during a strike or lockout*\]
+- (5) Where did the strike or lockout take place? \[*name of nearest city or town*\]
+- (6) How many employees were involved in the strike or lockout? \[*number, including non-striking employees suspended because of the unavailability of normal work during a strike or lockout*\]
 - (7) Describe the group of employees involved according to their membership of a union, an occupation, or other relevant characteristic:
-- (8) Do the employees involved include any of the following? (tick as appropriate)
+- (8) Do the employees involved include any of the following? *(tick as appropriate)*
   - (□) part-time employees
   - (□) shift workers
   - (□) employees whose normal span of hours includes weekends
-- (9) When did the strike or lockout begin? \[*state date and time*\]
-- (10) When did the strike or lockout end? \[*state date and time*\]
-- (11) On how many days was work affected by the strike or lockout? \[*state number of days*\]
+- (9) When did the strike or lockout begin? \[*date and time*\]
+- (10) When did the strike or lockout end? \[*date and time*\]
+- (11) On how many days was work affected by the strike or lockout? \[*number of days*\]
 
-  Answer questions 12 to 14 if the strike or lockout included—
+  *Answer questions 12 to 14 if the strike or lockout included—*
 
-  - (a) a total withdrawal of labour by some or all of the employees; or
-  - (b) a lockout; or
-  - (c) wages or salaries deducted by you for the duration of the strike or lockout.
+  - (a) *a total withdrawal of labour by some or all of the employees; or*
+  - (b) *a lockout; or*
+  - (c) *wages or salaries deducted for the duration of the strike or lockout.*
 
-  Otherwise, go to question 15.
+  *Otherwise, go to question 15.*
 
-- (12) What was the duration of the strike or lockout? \[*state duration in hours*\]
-- (13) How many hours were lost by all employees during the strike or lockout (including all hours normally worked at all times and regular overtime that would have been worked)? \[*For example, total lost time = duration of strike or lockout (hours) × number of employees involved. Include all hours normally worked at all times and regular overtime and penal rates that would have been worked*\]
-- (14) What was the total amount of wages and salaries lost by all employees during the total time of the strike or lockout? \[*state amount, including all wages and salary normally earned at all times and regular overtime and penal rates that would have been paid*\]
-- (15) What were the main reasons for the strike or lockout? (tick all that apply)
+- (12) What was the duration of the strike or lockout? \[*duration in hours*\]
+- (13) How many hours were lost by all employees during the strike or lockout (including all hours normally worked at all times and regular overtime that would have been worked)? \[*For example, total lost time = duration of strike or lockout (in hours) × number of employees involved. Include all hours normally worked at all times and regular overtime and penal rates that would have been worked.*\]
+- (14) What was the total amount of wages and salaries lost by all employees during the total time of the strike or lockout? \[*amount, including all wages and salary normally earned at all times and regular overtime and penal rates that would have been paid*\]
+- (15) What were the main reasons for the strike or lockout? *(tick all that apply)*
   - (□) dispute over whether the parties acted in good faith
   - (□) dispute arising from negotiation of coverage of employment agreement
   - (□) dispute over wage provisions of an employment agreement
@@ -191,7 +202,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
   - (□) dispute over leave provisions of employment agreement
   - (□) dispute over overtime or shift provisions of employment agreement
   - (□) other \[*describe*\]
-- (16) How was this underlying dispute finally resolved? (tick 1 only)
+- (16) How was this underlying dispute finally resolved? *(tick 1 only)*
   - (□) not resolved
   - (□) negotiations between employer and employees or their representatives
   - (□) mediation services provided by the Ministry of Business, Innovation, and Employment
@@ -199,7 +210,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
   - (□) a determination or an order of the Employment Relations Authority
   - (□) a decision of the Employment Court or other third party
   - (□) other \[*describe*\]
-- (17) How was the strike or lockout ended? (tick 1 only)
+- (17) How was the strike or lockout ended? *(tick 1 only)*
   - (□) without negotiations or other action
   - (□) negotiations between employer and employees or their representatives
   - (□) mediation services provided by the Ministry of Business, Innovation, and Employment
@@ -217,20 +228,22 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
   Telephone number:
 
-  Fax number:
-
   Email address:
 
 Date:
 
 Signature:
 
+<a id="LMS370034"></a>
+
 ###### Notes
 
-- (1) A strike or lockout is an industrial action, whether it is lawful or not, that results in a total or partial reduction of labour for a continuous period of time. The meanings of strike, lockout, and partial strike in the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) are set out at the end of this form.
-- (2) Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), you are obliged to keep a record of all this information whenever there is a strike or lockout.
+- (1) The meanings of strike and lockout in the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) are set out at the end of this form.
+- (2) Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), an employer is obliged to keep a record of all this information whenever there is a strike or lockout.
 
-###### Meanings of strike, lockout, and partial strike in Employment Relations Act 2000
+<a id="LMS370035"></a>
+
+###### Meanings of strike and lockout in Employment Relations Act 2000
 
 - (81) **Meaning of strike**
 - (1) In this Act, **strike** means an act that—
@@ -257,21 +270,10 @@ Signature:
     - (i) accept terms of employment; or
     - (ii) comply with demands made by the employer.
 - (2) In this Act, **to lock out** means to become a party to a lockout.
-- (95A) **Meaning of partial strike …**
-- In this Act,—
-
-  **partial strike**—
-
-  - (a) means an act of the employees who are a party to the strike in continuing to perform some work for their employer or employers during the strike instead of wholly discontinuing their employment during the strike, and includes without limitation—
-    - (i) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees' normal duties:
-    - (ii) a reduction in the employees' normal performance of work, normal output, or normal rate of work:
-  - (b) means an act of the employees who are a party to the strike in breaking their employment agreement, whether or not the act involves any reduction in the employees' normal duties, normal performance of work, normal output, or normal rate of work
-
-  …
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 3: replaced, on 12 March 2015, by [regulation 4](../2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md#DLM6377308) of the Employment Relations (Prescribed Matters) Amendment Regulations 2015 (LI 2015/14).
+- Schedule form 3: replaced, on 28 June 2020, by [regulation 5](../2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md#LMS348462) of the Employment Relations (Prescribed Matters) Amendment Regulations 2020 (LI 2020/108).
 
 </details>
 
@@ -364,6 +366,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Employment Relations (Prescribed Matters) Amendment Regulations 2015](../2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md#DLM6377300) (LI 2015/14)
+[Employment Relations (Prescribed Matters) Amendment Regulations 2020](../2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md#LMS348454) (LI 2020/108)
 
 Holidays Act 2003 (2003 No 129): [section 91(2)](../../../act/public/2003/129-holidays-act-2003.md#DLM237502)
