@@ -1,0 +1,74 @@
+---
+title: "Local Government Members (2019/20) Amendment Determination (No 3) 2020"
+work: "secondary-legislation/pco-drafted/2020/138"
+number: "LI 2020/138"
+made: "2020-06-29"
+gazetted: "2020-06-30"
+---
+
+<a id="LMS363463"></a>
+
+# Local Government Members (2019/20) Amendment Determination (No 3) 2020
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/138/en/2020-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Pursuant to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and to [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A(1) and (5)](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
+
+**Determination**
+
+<a id="LMS363466"></a>
+
+#### 1 Title
+
+This determination is the Local Government Members (2019/20) Amendment Determination (No 3) 2020.
+
+<a id="LMS363467"></a>
+
+#### 2 Commencement
+
+This determination is deemed to have come into force on 17 June 2020.
+
+<a id="LMS363469"></a>
+
+#### 3 Principal determination
+
+This determination amends the [Local Government Members (2019/20) Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) (the **principal determination**).
+
+2020-06-30
+
+[Local Government Members (2019/20) Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md)
+
+<a id="LMS363471"></a>
+
+#### 4 Schedule 2 amended
+
+In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md), Part 2, item relating to Tauranga City Council, replace the items relating to Deputy Mayor, Chairperson of Standing Committee (2), Deputy Chairperson of Standing Committee (4), and Councillor (with no additional responsibilities) (3), with:
+
+> |  |  |
+> | --- | --- |
+> | Deputy Mayor | 121,472 |
+> | Chairperson of Standing Committee (3) | 114,078 |
+> | Deputy Chairperson of Standing Committee (4) | 107,740 |
+> | Councillor (with no additional responsibilities) (2) | 105,628 |
+
+Dated at Wellington this 29th day of June 2020.
+
+Fran Wilde,<br>Chairperson.
+
+Geoff Summers,<br>Member.
+
+Len Cook,<br>Member.
+
+<a id="LMS363473"></a>
+
+## Explanatory memorandum
+
+**This memorandum is not part of the determination, but is intended to indicate its general effect.**
+
+This determination, which is deemed to have come into force on 17 June 2020, amends the [Local Government Members (2019/20) Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md).
+
+The amendments to Part 2 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) are made at the request of the council concerned and approved by the Remuneration Authority.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 30 June 2020.
