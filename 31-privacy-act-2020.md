@@ -9,7 +9,7 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-06-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 June 2020
 
@@ -831,11 +831,11 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
 
 - (a) the public interest in granting the authorisation outweighs, to a substantial degree, the possibility of—
   - (i) any loss, detriment, damage, or injury to the individuals concerned; or
-  - (ii) any adverse affect on the rights, benefits, privileges, obligations, or interests of the individuals concerned; or
+  - (ii) any adverse effect on the rights, benefits, privileges, obligations, or interests of the individuals concerned; or
   - (iii) any significant humiliation, significant loss of dignity, or significant injury to the feelings of the individuals concerned; or
 - (b) granting the authorisation would result in a clear benefit to the individuals concerned that outweighs the possibility of—
   - (i) any loss, detriment, damage, or injury to the individuals concerned; or
-  - (ii) any adverse affect on the rights, benefits, privileges, obligations, or interests of the individuals concerned; or
+  - (ii) any adverse effect on the rights, benefits, privileges, obligations, or interests of the individuals concerned; or
   - (iii) any significant humiliation, significant loss of dignity, or significant injury to the feelings of the individuals concerned.
 
 (7) The Commissioner may not grant an authorisation under subsection (6) in respect of any specified personal information if the individual concerned objected.
@@ -3677,7 +3677,7 @@ If an agency derives or receives information produced by an authorised informati
   - (i) specifies the particulars of the discrepancy and the suspension of benefit, and any other adverse action that the department proposes to take; and
   - (ii) states that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both.
 
-(3) An adverse action must not be taken under subsection (2) until the expiry of the 5 working days referred to in paragraph (b)(ii).
+(3) An adverse action must not be taken under subsection (2) until the expiry of the 5 working days referred to in subsection (2)(b)(ii).
 
 (4) Subsection (1) does not prevent the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
 
