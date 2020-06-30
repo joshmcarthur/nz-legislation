@@ -9,9 +9,9 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 30 June 2020
 
 **Assent:** 7 April 2016
 
@@ -51,7 +51,7 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 - (a) enabling a focused and expedited regeneration process:
 - (b) facilitating the ongoing planning and regeneration of greater Christchurch:
-- (c) enabling community input into decisions on the exercise of powers under [section 71](#DLM6579297) and the development of Regeneration Plans:
+- (c) enabling community input into the development of Regeneration Plans:
 - (d) recognising the local leadership of Canterbury Regional Council, Christchurch City Council, Regenerate Christchurch, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council and providing them with a role in decision making under this Act:
 - (e) enabling the Crown to efficiently and effectively manage, hold, and dispose of land acquired by the Crown under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act.
 
@@ -72,6 +72,12 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 - (b) the provision and enhancement of community facilities and public open space.
 
 2011 No 12 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1)(c): amended, on 30 June 2020, by [section 4](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312439) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579209"></a>
 
@@ -176,7 +182,18 @@ This Act binds the Crown.
 
 #### 8 Geographical application of Act
 
-The powers and functions conferred by or under this Act are conferred in respect of greater Christchurch and do not apply outside of that area.
+(1) The powers and functions conferred by or under this Act are conferred in respect of greater Christchurch and do not apply outside of that area.
+
+(2) Between 1 July 2021 and the repeal date determined under [section 151(3)](#DLM6743948), the provisions listed in that subsection apply only in respect of land in the Ōtākaro Avon River Corridor.
+
+(3) In this section, **Ōtākaro Avon River Corridor** means the area described in [Schedule 3A](#LMS370548).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): inserted, on 30 June 2020, by [section 21](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312457) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 8(3): inserted, on 30 June 2020, by [section 21](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312457) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6607546"></a>
 
@@ -232,10 +249,16 @@ If powers are available under this Act to a Minister or a chief executive,—
 - (g) the effect of Plans, which includes—
   - (i) requiring persons exercising powers or performing functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) not to act inconsistently with a Plan in relation to certain matters under that Act (*see* [section 60](#DLM6579290)); and
   - (ii) requiring councils to amend RMA documents if a Plan requires it (*see* [section 61](#DLM6579291)):
-- (h) further provisions concerning Plans, their effect, and their status (*see* [sections 62 to 64](#DLM6579292)):
-- (i) the Minister’s power to suspend, amend, or revoke all or part of an RMA document or other plan, strategy, or policy (*see* [sections 65 to 73](#DLM6583402)).
+- (h) further provisions concerning Plans, their effect, and their status (*see* [sections 62 to 64](#DLM6579292)).
+- (i) *\[Repealed\]*
 
 (2) This section is only a guide to the general scheme and effect of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(i): repealed, on 30 June 2020, by [section 5](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312440) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6743916"></a>
 
@@ -249,8 +272,8 @@ In this subpart,—
 
 - (a) the development of a Regeneration Plan:
 - (b) the amendment of a Recovery Plan or Regeneration Plan:
-- (c) the revocation of all or part of a Recovery Plan or Regeneration Plan:
-- (d) the exercise of the power in [section 71](#DLM6579297)
+- (c) the revocation of all or part of a Recovery Plan or Regeneration Plan
+- (d) *\[Repealed\]*
 
 **publicly available** means available on an Internet site to which the public has free access
 
@@ -259,6 +282,12 @@ In this subpart,—
 - (a) in the *Gazette*; and
 - (b) in 1 or more newspapers circulating in greater Christchurch; and
 - (c) on an Internet site to which the public has free access.
+
+<details><summary>Amendment history</summary>
+
+- Section 13 **proponent** paragraph (d): repealed, on 30 June 2020, by [section 6](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312441) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6800104"></a>
 
@@ -272,19 +301,27 @@ In this subpart,—
 
 (2) Subsection (1) is subject to subsections (3) to (6).
 
-(3) Regenerate Christchurch may not be a proponent in relation to a Plan or the exercise of the power in [section 71](#DLM6579297) unless the Plan or the exercise of the power relates to an area of Christchurch district.
+(3) Regenerate Christchurch may not be a proponent in relation to a Plan unless the Plan relates to an area of Christchurch district.
 
-(4) Only Regenerate Christchurch may be the proponent in relation to a Plan or the exercise of the power in [section 71](#DLM6579297) that—
+(4) Only Regenerate Christchurch may be the proponent in relation to a Plan that—
 
 - (a) relates to an area that includes any of the Christchurch residential red zone; and
 - (b) does not relate to any area outside Christchurch district.
 
-(5) A territorial authority may not be a proponent in relation to a Plan or an exercise of the power in [section 71](#DLM6579297) that relates to more than 1 district unless the territorial authority does so jointly with every other territorial authority to whose district the Plan or the exercise of power relates.
+(5) A territorial authority may not be a proponent in relation to a Plan that relates to more than 1 district unless the territorial authority does so jointly with every other territorial authority to whose district the Plan relates.
 
 (6) If subsection (5) applies,—
 
 - (a) every reference to a proponent in this subpart must be read as a reference to the joint proponents (and the provisions of this subpart apply accordingly, with any necessary modifications); and
 - (b) the joint proponents must agree before taking any step that a proponent may or must take under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 30 June 2020, by [section 7(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312442) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(4): amended, on 30 June 2020, by [section 7(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312442) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(5): replaced, on 30 June 2020, by [section 7(3)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312442) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6800105"></a>
 
@@ -1071,137 +1108,119 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 
 ### Suspension, amendment, or revocation of RMA document, council plan, etc
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
 <a id="DLM6583402"></a>
 
 #### 65 Proposal for exercise of power in section 71
 
-(1) A proponent who proposes the exercise of the power to suspend, amend, or revoke an RMA document, council plan, or other document in section [71](#DLM6579297) must prepare a concise draft proposal that complies with subsection (2).
+<details><summary>Amendment history</summary>
 
-(2) The draft proposal must contain the following:
+- Section 65: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-- (a) an explanation of what the exercise of the power is intended to achieve; and
-- (b) a description of which instrument the exercise of the power will apply to, and for how long; and
-- (c) an explanation of how the proponent expects the exercise of the power to meet 1 or more of the purposes of this Act; and
-- (d) an explanation of why the proponent considers the exercise of the power is necessary and preferable to any alternatives to the exercise of the power; and
-- (e) a draft of the notice that would be published under [section 68](#DLM6583405) if the proposal were approved; and
-- (f) a draft of the notice that would be published under [section 71](#DLM6579297) if the power were exercised.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6583403"></a>
 
 #### 66 Proponent must seek views and finalise proposal
 
-(1) The proponent must seek the views of each of the following parties that is not the proponent:
+<details><summary>Amendment history</summary>
 
-- (a) the strategic partners:
-- (b) Regenerate Christchurch:
-- (c) the chief executive.
+- Section 66: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-(2) The proponent must—
+</details>
 
-- (a) finalise the proposal, making any modifications that the proponent thinks appropriate; and
-- (b) submit the proposal to the Minister for approval, together with a concise statement recording the views provided under subsection (1).
-
-(3) Subsection (4) applies if—
-
-- (a) the proposal relates to an RMA document, council plan, or other document as it applies in an area of Christchurch district (and not to any area outside that district); and
-- (b) Regenerate Christchurch is not the proponent.
-
-(4) If this subsection applies,—
-
-- (a) the proponent must provide the finalised proposal to Regenerate Christchurch; and
-- (b) Regenerate Christchurch must provide its views on the finalised proposal to the Minister as soon as practicable.
+*\[Repealed\]*
 
 <a id="DLM6583404"></a>
 
 #### 67 Minister may decide to proceed with proposal
 
-(1) The Minister must decide whether to proceed with a proposal that has been finalised in accordance with [section 66](#DLM6583403) no later than 30 working days after receiving the proposal.
+<details><summary>Amendment history</summary>
 
-(2) In making a decision, the Minister must—
+- Section 67: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-- (a) have particular regard to the views of the strategic partners and Regenerate Christchurch recorded in the statement provided under [section 66(2)](#DLM6583403) (and the views of Regenerate Christchurch provided under section 66(4), if applicable); and
-- (b) consider the views of the chief executive recorded in that statement.
+</details>
 
-(3) If the Minister declines the proposal, the Minister must provide reasons for his or her decision to the proponent.
+*\[Repealed\]*
 
 <a id="DLM6583405"></a>
 
 #### 68 Minister must invite public comment
 
-If the Minister decides to proceed with the proposal, the Minister must publish a notice that—
+<details><summary>Amendment history</summary>
 
-- (a) includes a summary of the matters contained in the proposal:
-- (b) advises where the full proposal can be inspected:
-- (c) invites written comments on the proposal in the manner and by the date specified in the notice.
+- Section 68: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6583406"></a>
 
 #### 69 Approval of proposal for exercise of power
 
-In considering whether to exercise the power in [section 71](#DLM6579297), the Minister must—
+<details><summary>Amendment history</summary>
 
-- (a) take into account the comments provided under [section 68(c)](#DLM6583405); and
-- (b) have particular regard to any views of the strategic partners and Regenerate Christchurch that are expressed in the comments provided under [section 68(c)](#DLM6583405); and
-- (c) make a decision no later than 30 working days after the date specified in the notice published under [section 68](#DLM6583405).
+- Section 69: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6604617"></a>
 
 #### 70 Minister must provide reasons for declining proposal to exercise power
 
-If the Minister declines to exercise the power in [section 71](#DLM6579297), the Minister must provide reasons for his or her decision to the proponent.
+<details><summary>Amendment history</summary>
+
+- Section 70: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579297"></a>
 
 #### 71 Minister may suspend, amend, or revoke RMA document, council plan, etc
 
-(1) This section applies if the Minister has decided to exercise the power under this section in accordance with [section 69](#DLM6583406).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may, by notice in the *Gazette*, suspend, amend, or revoke all or part of any of the following, so far as they relate to any area within greater Christchurch:
+- Section 71: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-- (a) an RMA document:
-- (b) a plan or policy of a council under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), except a funding impact statement in an annual plan or a long-term plan:
-- (c) a regional land transport plan under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
-- (d) all or any of the following:
-  - (i) general policies approved under [section 17C](../1987/65-conservation-act-1987.md#DLM104297) of the Conservation Act 1987 and general policies approved under [section 15A](../1977/66-reserves-act-1977.md#DLM444488) of the Reserves Act 1977:
-  - (ii) conservation management strategies approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987:
-  - (iii) conservation management plans approved under [section 17G](../1987/65-conservation-act-1987.md#DLM104611) of the Conservation Act 1987, or under [section 40B](../1977/66-reserves-act-1977.md#DLM444677) of the Reserves Act 1977, or under [section 14E](../1953/31-wildlife-act-1953.md#DLM277277) of the Wildlife Act 1953:
-  - (iv) management plans approved under [section 41](../1977/66-reserves-act-1977.md#DLM444680) of the Reserves Act 1977 (with the exception of the Hagley Park Management Plan):
-  - (v) any other management plan for a reserve under any other enactment:
-- (e) a bylaw made under any Act.
+</details>
 
-(3) The Minister may, by notice in the *Gazette*,—
-
-- (a) revoke any changes or variations approved to a plan under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (but not changes or variations to the Hagley Park Management Plan under the Reserves Act 1977); or
-- (b) impose a moratorium on further changes or variations for a specified period.
-
-(4) The Minister may, by notice in the *Gazette*, vary or revoke a notice given under subsection (2) or (3).
-
-(5) No compensation is payable under this Act in respect of any action taken under this section.
-
-2011 No 12 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6743929"></a>
 
 #### 72 Contents of notice under section 71
 
-(1) A *Gazette* notice under [section 71](#DLM6579297) must specify, in respect of an exercise of the power in that section,—
+<details><summary>Amendment history</summary>
 
-- (a) the RMA document, council plan, or other document affected by the exercise of the power:
-- (b) how the exercise of the power affects the RMA document, council plan, or other document:
-- (c) the date on which the exercise of the power takes effect.
+- Section 72: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-(2) As soon as practicable after publishing a *Gazette* notice under [section 71](#DLM6579297), the Minister must publish, in 1 or more newspapers circulating in greater Christchurch and on an Internet site to which the public has free access, a notice that—
+</details>
 
-- (a) summarises the matters in subsection (1):
-- (b) specifies where the *Gazette* notice can be inspected.
-
-(3) This section applies despite [section 13](#DLM6743916).
+*\[Repealed\]*
 
 <a id="DLM6604618"></a>
 
 #### 73 Status of notice under Legislation Act 2012
 
-A *Gazette* notice given under [section 71](#DLM6579297) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 73: repealed, on 30 June 2020, by [section 8](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312443) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579298"></a>
 
@@ -1997,9 +2016,15 @@ Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84
 
 - (a) is a body corporate; and
 - (b) is accordingly a legal entity separate from its members, office holders, employees, the Crown, and Christchurch City Council; and
-- (c) continues in existence until it is disestablished on the close of 30 June 2021.
+- (c) continues in existence until it is disestablished on the close of 30 June 2020.
 
 2004 No 115 [s 15](../2004/115-crown-entities-act-2004.md#DLM329929)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(2)(c): amended, on 30 June 2020, by [section 10](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312445) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579368"></a>
 
@@ -2020,11 +2045,17 @@ Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84
 The functions of Regenerate Christchurch are—
 
 - (a) to develop visions, strategies, and Regeneration Plans to assist in achieving regeneration:
-- (b) to make recommendations and to provide advice to the Minister on the development, revocation, and amendment of Plans under [sections 28 to 39](#DLM6800107) and [49 to 59](#DLM6800121) and the exercise of powers under [section 71](#DLM6579297):
+- (b) to make recommendations and to provide advice to the Minister on the development, revocation, and amendment of Plans under [sections 28 to 39](#DLM6800107) and [49 to 59](#DLM6800121):
 - (c) to facilitate increased investment:
 - (d) to provide advice to Ōtākaro Limited, Development Christchurch Limited, and others on the regeneration outcomes being sought:
 - (e) to comment on regeneration outcomes and interventions, and the contribution of Ōtākaro Limited and Development Christchurch Limited:
 - (f) to provide independent advice on regeneration activities to Christchurch City Council and to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(b): amended, on 30 June 2020, by [section 11](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312446) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579370"></a>
 
@@ -2074,9 +2105,21 @@ Regenerate Christchurch may perform and exercise its functions and powers in rel
 
 (3) The Minister must ensure that 1 member of the board appointed by the Minister under subsection (1)(b) is a person nominated for appointment by Te Rūnanga o Ngāi Tahu.
 
-(4) An appointer may appoint a member to the board for any period of time (provided that the period ends on or before 30 June 2021).
+(4) An appointer may appoint a member to the board for any period of time (provided that the period ends on or before 30 June 2020).
+
+(4A) A board member ceases to hold office at the earlier of the following dates (despite anything to the contrary in the member's letter of appointment):
+
+- (a) the close of 30 June 2020:
+- (b) the end date of the member’s appointment specified in the member’s letter of appointment.
 
 (5) This section is subject to [Part 1](#DLM6610440) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Section 127(4): amended, on 30 June 2020, by [section 12(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312447) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 127(4A): inserted, on 30 June 2020, by [section 12(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312447) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6743933"></a>
 
@@ -2084,7 +2127,16 @@ Regenerate Christchurch may perform and exercise its functions and powers in rel
 
 (1) The Minister must appoint a member as the chairperson of the board for the period ending on the close of 30 June 2019.
 
-(2) Christchurch City Council must appoint a member as the chairperson of the board for the period beginning on 1 July 2019 and ending on the close of 30 June 2021.
+(2) Christchurch City Council must appoint a member as the chairperson of the board for the period beginning on 1 July 2019 and ending on the close of 30 June 2020.
+
+(3) The chairperson of the board ceases to hold office at the close of 30 June 2020 (despite anything to the contrary in the chairperson’s letter of appointment).
+
+<details><summary>Amendment history</summary>
+
+- Section 128(2): amended, on 30 June 2020, by [section 13(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312448) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 128(3): inserted, on 30 June 2020, by [section 13(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312448) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 ### Further provisions relating to Regenerate Christchurch
 
@@ -2230,7 +2282,7 @@ In this subpart,—
 (3) An agreement under this section must provide that any transfer provided for in the agreement takes place—
 
 - (a) no earlier than the date on which the agreement is presented to the House of Representatives in accordance with [section 139](#DLM6616815); and
-- (b) no later than the close of 30 June 2021.
+- (b) no later than the close of 30 June 2020.
 
 (4) Any of the following may be a transferee for the purposes of subsection (1):
 
@@ -2238,6 +2290,12 @@ In this subpart,—
 - (b) a council organisation:
 - (c) Ōtākaro Limited:
 - (d) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(3)(b): amended, on 30 June 2020, by [section 14](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312449) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6616815"></a>
 
@@ -2253,11 +2311,19 @@ In this subpart,—
 
 #### 140 Residual assets and liabilities transferred to successor organisation
 
-(1) Any asset or liability that, immediately before 1 July 2021, belongs to Regenerate Christchurch (and that is not subject to an agreement under [section 138](#DLM6616814)) is, on and from 1 July 2021, an asset or a liability of the successor organisation.
+(1) Any asset or liability that, immediately before 1 July 2020, belongs to Regenerate Christchurch (and that is not subject to an agreement under [section 138](#DLM6616814)) is, on and from 1 July 2020, an asset or a liability of the successor organisation.
 
-(2) If an asset or a liability is transferred to the successor organisation under subsection (1), the successor organisation must, as soon as practicable after 1 July 2021, notify any third party of the transfer.
+(2) If an asset or a liability is transferred to the successor organisation under subsection (1), the successor organisation must, as soon as practicable after 1 July 2020, notify any third party of the transfer.
 
-(3) Any third party must, on and from 1 July 2021, deal with the successor organisation in place of Regenerate Christchurch.
+(3) Any third party must, on and from 1 July 2020, deal with the successor organisation in place of Regenerate Christchurch.
+
+<details><summary>Amendment history</summary>
+
+- Section 140(1): amended, on 30 June 2020, by [section 15](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312450) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 140(2): amended, on 30 June 2020, by [section 15](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312450) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 140(3): amended, on 30 June 2020, by [section 15](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312450) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6800134"></a>
 
@@ -2438,22 +2504,23 @@ Nothing effected or authorised by a transfer under this subpart—
 
 ### Annual review
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2020, by [section 16](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312451) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
 <a id="DLM6579361"></a>
 
 #### 150 Annual review of Act
 
-(1) The Minister must, within 12 months after the commencement of this subpart and once in every 12-month period after that, commission an annual review of the operation and effectiveness of this Act.
+<details><summary>Amendment history</summary>
 
-(2) The person or persons conducting the review must prepare for the Minister a report on the review.
+- Section 150: repealed, on 30 June 2020, by [section 16](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312451) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
-(3) The report must include—
+</details>
 
-- (a) a description of powers exercised by or on behalf of a Minister or a chief executive under this Act during the period reported on:
-- (b) any recommendations for amendments to this Act.
-
-(4) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
-
-2011 No 12 [ss 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Repeal, amendments, and revocations
 
@@ -2461,25 +2528,40 @@ Nothing effected or authorised by a transfer under this subpart—
 
 #### 151 Repeal of this Act and revocations
 
-(1) This Act, except for [section 1](#DLM6579205) and [subpart 6](#DLM6616805) of Part 2, is repealed on the close of 30 June 2021.
+(1) This Act, except for the provisions listed in subsections (2) and (3), is repealed on the close of 30 June 2021.
 
-(2) [Section 1](#DLM6579205) and [subpart 6](#DLM6616805) of Part 2 are repealed at the close of 30 June 2022.
+(2) [Subpart 6](#DLM6616805) of Part 2 is repealed on the close of 30 June 2022.
 
-(3) At the close of 30 June 2021, every Order in Council continued by [section 147](#DLM6579356) that is in force is revoked.
+(3) This section and [sections 1](#DLM6579205), [3 to 7](#DLM6579208), [8(2)](#DLM6604600), [10](#DLM6610022), [11](#DLM6579265), [75](#DLM6579306), [76](#DLM6579307), [87(3), (4), (5), and (6)](#DLM6579317), [91 to 101](#DLM6579325), [107 to 109](#DLM6579332), [118](#DLM6579345), [119](#DLM6579346), [120](#DLM6579347), and [145](#DLM6579350) and the cross-headings above [sections 91](#DLM6579325), [92](#DLM6579326), and [107](#DLM6579332) are repealed at the earlier of—
 
-2011 No 12 [s 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- (a) the close of 30 June 2023; and
+- (b) a date set by Order in Council, made by the Governor-General on the recommendation of the Minister.
+
+(4) At the close of 30 June 2021, every Order in Council continued by [section 147](#DLM6579356) that is in force is revoked.
 
 2021-07-01
 
 [Greater Christchurch Regeneration Act 2016](#DLM6579200)
 
-refer s 151(1). s 151(3) revocations are already inside the amendments to be compiled from s 147 so have not repeated the list. I checked with Michelle on this and this is fine to do this. PJ (11/4/16)
+refer s 151(1). s 151(4) revocations are already inside the amendments to be compiled from s 147 so have not repeated the list. I checked with Michelle on this and this is fine to do this. PJ (11/4/16)
 
 2022-07-01
 
 [Greater Christchurch Regeneration Act 2016](#DLM6579200)
 
 refer s 151(2)
+
+2023-07-01
+
+[Greater Christchurch Regeneration Act 2016](#DLM6579200)
+
+refer s 151(3); earlier date can be set by Order in Council
+
+<details><summary>Amendment history</summary>
+
+- Section 151: replaced, on 30 June 2020, by [section 28](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312465) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579365"></a>
 
@@ -2713,6 +2795,49 @@ For the purposes of [subpart 1](#DLM6579266) of Part 2, the Christchurch residen
 
 ![Map 2—Christchurch residential red zone](14-greater-christchurch-regeneration-act-2016/greaterchchsch4pt1g2v2.jpg)
 
+<a id="LMS370548"></a>
+
+## Schedule 3A Description of Ōtākaro Avon River Corridor
+
+[s 8](#DLM6604600)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS370545"></a>
+
+#### 1 Description of Ōtākaro Avon River Corridor
+
+For the purposes of [section 8](#DLM6604600), the Ōtākaro Avon River Corridor comprises all land that, on 1 July 2021,—
+
+- (a) is held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); or
+- (b) is owned by a council, and adjoins or is adjacent to land described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 1: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS370547"></a>
+
+#### 2 Map of Ōtākaro Avon River Corridor
+
+(1) The map in subclause (2) is indicative only, and if there is any inconsistency between the map, subclause (2), and the description in [clause 1](#LMS370545), the description in clause 1 prevails.
+
+(2) The area of the Ōtākaro Avon River Corridor is the area shaded dark grey in the following map.
+
+![Map of Otakaro Avon River Corridor](14-greater-christchurch-regeneration-act-2016/gcrsched3acl2g1v3.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 2: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
 <a id="DLM6579413"></a>
 
 ## Schedule 4 Form
@@ -2842,9 +2967,15 @@ The acts of a person as a member or as the chairperson of the board are valid ev
 
 (7) The Minister must notify the removal of the chairperson from that role in the *Gazette* as soon as practicable after giving the notice.
 
-(8) A member is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member.
+(8) A member is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason (including because of [section 127(4A)](#DLM6579375) or [128(3)](#DLM6743933)), to hold office as a member.
 
 2004 No 115 [s 37](../2004/115-crown-entities-act-2004.md#DLM329964)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5(8): amended, on 30 June 2020, by [section 17(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312452) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579381"></a>
 
@@ -3810,7 +3941,13 @@ The statement of responsibility must—
 
 (1) [Section 45J](../1989/44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989 (which relates to final annual reports of disestablished entities) applies to the final annual report of Regenerate Christchurch.
 
-(2) Despite [section 45J(3)](../1989/44-public-finance-act-1989.md#DLM162713) of that Act, the Minister of Finance must, by the close of 30 June 2021, approve the transfer of the responsibility for preparing and providing the final annual report under that section to another party.
+(2) Despite [section 45J(3)](../1989/44-public-finance-act-1989.md#DLM162713) of that Act, the Minister of Finance must, by the close of 30 June 2020, approve the transfer of the responsibility for preparing and providing the final annual report under that section to another party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 69(2): amended, on 30 June 2020, by [section 17(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312452) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 ### Other financial provisions
 
@@ -4233,6 +4370,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429) (2020 No 27)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
