@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 30 June 2020
 
 **Assent:** 17 August 1993
 
@@ -204,6 +204,8 @@ This Act may be cited as the Electoral Act 1993.
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
+**prison manager** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
+
 **public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM310302), [210](#DLM310304), [210C](#DLM1868348), [214C](#DLM310356), and [214F](#DLM310369), the period—
 
 - (a) beginning 3 working days after the date of receipt by the Electoral Commission of the duly completed return; and
@@ -334,6 +336,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **polling place official**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 3(1) **prison manager**: inserted, on 30 June 2020, by [section 4](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314860) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 3(1) **public inspection period**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **public inspection period**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **public inspection period**: amended, on 1 January 2011, by [section 4(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -3134,8 +3137,13 @@ Except as provided in [sections 76 to 78](#DLM308829),—
   - (ii) the person has been found by a court, on conviction of any offence, to be mentally impaired, and is detained under an order made under [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, and has been so detained for a period exceeding 3 years:
   - (iii) the person is subject to, and has for a period exceeding 3 years been subject to, a compulsory treatment order made following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or a compulsory care order made following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
   - (iv) the person is detained under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, and is a person to whom paragraph (d) would otherwise apply:
-- (d) a person who is detained in a prison pursuant to a sentence of imprisonment imposed after the commencement of the [Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700):
+- (d) a person who is detained in prison under—
+  - (i) a sentence of imprisonment for life; or
+  - (ii) a sentence of preventive detention; or
+  - (iii) a sentence of imprisonment for a term of 3 years or more:
 - (e) a person whose name is on the Corrupt Practices List made out for any district.
+
+(1A) For the purposes of subsection (1)(d)(iii) and [sections 86A](#LMS370163) and [86B](#LMS370170), 2 or more sentences of imprisonment for a fixed term that are at any time directed to be served cumulatively are to be treated as a single sentence of imprisonment for a term equal to the sum of the term of imprisonment of each sentence.
 
 (2) The Registrar of the court in which a compulsory treatment order or any order under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is made or in which any person is convicted of a corrupt practice must, not later than the fifth day of the month following the date of the order or conviction, forward to the Electoral Commission a certificate showing—
 
@@ -3157,7 +3165,8 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 <details><summary>Amendment history</summary>
 
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 80(1)(d): substituted, on 16 December 2010, by [section 4](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240201) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
+- Section 80(1)(d): replaced, on 30 June 2020, by [section 5(1)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 80(1A): inserted, on 30 June 2020, by [section 5(2)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 80(2): replaced, on 21 March 2017, by [section 21](../2017/9-electoral-amendment-act-2017.md#DLM6963380) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 80(3)(a)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Section 80(3)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -3166,32 +3175,16 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 <a id="DLM308846"></a>
 
-#### 81 Detention in prison pursuant to sentence of imprisonment
+#### 81 Prison manager to forward to Electoral Commission details of prisoners disqualified for registration
 
-(1) Where a person who has been sentenced to imprisonment is received into a prison in which that person is to serve the whole or part of the sentence, the prison manager of that prison shall, not later than the seventh day after the day on which the prisoner is received into the prison, forward to the Electoral Commission a notice—
+Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839) is received into a prison to serve the whole or part of their sentence, the prison manager must forward to the Electoral Commission a notice stating—
 
-- (a) showing the name, previous residential address, and date of birth of that person; and
-- (b) showing the name and address of the prison.
-- (c) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) In subsection (1), **prison manager** has the meaning given to it by [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
-
-1956 No 107 s 42A; 1990 No 1 s 10
+- (a) the name, previous residential address, and date of birth of the person; and
+- (b) the name and address of the prison.
 
 <details><summary>Amendment history</summary>
 
-- Section 81 heading: amended, on 16 December 2010, by [section 5(1)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
-- Section 81 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 81(1): amended, on 1 July 2012, by [section 52(16)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 81(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 81(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 81(1)(b): amended, on 16 December 2010, by [section 5(2)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
-- Section 81(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 81(1)(c): repealed, on 16 December 2010, by [section 5(3)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
-- Section 81(2): repealed, on 21 March 2017, by [section 22](../2017/9-electoral-amendment-act-2017.md#DLM6963381) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 81(3): added, on 16 December 2010, by [section 5(4)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
+- Section 81: replaced, on 30 June 2020, by [section 6](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314863) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 
 </details>
 
@@ -3372,6 +3365,99 @@ A person who has a physical or mental impairment may apply for registration as a
 <details><summary>Amendment history</summary>
 
 - Section 86: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="LMS370163"></a>
+
+#### 86A Registration of prisoners serving sentence of imprisonment of less than 3 years
+
+(1) This section applies when—
+
+- (a) a prisoner who is 18 years or older is received into a prison to serve a sentence of imprisonment; or
+- (b) a prisoner turns 18 years while serving a sentence of imprisonment.
+
+(2) If this section applies, the prison manager must, as soon as is reasonably practicable,—
+
+- (a) advise the prisoner that if they are a New Zealand citizen or a permanent resident of New Zealand (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year they are qualified to be registered as an elector of an electoral district, and are required by [section 82](#DLM308853) to apply to the Electoral Commission for registration; and
+- (b) ask the prisoner whether they want their enrolment details sent to the Electoral Commission to facilitate their registration as an elector.
+
+(3) If the prisoner wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, [section 86B](#LMS370170) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370170"></a>
+
+#### 86B Prison manager to collect and send enrolment information to Electoral Commission
+
+(1) If a prisoner referred to in [section 86A](#LMS370163) wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following information for that purpose:
+
+- (a) the prisoner’s details specified in [section 83(2)(a), (b), (c), (d), (g), and (h)](#DLM308855); and
+- (b) if the prisoner is of Maori descent and at the time of providing their enrolment details is, in accordance with [section 76(2)](#DLM308829), eligible to exercise the option referred to in section 76(1), whether the prisoner’s preference is to be enrolled on the Maori electoral roll or General electoral roll.
+
+(2) The prison manager must collect the enrolment information provided by a prisoner and send that information to the Electoral Commission as soon as is reasonably practicable after collecting the information.
+
+(3) If a prisoner wishes to apply for a direction under [section 115](#DLM309404) (unpublished names), the prison manager must—
+
+- (a) assist the prisoner to prepare an application accompanied by supporting information; and
+- (b) send the application and supporting information to the Electoral Commission with the prisoner’s enrolment information.
+
+(4) A prison manager may not use or disclose the information collected from a prisoner other than in accordance with subsection (2) or (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370171"></a>
+
+#### 86C Enrolment information received from prison manager treated as application for registration
+
+(1) The Electoral Commission must, for the purposes of this Act, treat—
+
+- (a) the receipt of a person’s details referred to in [section 86B(1)(a)](#LMS370170) as an application by the person to register as an elector of an electoral district; and
+- (b) the receipt of a person’s preference referred to in [section 86B(1)(b)](#LMS370170) to be enrolled on the Maori electoral roll as a request by the person to be registered as an elector of a Maori electoral district.
+
+(2) This section overrides [section 83(1) to (4)](#DLM308855).
+
+<details><summary>Amendment history</summary>
+
+- Section 86C: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370173"></a>
+
+#### 86D Delegation of prison manager’s functions under sections 86A and 86B
+
+(1) A prison manager may delegate to 1 or more prison officers the prison manager’s functions under [sections 86A](#LMS370163) and [86B](#LMS370170).
+
+(2) Subject to any directions or conditions imposed by the prison manager, a prison officer to whom the prison manager’s functions are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the prison officer directly by [sections 86A](#LMS370163) and [86B](#LMS370170).
+
+(3) A delegation must be in writing and may be revoked at any time.
+
+(4) In this section, **prison officer** means an officer within the meaning of paragraph (a)(ii) of the definition of that term in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 86D: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370174"></a>
+
+#### 86E Prison manager to communicate with prisoner in way prisoner can understand
+
+When carrying out their duties under [sections 86A](#LMS370163) and [86B](#LMS370170), a prison manager must communicate with a prisoner in a way that the prisoner can reasonably be expected to understand.
+
+<details><summary>Amendment history</summary>
+
+- Section 86E: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 
 </details>
 
@@ -4138,8 +4224,8 @@ the Electoral Commission must refer the objection to the District Court, and mus
 - (d) the name of every person who, as a result of an inquiry made at that person’s address on the roll, the Electoral Commission has reason to believe has ceased for 1 month or upwards to reside in the district:
 - (e) the name of every person whose name is entered on the Corrupt Practices List made out for any district:
 - (f) the name of every person whose disqualification under [section 80](#DLM308839)—
-  - (i) is duly certified to the Electoral Commission; or
-  - (ii) is duly notified to the Electoral Commission under [section 81](#DLM308846):
+  - (i) is duly certified to the Electoral Commission:
+  - (ii) *\[Repealed\]*
 - (g) the name of every person who, being a Maori,—
   - (i) has indicated his or her choice, pursuant to [section 78](#DLM308834), to be registered as an elector for a different type of electoral district; or
   - (ii) is registered in contravention of [section 79](#DLM308838):
@@ -4183,7 +4269,7 @@ may place the name of that person on the roll at any time or restore the name of
 - Section 98(1)(d): substituted, on 18 March 2002, by [section 31(3)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 98(1)(d): amended, on 21 March 2017, by [section 43(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(1)(f)(i): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 98(1)(f)(ii): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 98(1)(f)(ii): repealed, on 30 June 2020, by [section 8](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS362304) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 98(2): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(3): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(4): replaced, on 21 March 2017, by [section 43(6)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -13717,6 +13803,47 @@ An applicant who gives notice under [section 89C(2)](#DLM6011662) before the com
 
 </details>
 
+<a id="LMS370195"></a>
+
+## Part 2 Provisions relating to Electoral (Registration of Sentenced Prisoners) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 30 June 2020, by [section 9](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314880) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370193"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**Act** means the [Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848)
+
+**specified prisoner** means a prisoner who—
+
+- (a) is received into a prison before the commencement of the Act to serve a sentence of imprisonment; and
+- (b) is not, after the commencement of the Act, disqualified under [section 80(1)(d)](#DLM308839) for registration as an elector.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 30 June 2020, by [section 9](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314880) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
+<a id="LMS370194"></a>
+
+#### 4 Prison manager to assist specified prisoners to register as electors
+
+A prison manager must, as soon as is reasonably practicable after the commencement of the Act, comply with [sections 86A](#LMS370163) and [86B](#LMS370170) in respect of a specified prisoner as if the specified prisoner were a prisoner referred to in section 86A being received into the prison.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 30 June 2020, by [section 9](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314880) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+
+</details>
+
 <a id="DLM310834"></a>
 
 ## Schedule 1 Provisions relating to Electoral Commission
@@ -14942,6 +15069,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848) (2020 No 26)
+
 Electoral Amendment Act 2020 (2020 No 2): [Part 1](../2020/2-electoral-amendment-act-2020.md#LMS234393)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
@@ -14996,8 +15125,6 @@ Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan
 
 [Electoral (Finance Reform and Advance Voting) Amendment Act 2010](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926303) (2010 No 137)
 
-[Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700) (2010 No 128)
-
 [Electoral Amendment Act 2010](../2010/63-electoral-amendment-act-2010.md#DLM3041900) (2010 No 63)
 
 [Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700) (2010 No 26)
@@ -15026,7 +15153,7 @@ Civil Union Act 2004 (2004 No 102): [section 46](../2004/102-civil-union-act-200
 
 [Electoral Amendment Act 2004](../2004/99-electoral-amendment-act-2004.md#DLM322658) (2004 No 99)
 
-Corrections Act 2004 (2004 No 50): section 206
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
 Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
 
@@ -15041,8 +15168,6 @@ New Zealand Trade and Enterprise Act 2003 (2003 No 27): [section 84](../2003/27-
 Local Electoral Amendment Act 2002 (2002 No 85): [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939)
 
 Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [sections 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442), [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
-
-Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
 
 [Electoral Amendment Act 2002](../2002/1-electoral-amendment-act-2002.md#DLM128673) (2002 No 1)
 
