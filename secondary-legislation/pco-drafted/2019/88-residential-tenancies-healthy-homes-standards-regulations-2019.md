@@ -10,7 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2019-05-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Housing and Urban Development.
 
 These regulations are made under [section 138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) on the advice and with the consent of the Executive Council.
 
@@ -1072,12 +1080,18 @@ In this Part,—
 
 #### 11 Application dates for information requirements
 
-(1) [Subpart 1](#LMS147166) of Part 3 applies to a tenancy agreement or renewal that is made and signed by the landlord on or after 1 July 2020 (even if that is before the tenancy’s HH start day).
+(1) [Subpart 1](#LMS147166) of Part 3 applies to a tenancy agreement or renewal that is made and signed by the landlord on or after 1 December 2020 (even if that is before the tenancy’s HH start day).
 
 (2) However, that subpart does not apply to a tenancy agreement or renewal if—
 
 - (a) the tenancy is a fixed-term tenancy; and
 - (b) the end of the term is before the tenancy’s HH start day.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(1): amended, on 30 June 2020, by [regulation 4](../2020/101-residential-tenancies-healthy-homes-standards-amendment-regulations-2020.md#LMS350755) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2020 (LI 2020/101).
+
+</details>
 
 <a id="LMS182983"></a>
 
@@ -1333,106 +1347,24 @@ The assumed external temperature for residential premises is the temperature set
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS147053"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) (the **Act**) as a consequence of its amendment by the [Healthy Homes Guarantee Act 2017](../../../act/public/2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700). The substantive part of those amendments will take effect on 1 July 2019.
-
-The Act will then require the landlord under a residential tenancy to comply with healthy homes standards prescribed by regulations. These regulations prescribe those standards.
-
-### Commencement and compliance dates
-
-These regulation come into force on 1 July 2019, but there is a transitional period before landlords have to comply with the standards. Compliance is being phased in for different types of tenancies, starting with boarding house tenancies on 1 July 2021, and with all tenancies being covered by 1 July 2024. The relevant dates (the **HH start days**) are set out in *[clause 2](#LMS147100) of Schedule 1*.
-
-### Healthy homes standards
-
-The starting point for the healthy homes standards is *[regulation 6](#LMS147214)*. It requires a landlord to ensure that—
-
-- the premises (or, in some cases, the building that the premises are part of) meet the standards set out in *[subparts 2 to 6](#LMS147223) of Part 2*; and
-- anything installed or provided at the premises for the purpose of complying with the standards is fit for purpose and is maintained in good working order (or, if it cannot be maintained, is replaced).
-
-The standards in *[subparts 2 to 6](#LMS147223)* that the premises (or building) must comply with relate to heating, insulation, ventilation, draughts, and moisture and drainage.
-
-**Heating standard**
-
-The main living room must have 1 or more qualifying heaters with a total heating capacity of at least the required heating capacity for the living room (as determined in accordance with *[Schedule 2](#LMS160629)*). The formulas for determining the required heating capacity are designed so that the standard will require heaters that will be capable of maintaining the living room temperature at 18°C.
-
-Qualifying heaters are prescribed in order to exclude various types of heaters that are dangerous, unhealthy, inefficient, or unreasonably expensive for tenants to operate.
-
-There are exemptions for certain certified passive buildings (because they are designed to remain warm without heating) and if it is not reasonably practicable to install complying heating.
-
-**Insulation standard**
-
-Ceilings and suspended floors of domestic living spaces must be insulated with qualifying insulation unless there is another domestic living space immediately above the ceiling or below the floor, or it is not reasonably practicable to install insulation.
-
-To be qualifying, insulation must have the requisite R-value (which is a measure of its thermal resistance), have been installed in accordance with the applicable New Zealand Standard, and be in reasonable condition.
-
-The insulation standard is very similar to the general rules applying under the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200), but *see below* about the transitional provisions.
-
-**Ventilation standard**
-
-A habitable space must have an openable window or external door. Habitable spaces include the living room, lounge, dining room, kitchen, and bedrooms, but not the bathroom, laundry, or hallways. Rooms that were lawfully constructed without openable windows or doors are exempt.
-
-A kitchen or bathroom must have an extractor fan of the prescribed size or capacity. There is an exemption if the room was lawfully constructed without an extractor fan and it is not reasonably practicable to install one.
-
-**Draught stopping standard**
-
-Any open fireplace must be closed off or have its chimney blocked to prevent draughts. However, if the tenant requests (in writing) that the fireplace be available for use, the landlord may leave the fireplace open (but is not required to do so).
-
-The premises must be free from unreasonable gaps and holes that allow draughts into or out of the premises.
-
-**Moisture ingress and drainage standard**
-
-The premises (or, if the premises are part only of a building, the building) must have a drainage system that efficiently drains storm water, surface water, and ground water to an appropriate outfall. The drainage system must include appropriate gutters, downpipes, and drains for the removal of water from the roof.
-
-If the premises (or building) have a suspended floor and the subfloor space is enclosed, it must have a ground moisture barrier, unless it is not reasonably practicable to install one.
-
-**Exemptions**
-
-For all of the exemptions that depend on it being not reasonably practicable to install something, *[regulation 4](#LMS173470)* provides a definition of that term.
-
-There are also some general exemptions applicable to all the standards. *[Regulation 30](#LMS148321)* provides a complete exemption from *[regulation 6](#LMS147214)* if the tenant is the immediate past owner of the premises. *[Regulation 31](#LMS148303)* also provides a complete exemption in certain circumstances if the premises are due to be demolished or substantially rebuilt. These exemptions only apply for 12 months.
-
-If the premises are part only of a building and the landlord does not own the whole building, this may impede the landlord’s ability to comply with the healthy homes standards. *[Regulation 32](#LMS154212)* modifies *[regulation 6](#LMS147214)* in those circumstances to require the landlord to take all reasonable steps to ensure the standards are complied with to the greatest extent reasonably practicable.
-
-**Transitional modifications for things installed before 1 July 2019**
-
-As part of the transitional arrangements, *[clauses 4 to 9](#LMS178109) of Schedule 1* modify the standards in various cases where things, such as heaters or insulation, were installed before 1 July 2019. Note that even if one of these modifications applies, *[regulation 6(2)(d)](#LMS147214)* still requires the landlord to maintain and, if necessary, replace the thing; and if the thing is replaced, the transitional provision will cease to apply.
-
-### Information in tenancy agreements or renewal
-
-From 1 July 2019, [section 13A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95024) of the Act will require a tenancy agreement or renewal to include a statement about compliance with the healthy homes standards, which must include any prescribed information. *[Regulations 33 to 39](#LMS147179)* set out the information that must be included.
-
-These provisions apply to a tenancy agreement or renewal that is made and signed by the landlord on or after 1 July 2020 (even if that is before the tenancy’s HH start day). But they do not apply to a fixed-term tenancy that will expire before the HH start day (*see [clause 11](#LMS182851) of Schedule 1*).
-
-If these requirements apply before a tenancy’s HH start day and the landlord does not yet comply with the healthy homes standards (because it is before the landlord is required to do so), it may not be possible for the landlord to provide some of the required information. *[Clause 12](#LMS182983) of Schedule 1* modifies the information that the landlord needs to provide in such a case.
-
-### Record keeping
-
-[Section 123A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6895256) of the Act requires a landlord under a tenancy to retain various records during, and for 12 months after the termination of, the tenancy, and to produce them on request to the chief executive. From 1 July 2019, this will include prescribed records relating to the landlord’s compliance with the healthy homes standards.
-
-*[Regulation 40](#LMS147180)* sets out the records that a landlord must retain in relation to a tenancy. It applies to all tenancies on and after 1 July 2019, but only in relation to compliance with healthy homes standards that apply, or will apply, during that tenancy (*see [clause 13](#LMS183727) of Schedule 1*).
-
-### Transitional insulation regulations
-
-The [Healthy Homes Guarantee Act 2017](../../../act/public/2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700) will repeal former [section 138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the Act. This was the section under which the insulation provisions of the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200) (the **2016 insulation regulations**) were made. In accordance with [clause 13](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM7510405) of Schedule 1AA of the Act, *[clause 3](#LMS168711) of Schedule 1* of these regulations continues the 2016 insulation regulations as if they were healthy homes standards with effect from 1 July 2019.
-
-The continued 2016 insulation regulations are then amended by *[Part 4](#LMS168787)* of these regulations. *New regulation 10A* provides for the phasing out of the 2016 insulation regulations on the same dates as the healthy homes standards are phased in. The healthy homes standards will be fully in operation by 1 July 2024, so from that date the 2016 insulation regulations will be redundant as there will be no tenancies left to which they apply. Therefore, *new subpart 4* is inserted, which will, on 2 July 2024, amend the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200) to delete all the provisions relating to insulation, and change their title to the Residential Tenancies (Smoke Alarms) Regulations 2016.
-
-**Regulatory impact assessment**
-
-The Ministry of Housing and Urban Development produced a regulatory impact assessment on 7 December 2018 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.hud.govt.nz/assets/Residential-Housing/Healthy-Rental-Homes/Healthy-Homes-Standards/February-2019/Regulatory-Impact-Statement-Healthy-homes-standards-7-December-2018.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 May 2019.
 
-These regulations are administered by the Ministry of Housing and Urban Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2020](../2020/101-residential-tenancies-healthy-homes-standards-amendment-regulations-2020.md#LMS350748) (LI 2020/101)
