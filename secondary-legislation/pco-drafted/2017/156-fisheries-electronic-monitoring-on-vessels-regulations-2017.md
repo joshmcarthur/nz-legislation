@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 30 June 2020
 
 Patsy Reddy, Governor-General
 
@@ -502,7 +502,7 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 | --- | --- | --- | --- | --- |
 | 1 November 2019 | West Coast North Island | Trawling | ≤29 m | 1 October 2017 to 30 September 2018 |
 |  | Set netting | ≥8 m |  |  |
-| On and from 1 July 2020, all vessels used for fishing in any area using any fishing method must comply with these regulations. |  |  |  |  |
+| On and from 1 October 2021, all vessels used for fishing in any area using any fishing method must comply with these regulations. |  |  |  |  |
 
 (2) In this clause,—
 
@@ -544,6 +544,12 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 - (26) then proceeding in a straight line to a point on the northern entrance of Herekino Harbour (at 35°17.524′S and 173°09.685′E); and
 - (27) then following a line in a generally northerly direction by the mean high-water mark to the starting point at Tauroa Point (at 35°10.000′S and 173°04.000′E).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(1): amended, on 30 June 2020, by [regulation 4](../2020/103-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2020.md#LMS343569) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2020 (LI 2020/103).
+
+</details>
+
 <a id="LMS237960"></a>
 
 #### 2 Temporary exemption for fishing trip underway when these regulations start to apply
@@ -575,5 +581,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2020](../2020/103-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2020.md#LMS343562) (LI 2020/103)
 
 [Fisheries (Electronic Monitoring on Vessels) Amendment Regulations (No 2) 2019](../2019/152-fisheries-electronic-monitoring-on-vessels-amendment-regulations-no-2-2019.md#LMS211087) (LI 2019/152)
