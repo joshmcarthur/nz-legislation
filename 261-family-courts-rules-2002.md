@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2020
+**Version as at:** 1 July 2020
 
 **Former title:** Family Courts Rules 2002
 
@@ -1943,7 +1943,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A party need not have a lawyer to act for the party in proceedings.
 
-(1A) A lawyer may act for any party to proceedings under any Act, but in proceedings to which [Part 5A](#DLM6024533) applies, a lawyer may act only as provided in [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004.
+(1A) However, a party may engage a lawyer to act for them in proceedings.
 
 (2) This rule is subject to enactments that permit or require the court or a Registrar to appoint a lawyer for a party, for example,—
 
@@ -1955,7 +1955,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 80(1A): inserted, on 31 March 2014, by [rule 20](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884230) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 80(1A): replaced, on 1 July 2020, by [rule 4](../2020/135-family-court-amendment-rules-2020.md#LMS358592) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 80(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 80(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 80(2)(b): replaced, on 1 July 2019, by [rule 20](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193989) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -2021,13 +2021,13 @@ SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (d) the party is a department (as defined in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) and the lawyer is employed by that party as its Office Solicitor or principal legal adviser or as a lawyer under the control and direction of its Office Solicitor or principal legal adviser, or is a lawyer of the kind described in paragraph (a) or paragraph (b); or
 - (e) the party is Public Trust and the lawyer is employed by that party as its office solicitor (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001), or is a lawyer of the kind described in paragraph (a) or paragraph (b).
 
-(2) To avoid doubt, in proceedings to which [Part 5A](#DLM6024533) applies, a lawyer may file a document on behalf of a party only if permitted by [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004 to act for the party.
+(2) *\[Revoked\]*
 
 SR 1992/109 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 83(2): inserted, on 31 March 2014, by [rule 21](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 83(2): revoked, on 1 July 2020, by [rule 5](../2020/135-family-court-amendment-rules-2020.md#LMS358593) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -2076,13 +2076,13 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 87 Change of representation
 
-(1) Except in proceedings to which [Part 5A](#DLM6024533) applies, a party must file and serve on every other party to the proceedings a notice of change of representation if—
+(1) A party must file and serve on every other party to the proceedings a notice of change of representation if—
 
 - (a) the party has acted in person and appoints a lawyer to act for that party; or
 - (b) the party wishes to change that party's lawyer; or
 - (c) the party for whom a lawyer has acted wishes to act in person.
 
-(1A) In proceedings to which [Part 5A](#DLM6024533) applies, if a lawyer starts to act for a party, or ceases to act for a party, solely as a result of the operation of [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, the lawyer must notify a Registrar of the change by notice in writing.
+(1A) *\[Revoked\]*
 
 (2) If the party's address for service after the change of representation will be different from that which applied before the change, the party must also serve a copy of the notice at the address that was, immediately before the change, the party's address for service.
 
@@ -2100,9 +2100,9 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 <details><summary>Amendment history</summary>
 
+- Rule 87(1): amended, on 1 July 2020, by [rule 6(1)](../2020/135-family-court-amendment-rules-2020.md#LMS358594) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 87(1): amended, on 31 March 2014, by [rule 22(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 87(1A): inserted, on 31 March 2014, by [rule 22(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 87(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 87(1A): revoked, on 1 July 2020, by [rule 6(2)](../2020/135-family-court-amendment-rules-2020.md#LMS358594) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 87(3)(b): amended, on 1 September 2017, by [rule 5](../2017/189-family-court-amendment-rules-2017.md#DLM7377209) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -2115,7 +2115,7 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 - (a) the party engages a new lawyer to act for the party under [rule 87](#DLM144780); or
 - (b) the party decides to act in person under [rule 87](#DLM144780); or
-- (ba) in the case of proceedings to which [Part 5A](#DLM6024533) applies, the lawyer ceases, in accordance with [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, to act for the party; or
+- (ba) *\[Revoked\]*
 - (c) the court, by an order made on an interlocutory application for the purpose by the lawyer, declares that the lawyer is no longer acting for the party.
 
 (2) An application under subclause (1)(c) must—
@@ -2134,7 +2134,7 @@ SR 1992/109 [r 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 88(1)(ba): inserted, on 31 March 2014, by [rule 23](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884233) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 88(1)(ba): revoked, on 1 July 2020, by [rule 7](../2020/135-family-court-amendment-rules-2020.md#LMS358595) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 88(1)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -9476,7 +9476,7 @@ In this Part, unless the context otherwise requires,—
 (3) Proceedings are dealt with on the following tracks, in accordance with [rules 416P](#DLM6024575) to [416V](#DLM6024583):
 
 - (a) standard track—for all proceedings other than those on the simple track or the without notice track (*see* [rule 416S](#DLM6024579)):
-- (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or directed by a Judge to proceed as if the proceedings were commenced by an application made without notice (*see* [section 7A(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act) or on an interim order or orders made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018 and required to be dealt with as if the proceedings were commenced by an application made without notice (*see* [rule 316B](#LMS228222)):
+- (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or on an interim order or orders made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018 and required to be dealt with as if the proceedings were commenced by an application made without notice (*see* [rule 316B](#LMS228222)):
 - (c) simple track—for uncontested proceedings (ie, for proceedings commenced by an application for a consent order and proceedings in which no notice of response is filed) (*see* [rule 416V](#DLM6024583)).
 
 (4) There are 5 kinds of conferences. Except as provided in [rule 416U(2)](#DLM6024582) (which is subject to rule 416U(6)), none of the conferences are mandatory. No more than 1 of each kind of conference should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
@@ -9501,6 +9501,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416C(3)(b): amended, on 1 July 2020, by [rule 8](../2020/135-family-court-amendment-rules-2020.md#LMS358596) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 416C(3)(b): amended, on 1 July 2019, by [rule 38](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194053) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416C(4): replaced, on 5 June 2020, by [rule 11](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349063) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 - Rule 416C(5): replaced, on 1 September 2017, by [rule 24](../2017/189-family-court-amendment-rules-2017.md#DLM7377233) of the Family Court Amendment Rules 2017 (LI 2017/189).
@@ -9575,7 +9576,7 @@ In this Part, unless the context otherwise requires,—
 - (a) applications on notice, which include applications for consent orders; and
 - (b) applications without notice.
 
-(3) Under [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act, the extent to which a lawyer can act for a party is affected by whether an application is made with or without notice.
+(3) *\[Revoked\]*
 
 (4) Every application must be accompanied by—
 
@@ -9599,6 +9600,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416F: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416F(3): revoked, on 1 July 2020, by [rule 9](../2020/135-family-court-amendment-rules-2020.md#LMS358597) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -10053,7 +10055,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (2) When a Judge directs that a conference be held, the Judge may give the direction on such terms as the Judge thinks fit, and [rule 175B(1) and (2)](#DLM2524738) (about a Registrar giving notice of a conference) applies as if the conference were a judicial conference.
 
-(3) Parties must attend a conference if directed to do so by a Judge and, if permitted under [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act, parties' lawyers may also attend.
+(3) Parties must attend a conference if directed to do so by a Judge and parties’ lawyers may also attend.
 
 (4) Every conference under this Part must be presided over by a Judge.
 
@@ -10068,6 +10070,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 <details><summary>Amendment history</summary>
 
 - Rule 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416W(3): replaced, on 1 July 2020, by [rule 10](../2020/135-family-court-amendment-rules-2020.md#LMS358598) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 416W(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -10229,11 +10232,12 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 (1) When a Judge directs that an application proceed to a hearing, the Judge must at the same time specify what kind of hearing must be held.
 
-(2) [Section 7A(4)(b)(iii)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act provides that a lawyer may act for any party to a proceeding commenced by an application made on notice if a Judge has directed that the application proceed to a hearing.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 416ZD: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZD(2): revoked, on 1 July 2020, by [rule 11](../2020/135-family-court-amendment-rules-2020.md#LMS358599) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -22147,7 +22151,7 @@ An application (*see* the attached copy) has been filed in this court by \[*full
     - (i) allow you to participate only on such terms as the Judge thinks fit; or
     - (ii) decline to allow you to take part.
 - (4) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
-- (5) A lawyer may prepare a notice of response for you but cannot file the notice in court. You or someone else on your behalf must do this. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer, the Ministry of Justice call centre (*see* below), or an office of the Family Court.
+- (5) A lawyer may prepare a notice of response for you and file the notice in court. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer, the Ministry of Justice call centre (*see* below), or an office of the Family Court.
 
 ###### Address for service
 
@@ -22181,6 +22185,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 1: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 1 paragraph 5: amended, on 1 July 2020, by [rule 12(1)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -22213,7 +22218,7 @@ The court may make an order if \[*set out bases for jurisdiction in respect of e
     - (i) allow you to participate only on such terms as the Judge thinks fit; or
     - (ii) decline to allow you to take part and make orders deciding the application without hearing from you.
 - (5) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
-- (6) A lawyer may prepare a notice of response for you but cannot file the notice in court. You or someone else on your behalf must do this. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer or an office of the Family Court.
+- (6) A lawyer may prepare a notice of response for you and file the notice in court. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer or an office of the Family Court.
 
 ###### Address for service
 
@@ -22241,6 +22246,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 2: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 2 paragraph 6: amended, on 1 July 2020, by [rule 12(2)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -22769,6 +22775,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Court Amendment Rules 2020](../2020/135-family-court-amendment-rules-2020.md#LMS358585) (LI 2020/135)
 
 [Family Court (Emergency) Amendment Rules 2020](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349039) (LI 2020/105)
 
