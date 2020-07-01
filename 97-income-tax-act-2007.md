@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 1 November 2007
 
@@ -80547,21 +80547,28 @@ tax credit
 
 <a id="DLM1518419"></a>
 
-#### MA 7 Meaning of full-time earner for family scheme
+#### MA 7 Meaning of full-time earner and earner for family scheme
 
-**Weekly employment**
+**Weekly employment: full-time earner**
 
 (1) In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621), a **full-time earner** means a person who, for a week,—
 
 - (a) is employed for 20 hours or more and does not have a spouse, civil union partner, or de facto partner during the week; or
 - (b) has a spouse, civil union partner, or de facto partner (the **partner**) during the week, and either the person or the partner or both of them in total are employed for 30 hours or more.
 
+**Weekly employment: earner**
+
+(1B) In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621), an **earner** means a person who, for a week—
+
+- (a) is employed during the week; or
+- (b) has a spouse, civil union partner, or de facto partner (the **partner**) during the week and the partner or both of them are employed during the week.
+
 **Modifications to weekly employment**
 
-(2) For the purposes of subsection (1),—
+(2) For the purposes of subsections (1) and (1B),—
 
 - (a) a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
-- (b) a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
+- (b) a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed as provided by subsection (1B)(a) and (b) or would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed or as having been employed for the hours referred to, as the case may be:
 - (bb) a person who has a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) and is employed at the start of the period is treated as being employed during the period for the hours for which the person would have been employed during the period but for the organ donation:
 - (c) a person is treated as employed in any week in relation to which the person receives parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 for the number of hours that the person would have worked in a week that the person normally worked in their last period of employment before that week:
 - (d) a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity. The number of hours under this paragraph are in addition to the person's own hours.
@@ -80582,9 +80589,14 @@ accident compensation earnings-related payment, civil union partner, de facto pa
 
 <details><summary>Amendment history</summary>
 
+- Section MA 7 heading: amended, on 1 July 2020, by [section 17(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MA 7(1) heading: replaced, on 1 July 2020, by [section 17(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MA 7(1): amended, on 1 July 2018, by [section 9](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512328) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MA 7(1B) heading: inserted, on 1 July 2020, by [section 17(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MA 7(1B): inserted, on 1 July 2020, by [section 17(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MA 7(2): amended, on 1 July 2020, by [section 17(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7(2)(b): replaced, on 1 July 2020, by [section 17(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327195) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MA 7(2)(bb): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section MA 7(2)(c): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -82084,14 +82096,14 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 
 <a id="DLM1518532"></a>
 
-#### MD 9 Fifth requirement: full-time earner
+#### MD 9 Fifth requirement: earner
 
-**Normally full-time earner**
+**Normally earner**
 
-(1) The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the **earner**). Also, the earner must—
+(1) The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, is normally an earner (the **earner**). Also, the earner must—
 
-- (a) derive income as set out in subsections (2) and (3) as a full-time earner or derive an amount of compensation described in subsection (4); or
-- (b) if they are a full-time earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
+- (a) derive income as set out in subsections (2) and (3) as an earner or derive an amount of compensation described in subsection (4); or
+- (b) if they are an earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
 
 **Income**
 
@@ -82129,15 +82141,20 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 
 (5) Despite subsection (1), a person also meets the fifth requirement if they are normally a full-time earner as described in subsection (1)(a) but, in a 1-week period, they do not work, or work less than, the number of hours required to be a full-time earner because of the birth of a child. However, this subsection applies only if the person is entitled to receive the parental tax credit for the child.
 
-amount, business, child, child tax credit, civil union partner, close company, contract activity or service, contract payment, de facto partner, entitlement period, full-time earner, income, income from employment, income year, in-work tax credit, major shareholder, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit
+amount, business, child, child tax credit, civil union partner, close company, contract activity or service, contract payment, de facto partner, earner, entitlement period, income, income from employment, income year, in-work tax credit, major shareholder, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit
 
 2004 No 35 s [KD 2AAA(1)(d), (5)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section MD 9 heading: amended, on 1 July 2020, by [section 19(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1) heading: replaced (with effect on 1 April 2011), on 2 November 2012, by [section 126(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1) heading: amended, on 1 July 2020, by [section 19(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 126(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1): amended, on 1 July 2020, by [section 19(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 126(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1)(a): amended, on 1 July 2020, by [section 19(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MD 9(1)(b): amended, on 1 July 2020, by [section 19(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(b): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 163](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12330) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -82150,6 +82167,8 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(4)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)(c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9 list of defined terms **close company**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 126(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9 list of defined terms **earner**: inserted, on 1 July 2020, by [section 19(6)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MD 9 list of defined terms **full-time earner**: repealed, on 1 July 2020, by [section 19(6)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9 list of defined terms **income year**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 126(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 474(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172787) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 9 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 474(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172787) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -82181,14 +82200,14 @@ amount, business, child, child tax credit, civil union partner, close company, c
   - (i) 3; and
   - (ii) the number of children for whom the person is allowed the in-work tax credit:
 - (d) **weekly periods**—
-  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is a full-time earner described in section MD 9(1)(b):
-  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is a full-time earner described in section MD 9(1)(b).
+  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b):
+  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b).
 
 **Order in Council increasing amount**
 
 (4) In subsection (3)(a) and (b), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
 
-amount, child, civil union partner, de facto partner, entitlement period, in-work tax credit, spouse
+amount, child, civil union partner, de facto partner, earner, entitlement period, in-work tax credit, spouse
 
 2004 No 35 s [KD 2AAA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -82198,10 +82217,13 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
 - Section MD 10(1): amended, on 1 April 2008, by [section 475(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)(a): amended, on 1 April 2016, by [section 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 10(3)(c)(ii): amended, on 1 April 2008, by [section 475(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)(d)(i): amended, on 1 July 2020, by [section 20(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)(d)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 127(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 10(3)(d)(ii): amended, on 1 July 2020, by [section 20(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 127(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 127(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 361(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 10 list of defined terms **earner**: inserted, on 1 July 2020, by [section 20(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 475(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 475(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -106491,6 +106513,8 @@ In this Act, unless the context requires otherwise,—
 
 **early-payment discount** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of [sections RC 37 to RC 39](#DLM1519920) (which relate to discounts of income tax)
 
+**earner** is defined in [section MA 7](#DLM1518419) (Meaning of full-time earner and earner for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
 **economic rate** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
 **education grant** is defined in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants) for the purposes of that section
@@ -111201,6 +111225,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dwelling** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dwelling** paragraph (c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(16)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **early life regime application day**: inserted, on 1 July 2010, by [section 557(46)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **earner**: inserted, on 1 July 2020, by [section 29(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **effective look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(12)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **election day worker** paragraph (a)(i): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
@@ -112057,7 +112082,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **schedular income** paragraph (b): repealed, on 1 April 2014, by [section 127(49)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **schedular income** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(191)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **schedular income** paragraph (dc): inserted, on 1 April 2020, by [section 185(21)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see section 185(33) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **schedular income** paragraph (dc): inserted, on 1 April 2020, by [section 185(21)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see [section 185(33)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (h): repealed, on 2 November 2012, by [section 154(36)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **schedular income** paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(69)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
