@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 89](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3758337) of the Road User Charges Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 89](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3758337) of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -56,7 +56,7 @@ These regulations come into force on 1 August 2012.
 
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway
 
-**B-train** has the same meaning as in Part 2 of Land Transport Rule: Vehicle Dimensions and Mass 2002
+**B-train** has the same meaning as in the VDAM Rule 2016
 
 **close**, in relation to 2 or more axles, means that the distance between the longitudinal centre lines of the axles is 2.4 metres or less
 
@@ -87,19 +87,23 @@ These regulations come into force on 1 August 2012.
 
 **permit weight** means the maximum permitted weight for a RUC vehicle or combination vehicle specified on the permit issued for the vehicle
 
-**semi-trailer** has the same meaning as in Part 2 of Land Transport Rule: Vehicle Dimensions and Mass 2002
+**semi-trailer** has the same meaning as in the VDAM Rule 2016
 
-**single large-tyred axle** has the same meaning as in Part 2 of Land Transport Rule: Vehicle Dimensions and Mass 2002
+**single large-tyred axle** has the same meaning as in the VDAM Rule 2016
 
 **spaced**, in relation to an axle, means that the longitudinal centre line of the axle is more than 2.4 metres distant from the longitudinal centre line of the nearest other axle
+
+**specialist RUC vehicle** means the vehicles listed as specialist vehicles in section 5.11(2) of the VDAM Rule 2016
 
 **towing vehicle** means a heavy RUC vehicle towing 1 or more trailers
 
 **trailer** has the same meaning as in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998
 
-**twin-tyred axle** has the same meaning as in Part 2 of Land Transport Rule: Vehicle Dimensions and Mass 2002
+**twin-tyred axle** has the same meaning as in the VDAM Rule 2016
 
 **type H vehicle** means a RUC vehicle with a type H vehicle number
+
+**VDAM Rule 2016** means the Land Transport Rule: Vehicle Dimensions and Mass 2016
 
 **veteran motor vehicle** has the same meaning as in [regulation 3](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938306) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
@@ -114,8 +118,14 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **B-train**: amended, on 1 July 2020, by [regulation 4(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 3(1) **motor caravan**: inserted, on 1 July 2014, by [regulation 4](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088250) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Regulation 3(1) **semi-trailer**: amended, on 1 July 2020, by [regulation 4(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 3(1) **single large-tyred axle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Regulation 3(1) **single large-tyred axle**: amended, on 1 July 2020, by [regulation 4(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 3(1) **specialist RUC vehicle**: inserted, on 1 July 2020, by [regulation 4(1)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 3(1) **twin-tyred axle**: amended, on 1 July 2020, by [regulation 4(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 3(1) **VDAM Rule 2016**: inserted, on 1 July 2020, by [regulation 4(1)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337128) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 3(1) **veteran motor vehicle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Regulation 3(1) **vintage motor vehicle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Regulation 3(1) **vintage powered vehicle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -128,11 +138,13 @@ These regulations come into force on 1 August 2012.
 
 #### 4 RUC vehicle types and RUC weight bands
 
-(1) For the purposes of the Act, the RUC vehicle types and RUC weight bands for a RUC vehicle (except type H vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of the Schedule.
+(1) For the purposes of the Act, the RUC vehicle types and RUC weight bands for RUC vehicles (except type H vehicles and overweight specialist RUC vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of the Schedule.
 
 (2) For the purposes of the Act, the RUC vehicle types and RUC weight bands for type H vehicles are the types and weight bands specified in [Part 2](#DLM4506419) of the Schedule.
 
-(3) However, despite subclause (2), a type H vehicle that is carrying, rather than towing, a RUC vehicle that ordinarily forms part of the relevant combination vehicle—
+(2A) For the purposes of the Act, the RUC vehicle types and RUC vehicle weight bands for overweight specialist RUC vehicles are the types and weight bands specified in [Part 3](#LMS372533) of the Schedule.
+
+(3) Despite subclause (2), a type H vehicle that is carrying, rather than towing, a RUC vehicle that ordinarily forms part of the relevant combination vehicle—
 
 - (a) remains within its type H vehicle type number description; and
 - (b) an application under [regulation 5](#DLM4506472) is not required.
@@ -144,7 +156,10 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 1 July 2020, by [regulation 5(1)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 4(2A): inserted, on 1 July 2020, by [regulation 5(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 4(3): inserted, on 1 July 2013, by [regulation 5](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178916) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Regulation 4(3): amended, on 1 July 2020, by [regulation 5(3)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 4(4): inserted, on 1 July 2013, by [regulation 5](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178916) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 
 </details>
@@ -428,9 +443,15 @@ The following information must be included on an additional licence:
 
 <a id="DLM4506417"></a>
 
-### Part 1 RUC vehicle types and RUC weight bands (except type H vehicle)
+### Part 1 RUC vehicle types and RUC weight bands (except type H vehicles and overweight specialist RUC vehicles)
 
 [r 4(1)](#DLM4506421)
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: amended, on 1 July 2020, by [regulation 6(1)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+
+</details>
 
 | **RUC vehicle type number** | **RUC weight band** | **Description of RUC vehicle** |
 | --- | --- | --- |
@@ -501,11 +522,11 @@ The following information must be included on an additional licence:
 | H01 | Overweight powered passenger service vehicle with 3 axles, with a permit weight of up to 25 tonnes |
 | *Towing vehicles part of 6 axle combinations* |  |
 | H61 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 42 000 kg |
-| H62 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 44 000 kg |
+| H62 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 42,000 kg but not more than 44,000 kg |
 | *Towing vehicles part of 7 axle combinations* |  |
 | H71 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg |
-| H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 50 000 kg |
-| H74 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 53 000 kg |
+| H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 48,000 kg but not more than 50,000 kg |
+| H74 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 50,000 kg but not more than 53,000 kg |
 | H77 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 44 000 kg but not more than 48 000 kg |
 | *Towing vehicles part of 8 axle combinations* |  |
 | H81 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg |
@@ -522,9 +543,13 @@ The following information must be included on an additional licence:
 | H94 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 50 000 kg |
 | H95 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg |
 | H96 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg |
+| H63 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 58,000 kg but not more than 62,000 kg |
 | H97 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of not more than 50 000 kg |
 | H98 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg |
 | H99 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg |
+| H72 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48,000 kg |
+| H78 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48,000 kg but not more than 50,000 kg |
+| H79 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 50,000 kg but not more than 52,000 kg |
 | H30 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 50 000 kg |
 | H31 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg |
 | H32 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg |
@@ -534,6 +559,7 @@ The following information must be included on an additional licence:
 | *Towing vehicles part of 10 axle combinations* |  |
 | H11 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg |
 | H12 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg |
+| H13 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 60,000 kg but not more than 63,000 kg |
 | H14 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg |
 | H15 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg |
 | H36 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 55 000 kg |
@@ -546,11 +572,17 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(1)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(2)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(3)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(3)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(4)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(5)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(6)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(7)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(1)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(2)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(3)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(2)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(3)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(4)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -575,6 +607,28 @@ The following information must be included on an additional licence:
 
 </details>
 
+<a id="LMS372533"></a>
+
+### Part 3 RUC vehicle types and RUC weight bands for overweight specialist RUC vehicles
+
+[r 4(2A)](#DLM4506421)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted, on 1 July 2020, by [regulation 6(8)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+
+</details>
+
+| **RUC vehicle type number** | **Description of overweight specialist RUC vehicle** |
+| --- | --- |
+| 660 | Overweight 2-axle specialist vehicle with a permit weight of not more than 16,000 kg |
+| 661 | Overweight 2-axle specialist vehicle with a permit weight of more than 16,000 kg but not more than 18,000 kg |
+| 666 | Overweight 2-axle specialist vehicle with a permit weight of more than 18,000 kg but not more than 20,000 kg |
+| 662 | Overweight 3-axle specialist vehicle (other than a passenger service vehicle) with a permit weight not more than 23,000 kg |
+| 663 | Overweight 3-axle specialist vehicle (other than a passenger service vehicle) with a permit weight of more than 23,000 kg but not more than 25,000 kg |
+| 664 | Overweight 4-axle specialist vehicle with a permit weight of not more than 27,000 kg |
+| 665 | Overweight 4-axle specialist vehicle with a permit weight of more than 27,000 kg but not more than 29,000 kg |
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -596,6 +650,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges Amendment Regulations 2020](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337113) (LI 2020/74)
 
 [Road User Charges Amendment Regulations 2015](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465774) (LI 2015/86)
 
