@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 17 October 2002
 
@@ -298,7 +298,7 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 - (c) any trial relating to the offence:
 - (d) any hearings set down for sentencing for the offence:
 - (e) any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both:
-- (f) any hearing of a question of conviction or sentence referred by the Governor-General under [section 406(a)](../1961/43-crimes-act-1961.md#DLM332183) of the Crimes Act 1961 and any hearing of an appeal against the determination of that question.
+- (f) any referral of the conviction or sentence by the Criminal Cases Review Commission under [section 17](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90638) of the Criminal Cases Review Commission Act 2019.
 
 (3) Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
@@ -311,7 +311,7 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 - Section 12(1)(ca): inserted, on 6 December 2014, by [section 8(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(1)(e): replaced, on 6 December 2014, by [section 8(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(2)(c): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
-- Section 12(2)(f): inserted, on 6 December 2014, by [section 8(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(2)(f): replaced, on 1 July 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 - Section 12(4): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
 
 </details>
@@ -1726,6 +1726,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 10](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158761)
 
