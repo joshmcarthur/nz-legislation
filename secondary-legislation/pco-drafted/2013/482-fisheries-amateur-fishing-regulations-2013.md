@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2019-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2019
+**Version as at:** 1 July 2020
 
 Jerry Mateparae, Governor-General
 
@@ -73,7 +73,16 @@ SR 1986/221 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4 Conflict between general provisions and specific provisions in these regulations
 
-If there is a conflict between the general provisions in [Part 2](#DLM3630127) and any other provisions of these regulations that apply or relate to a specific FMA (**specific provisions**), the specific provisions prevail.
+(1) If there is a conflict between the general provisions in [Part 2](#DLM3630127) and any other provisions of these regulations that apply or relate to a specific area (**specific provisions**), the specific provisions prevail.
+
+(2) This regulation is subject to [regulation 17A](#LMS372631).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 July 2020, by [regulation 4(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311472) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 4(2): inserted, on 1 July 2020, by [regulation 4(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311472) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM3630125"></a>
 
@@ -162,6 +171,26 @@ SR 1986/221 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (5) [Schedule 17](#DLM5790236) contains further area definitions for the purposes of [Part 6](#DLM5790050) (South-East FMA).
 
 (6) [Schedule 18](#DLM5790250) contains further area definitions for the purposes of [Part 7](#DLM5790082) (Southland and Sub-Antarctic FMA).
+
+<a id="LMS372568"></a>
+
+#### 7A Interpretation: quota management areas
+
+In these regulations, unless the context otherwise requires,—
+
+**CRA2** means the area defined as quota management area CRA2—Bay of Plenty in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+
+**CRA5** means the area defined as quota management area CRA5—Canterbury/Marlborough in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+
+**PAU3** means the area defined as quota management area PAU3—South-East (Kaikoura Coast) in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+
+**PAU7** means the area defined as quota management area PAU7—Challenger (Nelson/Marlborough) in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 July 2020, by [regulation 5](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311482) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM5789929"></a>
 
@@ -683,6 +712,18 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1986/221 [r 17(5)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<a id="LMS372631"></a>
+
+#### 17A Lowest daily limit for blue cod applies in event of conflict
+
+If there is a conflict between 2 or more provisions in these regulations that set a daily limit for blue cod in respect of the same area, the provision setting the lowest daily limit applies to the area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 1 July 2020, by [regulation 6](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311484) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
 <a id="DLM3630138"></a>
 
 ### Subpart 2 Minimum species length and net mesh size
@@ -724,6 +765,22 @@ SR 1986/221 [r 19(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 (4) A person who contravenes subclause (1) or (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/221 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<a id="LMS372634"></a>
+
+#### 20A Measurable state for blue cod
+
+(1) A person must not possess any blue cod in New Zealand fisheries waters unless it is in a whole or gutted state.
+
+(2) However, a person may possess blue cod in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
+
+(3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 1 July 2020, by [regulation 7](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311486) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM3630196"></a>
 
@@ -1177,6 +1234,24 @@ SR 1986/221 [r 25BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/221 [r 25C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<a id="LMS372637"></a>
+
+#### 47A Requirements for pots used for taking blue cod
+
+(1) A person must not use or have on board a fishing vessel any pot used to take blue cod unless—
+
+- (a) the pot is covered with a single layer of rigid square mesh; and
+- (b) the mesh has inside dimensions of no less than 54mm in width; and
+- (c) the pot does not have any cover, liner, or any other construction that restricts the inside dimensions of the mesh to less than 54mm.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47A: inserted, on 1 July 2020, by [regulation 8](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311488) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 ### Underwater breathing apparatus for taking paua
 
@@ -2254,21 +2329,13 @@ SR 1986/224 [r 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 99 Minimum length for blue cod in Challenger (East) area
 
-(1) A person must not—
-
-- (a) take any blue cod that is less than 33 cm in length from the Challenger (East) area; or
-- (b) possess any blue cod that is less than 33 cm in length in the Challenger (East) area.
-
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
-SR 1986/224 [r 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 99(1)(a): amended, on 20 December 2015, by [regulation 6](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645850) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 99(1)(b): amended, on 20 December 2015, by [regulation 6](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645850) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 99: revoked, on 1 July 2020, by [regulation 9](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311490) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5790033"></a>
 
@@ -2384,23 +2451,13 @@ SR 1986/224 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 107 Restriction on possessing blue cod in Challenger (East) area
 
-(1) A person must not possess any blue cod in the Challenger (East) area unless it is in a whole or gutted state.
-
-(2) However, a person may possess blue cod in that area in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
-
-(3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
-SR 1986/224 [r 2E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 107 heading: amended, on 20 December 2015, by [regulation 9(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 107(1): amended, on 20 December 2015, by [regulation 9(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 107(2): amended, on 20 December 2015, by [regulation 9(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 107(3): amended, on 20 December 2015, by [regulation 9(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 107(3): amended, on 20 December 2015, by [regulation 9(5)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 107: revoked, on 1 July 2020, by [regulation 10](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311491) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5790043"></a>
 
@@ -2675,6 +2732,31 @@ SR 1986/225 [rr 6DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<a id="LMS372645"></a>
+
+#### 122A Daily limit for blue cod in East Otago taiapure
+
+(1) A person must not, on any day,—
+
+- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the East Otago taiapure; or
+- (b) possess more than the daily limit for blue cod in the East Otago taiapure; or
+- (c) possess more than the daily limit for blue cod taken from within the East Otago taiapure.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod for the East Otago taiapure, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod for the East Otago taiapure.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 122A: inserted, on 1 July 2020, by [regulation 11](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311494) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
 ### Akaroa Harbour taiapure
 
 <a id="DLM5790068"></a>
@@ -2814,14 +2896,13 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 124 Minimum length for blue cod
 
-(1) A person must not—
+<details><summary>Amendment history</summary>
 
-- (a) take any blue cod that is less than 30 cm in length from the South-East FMA; or
-- (b) possess any blue cod that is less than 30 cm in length taken from within the South-East FMA.
+- Regulation 124: revoked, on 1 July 2020, by [regulation 12](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311495) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+</details>
 
-SR 1986/225 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM3630378"></a>
 
@@ -2840,21 +2921,20 @@ SR 1986/225 [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 125A Minimum lengths for blue cod and sea perch taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
 
-(1) A person must not—
-
-- (a) take any blue cod that is less than 33 cm in length from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
-- (b) possess any blue cod that is less than 33 cm in length taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+(1) *\[Revoked\]*
 
 (2) A person must not—
 
 - (a) take any sea perch that is less than 26 cm in length from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (b) possess any sea perch that is less than 26 cm in length taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
-(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(3) A person who contravenes subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 125A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 125A(1): revoked, on 1 July 2020, by [regulation 13(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311496) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 125A(3): amended, on 1 July 2020, by [regulation 13(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311496) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
 
@@ -3047,17 +3127,13 @@ SR 1986/225 [r 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 132B Requirement to mark spiny rock lobsters taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
 
-(1) A person who takes any spiny rock lobster from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area must, on taking the spiny rock lobster, cut one-third of the telson off the tail fan of the spiny rock lobster.
-
-(2) A person must not possess any spiny rock lobster taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area if the spiny rock lobster has not had one-third of the telson cut off its tail fan.
-
-(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 132B: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 132B: revoked, on 1 July 2020, by [regulation 14](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311497) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
+
+*\[Revoked\]*
 
 ### Restrictions and prohibitions relating to fishing gear
 
@@ -3403,18 +3479,21 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than 1 blue cod from the internal waters of the Sounds; or
-- (b) possess more than 1 blue cod taken from the internal waters of the Sounds.
+- (a) take more than 1 blue cod (the **daily limit for blue cod**) from the internal waters of the Doubtful (Patea), Thompson, and Bradshaw Sounds (the **Sounds**); or
+- (b) possess more than the daily limit for blue cod taken from the internal waters of the Sounds.
 
-(2) A person who contravenes subclause (1) by taking or possessing, on any day, more than 1 but not more than 3 blue cod from the internal waters of the Sounds commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(2) A person who contravenes subclause (1) by taking or possessing, on any day, more than the daily limit for blue cod, but not more than 3 times that daily limit, from the internal waters of the Sounds commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(3) A person who contravenes subclause (1) by taking or possessing, on any day, more than 3 blue cod from the internal waters of the Sounds commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(3) A person who contravenes subclause (1) by taking or possessing, on any day, more than 3 times the daily limit for blue cod from the internal waters of the Sounds commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 (4) In this regulation, **internal waters of the Sounds** means the combined internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound (as described in paragraphs (g) and (h) of the definition of the internal waters of Fiordland in [clause 1(1)](#DLM5790251) of Schedule 18).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 147A: inserted, on 20 December 2015, by [regulation 12](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645856) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 147A(1): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 147A(2): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 147A(3): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
 
@@ -3569,6 +3648,328 @@ SR 1991/57 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1991/57 [r 5AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
+<a id="LMS372661"></a>
+
+## Part 7A Quota management areas
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372658"></a>
+
+### Subpart 1 CRA2 (Bay of Plenty)
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372656"></a>
+
+#### 155A Daily limit for rock lobsters taken from CRA2
+
+(1) A person must not, on any day,—
+
+- (a) take more than 6 rock lobsters from CRA2 (the **daily limit for rock lobsters**); or
+- (b) possess more than the daily limit for rock lobsters in CRA2; or
+- (c) take more than 3 spiny rock lobsters from CRA2 (the **daily limit for spiny rock lobsters**); or
+- (d) possess more than the daily limit for spiny rock lobsters in CRA2.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than, but not more than 3 times,—
+
+- (a) the daily limit for rock lobsters; or
+- (b) the daily limit for spiny rock lobsters.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
+
+- (a) the daily limit for rock lobsters; or
+- (b) the daily limit for spiny rock lobsters.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155A: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372657"></a>
+
+#### 155B Requirement to mark spiny rock lobsters taken from CRA2
+
+(1) A person who takes any spiny rock lobster from CRA2 must, on taking the spiny rock lobster, cut one-third of the telson off the tail fan of the spiny rock lobster.
+
+(2) A person must not possess any spiny rock lobster taken from within CRA2 if the spiny rock lobster has not had one-third of the telson cut off its tail fan.
+
+(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155B: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372660"></a>
+
+### Subpart 2 CRA5 (Canterbury/Marlborough)
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372659"></a>
+
+#### 155C Requirement to mark spiny rock lobsters taken from CRA5
+
+(1) A person who takes any spiny rock lobster from CRA5 must, on taking the spiny rock lobster, cut one-third of the telson off the tail fan of the spiny rock lobster.
+
+(2) A person must not possess any spiny rock lobster taken from within CRA5 if the spiny rock lobster has not had one-third of the telson cut off its tail fan.
+
+(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155C: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372684"></a>
+
+## Part 7B Blue cod management areas
+
+<details><summary>Amendment history</summary>
+
+- Part 7B: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372664"></a>
+
+#### 155D Interpretation
+
+In this Part, **blue cod management area** means one of the following areas as described in [Schedule 18A](#LMS373427):
+
+- (a) Canterbury (Hurunui River to Rakaia River):
+- (b) Chatham Islands:
+- (c) Kahurangi (Heaphy River to Farewell Spit Lighthouse):
+- (d) Kaikōura (Clarence River to Hurunui River):
+- (e) North Otago (Rakaia River to Taiaroa Head):
+- (f) South West (Sand Hill Point to south bank of Haast River):
+- (g) Southern (Taiaroa Head to Sand Hill Point (southern boundary of the Fiordland Marine Area)):
+- (h) Tasman (Farewell Spit to Clarence River):
+- (i) Westland (south bank of Haast River to Heaphy River).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155D: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372666"></a>
+
+#### 155E Daily limit for blue cod in Canterbury (Hurunui River to Rakaia River) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Canterbury blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Canterbury blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Canterbury blue cod management area.
+
+(2) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155E: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372668"></a>
+
+#### 155F Daily limit for blue cod in Chatham Islands area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Chatham Islands blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Chatham Islands blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Chatham Islands blue cod management area.
+
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Chatham Islands blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+
+(3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155F: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372670"></a>
+
+#### 155G Daily limit for blue cod in Kahurangi (Heaphy River to Farewell Spit Lighthouse) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kahurangi blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Kahurangi blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Kahurangi blue cod management area.
+
+(2) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155G: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372672"></a>
+
+#### 155H Daily limit for blue cod in Kaikōura (Clarence River to Hurunui River) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kaikōura blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Kaikōura blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Kaikōura blue cod management area.
+
+(2) This regulation is subject to [regulation 123A](#DLM6241509), unless the blue cod is taken from—
+
+- (a) Te Taumanu o Te Waka a Māui taiapure; or
+- (b) Oaro-Haumuri taiapure.
+
+(3) *See* [regulation 158A](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155H: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372674"></a>
+
+#### 155I Daily limit for blue cod in North Otago (Rakaia River to Taiaroa Head) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the North Otago blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the North Otago blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the North Otago blue cod management area.
+
+(2) This regulation is subject to [regulation 122A](#LMS372645).
+
+(3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155I: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372676"></a>
+
+#### 155J Daily limit for blue cod in South West (Sand Hill Point to south bank of Haast River) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the South West blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the South West blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the South West blue cod management area.
+
+(2) This regulation is subject to [regulations 147](#DLM5790096) and [147A](#DLM6702322).
+
+(3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155J: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372678"></a>
+
+#### 155K Daily limit for blue cod in Southern (Taiaroa Head to Sand Hill Point (southern boundary of the Fiordland Marine Area)) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Southern blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Southern blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Southern blue cod management area.
+
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Southern blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+
+(3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155K: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372680"></a>
+
+#### 155L Daily limit for blue cod in Tasman (Farewell Spit to Clarence River) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Tasman blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Tasman blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from the Tasman blue cod management area.
+
+(2) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155L: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372682"></a>
+
+#### 155M Daily limit for blue cod in Westland (south bank of Haast River to Heaphy River) area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Westland blue cod management area; or
+- (b) possess more than the daily limit for blue cod in the Westland blue cod management area; or
+- (c) possess more than the daily limit for blue cod taken from within the Westland blue cod management area.
+
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Westland blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+
+(3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155M: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS372683"></a>
+
+#### 155N Offences
+
+(1) A person contravenes [regulations 155E to 155M](#LMS372666) if the person, on any day, takes or possesses more than the daily limit for blue cod for a blue cod management area, but not more than 3 times that daily limit.
+
+(2) A person contravenes [regulations 155E to 155M](#LMS372666) if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod for a blue cod management area.
+
+(3) A person who contravenes—
+
+- (a) subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (2) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155N: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
 <a id="DLM5790104"></a>
 
 ## Part 8 Enforcement and other matters
@@ -3616,25 +4017,48 @@ SR 1986/221 [r 29(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of contravening the accumulation limit for paua specified in [regulation 16](#DLM3630146).
 
+<a id="LMS372786"></a>
+
+#### 158A Limitation on defence in relation to possession of blue cod
+
+(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for blue cod in, or taken from, a specified area, unless the defendant satisfies the court that—
+
+- (a) the defendant possessed no more than 2 times the daily limit for blue cod for that area (the **accumulation limit**); and
+- (b) the blue cod were not taken in breach of the regulations.
+
+(2) Subclause (1) does not limit the defence set out in [regulation 157(1)](#DLM5790107) in relation to a charge of possessing more than the daily limit for blue cod in, or taken from, a blue cod management area, if possession occurs in—
+
+- (a) Te Taumanu o Te Waka a Māui taiapure; or
+- (b) Oaro-Haumuri taiapure; or
+- (c) Akaroa Harbour taiapure; or
+- (d) East Otago taiapure; or
+- (e) the internal waters of Fiordland and Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 158A: inserted, on 1 July 2020, by [regulation 17](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311533) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
 <a id="DLM5790110"></a>
 
 #### 159 Limitation on defence in relation to possessing blue cod in Challenger (East) area
 
-The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than 2 blue cod in the Challenger (East) area in contravention of [regulation 92(3)(b) or (c)](#DLM5790017).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 159: replaced, on 20 December 2015, by [regulation 15](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645861) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 159: revoked, on 1 July 2020, by [regulation 18](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311534) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM6241539"></a>
 
-#### 159A Limitation on defence in relation to possessing spiny rock lobsters taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+#### 159A Limitation on defence in relation to possessing spiny rock lobsters taken from CRA5 (Canterbury/Marlborough)
 
-(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for spiny rock lobsters if the spiny rock lobsters were taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for spiny rock lobsters if the spiny rock lobsters were taken from within CRA5.
 
-(2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for spiny rock lobsters taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area if the defendant satisfies the court that—
+(2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for spiny rock lobsters taken from within CRA5 if the defendant satisfies the court that—
 
 - (a) the defendant possessed no more than 18 spiny rock lobsters; and
 - (b) the daily limit for spiny rock lobsters specified in [regulation 13(1)](#DLM3630149) was not exceeded; and
@@ -3651,6 +4075,9 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 <details><summary>Amendment history</summary>
 
 - Regulation 159A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 159A heading: amended, on 1 July 2020, by [regulation 19(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 159A(1): amended, on 1 July 2020, by [regulation 19(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 159A(2): amended, on 1 July 2020, by [regulation 19(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
 
@@ -3771,7 +4198,8 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 | **Species** | Minimum species length<br>**(cm)** |
 | --- | --- |
-| Blue cod | 33 |
+| Blue cod (except blue cod without a head) as measured from the tip of the nose to the posterior end of the middle ray of the tail fin | 33 |
+| Blue cod (without a head) as measured from the rear of the base of the pectoral fin to the posterior end of the middle ray of the tail fin | 24 |
 | Blue moki | 40 |
 | Butterfish | 35 |
 | Flatfish (except sand flounder) | 25 |
@@ -3784,6 +4212,12 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 | Tarakihi | 25 |
 | Trevally | 25 |
 | Trumpeter | 35 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 1 July 2020, by [regulation 20](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311537) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM5790116"></a>
 
@@ -4272,7 +4706,6 @@ SR 1986/225 [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 | **Species** | **Daily limit (per person)** |
 | --- | --- |
-| Blue cod | 3 |
 | Blue moki | 3 |
 | Butterfish | 3 |
 | Cat's eye | 20 |
@@ -4281,6 +4714,12 @@ SR 1986/225 [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | Rock lobster | 3 |
 | Sea perch | 3 |
 | Trumpeter | 3 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 1 July 2020, by [regulation 21](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311538) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
@@ -4305,7 +4744,8 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | Yellowfoot paua | 6 |
 | Any other shellfish (whether of the same or different species) for which a specific limit is not specified in this schedule or in [Schedule 1](#DLM5790113) | 30 |
 | Albacore | 3 |
-| Blue cod | 6 |
+| Blue cod (except blue cod taken from Te Taumanu o Te Waka a Māui taiapure or Oaro-Haumuri taiapure) | 6 |
+| Blue cod taken from Te Taumanu o Te Waka a Māui taiapure or Oaro-Haumuri taiapure | 2 |
 | Blue moki | 10 |
 | Bluenose | 3 |
 | Butterfish | 10 |
@@ -4317,6 +4757,12 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | School shark | 3 |
 | Sea perch | 20 |
 | Tarakihi | 10 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10A: amended, on 1 July 2020, by [regulation 22](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311540) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM5790149"></a>
 
@@ -4372,12 +4818,17 @@ SR 1991/57 [r 4(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 | **Species** | **Daily limit in Fiordland (Te Moana o Atawhenua) marine area (per person)** |
 | --- | --- |
-| Blue cod | 20 |
 | Hapuku/bass | 5 |
 | Paua | 10 |
 | Rock lobster | 6 |
 | Scallop | 10 |
 | Sea perch | 10 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12: amended, on 1 July 2020, by [regulation 23](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311541) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 SR 1991/57 [r 4AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
@@ -5337,6 +5788,98 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 </details>
 
+<a id="LMS373427"></a>
+
+## Schedule 18A Defined areas: blue cod management areas
+
+[r 155D](#LMS372664)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18A: inserted, on 1 July 2020, by [regulation 24](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311542) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS373426"></a>
+
+#### 1 Definitions
+
+In [Part 7B](#LMS372684), unless the context otherwise requires,—
+
+**Canterbury (Hurunui River to Rakaia River)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point near the mouth of the Hurunui River (at 42°54.070′S and 173°17.670′E); then
+- (b) proceeding due east to the intersection with the outer limit of the New Zealand Territorial Sea (at 42°54.070′S and 173°36.347′E); then
+- (c) proceeding in a generally southerly direction along the outer limit of the New Zealand Territorial Sea to a point at 44°02.998′S and 172°27.062′E; then
+- (d) proceeding in a north-westerly direction to a point near the mouth of the Rakaia River (at 43°53.600′S and 172°14.040′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark back to the starting point near the mouth of the Hurunui River (at 42°54.070′S and 173°17.670′E)
+
+**Chatham Islands** means all New Zealand fisheries waters enclosed by the New Zealand Territorial Sea surrounding the Chatham Islands
+
+**Kahurangi (Heaphy River to Farewell Spit Lighthouse)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point near the mouth of the Heaphy River (at 40°59.250′S and 172°06.420′E); then
+- (b) proceeding due west to the intersection with the outer limit of the New Zealand Territorial Sea (at 40°59.250′S and 171°49.905′E); then
+- (c) proceeding in a generally northerly then easterly direction along the outer limit of the New Zealand Territorial Sea to a point at 40°19.370′S and 173°00.564′E; then
+- (d) proceeding due south to the Farewell Spit Lighthouse (at 40°32.765′S and 173°00.564′E); then
+- (e) proceeding in a generally westerly then southerly direction along the mean high-water mark back to the starting point near the mouth of the Heaphy River (at 40°59.250′S and 172°06.420′E)
+
+**Kaikōura (Clarence River to Hurunui River)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point near the mouth of the Clarence River (at 42°10.000′S and 173°56.000′E); then
+- (b) proceeding due east to the intersection with the outer limit of the New Zealand Territorial Sea (at 42°10.000′S and 174°12.533′E); then
+- (c) proceeding in a generally southerly direction along the outer limit of the New Zealand Territorial Sea to a point at 42°54.070′S and 173°36.347′E; then
+- (d) proceeding due west to a point near the mouth of the Hurunui River (at 42°54.070′S and 173°17.670′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark back to the starting point near the mouth of the Clarence River (at 42°10.000′S and 173°56.000′E)
+
+**North Otago (Rakaia River to Taiaroa Head)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point near the mouth of the Rakaia River (at 43°53.600′S and 172°14.040′E); then
+- (b) proceeding in a south-easterly direction to the intersection with the outer limit of the New Zealand Territorial Sea (at 44°02.998′S and 172°27.062′E); then
+- (c) proceeding in a generally southerly direction along the outer limit of the New Zealand Territorial Sea to a point at 45°46.420′S and 171°02.086′E; then
+- (d) proceeding due west to the Taiaroa Head Lighthouse (at 45°46.420′S and 170°43.727′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark back to the starting point near the mouth of the Rakaia River (at 43°53.600′S and 172°14.040′E)
+
+**South West (Sand Hill Point to south bank of Haast River)** means all New Zealand fisheries waters (excluding the internal waters of Fiordland) enclosed by a line—
+
+- (a) commencing at Sand Hill Point (at 46°15.200′S and 167°19.050′E); then
+- (b) proceeding in a south-easterly direction to the intersection with the outer limit of the New Zealand Territorial Sea (at 46°28.489′S and 167°21.761′E); then
+- (c) proceeding in a generally south-westerly then northerly direction along the outer limit of the New Zealand Territorial Sea to a point at 43°40.347′S and 168°47.212′E; then
+- (d) proceeding in a south-easterly direction to a point near the mouth of the Haast River (at 43°50.760′S and 169°01.572′E); then
+- (e) proceeding in a generally southerly direction along the mean high-water mark, and excluding the internal waters of Fiordland, back to the starting point at Sand Hill Point (at 46°15.200′S and 167°19.050′E)
+
+**Southern (Taiaroa Head to Sand Hill Point (southern boundary of the Fiordland Marine Area))** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at the Taiaroa Head Lighthouse (at 45°46.420′S and 170°43.727′E); then
+- (b) proceeding due east to the intersection with the outer limit of the New Zealand Territorial Sea (at 45°46.420′S and 171°02.086′E); then
+- (c) proceeding in a generally south-easterly then northerly direction along the outer limit of the New Zealand Territorial Sea to a point at 46°28.489′S and 167°21.761′E; then
+- (d) proceeding in a north-westerly direction to Sand Hill Point (at 46°15.200′S and 167°19.050′E); then
+- (e) proceeding in a generally easterly then northerly direction along the mean high-water mark back to the starting point at the Taiaroa Head Lighthouse (at 45°46.420′S and 170°43.727′E)
+
+**Tasman (Farewell Spit to Clarence River)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at the Farewell Spit Lighthouse (at 40°32.765′S and 173°00.564′E); then
+- (b) proceeding due north to the intersection with the outer limit of the New Zealand Territorial Sea (at 40°19.370′S and 173°00.564′E); then
+- (c) proceeding in a generally easterly direction along the outer limit of the New Zealand Territorial Sea to the intersection with Fishery Management Area 7 (at 40°47.199′S and 174°22.883′E); then
+- (d) proceeding in a generally southerly direction along the boundary of Fishery Management Area 7 to the intersection with the New Zealand Territorial Sea (at 41°31.758′S and 174°32.680′E); then
+- (e) proceeding in a generally westerly then southerly direction along the outer limit of the New Zealand Territorial Sea to the intersection with Fishery Management Area 7 (at 42°10.000′S and 174°12.533′E); then
+- (f) proceeding due west to a point near the mouth of the Clarence River (at 42°10.000′S and 173°56.000′E); then
+- (g) proceeding in a generally northerly then westerly direction along the mean high-water mark back to the starting point at the Farewell Spit Lighthouse (at 40°32.765′S and 173°00.564′E)
+
+**Westland (south bank of Haast River to Heaphy River)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point near the mouth of the Haast River (at 43°50.760′S and 169°01.572′E); then
+- (b) proceeding in a north-westerly direction to the intersection with the outer limit of the New Zealand Territorial Sea (at 43°40.347′S and 168°47.212′E); then
+- (c) proceeding in a generally northerly direction along the outer limit of the New Zealand Territorial Sea to a point at 40°59.250′S and 171°49.905′E; then
+- (d) proceeding due east to a point near the mouth of the Heaphy River (at 40°59.250′S and 172°06.420′E); then
+- (e) proceeding in a generally southerly direction along the mean high-water mark back to the starting point near the mouth of the Haast River (at 43°50.760′S and 169°01.572′E).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18A clause 1: inserted, on 1 July 2020, by [regulation 24](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311542) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
 <a id="DLM3630455"></a>
 
 ## Schedule 19 Infringement offences and fees
@@ -5363,6 +5906,7 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 19(1)](#DLM3630131) | Taking or possessing undersize shellfish | 250 |
 | [r 19(2)](#DLM3630131) | Taking or possessing undersize dredge oysters | 250 |
 | [r 20(1), (3)](#DLM3630132) | Possessing or landing unmeasurable shellfish | 250 |
+| [r 20A(1)](#LMS372634) | Possessing blue cod except in a whole or gutted state | 250 |
 | [r 22(1)](#DLM3630134) | Using a net with undersize mesh | 250 |
 | [r 23(2), (3), or (4)](#DLM3630177) | Using fishing gear in taking quinnat salmon, etc | 250 |
 | [r 24(1)](#DLM3630190) | Possessing live brown bullhead catfish | 500 |
@@ -5392,9 +5936,17 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 45](#DLM3630169) | Using rock lobster pots without escape apertures, etc | 250 |
 | [r 46](#DLM3630170) | Using or possessing prohibited loops to take rock lobsters | 250 |
 | [r 47](#DLM3630172) | Using or possessing pots to take octopus without latches or similar devices | 250 |
+| [r 47A(1)](#LMS372637) | Using or possessing pots without mesh, or with mesh that has inside dimensions of less than 54 mm in width, or with mesh that has been caused by any construction to have inside dimensions of less than 54mm in width, to take blue cod | 250 |
 | [r 48](#DLM3630137) | Taking or possessing paua contrary to regulations | 250 |
 | [r 53(1)](#DLM5789963) | Operating as an amateur-fishing charter vessel operator without registration | 250 |
 | [r 54(1), (2)](#DLM5789964) | Failing to comply with reporting obligations of an amateur-fishing charter vessel operator | 250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
 
 <a id="DLM5790271"></a>
 
@@ -5496,13 +6048,11 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 96(2)](#DLM5790028) | Taking or possessing more than 2 times the daily limit for snapper in Marlborough Sounds area, but not more than 3 times that daily limit | 500 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than the daily limit for scallops, but not more than 2 times that daily limit | 250 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than 2 times the daily limit for scallops, but not more than 3 times that daily limit | 500 |
-| [r 99(1)](#DLM3630328) | Taking or possessing undersize blue cod in Challenger (East) area | 250 |
 | [r 100(1)](#DLM5790033) | Taking or possessing undersize sand flounder | 250 |
 | [r 101(1)](#DLM3630329) | Taking or possessing undersize scallops | 250 |
 | [r 102(1)](#DLM5790035) | Using or possessing a set net with undersized net mesh | 250 |
 | [r 105(1)](#DLM5790039) | Taking or possessing blue cod from or in Marlborough Sounds area during closed season | 250 |
 | [r 106(1)](#DLM5790041) | Taking finfish from Maud Island closed area | 250 |
-| [r 107(1)](#DLM5790042) | Possessing blue cod in Challenger (East) area except in a whole or gutted state | 250 |
 | [r 108(1)](#DLM5790043) | Taking finfish from Marlborough Sounds area using restricted fishing gear | 250 |
 | [r 109(1)](#DLM3630333) | Taking finfish from Double Cove | 250 |
 | [r 110(1)](#DLM3630335) | Using or possessing a line in Pelorus Sound contrary to the regulations | 250 |
@@ -5513,7 +6063,9 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(1)-(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 19 Part 4: amended, on 1 July 2020, by [regulation 25(3)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
 </details>
 
@@ -5537,6 +6089,8 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 121(3)](#DLM5790062) | Taking or possessing more than 2 times the daily limit for kina in East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 122(2)](#DLM5790065) | Taking or possessing more than the daily limit for finfish in southern part of East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 122(2)](#DLM5790065) | Taking or possessing more than 2 times the daily limit for finfish in southern part of East Otago taiapure, but not more than 3 times that daily limit | 500 |
+| [r 122A(2)](#LMS372645) | Taking or possessing more than the daily limit for blue cod for East Otago taiapure, but not more than 2 times that daily limit | 250 |
+| [r 122A(2)](#LMS372645) | Taking or possessing more than 2 times the daily limit for blue cod for East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than 2 times daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for finfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
@@ -5550,9 +6104,7 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 123B(3)](#DLM6241513) | Taking or possessing more than the daily limit for bladder kelp or karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that daily limit | 250 |
 | [r 123B(3)](#DLM6241513) | Taking or possessing more than 2 times the daily limit for bladder kelp or karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that daily limit | 500 |
 | [r 123B(5)](#DLM6241513) | Taking bladder kelp or karengo from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area except by hand | 250 |
-| [r 124(1)](#DLM5790073) | Taking or possessing undersize blue cod from or in South-East FMA | 250 |
 | [r 125(1)](#DLM3630378) | Taking or possessing undersize quinnat salmon from Otago Harbour | 250 |
-| [r 125A(1)](#DLM6241530) | Taking or possessing undersize blue cod from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 125A(2)](#DLM6241530) | Taking or possessing undersize sea perch from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 126(1)](#DLM5790075) | Using or possessing a set net with undersized net mesh | 250 |
 | [r 129](#DLM3630394) | Taking or possessing rock lobsters from Chatham Islands rock lobster fishery during closed season | 250 |
@@ -5562,8 +6114,6 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 130(1)](#DLM3630389) | Taking or possessing shellfish from Onawe Peninsula marine area | 250 |
 | [r 132(1)](#DLM3630388) | Taking or possessing sea horse from Akaroa Harbour taiapure | 250 |
 | [r 132A(1)](#DLM6241533) | Taking or possessing red moki from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
-| [r 132B(1)](#DLM6241534) | Failing to cut off one-third of telson from spiny rock lobster taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
-| [r 132B(2)](#DLM6241534) | Possessing spiny rock lobster without one-third of telson cut off taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 133(1)](#DLM3630381) | Using net with an undersized mesh to take finfish from Lake Ellesmere (Te Waihora) | 250 |
 | [r 134(1)](#DLM3630384) | Using a set net in East Otago taiapure | 250 |
 | [r 135(1)](#DLM3630386) | Using net at or near Lake Ellesmere (Te Waihora) | 250 |
@@ -5575,6 +6125,9 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(4)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(5)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(6)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(1)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
 - Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(2)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
 - Schedule 19 Part 5: amended, on 12 December 2019, by [regulation 10(3)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276735) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
@@ -5627,6 +6180,40 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Schedule 19 Part 6: amended, on 20 December 2015, by [regulation 18(5)-(7)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
 </details>
+
+<a id="LMS373530"></a>
+
+### Part 7 Quota management areas
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 7: inserted, on 1 July 2020, by [regulation 25(7)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+| **Provision** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [r 155A(2)](#LMS372656) | Taking or possessing more than the daily limit for rock lobsters, or the daily limit for spiny rock lobsters, taken from CRA2, but not more than 2 times those daily limits | 250 |
+| [r 155A(2)](#LMS372656) | Taking or possessing more than 2 times the daily limit for rock lobsters, or the daily limit for spiny rock lobsters, taken from CRA2 but not more than 3 times those daily limits | 500 |
+| [r 155B(1)](#LMS372657) | Failing to cut off one-third of telson from spiny rock lobster taken from CRA2 | 250 |
+| [r 155B(2)](#LMS372657) | Possessing spiny rock lobster without one-third of telson cut off taken from CRA2 | 250 |
+| [r 155C(1)](#LMS372659) | Failing to cut off one-third of telson from spiny rock lobster taken from CRA5 | 250 |
+| [r 155C(2)](#LMS372659) | Possessing spiny rock lobster without one-third of telson cut off taken from CRA5 | 250 |
+
+<a id="LMS373536"></a>
+
+### Part 8 Blue cod management areas
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 8: inserted, on 1 July 2020, by [regulation 25(7)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+| **Provision** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [r 155N(1)](#LMS372683) | Taking or possessing more than the daily limit for blue cod for a blue cod management area, but not more than 2 times that daily limit | 250 |
+| [r 155N(1)](#LMS372683) | Taking or possessing more than 2 times the daily limit for blue cod for a blue cod management area, but not more than 3 times that daily limit | 500 |
 
 <a id="DLM5790281"></a>
 
@@ -5898,6 +6485,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2020](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311465) (LI 2020/88)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2019](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276718) (LI 2019/265)
 
