@@ -9,7 +9,7 @@ assent: "2019-11-16"
 
 # End of Life Choice Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/67-end-of-life-choice-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/67-end-of-life-choice-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/67-end-of-life-choice-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/67/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/67-end-of-life-choice-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/67-end-of-life-choice-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/67-end-of-life-choice-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/67/en/2020-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 November 2019
 
@@ -47,6 +47,12 @@ No, I do not support the End of Life Choice Act 2019 coming into force.
 
 - (a) means a referendum providing electors with an opportunity to decide whether this Act should come into force; and
 - (b) includes any fresh referendum required to be held if the High Court, on a petition, declares the referendum under paragraph (a) to be void.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 6 November 2021, see the 2020 End of Life Choice Referendum Declaration of Official Results (*Gazette* 2020-au5132).
+
+</details>
 
 <a id="DLM7285910"></a>
 
@@ -715,7 +721,7 @@ A welfare guardian appointed under the [Protection of Personal and Property Righ
 A person who dies as a result of assisted dying is, for the purposes of any life insurance contract, or any other contract,—
 
 - (a) taken to have died as if assisted dying had not been provided; and
-- (b) taken to have died from the terminal illness referred to in [section 5(c)](#DLM7285950) from which they suffered.
+- (b) taken to have died from the terminal illness referred to in [section 5(1)(c)](#DLM7285950) from which they suffered.
 
 <a id="LMS225667"></a>
 
@@ -817,11 +823,11 @@ The Director-General may approve and issue forms for the purposes of this Act.
 
 Amend the enactments specified in the [Schedule](#LMS168877) as set out in that schedule.
 
-2099-01-01
+2021-11-06
 
 [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204029) [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39375) [Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)
 
-Warning: The above date will need to be changed. These enactments are dependent on the result of the referendum held with the 2020 election. If the referendum is passed they come into force 12 months after this date (see section 2(1)).
+Section 2(1): Act comes into force 12 months after the date on which the official result of that referendum is declared (6 November 2020, per https://gazette.govt.nz/notice/id/2020-au5132).
 
 <a id="LMS168877"></a>
 
