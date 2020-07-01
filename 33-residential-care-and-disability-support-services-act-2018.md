@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 28 September 2018
 
@@ -1347,21 +1347,21 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $230,495 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $236,336 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $126,224 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $129,423 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2019, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200790) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
-- Schedule 2 clause 1(3): amended, on 1 July 2019, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200790) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 1(2): amended, on 1 July 2020, by [regulation 3(1)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 1(3): amended, on 1 July 2020, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
 
 </details>
 
@@ -1435,15 +1435,15 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $1,005, if the person is single; or
-- (b) $2,009, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $3,013 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,027, if the person is single; or
+- (b) $2,054, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,081 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2019, by [regulation 5(2)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2019, by [regulation 5(3)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2019, by [regulation 5(4)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2020, by [regulation 3(3)(a)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2020, by [regulation 3(3)(b)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2020, by [regulation 3(3)(c)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
 
 </details>
 
@@ -1535,4 +1535,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200783) (LI 2019/116)
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343104) (LI 2020/93)
