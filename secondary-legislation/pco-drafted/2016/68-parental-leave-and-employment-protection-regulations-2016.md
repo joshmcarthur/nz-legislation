@@ -10,9 +10,9 @@ gazetted: "2016-03-24"
 
 # Parental Leave and Employment Protection Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 July 2020
 
 Jerry Mateparae, Governor-General
 
@@ -157,7 +157,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
   - (ii) her tax code; and
   - (iii) the birth date of the child or the expected date of delivery of the child; and
   - (iv) the start date of her parental leave payment period; and
-  - (v) the end date of her parental leave payment period, if she intends to take less than 22 weeks of the parental leave payment; and
+  - (v) the end date of her parental leave payment period, if she intends to take less than 26 weeks of the parental leave payment; and
   - (vi) the particulars of a bank account into which the payment may be made; and
 - (b) provide—
   - (i) a statement that the information given under paragraph (a) is correct; and
@@ -179,7 +179,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(2)(a)(v): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 9(2)(a)(v): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -197,7 +197,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
   - (i) his or her name, IRD number, and postal address; and
   - (ii) his or her tax code; and
   - (iii) the start date of the person’s parental leave payment period (being the date on which the person first became the primary carer in respect of the child); and
-  - (iv) the end date of the person’s parental leave payment period, if the person intends to take less than 22 weeks of the parental leave payment; and
+  - (iv) the end date of the person’s parental leave payment period, if the person intends to take less than 26 weeks of the parental leave payment; and
   - (v) the particulars of a bank account into which the payment may be made; and
 - (b) provide—
   - (i) a statement that the information given under paragraph (a) is correct; and
@@ -220,7 +220,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(2)(a)(iv): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 10(2)(a)(iv): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Regulation 10(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -345,7 +345,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (b) the name, IRD number, and postal address of the transferee; and
 - (c) the transferee’s tax code; and
 - (d) the start date of the transferee’s parental leave payment period; and
-- (e) the end date of the transferee’s parental leave payment period, if the combined total parental leave payment period will be less than 22 weeks; and
+- (e) the end date of the transferee’s parental leave payment period, if the combined total parental leave payment period will be less than 26 weeks; and
 - (f) the particulars of a bank account into which the payment may be made.
 
 (4) The following persons must make a statement that the information given in subclause (3) is correct:
@@ -359,7 +359,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(3)(e): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 15(3)(e): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -571,7 +571,7 @@ Signature of employer:
   - (a) a biological mother may start her primary carer leave early if directed to do so by her lead maternity carer or by her employer:
   - (b) the biological mother’s spouse or partner may take up to 2 weeks of partner’s leave.
 
-  Primary carer leave must be taken in 1 continuous period not exceeding 22 weeks.
+  Primary carer leave must be taken in 1 continuous period not exceeding 26 weeks.
 
 ###### Entitlements for employees with 6 months’ service
 
@@ -579,7 +579,7 @@ Signature of employer:
   - (a) a biological mother may start her primary carer leave early if directed to do so by her lead maternity carer or by her employer:
   - (b) the biological mother’s spouse or partner may take up to 1 week of partner’s leave.
 
-  Primary carer leave must be taken in 1 continuous period not exceeding 22 weeks.
+  Primary carer leave must be taken in 1 continuous period not exceeding 26 weeks.
 
 ###### Commencement of primary carer leave
 
@@ -602,8 +602,8 @@ Signature of employer:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 2 note 3: amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Schedule 2 form 2 note 4: amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Schedule 2 form 2 note 3: amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Schedule 2 form 2 note 4: amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -819,7 +819,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45): [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826)
+Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45): [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
