@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 July 2020
 
 **Assent:** 19 May 2004
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 brought into force, on 1 August 2005, by the [Judicial Conduct Commissioner and Judicial Conduct Panel Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md#DLM334327) (SR 2005/167).
+- Section 2: Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 brought into force, on 1 August 2005, by[section 2](../../../secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md#DLM334332) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act Commencement Order 2005 (SR 2005/167).
 
 </details>
 
@@ -93,7 +93,7 @@ In this Act, unless the context otherwise requires,—
 - (e) in relation to the Court Martial Appeal Court, the Chief High Court Judge:
 - (ea) in relation to the Summary Appeal Court of New Zealand, the Judge Advocate General:
 - (f) in relation to the District Court, the Chief District Court Judge:
-- (g) in relation to the Environment Court, the Principal Environment Judge:
+- (g) in relation to the Environment Court, the Chief Environment Court Judge:
 - (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 - (i) in relation to a coroner, the chief coroner
 
@@ -131,6 +131,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Head of Bench** paragraph (e): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 **Head of Bench** paragraph (ea): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 5 **Head of Bench** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5 **Head of Bench** paragraph (g): amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 5 **Head of Bench** paragraph (h): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Head of Bench** paragraph (i): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Judge** paragraph (a)(iva): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
@@ -1085,6 +1086,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
