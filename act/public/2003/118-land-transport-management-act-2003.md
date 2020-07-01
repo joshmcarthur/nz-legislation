@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 12 November 2003
 
@@ -176,6 +176,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
+**KiwiRail** means KiwiRail Holdings Limited or any subsidiary of, or successor to, that company
+
 **land transport**—
 
 - (a) means—
@@ -236,7 +238,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **Police** means the Police of New Zealand within the meaning of the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100)
 
-**procurement procedure** means a procurement procedure approved under [section 25](#DLM227500)
+**procurement procedure** means a procurement procedure—
+
+- (a) approved by the Agency under [section 25](#DLM227500), in relation to money spent by the Agency or an approved organisation:
+- (b) approved by KiwiRail under [section 22H](#LMS374446), in relation to the delivery of rail activities and combinations of rail activities funded under [section 10(3)(aa)](#DLM227138)
 
 **public organisation** means—
 
@@ -268,9 +273,18 @@ In order to recognise and respect the Crown’s responsibility to take appropria
   - (i) an excluded passenger service; or
   - (ii) a shuttle service
 
+**rail activity** has the meaning set out in [section 5A](#LMS374386)
+
+**rail network investment programme** means a rail network investment programme—
+
+- (a) prepared by KiwiRail under [section 22A](#LMS374439); and
+- (b) approved by the Minister under [section 22B](#LMS374440) (and [section 22D](#LMS374442), if any variations are included)
+
 **rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
 **railway line access provider** means a person who controls the use of a railway line by rail operators (including that person if it is also a rail operator), whether or not that person engages rail personnel to exercise or assist in exercising that control on its behalf; but does not include those rail personnel
+
+**region** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **regional council**—
 
@@ -312,6 +326,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 **Secretary** means the chief executive of the Ministry
 
 **service** includes an operation carried out on 1 occasion only
+
+**shareholding Ministers** has the same meaning as in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986
 
 **shuttle** means a motor vehicle that—
 
@@ -412,6 +428,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **GPS on land transport**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **impact**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **interested**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **KiwiRail**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **land transport**: substituted, on 1 December 2004, by [section 3(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **land transport programme**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **large passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -432,13 +449,17 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **performance agreement**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **Police**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **Police**: amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) **procurement procedure**: replaced, on 1 July 2020, by [section 4(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **public organisation** paragraph (c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (cb): inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **public transport service**: replaced, on 13 June 2013, by [section 6(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **rail activity**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 5(1) **rail network investment programme**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **rail vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **railway line access provider**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **region**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **regional council**: replaced, on 13 June 2013, by [section 6(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **regional council** paragraph (b)(iii): replaced, on 22 October 2019, by [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) **regional land transport committee**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -455,6 +476,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **safety administration**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **shareholding Ministers**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **shuttle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **shuttle service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **small passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -483,6 +505,28 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 </details>
 
+<a id="LMS374386"></a>
+
+#### 5A Meaning of rail activity
+
+(1) In this Act, unless the context otherwise requires, **rail activity**—
+
+- (a) means—
+  - (i) any activity provided by KiwiRail (whether itself or on its behalf) that relates to railway infrastructure, railway premises, or rail maintenance vehicles (whether or not self-propelled); and
+  - (ii) any combinations of activities described in subparagraph (i); and
+  - (iii) any activity or combinations of activities specified as a rail activity in regulations made under subsection (3); but
+- (b) excludes any activity or combinations of activities specified as not a rail activity in regulations made under subsection (3).
+
+(2) For the purposes of subsection (1), **railway infrastructure** and **railway premises** have the meanings given in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005.
+
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purposes of subsection (1)(a)(iii) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 July 2020, by [section 5](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286611) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
 <a id="DLM227124"></a>
 
 #### 6 Meaning of land transport revenue
@@ -491,7 +535,7 @@ In this Act, unless the context otherwise requires, **land transport revenue** m
 
 - (a) all road user charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) calculated in accordance with regulations made under [section 85](../2012/1-road-user-charges-act-2012.md#DLM3395071) of the Road User Charges Act 2012 and any assessments for unpaid road user charges under [Part 3](../2012/1-road-user-charges-act-2012.md#DLM3395012) of that Act:
 - (b) all excise duty and excise-equivalent duty on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) (excluding applicable refunds or drawbacks of duties, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)):
-- (c) all fees and charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) identified, in regulations made for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998, as land transport revenue for the purposes of this Act:
+- (c) all fees and charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) identified, in regulations made for the purposes of [Part 11](../1998/110-land-transport-act-1998.md#DLM435178) or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998, as land transport revenue for the purposes of this Act:
 - (d) the amount of interest, calculated according to a formula determined by the Minister and the Minister of Finance, earned from the investment of cash held by the Crown from the revenues referred to in paragraphs (a) to (c):
 - (e) all other public money that is required by any enactment to be treated as land transport revenue for the purposes of this Act.
 
@@ -500,6 +544,7 @@ In this Act, unless the context otherwise requires, **land transport revenue** m
 - Section 6: substituted, on 1 August 2008, by [section 7](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313379) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 6(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 6(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 6(c): amended, on 1 July 2020, by [section 6](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286612) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 6(c): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
@@ -609,6 +654,7 @@ This Act binds the Crown.
 (2) The Crown may utilise land transport revenue to fund—
 
 - (a) Police activities or combinations of Police activities up to the amount approved by the responsible Minister under [section 18L](#DLM1471097):
+- (aa) rail activities or combinations of rail activities up to the amount approved by the Minister under [section 22F](#LMS374444):
 - (b) activities carried out by the Ministry or the Agency that are related to the protection of the land transport revenue base and the maintenance of the integrity of the revenue system (up to the amount approved by the responsible Minister and the Minister of Finance), including—
   - (i) the management of—
     - (A) fuel excise duty refunds under [section 41](#DLM227543) of this Act:
@@ -616,7 +662,10 @@ This Act binds the Crown.
   - (ii) the assessment of unpaid road user charges under [Part 3](../2012/1-road-user-charges-act-2012.md#DLM3395012) of the Road User Charges Act 2012 (including administrative and legal work associated with the independent review of, and appeal against, assessments of unpaid road user charges):
   - (iii) forecasting of land transport revenue:
   - (iv) land transport revenue-related strategy and policy activities:
-  - (v) monitoring the performance of the land transport revenue system.
+  - (v) monitoring the performance of the land transport revenue system:
+- (c) investment strategy and policy activities (up to the amount approved by the Minister and the Minister of Finance) that—
+  - (i) are carried out by the Ministry; and
+  - (ii) relate to matters that could have a significant impact on the national land transport fund.
 
 (3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1) and (2) for—
 
@@ -644,6 +693,8 @@ where—
 
 - Section 9: substituted, on 1 August 2008, by [section 12](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313390) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(2): replaced, on 13 June 2013, by [section 8](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662961) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 9(2)(aa): inserted, on 1 July 2020, by [section 7(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 9(2)(c): inserted, on 1 July 2020, by [section 7(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 </details>
 
@@ -680,6 +731,7 @@ where—
 (3) The national land transport fund must be used to pay for—
 
 - (a) Police activities or combinations of Police activities approved under [section 18L](#DLM1471097):
+- (aa) rail activities or combinations of rail activities approved under [section 22F](#LMS374444):
 - (b) activities or combinations of activities (including those relating to State highways) approved under [section 20](#DLM227180) for which the Agency is responsible for delivery or managing delivery:
 - (c) regional councils’ activities or combinations of activities approved under [section 20](#DLM227180):
 - (d) territorial authorities’ activities or combinations of activities approved under [section 20](#DLM227180) (other than public transport services activities):
@@ -698,6 +750,7 @@ where—
 - Section 10: substituted, on 1 August 2008, by [section 14](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313394) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10(1)(b): amended, on 13 June 2013, by [section 9(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(2)(ba): inserted, on 13 June 2013, by [section 9(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 10(3)(aa): inserted, on 1 July 2020, by [section 8](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286614) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(5): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(6): repealed, on 13 June 2013, by [section 9(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -883,13 +936,22 @@ Before a regional transport committee submits a regional land transport plan to 
 - (e) a description of how monitoring will be undertaken to assess implementation of the regional land transport plan; and
 - (f) a summary of the consultation carried out in the preparation of the regional land transport plan; and
 - (g) a summary of the policy relating to significance adopted by the regional transport committee under [section 106(2)](#DLM228060); and
+- (ga) in the case of the plan for Auckland, a list of any significant rail activities or combinations of rail activities proposed by KiwiRail for Auckland; and
+- (gb) in the case of the plan for the Wellington region, any significant rail activities or combinations of rail activities proposed by KiwiRail for the Wellington region; and
+- (gc) in the case of the plan for any other region that has a regional transport committee within the meaning of [section 105A(1)(c)](#LMS374478), any significant rail activities or combinations of rail activities proposed by KiwiRail for that region; and
 - (h) any other relevant matters.
+
+(6A) Any matter included in a regional land transport plan under subsection (6)(ga), (gb), or (gc) is for the purposes of co-ordinated planning and does not limit or affect the process by which any rail activities or combinations of rail activities may be included or excluded, as the case may be, from a rail network investment programme and its funding processes.
 
 (7) For the purposes of this section, **existing public transport services** means the level of public transport services in place in the financial year before the commencement of the regional land transport plan, and any minor changes to those services.
 
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 13 June 2013, by [section 16](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662970) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 16(6)(ga): inserted, on 1 July 2020, by [section 9(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286615) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6)(gb): inserted, on 1 July 2020, by [section 9(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286615) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6)(gc): inserted, on 1 July 2020, by [section 9(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286615) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6A): inserted, on 1 July 2020, by [section 9(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286615) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 </details>
 
@@ -1359,6 +1421,8 @@ A national land transport programme must include the following matters:
 - (c) a list of the activity classes identified in the GPS on land transport to be funded from the national land transport fund, and their proposed level of funding; and
 - (d) approved activities and combinations of activities; and
 - (e) any Police activities or combinations of Police activities approved under [section 18L](#DLM1471097) to be delivered by the Commissioner; and
+- (ea) a list of rail activities or combinations of rail activities included in the current rail network investment programme; and
+- (eb) a list of rail activities or combinations of rail activities approved under [section 22F](#LMS374444); and
 - (f) activities and combinations of activities that the Agency anticipates being funded from the national land transport fund if they are—
   - (i) included in a regional land transport plan; or
   - (ii) activities or combinations of activities (other than those relating to State highways) for which the Agency is responsible for delivery or managing delivery; and
@@ -1370,6 +1434,8 @@ A national land transport programme must include the following matters:
 
 - Section 19C: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19C(c): amended, on 13 June 2013, by [section 30(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662989) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19C(ea): inserted, on 1 July 2020, by [section 10](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286616) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 19C(eb): inserted, on 1 July 2020, by [section 10](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286616) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 19C(f)(i): amended, on 13 June 2013, by [section 30(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662989) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -1571,6 +1637,217 @@ The Agency must set the rate of funding assistance from the national land transp
 - Section 22(2): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 22(3): substituted, on 1 August 2008, by [section 20(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313452) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22(3): amended, on 13 June 2013, by [section 34](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662993) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### Rail network investment programme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374439"></a>
+
+#### 22A KiwiRail must prepare rail network investment programme
+
+(1) Every 3 financial years, KiwiRail must prepare a rail network investment programme to apply for the following 3 financial years.
+
+(2) The programme must set out KiwiRail’s recommendations for the rail activities or combinations of rail activities—
+
+- (a) to be provided by KiwiRail (whether itself or on its behalf); and
+- (b) to be funded or partially funded by the national land transport fund in accordance with [section 10(3)(aa)](#DLM227138).
+
+(3) The programme must—
+
+- (a) take into account the purpose of this Act; and
+- (b) take into account the GPS on land transport; and
+- (c) indicate any significant rail activities or combinations of rail activities likely to be included in the next programme; and
+- (d) include sufficient information to allow the Agency to give advice to the Minister on the matters set out in [section 22C](#LMS374441); and
+- (e) include any other information that the Minister requires KiwiRail to provide.
+
+(4) KiwiRail must prepare the programme by a date set by the Minister.
+
+(5) Despite subsections (1) and (4), KiwiRail must prepare the first programme to take effect from 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374440"></a>
+
+#### 22B Minister must decide whether to approve rail network investment programme
+
+(1) The Minister must decide whether to approve (or not approve) each rail network investment programme prepared by KiwiRail under [section 22A](#LMS374439).
+
+(2) The Minister must make reasonable efforts to make a decision before the start of the first financial year to which the programme applies.
+
+(3) The Minister must not make a decision unless the Minister has first—
+
+- (a) consulted KiwiRail’s shareholding Ministers; and
+- (b) considered the Agency’s advice given under [section 22C](#LMS374441).
+
+(4) The Minister may at any time refer a programme back to KiwiRail with a request that KiwiRail reconsider 1 or more aspects of it.
+
+(5) Subsection (6) applies if, after the Minister has completed the requirements of subsection (3),—
+
+- (a) the Minister refers a programme back under subsection (4); and
+- (b) KiwiRail submits a revised programme.
+
+(6) The Minister must repeat the requirements of subsection (3) unless the Minister considers that the revisions to the programme are not significant.
+
+(7) The Minister must notify the shareholding Ministers, the Ministry, the Agency, and KiwiRail of whether a programme has been approved (or not approved).
+
+(8) A programme approved under this section is to be treated as if it were approved before the start of the first financial year to which it applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374441"></a>
+
+#### 22C Agency must advise on rail network investment programme
+
+(1) The Agency must give advice to the Minister for the purposes of [section 22B(3)(b)](#LMS374440) on the following matters:
+
+- (a) whether the rail network investment programme—
+  - (i) contributes to the purposes of this Act; and
+  - (ii) is consistent with the GPS on land transport; and
+  - (iii) takes into account any relevant regional land transport plan:
+- (b) whether the Agency is satisfied that the programme includes the following information:
+  - (i) a recommendation on the maximum contribution to be made from the national land transport fund under [section 10(3)(aa)](#DLM227138):
+  - (ii) a statement of the specific rail activities or combinations of rail activities to be funded or partially funded using that contribution:
+  - (iii) a statement of the revenue (if any) KiwiRail expects to receive in relation to the activities other than from the fund:
+  - (iv) a financial forecast, for the 10-year period starting from the date on which the programme takes effect, of anticipated revenue and expenditure in relation to the activities:
+- (c) whether the Agency considers that KiwiRail has provided the information that the Minister has required under [section 22A(3)(e)](#LMS374439) (if any):
+- (d) whether, based on the matters set out in paragraphs (a) to (c), and any other matter the Agency thinks relevant, the Agency considers that the Minister should approve the programme.
+
+(2) The Agency must give—
+
+- (a) its advice to the Minister by a date set by the Minister; and
+- (b) a copy of that advice to the Ministry and KiwiRail as soon as practicable after giving it to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374442"></a>
+
+#### 22D Rail network investment programme may be varied during its currency
+
+(1) KiwiRail may prepare a variation to a rail network investment programme for approval during its currency.
+
+(2) For that purpose, [sections 22A to 22C](#LMS374439) apply as far as they are relevant and with any necessary modification.
+
+(3) Subsection (2) applies unless the Minister considers the variation is not significant, in which case the Minister must simply approve (or not approve) the variation.
+
+<details><summary>Amendment history</summary>
+
+- Section 22D: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374443"></a>
+
+#### 22E Rail network investment programmes to be available on Agency and KiwiRail Internet sites
+
+The Agency and KiwiRail must make available on their Internet sites each rail network investment programme approved by the Minister under [section 22B](#LMS374440), including any variations to a programme (irrespective of whether the variations are included by way of [section 22D(2) or (3)](#LMS374442)).
+
+<details><summary>Amendment history</summary>
+
+- Section 22E: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374444"></a>
+
+#### 22F Minister may approve funding of rail network investment programme activities
+
+(1) At KiwiRail’s request, the Minister may approve a rail activity or combinations of rail activities to be funded or partially funded by the national land transport fund.
+
+(2) The Minister must not make a decision to approve (or not approve) the funding unless—
+
+- (a) the activity or combinations of activities are included in—
+  - (i) the current rail network investment programme; or
+  - (ii) any programme being considered for approval under [section 22B](#LMS374440) (as a process carried out in tandem with that consideration); and
+- (b) the Minister has first—
+  - (i) consulted KiwiRail’s shareholding Ministers; and
+  - (ii) considered the Agency’s advice given under [section 22G](#LMS374445).
+
+(3) The Minister may approve a rail activity or combinations of rail activities for funding or partial funding by the national land transport fund without satisfying the requirements of subsection (2) if—
+
+- (a) either or both of the following apply:
+  - (i) the activity or combinations of activities are in the urgent interests of public safety:
+  - (ii) the activity or combinations of activities are necessary to immediately or temporarily repair damage caused by a sudden and unexpected event; and
+- (b) the activity or combinations of activities will be provided by KiwiRail (whether itself or on its behalf); and
+- (c) before making a decision, the Minister has sought advice from the Agency on whether it considers that the Minister should approve the funding.
+
+(4) The Minister must notify the shareholding Ministers, the Ministry, the Agency, and KiwiRail of all activities that, under this section, the Minister—
+
+- (a) approves to be funded or partially funded; or
+- (b) does not approve to be funded or partially funded.
+
+<details><summary>Amendment history</summary>
+
+- Section 22F: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374445"></a>
+
+#### 22G Agency must advise on rail activities to be funded
+
+(1) The Agency must give advice to the Minister for the purposes of [section 22F(2)(b)(ii)](#LMS374444) on the following matters:
+
+- (a) whether the rail activity or combinations of rail activities are included in the current rail network investment programme or, as the case may be, a programme being considered for approval under [section 22B](#LMS374440):
+- (b) whether the activity or combinations of activities take into account—
+  - (i) any relevant regional land transport plan; and
+  - (ii) any national energy efficiency and conservation strategy; and
+  - (iii) any relevant national policy statements or regional policy statements for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (c) whether the activity or combinations of activities will contribute to the purpose of this Act and are consistent with the GPS on land transport:
+- (d) whether the activity or combinations of activities are efficient and effective:
+- (e) whether, based on the matters set out in paragraphs (a) to (d), and any other matter the Agency thinks relevant, the Agency considers that the Minister should approve the funding of the activity or combinations of activities.
+
+(2) If the advice relates to an activity or combinations of activities included in a programme being considered for approval under [section 22B](#LMS374440), the Agency must also give advice on whether there is reference to the activity or combinations of activities in the statement required by [section 22C(1)(b)(ii)](#LMS374441).
+
+(3) The Agency must develop, and make available on its Internet site, 1 or more assessment methods to use when giving advice in relation to the matters set out in subsection (1)(c) and (d).
+
+(4) The Agency must give—
+
+- (a) its advice to the Minister by a date set by the Minister; and
+- (b) a copy of that advice to the Ministry and KiwiRail as soon as practicable after giving it to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 22G: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374446"></a>
+
+#### 22H KiwiRail must use specified procurement procedure for delivering certain activities
+
+(1) KiwiRail must approve 1 or more procurement procedures that will apply to the delivery of rail activities and combinations of rail activities funded under [section 10(3)(aa)](#DLM227138).
+
+(2) The procedures must—
+
+- (a) be designed to obtain the best value for the money funded under that provision; and
+- (b) take into account current government procurement practices.
+
+(3) KiwiRail must consult the Agency before approving the procedures.
+
+(4) KiwiRail and the Agency must make available the procurement procedures on their Internet sites.
+
+<details><summary>Amendment history</summary>
+
+- Section 22H: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 </details>
 
@@ -4742,6 +5019,8 @@ The objective of the Agency is to undertake its functions in a way that contribu
   - (ii) auditing the performance of approved organisations in relation to activities approved by the Agency and the operation of the land transport disbursement accounts of approved organisations:
 - (f) to manage regulatory requirements for transport on land, including (but not limited to) maintaining and preserving records and documents concerning activities within the land transport system, and maintaining registers:
 - (g) to assist, advise, and co-operate with approved organisations:
+- (ga) to assist, advise, and co-operate with KiwiRail in relation to KiwiRail’s role in preparing each rail network investment programme:
+- (gb) to monitor and report to the Minister on the matters set out in [section 102A](#LMS374470):
 - (h) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Agency are satisfied that the performance of the Agency’s functions and duties will not be compromised:
 - (i) to provide the Minister with any advice relating to the Agency’s functions that the Minister may request:
 - (ia) to issue guidelines for, and monitor the development of, regional public transport plans:
@@ -4768,6 +5047,8 @@ The objective of the Agency is to undertake its functions in a way that contribu
 - Section 95(1)(a): replaced, on 13 June 2013, by [section 61(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 95(1)(d): replaced, on 13 June 2013, by [section 61(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 95(1)(e)(i): amended, on 13 June 2013, by [section 61(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(ga): inserted, on 1 July 2020, by [section 12](../2020/33-land-transport-rail-legislation-act-2020.md#LMS353164) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 95(1)(gb): inserted, on 1 July 2020, by [section 12](../2020/33-land-transport-rail-legislation-act-2020.md#LMS353164) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 95(1)(ia): inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
 </details>
@@ -4938,6 +5219,26 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 </details>
 
+<a id="LMS374470"></a>
+
+#### 102A Monitoring and reporting on matters relating to rail network investment programme
+
+(1) The Agency must—
+
+- (a) monitor the provision of rail activities or combinations of rail activities approved by the Minister under [section 22F](#LMS374444); and
+- (b) monitor the extent to which the rail network investment programme—
+  - (i) contributes to the purposes of this Act; and
+  - (ii) is consistent with the GPS on land transport; and
+- (c) report annually on its findings to the Minister.
+
+(2) KiwiRail must, when reasonably requested to do so, provide the Agency with sufficient relevant information for the Agency to fulfil its obligations under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 1 July 2020, by [section 13](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286627) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
 <a id="DLM228055"></a>
 
 #### 103 Agency may declare State highways
@@ -5084,9 +5385,11 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (13) *\[Repealed\]*
 
-(14) For the purposes of subsection (11), **region** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+(14) *\[Repealed\]*
 
 (15) Nothing in this section applies to the Auckland Council or Auckland.
+
+(16) This section is subject to the requirements for additional membership under [section 105A](#LMS374478) (if any).
 
 <details><summary>Amendment history</summary>
 
@@ -5114,8 +5417,33 @@ In the course of performing its functions and exercising its powers, the Agency 
 - Section 105(10B): inserted, on 12 July 2013, by [section 67(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663340) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(11): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 105(13): repealed, on 12 July 2013, by [section 67(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663340) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(14): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(14): repealed, on 1 July 2020, by [section 14(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286628) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 105(15): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(16): inserted, on 1 July 2020, by [section 14(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286628) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS374478"></a>
+
+#### 105A KiwiRail representation on regional transport committees
+
+(1) In this section, **regional transport committee** means—
+
+- (a) the regional transport committee for Auckland; and
+- (b) the regional transport committee for the Wellington region (or any joint committee that includes members for the Wellington region); and
+- (c) a regional transport committee or joint committee named by the Minister, by notice in the *Gazette*.
+
+(2) A regional transport committee must include 1 additional member to represent KiwiRail (the **KiwiRail member**).
+
+(3) KiwiRail must appoint the KiwiRail member.
+
+(4) The KiwiRail member has no voting rights at any meeting of the committee and must not be appointed as the chairperson or deputy chairperson (or by any other process preside at any meeting).
+
+(5) The Minister may name a committee under subsection (1)(c) only if the Minister considers that the consequence of doing so will contribute to the purpose of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 1 July 2020, by [section 15](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286632) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 </details>
 
@@ -6880,6 +7208,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (Rail) Legislation Act 2020 (2020 No 33): [Part 1](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286633)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 40](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230207), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
