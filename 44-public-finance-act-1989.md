@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 26 July 1989
 
@@ -1704,11 +1704,12 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 <a id="DLM161663"></a>
 
-## Part 2 Fiscal responsibility
+## Part 2 Fiscal responsibility and wellbeing
 
 <details><summary>Amendment history</summary>
 
 - Part 2: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Part 2 heading: amended, on 1 July 2020, by [section 4](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254607) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 
 </details>
 
@@ -1876,6 +1877,21 @@ All financial statements and forecast financial statements included in reports a
 
 </details>
 
+<a id="LMS375572"></a>
+
+#### 26KB Contents of fiscal strategy report: wellbeing objectives
+
+The fiscal strategy report must—
+
+- (a) explain how wellbeing objectives have guided the Government’s Budget decisions; and
+- (b) if the wellbeing objectives that guided the Government’s Budget decisions differ from those indicated in the budget policy statement most recently prepared under [section 26M](#DLM161682), indicate the differences.
+
+<details><summary>Amendment history</summary>
+
+- Section 26KB: inserted, on 1 July 2020, by [section 5](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254609) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+
+</details>
+
 <a id="DLM161679"></a>
 
 #### 26L Contents of fiscal strategy report: other matters
@@ -1929,6 +1945,7 @@ All financial statements and forecast financial statements included in reports a
 (2) The budget policy statement must, for the financial year commencing on 1 July after the statement is presented, state the broad strategic priorities by which the Government will be guided in preparing the Budget for that financial year, including—
 
 - (a) the overarching policy goals that will guide the Government's Budget decisions; and
+- (aa) the wellbeing objectives that will guide the Government’s Budget decisions; and
 - (b) the policy areas that the Government will focus on in that year; and
 - (c) how the Budget for that year accords with the short-term intentions referred to in the most recent fiscal strategy report or the amended short-term intentions under subsection (3).
 
@@ -1938,11 +1955,18 @@ All financial statements and forecast financial statements included in reports a
 - (b) if the short-term intentions referred to in [section 26K(1)](#DLM161677) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a); and
 - (c) if the details of the Government's strategy for managing expenditure, assets, and liabilities (*see* [section 26KA](#DLM5602005)) have changed from those stated in the most recent fiscal strategy report, indicate those amended details.
 
+(4) The wellbeing objectives referred to in subsection (2)(aa) must relate to social, economic, environmental, and cultural wellbeing and to any other matters that the Government considers support long-term wellbeing in New Zealand.
+
+(5) The budget policy statement must explain how the wellbeing objectives are intended to support long-term wellbeing in New Zealand.
+
 <details><summary>Amendment history</summary>
 
 - Section 26M: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26M(2)(aa): inserted, on 1 July 2020, by [section 6(1)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 - Section 26M(3)(b): amended, on 4 September 2013, by [section 7(1)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26M(3)(c): inserted, on 4 September 2013, by [section 7(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26M(4): inserted, on 1 July 2020, by [section 6(2)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26M(5): inserted, on 1 July 2020, by [section 6(2)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 
 </details>
 
@@ -1997,9 +2021,45 @@ All financial statements and forecast financial statements included in reports a
 - (c) forecast how those assets and liabilities are expected to change in value in each of at least the next 2 financial years after the financial year in which the investment statement is presented; and
 - (d) identify any significant differences between the information specified in paragraphs (a) to (c) and the equivalent information reported in the most recent previous investment statement.
 
+(3) The investment statement must be accompanied by a statement of responsibility signed by the Secretary.
+
+(4) The statement of responsibility must state that the investment statement has been prepared by the Treasury using its best professional judgements.
+
 <details><summary>Amendment history</summary>
 
 - Section 26NA: inserted, on 4 September 2013, by [section 8](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681518) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26NA(3): inserted, on 1 July 2020, by [section 7](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254612) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26NA(4): inserted, on 1 July 2020, by [section 7](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254612) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+
+</details>
+
+### Wellbeing report
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2020, by [section 8](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254615) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+
+</details>
+
+<a id="LMS375590"></a>
+
+#### 26NB Wellbeing report
+
+(1) The Minister must, before the end of 2022 and then at intervals not exceeding 4 years, present to the House of Representatives a report on wellbeing prepared by the Treasury.
+
+(2) Using indicators, the report must describe—
+
+- (a) the state of wellbeing in New Zealand; and
+- (b) how the state of wellbeing in New Zealand has changed over time; and
+- (c) the sustainability of, and any risk to, the state of wellbeing in New Zealand.
+
+(3) The report must be accompanied by a statement of responsibility signed by the Secretary.
+
+(4) The statement of responsibility must state that the indicators have been selected, and the report prepared, by the Treasury using its best professional judgements.
+
+<details><summary>Amendment history</summary>
+
+- Section 26NB: inserted, on 1 July 2020, by [section 8](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254615) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 
 </details>
 
@@ -2272,14 +2332,18 @@ All financial statements and forecast financial statements included in reports a
 The Minister may arrange for the following to be published in advance of their being presented to the House of Representatives:
 
 - (a) a budget policy statement under [section 26M(1)](#DLM161682):
-- (aa) an investment statement under [section 26NA(1)](#DLM5602016):
+- (aa) a statement on the long-term fiscal position under [section 26N(1)](#DLM161685):
+- (ab) an investment statement under [section 26NA(1)](#DLM5602016):
+- (ac) a wellbeing report under [section 26NB(1)](#LMS375590):
 - (b) a half-year economic and fiscal update under [section 26S(1)](#DLM161696):
 - (c) a pre-election economic and fiscal update under [section 26T(1)](#DLM161698).
 
 <details><summary>Amendment history</summary>
 
 - Section 26X: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 26X(aa): inserted, on 4 September 2013, by [section 9](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681521) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26X(aa): replaced, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26X(ab): inserted, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26X(ac): inserted, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 
 </details>
 
@@ -2302,6 +2366,7 @@ The Minister may arrange for the following to be published in advance of their b
 - (b) a budget policy statement (*see* [section 26M](#DLM161682)):
 - (c) a statement on the long-term fiscal position (*see* [section 26N](#DLM161685)):
 - (d) an investment statement (*see* [section 26NA](#DLM5602016)):
+- (da) a wellbeing report (*see* [section 26NB(1)](#LMS375590)):
 - (e) an economic and fiscal update (*see* [section 26O](#DLM161688)):
 - (f) a half-year economic and fiscal update (*see* [section 26S](#DLM161696)):
 - (g) a pre-election economic and fiscal update (*see* [section 26T](#DLM161698)).
@@ -2309,6 +2374,7 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 26Y: replaced, on 4 September 2013, by [section 10](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5243402) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26Y(4)(da): inserted, on 1 July 2020, by [section 10](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254617) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 
 </details>
 
@@ -6339,6 +6405,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Wellbeing) Amendment Act 2020](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254595) (2020 No 29)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 37](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340991)
 
