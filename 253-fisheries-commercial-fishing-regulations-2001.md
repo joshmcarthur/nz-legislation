@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 January 2020
+**Version as at:** 1 July 2020
 
 Silvia Cartwright, Governor-General
 
@@ -1978,25 +1978,24 @@ SR 1986/215 r 54
 
 #### 79A Requirements for pots used for taking blue cod or octopus
 
-(1) Commercial fishers must not use or have on board a fishing vessel any pot used to take blue cod unless the pot is constructed entirely of square steel mesh with inside dimensions of no less than 48 mm in width.
+(1) Commercial fishers must not use or have on board a fishing vessel any pot used to take blue cod unless—
 
-(1A) However, if a commercial fisher is in quota management area 5,—
+- (a) the pot is covered with a single layer of ridged square mesh; and
+- (b) the mesh has inside dimensions of no less than 54 mm in width; and
+- (c) the pot does not have any cover, liner, or any other construction that restricts the inside dimensions of the mesh to less than 54 mm.
 
-- (a) subclause (1) does not apply; but
-- (b) the commercial fisher must not use or have on board a fishing vessel any pot used to take blue cod unless the pot is constructed entirely of square steel mesh with inside dimensions of no less than 54 mm in width.
+(1A) *\[Revoked\]*
 
-(1B) In subclause (1A), **quota management area 5** means the following fishery management areas (as defined in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act):
-
-- (a) fishery management area 5—Southland:
-- (b) fishery management area 6—Sub-Antarctic.
+(1B) *\[Revoked\]*
 
 (2) Commercial fishers must not use or have on board a fishing vessel any pot used to take octopus unless the entrance to the pot is covered and secured by a latch or similar device so that an octopus must force its way into the pot.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 79A: inserted, on 1 June 2009, by [regulation 10](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943315) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
-- Regulation 79A(1A): inserted, on 14 September 2017, by [regulation 4](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395914) of the Fisheries (Commercial Fishing) Amendment Regulations 2017 (LI 2017/230).
-- Regulation 79A(1B): inserted, on 14 September 2017, by [regulation 4](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395914) of the Fisheries (Commercial Fishing) Amendment Regulations 2017 (LI 2017/230).
+- Regulation 79A(1): replaced, on 1 July 2020, by [regulation 4(1)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
+- Regulation 79A(1A): revoked, on 1 July 2020, by [regulation 4(2)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
+- Regulation 79A(1B): revoked, on 1 July 2020, by [regulation 4(2)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
 
 </details>
 
@@ -2761,11 +2760,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Fisheries (Commercial Fishing) Amendment Regulations 2020](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311236) (LI 2020/85)
+
 Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2018](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141217) (LI 2018/261)
-
-[Fisheries (Commercial Fishing) Amendment Regulations 2017](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395906) (LI 2017/230)
 
 Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [Part 1](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331905)
 
