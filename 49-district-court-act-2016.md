@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 17 October 2016
 
@@ -541,7 +541,7 @@ A Judge may resign from office at any time by written notice to the Attorney-Gen
 
 (2) The Attorney-General must not authorise a Judge to sit part-time unless the Chief District Court Judge agrees and, in considering whether to agree, the Chief District Court Judge must have regard to the need to ensure the orderly and efficient conduct of the court’s business.
 
-(3) In the case of an Environment Judge, the Chief District Court Judge must first consult the Principal Environment Judge before agreeing to the Judge sitting part-time.
+(3) In the case of an Environment Judge, the Chief District Court Judge must first consult the Chief Environment Court Judge before agreeing to the Judge sitting part-time.
 
 (4) The Attorney-General may authorise a Judge to sit part-time with effect from—
 
@@ -549,6 +549,12 @@ A Judge may resign from office at any time by written notice to the Attorney-Gen
 - (b) any other date.
 
 (5) The Attorney-General may authorise a Judge to sit part-time for a specified period on more than 1 occasion.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 ### Acting Judges
 
@@ -602,25 +608,44 @@ A Judge may resign from office at any time by written notice to the Attorney-Gen
 
 <a id="DLM6942318"></a>
 
-#### 34 Remuneration of Chief District Court Judge, principal Judges, and permanent Judges
+#### 34 Remuneration of Judges
 
-The Chief District Court Judge, each principal Judge, and each permanent Judge must be paid, out of public money, without further appropriation than this section,—
+(1) A Judge must be paid, out of public money, without further appropriation than this section,—
 
 - (a) a salary at the rate determined by the Remuneration Authority; and
 - (b) allowances (if any) as determined by the Remuneration Authority; and
-- (c) any additional allowances, such as travelling allowances or other incidental or minor allowances, as the Government determines.
+- (c) any additional allowances, such as travelling allowances or other incidental or minor allowances, as the Governor-General determines.
 
-1947 No 16 [s 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+(2) In this section, **Judge** means—
+
+- (a) the Chief District Court Judge:
+- (b) each principal Judge:
+- (c) the Principal Environment Judge:
+- (d) each permanent Judge (including each permanent Judge authorised to sit on a part-time basis):
+- (e) each acting Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: replaced, on 1 July 2020, by [section 47](../2019/56-statutes-amendment-act-2019.md#LMS58950) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942319"></a>
 
-#### 35 Remuneration of part-time or acting Judge
+#### 35 Salary and allowances of part-time or acting Judge
 
 (1) The salary and allowances of a part-time Judge must be calculated and paid as a pro rata proportion of the salary and allowances of a full-time Judge.
 
-(2) For the period that an acting Judge acts as authorised under [section 33](#DLM6942316), the acting Judge must be paid a salary and allowances calculated as a pro rata proportion of the salary and allowances of a full-time Judge under [section 34(a) and (c)](#DLM6942318).
+(2) For the period that an acting Judge acts as authorised under [section 33](#DLM6942316), the acting Judge must be paid a salary and allowances calculated as a pro rata proportion of the salary and allowances of a full-time Judge under [section 34(1)(a) and (c)](#DLM6942318).
 
 1947 No 16 [s 6(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 35 heading: replaced, on 1 July 2020, by [section 48(1)](../2019/56-statutes-amendment-act-2019.md#LMS58951) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 35(2): amended, on 1 July 2020, by [section 48(2)](../2019/56-statutes-amendment-act-2019.md#LMS58951) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942320"></a>
 
@@ -9556,6 +9581,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 14](../2019/56-statutes-amendment-act-2019.md#LMS58957)
 
