@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 11 December 2012
 
@@ -4400,6 +4400,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |
+| Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407)—restriction: only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Act 1998 | [269A](../1998/110-land-transport-act-1998.md#DLM6087601) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |
@@ -4426,6 +4427,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 July 2020, by [section 20(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286639) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Schedule 2: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 2: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Schedule 2: amended, on 30 December 2018, by [section 65](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6999719) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
@@ -4451,6 +4453,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (Rail) Legislation Act 2020 (2020 No 33): [section 20](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286639)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
