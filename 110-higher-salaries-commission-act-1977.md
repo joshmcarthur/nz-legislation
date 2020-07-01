@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2020
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -419,7 +419,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 - (a) the Chief Justice, the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, the Chief High Court Judge, and the other Judges of the High Court; and
 - (aa) the appointed Judges of the Court Martial Appeal Court; and
-- (b) the Chief District Court Judge, the Principal Family Court Judge, the Principal Youth Court Judge, the Principal Environment Judge, and the other District Court Judges; and
+- (b) the Chief District Court Judge, the Principal Family Court Judge, the Principal Youth Court Judge, the Chief Environment Court Judge, and the other District Court Judges; and
 - (ba) the Chief Judge of the Court Martial and the other Judges of the Court Martial; and
 - (c) the Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 - (d) the Chief Judge and the Deputy Chief Judge of the Maori Land Court and the other Judges of the Maori Land Court; and
@@ -455,7 +455,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12B(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1)(a): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 12B(1)(aa): inserted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 12B(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 12B(1)(b): amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): replaced, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)(f): amended, on 8 September 2018, by [section 29(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227085) of the Statutes Amendment Act 2018 (2018 No 27).
@@ -1606,6 +1606,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
+
 [Remuneration Authority (COVID-19 Measures) Amendment Act 2020](../2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md#LMS345148) (2020 No 18)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 1](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224005)
@@ -1681,8 +1683,6 @@ Accident Insurance Act 1998 (1998 No 114): section 415(1)
 Disputes Tribunals Amendment Act 1998 (1998 No 84): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
-Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 32](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272)
 
