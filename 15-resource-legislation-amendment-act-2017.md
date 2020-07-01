@@ -9,11 +9,19 @@ assent: "2017-04-18"
 
 # Resource Legislation Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2017-04-18C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2020
 
 **Assent:** 18 April 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,7 +37,7 @@ This Act is the Resource Legislation Amendment Act 2017.
 
 (1) [Subpart 2](#DLM6669357) of Part 1 (amendments to [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) and [Part 4](#DLM6669540) (amendments to [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)) come into force on the day that is 6 months after the date on which this Act receives the Royal assent.
 
-(2) [Subpart 3](#DLM6669477) of Part 1 (amendments to [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) relating to financial contributions) comes into force on the day that is 5 years after the date on which this Act receives the Royal assent.
+(2) *\[Repealed\]*
 
 (3) [Part 5](#DLM6669557) (amendments to [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)) comes into force on 1 June 2017.
 
@@ -40,12 +48,6 @@ This Act is the Resource Legislation Amendment Act 2017.
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
 
 refer section 2(1) — Part 1 subpart 2 (amendments to Resource Management Act 1991) and, Part 4 (amendments to Conservation Act 1987) and consequentials (Talked to Nicky A drafter to confirm this) — PJ 21/4/17
-
-2022-04-18
-
-[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) [Ngāti Koroki Kahukura Claims Settlement Act 2014](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5540900) [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) [Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM231360) [Local Government (Financial Reporting and Prudence) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5730400)
-
-refer section 2(2) — Part 1 subpart 3 (amendments to Resource Management Act 1991 relating to financial contributions)
 
 2017-06-01
 
@@ -58,6 +60,12 @@ refer section 2(3) — Part 5 (amendments to Exclusive Economic Zone and Contine
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Environmental Protection Authority Act 2011](../2011/14-environmental-protection-authority-act-2011.md#DLM3366800) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901) [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000)
 
 refer section 2(4) — rest of this Act
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): repealed, on 1 July 2020, by [section 106](../2020/30-resource-management-amendment-act-2020.md#LMS259274) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669136"></a>
 
@@ -3354,78 +3362,171 @@ After section 360F (as inserted by [section 116](#DLM6669340) of the Resource Le
 
 ### Subpart 3 Amendments that commence 5 years after Royal assent
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
 ### Amendments to Part 6 of principal Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669479"></a>
 
 #### 175 Section 108 amended (Conditions of resource consents)
 
-Repeal [section 108(2)(a), (9), and (10)](../1991/69-resource-management-act-1991.md#DLM234810).
+<details><summary>Amendment history</summary>
+
+- Section 175: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7132719"></a>
 
 #### 176 Section 108AA amended (Requirements for conditions of resource consents)
 
-Repeal section 108AA(5) (as inserted by [section 147](#DLM6981219) of the Resource Legislation Amendment Act 2017).
+<details><summary>Amendment history</summary>
+
+- Section 176: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6669480"></a>
 
 #### 177 Section 110 repealed (Refund of money and return of land where activity does not proceed)
 
-Repeal [section 110](../1991/69-resource-management-act-1991.md#DLM234845).
+<details><summary>Amendment history</summary>
+
+- Section 177: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6669481"></a>
 
 #### 178 Section 111 repealed (Use of financial contributions)
 
-Repeal [section 111](../1991/69-resource-management-act-1991.md#DLM234848).
+<details><summary>Amendment history</summary>
+
+- Section 178: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Part 10 of principal Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669483"></a>
 
 #### 179 Section 222 amended (Completion certificates)
 
-In [section 222(1)](../1991/69-resource-management-act-1991.md#DLM237207),—
+<details><summary>Amendment history</summary>
 
-- (a) delete “or on the making of a financial contribution (as defined in section 108(9))”; and
-- (b) delete “or make the financial contribution (as the case may be)”.
+- Section 179: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Part 15 of principal Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669485"></a>
 
 #### 180 Section 407 amended (Subdivision consent conditions)
 
-In [section 407(1)](../1991/69-resource-management-act-1991.md#DLM240368), delete “108(2)(a) or”.
+<details><summary>Amendment history</summary>
+
+- Section 180: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6669486"></a>
 
 #### 181 Section 409 repealed (Financial contributions for developments)
 
-Repeal [section 409](../1991/69-resource-management-act-1991.md#DLM240374).
+<details><summary>Amendment history</summary>
+
+- Section 181: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6669487"></a>
 
 #### 182 Section 411 repealed (Restriction on imposition of conditions as to financial contributions)
 
-Repeal [section 411](../1991/69-resource-management-act-1991.md#DLM240380).
+<details><summary>Amendment history</summary>
+
+- Section 182: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Schedule 12 of principal Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669489"></a>
 
 #### 183 Schedule 12 amended
 
-In [Schedule 12](../1991/69-resource-management-act-1991.md#DLM242515), after clause 16 (as inserted by [section 122](#DLM6669354) of the Resource Legislation Amendment Act 2017), insert the clauses set out in [Schedule 4](#DLM6669847) of this Act.
+<details><summary>Amendment history</summary>
+
+- Section 183: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 ### Consequential amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669491"></a>
 
 #### 184 Consequential amendments relating to financial contributions
 
-Amend the enactments specified in [Schedule 5](#DLM6669850) as set out in that schedule.
+<details><summary>Amendment history</summary>
+
+- Section 184: repealed, on 1 July 2020, by [section 107](../2020/30-resource-management-amendment-act-2020.md#LMS259275) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6669492"></a>
 
@@ -6888,7 +6989,7 @@ In [Schedule 12](../1991/69-resource-management-act-1991.md#DLM242515), after [c
 
 <a id="DLM6669841"></a>
 
-#### [Environmental Protection Authority Act 2011](../2011/14-environmental-protection-authority-act-2011.md#DLM3366800) (2011 No 14)
+#### Environmental Protection Authority Act 2011 (2011 No 14)
 
 After [section 13(c)(ii)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366857), insert:
 
@@ -6896,19 +6997,19 @@ After [section 13(c)(ii)](../2011/14-environmental-protection-authority-act-2011
 
 <a id="DLM7132805"></a>
 
-#### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 Repeal [section 142(2) and (3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385133).
 
 <a id="DLM7132806"></a>
 
-#### [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (2015 No 70)
+#### Health and Safety at Work Act 2015 (2015 No 70)
 
 Repeal [section 230(1) and (2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544178).
 
 <a id="DLM6669843"></a>
 
-#### [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) (2011 No 3)
+#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 Replace [section 19(3)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213291) with:
 
@@ -6936,7 +7037,7 @@ Replace [section 19(3)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011
 
 <a id="DLM6669844"></a>
 
-#### [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) (2010 No 119)
+#### Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (2010 No 119)
 
 In [section 13(1)(b)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922908), after “1991”, insert “; and”.
 
@@ -6950,7 +7051,7 @@ After [section 13(3)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iw
 
 <a id="DLM6669845"></a>
 
-#### [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901) (2005 No 87)
+#### Resource Management Amendment Act 2005 (2005 No 87)
 
 Repeal [section 115(2) to (4)](../2005/87-resource-management-amendment-act-2005.md#DLM360609).
 
@@ -6958,7 +7059,7 @@ Repeal [section 117](../2005/87-resource-management-amendment-act-2005.md#DLM360
 
 <a id="DLM6669846"></a>
 
-#### [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) (2010 No 24)
+#### Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24)
 
 In [section 12(1)(b)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833836), after “1991”, insert “; and”.
 
@@ -6976,33 +7077,11 @@ After [section 13(3)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-set
 
 [s 183](#DLM6669489)
 
-> #### 17 Matters relating to financial contributions
->
-> (1) An amendment specified in subclause (2) does not apply in respect of an application for a resource consent that is lodged before the commencement of the amendment.
->
-> (2) The amendments referred to in subclause (1) are the amendments, made by the amendment Act, that repeal or amend the following provisions:
->
-> - (a) section 108(2)(a), (9), and (10):
-> - (b) sections 110 and 111:
-> - (c) section 222(1):
-> - (d) section 407(1):
-> - (e) section 409:
-> - (f) section 411:
-> - (g) the provisions of the enactments set out in Schedule 5 of the amendment Act.
->
-> #### 18 Local authorities must amend plans to remove financial contributions provisions
->
-> (1) This clause applies to a plan or proposed plan that, for the purpose of section 108(10), includes any provision that—
->
-> - (a) specifies the purposes for which conditions requiring a financial contribution may be included in a resource consent; or
-> - (b) describes the manner in which the level of a financial contribution is to be determined.
->
-> (2) A local authority must, before the expiry of 5 years after the date of Royal assent of the amendment Act, change the plan or proposed plan to remove the provisions described in subclause (1).
->
-> (3) The local authority—
->
-> - (a) need not make the change in the manner set out in Schedule 1; but
-> - (b) must give public notice of the change as soon as practicable after it has been made.
+<details><summary>Amendment history</summary>
+
+- Schedule 4: repealed, on 1 July 2020, by [section 108](../2020/30-resource-management-amendment-act-2020.md#LMS259276) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="DLM6669850"></a>
 
@@ -7010,93 +7089,11 @@ After [section 13(3)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-set
 
 [s 184](#DLM6669491)
 
-<a id="DLM6669851"></a>
+<details><summary>Amendment history</summary>
 
-### Part 1 Amendments to Acts
+- Schedule 5: repealed, on 1 July 2020, by [section 108](../2020/30-resource-management-amendment-act-2020.md#LMS259276) of the Resource Management Amendment Act 2020 (2020 No 30).
 
-<a id="DLM6669852"></a>
-
-#### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
-
-In [section 5(7B)(a) and (7C)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877), after “condition of a resource consent under the Resource Management Act 1991”, insert “, where the condition is imposed under section 108(2)(a) of that Act (before the repeal of section 108(2)(a) by section 175 of the Resource Legislation Amendment Act 2017”).
-
-<a id="DLM6669853"></a>
-
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
-
-In [section 102(2)(d)](../2002/84-local-government-act-2002.md#DLM172359), delete “or financial contributions”.
-
-Repeal [section 103(2)(h)](../2002/84-local-government-act-2002.md#DLM172360).
-
-In the heading to [section 106](../2002/84-local-government-act-2002.md#DLM172364), delete “**or financial contributions**”.
-
-Repeal [section 106(1) and (4)](../2002/84-local-government-act-2002.md#DLM172364).
-
-Replace [section 106(2)](../2002/84-local-government-act-2002.md#DLM172364) with:
-
-> (2) A policy adopted under section 102(1) must, in relation to the purposes for which development contributions may be required,—
->
-> - (a) summarise and explain the total cost of capital expenditure identified in the long-term plan, or identified under clause 1(2) of Schedule 13, that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
-> - (b) state the proportion of that total cost of capital expenditure that will be funded by—
->   - (i) development contributions:
->   - (ii) other sources of funding; and
-> - (c) explain, in terms of the matters required to be considered under section 101(3), why the local authority has determined to use those funding sources to meet the expected total cost of capital expenditure referred to in paragraph (a); and
-> - (d) identify separately each activity or group of activities for which a development contribution will be required and, in relation to each activity or group of activities, specify the total amount of funding to be sought by development contributions; and
-> - (e) if development contributions will be required, comply with the requirements set out in sections 201 to 202A.
-
-In [section 200(1)(a)](../2002/84-local-government-act-2002.md#DLM173837), after “under section 108(2)(a) of the Resource Management Act 1991”, insert “(before the repeal of section 108(2)(a) by section 175 of the Resource Legislation Amendment Act 2017)”.
-
-<a id="DLM6669854"></a>
-
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
-
-Repeal [sections 58 to 60](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016740) and the cross-heading above section 58.
-
-<a id="DLM6669855"></a>
-
-#### [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) (2005 No 28)
-
-Repeal [section 159(4)](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340141).
-
-<a id="DLM6669856"></a>
-
-#### [Ngāti Koroki Kahukura Claims Settlement Act 2014](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5540900) (2014 No 74)
-
-Repeal [section 59(5)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541108).
-
-Repeal [section 68(7)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541126).
-
-Repeal [section 85(2)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5579640).
-
-<a id="DLM6669857"></a>
-
-#### [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) (2012 No 27)
-
-Repeal [section 87(3)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277062).
-
-<a id="DLM6669858"></a>
-
-#### [Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901) (2012 No 28)
-
-Repeal [section 90(3)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340169).
-
-Repeal [section 105(4)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340189).
-
-<a id="DLM6669859"></a>
-
-#### [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM231360) (2003 No 122)
-
-In [section 144(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930), after “condition of a resource consent under the Resource Management Act 1991”, insert “, where the condition is imposed under section 108(2)(a) of that Act (before the repeal of section 108(2)(a) by section 175 of the Resource Legislation Amendment Act 2017)”.
-
-<a id="DLM6669860"></a>
-
-### Part 2 Amendment to legislative instrument
-
-<a id="DLM6669861"></a>
-
-#### [Local Government (Financial Reporting and Prudence) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5730400) (LI 2014/76)
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5941506), definition of **financial contribution**, after “under section 108(2)(a) of the Resource Management Act 1991”, insert “(before the repeal of section 108(2)(a) by section 175 of the Resource Legislation Amendment Act 2017)”.
+</details>
 
 <a id="DLM6669863"></a>
 
@@ -7531,24 +7528,20 @@ In [regulation 3](../../../secondary-legislation/pco-drafted/2014/76-local-gover
 > - (a) remuneration by way of fees, salary, or allowances under the 1951 Act; and
 > - (b) travelling allowances and travelling expenses under the 1951 Act for time spent travelling in the service of the board.
 
-**Legislative history**
+**Reprints notes**
 
-2015-11-26 Introduction (Bill 101–1)
+### 1 General
 
-2015-12-03 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Resource Legislation Amendment Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-11-07 Discharged from Local Government and Environment Committee
+### 2 Legal status
 
-2016-11-10 Referral to Local Government and Environment Committee
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-03-06 Reported from Local Government and Environment Committee (Bill 101–2)
+### 3 Editorial and format changes
 
-2017-03-14 Second reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-04-05 Committee of the whole House (Bill 101–3)
+### 4 Amendments incorporated in this reprint
 
-2017-04-06 Third reading
-
-2017-04-18 Royal assent
-
-This Act is administered by the Ministry for the Environment.
+Resource Management Amendment Act 2020 (2020 No 30): Part 2 [subpart 1](../2020/30-resource-management-amendment-act-2020.md#LMS259277)
