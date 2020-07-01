@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 17 October 2016
 
@@ -1041,26 +1041,40 @@ A judgment, an order, or a decree of the Court of Appeal may be enforced by the 
 
 <a id="DLM5759379"></a>
 
-#### 63 Appointment of Registrar, Deputy Registrar, and other officers of Court of Appeal
+#### 63 Appointment of Registrar, Deputy Registrars, and other officers of Court of Appeal
 
-A Registrar, a Deputy Registrar, and other officers may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the Court of Appeal.
+A Registrar, Deputy Registrars, and other officers may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the Court of Appeal.
 
 1908 No 89 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 63 heading: amended, on 1 July 2020, by [section 139(1)](../2019/56-statutes-amendment-act-2019.md#LMS264157) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 63: amended, on 1 July 2020, by [section 139(2)](../2019/56-statutes-amendment-act-2019.md#LMS264157) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
+
 <a id="DLM5759380"></a>
 
-#### 64 Powers of Registrar and Deputy Registrar
+#### 64 Powers of Registrar and Deputy Registrars
 
 (1) The Registrar has the powers and duties—
 
 - (a) conferred by this Act, any other enactment, or rules made under [section 148](#DLM5759504):
 - (b) necessary or desirable to ensure the efficient and effective administration of the business of the Court of Appeal.
 
-(2) The Deputy Registrar has the same duties and powers as the Registrar.
+(2) A Deputy Registrar has the same duties and powers as the Registrar.
 
 (3) Subsection (2) is subject to a provision to the contrary in any rules made under [section 148](#DLM5759504) or any other enactment.
 
 1908 No 89 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 64 heading: amended, on 1 July 2020, by [section 140(1)](../2019/56-statutes-amendment-act-2019.md#LMS264184) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 64(2): amended, on 1 July 2020, by [section 140(2)](../2019/56-statutes-amendment-act-2019.md#LMS264184) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6942008"></a>
 
@@ -2100,15 +2114,38 @@ Before written notice is given to the Attorney-General under [section 131(1)](#D
 
 <a id="DLM5759486"></a>
 
-#### 135 Salaries and allowances of permanent Judges and Associate Judges
+#### 135 Remuneration of Judges
 
-Permanent Judges and Associate Judges must be paid, out of public money, without further appropriation than this section,—
+(1) Judges must be paid, out of public money, without further appropriation than this section,—
 
 - (a) salaries at such rates as the Remuneration Authority from time to time determines; and
 - (b) such allowances as the Remuneration Authority from time to time determines; and
 - (c) such additional allowances, being travelling allowances or other incidental or minor allowances, as the Governor-General may from time to time determine.
 
+(2) In this section,—
+
+**Judge** means—
+
+- (a) a permanent or an acting Judge of a senior court:
+- (b) a Judge authorised to sit part-time in a senior court:
+- (c) a permanent or an acting Associate Judge:
+- (d) an Associate Judge authorised to sit part-time
+
+**senior court** means—
+
+- (a) the Supreme Court:
+- (b) the Court of Appeal:
+- (c) the High Court.
+
 1908 No 89 [ss 9A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [26F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1947 No 16 [s 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 135 heading: replaced, on 1 July 2020, by [section 141(1)](../2019/56-statutes-amendment-act-2019.md#LMS59103)of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 135(1): amended, on 1 July 2020, by [section 141(2)](../2019/56-statutes-amendment-act-2019.md#LMS59103) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 135(2): inserted, on 1 July 2020, by [section 141(3)](../2019/56-statutes-amendment-act-2019.md#LMS59103) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM5759487"></a>
 
@@ -2122,12 +2159,19 @@ The salary and allowances payable for a period during which a Judge or an Associ
 
 #### 137 Salaries and allowances of acting Judges
 
-An acting Judge or acting Associate Judge, while acting as a member of a court to the extent authorised, but not otherwise, must be paid, out of public money, without further appropriation than this section,—
+An acting Judge or acting Associate Judge, while acting as a member of a court to the extent authorised, but not otherwise, must be paid—
 
 - (a) a salary at the rate for the time being payable to a permanent Judge of that court (other than the head of that court) or an Associate Judge; and
-- (b) the allowances referred to in [section 135(c)](#DLM5759486) payable to a Judge of that court (other than the head of that court) or an Associate Judge.
+- (b) the allowances referred to in [section 135(1)(c)](#DLM5759486) payable to a Judge of that court (other than the head of that court) or an Associate Judge.
 
 1908 No 89 [ss 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [11A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 2003 No 53 [s 23(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 137: amended, on 1 July 2020, by [section 142(1)](../2019/56-statutes-amendment-act-2019.md#LMS59104) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 137(b): amended, on 1 July 2020, by [section 142(2)](../2019/56-statutes-amendment-act-2019.md#LMS59104) of the Statutes Amendment Act 2019 (2019 No 56).
+
+</details>
 
 <a id="DLM6925905"></a>
 
@@ -4803,6 +4847,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2019 (2019 No 56): [Part 39](../2019/56-statutes-amendment-act-2019.md#LMS59105)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 11](../2018/50-courts-matters-act-2018.md#LMS104266)
 
