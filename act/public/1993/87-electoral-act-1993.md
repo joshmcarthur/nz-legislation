@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 17 August 1993
 
@@ -8963,7 +8963,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $13,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $13,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -8974,7 +8974,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2019, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 204B(1)(d): amended, on 1 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
 
 </details>
 
@@ -9505,8 +9505,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $27,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $54,900 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $28,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $56,300 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -9515,8 +9515,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2019, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
-- Section 205C(1)(b): amended, on 1 July 2019, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 205C(1)(a): amended, on 1 July 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
+- Section 205C(1)(b): amended, on 1 July 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
 
 </details>
 
@@ -9938,10 +9938,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,169,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $27,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,199,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $28,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $27,500 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $28,200 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -9950,9 +9950,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
-- Section 206C(1)(b): amended, on 1 July 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
-- Section 206C(2): amended, on 1 July 2019, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 206C(1)(a): amended, on 1 July 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
+- Section 206C(1)(b): amended, on 1 July 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
+- Section 206C(2): amended, on 1 July 2020, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
 
 </details>
 
@@ -10467,14 +10467,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $330,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $338,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2019, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 206V(1): amended, on 1 July 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) of the Electoral (Expenditure Limit) Order 2020 (LI 2020/92).
 
 </details>
 
@@ -15071,13 +15071,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848) (2020 No 26)
 
+[Electoral (Expenditure Limit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) (LI 2020/92)
+
 Electoral Amendment Act 2020 (2020 No 2): [Part 1](../2020/2-electoral-amendment-act-2020.md#LMS234393)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [Electoral Amendment Act 2019](../2019/72-electoral-amendment-act-2019.md#LMS284935) (2019 No 72)
-
-[Electoral (Expenditure Limit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) (LI 2019/114)
 
 Local Electoral Matters Act 2019 (2019 No 7): [Part 2](../2019/7-local-electoral-matters-act-2019.md#LMS31191)
 
