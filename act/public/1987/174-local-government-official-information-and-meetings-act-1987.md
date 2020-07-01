@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 17 July 1987
 
@@ -1188,7 +1188,10 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 **minutes**, in relation to any meeting of any local authority, means any minutes or other record of the proceedings of any such meeting.
 
-(1A) Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry or special tribunal given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) or [202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991, is limited to any hearing that the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of that Act.
+(1A) Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry, special tribunal, or freshwater hearings panel given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991 is limited to any hearing that—
+
+- (a) the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of the Resource Management Act 1991; and
+- (b) the freshwater hearings panel holds under [clause 39](../1991/69-resource-management-act-1991.md#DLM7239172) of Schedule 1 of that Act.
 
 (2) For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
@@ -1196,7 +1199,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 - Section 45(1) **meeting**: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) **meeting** paragraph (a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 45(1A): inserted, on 4 September 2013, by [section 4](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464208) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
+- Section 45(1A): replaced, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 
 </details>
@@ -1208,11 +1211,13 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 The only provisions of this Part that apply to the following local authorities are [sections 48](#DLM123095) and [53](#DLM123608):
 
 - (a) a board of inquiry given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991; and
-- (b) a special tribunal given authority to conduct hearings under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991.
+- (b) a special tribunal given authority to conduct hearings under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991; and
+- (c) a freshwater hearings panel given authority to conduct hearings under [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, on 4 September 2013, by [section 5](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464210) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
+- Section 45A(c): inserted, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
@@ -1623,7 +1628,7 @@ Airport authorities (other than airport companies (as defined in [section 2](../
 
 Community boards
 
-Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under [sections 33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991
+Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under [section 33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991
 
 Irrigation boards
 
@@ -1639,12 +1644,10 @@ Territorial authorities within the meaning of the [Local Government Act 2002](..
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Schedule 1 Part 1: amended, on 1 October 2009, by [section 165](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349369) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 Part 1: amended, on 1 August 2003, by [section 100](../2003/23-resource-management-amendment-act-2003.md#DLM197004) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 Part 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1: amended, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56)
-- Schedule 1 Part 1: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2073,6 +2076,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327138)
@@ -2103,8 +2108,6 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
-Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 165](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349369)
-
 Criminal Disclosure Act 2008 (2008 No 38): [section 37](../2008/38-criminal-disclosure-act-2008.md#DLM1378897)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056)
@@ -2118,8 +2121,6 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 [Local Government Official Information and Meetings Amendment Act 2003](../2003/82-local-government-official-information-and-meetings-amendment-act-2003.md#DLM217647) (2003 No 82)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
-
-Resource Management Amendment Act 2003 (2003 No 23): [section 100](../2003/23-resource-management-amendment-act-2003.md#DLM197004)
 
 Local Government Act 2002 (2002 No 84): [sections 262](../2002/84-local-government-act-2002.md#DLM174088), [266](../2002/84-local-government-act-2002.md#DLM174092)
 
