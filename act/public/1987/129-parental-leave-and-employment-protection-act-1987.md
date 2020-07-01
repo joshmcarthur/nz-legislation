@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 10 July 1987
 
@@ -47,12 +47,12 @@ The purpose of this Act is to—
 
 - (a) set minimum entitlements with respect to parental leave for male and female employees; and
 - (b) protect the rights of employees during pregnancy and parental leave; and
-- (c) entitle certain persons to up to 22 weeks of parental leave payments.
+- (c) entitle certain persons to up to 26 weeks of parental leave payments.
 
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 1 July 2006, by [section 7](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373233) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 1A(c): amended, on 1 July 2018, by [section 5](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480816) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1A(c): amended, on 1 July 2020, by [section 16](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480828) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1A(c): amended, on 1 April 2016, by [section 4(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553724) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 1A(c): amended, on 1 April 2016, by [section 4(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553724) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
@@ -74,19 +74,19 @@ The purpose of this Act is to—
 (3) The person who is the child’s primary carer (*see* [section 7](#DLM120458)) may be entitled to parental leave and parental leave payments as follows:
 
 - (a) for an employee who meets the 6-month employment test (*see* [section 2BA](#DLM6810651)),—
-  - (i) up to 22 weeks of primary carer leave (*see* [Part 1](#DLM120457)); and
+  - (i) up to 26 weeks of primary carer leave (*see* [Part 1](#DLM120457)); and
   - (ii) an extension to 26 weeks (*see* [Part 3](#DLM120638) (extended leave)), which may need to be shared with the person’s spouse or partner (*see* [section 28](#DLM120657)); and
-  - (iii) if the employee is eligible to receive parental leave payments (*see* [section 71CA](#DLM121539)), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
+  - (iii) if the employee is eligible to receive parental leave payments (*see* [section 71CA](#DLM121539)), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
 - (b) for an employee who meets the 12-month employment test (*see* [section 2BA](#DLM6810651)),—
-  - (i) up to 22 weeks of primary carer leave (*see* [Part 1](#DLM120457)); and
+  - (i) up to 26 weeks of primary carer leave (*see* [Part 1](#DLM120457)); and
   - (ii) an extension to 52 weeks (*see* [Part 3](#DLM120638) (extended leave)), which may need to be shared with the person’s spouse or partner (*see* [section 28](#DLM120657)); and
-  - (iii) if the employee is eligible to receive parental leave payments (*see* [section 71CA](#DLM121539)), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
+  - (iii) if the employee is eligible to receive parental leave payments (*see* [section 71CA](#DLM121539)), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
 - (c) for an employee who does not meet the 6-month employment test but who meets the parental leave payment threshold test (*see* [section 2BA(4)](#DLM6810651)),—
   - (i) if agreed to by the employee’s employer, a period of negotiated carer leave (*see* [Part 3A](#DLM6810655)); and
-  - (ii) up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
+  - (ii) up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)); and
 - (d) for a self-employed person,—
   - (i) as much parental leave as the person wishes to take; and
-  - (ii) if the person meets the parental leave payment threshold test (*see* [section 2BA(4)](#DLM6810651)), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)).
+  - (ii) if the person meets the parental leave payment threshold test (*see* [section 2BA(4)](#DLM6810651)), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* [Part 7A](#DLM121500)).
 
 **Spouse/partner entitlements**
 
@@ -112,12 +112,12 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 1B: inserted, on 1 April 2016, by [section 5](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553725) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 1B(3)(a)(i): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)(a)(iii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)(b)(i): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)(b)(iii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)(c)(ii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)(d)(ii): amended, on 1 July 2018, by [section 6](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480817) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(a)(i): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(a)(iii): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(b)(i): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(b)(iii): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(c)(ii): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)(d)(ii): amended, on 1 July 2020, by [section 17](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480829) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(5): amended, on 13 January 2020, by [section 13(a)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83694) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 1B(5): amended, on 13 January 2020, by [section 13(b)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83694) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 
@@ -629,16 +629,16 @@ An employee shall not be entitled to parental leave in respect of a child by vir
 
 #### 9 Duration of primary carer leave
 
-(1) Primary carer leave must be taken in 1 continuous period not exceeding 22 weeks, subject to subsection (2).
+(1) Primary carer leave must be taken in 1 continuous period not exceeding 26 weeks, subject to subsection (2).
 
 (2) If a female employee begins her primary carer leave—
 
 - (a) on a date specified, pursuant to [section 13(1)](#DLM120478), in a certificate; or
 - (b) on a date appointed, pursuant to [section 14](#DLM120481), by her employer,—
 
-the female employee shall be entitled to take at least 16 weeks of her primary carer leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her primary carer leave.
+the female employee shall be entitled to take at least 20 weeks of her primary carer leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her primary carer leave.
 
-(3) A period of primary carer leave in excess of 22 weeks taken by a female employee under subsection (2) is to be treated as primary carer leave for the purposes of this Act, but must not be taken into account in assessing under [section 26](#DLM120649) any period of extended leave to which the female employee or her spouse or partner may be entitled under this Act.
+(3) A period of primary carer leave in excess of 26 weeks taken by a female employee under subsection (2) is to be treated as primary carer leave for the purposes of this Act, but must not be taken into account in assessing under [section 26](#DLM120649) any period of extended leave to which the female employee or her spouse or partner may be entitled under this Act.
 
 1980 No 162 s 8
 
@@ -646,13 +646,13 @@ the female employee shall be entitled to take at least 16 weeks of her primary c
 
 - Section 9 heading: amended, on 1 April 2016, by [section 17(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553775) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 9(1): substituted, on 1 December 2005, by [section 28(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317210) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 9(1): amended, on 1 July 2018, by [section 7(1)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480818) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 9(1): amended, on 1 July 2020, by [section 18(1)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480830) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 9(1): amended, on 1 April 2016, by [section 17(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553775) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 9(2): amended, on 1 July 2018, by [section 7(2)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480818) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 9(2): amended, on 1 July 2020, by [section 18(2)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480830) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 9(2): amended, on 1 April 2016, by [section 17(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553775) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 9(2)(a): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 9(3): substituted, on 1 December 2004, by [section 11(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316684) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 9(3): amended, on 1 July 2018, by [section 7(1)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480818) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 9(3): amended, on 1 July 2020, by [section 18(1)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480830) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 9(3): amended, on 1 April 2016, by [section 17(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553775) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 9(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
@@ -1008,7 +1008,7 @@ Partner’s leave may, by agreement between the employee and his or her employer
 - (b) 52 weeks, if both meet the 12-month employment test; or
 - (c) 52 weeks, if one meets the 12-month employment test and the other meets the 6-month employment test (in which case the person who meets the 6-month employment test may not take more than 26 weeks of extended leave out of the combined total entitlement of 52 weeks).
 
-(3) If an employee takes primary carer leave in respect of a child, the period of extended leave to which the employee and his or her spouse or partner are entitled in respect of the child is the relevant period specified in subsection (1) or (2) reduced by the total period of primary carer leave taken, excluding any period of primary carer leave in excess of 22 weeks taken under [section 9(2)](#DLM120467).
+(3) If an employee takes primary carer leave in respect of a child, the period of extended leave to which the employee and his or her spouse or partner are entitled in respect of the child is the relevant period specified in subsection (1) or (2) reduced by the total period of primary carer leave taken, excluding any period of primary carer leave in excess of 26 weeks taken under [section 9(2)](#DLM120467).
 
 (4) If a female employee takes special leave under [section 15](#DLM120482), the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act is not reduced.
 
@@ -1021,7 +1021,7 @@ Partner’s leave may, by agreement between the employee and his or her employer
 <details><summary>Amendment history</summary>
 
 - Section 26: replaced, on 1 April 2016, by [section 33](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553797) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 26(3): amended, on 1 July 2018, by [section 8](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480819) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 26(3): amended, on 1 July 2020, by [section 19](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480831) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -1804,7 +1804,7 @@ Regulations may be made under [section 73](#DLM121784) prescribing the informati
 
 (2) The kinds of leave referred to in subsection (1)(d) are—
 
-- (a) all primary carer leave (other than primary carer leave in excess of 22 weeks taken under [section 9(2)](#DLM120467)); and
+- (a) all primary carer leave (other than primary carer leave in excess of 26 weeks taken under [section 9(2)](#DLM120467)); and
 - (b) all extended leave under this Act; and
 - (c) all leave (other than partner’s leave) to which the employee or the employee’s spouse or partner is entitled in respect of the child by or under any Act other than this Act or under any employment agreement.
 
@@ -1818,7 +1818,7 @@ Regulations may be made under [section 73](#DLM121784) prescribing the informati
 - Section 32(1)(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(1)(d): replaced, on 1 April 2016, by [section 36(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553822) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 32(2): inserted, on 1 April 2016, by [section 36(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553822) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 32(2)(a): amended, on 1 July 2018, by [section 9](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480820) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 32(2)(a): amended, on 1 July 2020, by [section 20](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480832) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -2082,7 +2082,7 @@ choose—
 
 (4) Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to [section 9(2)](#DLM120467), nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
 
-- (a) in the case of a period of primary carer leave, the period of primary carer leave exceeds 22 weeks:
+- (a) in the case of a period of primary carer leave, the period of primary carer leave exceeds 26 weeks:
 - (b) in the case of a period of partner’s leave, the duration of partner’s leave exceeds—
   - (i) 1 week if the employee meets the 6-month employment test:
   - (ii) 2 weeks if the employee meets the 12-month employment test; or
@@ -2096,7 +2096,7 @@ choose—
 - Section 45(1)(c): replaced, on 1 April 2016, by [section 41(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(1)(d): repealed, on 1 April 2016, by [section 41(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(2): replaced, on 1 April 2016, by [section 41(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 45(4)(a): amended, on 1 July 2018, by [section 10](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480821) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 45(4)(a): amended, on 1 July 2020, by [section 21](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480833) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 45(4)(a): amended, on 1 April 2016, by [section 41(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(4)(b): replaced, on 1 April 2016, by [section 41(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(4)(c): replaced, on 1 April 2016, by [section 41(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553828) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -2731,13 +2731,13 @@ Nothing in this Act shall limit the procedures by which State employees may enfo
 
 The purpose of this Part is to entitle certain persons who become the primary carer in respect of a child, and who stop working or take a period of leave, to—
 
-- (a) up to 22 weeks of parental leave payments out of public money; and
+- (a) up to 26 weeks of parental leave payments out of public money; and
 - (b) additional preterm baby payments out of public money if the child is born before the end of the 36th week of gestation.
 
 <details><summary>Amendment history</summary>
 
 - Section 71A: replaced, on 1 April 2016, by [section 48](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553835) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71A(a): amended, on 1 July 2018, by [section 11](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480822) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71A(a): amended, on 1 July 2020, by [section 22](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480834) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
 
@@ -2972,7 +2972,7 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 #### 71CE Keeping-in-touch days
 
-(1) An employee is not to be treated as having returned to work because he or she performs 52 hours or fewer of paid work for his or her employer during the employee’s parental leave payment period, if that work is performed on keeping-in-touch days in accordance with subsection (2).
+(1) An employee is not to be treated as having returned to work because he or she performs 64 hours or fewer of paid work for his or her employer during the employee’s parental leave payment period, if that work is performed on keeping-in-touch days in accordance with subsection (2).
 
 (2) An employee may perform 1 or more hours of paid work for his or her employer on a keeping-in-touch day if—
 
@@ -2982,15 +2982,15 @@ In this Part, a self-employed person is not to be treated as having returned to 
 (3) An employee is treated as having returned to work, and all parental leave payments received by the employee in respect of a period after the date on which the employee is treated as having returned to work are recoverable under [section 71X](#DLM121753) as an overpayment, if the employee—
 
 - (a) performs paid work for his or her employer within 28 days after the date of birth of the child; or
-- (b) performs more than a total of 52 hours of paid work for his or her employer during a period of paid parental leave.
+- (b) performs more than a total of 64 hours of paid work for his or her employer during a period of paid parental leave.
 
 (4) Subsections (2)(b) and (3)(a) do not apply to an employee if the parental leave payment the employee receives is in respect of a child born before the end of the 36th week of gestation.
 
 <details><summary>Amendment history</summary>
 
 - Section 71CE: inserted, on 1 April 2016, by [section 57](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553858) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71CE(1): amended, on 1 July 2018, by [section 12](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7487100) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 71CE(3)(b): amended, on 1 July 2018, by [section 12](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7487100) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71CE(1): amended, on 1 July 2020, by [section 23](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7487101) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71CE(3)(b): amended, on 1 July 2020, by [section 23](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7487101) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 71CE(3)(b): amended, on 1 June 2017, by [section 8](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148303) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
@@ -3303,16 +3303,16 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) A parental leave payment is payable—
 
-- (a) for 1 continuous period not exceeding 22 weeks; or
-- (b) if part of the entitlement is transferred under [section 71E](#DLM121559), for 1 continuous period per person, so long as the 2 continuous periods do not together exceed 22 weeks.
+- (a) for 1 continuous period not exceeding 26 weeks; or
+- (b) if part of the entitlement is transferred under [section 71E](#DLM121559), for 1 continuous period per person, so long as the 2 continuous periods do not together exceed 26 weeks.
 
 (2) This section is subject to [section 71DA(5)(b)](#DLM121555) (which applies to a person who becomes entitled to a preterm baby payment while receiving a parental leave payment).
 
 <details><summary>Amendment history</summary>
 
 - Section 71J: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71J(1)(a): amended, on 1 July 2018, by [section 13](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480823) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 71J(1)(b): amended, on 1 July 2018, by [section 13](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480823) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71J(1)(a): amended, on 1 July 2020, by [section 24](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480835) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71J(1)(b): amended, on 1 July 2020, by [section 24](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480835) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 71J(1)(b): amended, on 1 April 2016, by [section 65(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553872) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71J(1)(b): amended, on 1 July 2006, by [section 32](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373295) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71J(2): inserted, on 1 April 2016, by [section 65(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553872) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -3360,7 +3360,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) A parental leave payment is payable to a person in respect of a child for a period that ends on the earlier of—
 
-- (a) 22 weeks after the date on which parental leave payments began in accordance with [section 71K](#DLM121700); or
+- (a) 26 weeks after the date on which parental leave payments began in accordance with [section 71K](#DLM121700); or
 - (b) the date on which the person returns to work as an employee or a self-employed person; or
 - (c) the date on which the person ceases to be the primary carer in respect of the child.
 
@@ -3374,7 +3374,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 <details><summary>Amendment history</summary>
 
 - Section 71L: replaced, on 1 April 2016, by [section 67](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553875) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71L(1)(a): amended, on 1 July 2018, by [section 14](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480824) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71L(1)(a): amended, on 1 July 2020, by [section 25](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480836) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 71L(2): amended, on 1 June 2017, by [section 11](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972019) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
@@ -3405,19 +3405,19 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) The rate of parental leave payment payable to any eligible employee is the lesser of—
 
-- (a) $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $606.46 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the employee's ordinary weekly pay before the commencement of the parental leave payments; and
   - (ii) 100% of the employee's average weekly income from work.
 
 (1A) The rate of parental leave payment payable to any eligible self-employed person is the lesser of—
 
-- (a) $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $606.46 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the self-employed person's average weekly income from work; and
   - (ii) the minimum amount of parental leave payment for a self-employed person set under [section 71N(4)](#DLM121724).
 
-(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
+(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $606.46 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
 
 (2) *\[Repealed\]*
 
@@ -3425,7 +3425,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1): amended, on 1 April 2016, by [section 69(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1)(a): $585.80 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1)(a): $606.46 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2020, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1)(a): amended, on 1 April 2016, by [section 69(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 April 2016, by [section 69(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -3434,12 +3434,12 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71M(1)(b)(ii): amended, on 1 April 2016, by [section 69(5)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1A): amended, on 1 April 2016, by [section 69(7)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(a): $585.80 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1A)(a): $606.46 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2020, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1A)(a): amended, on 1 April 2016, by [section 69(8)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(i): amended, on 1 April 2016, by [section 69(9)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): amended, on 1 April 2016, by [section 69(10)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1B): $585.80 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1B): $606.46 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2020, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(11)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(12)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
