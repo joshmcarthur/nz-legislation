@@ -10,9 +10,9 @@ gazetted: "2019-12-19"
 
 # Judicial Officers Salaries and Allowances (2019/20) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2020
+**Version as at:** 1 July 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -264,13 +264,19 @@ The [Judicial Salaries and Allowances (2018/19) Determination 2018](https://gith
 | Chief District Court Judge | 471,100 |
 | Principal Family Court Judge | 403,600 |
 | Principal Youth Court Judge | 403,600 |
-| Principal Environment Judge | 403,600 |
+| Chief Environment Court Judge | 403,600 |
 | District Court Judge | 358,100 |
 | Chief Judge of the Employment Court | 441,400 |
 | Judge of the Employment Court | 399,000 |
 | Chief Judge of the Māori Land Court | 403,600 |
 | Deputy Chief Judge of the Māori Land Court | 380,700 |
 | Judge of the Māori Land Court | 358,100 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: amended, on 1 July 2020, by [section 109](../../../act/public/2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
 
 <a id="LMS321912"></a>
 
@@ -395,6 +401,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Management Amendment Act 2020 (2020 No 30): [section 109](../../../act/public/2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
 [Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) (LI 2020/115)
 
