@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 Anand Satyanand, Governor-General
 
@@ -207,24 +207,23 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 
 ## Part 1 Provision relating to Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: revoked, on the close of 30 June 2020, pursuant to Schedule 1AA [clause 1(4)](#LMS60798).
+
+</details>
+
 <a id="LMS60798"></a>
 
 #### 1 Additional hourly rate for certain circuit charges
 
-(1) Subclause (2) applies—
+<details><summary>Amendment history</summary>
 
-- (a) in the following financial years:
-  - (i) the financial year 1 July 2018 to 30 June 2019; and
-  - (ii) the financial year 1 July 2019 to 30 June 2020; and
-- (b) to the following:
-  - (i) coolstores and other storage premises; and
-  - (ii) processors of fish (including shellfish).
+- Schedule 1AA clause 1: revoked, on the close of 30 June 2020, by Schedule 1AA clause 1(4).
 
-(2) The additional hourly rate applying under this clause is $23.60.
+</details>
 
-(3) The additional hourly rate applies in addition to the circuit charges set out in items A and B of item 2 in [clause 3](#DLM1369009) in Part 7 of Schedule 1.
-
-(4) This clause is revoked at the close of 30 June 2020.
+*\[Revoked\]*
 
 <a id="DLM437410"></a>
 
@@ -737,3 +736,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2015](../2015/94-animal-products-fees-charges-and-levies-amendment-regulations-2015.md#DLM6466523) (LI 2015/94)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921213) (SR 2011/270)
+
+Animal Products (Fees, Charges, and Levies) Regulations 2007 (SR 2007/130): Schedule 1AA [clause 1(4)](#LMS60798)
