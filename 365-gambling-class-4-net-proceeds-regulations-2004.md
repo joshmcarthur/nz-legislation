@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Gambling (Class 4 Net Proceeds) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2016-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2016
+**Version as at:** 1 July 2020
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [sections 114](../../../act/public/2003/51-gambling-act-2003.md#DLM208681) and [371](../../../act/public/2003/51-gambling-act-2003.md#DLM210732) of the Gambling Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
+Pursuant to [sections 114](../../../act/public/2003/51-gambling-act-2003.md#DLM208681) and [371](../../../act/public/2003/51-gambling-act-2003.md#DLM210732) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
 
 **Regulations**
 
@@ -63,6 +63,18 @@ These regulations are the Gambling (Class 4 Net Proceeds) Regulations 2004.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **gross proceeds**: replaced, on 3 March 2015, by [section 130(2)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="LMS369863"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS369883) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2020, by [regulation 4](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360287) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
 
 </details>
 
@@ -191,10 +203,13 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 (4) This regulation does not limit or affect regulation 10 as in force on and after 1 December 2004 and until 3 September 2014 (and which, by way of explanation, prescribes a minimum amount equivalent to 37.12% of the specified amount for the licence holder’s financial years that started during that period).
 
+(5) The minimum amount equivalent to 40% of the specified amount prescribed in subclause (1) does not apply for a licence holder’s financial year ending in 2020 or 2021 (regardless of the month that the licence holder’s financial year ends in).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 4 September 2014, by [regulation 4](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213607) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2014 (LI 2014/264).
 - Regulation 10(1): replaced, on 2 September 2016, by [regulation 4](../2016/136-gambling-class-4-net-proceeds-amendment-regulations-2016.md#DLM6859108) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2016 (LI 2016/136).
+- Regulation 10(5): inserted, on 1 July 2020, by [regulation 5](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360288) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
 
 </details>
 
@@ -209,10 +224,34 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 (2) The first financial year in relation to which a licence holder must comply with subclause (1) is the financial year that commences after the commencement of this regulation.
 
+(3) The timing requirements for the application or distribution of proceeds in subclause (1) do not apply during a licence holder’s financial year ending in 2020 or 2021 (regardless of the month that the licence holder’s financial year ends in).
+
+(4) This regulation is subject to [regulation 11A](#LMS369876).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 11 heading: amended, on 15 September 2011, by [regulation 4(1)](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928418) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
 - Regulation 11(1): amended, on 15 September 2011, by [regulation 4(2)](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928418) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+- Regulation 11(3): inserted, on 1 July 2020, by [regulation 6](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360289) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+- Regulation 11(4): inserted, on 1 July 2020, by [regulation 6](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360289) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
+<a id="LMS369876"></a>
+
+#### 11A Retention of net proceeds
+
+(1) A licence holder may withhold from application or distribution to or for authorised purposes an amount of net proceeds not exceeding a maximum working capital ratio of 1.5 to 1 (calculated as current assets divided by current liabilities).
+
+(2) The licence holder may retain that amount of net proceeds solely for the purpose of satisfying the requirement in [section 52(1)(c)](../../../act/public/2003/51-gambling-act-2003.md#DLM208299) of the Act.
+
+(3) The net proceeds retained must be held in a bank account established to hold gaming machine profits in accordance with [section 104](../../../act/public/2003/51-gambling-act-2003.md#DLM208664) of the Act.
+
+(4) A licence holder withholding net proceeds must calculate its working capital ratio at least once every quarter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 July 2020, by [regulation 7](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360291) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
 
 </details>
 
@@ -357,6 +396,64 @@ If a net proceeds committee commits to making a multi-year grant, the licence ho
 
 </details>
 
+<a id="LMS369883"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS369863)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2020, by [regulation 8](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360292) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
+<a id="LMS369886"></a>
+
+## Part 1 Provisions relating to Gambling (Class 4 Net Proceeds) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 July 2020, by [regulation 8](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360292) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
+<a id="LMS369888"></a>
+
+#### 1 Interpretation
+
+In this Part, **amendment regulations** means the [Gambling (Class 4 Net Proceeds) Amendment Regulations 2020](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360279).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 July 2020, by [regulation 8](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360292) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
+<a id="LMS369896"></a>
+
+#### 2 Retrospective application of regulation 10(5)
+
+[Regulation 10(5)](#DLM294064), as inserted by the amendment regulations, applies between 25 March 2020 and the commencement of this clause as if it were in force during that time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2020, by [regulation 8](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360292) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
+<a id="LMS369897"></a>
+
+#### 3 Retrospective application of regulation 11(3)
+
+[Regulation 11(3)](#DLM294065), as inserted by the amendment regulations, applies between 25 March 2020 and the commencement of this clause as if it were in force during that time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 July 2020, by [regulation 8](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360292) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2020 (LI 2020/136).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -378,6 +475,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling (Class 4 Net Proceeds) Amendment Regulations 2020](../2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md#LMS360279) (LI 2020/136)
 
 [Gambling (Class 4 Net Proceeds) Amendment Regulations 2016](../2016/136-gambling-class-4-net-proceeds-amendment-regulations-2016.md#DLM6859100) (LI 2016/136)
 
