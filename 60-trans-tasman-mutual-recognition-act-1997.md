@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 July 2020
 
 **Assent:** 20 August 1997
 
@@ -1608,7 +1608,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
-- —[section 95](../2018/4-customs-and-excise-act-2018.md#DLM7039308)
+- —[section 95](../2018/4-customs-and-excise-act-2018.md#DLM7039308) or [95A](../2018/4-customs-and-excise-act-2018.md#LMS373879)
 - —any Order in Council, so far as relating to imports, made or deemed to have been made under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) and in force
 
 [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
@@ -1687,6 +1687,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2020, by [section 17(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344543) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Schedule 1: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 1: amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Schedule 1: amended, on 27 July 2017, by [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
@@ -1800,6 +1801,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16): [section 17](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344543)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
