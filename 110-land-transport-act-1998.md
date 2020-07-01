@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 January 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 8 December 1998
 
@@ -10326,7 +10326,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (d) provide for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
 - (e) fix, or empower the fixing of, a date by which any fee or charge is to be paid:
 - (f) fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
-- (g) prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
+- (g) prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable:
+- (h) identify those fees and charges that are land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
 
 (5) *\[Repealed\]*
 
@@ -10347,8 +10348,39 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 168(2): amended, on 1 October 2007, by [section 79(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168(4)(aa): inserted, on 11 August 2017, by [section 99](../2017/34-land-transport-amendment-act-2017.md#DLM6960905) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 168(4)(ab): inserted, on 11 August 2017, by [section 99](../2017/34-land-transport-amendment-act-2017.md#DLM6960905) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 168(4)(h): inserted, on 1 July 2020, by [section 18](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286635) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 168(5): repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 168(6): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
+
+<a id="LMS375181"></a>
+
+#### 168AA Land transport revenue to be paid into national land transport fund
+
+All fees and charges (excluding applicable refunds and goods and services tax) identified in regulations made under this Part as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be paid into a Crown Bank Account and treated as land transport revenue.
+
+<details><summary>Amendment history</summary>
+
+- Section 168AA: inserted, on 1 July 2020, by [section 19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+
+</details>
+
+<a id="LMS375184"></a>
+
+#### 168AAB Certain orders are confirmable instruments
+
+(1) This section applies to regulations made by Order in Council under this Part that identify fees or charges as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+(2) The explanatory note of the Order in Council must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 168AAB: inserted, on 1 July 2020, by [section 19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 </details>
 
@@ -13522,6 +13554,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (Rail) Legislation Act 2020 (2020 No 33): [sections 18](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286635), [19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699)
 
 [Land Transport (Wheel Clamping) Amendment Act 2019](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174597) (2019 No 70)
 
