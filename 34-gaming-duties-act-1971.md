@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 29 October 1971
 
@@ -131,7 +131,7 @@ Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meani
 
 #### 4 Totalisator duty
 
-(1) A totalisator duty is payable to the Crown at the rate of 2.67% of betting profits.
+(1) A totalisator duty is payable to the Crown at the rate of 1.33% of betting profits.
 
 (2) Betting profits for totalisator racing betting, sports betting, and fixed-odds racing betting is calculated in accordance with the formula:
 
@@ -148,7 +148,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 1 August 2006 (applying for all racing betting and sports betting on events for which results have been declared on and after 1 August 2006, treating an event held over 2 or more days as having been held in the month in which the last day occurs), by [section 302(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 4(1): amended, on 1 July 2019, by [section 28(1)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
+- Section 4(1): amended, on 1 July 2020, by [section 28(2)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
 - Section 4(2) formula item: amended, on 1 July 2019, by [section 28(4)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
 
 </details>
