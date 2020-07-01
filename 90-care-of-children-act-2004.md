@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 **Assent:** 21 November 2004
 
@@ -183,53 +183,13 @@ A court may appoint, or direct the Registrar of the court to appoint, a lawyer t
 
 #### 7A Lawyers acting for parties
 
-(1) A lawyer may act for a party to a proceeding under this Act that is to be heard and determined in the Family Court only as provided in subsections (2) to (6).
-
-(2) A lawyer may act for a party to a proceeding commenced by an application made under [subpart 4](#DLM317687) of Part 2.
-
-(3) A lawyer may act for a party to a proceeding if that party is the Crown.
-
-(4) A lawyer may act for a party to a proceeding that is—
-
-- (a) commenced by an application made without notice until such time (if at all) as a Family Court Judge directs that the application proceed on notice:
-- (b) commenced by an application made on notice from such time (if at all) as a Family Court Judge directs that—
-  - (i) the application proceed as if it were an application made without notice; or
-  - (ii) the application be heard by the court in conjunction with an application that is filed under any other Act; or
-  - (iii) the application proceed to a hearing:
-- (c) commenced by an application made without notice that a Family Court Judge has directed proceed on notice, from such time (if at all) as the Judge makes a direction of a kind specified in paragraph (b)(ii) or (iii).
-
-(5) A lawyer may act for a child who is a party to a proceeding if the lawyer has been appointed by the court under [section 7](#DLM317243) to represent that child.
-
-(6) A lawyer may act for a party at a settlement conference convened under [section 46Q](#DLM6027393) if a Judge directs that the parties may be represented at that conference.
-
-(7) A direction referred to in subsection (6) may be made by a Judge if the Judge considers that—
-
-- (a) at least 1 of the parties needs legal representation at the settlement conference; and
-- (b) the parties having legal representation at the settlement conference will be likely to facilitate settlement of the issues in dispute by agreement between the parties.
-
-(8) In this section,—
-
-**act**, in relation to a party, means—
-
-- (a) to sign any document for the party:
-- (b) to file any document for the party:
-- (c) to accept service for the party:
-- (d) to represent the party in court, or otherwise attend with the party before a Judge or Registrar
-
-**party to a proceeding** includes a party to a proposed proceeding.
-
-(9) To avoid doubt, nothing in this section prevents a lawyer from—
-
-- (a) giving legal advice to a party:
-- (b) preparing any document for a party:
-- (c) conducting negotiations for a party.
-
 <details><summary>Amendment history</summary>
 
-- Section 7A: inserted, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
-- Section 7A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 7A: repealed, on 1 July 2020, by [section 4](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344708) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6027325"></a>
 
@@ -4052,8 +4012,8 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - (b) a decision under—
   - (i) [section 7](#DLM317243) to appoint, or to direct the Registrar of the court to appoint, a lawyer to represent a child; or
   - (ii) [section 130](#DLM317960) to appoint, or to direct the Registrar of the court to appoint, a lawyer to assist the court; or
-  - (iii) [section 133](#DLM317963) to obtain a written cultural report, medical report, psychiatric report, or psychological report; or
-- (c) a direction under [section 7A(6)](#DLM6027320) that the parties may, or may not, be represented at a settlement conference.
+  - (iii) [section 133](#DLM317963) to obtain a written cultural report, medical report, psychiatric report, or psychological report.
+- (c) *\[Repealed\]*
 
 (4) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 125 to 130](../2016/49-district-court-act-2016.md#DLM6942448) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
@@ -4070,6 +4030,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - Section 143(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(3): amended, on 31 March 2014, by [section 36(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 143(3A): inserted, on 31 March 2014, by [section 36(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 143(3A)(c): repealed, on 1 July 2020, by [section 5](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344709) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 143(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -4436,6 +4397,44 @@ In this Part,—
 #### 2 Consents given under section 46A before commencement date
 
 Consents given under [section 46A](#DLM317601) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
+
+<a id="LMS373500"></a>
+
+## Part 2 Provisions relating to Family Court (Supporting Families in Court) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 July 2020, by [section 6](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344717) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS373498"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**2020 Act** means the [Family Court (Supporting Families in Court) Legislation Act 2020](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344698)
+
+**pending proceedings** means any proceedings commenced under this Act before 1 July 2020 but not completed by that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 July 2020, by [section 6](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344717) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS373499"></a>
+
+#### 4 Lawyers may act in pending proceedings
+
+On and from 1 July 2020 a lawyer may act for any party to a pending proceeding (including representing a party at a settlement conference) even though before the repeal on that date of [section 7A](#DLM6027320) of this Act (by [section 4](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344708) of the 2020 Act) a lawyer could not act for the party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 July 2020, by [section 6](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344717) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
 
 <a id="DLM318104"></a>
 
@@ -5045,6 +5044,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17): [Part 1](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344718)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 2](../2018/50-courts-matters-act-2018.md#DLM7371808)
 
