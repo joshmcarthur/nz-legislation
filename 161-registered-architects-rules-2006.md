@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2020
+**Version as at:** 1 July 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -2108,8 +2108,8 @@ An assessment form for an applicant for registration or candidate for continued 
 
 | **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
-| Certificate of registration issued for a period of 11 months or less on initial registration or after period of suspension | 53.70 (per month or part of a month) |
-| Certificate of registration (all other cases) | 644.00 |
+| Certificate of registration issued for a period of 11 months or less on initial registration or after period of suspension | 60.38 (per month or part of a month) |
+| Certificate of registration (all other cases) | 724.50 |
 
 <a id="LMS395"></a>
 
@@ -2118,6 +2118,13 @@ An assessment form for an applicant for registration or candidate for continued 
 | **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
 | Review of registration assessment procedures | 500.20 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 July 2020, by [rule 4(a)](../2020/38-registered-architects-amendment-rules-2020.md#LMS320792) of the Registered Architects Amendment Rules 2020 (LI 2020/38).
+- Schedule 2: amended, on 1 July 2020, by [rule 4(b)](../2020/38-registered-architects-amendment-rules-2020.md#LMS320792) of the Registered Architects Amendment Rules 2020 (LI 2020/38).
+
+</details>
 
 Dated at Wellington this 23rd day of June 2006.
 
@@ -2144,6 +2151,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Registered Architects Amendment Rules 2020](../2020/38-registered-architects-amendment-rules-2020.md#LMS320785) (LI 2020/38)
 
 [Registered Architects Amendment Rules 2019](../2019/317-registered-architects-amendment-rules-2019.md#LMS292377) (LI 2019/317)
 
