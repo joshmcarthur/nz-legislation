@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 29 March 2018
 
@@ -132,7 +132,8 @@ The purposes of this Act are as follows:
 - (d) prohibitions on the importation and exportation of—
   - (i) objectionable publications; and
   - (ii) goods that are designed, manufactured, or adapted for a dishonest purpose; and
-  - (iii) other goods prohibited by Order in Council or by the Secretary of Foreign Affairs and Trade ([subpart 4](#DLM7039307)):
+  - (iia) tobacco; and
+  - (iii) other goods prohibited by Order in Council or by the Secretary of Foreign Affairs and Trade ([subpart 4](#DLM7039307) and [Schedules 3A](#LMS373980) and [3B](#LMS374040)):
 - (e) matters relating to duty on imported goods, including the valuation of imported goods for the purposes of duty ([subpart 5](#DLM7039334) (including [Schedule 4](#DLM7040081))):
 - (f) excise duty and excise-equivalent duty credits ([subpart 6](#DLM7039349)):
 - (g) the assessment, payment, and recovery of duty ([subpart 7](#DLM7039355)):
@@ -178,6 +179,8 @@ The purposes of this Act are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 4(4)(d)(iia): inserted, on 1 July 2020, by [section 4(1)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344521) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 4(4)(d)(iii): amended, on 1 July 2020, by [section 4(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344521) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Section 4(5): amended, on 1 October 2018, by [section 9](38-maritime-powers-extension-act-2018.md#LMS55042) of the Maritime Powers Extension Act 2018 (2018 No 38).
 
 </details>
@@ -546,7 +549,7 @@ The purposes of this Act are as follows:
 
 **prohibited imports**—
 
-- (a) means goods whose importation is prohibited under [section 95](#DLM7039308) or [96](#DLM7039309) (whether conditionally or unconditionally); and
+- (a) means goods whose importation is prohibited under [section 95](#DLM7039308), [95A](#LMS373879), or [96](#DLM7039309) (whether conditionally or unconditionally); and
 - (b) includes goods whose importation is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975
 
 **Public Service** has the meaning given to that term in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
@@ -596,6 +599,8 @@ The purposes of this Act are as follows:
 
 **tobacco** includes cigars, cigarettes, and snuff
 
+**tobacco refuse** means any scraps, waste, chippings, stems, or deposits of tobacco resulting from the processing of tobacco
+
 **transport** includes carry or convey
 
 **uncustomed goods** means goods on which duty has become due and payable but is unpaid
@@ -618,6 +623,13 @@ The purposes of this Act are as follows:
 (4) In this Act, a reference to an item in the Excise and Excise-equivalent Duties Table includes any item that is subsequently included in the table and that, with or without modification, replaces or corresponds to the earlier item.
 
 1996 No 27 [ss 2(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [32B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54(1)(aa), (ab), (ac), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(1)(a), (ab), (ac), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [64A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [69(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [79A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [209(1)(cab), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [225(1)(l), (la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [276(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **prohibited imports** paragraph (a): amended, on 1 July 2020, by [section 5(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 5(1) **tobacco refuse**: inserted, on 1 July 2020, by [section 5(1)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039191"></a>
 
@@ -2335,6 +2347,41 @@ No person may interfere with a Customs-approved export seal that has been applie
 - (b) is not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [ss 54(1)(aa)–(ac), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(1)(a)–(ac), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<a id="LMS373879"></a>
+
+#### 95A Prohibition on importation of tobacco and certain tobacco products
+
+(1) The importation of the following goods is prohibited:
+
+- (a) tobacco leaf:
+- (b) manufactured tobacco, excluding the goods specified in subsection (2):
+- (c) tobacco refuse.
+
+(2) The prohibition in subsection (1) does not apply to the following goods:
+
+- (a) cigars:
+- (b) cigarillos:
+- (c) water-pipe tobacco:
+- (d) chewing tobacco:
+- (e) snuff:
+- (f) snus.
+
+(3) The prohibition in subsection (1) does not apply if—
+
+- (a) the person importing the goods—
+  - (i) has a permit granted by the chief executive under [Schedule 3A](#LMS373980), allowing the goods to be imported; and
+  - (ii) complies with any conditions of the permit; or
+- (b) the goods are in the possession or under the control of a person specified in [section 30(1)(a)](#DLM7039227); or
+- (c) the goods—
+  - (i) are not unloaded in New Zealand and are destined for a point outside New Zealand; or
+  - (ii) are to be, or are being, transhipped internationally, and are covered by a transhipment request made under [section 87(2)](#DLM7039298) and granted by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 1 July 2020, by [section 6](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344527) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039309"></a>
 
@@ -4338,6 +4385,8 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 - (a) any person who is known or believed to have an interest in the goods; or
 - (b) if any such person is overseas, his or her agent in New Zealand.
 
+(1A) Subsection (1) does not apply in respect of seized goods that are tobacco or tobacco products prohibited from import under [section 95A](#LMS373879).
+
 (2) The notice referred to in subsection (1) must—
 
 - (a) be in writing and in the prescribed form; and
@@ -4346,6 +4395,12 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 (3) A seizure is not invalidated or illegal by reason of a failure to provide a notice under this section if reasonable steps were taken to give the notice.
 
 1996 No 27 [s 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 181(1A): inserted, on 1 July 2020, by [section 7](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344528) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039437"></a>
 
@@ -4400,7 +4455,15 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 
 (2) [Schedule 5](#DLM7040139) applies to reviews of seizures of goods.
 
+(3) This section does not apply in respect of seized goods that are tobacco or tobacco products prohibited from import under [section 95A](#LMS373879).
+
 1996 No 27 [s 231(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 184(3): inserted, on 1 July 2020, by [section 8](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344529) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 ### Condemnation
 
@@ -4408,7 +4471,7 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 
 #### 185 Condemnation of seized goods
 
-(1) This section applies to goods that have been seized under [section 178](#DLM7039433).
+(1) This section applies to goods that have been seized under [section 178](#DLM7039433), other than goods that are tobacco or tobacco products prohibited from import under [section 95A](#LMS373879).
 
 (2) If no application is made for a review of the seizure of the goods within the time given by [clause 1(2)(b)](#DLM7040140) of Schedule 5, the goods are condemned to the Crown.
 
@@ -4418,6 +4481,48 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 - (b) if the application is dismissed by the chief executive, at the close of the period of 20 working days after notice of the decision is given under [clause 8](#DLM7040147) of Schedule 5 unless an appeal against the decision is lodged within that period under [clause 9](#DLM7040149) of that schedule.
 
 1996 No 27 [s 235A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1): amended, on 1 July 2020, by [section 9](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344530) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373890"></a>
+
+#### 185A Condemnation of seized goods that are tobacco or tobacco products
+
+(1) This section applies to goods that—
+
+- (a) are tobacco or tobacco products prohibited from import under [section 95A](#LMS373879); and
+- (b) have been seized under [section 178](#DLM7039433).
+
+(2) The goods are condemned to the Crown when they are seized.
+
+<details><summary>Amendment history</summary>
+
+- Section 185A: inserted, on 1 July 2020, by [section 10](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344533) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373892"></a>
+
+#### 185B Notice of seizure and condemnation of goods that are tobacco or tobacco products
+
+(1) If goods have been seized and condemned to the Crown under [section 185A](#LMS373890), Customs must, as soon as is reasonably practicable, notify—
+
+- (a) any person who Customs knows or believes has an interest in the goods; or
+- (b) if any such person is overseas, his or her agent in New Zealand.
+
+(2) The notice must be in writing and contain the reasons for the seizure and condemnation.
+
+(3) A seizure and condemnation is not invalid or illegal by reason of a failure to provide a notice under this section if reasonable steps were taken to give the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 185B: inserted, on 1 July 2020, by [section 10](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344533) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039443"></a>
 
@@ -4483,6 +4588,33 @@ Goods that are the subject of an appeal under [clause 9](#DLM7040149) of Schedul
 (2) Condemned goods may be sold, used, destroyed, or otherwise disposed of in any manner that the chief executive considers appropriate.
 
 1996 No 27 [s 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+### Compensation for incorrect disposal of certain goods
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2020, by [section 11](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344536) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373919"></a>
+
+#### 189A Application for compensation for incorrect disposal of tobacco and certain tobacco products
+
+(1) This section applies to any person who has imported goods into New Zealand that—
+
+- (a) are of a kind described in [section 95A(1)(a) to (c)](#LMS373879); and
+- (b) have been seized under [section 178](#DLM7039433) and condemned under [section 185A](#LMS373890), on the grounds that the goods are prohibited from import under [section 95A](#LMS373879).
+
+(2) The person may apply to the chief executive for compensation, on the basis that the importation was not in breach of [section 95A](#LMS373879).
+
+(3) The application must be made in accordance with [Schedule 3B](#LMS374040).
+
+<details><summary>Amendment history</summary>
+
+- Section 189A: inserted, on 1 July 2020, by [section 11](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344536) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039446"></a>
 
@@ -6254,7 +6386,7 @@ In [sections 266](#DLM7039587) and [267](#DLM7039588), **controlled item** means
 
 - (a) that there is a controlled item in or on any craft, package, mail, vehicle, or goods; and
 - (b) that the controlled item has,—
-  - (i) in the case of a controlled item referred to in [section 265(a) or (b)](#DLM7039585), been imported in contravention of [section 95](#DLM7039308); or
+  - (i) been imported in contravention of [section 95](#DLM7039308) or [95A](#LMS373879); or
   - (ii) in the case of a controlled item referred to in [section 265(c)](#DLM7039585), been imported and an offence has been committed under any of [sections 363](#DLM7039826), [364](#DLM7039827), [366 to 368](#DLM7039830), and [371](#DLM7039836) in respect of the item.
 
 (2) A Customs officer may, for the purpose of investigating the matter,—
@@ -6272,6 +6404,12 @@ In [sections 266](#DLM7039587) and [267](#DLM7039588), **controlled item** means
 (3) A Customs officer is not under any criminal or civil liability for anything done or omitted to be done, or purported to have been done, in good faith and with reasonable care in the exercise of any power under this section.
 
 (4) An officer or employee of a carrier referred to in subsection (2)(b)(v) is not under any criminal or civil liability for anything done in the course of his or her duties in respect of any package, goods, or mail returned to the carrier under subsection (2)(b)(v).
+
+<details><summary>Amendment history</summary>
+
+- Section 266(1)(b)(i): replaced, on 1 July 2020, by [section 12](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344537) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039588"></a>
 
@@ -9021,7 +9159,7 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 - (b) exports, or transports with intent to export, from New Zealand any prohibited exports; or
 - (c) fails to comply with [section 97(8)(a)](#DLM7039316); or
 - (d) removes from any Customs-controlled area any prohibited imports; or
-- (e) fails to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under [section 96](#DLM7039309) or [97](#DLM7039316).
+- (e) fails to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under [section 95A](#LMS373879), [96](#DLM7039309), or [97](#DLM7039316).
 
 (2) A person who commits an offence under this section is liable on conviction,—
 
@@ -9029,6 +9167,12 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 1996 No 27 [s 209(1)(a), (b), (ca), (d), (f), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 388(1)(e): amended, on 1 July 2020, by [section 13](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344538) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039858"></a>
 
@@ -9039,7 +9183,7 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 - (a) is knowingly concerned in any importation, transportation, shipment, unshipment, or landing of prohibited imports; or
 - (b) is knowingly concerned in any exportation, transportation, or shipment of prohibited exports; or
 - (c) is knowingly concerned, or conspires, in the removal from a Customs-controlled area of any prohibited imports; or
-- (d) is knowingly concerned in a failure to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under [section 96](#DLM7039309) or [97](#DLM7039316).
+- (d) is knowingly concerned in a failure to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under [section 95A](#LMS373879), [96](#DLM7039309), or [97](#DLM7039316).
 
 (2) A person who commits an offence under this section is liable on conviction,—
 
@@ -9055,6 +9199,12 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 (3) If any conduct that constitutes an offence under this section also constitutes an offence under [section 390](#DLM7039859) or [391](#DLM7039860), the matter is to be dealt with under section 390 or 391 and not under this section.
 
 1996 No 27 [s 209(1)(c), (e), (g), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 389(1)(d): amended, on 1 July 2020, by [section 14](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344539) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
 
 <a id="DLM7039859"></a>
 
@@ -10870,6 +11020,52 @@ If an instrument specified in [Part 4](#DLM7040424) of Schedule 9 is amended or 
 
 (2) In this clause, **commencement date** means the date on which [section 24(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34624) of the Tribunals Powers and Procedures Legislation Act 2018 comes into force.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38: inserted, on 14 November 2018, by [section 23](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS37247) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS373974"></a>
+
+## Part 3 Provisions relating to Customs and Excise (Tobacco) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 July 2020, by [section 15](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344540) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373976"></a>
+
+#### 39 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Customs and Excise (Tobacco) Amendment Act 2020](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344511)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39: inserted, on 1 July 2020, by [section 15](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344540) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373978"></a>
+
+#### 40 Tobacco or tobacco products imported as at commencement date
+
+(1) This section applies to goods that are tobacco or tobacco products prohibited from import by [section 95A](#LMS373879) that, as at the commencement date, have been imported into New Zealand.
+
+(2) This Act applies to the goods as if the amendment Act had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40: inserted, on 1 July 2020, by [section 15](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344540) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
 <a id="DLM7039980"></a>
 
 ## Schedule 2 Application of Act to Defence Force
@@ -11668,6 +11864,265 @@ This Part sets out the amendments that must be made for the purposes of [clause 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 31(1): repealed, on 8 September 2018, by [section 42](27-statutes-amendment-act-2018.md#LMS73557) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
+<a id="LMS373980"></a>
+
+## Schedule 3A Permit to import tobacco and tobacco products
+
+[s 95A(3)(a)](#LMS373879)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373982"></a>
+
+#### 1 Application for permit to import tobacco and certain tobacco products
+
+(1) A person may apply to the chief executive for a permit to import goods otherwise prohibited from import under [section 95A](#LMS373879).
+
+(2) The application must—
+
+- (a) be in writing; and
+- (b) include the applicant’s address for correspondence; and
+- (c) include any supporting documents that the chief executive considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 1: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373983"></a>
+
+#### 2 Chief executive may request further information
+
+The chief executive may, at any time, require an applicant to provide any further information the chief executive considers relevant for the purposes of the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 2: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373984"></a>
+
+#### 3 Chief executive must determine application
+
+(1) The chief executive must determine an application by—
+
+- (a) granting a permit to import the goods; or
+- (b) refusing the application.
+
+(2) The chief executive must not grant a permit to import the goods unless the chief executive is satisfied that the applicant—
+
+- (a) holds a current licence to use an area as a Customs-controlled area for one of the purposes specified in subclause (3); or
+- (b) intends to use the goods for a legitimate purpose unrelated to the manufacture of tobacco for smoking; or
+- (c) intends to import manufactured tobacco only, either for commercial resale or personal use.
+
+(3) The purposes referred to in subclause (2)(a) are as follows:
+
+- (a) the manufacture of Part A goods:
+- (b) the deposit, keeping, or securing of imported goods, or of Part A goods, without payment of duty, pending their export:
+- (c) the storing of dutiable goods on which the duty has not been paid, pending their sale to persons arriving in, or departing from, New Zealand.
+
+(4) Subclause (2) does not limit the chief executive’s discretion to decide on other grounds not to grant a permit.
+
+(5) The chief executive must notify an applicant in writing of any decision made under this clause.
+
+(6) An applicant who is dissatisfied with a decision of the chief executive under this clause may, within 20 working days after the date on which the notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 3: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373985"></a>
+
+#### 4 Grant of permit
+
+(1) A permit to import the goods must—
+
+- (a) specify the applicant as the permit holder; and
+- (b) include a condition that the permit holder must not import the goods using any method that requires the goods to be received by or transmitted through a registered postal operator.
+
+(2) A permit may include conditions that enable the chief executive to monitor compliance with the other conditions of the permit.
+
+(3) The chief executive may include in a permit any other terms, conditions, or restrictions that the chief executive considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 4: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373986"></a>
+
+#### 5 Variation of terms, conditions, or restrictions
+
+(1) The chief executive may, by notice in writing to the permit holder,—
+
+- (a) vary or revoke a term, condition, or restriction imposed under [clause 4](#LMS373985); or
+- (b) impose a new term, condition, or restriction under [clause 4](#LMS373985).
+
+(2) A permit holder who is dissatisfied with a decision of the chief executive under this clause may, within 20 working days after the date on which the notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 5: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS373987"></a>
+
+#### 6 Revocation or suspension of permit
+
+(1) The chief executive may revoke or suspend a permit if—
+
+- (a) the permit holder no longer holds a current licence to use an area as a Customs-controlled area for one of the purposes specified in [clause 3(3)](#LMS373984); or
+- (b) the permit holder has failed to comply with a term, condition, or restriction imposed under [clause 4](#LMS373985).
+
+(2) The chief executive must notify the permit holder in writing if the chief executive intends to revoke or suspend a permit under subclause (1)(b).
+
+(3) Subclause (2) does not apply if the chief executive considers that there is good reason not to give notice of the revocation or suspension.
+
+(4) If the chief executive revokes or suspends a licence, the chief executive must notify the permit holder in writing of the revocation or suspension.
+
+(5) A permit holder who is dissatisfied with a decision of the chief executive under this clause may, within 20 working days after the date on which the notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 6: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374040"></a>
+
+## Schedule 3B Application for compensation for incorrect disposal of tobacco and certain tobacco products
+
+[s 189A](#LMS373919)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374042"></a>
+
+#### 1 Application for compensation for incorrect disposal of tobacco and certain tobacco products
+
+An application for compensation under [section 189A(2)](#LMS373919) must—
+
+- (a) be in writing; and
+- (b) include the applicant’s address for correspondence; and
+- (c) be made no later than 20 working days after the date on which the notice under [section 185B](#LMS373892) was given or, if the applicant did not receive the notice, any time that the chief executive allows; and
+- (d) specify the basis on which the applicant considers that the importation of the goods that are the subject of the application was not in breach of [section 95A](#LMS373879); and
+- (e) include any documentation that may support the applicant’s application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 1: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374043"></a>
+
+#### 2 Chief executive may request further information
+
+The chief executive may require an applicant to provide any further information that the chief executive considers reasonably necessary to enable him or her to make a decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 2: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374044"></a>
+
+#### 3 Conduct of review
+
+(1) The chief executive must determine an application for compensation on the papers, unless he or she considers it is not appropriate to do so.
+
+(2) The chief executive must consider—
+
+- (a) the application; and
+- (b) any further information supplied in accordance with [clause 2](#LMS374043) and any other statement, document, information, or matter that the chief executive considers will assist him or her to deal effectively with the subject of the review (whether or not that statement, document, information, or matter would be admissible in a court of law).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 3: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374045"></a>
+
+#### 4 Decision on application
+
+(1) The chief executive must determine an application for compensation no later than 20 working days after the date on which the application is received.
+
+(2) The chief executive must determine an application for compensation by—
+
+- (a) granting the application and allowing compensation to be paid in accordance with [clause 5](#LMS374046); or
+- (b) dismissing the application.
+
+(3) The chief executive may make different determinations under subclause (2) in respect of different parts of the goods.
+
+(4) The chief executive may extend the period specified in subclause (1) for determining an application as much as is reasonably necessary if, in the chief executive’s opinion, the circumstances of the case do not allow a decision to be made within the specified time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 4: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374046"></a>
+
+#### 5 Grant of application
+
+(1) The chief executive may, if he or she is satisfied that the importation of the goods (or any part of the goods) was not in breach of [section 95A](#LMS373879), grant the application and direct that compensation be paid to the applicant.
+
+(2) Any compensation paid under this section must not exceed the Customs value of the goods in respect of which compensation is to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 5: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374047"></a>
+
+#### 6 Dismissing application
+
+The chief executive must dismiss the application if the chief executive is satisfied that all of the goods that are the subject of the application were imported in breach of [section 95A](#LMS373879).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 6: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+</details>
+
+<a id="LMS374048"></a>
+
+#### 7 Notifying applicant of decision
+
+(1) As soon as practicable after making a decision on an application for compensation, the chief executive must give written notice of the decision to—
+
+- (a) the applicant; and
+- (b) any other person to whom the notice of seizure and condemnation was given under [section 185B](#LMS373892).
+
+(2) The notice must state the reasons for the decision.
+
+(3) An applicant who is dissatisfied with a decision of the chief executive under [clause 4](#LMS374045) may, within 20 working days after the date on which the notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B clause 7: inserted, on 1 July 2020, by [section 16](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344541) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 
 </details>
 
@@ -15596,6 +16051,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16): [Part 1](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344542)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
