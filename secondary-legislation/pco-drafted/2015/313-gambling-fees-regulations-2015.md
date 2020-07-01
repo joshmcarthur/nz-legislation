@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Gambling (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 July 2020
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -302,6 +302,54 @@ where—
 
 (3) In subclause (2), a gaming machine is **operated** if the electronic monitoring system records a change in the gaming machine's electronic turnover meter.
 
+### Waiver of certain fees relating to class 4 gambling
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2020, by [regulation 4](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360252) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+
+</details>
+
+<a id="LMS369757"></a>
+
+#### 19AA Waiver of certain fees relating to class 4 gambling
+
+(1) A waiver of the following fees set out in [Schedule 2](#DLM6673433) relating to class 4 gambling applies for the period beginning on 25 March 2020 and ending on 30 June 2020:
+
+**Class 4 venue compliance annual fees**
+
+- (a) annual fee payable in respect of each gaming machine for small clubs:
+- (b) annual fee payable in respect of each gaming machine for all other class 4 operators:
+
+**Class 4 operator’s annual fee**
+
+- (c) category B applications only:
+
+**Applications for class 4 operator’s licence**
+
+- (d) renewal of licence (category A applications):
+- (e) renewal of licence (category B applications):
+
+**Applications for class 4 venue licence**
+
+- (f) renewal of licence (category A applications):
+- (g) renewal of licence (category B applications):
+
+**Miscellaneous**
+
+- (h) amendment to class 4 venue licence or class 4 operator’s licence related to key persons:
+- (i) amendment to class 4 venue licence or class 4 operator’s licence not related to key persons:
+- (j) notification under [section 54](../../../act/public/2003/51-gambling-act-2003.md#DLM208601) or [71](../../../act/public/2003/51-gambling-act-2003.md#DLM208623) of the Act related to key persons:
+- (l) notification under [section 54](../../../act/public/2003/51-gambling-act-2003.md#DLM208601) or [71](../../../act/public/2003/51-gambling-act-2003.md#DLM208623) of the Act not related to key persons.
+
+(2) [Regulations 8 to 19](#DLM6673445) (to the extent that they relate to the fees listed) must be applied with all modifications necessary to give effect to the waiver in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19AA: inserted, on 1 July 2020, by [regulation 4](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360252) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+
+</details>
+
 ### Casino venue licence renewal application fees
 
 <details><summary>Amendment history</summary>
@@ -461,6 +509,45 @@ where—
 
 </details>
 
+### Waiver of certain fees relating to casinos
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2020, by [regulation 5](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360255) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+
+</details>
+
+<a id="LMS369758"></a>
+
+#### 21A Waiver of certain fees relating to casinos
+
+(1) A waiver of the following fees set out in [Schedule 2](#DLM6673433) relating to casino operators applies for the period beginning on 25 March 2020 and ending on 13 May 2020:
+
+**Casino operator’s annual fee**
+
+- (a) the annual fee prescribed for each operator:
+
+**Applications for casino operator’s licence**
+
+- (b) amendment to licence:
+- (c) temporary authority:
+
+**Applications for casino venue agreement approval**
+
+- (d) amendment to agreement:
+
+**Amendment to casino venue licence**
+
+- (e) amendment to licence.
+
+(2) [Regulations 19A to 21](#DLM7444911) (to the extent that they relate to the fees listed) must be applied with all modifications necessary to give effect to the waiver in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21A: inserted, on 1 July 2020, by [regulation 5](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360255) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+
+</details>
+
 ### Appeal fees
 
 <a id="DLM6673495"></a>
@@ -548,23 +635,22 @@ There are no transitional, savings, or related provisions relating to these regu
 |  | 2016/2017 | 304.50 | 25.38 |
 |  | 2017/2018 | 313.50 | 26.13 |
 |  | 2018/2019 | 323.00 | 26.92 |
-|  | 2019/2020 | 331.90 | 27.66 |
-|  | 2020/2021 | 341.00 | 28.42 |
-|  | 2021/2022 | 350.10 | 29.18 |
-|  | 2022/2023 | 359.20 | 29.93 |
-|  | 2023/2024 | 368.30 | 30.69 |
-|  | 2024/2025 | 377.00 | 31.42 |
+|  | 2019/2020 and each subsequent year | 331.90 | 27.66 |
 | Annual fee payable in respect of each gaming machine for all other class 4 operators |  |  |  |
 |  | 2015/2016 | 595.77 | 49.65 |
 |  | 2016/2017 | 627.27 | 52.27 |
 |  | 2017/2018 | 661.13 | 55.09 |
 |  | 2018/2019 | 697.58 | 58.13 |
-|  | 2019/2020 | 736.92 | 61.41 |
-|  | 2020/2021 | 779.47 | 64.96 |
-|  | 2021/2022 | 825.59 | 68.80 |
-|  | 2022/2023 | 875.71 | 72.98 |
-|  | 2023/2024 | 930.35 | 77.53 |
-|  | 2024/2025 | 986.17 | 82.18 |
+|  | 2019/2020 and each subsequent year | 736.92 | 61.41 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 annual fee payable in respect of each gaming machine for small clubs: amended, on 1 July 2020, by [regulation 6(1)(a)](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360256) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+- Schedule 2 Part 2 annual fee payable in respect of each gaming machine for small clubs: amended, on 1 July 2020, by [regulation 6(1)(b)](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360256) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+- Schedule 2 Part 2 annual fee payable in respect of each gaming machine for all other class 4 operators: amended, on 1 July 2020, by [regulation 6(2)(a)](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360256) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+- Schedule 2 Part 2 annual fee payable in respect of each gaming machine for all other class 4 operators: amended, on 1 July 2020, by [regulation 6(2)(b)](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360256) of the Gambling (Fees) Amendment Regulations 2020 (LI 2020/137).
+
+</details>
 
 <a id="DLM6673448"></a>
 
@@ -717,6 +803,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling (Fees) Amendment Regulations 2020](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360243) (LI 2020/137)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
 
