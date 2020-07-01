@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 11 April 2011
 
@@ -243,6 +243,18 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 </details>
 
+<a id="LMS373840"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS373852) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 July 2020, by [section 8](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344721) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
 <a id="DLM2765800"></a>
 
 #### 5 Act binds the Crown
@@ -323,25 +335,9 @@ Legal aid may be granted in respect of the following criminal matters:
 
 (3) Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
-(3A) Despite subsection (1), legal aid is only available in proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) that are to be heard and determined in the Family Court if—
+(3A) *\[Repealed\]*
 
-- (a) a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
-  - (i) [section 7A(2)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
-  - (ii) [section 7A(4)(b)(ii) or (iii)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
-  - (iii) [section 7A(4)(c)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
-  - (iv) [section 7A(6)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
-- (b) a lawyer is acting in the proceedings as permitted by [section 7A(4)(a) or (b)(i)](../2004/90-care-of-children-act-2004.md#DLM6027320) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
-- (c) a lawyer is providing legal advice to a party who—
-  - (i) has indicated at a settlement conference an intention to consent to the making of an order settling 1 or more of the issues in dispute in the proceedings; and
-  - (ii) has been advised by the Judge to obtain legal advice before that order is made.
-
-(3B) The kinds of proceedings referred to in subsection (3A)(b) are—
-
-- (a) proceedings commenced by an application that—
-  - (i) affects the applicant only; or
-  - (ii) is in respect of a routine matter; or
-  - (iii) is about a matter that does not affect the interests of any other person; or
-- (b) proceedings where every person in respect of whom the order is sought has either died or cannot be found.
+(3B) *\[Repealed\]*
 
 (4) Despite subsection (1), but subject to subsection (5)(e), legal aid is not available in proceedings under [Part 4](../1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
 
@@ -359,7 +355,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (g) any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under [section 154](../2009/51-immigration-act-2009.md#DLM1440841) of the Immigration Act 2009 (or any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
 - (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
-(6) Subsections (3A) and (3B) do not apply in respect of any proceedings commenced under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) before the date of commencement of [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013.
+(6) *\[Repealed\]*
 
 2000 No 42 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -372,10 +368,9 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(1)(ia): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
-- Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
-- Section 7(3A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 7(3B): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
-- Section 7(6): inserted, on 31 March 2014, by [section 4(2)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3A): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(3B): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(6): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 
 </details>
 
@@ -3504,6 +3499,56 @@ OIC SR 2011/143 2011-07-01
 
 This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
 
+<a id="LMS373852"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS373840)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2020, by [section 10](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344723) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS373851"></a>
+
+## Part 1 Provisions relating to Family Court (Supporting Families in Court) Legislation Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 July 2020, by [section 10](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344723) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS373849"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2020 Act** means the [Family Court (Supporting Families in Court) Legislation Act 2020](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344698)
+
+**pending proceedings** means any proceedings commenced under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) before 1 July 2020 but not completed by that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 July 2020, by [section 10](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344723) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS373850"></a>
+
+#### 2 Legal aid may be granted for pending proceedings
+
+Legal aid may be granted under section 7 in respect of pending proceedings even though before the repeal of [section 7(3A), (3B), and (6)](#DLM3142817) on 1 July 2020 (by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the 2020 Act) legal aid could not have been granted in respect of those proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 July 2020, by [section 10](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344723) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
 <a id="DLM3143019"></a>
 
 ## Schedule 1 Definition of income and disposable capital
@@ -4134,6 +4179,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17): [Part 2](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344724)
+
 Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
@@ -4161,8 +4208,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 142](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234)
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
-
-[Legal Services Amendment Act (No 2) 2013](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617303) (2013 No 81)
 
 [Legal Services Amendment Act 2013](../2013/43-legal-services-amendment-act-2013.md#DLM3935402) (2013 No 43)
 
