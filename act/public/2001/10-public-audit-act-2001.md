@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 6 April 2001
 
@@ -1091,8 +1091,6 @@ Poutama Trust
 
 Queen Elizabeth the Second National Trust
 
-Regenerate Christchurch
-
 Reserve Bank of New Zealand
 
 Riccarton Bush Trustees
@@ -1145,7 +1143,7 @@ Winston Churchill Memorial Trust
 - Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by [section 22(2)(b)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by [section 22](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348934) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Schedule 2 Regenerate Christchurch: inserted, on 19 April 2016, by [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Schedule 2 Regenerate Christchurch: repealed, on the close of 30 June 2020, by [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
@@ -1936,13 +1934,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
+
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 124](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831743)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
