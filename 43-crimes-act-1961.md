@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 1 July 2020
 
 **Assent:** 1 November 1961
 
@@ -9702,42 +9702,25 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 #### 406 Prerogative of mercy
 
-(1) Nothing in this Act shall affect the prerogative of mercy, but the Governor-General in Council, on the consideration of any application for the exercise of the mercy of the Crown having reference to the conviction of any person by any court or to the sentence (other than a sentence fixed by law) passed on any person, may at any time if he or she thinks fit, whether or not that person has appealed or had the right to appeal against the conviction or sentence, either—
-
-- (a) refer the question of the conviction or sentence to the Court of Appeal or, where the person's right of appeal against conviction under [section 229](../2011/81-criminal-procedure-act-2011.md#DLM3360397) of the Criminal Procedure Act 2011 was to the District Court or the High Court, to the High Court, and the question so referred shall then be heard and determined by the court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
-- (b) if he or she desires the assistance of the Court of Appeal on any point arising in the case with a view to the determination of the application, refer that point to the Court of Appeal for its opinion thereon, and the court shall consider the point so referred and furnish the Governor-General with its opinion thereon accordingly.
-
-(2) A reference under this section must be published in the *Gazette*.
-
-1945 No 23 s 17
-
 <details><summary>Amendment history</summary>
 
-- Section 406(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 406(1)(a): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
-- Section 406(1)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 406(2): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 406: repealed, on 1 July 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM332186"></a>
 
 #### 406A Appeals against decisions made on references
 
-(1) With the leave of the court appealed to, a party to proceedings in which the High Court heard and determined a question referred to it under [section 406(a)](#DLM332183) may appeal to the Court of Appeal or the Supreme Court against the High Court's determination of the question.
-
-(2) With the leave of the Supreme Court, a party to proceedings in which the Court of Appeal heard and determined a question referred to it under [section 380](#DLM331944) or [section 406(a)](#DLM332183) may appeal to the Supreme Court against the Court of Appeal's opinion on or determination of the question.
-
-(3) With the leave of the Supreme Court, a party to an appeal to the Court of Appeal under subsection (1) may appeal to the Supreme Court against the Court of Appeal's determination of the appeal.
-
-(4) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
-
 <details><summary>Amendment history</summary>
 
-- Section 406A: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 406A(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 406A: repealed, on 1 July 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM332188"></a>
 
@@ -10555,6 +10538,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 1](../2020/6-abortion-legislation-act-2020.md#LMS237616)
 
+Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
+
 [Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) (2019 No 4)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
@@ -10584,8 +10569,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 [Crimes Amendment Act 2013](../2013/27-crimes-amendment-act-2013.md#DLM5189013) (2013 No 27)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 325](../2012/24-search-and-surveillance-act-2012.md#DLM2137120)
 
@@ -10645,7 +10628,7 @@ Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 
 
 [Crimes Amendment Act (No 2) 2003](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219410) (2003 No 105)
 
-Supreme Court Act 2003 (2003 No 53): [sections 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
