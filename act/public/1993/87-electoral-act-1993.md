@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 2 July 2020
 
 **Assent:** 17 August 1993
 
@@ -52,7 +52,7 @@ This Act may be cited as the Electoral Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
+- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834)brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
 
 </details>
 
@@ -3143,7 +3143,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
   - (iii) a sentence of imprisonment for a term of 3 years or more:
 - (e) a person whose name is on the Corrupt Practices List made out for any district.
 
-(1A) For the purposes of subsection (1)(d)(iii) and [sections 86A](#LMS370163) and [86B](#LMS370170), 2 or more sentences of imprisonment for a fixed term that are at any time directed to be served cumulatively are to be treated as a single sentence of imprisonment for a term equal to the sum of the term of imprisonment of each sentence.
+(1A) For the purposes of subsection (1)(d)(iii) and sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170), 2 or more sentences of imprisonment for a fixed term that are at any time directed to be served cumulatively are to be treated as a single sentence of imprisonment for a term equal to the sum of the term of imprisonment of each sentence.
 
 (2) The Registrar of the court in which a compulsory treatment order or any order under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is made or in which any person is convicted of a corrupt practice must, not later than the fifth day of the month following the date of the order or conviction, forward to the Electoral Commission a certificate showing—
 
@@ -3167,6 +3167,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(1)(d): replaced, on 30 June 2020, by [section 5(1)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 80(1A): inserted, on 30 June 2020, by [section 5(2)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 80(1A): amended, on 2 July 2020, by [section 4](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363979) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 80(2): replaced, on 21 March 2017, by [section 21](../2017/9-electoral-amendment-act-2017.md#DLM6963380) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 80(3)(a)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Section 80(3)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -3374,8 +3375,10 @@ A person who has a physical or mental impairment may apply for registration as a
 
 (1) This section applies when—
 
-- (a) a prisoner who is 18 years or older is received into a prison to serve a sentence of imprisonment; or
-- (b) a prisoner turns 18 years while serving a sentence of imprisonment.
+- (a) a prisoner who is 18 years or older—
+  - (i) is received into a prison to serve a sentence of imprisonment for a term of less than 3 years; or
+  - (ii) has their sentence of imprisonment reduced or altered on appeal, or following a retrial, to a term of less than 3 years; or
+- (b) a prisoner turns 18 years while serving a sentence of imprisonment for a term of less than 3 years.
 
 (2) If this section applies, the prison manager must, as soon as is reasonably practicable,—
 
@@ -3387,6 +3390,24 @@ A person who has a physical or mental impairment may apply for registration as a
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 86A(1): replaced, on 2 July 2020, by [section 5](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363980) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+
+</details>
+
+<a id="LMS377096"></a>
+
+#### 86AB Registration of prisoners released after serving sentence of imprisonment of 3 years or more
+
+(1) Before a prisoner who is serving a sentence of imprisonment for a term of 3 years or more is released on parole or after serving the full sentence, the prison manager must, if the prisoner is 18 years or older,—
+
+- (a) advise the prisoner that if they are a New Zealand citizen or a permanent resident of New Zealand (as defined in [section 73](#DLM308824)) they will, on release, be qualified to be registered as an elector of an electoral district, and are required by [section 82](#DLM308853) to apply to the Electoral Commission, within 1 month after their release, for registration; and
+- (b) ask the prisoner whether they want their enrolment details sent to the Electoral Commission to facilitate their registration as an elector.
+
+(2) If the prisoner wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, [section 86B](#LMS370170) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 86AB: inserted, on 2 July 2020, by [section 6](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363982) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 
 </details>
 
@@ -3394,12 +3415,15 @@ A person who has a physical or mental impairment may apply for registration as a
 
 #### 86B Prison manager to collect and send enrolment information to Electoral Commission
 
-(1) If a prisoner referred to in [section 86A](#LMS370163) wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following information for that purpose:
+(1) If a prisoner referred to in [section 86A](#LMS370163) or [86AB](#LMS377096) wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following information for that purpose:
 
 - (a) the prisoner’s details specified in [section 83(2)(a), (b), (c), (d), (g), and (h)](#DLM308855); and
 - (b) if the prisoner is of Maori descent and at the time of providing their enrolment details is, in accordance with [section 76(2)](#DLM308829), eligible to exercise the option referred to in section 76(1), whether the prisoner’s preference is to be enrolled on the Maori electoral roll or General electoral roll.
 
-(2) The prison manager must collect the enrolment information provided by a prisoner and send that information to the Electoral Commission as soon as is reasonably practicable after collecting the information.
+(2) The prison manager must collect the enrolment information provided by a prisoner and send that information to the Electoral Commission as soon as is reasonably practicable—
+
+- (a) after collecting the information, if the information is collected from a prisoner referred to in [section 86A](#LMS370163); or
+- (b) after the prisoner’s release from prison, if the information is collected from a prisoner referred to in [section 86AB](#LMS377096).
 
 (3) If a prisoner wishes to apply for a direction under [section 115](#DLM309404) (unpublished names), the prison manager must—
 
@@ -3408,9 +3432,14 @@ A person who has a physical or mental impairment may apply for registration as a
 
 (4) A prison manager may not use or disclose the information collected from a prisoner other than in accordance with subsection (2) or (3).
 
+(5) If, at any time after a prison manager sends a prisoner’s information to the Electoral Commission, the overall length of a prisoner’s sentence or sentences of imprisonment changes in a way that results in the prisoner becoming disqualified for registration as an elector under [section 80(1)(d)](#DLM308839), the prison manager must advise the Electoral Commission.
+
 <details><summary>Amendment history</summary>
 
 - Section 86B: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 86B(1): amended, on 2 July 2020, by [section 7(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86B(2): replaced, on 2 July 2020, by [section 7(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86B(5): inserted, on 2 July 2020, by [section 7(3)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 
 </details>
 
@@ -3433,11 +3462,11 @@ A person who has a physical or mental impairment may apply for registration as a
 
 <a id="LMS370173"></a>
 
-#### 86D Delegation of prison manager’s functions under sections 86A and 86B
+#### 86D Delegation of prison manager’s functions under sections 86A, 86AB, and 86B
 
-(1) A prison manager may delegate to 1 or more prison officers the prison manager’s functions under [sections 86A](#LMS370163) and [86B](#LMS370170).
+(1) A prison manager may delegate to 1 or more prison officers the prison manager’s functions under sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170).
 
-(2) Subject to any directions or conditions imposed by the prison manager, a prison officer to whom the prison manager’s functions are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the prison officer directly by [sections 86A](#LMS370163) and [86B](#LMS370170).
+(2) Subject to any directions or conditions imposed by the prison manager, a prison officer to whom the prison manager’s functions are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the prison officer directly by sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170).
 
 (3) A delegation must be in writing and may be revoked at any time.
 
@@ -3446,6 +3475,9 @@ A person who has a physical or mental impairment may apply for registration as a
 <details><summary>Amendment history</summary>
 
 - Section 86D: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 86D heading: amended, on 2 July 2020, by [section 8(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86D(1): amended, on 2 July 2020, by [section 8(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86D(2): amended, on 2 July 2020, by [section 8(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 
 </details>
 
@@ -3453,11 +3485,12 @@ A person who has a physical or mental impairment may apply for registration as a
 
 #### 86E Prison manager to communicate with prisoner in way prisoner can understand
 
-When carrying out their duties under [sections 86A](#LMS370163) and [86B](#LMS370170), a prison manager must communicate with a prisoner in a way that the prisoner can reasonably be expected to understand.
+When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170), a prison manager must communicate with a prisoner in a way that the prisoner can reasonably be expected to understand.
 
 <details><summary>Amendment history</summary>
 
 - Section 86E: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 86E: amended, on 2 July 2020, by [section 9](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363985) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 
 </details>
 
@@ -4224,7 +4257,8 @@ the Electoral Commission must refer the objection to the District Court, and mus
 - (d) the name of every person who, as a result of an inquiry made at that person’s address on the roll, the Electoral Commission has reason to believe has ceased for 1 month or upwards to reside in the district:
 - (e) the name of every person whose name is entered on the Corrupt Practices List made out for any district:
 - (f) the name of every person whose disqualification under [section 80](#DLM308839)—
-  - (i) is duly certified to the Electoral Commission:
+  - (i) is duly certified to the Electoral Commission; or
+  - (ii) is notified to the Electoral Commission under [section 81](#DLM308846):
   - (ii) *\[Repealed\]*
 - (g) the name of every person who, being a Maori,—
   - (i) has indicated his or her choice, pursuant to [section 78](#DLM308834), to be registered as an elector for a different type of electoral district; or
@@ -4268,7 +4302,9 @@ may place the name of that person on the roll at any time or restore the name of
 - Section 98(1)(c): repealed, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 98(1)(d): substituted, on 18 March 2002, by [section 31(3)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 98(1)(d): amended, on 21 March 2017, by [section 43(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 98(1)(f)(i): amended, on 2 July 2020, by [section 10(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363987) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 98(1)(f)(i): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 98(1)(f)(ii): inserted, on 2 July 2020, by [section 10(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363987) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 98(1)(f)(ii): repealed, on 30 June 2020, by [section 8](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS362304) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 98(2): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(3): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -15068,6 +15104,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363969) (2020 No 34)
 
 [Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848) (2020 No 26)
 
