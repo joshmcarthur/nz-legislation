@@ -9,15 +9,15 @@ assent: "2008-08-29"
 
 # Auckland Regional Amenities Funding Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2020-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 3 July 2020
 
 **Assent:** 29 August 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -92,6 +92,8 @@ In this Act, unless the context otherwise requires,—
 
 **establishment day** means the day 28 days after this Act comes into force
 
+**financial statements** has the same meaning as in [section 6](../../public/2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **financial year** means the period starting on 1 July and ending with 30 June in the following year that is the financial year of the Funding Board
 
 **first financial year** means the first full financial year after the commencement of this Act
@@ -102,7 +104,9 @@ In this Act, unless the context otherwise requires,—
 
 **funding principles** means the funding principles in [section 21](#DLM1140075)
 
-**Local Government Commission** means the Local Government Commission appointed under the Local Government Act 2002
+**generally accepted accounting practice** has the same meaning as in [section 8](../../public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
+**Local Government Commission** means the Local Government Commission appointed under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872)
 
 **long-term plan**—
 
@@ -111,7 +115,7 @@ In this Act, unless the context otherwise requires,—
 
 **public notice** means a notice published in 1 or more newspapers circulating in the Auckland region
 
-**revenue from rates** means revenue from all rates set under the Local Government (Rating) Act 2002 except—
+**revenue from rates** means revenue from all rates set under the [Local Government (Rating) Act 2002](../../public/2002/6-local-government-rating-act-2002.md#DLM131393) except—
 
 - (a) the part of the revenue from any general rate set under [section 13](../../public/2002/6-local-government-rating-act-2002.md#DLM132218) of that Act that is to be applied to the provision of water supply or wastewater services; and
 - (b) any targeted rate for the provision of water or wastewater services set under [section 16](../../public/2002/6-local-government-rating-act-2002.md#DLM132224) of that Act; and
@@ -136,8 +140,22 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **contributing authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4 **district**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4 **Electoral College**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **financial statements**: inserted, on 3 July 2020, by [section 4](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255285) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+- Section 4 **generally accepted accounting practice**: inserted, on 3 July 2020, by [section 4](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255285) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
 - Section 4 **reorganisation scheme**: repealed, on 5 December 2012, by [section 43](../../public/2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 4 **revenue from rates** paragraph (d): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+<a id="LMS377129"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS377141) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 3 July 2020, by [section 5](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299046) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
 
 </details>
 
@@ -887,12 +905,8 @@ The Auckland Council must—
 (2) The specified amenity must prepare a report that—
 
 - (a) assesses the amenity’s application of the funding against the matters specified in the amenity’s annual plan for the year under [section 23(4)](#DLM1140078); and
-- (b) contains financial statements for the year consisting of—
-  - (i) a statement of financial position prepared in accordance with the New Zealand International Financial Reporting Standards; and
-  - (ii) an overall operating statement; and
-  - (iii) a statement of cash flows; and
-  - (iv) any other statements necessary to fairly reflect the amenity’s financial position, the resources available to it, and the financial results of its operations; and
-  - (v) any other information reasonably necessary to enable the Funding Board to make an informed assessment of the amenity’s operations for the financial year as set out in its annual plan.
+- (b) contains financial statements for the year prepared in accordance with generally accepted accounting practice; and
+- (c) contains any other information reasonably necessary to enable the Funding Board to make an informed assessment of the amenity’s operations for the year as set out in its annual plan.
 
 (3) If a specified amenity has the same financial year as the Funding Board, the financial statements provided under subsection (2)(b) must be audited and the annual report must contain the auditor’s report.
 
@@ -905,6 +919,13 @@ The Auckland Council must—
 
 (6) The specified amenity must prepare the report and send it to the Funding Board within 3 months after the end of the financial year to which it relates.
 
+<details><summary>Amendment history</summary>
+
+- Section 39(2)(b): replaced, on 3 July 2020, by [section 6](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255286) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+- Section 39(2)(c): inserted, on 3 July 2020, by [section 6](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255286) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
+
 <a id="DLM1140110"></a>
 
 #### 40 Funding Board does annual report
@@ -913,11 +934,7 @@ The Auckland Council must—
 
 - (a) assesses the Funding Board’s performance; and
 - (b) assesses the performance of each of the specified amenities, taking into account their annual reports under [section 39](#DLM1140109); and
-- (c) contains audited financial statements for the year consisting of—
-  - (i) a statement of financial position of the Funding Board; and
-  - (ii) an overall operating statement of the Funding Board; and
-  - (iii) a statement of cash flows of the Funding Board; and
-  - (iv) any other statements necessary to fairly reflect the Board’s financial position, the resources available to it, the financial results of its operations, and the financial results of the specified amenities’ operations; and
+- (c) contains audited financial statements for the year prepared in accordance with generally accepted accounting practice; and
 - (d) contains the auditor’s report on the financial statements; and
 - (e) contains any other information necessary to enable an informed assessment of the operations of the Funding Board and the specified amenities for the financial year as set out in the Board’s funding plan adopted for the financial year.
 
@@ -931,6 +948,7 @@ The Auckland Council must—
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1)(c): replaced, on 3 July 2020, by [section 7](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255287) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
 - Section 40(3)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1053,6 +1071,82 @@ The Auckland Council must include information about its dealings with, and payme
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS377141"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS377129)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 3 July 2020, by [section 8](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299048) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
+
+<a id="LMS377140"></a>
+
+## Part 1 Provisions relating to Auckland Regional Amenities Funding Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 3 July 2020, by [section 8](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299048) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
+
+<a id="LMS377137"></a>
+
+#### 1 Interpretation
+
+In this Part, **2020 Amendment Act** means the [Auckland Regional Amenities Funding Amendment Act 2020](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255266).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 3 July 2020, by [section 8](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299048) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
+
+<a id="LMS377138"></a>
+
+#### 2 Application of financial reporting amendments
+
+(1) This Act, as amended by [section 6](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255286) of the 2020 Amendment Act, applies to the following financial years of a specified amenity:
+
+- (a) financial years beginning after the commencement date of the 2020 Amendment Act; and
+- (b) the financial year beginning—
+  - (i) on that commencement date; or
+  - (ii) before, and ending on or after, that commencement date; and
+- (c) any financial year ending on, or in the 3-month period before, that commencement date.
+
+(2) This Act, as amended by [section 7](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255287) of the 2020 Amendment Act, applies to the following financial years of the Funding Board:
+
+- (a) financial years beginning after the commencement date of the 2020 Amendment Act; and
+- (b) the financial year beginning—
+  - (i) on that commencement date; or
+  - (ii) before, and ending on or after, that commencement date; and
+- (c) any financial year ending on, or in the 5-month period before, that commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 3 July 2020, by [section 8](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299048) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
+
+<a id="LMS377139"></a>
+
+#### 3 When financial reporting requirements of specified amenities must be treated as satisfied
+
+(1) This clause applies to financial years of a specified amenity that began on or after 1 April 2015 (the commencement date of [section 42A](../../public/2005/39-charities-act-2005.md#DLM6438411) of the Charities Act 2005).
+
+(2) However, this clause does not apply to financial years of the specified amenity that are described in [clause 2(1)](#LMS377138).
+
+(3) If the financial statements for the financial year were prepared in accordance with the requirements of [section 42A(1)](../../public/2005/39-charities-act-2005.md#DLM6438411) of the Charities Act 2005, section 39(2)(b)(i) (as in force before the commencement of [section 6](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255286) of the 2020 Amendment Act) must be treated as having been complied with for that financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 3 July 2020, by [section 8](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS299048) of the Auckland Regional Amenities Funding Amendment Act 2020 (2020 No 1 (P)).
+
+</details>
 
 <a id="DLM1140121"></a>
 
@@ -1262,7 +1356,7 @@ Funding Board members are not personally liable for acts done or defaults made�
 
 (4) The person presiding at a meeting of the Funding Board has a deliberative vote and, if the votes are equal, also has a casting vote.
 
-(5) [Part 7](../../public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 applies to the Funding Board as if it were a local authority subject to that Part.
+(5) [Part 7](../../public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987 applies to the Funding Board as if it were a local authority subject to that Part.
 
 <a id="DLM1140135"></a>
 
@@ -1347,13 +1441,15 @@ This is a reprint of the Auckland Regional Amenities Funding Act 2008 that incor
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auckland Regional Amenities Funding Amendment Act 2020](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255266) (2020 No 1 (P))
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
