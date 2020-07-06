@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2020
+**Version as at:** 6 July 2020
 
 **Assent:** 28 September 2018
 
@@ -10823,19 +10823,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $237.59 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $219.11 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $200.55 a week |
-|  | (d) | In respect of a child aged under 5 years | $175.71 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $262.59 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $244.11 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $225.55 a week |
+|  | (d) | In respect of a child aged under 5 years | $200.71 a week |
 | 2 | The amount specified in clause 1 must be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |  |
-| 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under section 363 of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under section 362 of that Act. |  |  |
+| 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 4 clause 1(a): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 4 clause 1(b): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 4 clause 1(c): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 4 clause 1(d): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 4 clause 1(a): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 4 clause 1(b): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 4 clause 1(c): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 4 clause 1(d): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
 
 </details>
 
@@ -10845,19 +10845,19 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $237.59 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $219.11 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $200.55 a week |
-|  | (d) | In respect of a child aged under 5 years | $175.71 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $262.59 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $244.11 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $225.55 a week |
+|  | (d) | In respect of a child aged under 5 years | $200.71 a week |
 | 2 | The amount specified in clause 1 must be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |  |
-| 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under section 363 of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under section 362 of that Act. |  |  |
+| 3 | On and after 1 July 2018, in addition to the applicable rate in clause 1, a clothing allowance in respect of the child in the same amount or at the same rate as any clothing allowance specified under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 for the rates of payment to persons or organisations in whose charge a child or young person is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 5 clause 1(a): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 5 clause 1(b): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 5 clause 1(c): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 5 clause 1(d): amended, on 1 April 2020 (applying to benefits payable on and after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 5 clause 1(a): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 5 clause 1(b): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 5 clause 1(c): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
+- Schedule 4 Part 5 clause 1(d): amended, on 6 July 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) of the Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020 (LI 2020/126).
 
 </details>
 
@@ -14652,6 +14652,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) (LI 2020/126)
 
 [Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350323) (2020 No 20)
 
