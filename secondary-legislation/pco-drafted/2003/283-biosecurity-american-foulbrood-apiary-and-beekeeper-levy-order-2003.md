@@ -10,9 +10,9 @@ gazetted: "2003-10-23"
 
 # Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2020-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2020
+**Version as at:** 10 July 2020
 
 **Former title:** Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003
 
@@ -165,7 +165,7 @@ Each levy year, all beekeepers are responsible for paying the levy.
 
 (2) The base levy for each beekeeper is a fixed amount.
 
-(3) The colony levy for each beekeeper is the sum of the number of bee colonies owned by the beekeeper, as at 31 March of the levy year for which the levy is payable, multiplied by a fixed amount.
+(3) The colony levy for each beekeeper is the sum of the number of bee colonies owned by the beekeeper, as at 31 March of the previous levy year, multiplied by a fixed amount.
 
 (4) *\[Revoked\]*
 
@@ -173,6 +173,7 @@ Each levy year, all beekeepers are responsible for paying the levy.
 
 - Clause 7(1)(b): replaced, on 16 April 2020, by [clause 7(1)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 - Clause 7(3): replaced, on 16 April 2020, by [clause 7(2)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 7(3): amended, on 10 July 2020, by [clause 4](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362155) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 - Clause 7(4): revoked, on 16 April 2020, by [clause 7(3)](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315353) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 
 </details>
@@ -215,11 +216,11 @@ The management agency must fix the actual rate of levy for a levy year after con
 
 #### 11 Rate if no rate fixed before beginning of levy year
 
-If the management agency does not fix the actual rate of levy before 20 January of the levy year for which the levy is payable, the levy for that year is payable at the rate last fixed under [clause 10](#DLM220139).
+If the management agency does not fix the actual rate of levy before 20 January of the previous levy year, the levy for that year is payable at the rate last fixed under [clause 10](#DLM220139).
 
 <details><summary>Amendment history</summary>
 
-- Clause 11: amended, on 16 April 2020, by [clause 10](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315357) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 11: amended, on 10 July 2020, by [clause 5](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362156) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 
 </details>
 
@@ -227,7 +228,7 @@ If the management agency does not fix the actual rate of levy before 20 January 
 
 #### 12 Notification of levy rate
 
-(1) The management agency must notify the rate of levy for a levy year on or before 20 January of that levy year.
+(1) The management agency must notify the rate of levy for a levy year on or before 20 January of the previous levy year.
 
 (2) The management agency must notify the rate—
 
@@ -245,6 +246,7 @@ If the management agency does not fix the actual rate of levy before 20 January 
 <details><summary>Amendment history</summary>
 
 - Clause 12(1): replaced, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 12(1): amended, on 10 July 2020, by [clause 6](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362157) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 - Clause 12(2): replaced, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 - Clause 12(2A): inserted, on 16 April 2020, by [clause 11](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315358) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
 
@@ -258,12 +260,13 @@ If the management agency does not fix the actual rate of levy before 20 January 
 
 For each levy year,—
 
-- (a) the levy must be paid in a lump sum on or by 1 June of the next levy year; and
+- (a) the levy must be paid in a lump sum on or by 1 June of that levy year; and
 - (b) the management agency must send an account, not less than 28 days before that 1 June, to each beekeeper.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: replaced, on 16 April 2020, by [clause 12](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315360) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Clause 13(a): amended, on 10 July 2020, by [clause 7](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362158) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 
 </details>
 
@@ -455,9 +458,9 @@ The costs of the arbitration (including the arbitrator's remuneration) must, unl
 
 <a id="LMS337719"></a>
 
-#### 1 Levy rate for levy year ending on 31 May 2020
+#### 1 Levy rate for levy year ending on 31 May 2021
 
-(1) The rate of levy for the levy year ending on 31 May 2020 is—
+(1) The rate of levy for the levy year ending on 31 May 2021 is—
 
 - (a) $40 per beekeeper for the base levy; plus
 - (b) $1.35 per bee colony for the colony levy.
@@ -467,6 +470,8 @@ The costs of the arbitration (including the arbitrator's remuneration) must, unl
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+- Schedule 1 clause 1 heading: amended, on 10 July 2020, by [clause 8(1)](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362159) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
+- Schedule 1 clause 1(1): amended, on 10 July 2020, by [clause 8(2)](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362159) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 
 </details>
 
@@ -482,6 +487,38 @@ The rate of levy fixed by [clause 1](#LMS337719) of this schedule—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2: inserted, on 16 April 2020, by [clause 15](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315365) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020 (LI 2020/43).
+
+</details>
+
+<a id="LMS378685"></a>
+
+## Part 2 Provision relating to Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 10 July 2020, by [clause 8(3)](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362159) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
+
+</details>
+
+<a id="LMS378684"></a>
+
+#### 3 Payment of levy for levy year ending on 31 May 2021
+
+(1) In this clause, **relevant levy** means the levy calculated on the basis of the number of bee colonies owned by a beekeeper on 31 March 2020.
+
+(2) A beekeeper is to be treated as having paid the levy for the levy year ending on 31 May 2021 if they—
+
+- (a) paid the relevant levy by the close of 9 July 2020; or
+- (b) pay the relevant levy in accordance with subclause (3).
+
+(3) If a beekeeper has not paid the relevant levy by the close of 9 July 2020,—
+
+- (a) the management agency must, no later than 24 July 2020, send an account for the levy to the beekeeper; and
+- (b) the beekeeper must pay the levy in a lump sum no later than 10 working days after receiving the account.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 10 July 2020, by [clause 8(3)](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362159) of the Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020 (LI 2020/155).
 
 </details>
 
@@ -506,6 +543,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020](../2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362148) (LI 2020/155)
 
 [Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020](../2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315332) (LI 2020/43)
 
