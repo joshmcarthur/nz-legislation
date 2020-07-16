@@ -10,9 +10,9 @@ gazetted: "2020-06-18"
 
 # Local Government Members (Temporary Reduction—COVID-19) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/119/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/119-local-government-members-temporary-reductioncovid-19-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/119/en/2020-07-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2020
+**Version as at:** 16 July 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -38,13 +38,25 @@ This determination comes into force on 9 July 2020.
 
 #### 3 Original determination
 
-This determination applies to the [Local Government Members (2019/20) Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) (the **original determination**).
+This determination applies to the [Local Government Members (2020/21) Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) (the **original determination**).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended (with effect on 9 July 2020), on 16 July 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/161-local-government-members-temporary-reductioncovid-19-amendment-determination-no.md) of the Local Government Members (Temporary Reduction—COVID-19) Amendment Determination (No 2) 2020 (LI 2020/161).
+
+</details>
 
 <a id="LMS357261"></a>
 
 #### 4 Temporary reduction of remuneration
 
-While this determination is in force, the remuneration of an officeholder that is specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) of the original determination must be read as if it were the remuneration for that officeholder that is set out in the [Schedule](#LMS357372) of this determination (if any).
+While this determination is in force, the remuneration of an officeholder that is specified in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) of the original determination must be read as if it were the remuneration for that officeholder that is set out in the [Schedule](#LMS357372) of this determination (if any).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended (with effect on 9 July 2020), on 16 July 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/161-local-government-members-temporary-reductioncovid-19-amendment-determination-no.md) of the Local Government Members (Temporary Reduction—COVID-19) Amendment Determination (No 2) 2020 (LI 2020/161).
+
+</details>
 
 <a id="LMS357262"></a>
 
@@ -571,6 +583,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (Temporary Reduction—COVID-19) Amendment Determination (No 2) 2020**
 - **Local Government Members (Temporary Reduction—COVID-19) Amendment Determination 2020**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
@@ -591,6 +604,7 @@ On the day after this temporary reduction determination expires, the elected mem
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (Temporary Reduction—COVID-19) Amendment Determination (No 2) 2020**
 - **Local Government Members (Temporary Reduction—COVID-19) Amendment Determination 2020**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -612,5 +626,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Members (Temporary Reduction—COVID-19) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/161-local-government-members-temporary-reductioncovid-19-amendment-determination-no.md) (LI 2020/161)
 
 [Local Government Members (Temporary Reduction—COVID-19) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/139-local-government-members-temporary-reductioncovid-19-amendment-determination.md) (LI 2020/139)
