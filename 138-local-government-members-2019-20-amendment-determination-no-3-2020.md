@@ -10,9 +10,9 @@ gazetted: "2020-06-30"
 
 # Local Government Members (2019/20) Amendment Determination (No 3) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/138/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/138-local-government-members-2019-20-amendment-determination-no-3-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/138/en/2020-07-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 16 July 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Local Government Members (2019/20) Amendment Determination (No 3) 2020: expired, on the close of 30 June 2020, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) of the Local Government Members (2019/20) Determination 2019 (LI 2019/135).
+- Local Government Members (2019/20) Amendment Determination (No 3) 2020: revoked (with effect on 1 July 2020, and after expiring on the close of 30 June 2020), on 16 July 2020, pursuant to [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) of the Local Government Members (2020/21) Determination 2020 (LI 2020/160).
 
 </details>
 
@@ -100,5 +100,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Members (2020/21) Determination 2020 (LI 2020/160): [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md)
 
 Local Government Members (2019/20) Determination 2019 (LI 2019/135): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md)
