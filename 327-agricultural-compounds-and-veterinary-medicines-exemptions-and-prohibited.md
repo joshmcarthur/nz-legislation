@@ -10,9 +10,9 @@ gazetted: "2011-09-22"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2016-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2020-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2016
+**Version as at:** 23 July 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the Agricultural Compounds and Veterinary Medicines Act 1997, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Food Safety made in accordance with [section 78](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415174) of that Act, makes the following regulations.
+Pursuant to [section 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Food Safety made in accordance with [section 78](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415174) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -58,6 +58,13 @@ In these regulations, unless the context otherwise requires,—
 
 **animal material** means a live or dead animal, or any tissue or other natural material taken from a live or dead animal
 
+**animal nutrient** means a nourishing substance, including, but not limited to,—
+
+- (a) a constituent substance of feed that is necessary for, or contributes to, the natural and normal physiological function and metabolic homeostasis of an animal; and
+- (b) proteins, carbohydrates, fats, oils, minerals, vitamins, water, and their naturally occurring components
+
+**antibiotic** means a naturally occurring, semi-synthetic, or synthetic antimicrobial substance that kills or inhibits the growth of bacteria to prevent or treat bacterial infections in or on an animal or a plant
+
 **approved operating plan** means an operating plan approved under [section 28(2)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act
 
 **compounded veterinary preparation** means a preparation of 1 or more ingredients prepared by a veterinarian, or by a person who is not a veterinarian under contract to and under the instructions of the veterinarian, for use on animals as a veterinary medicine
@@ -75,51 +82,71 @@ In these regulations, unless the context otherwise requires,—
 
 **fertiliser**—
 
-- (a) means a substance or biological compound or mix of substances or biological compounds that is described as, or held out to be suitable for, sustaining or increasing the growth, productivity, or quality of plants or, indirectly, animals through the application to plants or soil of—
-  - (i) nitrogen, phosphorus, potassium, sulphur, magnesium, calcium, chlorine, and sodium as major nutrients; or
-  - (ii) manganese, iron, zinc, copper, boron, cobalt, molybdenum, iodine, and selenium as minor nutrients; or
-  - (iii) fertiliser additives; and
-- (b) includes non-nutrient attributes of the materials used in fertiliser; but
-- (c) does not include substances that are plant growth regulators that modify the physiological functions of plants
-
-**fertiliser additive**—
-
-- (a) means a non-nutrient substance added to a fertiliser, or applied by itself to land or plants, that—
-  - (i) improves the supply and uptake of nutrients; or
-  - (ii) increases biological activity; or
-  - (iii) modifies the physical characteristics of a fertiliser to make it more fit for its purpose; but
-- (b) does not include substances that are plant growth regulators that modify the physiological functions of plants
+- (a) means a substance or biological compound or plant material, or a mix of substances or biological compounds or plant material, that is described as, or held out to be suitable for, sustaining or increasing the growth, productivity, or quality of plants through the delivery to plants or soil of plant nutrients; and
+- (b) includes any—
+  - (i) non-nutrient attributes of the materials used in fertiliser; and
+  - (ii) animal nutrients used in fertiliser; but
+- (c) does not include a substance or biological compound or plant material, or a mix of substances or biological compounds or plant material, that is intended for use as a plant growth regulator that modifies the physiological functions of plants
 
 **food crops** means plants used as food or for food production for humans
 
-**intra-ruminal device** means a device designed to be administered orally to a ruminant animal to provide prolonged and sustained release of nutrients or therapeutic or pharmacological substances or preparations
+**intra-ruminal device** means a device designed to be administered orally to a ruminant animal to provide prolonged and sustained release of animal nutrients or therapeutic or pharmacological substances or preparations
 
-**non-medicated**, in relation to a product, means a product that does not contain any pharmacological or therapeutic substances
+**nutritional benefit** means a contribution to the normal physiological function and metabolic homeostasis of an animal achieved by the oral provision of animal nutrients
 
-**nutrient** means a nourishing substance given orally, including, but not limited to,—
-
-- (a) a constituent substance of feed that is necessary for, or contributes to, the natural and normal physiological function and metabolic homeostasis of an animal; and
-- (b) proteins, carbohydrates, fats, oils, minerals, vitamins, water, and their naturally occurring components
-
-**nutritional benefit** means a contribution to the normal physiological function and metabolic homeostasis of an animal achieved by the oral provision of nutrients
-
-**nutritional preparation** means a compounded mix of nutrients or nutrients and feed additives
+**nutritional preparation** means a compounded mix of animal nutrients or animal nutrients and feed additives
 
 **oral gastrointestinal-acting microflora-enhancing compound** means a substance ingested by an animal, or a preparation intended for oral administration to an animal, solely to modify the conditions of the animal's gastrointestinal tract to maintain or produce a normal or favourable microflora population
 
 **pharmacological substance** means a substance that modifies a physiological function of an animal
 
+**plant biostimulant**—
+
+- (a) means a substance or biological compound or plant material, or a mix of substances or biological compounds or plant material, whose function when applied to plants, the rhizosphere, or soil is to stimulate natural processes to enhance or benefit plant nutrient uptake, nutrient efficiency, tolerance to abiotic stress, or crop quality traits; but
+- (b) does not include substances that are plant growth regulators that modify the physiological functions of plants
+
 **plant material** means any live or dead plant, or any tissue or other natural material taken from a live or dead plant
+
+**plant nutrient** means an essential element necessary for plant growth, including, but not limited to,—
+
+- (a) a macronutrient (nitrogen, phosphorus, potassium, calcium, sulphur, or magnesium); and
+- (b) a micronutrient (boron, chlorine, manganese, iron, zinc, copper, molybdenum, or nickel)
+
+**semiochemical preparation** means a preparation containing a volatile substance that conveys a signal to an animal to modify the behaviour of the recipient animal
+
+**soil conditioner** means a substance or biological compound or plant material, or a mix of substances or biological compounds or plant material, that is added to soil to improve its physical or chemical qualities including, but not limited to, structure, porosity, water retention, pH, and cation-exchange capacity
 
 **therapeutic substance**—
 
 - (a) means a substance designed to prevent, treat, or cure a disease or abnormal physiological condition; but
-- (b) does not include a substance designed to prevent or treat subnormal levels of nutrients
+- (b) does not include a substance designed to prevent or treat subnormal levels of animal nutrients
 
 **topical**, in relation to a substance or preparation, means the substance or preparation is applied only to the surface of the body, which—
 
 - (a) includes the skin, hoof, nail, or hair; but
-- (b) does not include the eye or the ear canal.
+- (b) does not include the eye or the ear canal
+
+**unrefined extract** means plant material that has not been subjected to purification processes that result in the isolation of, or alteration of the proportions of, specific chemical constituents of the plant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **animal nutrient**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **antibiotic**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **fertiliser**: replaced, on 23 July 2020, by [regulation 4(4)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **fertiliser additive**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **intra-ruminal device**: amended, on 23 July 2020, by [regulation 4(3)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **non-medicated**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **nutrient**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **nutritional benefit**: amended, on 23 July 2020, by [regulation 4(3)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **nutritional preparation**: amended, on 23 July 2020, by [regulation 4(3)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **plant biostimulant**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **plant nutrient**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **semiochemical preparation**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **soil conditioner**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **therapeutic substance** paragraph (b): amended, on 23 July 2020, by [regulation 4(3)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 3 **unrefined extract**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+
+</details>
 
 ### Prohibited agricultural compounds
 
@@ -208,14 +235,27 @@ A person who uses an exempt agricultural compound must ensure that the use of th
 
 #### 10 Compounded veterinary preparation to be prepared in accordance with documented system
 
-A compounded veterinary preparation must be prepared in accordance with a documented system for that preparation that contains the following:
+(1) A compounded veterinary preparation must be prepared in accordance with a documented system for that preparation that contains the following:
 
+- (aaa) a statement of the purpose of the preparation; and
 - (a) the description of the preparation that is supplied to users; and
 - (b) the formulation or recipe of the preparation; and
 - (c) a description of the compounding process that is sufficient to ensure that the preparation, when used as recommended, complies with the conditions of exemption applicable to the preparation under these regulations; and
 - (d) a description or illustration of packaging and labelling requirements (if any) for the preparation; and
 - (e) a nominated person or persons to monitor compliance with the requirements of the documented system (which must be, or include, the compounding veterinarian); and
 - (f) any other matter relevant to the preparation that is specified by the Director-General.
+
+(2) The compounding veterinarian must ensure that the documented system—
+
+- (a) complies with the conditions of exemption applicable to a compounded veterinary preparation under these regulations; and
+- (b) is sufficient to provide a compounded veterinary preparation that is fit for its intended purpose.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(aaa): inserted, on 23 July 2020, by [regulation 5(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355889) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 10(2): inserted, on 23 July 2020, by [regulation 5(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355889) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+
+</details>
 
 <a id="DLM3982827"></a>
 
@@ -232,6 +272,8 @@ Nothing in [regulation 9](#DLM3982224) or [10](#DLM3982226) applies in respect o
 - (a) an exempt compound product, when supplied to a user; and
 - (b) a compounded veterinary preparation, when supplied with a label to a user.
 
+(1A) This regulation does not apply to a veterinarian who prepares a compounded veterinary preparation and administers the preparation to an animal.
+
 (2) The product or preparation must be supplied with the following information:
 
 - (a) the name (if any) under which it is sold or supplied; and
@@ -243,6 +285,12 @@ Nothing in [regulation 9](#DLM3982224) or [10](#DLM3982226) applies in respect o
 - (g) details of precautions (if any) to be taken to prevent or manage the risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when using the product or preparation; and
 - (h) in the case of an exempt compound product only, the batch number or other information sufficient to allow the date and place of manufacture or preparation to be ascertained; and
 - (i) any other information specified in [Schedule 2](#DLM3982204) in relation to the exempt compound, or exempt compounds, concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1A): inserted, on 23 July 2020, by [regulation 6](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355890) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+
+</details>
 
 <a id="DLM3982833"></a>
 
@@ -264,8 +312,14 @@ Nothing in [regulation 9](#DLM3982224) or [10](#DLM3982226) applies in respect o
 
 (3) Where a compounded veterinary preparation is prepared, the compounding veterinarian must, in relation to that preparation, keep records of—
 
-- (a) the matters specified in [regulation 10(a) to (d)](#DLM3982226) and (f); and
+- (a) the matters specified in [regulation 10(1)(aaa) to (d)](#DLM3982226) and (f); and
 - (b) the date on which, and place at which, the preparation was prepared.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3)(a): amended, on 23 July 2020, by [regulation 7](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355891) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+
+</details>
 
 <a id="DLM3982837"></a>
 
@@ -337,52 +391,61 @@ Toxaphene
 
 [r 5](#DLM3982217)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 23 July 2020, by [regulation 8](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355892) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+
+</details>
+
 | **Column 1**<br>**Agricultural compound** | **Column 2**<br>**Conditions** |
 | --- | --- |
 | *Part A. Exemptions relating to agricultural compounds that could be used in relation to either animals or plants* |  |
 | - (1) *In vitro* diagnostics used to confirm the presence or absence of disease or as an aid in the diagnosis of disease or abnormal conditions |  |
-| - (2) Substance or compound (not being an agricultural compound described elsewhere in this schedule)—<br>- (a) prepared by a person (**person A**) for use on animals or plants owned by person A, or in any land, place, or water owned or occupied by person A (and not for sale); or<br>- (b) used by person A, or a person employed or engaged by person A, or another person expressly authorised by person A, as described in paragraph (a) | If the substance or compound is used by a person employed or engaged by person A or another person expressly authorised by person A, the use must be in accordance with written instructions from person A about—<br>- (a) how the substance or compound is to be stored, prepared for use, administered, applied, and (if applicable) disposed of; and<br>- (b) how the safety and welfare of any person or animal who may come into contact with the substance or compound is to be protected and how any pain or distress of an animal is to be mitigated; and<br>- (c) how third parties are to be contacted or advised of the use of the substance or compound and warned of any hazards relating to the use of the compound<br>The following substances or compounds may be prepared or used as described in column 1 only in compliance with an approved operating plan:<br>- (a) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (b) antibiotic active ingredients:<br>- (c) hormones:<br>- (d) substances that are prohibited by countries importing New Zealand primary produce:<br>- (e) vertebrate toxic agents |
-| - (3) Agricultural compounds used for—<br>- (a) any investigative, analytical, experimental, or diagnostic work or toxicity or potency testing work that involves any agricultural compounds; or<br>- (b) any work that is carried out for the purpose of testing the safety or efficacy of any agricultural compound; or<br>- (c) any training or teaching of persons, of a kind specified in the approved operating plan, involving agricultural compounds, within the scope of the substances or compounds specified in the plan | An operating plan covering the type or class of agricultural compounds the person or organisation wishes to use for research, testing, or training, and the nature of the activities contemplated must have been approved and must be complied with<br>The person or organisation subject to the operating plan must, on an ongoing basis, notify the Director-General if a substance or compound is to be used that was not notified to the Director-General as being used or contemplated for use at the time the operating plan was approved, even where the substance or compound to be used is within the scope of agricultural compounds approved for use under that operating plan |
-| - (4) Vertebrate and invertebrate attractants and repellants that are not applied directly to animals or plants |  |
+| - (2) Substance or compound—<br>- (a) prepared by a person (**person A**) for use on animals or plants owned by person A, or in any land, place, or water owned or occupied by person A (and not for sale); or<br>- (b) used by person A, or a person employed or engaged by person A, or another person expressly authorised by person A, as described in paragraph (a) | If the substance or compound is used by a person employed or engaged by person A or another person expressly authorised by person A, the use must be in accordance with written instructions from person A about—<br>- (a) how the substance or compound is to be stored, prepared for use, administered, applied, and (if applicable) disposed of; and<br>- (b) how the safety and welfare of any person or animal who may come into contact with the active ingredient is to be protected and how any pain or distress of an animal is to be mitigated; and<br>- (c) how third parties are to be contacted or advised of the use of the substance or compound and warned of any hazards relating to its use<br>The following substances or compounds may be prepared or used as described in column 1 only in compliance with an approved operating plan:<br>- (a) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (b) antibiotic substances:<br>- (c) animal hormones:<br>- (d) substances that are prohibited by countries importing New Zealand primary produce:<br>- (e) vertebrate toxic agents |
+| - (3) Agricultural compounds used for—<br>- (a) any investigative, analytical, experimental, or diagnostic work or toxicity or potency testing work that involves any agricultural compounds; or<br>- (b) any work that is carried out for the purpose of testing the safety or efficacy of any agricultural compound; or<br>- (c) any training or teaching of persons, of a kind specified in the approved operating plan, involving agricultural compounds, within the scope of the active ingredients specified in the plan | An operating plan covering the type or class of agricultural compounds the person or organisation wishes to use for research, testing, or training, and the nature of the activities contemplated, must have been approved and must be complied with<br>The person or organisation subject to the operating plan must, on an ongoing basis, notify the Director-General if an active ingredient is to be used that was not notified to the Director-General as being used or contemplated for use at the time the operating plan was approved, even where the active ingredient to be used is within the scope of agricultural compounds approved for use under that operating plan |
+| - (4) Vertebrate and invertebrate attractants and repellents that are not applied directly to animals or plants |  |
 | - (5) Invertebrate mating disrupters that are not applied directly to animals or plants |  |
 | - (6) Agricultural compounds used to control the characteristics of water where—<br>- (a) the water is used on or in relation to animals or plants; and<br>- (b) the characteristic must be controlled to maintain the animals or plants in a healthy state or to facilitate the management of the animals or plants |  |
-| - (7) Sterilisers, sanitisers, and disinfectants (excluding fumigants) used to maintain hygienic conditions for the purposes of hygiene and pest management in places where animals and plants are housed or cultivated | Animals and plants must not be exposed to the substance or compound |
+| - (7) Sterilisers, sanitisers, and disinfectants (excluding fumigants) used to maintain hygienic conditions for the purposes of hygiene in places where animals and plants are housed or cultivated | Animals and plants must not be exposed to the substance or compound |
+| - (8) Agricultural compounds with a solely mechanical mode of action applied to the environment in which animals or plants are kept, to control invertebrate pests of animals or plants | Must not contain any biologically active ingredients |
 | *Part B. Exemptions relating to agricultural compounds that could be used in relation to animals* |  |
-| - (8) Preparations scheduled as medicines under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and used as veterinary medicines | Must not be used on animals except under the direct care, or with the authorisation, of a veterinarian<br>The conditions in [regulations 9 to 13](#DLM3982224) do not apply<br>Must not be advertised for sale for use on animals |
-| - (9) Compounded veterinary preparations used by veterinarians | Must not be used on animals except under the direct care, or with the authorisation, of the compounding veterinarian<br>Preparations may be used only on animals specified by the compounding veterinarian or animals of a type specified by the compounding veterinarian |
-| - (10) Oral and topical preparations for use on animals—<br>- (a) prepared by a process of solution, extraction, or titration of an active ingredient followed by strictly regimented serial dilution; and<br>- (b) that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals | If used as a veterinary medicine, the label information must—<br>- (a) identify the compound as a homeopathic preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| - (11) Oral and topical preparations for animals—<br>- (a) prepared from either any part of a plant or an unrefined extract from a plant, except a plant listed in [Schedule 3](#DLM3982241); and<br>- (b) that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals; and<br>- (c) that do not claim to have pharmacological or anabolic effects, or to modify the physiological function of an animal | If used as a veterinary medicine, the label information must—<br>- (a) identify the compound as a herbal preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
-| - (12) Non-absorbable masking agents used to disguise odours |  |
-| - (13) Topical non-absorbable and non-solvent cleaning products, including non-medicated shampoos, soaps, tear-stain removers, and toothpaste |  |
+| - (9) Preparations scheduled as medicines under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and used as veterinary medicines | Must not be used on animals except under the direct care, or with the authorisation, of a veterinarian<br>The conditions in [regulations 9 to 13](#DLM3982224) do not apply<br>Must not be advertised for sale for use on animals<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (10) Compounded veterinary preparations | Must not be used on animals except under the direct care of the compounding veterinarian<br>Preparations may be used only on animals specified by the compounding veterinarian or animals of a type specified by the compounding veterinarian<br>Must not be advertised for sale for use on animals<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (11) Homeopathic oral and topical preparations for use on animals—<br>- (a) prepared by a process of solution, extraction, or titration of an active ingredient followed by strictly regimented serial dilution to the point that the active ingredient is no longer practically detectable; and<br>- (b) that are not claimed to prevent, control, or cure a specific disease characterised by pain or distress in animals | If used as a veterinary medicine, the label information must—<br>- (a) identify the compound as a homeopathic preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (12) Topical veterinary preparations (non-absorbable) for—<br>- (a) treatment or prevention of minor wounds or dermatological abnormalities; and<br>- (b) cleaning teeth, skin, hair, fur, or hooves; and<br>- (c) maintaining skin, hair, fur, or hoof health/condition; and<br>- (d) disguising odours | Must not contain the following ingredients:<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (f) substances that are prohibited by countries importing New Zealand primary produce<br>The compound must not be used on the udders and teats of animals whose milk is being collected for human consumption<br>For the preparation described in paragraph 12(a), the label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (13) Oral and topical preparations for animals—<br>- (a) prepared from either any part of a plant or an unrefined extract from a plant; and<br>- (b) that are not claimed to prevent, control, or cure a specific disease characterised by pain or distress in animals; and<br>- (c) that are not claimed to have pharmacological or anabolic effects, or to modify the physiological function of an animal | If used as a veterinary medicine, the label information must,—<br>- (a) if applicable, identify the compound as a herbal preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not be used on the udders and teats of animals whose milk is being collected for human consumption<br>Must not contain the following ingredients:<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (f) substances that are prohibited by countries importing New Zealand primary produce |
 | - (14) Markers, paints, and dyes used as pigments or colourants for topical application to identify animals temporarily |  |
-| - (15) Over-the-counter first aid preparations, including general disinfectants, antiseptics, and sanitisers | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
-| - (16) Topical preparations for animals—<br>- (a) containing ingredients not able to be absorbed through the skin; and<br>- (b) used solely to treat minor injuries or to prevent minor dermatological abnormalities; and<br>- (c) that do not include any of the following ingredients:<br>- (i) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (ii) antibiotic active ingredients:<br>- (iii) hormones:<br>- (iv) substances that are prohibited by countries importing New Zealand primary produce | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
-| - (17) Topical hoof preparations—<br>- (a) containing ingredients that act only on the surface to which they are applied; and<br>- (b) used solely to treat or prevent minor injuries or abnormalities of the surface of the hoof; and<br>- (c) that do not include any of the following ingredients:<br>- (i) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (ii) antibiotic active ingredients:<br>- (iii) substances that are prohibited by countries importing New Zealand primary produce |  |
-| - (18) Non-medicated antidiarrhoeal preparations that—<br>- (a) are used solely as gastrointestinal adsorbent or protectant agents; and<br>- (b) do not make claims in relation to binding any specific micro-organism or toxin | The label information must include statements that—<br>- (a) the preparation is suitable for use without veterinary advice only in the treatment of minor cases of diarrhoea; and<br>- (b) the preparation will not treat dehydration; and<br>- (c) if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| - (19) Non-medicated orally and rectally administered laxatives and lubricants used on animals | The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| - (20) Non-medicated moist or dry poultice preparations used on animals that—<br>- (a) are used to treat or prevent inflammation, swelling, or pain solely by heating or cooling, or drawing fluid from, the affected area; and<br>- (b) are intended for use on intact skin or minor wounds | The label must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| - (21) Cauterising preparations used or applied superficially | The label must include a statement that, if the preparation fails to stop bleeding, the user should seek veterinary advice |
-| - (22) Oral urinary tract modifiers (acidifiers and alkalisers) that are used solely for modification of urinary pH | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |
-| - (23) Respiratory tract modifiers (expectorants and cough suppressants) for use on animals that—<br>- (a) have only a locally acting, superficial effect on the respiratory tract; and<br>- (b) are given orally, applied topically to the nose, or inhaled; and<br>- (c) are used solely in animals to promote mucolysis, for cough suppression (by alleviating only irritation), and to relieve compromised airways and upper respiratory tract congestion | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |
-| - (24) Agricultural compounds used to extend animal semen or to be used as media for animal sperm, cells, ova, and embryos |  |
-| - (25) Any agricultural compound (not being an intra-ruminal device) ingested by an animal as feed, or a nutritional preparation intended for oral administration to an animal to achieve a nutritional benefit (**oral nutritional compound**) | The directions for use on the label must specify the species, type, and class of animal for which use is intended<br>An agricultural compound that is a therapeutic or pharmacological substance or preparation may be incorporated into oral nutritional compounds only if—<br>- (a) the agricultural compounds are registered under the [Act](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576); and<br>- (b) the incorporation of the agricultural compounds is consistent with any conditions of their registration<br>Feed additives may be used in oral nutritional compounds only if the feed additives are—<br>- (a) substances generally recognised as safe in accordance with [section 8B](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100247) of the Act; and<br>- (b) used in accordance with any relevant conditions imposed by the Director-General under [section 8B](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100247) of the Act<br>Oral nutritional compounds that are feed commodities are not subject to the conditions in [regulations 9](#DLM3982224) and [12](#DLM3982250)<br>For the purpose of this special condition, **feed commodities** means plants (or any part or parts of those plants) that are raised and used as feed or for feed production for animals |
-| - (26) Oral gastrointestinal-acting microflora-enhancing compounds | The directions for use on the label must specify the species, type, and class of animal for which use is intended<br>The compounds must not make therapeutic or pharmacological claims to prevent, treat, or cure any disease characterised by pain or distress in animals<br>The compounds must contain only ingredients that are—<br>- (a) substances generally recognised as safe in accordance with [section 8B](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100247) of the Act; and<br>- (b) used in accordance with any relevant conditions imposed by the Director-General under [section 8B](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100247) of the Act |
-| *Part C. Exemptions for agricultural compounds used to manage plants or plant production* |  |
-| - (27) Spray markers that are coloured indicators to show where liquid agricultural chemicals have been applied to help prevent overlaps |  |
-| - (28) Agricultural chemical synergists and other adjuvants, including wetting and sticking agents, pH buffers, drift retardants, and water conditioners |  |
-| - (29) Repellants applied directly to plants and used solely to repel vertebrates or invertebrates |  |
-| - (30) Attractants applied directly to plants and used solely to attract vertebrates or invertebrates |  |
-| - (31) Mating disrupters applied directly to plants and used solely to interfere with the reproduction of invertebrates |  |
-| - (32) Anti-transpirants used solely to prevent drying of plants |  |
-| - (33) Frost protectants of a chemical nature used solely to prevent frost damage |  |
-| - (34) Sunblocks used solely to prevent or reduce sunburn in plants |  |
-| - (35) Agricultural chemicals used solely—<br>- (a) in home gardens or amenity horticulture on plants that are not intended to be used as food for humans or animals; or<br>- (b) in commercial plant production on plants that are not intended to be used as food for humans or animals; or<br>- (c) for the post-harvest treatment of cut flowers and bulbs | The label must clearly state that the product must not be used on crops intended for consumption by humans or animals |
-| - (36) Homeopathic agricultural chemicals used commercially |  |
-| - (37) Agricultural compounds used in the production of plant tissue cultures |  |
-| - (38) Agricultural compounds (not containing biologically active ingredients) used to protect plant grafts or plant wounds |  |
-| - (39) Agricultural compounds (not containing biologically active ingredients) used to provide a physical barrier to infestation or infection of plants |  |
-| - (40) Agricultural compounds used in the post-harvest treatment of wood-producing crops |  |
-| - (41) Fertiliser and fertiliser additives | The label must specify nutrient content and modifying pH value, if applicable |
+| - (15) Antidiarrhoeal preparations that—<br>- (a) are used solely as gastrointestinal adsorbent or protectant agents; and<br>- (b) are not claimed to bind any specific micro-organism or toxin; and<br>- (c) have only a local, surface-acting effect on the gastrointestinal tract | The label information must include statements that—<br>- (a) the preparation is suitable for use without veterinary advice only in the treatment of minor cases of diarrhoea; and<br>- (b) the preparation will not treat dehydration; and<br>- (c) if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not contain the following ingredients:<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (f) substances that are prohibited by countries importing New Zealand primary produce |
+| - (16) Laxatives and lubricants used on animals that have only a local, surface-acting effect on the gastrointestinal tract, vulva, and vagina | The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not contain the following ingredients:<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (f) substances that are prohibited by countries importing New Zealand primary produce |
+| - (17) Moist or dry poultice preparations used on animals that—<br>- (a) are used to treat or prevent inflammation, swelling, or pain solely by heating or cooling, or drawing fluid from, the affected area; and<br>- (b) are intended for use on intact skin or minor wounds | The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not contain the following ingredients:<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (f) substances that are prohibited by countries importing New Zealand primary produce |
+| - (18) Cauterising preparations used or applied superficially | The label information must include a statement that, if the preparation fails to stop bleeding, the user should seek veterinary advice |
+| - (19) Oral urinary tract modifiers (acidifiers and alkalisers) that are used solely for modification of urinary pH | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (20) Respiratory tract modifiers (expectorants and cough suppressants) for use on animals that—<br>- (a) have only a locally acting, superficial effect on the respiratory tract; and<br>- (b) are given orally, applied topically to the nose, or inhaled; and<br>- (c) are used solely in animals to promote mucolysis, for cough suppression (by alleviating only irritation), and to relieve compromised airways and upper respiratory tract congestion | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (21) Agricultural compounds used to extend animal semen or to be used as media for animal sperm, cells, ova, and embryos |  |
+| - (22) Any agricultural compound (excluding agricultural compounds administered in an intra-ruminal device) ingested by an animal as feed, or a nutritional preparation intended for oral administration to an animal to achieve a nutritional benefit (an **oral nutritional compound**) | The directions for use on the label must specify the species, type, and class of animal for which use is intended<br>An agricultural compound that is a therapeutic or pharmacological substance or preparation may only be incorporated into oral nutritional compounds if the agricultural compound is registered as a veterinary medicine under the Act and—<br>- (a) incorporation of the registered veterinary medicine is consistent with the indications, use patterns, and target species approved for the registered product; and<br>- (b) the registered veterinary medicine remains adequately distributed throughout the oral nutritional compound for the entirety of the claimed shelf life of the feed; and<br>- (c) the efficacy of the registered veterinary medicine is maintained for the entirety of the claimed shelf life of the feed<br>Oral nutritional compounds that are feed commodities are not subject to the conditions in [regulations 9](#DLM3982224) and [12](#DLM3982250)<br>For the purpose of this special condition, **feed commodities** means plants (or any part or parts of those plants) that are raised and used as feed or for feed production for animals<br>If an oral nutritional compound is incorporated with an agricultural compound the label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (23) Oral gastrointestinal-acting microflora-enhancing compounds | The directions for use on the label must specify the species, type, and class of animal for which use is intended<br>No therapeutic or pharmacological claims that the compound prevents, treats, or cures any disease characterised by pain or distress in animals may be made |
+| - (24) Semiochemical preparations that modify an animal’s behaviour by sending communication signals through chemicals and are not claimed to prevent, control, or cure a particular disease characterised by pain or distress in animals | Must not contain the following ingredients—<br>- (a) antibiotic substances:<br>- (b) hormones:<br>- (c) pharmacological substances:<br>- (d) solvents or penetrating agents:<br>- (e) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789))<br>Label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| - (25) Biologically active agricultural compounds applied to the contained environment in which non-food producing animals are kept to control invertebrate pests of animals | Must not be used when any animal is present<br>The label information must state the safe re-entry period for non-food-producing animals and that food-producing animals must not be exposed to the product |
+| - (26) Topically absorbable animal nutrients | Directions for use on the label must specify the species, type, and class of animal for which use is intended |
+| - (27) Products with a solely mechanical mode of action applied topically, that are not claimed to prevent, control, or cure a particular disease characterised by pain or distress in animals | Must not contain any biologically active ingredients<br>Must not be absorbable<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not be an irritant |
+| *Part C. Exemptions relating to agricultural compounds that could be used to manage plants or plant production* |  |
+| - (28) Products applied to, or within, empty structures to remove pests before—<br>- (a) introducing produce; or<br>- (b) growing plants | Must not be used when plants or produce are present<br>The label information must state the re-entry period before plants or produce are re-introduced (to avoid non-compliant residues) |
+| - (29) Products with a solely mechanical mode of action to control invertebrate pests on plants or plant produce | Must not contain any biologically active ingredients |
+| - (30) Spray markers that are coloured indicators to show where liquid agricultural chemicals have been applied to help prevent overlaps |  |
+| - (31) Agricultural chemical synergists and other adjuvants, including wetting and sticking agents, pH buffers, drift retardants, and water conditioners |  |
+| - (32) Repellents applied directly to plants and used solely to repel vertebrates or invertebrates |  |
+| - (33) Attractants applied directly to plants and used solely to attract vertebrates or invertebrates |  |
+| - (34) Mating disrupters applied directly to plants and used solely to interfere with the reproduction of invertebrates |  |
+| - (35) Agricultural chemical compounds used to protect plants from climatological conditions | Must not contain any biologically active ingredients |
+| - (36) Agricultural chemicals used solely—<br>- (a) in home gardens or amenity horticulture on plants that are not intended to produce food for consumption by humans or animals; or<br>- (b) in commercial plant production on plants that are not intended to produce food for consumption by humans or animals; or<br>- (c) for the post-harvest treatment of cut flowers and bulbs | The label information must clearly state that the product must not be—<br>- (a) used on plants that are intended to produce food for consumption by humans or animals; and<br>- (b) applied to areas that may be grazed by food-producing animals |
+| - (37) Homeopathic agricultural chemicals used commercially |  |
+| - (38) Agricultural compounds used in the production of plant tissue cultures |  |
+| - (39) Agricultural compounds (not containing biologically active ingredients) used to protect plant grafts or plant wounds |  |
+| - (40) Agricultural compounds (not containing biologically active ingredients) used to provide a physical barrier to infestation or infection of plants |  |
+| - (41) Agricultural compounds used in the post-harvest treatment of wood-producing crops |  |
+| - (42) Fertilisers | The label information must specify nutrient content value, as applicable<br>The product must comply with any applicable notice issued under the Act |
+| - (43) Plant biostimulants | The label information must specify mode of action, as applicable<br>The product must comply with any applicable notice issued under the Act |
+| - (44) Soil conditioners | The label information must specify mode of action, as applicable<br>The product must comply with any applicable notice issued under the Act |
 
 <a id="DLM3982241"></a>
 
@@ -390,69 +453,11 @@ Toxaphene
 
 [Sch 2](#DLM3982204)
 
-*Abrus precatorius* seed and root
+<details><summary>Amendment history</summary>
 
-*Acorus calamus*
+- Schedule 3: revoked, on 23 July 2020, by [regulation 9](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355893) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
 
-*Amanita* (all species)
-
-*Anadenanthera peregrina*
-
-*Argyreia nervosa*
-
-*Aristolochia* (all species)
-
-*Banisteriopsis caapi*
-
-*Cannabis* (all species)
-
-*Catha edulis*
-
-*Conocybe* (all species)
-
-*Crotalaria* (all species)
-
-*Cynoglossum officinale*
-
-*Erythroxylum coca*
-
-*Haemadictyon* (all species)
-
-*Heliotropium* (all species)
-
-*Ipomoea burmannii* (*Rivea corymbosa*)
-
-*Ipomoea hederacea*
-
-*Ipomoea violacea* (*Ipomoea tricolor*)
-
-*Lophophora* (all species)
-
-*Opuntia cylindrica*
-
-*Papaver bracteatum*
-
-*Papaver somniferum*
-
-*Peganum harmala*
-
-*Petasites* (all species)
-
-*Piptadenia macrocarpa*
-
-*Piptadenia peregrina*
-
-*Psilocybe* (all species)
-
-*Pteridium aquilinum*
-
-*Sophora secundiflora*
-
-*Strychnos gaulthieriana*
-
-*Strychnos ignatii* (*Ignatia amara*)
-
-*Virola sebifera* (for external use)
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -475,6 +480,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355857) (LI 2020/130)
 
 [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2016](../2016/301-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM7048606) (LI 2016/301)
 
