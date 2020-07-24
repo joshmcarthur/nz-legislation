@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2020
+**Version as at:** 24 July 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -2702,7 +2702,7 @@ The Registrar must, after a Judge has considered a proceeding under [rule 5.35B]
 (1) No solicitor may file a document on behalf of a party unless the solicitor is—
 
 - (a) authorised by, or on behalf of, the party to file the document; and
-- (b) the holder of a current practising certificate as a solicitor or as a barrister and solicitor issued under [section 39](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006.
+- (b) the holder of a current practising certificate as a barrister or as a barrister and solicitor issued under [section 39](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006.
 
 (2) Subclause (1) does not prevent a person from filing a document on behalf of a party if the person is authorised by, or on behalf of, the party to file the document, and—
 
@@ -2718,6 +2718,7 @@ The Registrar must, after a Judge has considered a proceeding under [rule 5.35B]
 
 <details><summary>Amendment history</summary>
 
+- Rule 5.36(1)(b): amended, on 24 July 2020, by [rule 4](../2020/125-high-court-amendment-rules-2020.md#LMS361268) of the High Court Amendment Rules 2020 (LI 2020/125).
 - Rule 5.36(2): inserted, on 11 October 2013, by [rule 7](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501499) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 5.36(3): inserted, on 11 October 2013, by [rule 7](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501499) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
@@ -2799,6 +2800,8 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 - (b) the party wishes to change that party’s solicitor; or
 - (c) the party for whom a solicitor has acted wishes to act in person.
 
+(1A) However, a party who has acted in person in a proceeding without a solicitor on the record is not required to file and serve a notice of change of representation if that party wishes to continue to act in person but appoints a lawyer for a limited purpose (other than to file documents in the proceeding). For example, a party may appoint a lawyer to act as the party’s advocate in a hearing or to give assistance in drafting, settling, or revising documents for filing in a proceeding.
+
 (2) If the party’s address for service after the change of representation will be different from that which applied before the change, the party must also serve a copy of the notice at the address that was, immediately before the change, the party’s address for service.
 
 (3) The notice—
@@ -2824,6 +2827,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 <details><summary>Amendment history</summary>
 
+- Rule 5.40(1A): inserted, on 24 July 2020, by [rule 5](../2020/125-high-court-amendment-rules-2020.md#LMS361269) of the High Court Amendment Rules 2020 (LI 2020/125).
 - Rule 5.40(5)(a): amended, on 11 November 2013, by [rule 4](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618643) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
@@ -4366,18 +4370,26 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (2) The agenda for a conference under this rule—
 
-- (a) will be set out in the order directing the conference, but a party may add a further item or items (if practicable, giving advance notice to the other parties); and
+- (a) will be set out in the order directing the conference, but a party may add a further matter or matters (if practicable, giving advance notice to the other parties); and
 - (b) will include or adapt the [Schedule 5](#DLM6953330) matters; and
 - (c) may prescribe steps to be taken in preparation for the conference.
 
-(3) The parties must either file a joint memorandum addressing the [Schedule 5](#DLM6953330) matters no later than 10 working days before the conference, or file separate memoranda addressing those matters in accordance with [rule 7.3(5)](#DLM6951589), and [rule 7.3(6) to (8)](#DLM6951589) applies accordingly, with any necessary modifications.
+(3) The parties must file either a joint memorandum or separate memoranda addressing the matters in subclause (2).
 
-1908 No 89 Schedule 2 r 7.3 prior to 1 February 2013
+(4) A joint memorandum under subclause (3) must be filed not later than 10 working days before the conference.
+
+(5) The following provisions apply if each party files a separate memorandum under subclause (3):
+
+- (a) the plaintiff must, not later than 10 working days before the conference, file and serve the first memorandum stating the plaintiff’s position on each of the matters in subclause (2):
+- (b) each other party must, not later than 5 working days after the plaintiff serves the first memorandum, file and serve a memorandum stating—
+  - (i) whether the party agrees or disagrees with the plaintiff’s position on each matter; and
+  - (ii) in each case where the party disagrees, the reasons for disagreeing and the different position that the party contends for on the matter.
+
+(6) [Rule 7.3(5) to (8)](#DLM6951589) applies to any memorandum filed under subclause (3), with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.4: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 7.4(3): inserted, on 1 July 2015, by [rule 7](../2015/102-high-court-amendment-rules-2015.md#DLM6467612) of the High Court Amendment Rules 2015 (LI 2015/102).
+- Rule 7.4: replaced, on 24 July 2020, by [rule 6](../2020/125-high-court-amendment-rules-2020.md#LMS361271) of the High Court Amendment Rules 2020 (LI 2020/125).
 
 </details>
 
@@ -4784,10 +4796,10 @@ Any affidavit in support of the application must be filed at the same time as th
 
 #### 7.24 Notice of opposition to application
 
-(1) A respondent who intends to oppose an application must file and serve on every other party a notice of opposition to the application within—
+(1) A respondent who intends to oppose an application must file and serve on every other party a notice of opposition to the application—
 
-- (a) the period of 10 working days after being served with the application; or
-- (b) if the hearing date for the application is within that period, 3 working days before the hearing date.
+- (a) before the end of the tenth working day after being served with the application; and
+- (b) no less than 3 working days before the hearing date.
 
 (2) The notice of opposition must—
 
@@ -4797,6 +4809,12 @@ Any affidavit in support of the application must be filed at the same time as th
 (3) The notice of opposition must be in [form G 33](#DLM6953158).
 
 1908 No 89 Schedule 2 r 244
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.24(1): replaced, on 24 July 2020, by [rule 7](../2020/125-high-court-amendment-rules-2020.md#LMS361272) of the High Court Amendment Rules 2020 (LI 2020/125).
+
+</details>
 
 <a id="DLM6951635"></a>
 
@@ -4945,10 +4963,7 @@ Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must
 
 (1) This rule applies to a defended interlocutory application unless, or to the extent that, a Judge directs otherwise.
 
-(2) The applicant must file and serve a synopsis of argument (**synopsis**) on every other party,—
-
-- (a) if the respondent has filed a notice of opposition under [rule 7.24(1)(a)](#DLM6951634), at least 3 working days before the hearing of the interlocutory application; or
-- (b) if the respondent has filed a notice of opposition under [rule 7.24(1)(b)](#DLM6951634), at least 2 working days before the hearing of the interlocutory application.
+(2) The applicant must file and serve a synopsis of argument (a **synopsis**) on every other party at least 2 working days before the hearing of the interlocutory application.
 
 (3) The applicant’s synopsis must—
 
@@ -4975,6 +4990,12 @@ Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must
 (7) The material required to be included in the respondent’s synopsis under subclause (6)(a) to (c) must not exceed 10 pages.
 
 1908 No 89 Schedule 2 r 251A
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.39(2): replaced, on 24 July 2020, by [rule 8](../2020/125-high-court-amendment-rules-2020.md#LMS361274) of the High Court Amendment Rules 2020 (LI 2020/125).
+
+</details>
 
 <a id="DLM6951651"></a>
 
@@ -5243,7 +5264,15 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (2) A Judge may grant leave only in special circumstances.
 
+(3) This rule does not apply to a second interlocutory application for summary judgment, in which case [rule 12.4(2AA)](#DLM6952073) applies.
+
 1908 No 89 Schedule 2 r 262
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.52(3): inserted, on 24 July 2020, by [rule 9](../2020/125-high-court-amendment-rules-2020.md#LMS361275) of the High Court Amendment Rules 2020 (LI 2020/125).
+
+</details>
 
 <a id="DLM6951669"></a>
 
@@ -6113,7 +6142,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 
 #### 8.17 Variation of discovery order
 
-(1) Subject to [rule 7.18](#DLM6951625), a party may apply for an order varying the terms of a discovery order.
+(1) Subject to [rule 7.7](#DLM6951602), a party may apply for an order varying the terms of a discovery order.
 
 (2) The variation may be granted by a Judge on the ground that—
 
@@ -6125,6 +6154,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 <details><summary>Amendment history</summary>
 
 - Rule 8.17: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.17(1): amended, on 24 July 2020, by [rule 10](../2020/125-high-court-amendment-rules-2020.md#LMS361276) of the High Court Amendment Rules 2020 (LI 2020/125).
 
 </details>
 
@@ -9100,6 +9130,8 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 (2) An application by a plaintiff may be made either at the time the statement of claim is served on the defendant, or later with the leave of the court.
 
+(2AA) The court may grant leave in respect of a second or subsequent application for summary judgment in the same proceeding if special circumstances exist.
+
 (2A) If an application by a plaintiff is made at the time that the statement of claim is served on the defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010, the hearing date allocated (under [rule 7.33](#DLM6951643)) for the application must be after the period (under [section 17(1)(a) or (b)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act) within which the defendant may file an appearance or response document.
 
 (3) An application by a defendant may be made either at the time the statement of defence is served on the plaintiff, or later with the leave of the court.
@@ -9123,6 +9155,7 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 <details><summary>Amendment history</summary>
 
+- Rule 12.4(2AA): inserted, on 24 July 2020, by [rule 11](../2020/125-high-court-amendment-rules-2020.md#LMS361277) of the High Court Amendment Rules 2020 (LI 2020/125).
 - Rule 12.4(2A): inserted, on 11 October 2013, by [rule 22](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502023) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -9599,8 +9632,6 @@ Costs may be determined by a Judge or an Associate Judge other than the one who 
   - (iv) expenses of conducting a conference by telephone or video link; but
 - (c) does not include counsel’s fee.
 
-**relevant issue**, in relation to a disbursement, means the issue in respect of which the disbursement was paid or incurred.
-
 (2) A disbursement must, if claimed and verified, be included in the costs awarded for a proceeding to the extent that it is—
 
 - (a) of a class that is either—
@@ -9629,6 +9660,7 @@ Costs may be determined by a Judge or an Associate Judge other than the one who 
 
 <details><summary>Amendment history</summary>
 
+- Rule 14.12(1) **relevant issue**: revoked, on 24 July 2020, by [rule 12](../2020/125-high-court-amendment-rules-2020.md#LMS361279) of the High Court Amendment Rules 2020 (LI 2020/125).
 - Rule 14.12(6): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 14.12(7): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 14.12(8): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
@@ -26552,6 +26584,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules 2020](../2020/125-high-court-amendment-rules-2020.md#LMS361261) (LI 2020/125)
 
 [High Court (COVID-19 Preparedness) Amendment Rules 2020](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332612) (LI 2020/59)
 
