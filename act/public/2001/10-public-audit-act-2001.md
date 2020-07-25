@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 25 July 2020
 
 **Assent:** 6 April 2001
 
@@ -1063,8 +1063,6 @@ New Zealand Defence Force
 
 New Zealand Horticulture Export Authority
 
-New Zealand Maori Arts and Crafts Institute
-
 New Zealand Registered Architects’ Board
 
 New Zealand Vice Chancellors’ Committee
@@ -1139,6 +1137,7 @@ Winston Churchill Memorial Trust
 - Schedule 2 Maori Trustee: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by [section 26](../../local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md#DLM88364) of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
 - Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule 2 New Zealand Maori Arts and Crafts Institute: repealed, on 25 July 2020, by [section 17(c)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by [section 82(2)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by [section 22(2)(b)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
@@ -1933,6 +1932,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(c)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
 
