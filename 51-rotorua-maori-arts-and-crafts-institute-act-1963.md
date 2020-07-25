@@ -2,16 +2,16 @@
 title: "New Zealand Maori Arts and Crafts Institute Act 1963"
 work: "act/public/1963/51"
 number: "1963 No 51"
-assent: "1963-10-22"
+assent: "1963-10-21"
 ---
 
 <a id="DLM348782"></a>
 
 # New Zealand Maori Arts and Crafts Institute Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 25 July 2020
 
 **Former title:** Rotorua Maori Arts and Crafts Institute Act 1963
 
@@ -27,6 +27,7 @@ This Act is administered by the Ministry of Business, Innovation, and Employment
 
 <details><summary>Amendment history</summary>
 
+- New Zealand Maori Arts and Crafts Institute Act 1963: repealed, on 25 July 2020, by [section 16(1)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119051) (and see [section 16(2)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119051)) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Act name: replaced, on 23 November 1967, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
 
 </details>
@@ -490,6 +491,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 16(1)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119051)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
