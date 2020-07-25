@@ -2,16 +2,16 @@
 title: "Public Bodies Contracts Act 1959"
 work: "act/public/1959/98"
 number: "1959 No 98"
-assent: "1959-10-22"
+assent: "1959-10-23"
 ---
 
 <a id="DLM324218"></a>
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 25 July 2020
 
 **Assent:** 23 October 1959
 
@@ -209,7 +209,6 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | New Zealand Council for Educational Research | [New Zealand Council for Educational Research Act 1972](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019) (1972 No 35) |
 | New Zealand Film Commission | [New Zealand Film Commission Act 1978](../1978/61-new-zealand-film-commission-act-1978.md#DLM22639) (1978 No 61) |
 | New Zealand Horticulture Export Authority | [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371) (1987 No 93) |
-| New Zealand Maori Arts and Crafts Institute | [New Zealand Maori Arts and Crafts Institute Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) (1963 No 51) |
 | New Zealand Milk Board | Milk Act 1967 (1967 No 53) |
 | New Zealand Pork Industry Board | Pork Industry Board Act 1982 (1982 No 138) |
 | New Zealand Potato Board | Potato Industry Act 1977 (1977 No 77) |
@@ -279,7 +278,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by [section 64(2)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 - Schedule 1 Part 2 New Zealand Industrial Design Council: repealed, on 10 December 1988, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 - Schedule 1 Part 2 New Zealand Inventions Development Authority: repealed, on 14 December 1976, by section 11(9) of the Development Finance Corporation Amendment Act 1976 (1976 No 133).
-- Schedule 1 Part 2 New Zealand Maori Arts and Crafts Institute: inserted, on 23 November 1967, by section 2(2) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+- Schedule 1 Part 2 New Zealand Maori Arts and Crafts Institute: repealed, on 25 July 2020, by [section 17(d)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 1 Part 2 New Zealand Milk Board: inserted, on 1 September 1968, by section 15 of the Milk Act 1967 (1967 No 53).
 - Schedule 1 Part 2 New Zealand Planning Council: repealed, on 1 December 1991, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) of the New Zealand Planning Council Dissolution Act 1991 (1991 No 97).
 - Schedule 1 Part 2 New Zealand Pork Industry Board: inserted, on 1 January 1983, by section 43(3)(b) of the Pork Industry Board Act 1982 (1982 No 138).
@@ -575,6 +574,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(d)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Artificial Limb Service Act 2018 (2018 No 34): [section 16](../2018/34-artificial-limb-service-act-2018.md#LMS41772)
 
