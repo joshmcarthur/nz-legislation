@@ -2,16 +2,16 @@
 title: "Local Authorities (Members' Interests) Act 1968"
 work: "act/public/1968/147"
 number: "1968 No 147"
-assent: "1968-12-17"
+assent: "1968-12-18"
 ---
 
 <a id="DLM390002"></a>
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 25 July 2020
 
 **Assent:** 18 December 1968
 
@@ -518,8 +518,6 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | The New Zealand Council for Educational Research | New Zealand Council for Educational Research Act 1972 (1972 No 35) |
 |  |  |
-| The New Zealand Maori Arts and Crafts Institute | New Zealand Maori Arts and Crafts Institute Act 1963 (1963 No 51) |
-|  |  |
 | The New Zealand Trades Certification Board | Trades Certification Act 1966 (1966 No 6) |
 |  |  |
 | The New Zealand Wheat Board | Wheat Board Act 1965 (1965 No 60) |
@@ -553,6 +551,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 25 July 2020, by [section 17(a)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 1 Part 2: amended, on 13 December 2016, by [section 35(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675708) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Schedule 1 Part 2: amended, on 1 June 2010, by [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429) of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 - Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
@@ -857,6 +856,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(a)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
