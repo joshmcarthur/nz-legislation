@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 25 July 2020
 
 **Assent:** 26 June 1975
 
@@ -1336,8 +1336,6 @@ New Zealand Infrastructure Commission/Te Waihanga
 
 New Zealand Lotteries Commission
 
-New Zealand Māori Arts and Crafts Institute
-
 New Zealand Post Limited
 
 New Zealand Productivity Commission
@@ -1628,7 +1626,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617) of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 - Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 - Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
-- Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: amended, on 24 October 2019, by [section 102(2)(e)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: repealed, on 25 July 2020, by [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 1 Part 2 New Zealand Naval Board: repealed, on 1 July 1993, by section 5(2)(c) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Naval Forces: repealed, on 1 July 1993, by section 5(2)(d) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Patriotic Fund Board: repealed, on 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
@@ -2050,6 +2048,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
 
