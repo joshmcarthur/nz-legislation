@@ -10,7 +10,7 @@ gazetted: "2020-07-30"
 
 # Animal Welfare (Care and Procedures) Amendment Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/172/en/2020-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/172/en/2020-07-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -1376,7 +1376,7 @@ After [regulation 62](../2018/50-animal-welfare-care-and-procedures-regulations-
 
 > #### 63 Infringement fee for infringement offence against section 156I of Animal Welfare Act 1999
 >
-> The infringement fee an infringement offence against section 156I(1) of the Animal Welfare Act 1999 (which relates to non-compliance with a compliance notice) is $500.
+> The infringement fee for an infringement offence against section 156I(1) of the Animal Welfare Act 1999 (which relates to non-compliance with a compliance notice) is $500.
 
 <a id="LMS329998"></a>
 
@@ -1392,7 +1392,7 @@ After [regulation 62](../2018/50-animal-welfare-care-and-procedures-regulations-
 
 ## Schedule Consequential amendments to animal codes of welfare
 
-r 26
+[r 25](#LMS329998)
 
 <a id="LMS372137"></a>
 
