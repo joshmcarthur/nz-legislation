@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2020
+**Version as at:** 27 July 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -583,7 +583,9 @@ An application for a special vote may be made—
 - (a) arrangements for votes to be made by telephone, on such days and at such times as the Electoral Commission may decide; and
 - (b) to the extent possible, arrangements to preserve the secrecy of the ballot; and
 - (c) arrangements to ensure that votes are accurately recorded on ballot papers; and
-- (d) arrangements for envelopes containing special votes recorded under this regulation to be marked with the Electoral Commission's official mark and forwarded to the Returning Officer for the district for which the vote was issued.
+- (d) arrangements for the envelopes containing special votes recorded under this regulation to be marked with the Electoral Commission’s official mark and then to be—
+  - (i) forwarded to the Returning Officer for the district for which the vote was issued; or
+  - (ii) placed in a box or receptacle that is specially provided for the votes of special voters.
 
 (6) To avoid doubt, a voter who is voting by dictation on any day at the time such voting closes is entitled to complete dictating his or her vote.
 
@@ -597,6 +599,7 @@ An application for a special vote may be made—
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 1 June 2014, by [regulation 6](../2014/122-electoral-amendment-regulations-2014.md#DLM6042557) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 23A(5)(d): replaced, on 27 July 2020, by [regulation 4](../2020/122-electoral-amendment-regulations-2020.md#LMS356295) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -740,6 +743,55 @@ An application for a special vote may be made—
 
 </details>
 
+<a id="LMS379833"></a>
+
+#### 24B Special vote by person affected by significant event
+
+(1) This regulation applies to any person in New Zealand who is qualified to vote at an election in any district as a special voter because the person has satisfied the Electoral Commission that, as a result of a significant event, it will not be practicable for the person to vote at a polling place in a district without incurring hardship or serious inconvenience.
+
+(2) A person to whom this regulation applies may request the Electoral Commission to have the papers referred to in [regulation 21](#DLM210048) issued to them in 1 of the following ways:
+
+- (a) by dictation, if for the particular election a system allowing special votes by dictation is made available by the Electoral Commission:
+- (b) electronically:
+- (c) by facsimile.
+
+(3) A request under subclause (2) may be made during the period—
+
+- (a) beginning the day on which an advance polling place is open for voting in the district in which the person is qualified to vote; and
+- (b) ending at noon on polling day.
+
+(4) If the Electoral Commission grants a request under subclause (2)(a) and allows a person to vote by dictation, [regulation 23A](#DLM6141803) applies with all necessary modifications.
+
+(5) If the Electoral Commission grants a request under subclause (2)(b) and allows a person to vote electronically, [regulation 45A(4) and (5)](#DLM210521) applies with all necessary modifications.
+
+(6) If the Electoral Commission grants a request under subclause (2)(c) and allows a person to vote by facsimile, a copy of the official mark of the Electoral Commission must be present on the ballot papers and declarations.
+
+(7) A person to whom papers have been issued under subclause (5) must return the papers to the Electoral Commission electronically in a manner specified by the Electoral Commission.
+
+(8) Papers returned electronically or by facsimile must be received by the Electoral Commission before the close of the poll.
+
+(9) An Electoral Commissioner or electoral official who, on behalf of the Electoral Commission receives any papers electronically in accordance with subclause (7) or (8), or by facsimile in accordance with subclause (8), must immediately—
+
+- (a) print the ballot paper and voting papers, and the declaration, if received electronically; and
+- (b) ensure that the time and date of receipt of the ballot paper, any voting papers, and the declaration at the Electoral Commission are endorsed on those papers; and
+- (c) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration in the appropriate compartments of a special voter envelope; and
+- (d) mark the envelope with the Electoral Commission’s official mark and then—
+  - (i) forward the envelope to the Returning Officer for the district for which the vote was issued; or
+  - (ii) deal with the envelope in accordance with [regulations 32 to 42](#DLM210087), and references in those regulations to a Returning Officer must be read as references to an Electoral Commissioner or electoral official.
+
+(10) This regulation does not apply to any person if—
+
+- (a) the Chief Electoral Officer has exercised his or her discretion under [section 195B](../../../act/public/1993/87-electoral-act-1993.md#LMS323973) of the Act to use alternative voting processes in the district in which the person is qualified to vote; and
+- (b) the person is able to use those alternative voting processes to vote.
+
+(11) In this regulation, **significant event**, in relation to an elector, means an event or circumstance caused by adverse weather conditions, or an occurrence beyond the control of the elector, that impedes the elector’s travel to a polling place (for example, road closures due to storm damage or flooding).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24B: inserted, on 27 July 2020, by [regulation 5](../2020/122-electoral-amendment-regulations-2020.md#LMS356297) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+
+</details>
+
 <a id="DLM210066"></a>
 
 #### 25 Declaration by special voter
@@ -788,7 +840,7 @@ An application for a special vote may be made—
 (1) The vote of an elector voting as a special voter must be exercised—
 
 - (a) in the manner prescribed by this regulation; or
-- (b) in accordance with any arrangements made by the Electoral Commission under [regulation 23A](#DLM6141803) or [58](#DLM210552).
+- (b) in accordance with any arrangements made by the Electoral Commission.
 
 (2) Where the elector applies in person for a special vote, the Issuing Officer shall, after the completion of the declaration,—
 
@@ -845,6 +897,7 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 <details><summary>Amendment history</summary>
 
 - Regulation 27(1): replaced, on 1 June 2014, by [regulation 9(1)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 27(1)(b): amended, on 27 July 2020, by [regulation 6](../2020/122-electoral-amendment-regulations-2020.md#LMS356298) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 - Regulation 27(3A): revoked, on 11 March 2020, by [section 21(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 27(3B): revoked, on 11 March 2020, by [section 21(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 27(4): amended, on 11 March 2020, by [section 21(2)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234398) of the Electoral Amendment Act 2020 (2020 No 2).
@@ -909,11 +962,15 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 (2) If a Returning Officer receives under subclause (1) an envelope containing a special vote issued for a district that is not the Returning Officer's district, the Returning Officer must immediately post or forward the envelope to the Returning Officer for the district for which the vote was issued.
 
-(3) After marking an envelope in accordance with [regulation 29(3) or (4)](#DLM210082), an Electoral Commissioner or electoral official must immediately arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+(3) After marking an envelope in accordance with [regulation 29(3) or (4)](#DLM210082), the Electoral Commissioner or electoral official must immediately—
+
+- (a) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+- (b) deal with the envelope in accordance with [regulations 32 to 42](#DLM210087), and references in those regulations to a Returning Officer must be read as references to an Electoral Commissioner or electoral official.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: replaced, on 1 June 2014, by [regulation 10](../2014/122-electoral-amendment-regulations-2014.md#DLM6042565) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 30(3): replaced, on 27 July 2020, by [regulation 7](../2020/122-electoral-amendment-regulations-2020.md#LMS356299) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -955,21 +1012,30 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 #### 34 Disallowance of special votes received late
 
-(1) If any envelope appearing to contain a special vote for a Returning Officer's district is received by the Returning Officer later than 7 pm on the tenth day after polling day, the Returning Officer shall disallow the vote.
+(1) If any envelope appearing to contain a special vote issued under this Part for a Returning Officer's district is received by the Returning Officer later than 7 pm on the tenth day after polling day, the Returning Officer shall disallow the vote.
 
 (2) A Returning Officer must also disallow any special vote if, after examining the envelope and declaration form in respect of that vote, the Returning Officer is satisfied that,—
 
 - (a) in the case of a vote issued under this Part,—
   - (i) the vote was exercised in a polling place and under [regulation 27(6)](#DLM210074) is deemed to have been received by the Issuing Officer for that polling place at a time later than the close of the poll; or
   - (ii) the vote was exercised other than in a polling place and the envelope is marked under [regulation 29(2) or (4)](#DLM210082) “Received late”; or
-- (b) in the case of a vote issued under [Part 3](#DLM210510), the envelope was not received in accordance with [regulation 50(1)(a), (b), or (c)](#DLM210534); or
-- (c) in the case of a vote issued under [Part 4](#DLM210540), the vote was not received in accordance with [regulation 63A(1)(a) or (b)](#DLM6142422).
+- (b) in the case of a vote issued under [Part 3](#DLM210510), the envelope was not received in accordance with—
+  - (i) [regulation 50(1)(a), (b), or (c)](#DLM210534); or
+  - (ii) [regulation 50(2)](#DLM210534); or
+  - (iii) [regulation 50(3)(a), (b), or (c)](#DLM210534); or
+- (c) in the case of a vote issued under [Part 4](#DLM210540), the envelope was not received in accordance with—
+  - (i) [regulation 63A(1)(a) or (b)](#DLM6142422); or
+  - (ii) [regulation 63A(2)(a) or (b)](#DLM6142422); or
+  - (iii) [regulation 63A(3)(a), (b), (c), or (d)](#DLM6142422).
 
 (3) Where a Returning Officer disallows a vote under this regulation, the compartment containing the ballot and voting papers shall be left unopened and the Returning Officer shall set aside the envelope after having written across it and across the declaration form the words “Disallowed, received late”.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34(1): amended, on 27 July 2020, by [regulation 8(1)](../2020/122-electoral-amendment-regulations-2020.md#LMS356300) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 - Regulation 34(2): replaced, on 1 June 2014, by [regulation 11](../2014/122-electoral-amendment-regulations-2014.md#DLM6042568) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 34(2)(b): replaced, on 27 July 2020, by [regulation 8(2)](../2020/122-electoral-amendment-regulations-2020.md#LMS356300) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 34(2)(c): replaced, on 27 July 2020, by [regulation 8(2)](../2020/122-electoral-amendment-regulations-2020.md#LMS356300) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1165,6 +1231,28 @@ After the votes have been recorded at the official count and after any recount h
 
 </details>
 
+<a id="LMS379864"></a>
+
+#### 44A Application for special vote by persons outside New Zealand
+
+(1) A person who is qualified to vote at an election in any district and who is outside New Zealand (an **overseas elector**) may apply to vote as a special voter.
+
+(2) An application may be made in any of the ways specified in [regulation 20](#DLM210047).
+
+(3) Voting papers may be issued to an overseas elector—
+
+- (a) in person, under [regulation 45](#DLM210519); or
+- (b) by post, under [regulation 45](#DLM210519), if the Electoral Commission considers there is sufficient time for the overseas elector to receive the voting papers by post and make arrangements for their return; or
+- (c) electronically, under [regulation 45A](#DLM210521).
+
+(4) In this regulation, **voting papers** means the documents referred to in [regulation 43(2) or (3)](#DLM210511).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44A: inserted, on 27 July 2020, by [regulation 9](../2020/122-electoral-amendment-regulations-2020.md#LMS356302) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+
+</details>
+
 <a id="DLM210519"></a>
 
 #### 45 Issue of special voting papers
@@ -1274,12 +1362,13 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 
 (3) An envelope delivered by post under subclause (1)(b) must be—
 
-- (a) postmarked or date-stamped with a date that is at least 2 days before polling day; and
-- (b) received by the Returning Officer in New Zealand or the Electoral Commission not later than noon New Zealand time on the fourth day after polling day.
+- (a) postmarked or date-stamped before polling day; and
+- (b) received by the Returning Officer in New Zealand or the Electoral Commission not later than noon New Zealand time on the ninth day after polling day.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 47: replaced, on 1 June 2014, by [regulation 15](../2014/122-electoral-amendment-regulations-2014.md#DLM6042574) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 47(3): replaced, on 27 July 2020, by [regulation 10](../2020/122-electoral-amendment-regulations-2020.md#LMS356303) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1352,7 +1441,12 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 
 (3) Immediately after marking an envelope in accordance with subclause (1) or (2), an Overseas Returning Officer or Overseas Issuing Officer must arrange for the envelope to be posted or forwarded (either directly or through the Ministry of Foreign Affairs and Trade) by the quickest means of transport to the Electoral Commission or to the Returning Officer of the district for which the vote was issued.
 
-(4) Immediately after marking an envelope in accordance with subclause (1) or (2), a Returning Officer in New Zealand must post or forward that envelope to the Returning Officer for the district for which the vote was issued (if not the Returning Officer's own district).
+(4) Immediately after marking an envelope in accordance with subclause (1) or (2), a Returning Officer in New Zealand, if that officer is not the Returning Officer for the district for which the vote was issued, must post or forward the envelope to—
+
+- (a) the Returning Officer for the district for which the vote was issued; or
+- (b) the Electoral Commission.
+
+(4A) Immediately after marking an envelope in accordance with subclause (1) or (2), a Returning Officer in New Zealand, if the Returning Officer for the district in which the vote was issued, may post or forward the envelope to the Electoral Commission.
 
 (5) An Electoral Commissioner or electoral official who, on behalf of the Electoral Commission, receives delivery of an envelope in accordance with the requirements of [regulation 47](#DLM210525) must immediately mark the envelope with the official mark of the Electoral Commission.
 
@@ -1362,11 +1456,17 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 - (b) mark the envelope with the Electoral Commission's official mark; and
 - (c) sign the envelope on behalf of the Electoral Commission.
 
-(7) Immediately after marking an envelope in accordance with subclause (5) or (6), an Electoral Commissioner or electoral official must arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+(7) After marking an envelope in accordance with subclause (5) or (6), the Electoral Commissioner or electoral official must immediately—
+
+- (a) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+- (b) place the envelope in a box or receptacle that is specially provided for the votes of special voters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 48: replaced, on 1 June 2014, by [regulation 19](../2014/122-electoral-amendment-regulations-2014.md#DLM6042579) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 48(4): replaced, on 27 July 2020, by [regulation 11(1)](../2020/122-electoral-amendment-regulations-2020.md#LMS356304) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 48(4A): inserted, on 27 July 2020, by [regulation 11(1)](../2020/122-electoral-amendment-regulations-2020.md#LMS356304) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 48(7): replaced, on 27 July 2020, by [regulation 11(2)](../2020/122-electoral-amendment-regulations-2020.md#LMS356304) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1387,11 +1487,15 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 - (b) mark the envelope with the Electoral Commission's official mark; and
 - (c) sign the envelope on behalf of the Electoral Commission.
 
-(4) Immediately after marking an envelope in accordance with subclause (2) or (3), an Electoral Commissioner or electoral official must arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+(4) After marking an envelope in accordance with subclause (2) or (3), the Electoral Commissioner or electoral official must immediately—
+
+- (a) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+- (b) place the envelope in a box or receptacle that is specially provided for the votes of special voters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 48A: inserted, on 1 June 2014, by [regulation 19](../2014/122-electoral-amendment-regulations-2014.md#DLM6042579) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 48A(4): replaced, on 27 July 2020, by [regulation 12](../2020/122-electoral-amendment-regulations-2020.md#LMS356305) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1404,11 +1508,14 @@ An Electoral Commissioner or electoral official who, on behalf of the Electoral 
 - (a) print the ballot paper, any voting papers, and the declaration; and
 - (b) ensure that the particulars of the time and date of receipt of the ballot paper, any voting papers, and the declaration at the Electoral Commission are endorsed on those papers; and
 - (c) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration in the appropriate compartments of a special voter envelope; and
-- (d) mark the envelope with the Electoral Commission's official mark and arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+- (d) mark the envelope with the Electoral Commission’s official mark and immediately—
+  - (i) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+  - (ii) place the envelope in a box or receptacle that is specially provided for the votes of special voters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 48B: inserted, on 1 June 2014, by [regulation 19](../2014/122-electoral-amendment-regulations-2014.md#DLM6042579) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 48B(d): replaced, on 27 July 2020, by [regulation 13](../2020/122-electoral-amendment-regulations-2020.md#LMS356306) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1478,14 +1585,31 @@ and shall mark each parcel to show the nature of its contents.
   - (iv) the Electoral Commission; or
 - (c) after the close of the poll but not later than 7 pm of the tenth day following polling day marked under [regulation 48A(2)](#DLM6141879) or [48B(d)](#DLM6141880) with the official mark of the Electoral Commission.
 
-(2) The Returning Officer for the district in respect of which the vote was issued shall open the declaration compartment of the envelope and extract the declaration form and thereafter the provisions of [regulations 32 to 42](#DLM210087) shall apply:
+(2) This regulation also applies to every envelope containing a special vote issued under this Part that is received by the Electoral Commission from a Returning Officer under [regulation 48(4)(b)](#DLM210529)—
 
-provided that where the declaration is made by a member of the New Zealand Defence Force applying to vote as a special voter the Returning Officer must, after extracting the declaration form pursuant to this regulation, securely attach the envelope to the declaration form and take the action prescribed in [regulation 52](#DLM210539).
+- (a) before the close of the poll; or
+- (b) after the close of the poll but not later than 7pm on the tenth day following polling day and marked under [regulation 48(1)](#DLM210529).
+
+(3) This regulation also applies to every envelope containing a special vote issued under this Part that is marked by an Electoral Commissioner or electoral official—
+
+- (a) under [regulation 48(5)](#DLM210529), and placed in a box or receptacle in accordance with regulation 48(7)(b):
+- (b) under [regulation 48A(2)](#DLM6141879), and placed in a box or receptacle in accordance with regulation 48A(4)(b):
+- (c) under [regulation 48B(d)](#DLM6141880), and placed in a box or receptacle in accordance with subparagraph (ii) of that paragraph.
+
+(4) [Regulations 32](#DLM210087), [33](#DLM210088), and [35 to 42](#DLM210092) apply in respect of an envelope described in subclause (1), (2), or (3), and all references in those regulations to a Returning Officer must be read as references also to an Electoral Commissioner or electoral official.
+
+(5) After extracting from an envelope a declaration form completed by a member of the New Zealand Defence Force, the Returning Officer, Electoral Commissioner, or electoral official (as the case may be) must—
+
+- (a) securely attach the envelope to the declaration form; and
+- (b) take the action required under [regulation 52](#DLM210539) (and for this purpose references in that regulation to a Returning Officer must be read as references also to an Electoral Commissioner or electoral official).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 50(1): replaced, on 1 June 2014, by [regulation 20](../2014/122-electoral-amendment-regulations-2014.md#DLM6042583) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 50(2) proviso: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 50(2): replaced, on 27 July 2020, by [regulation 14](../2020/122-electoral-amendment-regulations-2020.md#LMS356307) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 50(3): inserted, on 27 July 2020, by [regulation 14](../2020/122-electoral-amendment-regulations-2020.md#LMS356307) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 50(4): inserted, on 27 July 2020, by [regulation 14](../2020/122-electoral-amendment-regulations-2020.md#LMS356307) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 50(5): inserted, on 27 July 2020, by [regulation 14](../2020/122-electoral-amendment-regulations-2020.md#LMS356307) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1493,9 +1617,22 @@ provided that where the declaration is made by a member of the New Zealand Defen
 
 #### 51 Overseas special votes received late
 
-(1) This regulation shall apply to every envelope appearing to contain a special vote issued under this Part to which [regulation 50](#DLM210534) does not apply.
+(1) This regulation applies in respect of every envelope appearing to contain a special vote issued under this Part and to which [regulation 50](#DLM210534) does not apply.
 
-(2) The Returning Officer for the district in respect of which the vote was issued shall extract the declaration form, and shall disallow the vote and set the envelope aside without opening the compartment marked “BALLOT AND/OR VOTING PAPERS”, after having written across the envelope, and across the declaration form, the words “Disallowed, received late”, and thereafter the provisions of [regulations 32 to 42](#DLM210087) shall apply.
+(2) The Returning Officer for the district for which the vote was issued, an Electoral Commissioner, or an electoral official (as the case may be) must—
+
+- (a) extract the declaration form from the envelope; and
+- (b) disallow the vote; and
+- (c) set the envelope aside without opening the compartment labelled “BALLOT AND/OR VOTING PAPERS”; and
+- (d) write across both the declaration form and the envelope “Disallowed, received late”.
+
+(3) [Regulations 35 to 42](#DLM210092) apply in respect of the envelope and all references in those regulations to a Returning Officer must be read as references also to an Electoral Commissioner or electoral official.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51: replaced, on 27 July 2020, by [regulation 15](../2020/122-electoral-amendment-regulations-2020.md#LMS356309) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+
+</details>
 
 <a id="DLM210539"></a>
 
@@ -1657,7 +1794,9 @@ This Part applies to—
   - (ii) any other means that the Electoral Commission may approve; and
 - (b) to the extent possible, arrangements to preserve the secrecy of the ballot; and
 - (c) arrangements to ensure votes are accurately recorded on ballot papers; and
-- (d) arrangements for envelopes containing special votes recorded under this regulation to be marked with the Electoral Commission’s official mark and forwarded to the Returning Officer for the district for which the vote was issued.
+- (d) arrangements for the envelopes containing special votes recorded under this regulation to be marked with the Electoral Commission’s official mark and then to be—
+  - (i) forwarded to the Returning Officer for the district for which the vote was issued; or
+  - (ii) placed in a box or receptacle that is specially provided for the votes of special voters.
 
 (2) A special vote by dictation must be received by the Electoral Commission by 7 pm New Zealand time on polling day (the **deadline**).
 
@@ -1666,6 +1805,7 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 58: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 58(1)(d): replaced, on 27 July 2020, by [regulation 16](../2020/122-electoral-amendment-regulations-2020.md#LMS356310) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 - Regulation 58(2): amended, on 23 June 2017, by [regulation 10](../2017/83-electoral-amendment-regulations-2017.md#DLM7238914) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
@@ -1701,8 +1841,8 @@ This Part applies to—
 
 (4) An envelope delivered by post under subclause (1)(b) must be—
 
-- (a) postmarked or date-stamped with a date that is at least 2 days before polling day; and
-- (b) received by the Returning Officer in New Zealand, or the Electoral Commission, not later than noon New Zealand time on the fourth day after polling day.
+- (a) postmarked or date-stamped before polling day; and
+- (b) received by the Returning Officer in New Zealand, or the Electoral Commission, not later than noon New Zealand time on the ninth day after polling day.
 
 (5) A ballot paper, any voting papers and a declaration delivered by facsimile under subclause (1)(c) or electronically under subclause (1)(d) must be received by the Electoral Commission before the close of the poll.
 
@@ -1710,6 +1850,7 @@ This Part applies to—
 
 - Regulation 59: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 59(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 59(4): replaced, on 27 July 2020, by [regulation 17](../2020/122-electoral-amendment-regulations-2020.md#LMS356311) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1741,7 +1882,12 @@ This Part applies to—
 - (b) mark the envelope with his or her official mark; and
 - (c) sign the envelope.
 
-(6) Immediately after dealing with the envelope in accordance with subclause (4) or (5), a Returning Officer in New Zealand must post or forward the envelope to the Returning Officer for the district for which the vote was issued (if not the Returning Officer’s own district).
+(6) Immediately after marking an envelope in accordance with subclause (4) or (5), a Returning Officer in New Zealand, if that officer is not the Returning Officer for the district for which the vote was issued, must post or forward the envelope to—
+
+- (a) the Returning Officer for the district for which the vote was issued; or
+- (b) the Electoral Commission.
+
+(6A) Immediately after marking an envelope in accordance with subclause (4) or (5), a Returning Officer in New Zealand, if that officer is the Returning Officer for the district in which the vote was issued, may post or forward the envelope to the Electoral Commission.
 
 (7) An Electoral Commissioner or electoral official who, on behalf of the Electoral Commission, receives, in accordance with the requirements of [regulation 59(4)](#DLM210554), an envelope containing a special vote that is delivered by post under regulation 59(1)(b)(ii) must immediately mark the envelope with the Electoral Commission's official mark.
 
@@ -1751,11 +1897,17 @@ This Part applies to—
 - (b) mark the envelope with the Electoral Commission's official mark; and
 - (c) sign the envelope on behalf of the Electoral Commission.
 
-(9) Immediately after dealing with the envelope in accordance with subclause (6) or (7), an Electoral Commissioner or electoral official must arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+(9) After marking the envelope in accordance with subclause (7) or (8), the Electoral Commissioner or electoral official must immediately—
+
+- (a) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+- (b) place the envelope in a box or receptacle that is specially provided for the votes of special voters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 60: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 60(6): replaced, on 27 July 2020, by [regulation 18(1)](../2020/122-electoral-amendment-regulations-2020.md#LMS356312) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 60(6A): inserted, on 27 July 2020, by [regulation 18(1)](../2020/122-electoral-amendment-regulations-2020.md#LMS356312) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 60(9): replaced, on 27 July 2020, by [regulation 18(2)](../2020/122-electoral-amendment-regulations-2020.md#LMS356312) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1820,7 +1972,9 @@ This Part applies to—
 - (a) ensure that particulars of the time and date of receipt of the ballot papers, voting papers, and declarations at the Electoral Commission are endorsed on those papers; and
 - (b) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration form in the appropriate compartments of a special voter envelope; and
 - (c) mark the envelope with the Electoral Commission's official mark; and
-- (d) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+- (d) arrange for the envelope to be—
+  - (i) posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+  - (ii) placed in a box tor receptacle that is specially provided for the votes of special voters.
 
 (3) If the documents referred to in subclause (1) are received after the close of the poll, subclause (2)(c) does not apply and an Electoral Commissioner or electoral official must, before arranging for the envelope to be posted or forwarded under subclause (2)(d),—
 
@@ -1831,6 +1985,7 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 62: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 62(2)(d): replaced, on 27 July 2020, by [regulation 19](../2020/122-electoral-amendment-regulations-2020.md#LMS356313) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1849,11 +2004,14 @@ This Part applies to—
 - (b) ensure that particulars of the time and date of receipt of the ballot papers, voting papers, and declarations at the Electoral Commission are endorsed on those papers; and
 - (c) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration form in the appropriate compartments of a special voter envelope; and
 - (d) mark the envelope with the Electoral Commission's official mark; and
-- (e) arrange for the envelope to be posted or forwarded to the Returning Officer for the district for which the vote was issued.
+- (e) arrange for the envelope to be—
+  - (i) posted or forwarded to the Returning Officer for the district for which the vote was issued; or
+  - (ii) placed in a box or receptacle that is specially provided for the votes of special voters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 63(2)(e): replaced, on 27 July 2020, by [regulation 20](../2020/122-electoral-amendment-regulations-2020.md#LMS356314) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1869,11 +2027,26 @@ This Part applies to—
   - (ii) marked under [regulation 60(4)](#DLM210556) with the official mark of a Returning Officer in New Zealand; or
   - (iii) marked under [regulation 60(7)](#DLM210556), [62(2)(c)](#DLM210560), or [63(2)(d)](#DLM210562) with the official mark of the Electoral Commission.
 
-(2) The Returning Officer for the district for which the vote was issued must open the declaration compartment of the envelope and extract the declaration form and the provisions of [regulations 35 to 42](#DLM210092) then apply.
+(2) This regulation also applies to every envelope containing a special vote issued under this Part that is received by the Electoral Commission from a Returning Officer under [regulation 60(6)(b)](#DLM210556)—
+
+- (a) before the close of the poll; or
+- (b) after the close of the poll but not later than 7pm on the tenth day following polling day and marked under [regulation 60(4)](#DLM210556).
+
+(3) This regulation also applies to every envelope containing a special vote issued under this Part that is marked by an Electoral Commissioner or electoral official—
+
+- (a) under arrangements made pursuant to [regulation 58(1)(d)](#DLM210552), and placed in a box or receptacle in accordance with subparagraph (ii) of that paragraph:
+- (b) under [regulation 60(7)](#DLM210556), and placed in a box or receptacle in accordance with regulation 60(9)(b):
+- (c) under [regulation 62(2)(c)](#DLM210560), and placed in a box or receptacle in accordance with regulation 62(2)(d)(ii):
+- (d) under [regulation 63(2)(d)](#DLM210562), and placed in a box or receptacle in accordance with regulation 63(2)(e)(ii).
+
+(4) [Regulations 32](#DLM210087), [33](#DLM210088), and [35 to 42](#DLM210092) apply in respect of an envelope described in subclauses (1), (2), and (3), and all references in those regulations to a Returning Officer must be read as references also to an Electoral Commissioner or electoral official.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63A: inserted, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 63A(2): replaced, on 27 July 2020, by [regulation 21](../2020/122-electoral-amendment-regulations-2020.md#LMS356315) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 63A(3): inserted, on 27 July 2020, by [regulation 21](../2020/122-electoral-amendment-regulations-2020.md#LMS356315) of the Electoral Amendment Regulations 2020 (LI 2020/122).
+- Regulation 63A(4): inserted, on 27 July 2020, by [regulation 21](../2020/122-electoral-amendment-regulations-2020.md#LMS356315) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -1883,7 +2056,7 @@ This Part applies to—
 
 (1) This regulation applies to every envelope appearing to contain a special vote issued under this Part to which [regulation 63A](#DLM6142422) does not apply.
 
-(2) The Returning Officer for the district for which the vote was issued must—
+(2) The Returning Officer for the district for which the vote was issued, Electoral Commission, Electoral Commissioner, or electoral official (as the case may be) must—
 
 - (a) extract the declaration form; and
 - (b) disallow the vote; and
@@ -1895,6 +2068,7 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 64: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 64(2): amended, on 27 July 2020, by [regulation 22](../2020/122-electoral-amendment-regulations-2020.md#LMS356316) of the Electoral Amendment Regulations 2020 (LI 2020/122).
 
 </details>
 
@@ -2384,6 +2558,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Regulations 2020](../2020/122-electoral-amendment-regulations-2020.md#LMS356289) (LI 2020/122)
 
 Electoral Amendment Act 2020 (2020 No 2): [sections 19–25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396)
 
