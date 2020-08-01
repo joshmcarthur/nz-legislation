@@ -9,11 +9,21 @@ assent: "2000-07-07"
 
 # Education Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/21-education-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/21-education-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/21/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/21-education-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/21-education-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/21/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 7 July 2000
 
-This Act is administered in the Ministry of Education
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2000: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,11 +47,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 The purpose of this Act is—
 
-- (a) to change the rules relating to enrolment schemes for schools, in particular by requiring that the enrolment scheme of every ordinary state school must identify a home zone for the school (see sections [4](#DLM57211) and [28](#DLM57277)):
-- (b) to abolish bulk funding agreements for the payment of teachers' salaries (see sections [7](#DLM57241), [8](#DLM57242), and [29](#DLM57278)):
-- (c) to strengthen the arrangements for governance of schools (see sections [6](#DLM57239), and [11 to 23](#DLM57246)):
-- (d) to simplify the rules about tertiary students associations (see sections [24](#DLM57266) and [25](#DLM57267)):
-- (e) to amend provisions in order to make them consistent with the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (see sections [5](#DLM57237), and [31 to 33](#DLM57281)).
+- (a) to change the rules relating to enrolment schemes for schools, in particular by requiring that the enrolment scheme of every ordinary state school must identify a home zone for the school (see [sections 4](#DLM57211) and [28](#DLM57277)):
+- (b) to abolish bulk funding agreements for the payment of teachers' salaries (see [sections 7](#DLM57241), [8](#DLM57242), and [29](#DLM57278)):
+- (c) to strengthen the arrangements for governance of schools (see [sections 6](#DLM57239), and [11 to 23](#DLM57246)):
+- (d) to simplify the rules about tertiary students associations (see [sections 24](#DLM57266) and [25](#DLM57267)):
+- (e) to amend provisions in order to make them consistent with the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (see [sections 5](#DLM57237), and [31 to 33](#DLM57281)).
 
 <a id="DLM57209"></a>
 
@@ -51,9 +61,9 @@ The purpose of this Act is—
 
 <a id="DLM57211"></a>
 
-#### 4 New sections [11A to 11PB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) substituted
+#### 4 New sections 11A to 11PB substituted
 
-The principal Act is amended by repealing sections [11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following sections:
+The principal Act is amended by repealing [sections 11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following sections:
 
 > #### 11A Purpose and principles
 >
@@ -333,7 +343,7 @@ The principal Act is amended by repealing sections [11A to 11P](https://github.c
 
 #### 5 Recommendation that student should attend particular school
 
-Section [18A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the expression “under 18”.
+[Section 18A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the expression “under 18”.
 
 ### Annual reports
 
@@ -341,7 +351,7 @@ Section [18A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 6 Annual reports
 
-Section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsection:
+[Section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding, as subsection (2), the following subsection:
 
 > (2) A report given under subsection (1) must include—
 >
@@ -354,21 +364,21 @@ Section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 7 Application
 
-Section [91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (which relates to bulk funding agreements).
+[Section 91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) (which relates to bulk funding agreements).
 
 <a id="DLM57242"></a>
 
-#### 8 Repeal of section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+#### 8 Repeal of section 91D
 
-Section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (which relates to bulk funding agreements) is repealed.
+[Section 91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (which relates to bulk funding agreements) is repealed.
 
 <a id="DLM57243"></a>
 
 #### 9 Limitations on appointment and employment of regular teachers at payrolled schools
 
-(1) Section [91H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting all the words after the word “prescribe”, and substituting the words “limitations on the number of regular teachers who may be employed at payrolled schools during the next year.”
+(1) [Section 91H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting all the words after the word “prescribe”, and substituting the words “limitations on the number of regular teachers who may be employed at payrolled schools during the next year.”
 
-(2) Section [91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsection:
+(2) [Section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) An order under subsection (1) may do any 1 or more of the following:
 >
@@ -381,7 +391,7 @@ Section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 10 Secretary may grant exemptions in individual cases
 
-Section [91I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “in accordance with criteria”, and substituting the words “in the circumstances and in accordance with any conditions”.
+[Section 91I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “in accordance with criteria”, and substituting the words “in the circumstances and in accordance with any conditions”.
 
 ### Provisions relating to school governance
 
@@ -389,47 +399,45 @@ Section [91I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 11 Constitution of Boards of state schools
 
-Section [94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following paragraph:
+[Section 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) the principal of the school or, in the case of a combined Board, the principals of the schools administered by the Board; and
-
-.
 
 <a id="DLM57247"></a>
 
 #### 12 Boards may alter their own constitutions
 
-(1) Section [94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (which provide that a Board may alter its constitution to preclude or remove a student representative).
+(1) [Section 94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (1)(g) and (7) (which provide that a Board may alter its constitution to preclude or remove a student representative).
 
-(2) Section [94B(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially repealed.
+(2) [Section 94B(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially repealed.
 
-(3) Section [94B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting the words “to have a member who is a student representative or”.
+(3) [Section 94B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting the words “to have a member who is a student representative or”.
 
 <a id="DLM57248"></a>
 
 #### 13 Staff and student representatives
 
-Section [97(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the expression “above form III” in both places where it appears, and substituting in each case the expression “in form III or above”.
+[Section 97(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the expression “above form III” in both places where it appears, and substituting in each case the expression “in form III or above”.
 
 <a id="DLM57249"></a>
 
 #### 14 Elections of trustees
 
-(1) Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsections:
+(1) [Section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) Before 1 September in every year, the Board of a state school or of a special institution, that is required to have a student representative, must fix a day in September in that year for the holding of an election for a student representative.
 >
 > (2) The Board of a school or institution to which subsection (1) applies must hold an election of any student representative on the day fixed for that purpose under subsection (1).
 
-(2) Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (10) This section is subject to section 101A (which provides for the election of some parent representatives at the mid-point of an election cycle under this section).
 
 <a id="DLM57250"></a>
 
-#### 15 New sections [101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [101B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) inserted
+#### 15 New sections 101A and 101B inserted
 
-The principal Act is amended by inserting, after section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following sections:
+The principal Act is amended by inserting, after [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following sections:
 
 > #### 101A Staggered elections for parent representatives
 >
@@ -466,31 +474,31 @@ The principal Act is amended by inserting, after section [101](https://github.co
 
 #### 16 Term of office
 
-(1) Section [102(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “the third Tuesday in May in an election year, the person or body by whom or which any trustee then holding office was appointed”, and substituting the words “an appointed trustee's term of office expires, the person or body by whom or which the trustee was appointed”.
+(1) [Section 102(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “the third Tuesday in May in an election year, the person or body by whom or which any trustee then holding office was appointed”, and substituting the words “an appointed trustee's term of office expires, the person or body by whom or which the trustee was appointed”.
 
-(2) Section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsection:
+(2) [Section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection (8), the following subsection:
 
 > (8A) Subject to subsection (9), the appointment or co-option of a trustee may be for a term not exceeding 3 years.
 
-(3) Section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended—
+(3) [Section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended—
 
-- (a) by omitting from subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “(in the year following the year of election)”:
-- (b) by omitting from subsection [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “, appointed, and co-opted”:
-- (c) by inserting in subsection [(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after the expression “subsection [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)”, the expression “or subsection (8A)”:
-- (d) by omitting from subsection [(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the expression “subsection (8)”, and substituting the expression “subsection (8A)”:
-- (e) by omitting from subsection [(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the expression “section 104”, and substituting the expression “sections 101A and 104”.
+- (a) by omitting from subsection (7) the words “(in the year following the year of election)”:
+- (b) by omitting from subsection (8) the words “, appointed, and co-opted”:
+- (c) by inserting in subsection (9), after the expression “subsection (8)”, the expression “or subsection (8A)”:
+- (d) by omitting from subsection (10) the expression “subsection (8)”, and substituting the expression “subsection (8A)”:
+- (e) by omitting from subsection (11) the expression “section 104”, and substituting the expression “sections 101A and 104”.
 
 <a id="DLM57255"></a>
 
 #### 17 Certain persons ineligible to be trustees
 
-Section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+[Section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (1)(a) and (2).
 
 <a id="DLM57256"></a>
 
-#### 18 New section [105A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) inserted
+#### 18 New section 105A inserted
 
-The principal Act is amended by inserting, after section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 105A Minister may approve alternative constitution in certain cases
 >
@@ -519,9 +527,9 @@ The principal Act is amended by inserting, after section [105](https://github.co
 
 <a id="DLM57258"></a>
 
-#### 19 New section [109A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) inserted
+#### 19 New section 109A inserted
 
-The principal Act is amended by inserting, after section [109](../1993/82-human-rights-act-1993.md#DLM305420), the following section:
+The principal Act is amended by inserting, after [section 109](../1993/82-human-rights-act-1993.md#DLM305420), the following section:
 
 > #### 109A Provisions relating to Board with staggered election cycle where commissioner appointed
 >
@@ -537,23 +545,21 @@ The principal Act is amended by inserting, after section [109](../1993/82-human-
 
 #### 20 Boards may combine
 
-Section [110(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+[Section 110(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) the number of trustees on the Board who are parent representatives will exceed the number of other trustees on the Board; and
-
-.
 
 <a id="DLM57261"></a>
 
 #### 21 Restrictions on combining
 
-Section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (which prevents Boards combining if all the Boards together administer more than 4 schools).
+[Section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection (2) (which prevents Boards combining if all the Boards together administer more than 4 schools).
 
 <a id="DLM57262"></a>
 
-#### 22 New section [116A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) inserted
+#### 22 New section 116A inserted
 
-The principal Act is amended by inserting, after section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 116A Appointment of principal of combined Board
 >
@@ -563,7 +569,7 @@ The principal Act is amended by inserting, after section [116](https://github.co
 
 #### 23 Minister may merge schools
 
-Section [156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsections:
+[Section 156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection (4), and substituting the following subsections:
 
 > (4) Unless it was (immediately before the merger took effect) a combined Board established under section 110, then, subject to subsection (6), the Board of the continuing school must hold elections for a new Board on a day that is not later than 3 months after the day the merger took effect.
 >
@@ -579,21 +585,19 @@ Section [156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 24 Requirements as to constitutions of Councils
 
-(1) Section [171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraphs [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following paragraph:
+(1) [Section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraphs (e) and (ea), and substituting the following paragraph:
 
 > - (e) at least 1, but not more than 3, persons who must be appointed,—
 >   - (i) in the case of an institution at which membership of a students association is compulsory, in accordance with the constitution or rules of the association; or
 >   - (ii) in any other case, following an election (conducted in accordance with statutes made by the Council) by the students at the institution:
 
-.
-
-(2) Section [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(8A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(2) [Section 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (8) and (8A).
 
 <a id="DLM57267"></a>
 
-#### 25 New sections [229A to 229D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) substituted
+#### 25 New sections 229A to 229D substituted
 
-The principal Act is amended by repealing sections [229A to 229R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the Part heading above section [229A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following sections:
+The principal Act is amended by repealing [sections 229A to 229R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the Part heading above section 229A, and substituting the following sections:
 
 > #### 229A Institutions at which membership of students association is compulsory
 >
@@ -652,21 +656,21 @@ The principal Act is amended by repealing sections [229A to 229R](https://github
 
 #### 26 Consequential amendments to principal Act
 
-(1) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting from the definition of **enrolment scheme** the words “section 11G”, and substituting the words “section 11H”, and by omitting the words “section 11K”, and substituting the words “section 11M”.
+(1) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting from the definition of **enrolment scheme** the words “section 11G”, and substituting the words “section 11H”, and by omitting the words “section 11K”, and substituting the words “section 11M”.
 
-(2) Section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the words “section 11M of this Act (which relates to enrolment schemes)”, and substituting the words “this Act that relates to enrolment schemes, or in the enrolment scheme of any school”.
+(2) [Section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the words “section 11M of this Act (which relates to enrolment schemes)”, and substituting the words “this Act that relates to enrolment schemes, or in the enrolment scheme of any school”.
 
-(3) Section [11Q(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the expression “section 11G(6)”, and substituting the expression “section 11J”.
+(3) [Section 11Q(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the expression “section 11G(6)”, and substituting the expression “section 11J”.
 
-(4) Section [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsection:
+(4) [Section 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) A Board must comply with a direction under subsection (1), and the direction overrides the provisions of any enrolment scheme the school may have in place.
 
-(5) Section [156(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the expression “section 11P”, and substituting the expression “section 11PB”.
+(5) [Section 156(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the expression “section 11P”, and substituting the expression “section 11PB”.
 
-(6) Section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing the definition of **association of students**.
+(6) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing the definition of **association of students**.
 
-(7) Section [236A(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “fees as provided in Part 16A for students who become members of associations of students”, and substituting the words “students association membership fees”.
+(7) [Section 236A(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “fees as provided in Part 16A for students who become members of associations of students”, and substituting the words “students association membership fees”.
 
 <a id="DLM57275"></a>
 
@@ -680,41 +684,41 @@ The Education (Tertiary Students Association Voluntary Membership) Amendment Act
 
 #### 28 Enrolment schemes applying to 2001 school year
 
-(1) Subsections [(2) to (5)](#DLM57277) apply to every state school that is not a Kura Kaupapa Maori, a designated character school, an integrated school, or a special school, and that has an enrolment scheme that is—
+(1) Subsections (2) to (5) apply to every state school that is not a Kura Kaupapa Maori, a designated character school, an integrated school, or a special school, and that has an enrolment scheme that is—
 
 - (a) in force on the date that this section comes into force; and
 - (b) intended to apply to the 2001 school year.
 
-(2) If a school's enrolment scheme identifies applicants who may enrol at the school by reference to whether or not they live within a defined geographic area, the school may, unless subsection [(3)](#DLM57277) applies, apply its enrolment scheme to applications for the 2001 school year, subject to the following:
+(2) If a school's enrolment scheme identifies applicants who may enrol at the school by reference to whether or not they live within a defined geographic area, the school may, unless subsection (3) applies, apply its enrolment scheme to applications for the 2001 school year, subject to the following:
 
 - (a) the defined geographic area is to be treated as the school's home zone; and
-- (b) section [11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and any instructions relating to balloting procedures issued under section [11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, apply in place of any provisions in the enrolment scheme about how to select applicants who live outside the home zone; and
-- (c) sections [11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act apply, with any necessary modifications, to the enrolment scheme; and
-- (d) sections [11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act apply after this Act comes into force to any amendment to the scheme.
+- (b) [section 11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, and any instructions relating to balloting procedures issued under [section 11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, apply in place of any provisions in the enrolment scheme about how to select applicants who live outside the home zone; and
+- (c) [sections 11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act apply, with any necessary modifications, to the enrolment scheme; and
+- (d) [sections 11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act apply after this Act comes into force to any amendment to the scheme.
 
-(3) A school may not apply an enrolment scheme to which subsection [(2)](#DLM57277) applies if, within 28 days of this section coming into force, the Board of the school receives a notice from the Secretary that the scheme is not to apply.
+(3) A school may not apply an enrolment scheme to which subsection (2) applies if, within 28 days of this section coming into force, the Board of the school receives a notice from the Secretary that the scheme is not to apply.
 
-(4) A school to which subsection [(2)](#DLM57277) applies must, in 2000, advise the Secretary of any special programmes offered by the school and, in giving notice as required by section [11J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), also give notice of—
+(4) A school to which subsection (2) applies must, in 2000, advise the Secretary of any special programmes offered by the school and, in giving notice as required by [section 11J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), also give notice of—
 
 - (a) the fact that students living in the home zone are entitled to enrol at the school; and
-- (b) the order of priority for balloting, as provided in section [11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (b) the order of priority for balloting, as provided in [section 11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
 - (c) any special programmes offered by the school.
 
-(5) If a school's enrolment scheme does not identify students who may enrol by reference to a defined geographical area, then the school may not apply its enrolment scheme to applications for the 2001 school year, and if it wants an enrolment scheme to apply to the 2001 school year, it must prepare a new enrolment scheme in accordance with sections [11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(5) If a school's enrolment scheme does not identify students who may enrol by reference to a defined geographical area, then the school may not apply its enrolment scheme to applications for the 2001 school year, and if it wants an enrolment scheme to apply to the 2001 school year, it must prepare a new enrolment scheme in accordance with [sections 11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-(6) Any state school that did not have an enrolment scheme in force for the 2000 school year, but will have one in place for the 2001 school year, must prepare its enrolment scheme in accordance with sections [11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(6) Any state school that did not have an enrolment scheme in force for the 2000 school year, but will have one in place for the 2001 school year, must prepare its enrolment scheme in accordance with [sections 11A to 11P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-(7) Any Kura Kaupapa Maori, designated character school, integrated school, or special school that has an enrolment scheme in place when this section comes into force may apply that enrolment scheme to the 2001 school year, but any enrolment scheme to apply after that year must comply with sections [11A to 11PB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(7) Any Kura Kaupapa Maori, designated character school, integrated school, or special school that has an enrolment scheme in place when this section comes into force may apply that enrolment scheme to the 2001 school year, but any enrolment scheme to apply after that year must comply with [sections 11A to 11PB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 <a id="DLM57278"></a>
 
 #### 29 Transitional provisions relating to bulk funding agreements
 
-(1) All agreements under section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that have been in force for 3 years or more at the close of 23 January 2001 are cancelled at the close of that date.
+(1) All agreements under [section 91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that have been in force for 3 years or more at the close of 23 January 2001 are cancelled at the close of that date.
 
-(2) All agreements under section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that were entered into on or after 18 June 1998 and are in force at the close of 23 January 2001 are cancelled at the close of 23 January 2001.
+(2) All agreements under [section 91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that were entered into on or after 18 June 1998 and are in force at the close of 23 January 2001 are cancelled at the close of 23 January 2001.
 
-(3) The following provisions apply to agreements under section [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that were entered into before 18 June 1998 and have been in force for less than 3 years as at the close of 23 January 2001:
+(3) The following provisions apply to agreements under [section 91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act that were entered into before 18 June 1998 and have been in force for less than 3 years as at the close of 23 January 2001:
 
 - (a) the Board may cancel the agreement with effect at the close of 23 January 2001; but
 - (b) if the Board does not cancel the agreement with effect at the close of 23 January 2001, the agreement is cancelled at the close of 10 July 2001 (if still in force immediately before the close of that date).
@@ -723,27 +727,27 @@ The Education (Tertiary Students Association Voluntary Membership) Amendment Act
 
 - (a) so far as the agreement remains unperformed at the time of the cancellation, no party is obliged or entitled to perform it further:
 - (b) so far as the agreement has been performed at the time of the cancellation, no party is, merely because of the cancellation, to be divested of any money paid under the agreement:
-- (c) section [91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (which relates to the payment of salaries of all regular teachers at payrolled schools) applies.
+- (c) [section 91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (which relates to the payment of salaries of all regular teachers at payrolled schools) applies.
 
 <a id="DLM57279"></a>
 
 #### 30 Crown to provide financial assistance to schools unable to meet liability under employment contract
 
-(1) A Board of Trustees that is affected by section [29](#DLM57278) and is, or will be likely to be, financially disadvantaged by its liabilities under an employment contract may request the Minister to provide financial assistance from the Crown to enable the Board to meet those liabilities.
+(1) A Board of Trustees that is affected by [section 29](#DLM57278) and is, or will be likely to be, financially disadvantaged by its liabilities under an employment contract may request the Minister to provide financial assistance from the Crown to enable the Board to meet those liabilities.
 
 (2) The Crown must provide an amount of financial assistance determined by the Minister if the Minister is satisfied that—
 
 - (a) the employment contract relates to a permanent or fixed-term appointment to a teaching position at the school made before 18 June 1998; and
-- (b) the Board's financial disadvantage is solely and directly attributable to the cancellation by or under section [29](#DLM57278) of an agreement to which that section applies.
+- (b) the Board's financial disadvantage is solely and directly attributable to the cancellation by or under [section 29](#DLM57278) of an agreement to which that section applies.
 
-(3) The Governor-General may, by Order in Council, specify the criteria and methods of assessment that must be applied by the Minister in dealing with a request for financial assistance under subsection [(1)](#DLM57279).
+(3) The Governor-General may, by Order in Council, specify the criteria and methods of assessment that must be applied by the Minister in dealing with a request for financial assistance under subsection (1).
 
 (4) A Board is financially disadvantaged if a is greater than b: where—
 
-- (a) is the sum of the grant under section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act plus the sum of the value of the salaries of teachers employed by the Board as a consequence of an agreement cancelled by or under section [29](#DLM57278); and
-- (b) is the sum of the grant under section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act plus the sum of the value of the salaries of teachers paid by the Secretary under section [91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act.
+- (a) is the sum of the grant under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act plus the sum of the value of the salaries of teachers employed by the Board as a consequence of an agreement cancelled by or under [section 29](#DLM57278); and
+- (b) is the sum of the grant under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act plus the sum of the value of the salaries of teachers paid by the Secretary under [section 91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act.
 
-(5) The sums in subsection [(4)](#DLM57279) are those applicable as at the date of the cancellation of the agreement concerned.
+(5) The sums in subsection (4) are those applicable as at the date of the cancellation of the agreement concerned.
 
 ### Related amendments
 
@@ -755,28 +759,26 @@ Section 4 of the Royal New Zealand Foundation for the Blind Act 1963 is amended 
 
 <a id="DLM57282"></a>
 
-#### 32 Amendment to [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md)
+#### 32 Amendment to Private Schools Conditional Integration Act 1975
 
-Section [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) (which relates to the retirement of teachers) is repealed.
+[Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (which relates to the retirement of teachers) is repealed.
 
 <a id="DLM57283"></a>
 
-#### 33 Amendment to [Music Teachers Act 1981](../1981/3-music-teachers-act-1981.md#DLM43512)
+#### 33 Amendment to Music Teachers Act 1981
 
-Section [18(1)](../1981/3-music-teachers-act-1981.md#DLM43555) of the [Music Teachers Act 1981](../1981/3-music-teachers-act-1981.md#DLM43512) is amended by omitting the words “has attained the age of 20 years, and”.
+[Section 18(1)](../1981/3-music-teachers-act-1981.md#DLM43555) of the Music Teachers Act 1981 is amended by omitting the words “has attained the age of 20 years, and”.
 
-**Legislative history**
+**Reprint notes**
 
-28 March 2000 Introduction (Bill 12-1)
+### 1 General
 
-4 April 2000 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-19 June 2000 Reported from Education and Science Committee (Bill 12-2)
+### 2 About this reprint
 
-29 June 2000 Second reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-4 July 2000 Committee of the whole House (Bill 12-3)
+### 3 Amendments incorporated in this reprint
 
-6 July 2000 Recommittal, third reading
-
-7 July 2000 Royal assent
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
