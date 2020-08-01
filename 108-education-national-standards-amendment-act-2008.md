@@ -9,11 +9,25 @@ assent: "2008-12-16"
 
 # Education (National Standards) Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/108/en/2008-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/108-education-national-standards-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/108/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 16 December 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (National Standards) Amendment Act 2008: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -84,26 +98,26 @@ The definition of **national education guidelines** in [section 60](https://gith
 
 > - (ba) **national standards**, which are standards, in regard to matters such as literacy and numeracy, that are applicable to all students of a particular age or in a particular year of schooling:
 
-.
-
 <a id="DLM1765427"></a>
 
 #### 9 School charter
 
 [Section 61(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, including the assessment of students against any national standard published under section 60A(1)(ba)”.
 
-**Legislative history**
+**Reprints notes**
 
-2008-12-09 Introduction (Bill 7–1)
+### 1 General
 
-2008-12-09 First reading
+This is a reprint of the Education (National Standards) Amendment Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2008-12-09 Second reading
+### 2 Legal status
 
-2008-12-09 Reported from committee of the whole House
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2008-12-09 Third reading
+### 3 Editorial and format changes
 
-2008-12-16 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Education.
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
