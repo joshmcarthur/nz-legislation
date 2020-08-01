@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Education Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 4 December 1964
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Act 1964: repealed, on 1 August 2020, by [section 669(3)(a)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the education of the people of New Zealand
 
@@ -4464,6 +4470,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(a)](../2020/38-education-and-training-act-2020.md#LMS172572)
 
 Education Amendment Act 2019 (2019 No 18): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
 
