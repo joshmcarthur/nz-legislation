@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 29 March 2018
 
@@ -7215,7 +7215,7 @@ In this subpart, unless the context otherwise requires,—
   - (iii) the New Zealand Security Intelligence Service; and
   - (iv) Statistics New Zealand:
 - (b) a Crown agent named in [Part 1 of Schedule 1](../2004/115-crown-entities-act-2004.md#LMS117664) of the Crown Entities Act 2004:
-- (c) an independent Crown entity named in [Part 3 of Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
+- (c) an independent Crown entity named in [Part 3](../2004/115-crown-entities-act-2004.md#DLM331121) of Schedule 1 of the Crown Entities Act 2004:
 - (d) the New Zealand Police:
 - (e) the New Zealand Defence Force
 
@@ -7338,7 +7338,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (a) a benefit as defined in [Schedule 2](32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
 - (b) a funeral grant lump sum payable under [section 90](32-social-security-act-2018.md#DLM6783287) of that Act:
 - (c) any special assistance payable under a programme approved under [section 100](32-social-security-act-2018.md#DLM6783310) or [101](32-social-security-act-2018.md#DLM6783311) of that Act:
-- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (d) an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
@@ -7358,6 +7358,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 <details><summary>Amendment history</summary>
 
 - Section 308(6) **benefit**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 308(6) **benefit** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 308(6) **department**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -7568,7 +7569,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (a) a benefit as defined in [Schedule 2](32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
 - (b) a funeral grant lump sum payable under [section 90](32-social-security-act-2018.md#DLM6783287) of that Act:
 - (c) any special assistance payable under a programme approved under [section 100](32-social-security-act-2018.md#DLM6783310) or [101](32-social-security-act-2018.md#DLM6783311) of that Act:
-- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (d) an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
@@ -7588,6 +7589,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 <details><summary>Amendment history</summary>
 
 - Section 314(5) **benefit**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 314(5) **benefit** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 314(5) **department**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -16051,6 +16053,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16): [Part 1](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344542)
 
