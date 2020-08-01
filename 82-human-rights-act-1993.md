@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 10 August 1993
 
@@ -1120,8 +1120,8 @@ Nothing in [section 22](#DLM304483) shall prevent different treatment based on s
 
 (2) Nothing in [section 22](#DLM304483) shall prevent different treatment based on religious or ethical belief where—
 
-- (a) that treatment is accorded under [section 464](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (b) the sole or principal duties of the position (not being a position to which [section 464](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 applies)—
+- (a) that treatment is accorded under [clause 47](../2020/38-education-and-training-act-2020.md#LMS177898) of Schedule 6 of the Education and Training Act 2020; or
+- (b) the sole or principal duties of the position (not being a position to which [clause 47](../2020/38-education-and-training-act-2020.md#LMS275859) of Schedule 6 of the Education and Training Act 2020 applies)—
   - (i) are, or are substantially the same as, those of a clergyman, priest, pastor, official, or teacher among adherents of that belief or otherwise involve the propagation of that belief; or
   - (ii) are those of a teacher in a private school; or
   - (iii) consist of acting as a social worker on behalf of an organisation whose members comprise solely or principally adherents of that belief.
@@ -1132,8 +1132,8 @@ Nothing in [section 22](#DLM304483) shall prevent different treatment based on s
 
 <details><summary>Amendment history</summary>
 
-- Section 28(2)(a): amended, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 28(2)(b): amended, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 28(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 28(2)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -5524,6 +5524,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
@@ -5531,8 +5533,6 @@ Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violen
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Domestic Violence—Victims' Protection Act 2018 (2018 No 21): [Part 3](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054379)
-
-Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
