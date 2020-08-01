@@ -10,9 +10,9 @@ gazetted: "2013-11-28"
 
 # Education (Surrender, Retention, and Search) Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/469/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/469/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 1 August 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -42,30 +42,26 @@ These rules come into force on 1 January 2014.
 
 In these rules,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
-**authorised staff member** has the same meaning as in [section 139AAA(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**authorised staff member** has the same meaning as in [section 105](../../../act/public/2020/38-education-and-training-act-2020.md#LMS203146) of the Act
 
-**board** means—
-
-- (a) a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or a delegate of that board
-- (b) *\[Revoked\]*
+**board** means a board constituted under [subpart 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Act or a delegate of that board
 
 **device** means a computer or other electronic device that is not, in itself, an item but on which an item is stored
 
-**item** means an item to which [section 139AAA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act applies or that is a harmful item within the meaning of [section 139AAB(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**item** means an item to which [section 106](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176259) of the Act applies or that is a harmful item as defined in [section 105(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS203146) of the Act
 
-**taken under the Act** or **taken**, in relation to any item or device, means any item or device that has been surrendered under [section 139AAA(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or seized under [section 139AAB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
-
-**teacher** means—
-
-- (a) a person employed at a State school or at a partnership school kura hourua in a teaching position (within the meaning of [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act); or
-- (b) a person to whom the sponsor of a partnership school kura hourua has assigned any of the functions of the principal.
+**taken under the Act** or **taken**, in relation to any item or device, means any item or device that has been surrendered under [section 106(2) or (3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176259) of the Act or seized under [section 107(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177686) of the Act
 
 <details><summary>Amendment history</summary>
 
-- Rule 3 **board** paragraph (a): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Rule 3 **board** paragraph (b): revoked, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Rule 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **authorised staff member**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **board**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **item**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **taken under the Act** or **taken**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **teacher**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -75,26 +71,41 @@ In these rules,—
 
 Every board must ensure that the following documents are available for inspection at the school:
 
-- (a) any guidelines issued by the Secretary under [section 139AAI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
+- (a) any guidelines issued by the Secretary under [section 114](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177700) of the Act; and
 - (b) the names and positions of authorised staff members.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5744123"></a>
 
 #### 5 Authorisation of staff members who are not teachers
 
-(1) Every authorisation, under [section 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, given by a board to a staff member who is not a teacher must be in writing.
+(1) Every authorisation, under [section 105](../../../act/public/2020/38-education-and-training-act-2020.md#LMS203146) of the Act, given by a board to a staff member who is not a teacher must be in writing.
 
 (2) The authorisation must specify whether the staff member is authorised to exercise the powers—
 
-- (a) under [section 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (b) under [section 139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (c) under both [sections 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (a) under [section 106](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176259) of the Act; or
+- (b) under [section 107](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177686) of the Act; or
+- (c) under both [sections 106](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176259) and [107](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177686) of the Act.
 
 (3) The board must give the staff member a copy of the authorisation.
 
 (4) As soon as practicable after the staff member receives the authorisation, the staff member must give the board a written acknowledgment of its receipt.
 
 (5) The board may, by written notice to the staff member, revoke an authorisation at any time.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 5(2)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 5(2)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 5(2)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5744124"></a>
 
@@ -165,19 +176,26 @@ Every board must ensure that the following documents are available for inspectio
 
 #### 11 Record of searches of students' clothing, bags, or other containers
 
-(1) The board of each school must ensure that a record is made and kept of every search that is carried out, under [section 139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, of a student's clothing, bags, or other containers.
+(1) The board of each school must ensure that a record is made and kept of every search that is carried out, under [section 107](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177686) of the Act, of a student's clothing, bags, or other containers.
 
 (2) Every record must contain the particulars that the board prescribes from time to time, which must include the following:
 
 - (a) the date on which the search was conducted:
 - (b) the name of the student whose belongings were searched:
 - (c) the name of the teacher or authorised staff member who conducted the search:
-- (d) where applicable, why it was not practicable to comply with the relevant requirements stated in [section 139AAC(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act in any case where the search—
+- (d) where applicable, why it was not practicable to comply with the relevant requirements stated in [section 108(2) and (3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177687) of the Act in any case where the search—
   - (i) was not carried out by a teacher or an authorised staff member of the same sex as the student:
   - (ii) was not carried out in the presence of another teacher or authorised staff member of the same sex as the student:
   - (iii) was carried out in the view of any person other than the teacher or authorised staff member carrying out the search, the student, and another teacher or authorised staff member.
 
 (3) Any record must be kept for a minimum period of 7 years after it is made.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 11(2)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 Dated at Wellington this 22nd day of November 2013.
 
@@ -203,4 +221,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
