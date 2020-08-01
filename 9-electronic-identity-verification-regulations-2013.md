@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -65,10 +65,10 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 - (d) every provider (within the meaning of [section 5](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378819) of the KiwiSaver Act 2006) of a scheme that is registered in the KiwiSaver schemes register established under [section 156](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379180) of that Act:
 - (e) every licensed insurer within the meaning of [section 6(1)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010:
 - (f) every licensed NBDT within the meaning of [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013:
-- (g) every holder of a market services licence within the meaning of [section 6(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918991) of the Financial Markets Conduct Act 2013:
+- (g) every holder of a market services licence within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013:
 - (h) every authorised financial adviser within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
 - (i) every qualifying financial entity within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
-- (j) every registered establishment within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (j) every registered establishment within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
 - (k) *\[Revoked\]*
 - (l) every conveyancing practitioner within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
 - (m) every incorporated conveyancing firm within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
@@ -108,6 +108,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 - Regulation 4(1)(h): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(1)(i): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(1)(j): replaced, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(1)(j): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 4(1)(k): revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 4(1)(l): replaced, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Regulation 4(1)(m): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
@@ -240,8 +241,6 @@ Prometheus Finance Limited
 
 PropertyNZ Limited
 
-Racing Industry Transition Agency
-
 Real Estate Institute of New Zealand Incorporated
 
 Real Finance Limited
@@ -258,6 +257,8 @@ Spark Foundation
 
 Staffchecks Limited
 
+TAB NZ
+
 Talentwire Limited
 
 The Tenancy Practice Service Limited
@@ -270,6 +271,7 @@ Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Schedule 1: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Schedule 1: amended, on 26 October 2018, by [regulation 5](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104946) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Schedule 1: amended, on 17 March 2017, by [regulation 4](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128808) of the Electronic Identity Verification Amendment Regulations 2017 (LI 2017/45).
@@ -321,6 +323,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
