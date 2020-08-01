@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 26 June 1975
 
@@ -1152,8 +1152,6 @@ Treasury
 
 ### Part 2 Organisations other than local organisations
 
-A workforce development council established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
 Accident Compensation Corporation
 
 Accreditation Council
@@ -1180,7 +1178,7 @@ Board of Māori Affairs
 
 Board of Trustees of the National Provident Fund
 
-Boards of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+Boards constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020
 
 Broadcasting Commission
 
@@ -1209,6 +1207,8 @@ Crown entities within the meaning of [section 7](../2004/115-crown-entities-act-
 Crown Irrigation Investments Limited
 
 Crown Research Institutes
+
+Dispute resolution panels established under [subpart 9](../2020/38-education-and-training-act-2020.md#LMS171838) of Part 3 of the Education and Training Act 2020
 
 District health boards
 
@@ -1262,7 +1262,7 @@ Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
 
-Institutions established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+Institutions established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020
 
 Kāinga Ora–Homes and Communities
 
@@ -1333,6 +1333,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
+
+New Zealand Institute of Skills and Technology
 
 New Zealand Lotteries Commission
 
@@ -1426,11 +1428,13 @@ Veterans' Affairs New Zealand
 
 Vice-Chancellors Committee
 
+Workforce development councils established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020
+
 WorkSafe New Zealand
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 1 Part 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Accident Compensation Commission: repealed, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
 - Schedule 1 Part 2 Accident Compensation Corporation: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Schedule 1 Part 2 Accident Rehabilitation and Compensation Insurance Corporation: repealed, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
@@ -1456,7 +1460,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Board of Māori Affairs: amended, on 24 October 2019, by [section 102(2)(b)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 2 Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial: repealed, on 1 July 1992, by [section 36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 - Schedule 1 Part 2 Board of Trustees of the National Provident Fund: inserted, on 1 January 2003, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
-- Schedule 1 Part 2 Boards of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 19 January 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184891) of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
+- Schedule 1 Part 2 Boards constituted under subpart 5 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Part 2 Boards of trustees constituted under Part 9 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Broadcasting Commission: inserted, on 1 July 1989, by [section 88](../1989/25-broadcasting-act-1989.md#DLM158930) of the Broadcasting Act 1989 (1989 No 25).
 - Schedule 1 Part 2 Broadcasting Standards Authority: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Building Industry Authority: repealed, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1494,6 +1499,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314406) of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
 - Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+- Schedule 1 Part 2 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 District Health Boards New Zealand Incorporated: inserted, on 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) of the Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
@@ -1554,7 +1560,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
@@ -1624,6 +1631,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by [section 64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 - Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617) of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
+- Schedule 1 Part 2 New Zealand Institute of Skills and Technology: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 - Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
 - Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: repealed, on 25 July 2020, by [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
@@ -1742,6 +1750,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
 - Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
 - Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by [section 51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
+- Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 WorkSafe New Zealand: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -2049,13 +2058,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
 
 [Ombudsmen (Protection of Name) Amendment Act 2020](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190584) (2020 No 3)
-
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854)
 
