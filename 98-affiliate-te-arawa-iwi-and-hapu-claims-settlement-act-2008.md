@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 29 September 2008
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM1375530"></a>
 
@@ -59,8 +59,8 @@ This Act is the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 107 and 108 brought into force, on 18 November 2010, by the [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md#DLM3291806) (SR 2010/364).
-- Section 2(2): Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (except sections 107 and 108) brought into force, on 4 June 2009, by the [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011400) (SR 2009/115).
+- Section 2(1): sections 107 and 108 brought into force, on 18 November 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md#DLM3291811) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010 (SR 2010/364).
+- Section 2(2): Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (except sections 107 and 108) brought into force, on 4 June 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011405) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009 (SR 2009/115).
 
 </details>
 
@@ -252,7 +252,7 @@ In this Act, unless the context otherwise requires,—
 
 **collective group** means any group that is—
 
-- (a) listed in [section 11(1)(a)](#DLM1375886); and
+- (a) listed in [section 11(1)(a)](#DLM1375717); and
 - (b) defined in Part 1 of [Schedule 1](#DLM1375957)
 
 **commercial redress property** means—
@@ -605,9 +605,9 @@ OIC SR 2009/115 2009-06-04
 
 (2) The enactments are—
 
-- (a) [sections 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435542) to 8HJ of the Treaty of Waitangi Act 1975:
-- (b) [sections 27A](../1986/124-state-owned-enterprises-act-1986.md#DLM98095) to 27C of the State-Owned Enterprises Act 1986:
-- (c) [sections 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) to 213 of the Education Act 1989:
+- (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
+- (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
 
@@ -618,6 +618,12 @@ OIC SR 2009/115 2009-06-04
   - (ii) if the agreement referred to in clause 12.20 of the deed of settlement is cancelled; or
 - (b) to Matawhaura (part of the Lake Rotoiti Scenic Reserve) or Otari Pa until the Pikiao vesting date; or
 - (c) to Roto-a-Tamaheke Reserve or Whakarewarewa Thermal Springs Reserve until the date specified in the Order in Council made under [section 2(1)](#DLM1375535).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1375733"></a>
 
@@ -3077,6 +3083,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
