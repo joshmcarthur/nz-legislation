@@ -9,11 +9,21 @@ assent: "2006-10-30"
 
 # Racing Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/52-racing-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/52-racing-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/52-racing-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/52-racing-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/52-racing-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/52-racing-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 30 October 2006
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
 This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Racing Amendment Act 2006: repealed, on 1 August 2020, pursuant to [section 130(1)](../2020/28-racing-industry-act-2020.md#LMS292231) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,24 +55,24 @@ Section [51(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 5 Amounts of dividends
 
-(1) Section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) and substituting the following subsection:
+(1) [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) Rules made under sections 52 and 54 must state the denomination to which dividends will be rounded and paid out by the Board or, in the case of equalisator betting, a racing club.
 
-(2) Section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) is amended by repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) and substituting the following subsection:
+(2) [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) is amended by repealing subsection (3) and substituting the following subsection:
 
 > (3) All amounts not payable as part of a dividend because of rounding in accordance with rules made under sections 52 and 54 may be retained by the Board, or the racing club conducting equalisator betting, and must be regarded for all purposes as part of the Board's or the racing club's funds.
 
-**Legislative history**
+**Reprint notes**
 
-27 June 2006 Introduction (Bill 63-1)
+### 1 General
 
-19 July 2006 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Racing Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-3 October 2006 Reported from Finance and Expenditure Committee (Bill 63-2)
+### 2 About this reprint
 
-19 October 2006 Second reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-24 October 2006 Committee of the whole House (Bill 63-3). Divided from Reserve Bank of New Zealand Bill (Bill 63-2) as Bill 63-3A
+### 3 Amendments incorporated in this reprint
 
-25 October 2006 Third reading
+Racing Industry Act 2020 (2020 No 28): [section 130(1)](../2020/28-racing-industry-act-2020.md#LMS292231)
