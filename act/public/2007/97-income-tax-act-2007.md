@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 1 November 2007
 
@@ -5888,7 +5888,7 @@ amount, corresponding income year, income, income year, personal service rehabil
 - (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 - (i) *\[Repealed\]*
 
-**education grant** means a basic grant or an independent circumstances grant under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**education grant** means a basic grant or an independent circumstances grant under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **pension**—
 
@@ -5918,6 +5918,7 @@ accident compensation payment, amount, chief executive of the administering depa
 - Section CF 1(2) **accident compensation payment** paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2) **accident compensation payment** paragraph (h): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) **accident compensation payment** paragraph (i): repealed, on 31 March 2015, by [section 11(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(2) **education grant**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section CF 1 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 320(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -10870,11 +10871,17 @@ amount, amount of tax, exempt income, income year, pay, personal service rehabil
 
 #### CW 36 Scholarships and bursaries
 
-A basic grant or an independent circumstances grant under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is not exempt income, but any other scholarship or bursary for attendance at an educational institution is exempt income.
+A basic grant or an independent circumstances grant under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 is not exempt income, but any other scholarship or bursary for attendance at an educational institution is exempt income.
 
 exempt income
 
 2004 No 35 s [CW 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 36: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1513257"></a>
 
@@ -11457,20 +11464,20 @@ amount, associated person, beneficiary, exempt income, income, trustee
 
 <a id="DLM1513281"></a>
 
-#### CW 47 TAB and racing clubs
+#### CW 47 TAB NZ and racing clubs
 
 **Exempt income: racing organisations**
 
 (1) An amount of income derived by any of the following bodies is exempt income:
 
-- (a) the Racing Industry Transition Agency:
+- (a) TAB NZ:
 - (b) New Zealand Thoroughbred Racing:
 - (c) Harness Racing New Zealand:
 - (d) the New Zealand Greyhound Racing Association (Incorporated).
 
 **Exempt income: racing clubs**
 
-(2) An amount of income derived by a racing club, as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003, is exempt income, if none of the club’s funds is used or is available to be used for the private pecuniary profit of a member of the club or an associate of a member.
+(2) An amount of income derived by a racing club, as defined in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020, is exempt income, if none of the club’s funds is used or is available to be used for the private pecuniary profit of a member of the club or an associate of a member.
 
 amount, associated person, exempt income, income
 
@@ -11478,7 +11485,9 @@ amount, associated person, exempt income, income
 
 <details><summary>Amendment history</summary>
 
-- Section CW 47(1)(a): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section CW 47 heading: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section CW 47(1)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section CW 47(2): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -11675,11 +11684,7 @@ attributing interest, comparative value method, deduction, exempt income, FIF, f
 (1) This section applies for a tax year to a person, other than an absentee, when the person is—
 
 - (a) younger than 15:
-- (b) younger than 18, and attends—
-  - (i) a private primary school, state primary school, private secondary school, or state secondary school, in each case as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
-  - (ia) *\[Repealed\]*
-  - (ii) an integrated school as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975:
-  - (iii) a school providing special education as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (b) younger than 18, and attends a registered school as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
 - (c) younger than 19, and—
   - (i) was a person to whom paragraph (b) applied during the previous tax year; and
   - (ii) turned 18 on or after 1 January in that previous tax year; and
@@ -11702,7 +11707,7 @@ absentee, employer, excluded income, exempt income, income, non-resident passive
 <details><summary>Amendment history</summary>
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 4(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section CW 55BB(1)(b)(ia): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section CW 55BB(1)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section CW 55BB(2)(a)(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by [section 17(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **employer**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **PAYE rules**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -11932,12 +11937,18 @@ amount, claim, deduction, exempt income, income, life insurer, life reinsurance,
 
 Stake or prize money for a dog race, horse race, or trotting race is exempt income if—
 
-- (a) it is paid by a club that is licensed to use the totalisator under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md); or
+- (a) it is paid by a club that is licensed to use the totalisator under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
 - (b) the race is held outside New Zealand.
 
 exempt income, New Zealand, pay
 
 2004 No 35 s [CW 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 60(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM1513318"></a>
 
@@ -37348,8 +37359,8 @@ excepted financial arrangement, financial arrangement, legal defeasance
 
 (3) A bet on any of the following is an excepted financial arrangement:
 
-- (a) a race, as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
-- (b) a sporting event under a sports betting system administered under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
+- (a) a race, as defined in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020:
+- (b) a sporting event under a sports betting system administered under [Part 4](../2020/28-racing-industry-act-2020.md#LMS292172) of the Racing Industry Act 2020:
 - (c) gambling, including a New Zealand lottery, as those terms are defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
 
 **Emissions unit**
@@ -37492,6 +37503,8 @@ agreement for the sale and purchase of property or services, arrangement, bloods
 <details><summary>Amendment history</summary>
 
 - Section EW 5(2): amended, on 1 July 2010, by [section 132(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5(3)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section EW 5(3)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section EW 5(3B) heading: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B): substituted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -50172,8 +50185,8 @@ For the purposes of the old financial arrangements rules, each of the following 
 - (g) in relation to a holder or an issuer, shares, other than withdrawable shares, or an option to acquire or to sell or otherwise dispose of shares, other than withdrawable shares, where those shares were or that option was acquired or issued by the person after 8.00 pm New Zealand Standard Time on 18 June 1987:
 - (h) a lease:
 - (i) a bet on any—
-  - (i) race, as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003; or
-  - (ii) sporting event under a sports-betting system administered under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003; or
+  - (i) race, as defined in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020; or
+  - (ii) sporting event under a sports-betting system administered under [Part 4](../2020/28-racing-industry-act-2020.md#LMS292172) of the Racing Industry Act 2020; or
   - (iii) gambling, including a New Zealand lottery, as those terms are defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003:
 - (j) in relation to an issuer or a holder, an option to acquire or to sell or otherwise dispose of property (other than an interest in a financial arrangement) where the option was issued or acquired by the person after 8.00 pm New Zealand Standard Time on 18 June 1987 for private or domestic purposes only:
 - (k) a short term agreement for the sale and purchase of property:
@@ -50335,6 +50348,13 @@ but does not include any financial arrangement
 in either case upon demand or call, and where all such sums form part of that bank deposit account or other instrument.
 
 2004 No 35 s [EZ 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 48 **excepted financial arrangement** paragraph (i)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section EZ 48 **excepted financial arrangement** paragraph (i)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM1516233"></a>
 
@@ -76874,7 +76894,7 @@ absentee, company, income tax, Maori authority, public authority, trustee
   - (ii) the day on which all reasonably contemplated administrative appeals and Court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status.
 - (ac) a community housing entity, if the gift is made at a time the entity is eligible to derive exempt income under [section CW 42B](#DLM6191758) (Community housing trusts and companies):
 - (b) a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
-- (bb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (bb) a board that is constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (bc) a tertiary education institution:
 - (c) a fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a), by a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual:
 - (d) a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
@@ -76902,6 +76922,7 @@ charitable or other public benefit gift, charitable purpose, community housing e
 - Section LD 3(2)(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 131(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)(ac): amended, on 29 March 2018 (with effect on 14 April 2014), by [section 157](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175408) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LD 3(2)(bb): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(2)(bb): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section LD 3(2)(bc): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(3) heading: inserted, on 1 April 2020, by [section 231(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55562) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3(3): inserted, on 1 April 2020, by [section 231(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55562) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -80657,7 +80678,7 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 - (a) an income-tested benefit; or
 - (b) a veteran’s pension; or
 - (c) New Zealand superannuation; or
-- (d) a basic grant or an independent circumstances grant, made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a substituted provision; or
+- (d) a basic grant or an independent circumstances grant, made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020, or a substituted provision; or
 - (e) an accident compensation earnings-related payment, when the compensation relates to a day forming part of a continuous period of eligibility for the compensation and the day falls after the earlier of—
   - (i) the day with the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
   - (ii) the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
@@ -80693,6 +80714,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **net family scheme income**: repealed, on 1 April 2008, by [section 455(1)(j)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **New Zealand resident**: substituted, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 **parental tax credit**: amended, on 1 April 2008, by [section 455(1)(k)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **social assistance payment** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section MA 8 **WFF tax credit**: replaced, on 1 July 2018, by [section 10(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **entitlement period**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -82078,7 +82100,7 @@ child, civil union partner, de facto partner, entitlement period, in-work tax cr
 The fourth requirement for an entitlement to an in-work tax credit is that the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, do not receive—
 
 - (a) an income-tested benefit; or
-- (b) a basic grant and an independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections; or
+- (b) a basic grant and an independent circumstances grant made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 or an enactment substituted for that section; or
 - (c) a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act.
 
 civil union partner, de facto partner, income-tested benefit, in-work tax credit, spouse
@@ -82088,6 +82110,7 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 <details><summary>Amendment history</summary>
 
 - Section MD 8: amended, on 1 April 2008, by [section 473(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 8(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section MD 8(c): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MD 8 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 473(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 8 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 473(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -83873,7 +83896,7 @@ For the purposes of [section MX 1(1)(b)](#DLM6767134), a person meets the corpor
 - (a) the person is a company that is resident in New Zealand; and
 - (b) there is no double tax agreement under which the person is treated as being resident in a foreign country or territory; and
 - (c) the person is not an entity established by or subject to—
-  - (i) the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+  - (i) the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
   - (ii) the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
   - (iii) the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
 - (d) a total of less than 50% of the shares in the person are held by entities that are each—
@@ -83888,6 +83911,7 @@ company, Crown Research Institute, double tax agreement, income year, listed com
 <details><summary>Amendment history</summary>
 
 - Section MX 2: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 213(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391803) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 2(c)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -97205,7 +97229,7 @@ amount, amount of tax, business, Commissioner, company, employee, employer, gros
 - (bf) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of the Veterans’ Support Act 2014:
 - (bg) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of the Veterans’ Support Act 2014:
 - (bh) the amount of an honorarium that is paid by Fire and Emergency New Zealand to a volunteer as defined in [section CW 62B(4)](#DLM2539630) (Voluntary activities):
-- (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
+- (c) a basic grant and independent circumstances grant made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 or an enactment substituted for that section.
 
 **Parental leave and preterm baby payments**
 
@@ -97254,6 +97278,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(6)(bg): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bh): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 179](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217857) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 5(6)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -97714,7 +97739,7 @@ amount of tax, pay, PAYE income payment
 
 **Income-tested benefits and education allowances**
 
-(3) The amount of tax for a PAYE income payment that is an income-tested benefit or an allowance paid under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 must be determined by the Commissioner in consultation with the chief executive of the administering department or the Secretary of Education.
+(3) The amount of tax for a PAYE income payment that is an income-tested benefit or an allowance paid under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the chief executive of the administering department or the Secretary of Education.
 
 **When Commissioner makes determination under section RD 8(3)**
 
@@ -97726,6 +97751,7 @@ amount, amount of tax, chief executive of the administering department, Commissi
 
 <details><summary>Amendment history</summary>
 
+- Section RD 11(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section RD 11(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11(4): added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 507(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -110316,7 +110342,7 @@ In this Act, unless the context requires otherwise,—
 - (a) an income-tested benefit; or
 - (b) a veteran’s pension; or
 - (c) New Zealand superannuation; or
-- (d) a basic grant or an independent circumstances grant, made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections; or
+- (d) a basic grant or an independent circumstances grant, made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 or an enactment substituted for that section; or
 - (e) compensation described in [section RD 5(1)(b)(iii)](#DLM1519947) (Salary or wages) if the compensation relates to a day forming part of a continuous period of eligibility for such compensation and the day falls after the earlier of—
   - (i) the day having the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
   - (ii) the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
@@ -110627,7 +110653,7 @@ In this Act, unless the context requires otherwise,—
 
 **tertiary education institution** means an institution that is—
 
-- (a) established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Part 10 of Schedule 1 of the Education Act 1989 and has not been disestablished under that Act; and
+- (a) established or continued under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020 and has not been disestablished under that Act; and
 - (b) not carried on for the private pecuniary profit of any individual
 
 **tertiary education subsidiary** is defined in [section CW 55BA(2)](#DLM1777033) (Tertiary education institutions and subsidiaries) for the purposes of that section
@@ -112145,6 +112171,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **specified activity**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified activity net income**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified activity net loss**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **specified living allowance** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **specified period** paragraph (b): repealed, on 18 March 2019, by [section 278(36)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **spouse**: amended, on 1 July 2018, by [section 23(25)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -112198,7 +112225,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **telecommunications service**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(211)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **temporary building** paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **tertiary education institution**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **tertiary education institution** paragraph (a): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section YA 1 **tertiary education institution** paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 **tertiary education subsidiary**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tertiary institution**: repealed, on 1 October 2009, by [section 20(7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -134925,7 +134952,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020](../../../secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS369922) (LI 2020/151)
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
@@ -134936,8 +134967,6 @@ COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [Part 1](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327217)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 3](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217935)
-
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
@@ -134951,8 +134980,6 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 43 to 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136929)
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
-
 [Income Tax (New Zealand Green Investment Finance Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200707) (LI 2019/119)
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 4–22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110242), [40](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110359), [41](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS169523)
@@ -134962,8 +134989,6 @@ Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedi
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 65](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
-
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
