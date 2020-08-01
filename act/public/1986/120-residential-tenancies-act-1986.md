@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 17 December 1986
 
@@ -334,7 +334,7 @@ This Act applies to every tenancy for residential purposes except as specificall
 - (f) where the premises constitute any barracks conducted by the Armed Forces for the accommodation of persons subject to the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062):
 - (g) where the premises constitute any barracks or hostel conducted by an employer for the accommodation of employees of that employer or (where the employer is a company) for the accommodation of employees of any associated company (within the meaning of [section 2(2)](#DLM94283)):
 - (h) where the premises are used to provide accommodation to students—
-  - (i) at a school hostel (being a hostel within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+  - (i) at a school hostel (being a hostel within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020); or
   - (ii) in accordance with the requirements of [section 5B](#DLM3279734):
 - (i) where the premises constitute part of a building occupied by a club and used by the club for the provision of temporary or transient accommodation to members of the club:
 - (j) where the premises constitute part of any hotel in respect of which an on-licence is in force under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
@@ -383,6 +383,7 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - Section 5(1)(ba): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 5(1)(h): replaced, on 1 October 2010, by [section 6(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(h)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(1)(j): replaced, on 1 April 1990, by [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 - Section 5(1)(j): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 5(1)(k): replaced, on 1 October 2010, by [section 6(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -457,12 +458,12 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - (a) the rights and obligations of the accommodation provider and the tertiary education provider; and
 - (b) a dispute resolution process by which disputes between the accommodation provider and the tertiary education provider may be resolved.
 
-(6) In this section, **tertiary education provider** has the same meaning as in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, and, accordingly, includes universities, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, colleges of education, wananga, specialist colleges, private training establishments registered under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, and government training establishments.
+(6) In this section, **tertiary education provider** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted, on 1 October 2010, by [section 7](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991245) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5B(6): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5B(6): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -2271,7 +2272,7 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 
 #### 53A Special provisions for notice terminating certain student tenancies
 
-(1) In this section, **student tenancy** means a tenancy to which this Act applies that is granted by an institution (as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) to a person who is eligible to be a tenant by virtue of the person being—
+(1) In this section, **student tenancy** means a tenancy to which this Act applies that is granted by an institution (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) to a person who is eligible to be a tenant by virtue of the person being—
 
 - (a) a student; or
 - (b) a student of a particular educational institution.
@@ -2283,6 +2284,7 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 1 October 2010, by [section 35](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991321) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 53A(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -7442,9 +7444,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 5](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327057)
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 5](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327057)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
