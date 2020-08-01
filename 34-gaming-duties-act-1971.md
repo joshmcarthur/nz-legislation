@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 29 October 1971
 
@@ -63,11 +63,9 @@ An Act to consolidate and amend the law relating to totalisator duty and lottery
 
 In this Act, unless the context otherwise requires,—
 
-**Agency** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
-
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**fixed-odds racing betting** means betting conducted by the Board or its agents under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
+**fixed-odds racing betting** means betting conducted by TAB NZ or its agents under [section 74](../2020/28-racing-industry-act-2020.md#LMS292132) of the Racing Industry Act 2020
 
 **New Zealand lottery** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
@@ -77,9 +75,11 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed**, in relation to any form, means prescribed either by the Commissioner or by regulations made under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**sports betting** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
+**sports betting** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
 
-**totalisator racing betting** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003; but does not include equalisator betting within the meaning of [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of that Act
+**TAB NZ** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
+
+**totalisator racing betting** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020; but does not include equalisator betting within the meaning of [section 75](../2020/28-racing-industry-act-2020.md#LMS292133) of that Act
 
 **winning dividend**—
 
@@ -95,13 +95,14 @@ Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meani
 <details><summary>Amendment history</summary>
 
 - Section 3: amended, on 20 December 1991, by section 2 of the Gaming Duties Amendment Act 1991 (1991 No 148).
-- Section 3 **Agency**: inserted, on 1 July 2019, by [section 27(1)](../2019/32-racing-reform-act-2019.md#LMS201286) of the Racing Reform Act 2019 (2019 No 32).
+- Section 3 **Agency**: repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 **betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **Board**: repealed, on 1 July 2019, by [section 27(1)](../2019/32-racing-reform-act-2019.md#LMS201286) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3 **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 3 **fixed-odds race betting losses**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **fixed-odds race betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **fixed-odds racing betting**: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Section 3 **fixed-odds racing betting**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 **fixed-odds sports betting losses**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **fixed-odds sports betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **gross investments**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
@@ -117,8 +118,11 @@ Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meani
 - Section 3 **special investments**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **sporting event**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **sports betting**: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Section 3 **sports betting**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 3 **TAB NZ**: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 **totalisator club**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **totalisator racing betting**: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Section 3 **totalisator racing betting**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 **winning dividend**: replaced, on 1 August 2006 (applying for all racing betting and sports betting on events for which results have been declared on and after 1 August 2006, treating an event held over 2 or more days as having been held in the month in which the last day occurs), by [section 301(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370750) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -139,7 +143,7 @@ amounts − refunds − winning dividends
 
 where—
 
-*amounts* is the total of all amounts received by the Agency or its agents (including the net return from bets laid off) for— - (a) totalisator racing betting:<br>- (b) sports betting:<br>- (c) fixed-odds racing betting
+*amounts* is the total of all amounts received by TAB NZ or its agents (including the net return from bets laid off) for— - (a) totalisator racing betting:<br>- (b) sports betting:<br>- (c) fixed-odds racing betting
 
 *refunds* is the amount of refunds paid
 
@@ -149,26 +153,30 @@ where—
 
 - Section 4: replaced, on 1 August 2006 (applying for all racing betting and sports betting on events for which results have been declared on and after 1 August 2006, treating an event held over 2 or more days as having been held in the month in which the last day occurs), by [section 302(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 4(1): amended, on 1 July 2020, by [section 28(2)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
-- Section 4(2) formula item: amended, on 1 July 2019, by [section 28(4)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
+- Section 4(2) formula item: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
 <a id="DLM399006"></a>
 
-#### 5 Board must provide returns and pay duty
+#### 5 TAB NZ must provide returns and pay duty
 
-(1) The Board must, no later than the 20th day of each month,—
+(1) TAB NZ must, no later than the 20th day of each month,—
 
-- (a) provide to the Commissioner a return in the prescribed form of the totalisator duty payable by the Board for all racing betting and sports betting on events for which results have been declared during the previous month; and
+- (a) provide to the Commissioner a return in the prescribed form of the totalisator duty payable by TAB NZ for all racing betting and sports betting on events for which results have been declared during the previous month; and
 - (b) pay the amount of that duty to the Commissioner.
 
 (2) For the purposes of subsection (1), if an event is held over 2 or more days, the event must be regarded as having been held in the month in which the last day occurs.
 
-(3) Totalisator duty payable by the Board constitutes a debt due and payable to the Crown by the Board.
+(3) Totalisator duty payable by TAB NZ constitutes a debt due and payable to the Crown by TAB NZ.
 
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Section 5 heading: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(3): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -1005,6 +1013,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 Racing Reform Act 2019 (2019 No 32): Part 2 [subpart 1](../2019/32-racing-reform-act-2019.md#LMS201291)
 
