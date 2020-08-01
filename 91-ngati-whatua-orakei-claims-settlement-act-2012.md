@@ -9,9 +9,9 @@ assent: "2012-11-19"
 
 # Ngāti Whātua Ōrākei Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 19 November 2012
 
@@ -43,7 +43,7 @@ This Act is the Ngāti Whātua Ōrākei Claims Settlement Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 54 and 55 brought into force, on 8 February 2013, by the [Ngāti Whātua Ōrākei Claims Settlement Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/3-ngati-whatua-orakei-claims-settlement-act-commencement-order-2013.md#DLM4992309) (SR 2013/3).
+- Section 2(2): sections 54 and 55 brought into force, on 8 February 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/3-ngati-whatua-orakei-claims-settlement-act-commencement-order-2013.md#DLM4992314) of the Ngāti Whātua Ōrākei Claims Settlement Act Commencement Order 2013 (SR 2013/3).
 
 </details>
 
@@ -77,7 +77,7 @@ This Act binds the Crown.
 - (d) defines terms used in this Act, including key terms such as Ngāti Whātua Ōrākei and historical claims; and
 - (e) provides that the settlement of the historical claims is final; and
 - (f) provides for the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
-- (g) provides for a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and removes the application of certain other statutory provisions; and
+- (g) provides for a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and removes the application of certain other statutory provisions; and
 - (h) provides for the effect of the settlement on certain memorials recorded on land registers; and
 - (i) provides to the trustee of the Ngāti Whātua Ōrākei Trust a mandate for negotiating outstanding claims; and
 - (j) preserves the right of Ngāti Whātua Ōrākei to participate in certain proceedings before the Waitangi Tribunal; and
@@ -509,9 +509,15 @@ In this Act, unless the context requires another meaning,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4326115"></a>
 
@@ -1978,7 +1984,7 @@ A member of the Reserves Board who is appointed by the trustee must be paid, in 
 
 <a id="DLM4326303"></a>
 
-#### [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) (1951 No 79)
+#### Fees and Travelling Allowances Act 1951 (1951 No 79)
 
 In [Schedule 1](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264983), replace the item relating to Ngati Whatua o Orakei Reserves Board with:
 
@@ -1988,7 +1994,7 @@ In [Schedule 1](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264983)
 
 <a id="DLM4326305"></a>
 
-#### [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) (1955 No 37)
+#### Maori Trust Boards Act 1955 (1955 No 37)
 
 Repeal the cross-heading above [section 6A](../1955/37-maori-trust-boards-act-1955.md#DLM289354).
 
@@ -2009,6 +2015,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 167](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322756)
 
