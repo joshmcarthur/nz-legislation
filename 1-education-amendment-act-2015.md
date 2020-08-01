@@ -9,9 +9,9 @@ assent: "2015-02-12"
 
 # Education Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 August 2020
 
 **Assent:** 12 February 2015
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2015: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -46,8 +52,8 @@ This Act is the Education Amendment Act 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1)(a): sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50 brought into force, on 1 July 2015, by the [Education Amendment Act 2015 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/105-education-amendment-act-2015-commencement-order-2015.md) (LI 2015/105).
-- Section 2(1)(a): sections 24–29 brought into force, on 1 July 2016, by the [Education Amendment Act 2015 Commencement Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/43-education-amendment-act-2015-commencement-order-2016.md) (LI 2016/43).
+- Section 2(1)(a): sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50 brought into force, on 1 July 2015, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/105-education-amendment-act-2015-commencement-order-2015.md) of the Education Amendment Act 2015 Commencement Order 2015 (LI 2015/105).
+- Section 2(1)(a): sections 24–29 brought into force, on 1 July 2016, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/43-education-amendment-act-2015-commencement-order-2016.md) of the Education Amendment Act 2015 Commencement Order 2016 (LI 2016/43).
 
 </details>
 
@@ -2496,6 +2502,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
 
 [Education Amendment Act 2015 Commencement Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/43-education-amendment-act-2015-commencement-order-2016.md) (LI 2016/43)
 
