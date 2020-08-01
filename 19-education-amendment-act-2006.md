@@ -9,17 +9,21 @@ assent: "2006-05-16"
 
 # Education Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/19-education-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/19-education-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/19/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/19-education-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/19-education-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/19/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 August 2020
 
 **Assent:** 16 May 2006
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Education.
 
-This Act is administered by the Ministry of Education
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2006: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,19 +37,19 @@ This Act is the Education Amendment Act 2006.
 
 #### 2 Commencement
 
-(1) This Act (except sections [26](#DLM372940), [53](#DLM372985), [57](#DLM373075), and [60](#DLM373082)) comes into force on the day after the date on which it receives the Royal assent.
+(1) This Act (except [sections 26](#DLM372940), [53](#DLM372985), [57](#DLM373075), and [60](#DLM373082)) comes into force on the day after the date on which it receives the Royal assent.
 
-(2) Sections [26](#DLM372940), [53](#DLM372985), [57](#DLM373075), and [60](#DLM373082) come into force on a date to be appointed by the Governor-General by Order in Council.
+(2) [Sections 26](#DLM372940), [53](#DLM372985), [57](#DLM373075), and [60](#DLM373082) come into force on a date to be appointed by the Governor-General by Order in Council.
 
 OIC Education Amendment Act 2006 Commencement Order 2008 (SR 2008/203) 2008-12-01
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-(3) Despite subsections [(1)](#DLM372901) and [(2)](#DLM372901), sections 314(1) to (4), 317, and 319 (as inserted by section [53](#DLM372985) of this Act) come into force on the day after the date on which this Act receives the Royal assent.
+(3) Despite subsections (1) and (2), sections 314(1) to (4), 317, and 319 (as inserted by [section 53](#DLM372985) of this Act) come into force on the day after the date on which this Act receives the Royal assent.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 26, 53, 57 and 60 brought into force, on 1 December 2008, by the [Education Amendment Act 2006 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/203-education-amendment-act-2006-commencement-order-2008.md) (SR 2008/203).
+- Section 2(2): sections 26, 53, 57 and 60 brought into force, on 1 December 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/203-education-amendment-act-2006-commencement-order-2008.md) of the Education Amendment Act 2006 Commencement Order 2008 (SR 2008/203).
 
 </details>
 
@@ -65,7 +69,7 @@ This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legi
 
 #### 4 Boards to reimburse the Crown for expenditure in respect of foreign students
 
-Section [4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsections after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+[Section 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsections after subsection (3):
 
 > (3A) The Minister may pay to the proprietors of an integrated school whose Board has paid a fee under this section a portion of that fee, as determined in accordance with a formula prescribed under subsection (3B), for the purpose of reimbursing the proprietors for that part of the levy associated with the use of capital assets owned by the proprietors.
 >
@@ -75,25 +79,25 @@ Section [4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 5 Principal may stand-down or suspend students
 
-Section [14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “for an unspecified period”.
+[Section 14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “for an unspecified period”.
 
 <a id="DLM372907"></a>
 
 #### 6 Effect of school charter
 
-Section [63(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “or deemed to be contained”.
+[Section 63(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “or deemed to be contained”.
 
 <a id="DLM372908"></a>
 
 #### 7 Delegations
 
-Section [66(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “subsection (1)(b)” and substituting “subsection (4)(b)”.
+[Section 66(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “subsection (1)(b)” and substituting “subsection (4)(b)”.
 
 <a id="DLM372909"></a>
 
 #### 8 New sections 70A to 70C inserted
 
-(1) The following sections are inserted after section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+(1) The following sections are inserted after [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 70A Minister may declare land to be no longer needed for educational purposes
 >
@@ -155,19 +159,19 @@ Section [66(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >
 > (7) In relation to an integrated school, this section applies subject to the Private Schools Conditional Integration Act 1975 and to any integration agreement in force between the Minister and the proprietors of the school.
 
-(2) A lease or licence to occupy entered into under Part [1](../1949/24-education-lands-act-1949.md#DLM257499) of the [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) is unaffected by the repeal of that Part by this Act or by section 70B of the principal Act.
+(2) A lease or licence to occupy entered into under [Part 1](../1949/24-education-lands-act-1949.md#DLM257499) of the Education Lands Act 1949 is unaffected by the repeal of that Part by this Act or by [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act.
 
-(3) An agreement to which section 70C of the principal Act applies that is in force immediately before that section comes into force is unaffected by section 70C until the end of the year in which that section comes into force. From the beginning of the following year, section 70C of the principal Act applies to the agreement.
+(3) An agreement to which [section 70C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act applies that is in force immediately before that section comes into force is unaffected by section 70C until the end of the year in which that section comes into force. From the beginning of the following year, section 70C of the principal Act applies to the agreement.
 
-(4) Section [205(1)(b)(i)](../2002/84-local-government-act-2002.md#DLM173845) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) is consequentially amended by inserting “or section 70B of the Education Act 1989” after “Education Lands Act 1949”.
+(4) [Section 205(1)(b)(i)](../2002/84-local-government-act-2002.md#DLM173845) of the Local Government Act 2002 is consequentially amended by inserting “or section 70B of the Education Act 1989” after “Education Lands Act 1949”.
 
-1949 No 24 s [6D](../1949/24-education-lands-act-1949.md#DLM258242)
+1949 No 24 [s 6D](../1949/24-education-lands-act-1949.md#DLM258242)
 
 <a id="DLM372914"></a>
 
 #### 9 New section 88A inserted
 
-The following section is inserted after section [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following section is inserted after [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 88A Rent for teachers' residences
 >
@@ -179,11 +183,11 @@ The following section is inserted after section [88](https://github.com/joshmcar
 
 #### 10 Limitations on co-option and appointment of trustees
 
-(1) Section [94C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
+(1) [Section 94C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
-(2) Section [94C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “(otherwise than to a casual vacancy for a parent representative)” from subsections [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(2) [Section 94C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “(otherwise than to a casual vacancy for a parent representative)” from subsections (2) and (3).
 
-(3) Section [94C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection:
+(3) [Section 94C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection:
 
 > (4) No more than one non-permanently appointed member of the Board staff may be co-opted on to the Board at any one time.
 
@@ -191,7 +195,7 @@ The following section is inserted after section [88](https://github.com/joshmcar
 
 #### 11 New section 100 substituted
 
-(1) Section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
+(1) [Section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 100 Availability of annual report
 >
@@ -200,13 +204,13 @@ The following section is inserted after section [88](https://github.com/joshmcar
 > - (a) give notice to the school community, by whatever means the Board considers will be most effective, of where and when a copy of the annual report is available for inspection; and
 > - (b) ensure that a copy of the annual report is available for inspection at the school by members of the public during school opening hours.
 
-(2) Section [153(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting “until the close of the day on which its annual meeting is next required by section 100 of this Act to be held” and substituting “until the close of the 7th day after the first election following its change of class”.
+(2) [Section 153(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting “until the close of the day on which its annual meeting is next required by section 100 of this Act to be held” and substituting “until the close of the 7th day after the first election following its change of class”.
 
 <a id="DLM372919"></a>
 
 #### 12 Elections of trustees
 
-Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsection:
+[Section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (4) and substituting the following subsection:
 
 > (4) Elections under subsection (3) must be held,—
 >
@@ -217,19 +221,19 @@ Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 13 Term of office
 
-(1) Section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsection:
+(1) [Section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (1) and substituting the following subsection:
 
 > (1) Elected trustees take office 7 days after their election, unless otherwise provided in this section.
 
-(2) Section [102(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
+(2) [Section 102(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
 <a id="DLM372921"></a>
 
 #### 14 Certain persons ineligible to be trustees
 
-(1) Section [103(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
+(1) [Section 103(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
-(2) Section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsections:
+(2) [Section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections (2A), (3), and (4) and substituting the following subsections:
 
 > (3) Any permanently appointed member of the Board staff may, if otherwise eligible for election, be elected as a staff representative; but no permanently appointed member of the Board staff may be otherwise elected to the Board or be appointed or co-opted on to the Board.
 >
@@ -239,11 +243,11 @@ Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 15 Filling of casual vacancies
 
-(1) The heading to section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**of casual vacancies**” and substituting “**casual vacancies of elected trustees**”.
+(1) The heading to [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**of casual vacancies**” and substituting “**casual vacancies of elected trustees**”.
 
-(2) Section [105(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “(4A)” and substituting “(9)”.
+(2) [Section 105(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “(4A)” and substituting “(9)”.
 
-(3) Section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections [(4) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsections:
+(3) [Section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections (4) to (8) and substituting the following subsections:
 
 > (4) When a casual vacancy for an elected trustee occurs at any other time, the Board must resolve, within 8 weeks of the vacancy occurring, whether to—
 >
@@ -265,17 +269,17 @@ Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 >
 > (10) This Act applies to a trustee selected under this section to fill a casual vacancy of an elected trustee as if the person had been elected, and every reference to an elected trustee (except in subsection (6)) includes a reference to a trustee so selected.
 
-(4) A trustee who holds office as a result of an appointment under section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (as it was immediately before this section comes into force) is to be treated, after this section comes into force, as a trustee selected under that section.
+(4) A trustee who holds office as a result of an appointment under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (as it was immediately before this section comes into force) is to be treated, after this section comes into force, as a trustee selected under that section.
 
-(5) Section [94B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting “appointment” and substituting “selection”.
+(5) [Section 94B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is consequentially amended by omitting “appointment” and substituting “selection”.
 
 <a id="DLM372923"></a>
 
 #### 16 Boards may combine
 
-(1) Section [110(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “establish a combined Board for the schools or institutions that the applicant Boards administer” and substituting “establish a single Board (called a **combined Board**) to administer all the schools or institutions concerned”.
+(1) [Section 110(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “establish a combined Board for the schools or institutions that the applicant Boards administer” and substituting “establish a single Board (called a **combined Board**) to administer all the schools or institutions concerned”.
 
-(2) Section [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “applicant” from subsections [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting in each case “existing”.
+(2) [Section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “applicant” from subsections (3)(b) and (4) and substituting in each case “existing”.
 
 ### Teacher registration
 
@@ -283,38 +287,34 @@ Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 17 Interpretation
 
-(1) Section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraphs (a) and (b) of the definition of **early childhood education and care service** and substituting the following paragraphs:
+(1) [Section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraphs (a) and (b) of the definition of **early childhood education and care service** and substituting the following paragraphs:
 
 > - (a) a free kindergarten that is an early childhood service whose licence permits no child to attend for a period of more than 4 hours on any day; and
 > - (b) any other early childhood service that is declared by regulations made under section 69(2) of the Education Standards Act 2001 to be an early childhood education and care service for the purposes of this Part
 
-.
-
-(2) Regulation [4](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276752) of the [Education (Registration of Early Childhood Services Teachers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276729) is consequentially amended by revoking subclause [(2)(a)](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276752) and substituting the following paragraph:
+(2) [Regulation 4](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276752) of the Education (Registration of Early Childhood Services Teachers) Regulations 2004 is consequentially amended by revoking subclause (2)(a) and substituting the following paragraph:
 
 > - (a) a free kindergarten that is an early childhood service whose licence permits no child to attend for a period of more than 4 hours on any day:
-
-.
 
 <a id="DLM372927"></a>
 
 #### 18 Restrictions on continued employment of teachers
 
-Section [120B(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Board” and substituting “Teachers Council”.
+[Section 120B(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Board” and substituting “Teachers Council”.
 
 <a id="DLM372928"></a>
 
 #### 19 Appeals from decisions of Teachers Council
 
-(1) Section [126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “127(5), or 129(1)(a), (b), or (c)” and substituting “129(1)(a) or (b), or 130”.
+(1) [Section 126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “127(5), or 129(1)(a), (b), or (c)” and substituting “129(1)(a) or (b), or 130”.
 
-(2) Section [126(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the High Court” in the second place where it appears and substituting “the District Court”.
+(2) [Section 126(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the High Court” in the second place where it appears and substituting “the District Court”.
 
 <a id="DLM372929"></a>
 
 #### 20 Expiry of registration
 
-Section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
+[Section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 127 Expiry of teacher registration
 >
@@ -334,7 +334,7 @@ Section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 21 New section 127A inserted
 
-The following section is inserted after section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following section is inserted after [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 127A Voluntary deregistration
 >
@@ -349,7 +349,7 @@ The following section is inserted after section [127](https://github.com/joshmca
 
 #### 22 Teachers Council to keep register
 
-Section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection as subsection (2):
+[Section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection as subsection (2):
 
 > (2) If the Teachers Council is satisfied that any of the information contained in the register is incorrect, the Council must ensure that the error is corrected.
 
@@ -357,7 +357,7 @@ Section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 23 New section 129 substituted
 
-Section [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
+[Section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 129 Cancellation of registration as teacher and cancellation of limited authority to teach
 >
@@ -388,7 +388,7 @@ Section [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 24 New section 129A inserted
 
-The following section is inserted after section [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following section is inserted after [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 129A Reclassification of teacher's registration
 >
@@ -400,7 +400,7 @@ The following section is inserted after section [129](https://github.com/joshmca
 
 #### 25 Authorisation may be renewed
 
-Section [130E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting the heading and substituting the heading “**Period of authorisation**”.
+[Section 130E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting the heading and substituting the heading “**Period of authorisation**”.
 
 ### Corporal punishment
 
@@ -408,22 +408,18 @@ Section [130E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 26 No corporal punishment in early childhood centres or registered schools
 
-(1) The heading to section [139A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**centres**” and substituting “**services**”.
+(1) The heading to [section 139A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**centres**” and substituting “**services**”.
 
-(2) Section [139A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraphs [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following paragraphs:
+(2) [Section 139A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraphs (c) and (d) and substituting the following paragraphs:
 
 > - (c) is employed at an early childhood service (as defined in section 309); or
 > - (d) owns, manages, or controls an early childhood service (as so defined),—
 
-.
+(3) [Section 139A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “centre” where it appears after paragraph (d) and substituting “service”.
 
-(3) Section [139A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “centre” where it appears after paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting “service”.
-
-(4) Section [139A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following paragraph:
+(4) [Section 139A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) on behalf of the service provider of an early childhood service (as defined in section 309) any child enrolled at or attending the service,—
-
-.
 
 ### Teachers Council
 
@@ -431,7 +427,7 @@ Section [130E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 27 Disciplinary bodies
 
-Section [139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsections:
+[Section 139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections (2) and (3) and substituting the following subsections:
 
 > (2) Both disciplinary bodies may have members who are not members of the Teachers Council.
 >
@@ -447,17 +443,17 @@ Section [139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 28 Complaints and reports relating to teacher conduct
 
-(1) Section [139AS(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “relate” and substituting “relates”.
+(1) [Section 139AS(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “relate” and substituting “relates”.
 
-(2) Section [139AS(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
+(2) [Section 139AS(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
 <a id="DLM372944"></a>
 
 #### 29 Powers of Complaints Assessment Committee
 
-(1) Section [139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “a complaint or report referred to it under section 139AS,—” and substituting “any matter other than a conviction to which section 139AV relates, do any of the following:”.
+(1) [Section 139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “a complaint or report referred to it under section 139AS,—” and substituting “any matter other than a conviction to which section 139AV relates, do any of the following:”.
 
-(2) Section [139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following paragraph:
+(2) [Section 139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (d) and substituting the following paragraph:
 
 > - (d) by agreement with the teacher and the person who made the complaint or report, do any of the following:
 >   - (i) censure the teacher:
@@ -465,7 +461,7 @@ Section [139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >   - (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
 >   - (iv) annotate the register or the list of authorised persons in a specified manner.
 
-(3) Section [139AT](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsections:
+(3) [Section 139AT](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (4) and substituting the following subsections:
 
 > (4) The Complaints Assessment Committee must refer a matter concerning a teacher to the Disciplinary Tribunal if it is satisfied on reasonable grounds that—
 >
@@ -478,9 +474,9 @@ Section [139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 30 Investigation of reports of convictions
 
-(1) The heading to section [139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “**by Complaints Assessment Committee**” after “**Investigation**”.
+(1) The heading to [section 139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “**by Complaints Assessment Committee**” after “**Investigation**”.
 
-(2) Section [139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsection:
+(2) [Section 139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) Following the investigation of such a conviction, the Complaints Assessment Committee may do any of the following:
 >
@@ -496,25 +492,23 @@ Section [139AQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 31 Interim suspension to enable investigation
 
-Section [139AU(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “possible” after “a complaint of”.
+[Section 139AU(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “possible” after “a complaint of”.
 
 <a id="DLM372947"></a>
 
 #### 32 Powers of Disciplinary Tribunal
 
-Section [139AW(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following paragraph:
+[Section 139AW(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (g) and substituting the following paragraph:
 
 > - (g) order that the teacher's registration or authority be cancelled (*see* section 129(1)):
-
-.
 
 <a id="DLM372948"></a>
 
 #### 33 Offences relating to witnesses
 
-(1) The heading to section [139AZ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**relating to witnesses**”.
+(1) The heading to [section 139AZ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “**relating to witnesses**”.
 
-(2) Section [139AZ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection as subsection (2):
+(2) [Section 139AZ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection as subsection (2):
 
 > (2) A person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under section 139AJ that—
 >
@@ -526,7 +520,7 @@ Section [139AW(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 #### 34 Appeals
 
-Section [139AZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following subsections:
+[Section 139AZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (1) and substituting the following subsections:
 
 > (1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under section 139AU(2) or section 139AW, or a decision by the Teachers Council made under section 139AZC, may appeal that decision to a District Court.
 >
@@ -536,7 +530,7 @@ Section [139AZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 35 Complaints about competence
 
-Section [139AZC(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and substituting the following paragraph:
+[Section 139AZC(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) order that the teacher's registration or authority be cancelled (*see* section 129(1)).
 
@@ -546,7 +540,7 @@ Section [139AZC(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 36 New sections 139C to 139E inserted
 
-The following sections are inserted immediately after section [139B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following sections are inserted immediately after [section 139B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 139C Offence of insulting, abusing, or intimidating staff
 >
@@ -594,13 +588,13 @@ The following sections are inserted immediately after section [139B](https://git
 
 #### 37 Single sex schools
 
-Section [146A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “secondary”.
+[Section 146A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “secondary”.
 
 <a id="DLM372961"></a>
 
 #### 38 New section 154A inserted
 
-The following section is inserted after section [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following section is inserted after [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 154A Minister may redesignate, or remove designation from, schools
 >
@@ -632,7 +626,7 @@ The following section is inserted after section [154](https://github.com/joshmca
 
 #### 39 Kura Kaupapa Maori
 
-Section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+[Section 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (3):
 
 > (3A) The Minister may not establish a state school as a Kura Kaupapa Maori unless he or she has first consulted with te kaitiaki o Te Aho Matua on the ability of the school to operate in accordance with Te Aho Matua (as defined in section 155A).
 
@@ -640,7 +634,7 @@ Section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 40 Minister may merge schools
 
-(1) Section [156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsections after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+(1) [Section 156A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsections after subsection (3):
 
 > (3A) Before a notice under subsection (1) takes effect, the Minister must give notice in the *Gazette* of whether, during the period between a date specified in the notice and the date on which new trustees take office following an election (in this section called the interim period), the Board of the continuing school is to be—
 >
@@ -665,17 +659,15 @@ Section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 >
 > (3E) During an interim period, the Board of the continuing school may make decisions and exercise powers both for the purposes of the continuing school before the merger and for the purpose of providing and preparing for the continuing school after the merger has taken effect.
 
-(2) Section [156A(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
+(2) [Section 156A(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
 <a id="DLM372965"></a>
 
 #### 41 Consultations
 
-Section [157(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following paragraph after paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+[Section 157(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following paragraph after paragraph (f):
 
 > - (fa) redesignate, or remove a designation from, a school under section 154A; or
-
-.
 
 ### Tertiary education
 
@@ -683,25 +675,25 @@ Section [157(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 42 Preparing charters
 
-Section [159O(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “and publish a list of them in at least 1 daily newspaper circulating in each area served by the organisation”.
+[Section 159O(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “and publish a list of them in at least 1 daily newspaper circulating in each area served by the organisation”.
 
 <a id="DLM372968"></a>
 
 #### 43 Expiry of charters
 
-Section [159T(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or any earlier date as agreed with the Minister”.
+[Section 159T(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or any earlier date as agreed with the Minister”.
 
 <a id="DLM372969"></a>
 
 #### 44 Disclosure of enrolment information by institutions
 
-Section [226A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
+[Section 226A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
 
 <a id="DLM372970"></a>
 
 #### 45 Disclosure of enrolment information by private training establishments
 
-Section [238B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
+[Section 238B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “, or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
 
 ### International students
 
@@ -709,13 +701,11 @@ Section [238B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 #### 46 Interpretation
 
-The definition of **provider** in section [238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by—
+The definition of **provider** in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by—
 
 - (a) adding “; or” to the end of paragraph (c); and
 - (b) adding the following paragraph:
   > - (d) an organisation that provides adult and community education and receives funding under section 159ZC
-
-  .
 
 ### Student allowances
 
@@ -723,20 +713,20 @@ The definition of **provider** in section [238D](https://github.com/joshmcarthur
 
 #### 47 Student allowances
 
-Section [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+[Section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (3):
 
 > (3A) Regulations made under this section may be expressed to come into force, and may accordingly come into force, before the date on which they are made, but only if the regulations—
 >
 > - (a) increase the value or maximum value of any allowance, or the rate or maximum rate at which any allowance may be paid; or
 > - (b) extend the class or classes of person entitled to receive an allowance, or entitled to be paid an allowance at any particular rate.
 
-1964 No 135 s [203(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+1964 No 135 [s 203(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <a id="DLM372975"></a>
 
 #### 48 Student Allowance Appeal Authority
 
-Section [304](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+[Section 304](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (2):
 
 > (2A) Despite the expiry of the member's term of office, the member may remain in office until he or she is reappointed or a successor is appointed.
 
@@ -744,13 +734,13 @@ Section [304](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 49 Offences concerning allowances
 
-Section [307AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “or the institution concerned”.
+[Section 307AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “or the institution concerned”.
 
 <a id="DLM372977"></a>
 
 #### 50 New sections 307AB and 307AC inserted
 
-The following sections are inserted after section [307AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following sections are inserted after [section 307AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 307AB Allowances identified by *Gazette* notice
 >
@@ -766,15 +756,15 @@ The following sections are inserted after section [307AA](https://github.com/jos
 
 <a id="DLM372980"></a>
 
-#### 51 Use of student allowance information for purposes of [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+#### 51 Use of student allowance information for purposes of Social Security Act 1964
 
-Section [307A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
+[Section 307A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “or identified by *Gazette* notice under section 307AB” to the definition of **allowance**.
 
 <a id="DLM372981"></a>
 
 #### 52 New section 307D inserted
 
-(1) The following section is inserted after section [307C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+(1) The following section is inserted after [section 307C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 307D Details of academic performance
 >
@@ -785,7 +775,7 @@ Section [307A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >
 > (2) In this section, **Ministry of Education** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of Part 13.
 
-(2) Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (which identifies information matching provisions) is consequentially amended by omitting “and 307C” from the second column, opposite the item “Education Act 1989”, and substituting “307C, and 307D”.
+(2) [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (which identifies information matching provisions) is consequentially amended by omitting “and 307C” from the second column, opposite the item “Education Act 1989”, and substituting “307C, and 307D”.
 
 ### Early childhood education
 
@@ -793,7 +783,7 @@ Section [307A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 #### 53 New Part 26 substituted
 
-Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed, and the following Part substituted:
+[Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed, and the following Part substituted:
 
 > ## Part 26 Early childhood education and care
 >
@@ -1308,7 +1298,7 @@ Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1
 
 #### 54 New Part 30 inserted
 
-The following Part is inserted after section [340](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+The following Part is inserted after [section 340](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > ## Part 30 National student numbers
 >
@@ -1393,7 +1383,7 @@ The following Part is inserted after section [340](https://github.com/joshmcarth
 
 #### 55 Schedule 6 amended
 
-Clause [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 6 is repealed and the following clause substituted:
+[Clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 6 is repealed and the following clause substituted:
 
 > #### 7 One trustee to preside at meetings
 >
@@ -1409,19 +1399,19 @@ Clause [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/
 
 #### 56 Education Standards Act 2001 amended
 
-(1) Section [69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) is amended by inserting “(as defined in section 120 of the principal Act)” after “early childhood services” where it first appears.
+(1) [Section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 is amended by inserting “(as defined in section 120 of the principal Act)” after “early childhood services” where it first appears.
 
-(2) Section [69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) is amended by repealing paragraph [(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) and substituting the following:
+(2) [Section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 is amended by repealing paragraph (b)(ii) and substituting the following:
 
 > - (ii) early childhood services or persons employed in teaching positions at those early childhood services:
 
-(3) Section [69(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) is amended by omitting “education and care services (other than free kindergartens)” and substituting “services”.
+(3) [Section 69(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 is amended by omitting “education and care services (other than free kindergartens)” and substituting “services”.
 
 <a id="DLM373075"></a>
 
 #### 57 Consequential amendments to principal Act
 
-The principal Act is consequentially amended in the manner set out in Schedule [1](#DLM373084).
+The principal Act is consequentially amended in the manner set out in [Schedule 1](#DLM373084).
 
 <a id="DLM373076"></a>
 
@@ -1429,15 +1419,15 @@ The principal Act is consequentially amended in the manner set out in Schedule [
 
 <a id="DLM373077"></a>
 
-#### 58 [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) amended
+#### 58 State Sector Act 1988 amended
 
-Section [77C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is amended by adding “that is not a free kindergarten”.
+[Section 77C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 is amended by adding “that is not a free kindergarten”.
 
 <a id="DLM373078"></a>
 
-#### 59 [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) amended
+#### 59 Student Loan Scheme Act 1992 amended
 
-(1) The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) is amended by inserting the following section after section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md):
+(1) The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) is amended by inserting the following section after [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md):
 
 > #### 2A Application of Act to bonded scholarships
 >
@@ -1451,7 +1441,7 @@ Section [77C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 >
 > (3) Despite any enactment or rule of law, if a provision in an agreement for a bonded scholarship conflicts with this provision, this provision prevails.
 
-(2) For the purpose of giving effect to section 2A of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) with respect to TeachNZ scholarships entered into before that section comes into force, if TeachNZ scholarships are declared under section 307AC of the principal Act to be bonded scholarships, then—
+(2) For the purpose of giving effect to [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 with respect to TeachNZ scholarships entered into before that section comes into force, if TeachNZ scholarships are declared under section 307AC of the principal Act to be bonded scholarships, then—
 
 - (a) the provisions of the standard 2005 loan contract for student loans that relate to payment of interest are deemed to be included (with any necessary modifications) in the agreements for TeachNZ scholarships; and
 - (b) those provisions are deemed always to have been part of the agreement and therefore apply whether any default under the scholarship occurs before or after the commencement of this section.
@@ -1460,9 +1450,9 @@ Section [77C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 60 Consequential amendments to other enactments
 
-(1) The Acts set out in Part [1](#DLM373091) of Schedule 2 are consequentially amended in the manner set out in that Part.
+(1) The Acts set out in [Part 1](#DLM373091) of Schedule 2 are consequentially amended in the manner set out in that Part.
 
-(2) The Regulations set out in Part [2](#DLM373098) of Schedule 2 are consequentially amended in the manner set out in that Part.
+(2) The Regulations set out in [Part 2](#DLM373098) of Schedule 2 are consequentially amended in the manner set out in that Part.
 
 OIC SR 2008/203 2008-12-01
 
@@ -1474,14 +1464,14 @@ OIC SR 2008/203 2008-12-01
 
 (1) The School Trustees Act 1989 is repealed.
 
-(2) Part [1](../1949/24-education-lands-act-1949.md#DLM257499) of the [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) is repealed.
+(2) [Part 1](../1949/24-education-lands-act-1949.md#DLM257499) of the Education Lands Act 1949 is repealed.
 
 (3) The following provisions of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) are repealed:
 
-- (a) Parts [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
-- (b) sections [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [106A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [106B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), and [165A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
-- (c) Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
-- (d) sections [189 to 204](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md).
+- (a) [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
+- (b) [sections 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [106A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [106B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), and [165A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
+- (c) [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
+- (d) [sections 189 to 204](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md).
 
 (4) The following regulations are revoked:
 
@@ -1495,11 +1485,11 @@ OIC SR 2008/203 2008-12-01
 
 ## Schedule 1 Amendments to principal Act
 
-s [57](#DLM373075)
+[s 57](#DLM373075)
 
 <a id="DLM373085"></a>
 
-###### Section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+###### Section 120
 
 Definition of **early childhood service**: repeal and substitute: “**early childhood service** means a licensed early childhood service (as defined in section 309)”.
 
@@ -1507,45 +1497,41 @@ Paragraph (c) of the definition of **employer**: repeal and substitute:
 
 > - (c) the person or body who appoints staff at an early childhood education and care service:
 
-.
-
 Definition of **free kindergarten**: omit “an early childhood centre (as defined in section 308)” and substitute “an early childhood education and care centre (as defined in section 309)”.
 
 <a id="DLM373087"></a>
 
-###### Section [120B(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+###### Section 120B(3)(c)
 
 Omit “management of” and substitute “employer at”.
 
 <a id="DLM373088"></a>
 
-###### Section [137(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+###### Section 137(1)
 
-Paragraph [(h)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “management of” and substitute “employer at”.
+Paragraph (h)(iii): omit “management of” and substitute “employer at”.
 
-Paragraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “management of a” and substitute “employer at an”.
+Paragraph (i): omit “management of a” and substitute “employer at an”.
 
-Paragraph [(i)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “management” and substitute “employer”.
+Paragraph (i)(i): omit “management” and substitute “employer”.
 
-Paragraph [(i)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “the management of” and substitute “an employer at”.
+Paragraph (i)(ii): omit “the management of” and substitute “an employer at”.
 
 <a id="DLM373089"></a>
 
-###### Section [144A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+###### Section 144A
 
 Omit “management” in both places where it appears and substitute in each case “service provider”.
 
-Subsection [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
+Subsection (1)(b): repeal and substitute:
 
 > - (b) the service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup; or
-
-.
 
 <a id="DLM373090"></a>
 
 ## Schedule 2 Consequential amendments to other enactments
 
-s [60](#DLM373082)
+[s 60](#DLM373082)
 
 <a id="DLM373091"></a>
 
@@ -1553,43 +1539,39 @@ s [60](#DLM373082)
 
 <a id="DLM373092"></a>
 
-###### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+###### Copyright Act 1994 (1994 No 143)
 
-Paragraph (d) of the definition of **educational establishment** in section [2(1)](../1994/143-copyright-act-1994.md#DLM345639): repeal and substitute:
+Paragraph (d) of the definition of **educational establishment** in [section 2(1)](../1994/143-copyright-act-1994.md#DLM345639): repeal and substitute:
 
 > - (d) any early childhood service within the meaning of section 309 of the Education Act 1989:
 
-.
-
 <a id="DLM373093"></a>
 
-###### [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+###### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-Paragraph (b) of the definition of **educational participation** in clause [12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of Schedule 1: repeal and substitute:
+Paragraph (b) of the definition of **educational participation** in [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of Schedule 1: repeal and substitute:
 
 > - (b) attending a licensed early childhood service within the meaning of section 309 of the Education Act 1989; or
 
-.
-
 <a id="DLM373094"></a>
 
-###### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+###### Local Government (Rating) Act 2002 (2002 No 6)
 
-Clause [6(b)(iv)](../2002/6-local-government-rating-act-2002.md#DLM133513) of Schedule 1: omit “early childhood centre under section 308(1)” and substitute “early childhood education and care centre under section 309”.
+[Clause 6(b)(iv)](../2002/6-local-government-rating-act-2002.md#DLM133513) of Schedule 1: omit “early childhood centre under section 308(1)” and substitute “early childhood education and care centre under section 309”.
 
 <a id="DLM373095"></a>
 
-###### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+###### Smoke-free Environments Act 1990 (1990 No 108)
 
-Definition of **early childhood centre** in section [2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196): repeal and substitute:
+Definition of **early childhood centre** in [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196): repeal and substitute:
 
 > **early childhood education and care centre** has the meaning given to it by section 309 of the Education Act 1989.
 
-Section [4](../1990/108-smoke-free-environments-act-1990.md#DLM223921): omit “early childhood centres” wherever it appears and substitute in each case “early childhood education and care centres”.
+[Section 4](../1990/108-smoke-free-environments-act-1990.md#DLM223921): omit “early childhood centres” wherever it appears and substitute in each case “early childhood education and care centres”.
 
-Heading to section [7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit “**early childhood centres**” and substitute “**early childhood education and care centres**”.
+Heading to [section 7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit “**early childhood centres**” and substitute “**early childhood education and care centres**”.
 
-Section [7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit “early childhood centre” wherever it appears and substitute in each case “early childhood education and care centre”.
+[Section 7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit “early childhood centre” wherever it appears and substitute in each case “early childhood education and care centre”.
 
 <a id="DLM373098"></a>
 
@@ -1599,39 +1581,39 @@ Section [7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit �
 
 ###### Building Regulations 1992 (SR 1992/150)
 
-Paragraph 4.0.3 of clause A1 of the First Schedule: omit “early childhood centre” and substitute “early childhood education and care centre”.
+Paragraph 4.0.3 of clause A1 of the [First Schedule](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
 <a id="DLM373200"></a>
 
-###### [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) (SR 1998/85)
+###### Education (Early Childhood Centres) Regulations 1998 (SR 1998/85)
 
-Definition of **centre** in regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “early childhood centre within the meaning of section 308(1) of the Act” and substitute “early childhood education and care centre within the meaning of section 309 of the Act”.
+Definition of **centre** in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “early childhood centre within the meaning of section 308(1) of the Act” and substitute “early childhood education and care centre within the meaning of section 309 of the Act”.
 
-Definition of **management** in regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): revoke.
+Definition of **management** in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): revoke.
 
-Regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): add:
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): add:
 
 > **service provider** has the meaning given to it by paragraph (a) of the definition of that term in section 309 of the Act.
 
-Insert after regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md):
+Insert after [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md):
 
 > #### 2A Application
 >
 > These regulations apply in respect of a centre and its service provider while the centre is deemed to be licensed under section 319K(1) of the Act.
 
-Regulations [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) and [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “management” wherever it appears and substitute in each case “service provider”.
+[Regulations 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) and [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “management” wherever it appears and substitute in each case “service provider”.
 
-Regulation [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “management” and substitute “service provider”.
+[Regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “management” and substitute “service provider”.
 
 <a id="DLM373204"></a>
 
-###### [Education (Home-Based Care) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) (SR 1992/238)
+###### Education (Home-Based Care) Order 1992 (SR 1992/238)
 
-Definition of **arranger** in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: revoke and substitute in its appropriate alphabetical order:
+Definition of **arranger** in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: revoke and substitute in its appropriate alphabetical order:
 
 > **service provider** means a body, an agency, or a person who provides home-based education and care (as defined in clause 1) as part of a licensed home-based education and care service (as defined in section 309 of the Act).
 
-Definition of **home-based care** in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: revoke and substitute:
+Definition of **home-based care** in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: revoke and substitute:
 
 > **home-based education and care** means the provision of education or care, for gain or reward, to fewer than 5 children under the age of 6 (in addition to any child enrolled at school who is the child of the person who provides education or care), in—
 >
@@ -1639,15 +1621,13 @@ Definition of **home-based care** in clause [1](https://github.com/joshmcarthur/
 > - (b) the home of the person providing the education and care; or
 > - (c) any other home nominated by the parents of the children
 
-.
-
 [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md): omit “an arranger” wherever it appears and substitute in each case “a service provider”.
 
 [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md): omit “care” wherever it appears and substitute in each case “education and care”.
 
-Clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: omit “An arranger” and substitute “A service provider”.
+[Clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: omit “An arranger” and substitute “A service provider”.
 
-Clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: omit “An arranger” and substitute “A service provider”.
+[Clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of the Schedule: omit “An arranger” and substitute “A service provider”.
 
 [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md): omit “the arranger” wherever it appears and substitute in each case “the service provider”.
 
@@ -1657,17 +1637,17 @@ Clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-l
 
 <a id="DLM373209"></a>
 
-###### [Education (Registration of Early Childhood Services Teachers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276729) (SR 2004/236)
+###### Education (Registration of Early Childhood Services Teachers) Regulations 2004 (SR 2004/236)
 
 Definitions of **chartered care arranger**, **chartered service**, **co-ordinator**, **early childhood centre**, **early childhood education and care service**, and **person responsible**: revoke.
 
-Definition of **declared early childhood service** in regulation [3](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276735): insert “(as defined in section 120 of the Education Act 1989)” after “early childhood service”.
+Definition of **declared early childhood service** in [regulation 3](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276735): insert “(as defined in section 120 of the Education Act 1989)” after “early childhood service”.
 
-Regulation [3](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276735): add as subclause (2):
+[Regulation 3](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276735): add as subclause (2):
 
 > (2) Any term used in these regulations that is defined in section 309 of the Education Act 1989 has the meaning given by that section, unless otherwise indicated.
 
-Regulation [6](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276755): revoke and substitute:
+[Regulation 6](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276755): revoke and substitute:
 
 > #### 6 Meaning of person employed in teaching position
 >
@@ -1678,60 +1658,60 @@ Regulation [6](../../../secondary-legislation/pco-drafted/2004/236-education-reg
 
 <a id="DLM373211"></a>
 
-###### [Food (Fees and Charges) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) (SR 1997/100)
+###### Food (Fees and Charges) Regulations 1997 (SR 1997/100)
 
-Paragraph (d) of the definition of **educational establishment** in regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md): revoke and substitute:
+Paragraph (d) of the definition of **educational establishment** in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md): revoke and substitute:
 
 > - (d) any early childhood education and care centre within the meaning of section 309 of the Education Act 1989:
 
-.
-
 <a id="DLM373212"></a>
 
-###### [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) (SR 2001/116)
+###### Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 (SR 2001/116)
 
-Paragraph (c) of the definition of **vulnerable facility** in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md): omit “early childhood centre (as defined in section 308 of the Education Act 1989)” and substitute “early childhood education and care centre (as defined in section 309 of the Education Act 1989)”.
+Paragraph (c) of the definition of **vulnerable facility** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md): omit “early childhood centre (as defined in section 308 of the Education Act 1989)” and substitute “early childhood education and care centre (as defined in section 309 of the Education Act 1989)”.
 
 <a id="DLM373213"></a>
 
-###### [Health (Immunisation) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) (SR 1995/304)
+###### Health (Immunisation) Regulations 1995 (SR 1995/304)
 
-Definition of **centre employee** in regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
+Definition of **centre employee** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
-Paragraph (a) of the definition of **controlling authority** in regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
+Paragraph (a) of the definition of **controlling authority** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
-Definition of **early childhood centre** or **centre** in regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): revoke and substitute:
+Definition of **early childhood centre** or **centre** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): revoke and substitute:
 
 > **early childhood education and care centre** or **centre** means an early childhood education and care centre within the meaning of section 309 of the Education Act 1989.
 
-Headings to regulations [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “**centres**” and substitute “**education and care centres**”.
+Headings to [regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “**centres**” and substitute “**education and care centres**”.
 
-Regulations [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” wherever it appears and substitute in each case “early childhood education and care centre”.
+[Regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md): omit “early childhood centre” wherever it appears and substitute in each case “early childhood education and care centre”.
 
 <a id="DLM373217"></a>
 
-###### [New Zealand Teachers Council (Conduct) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) (2004 No 143)
+###### New Zealand Teachers Council (Conduct) Rules 2004 (2004 No 143)
 
-Paragraph (b) of the definition of **child or young person** in regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
+Paragraph (b) of the definition of **child or young person** in [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
 <a id="DLM373218"></a>
 
 ###### New Zealand Teachers Council (Making Reports and Complaints) Rules 2004 (2004 No 144)
 
-Paragraph (b) of the definition of **child or young person** in regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
+Paragraph (b) of the definition of **child or young person** in [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
-Regulation [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
+[Regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
-**Notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Education Amendment Act 2006. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Education Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
 
 [Education Amendment Act 2006 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/203-education-amendment-act-2006-commencement-order-2008.md) (SR 2008/203)
