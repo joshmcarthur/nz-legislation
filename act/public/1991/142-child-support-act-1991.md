@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 18 December 1991
 
@@ -415,7 +415,7 @@ The objects of this Act are—
 
 (2) In subsection (1)(a), **school** means—
 
-- (a) a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+- (a) a registered school (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020); or
 - (b) an overseas school.
 
 (3) A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
@@ -427,6 +427,7 @@ The objects of this Act are—
 - Section 5(1)(a): replaced, on 1 April 2015, by [section 9(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 5(1)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 5(2): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(3): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 5(4): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
 
@@ -10737,6 +10738,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 25–29](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966)
 
