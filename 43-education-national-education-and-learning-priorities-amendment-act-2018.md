@@ -9,11 +9,25 @@ assent: "2018-11-06"
 
 # Education (National Education and Learning Priorities) Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/43/en/2018-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/43/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 6 November 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (National Education and Learning Priorities) Amendment Act 2018: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -72,20 +86,20 @@ This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legi
 
 > (5A) A minor change under subsection (5) is limited to a technical, short, and uncontroversial amendment that does not change or extend the policy of the statement of National Education and Learning Priorities.
 
-**Legislative history**
+**Reprints notes**
 
-2017-12-13 Introduction (Bill 8–1)
+### 1 General
 
-2018-02-21 First reading and referral to Education and Workforce Committee
+This is a reprint of the Education (National Education and Learning Priorities) Amendment Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-08-21 Reported from Education and Workforce Committee (Bill 8–2)
+### 2 Legal status
 
-2018-09-19 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-10-17 Committee of the whole House
+### 3 Editorial and format changes
 
-2018-10-31 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-11-06 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
