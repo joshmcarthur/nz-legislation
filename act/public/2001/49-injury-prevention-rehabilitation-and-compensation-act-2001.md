@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -343,9 +343,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 **place of education**—
 
 - (a) means—
-  - (i) a composite school or a secondary school as defined by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 or a secondary school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act; and
-  - (ii) an institution, such as the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, teachers college, university or wananga, as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
-  - (iii) a registered establishment as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (i) a composite school or a secondary school as defined by [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 or a private school registered under [section 214](../2020/38-education-and-training-act-2020.md#LMS202073) of that Act; and
+  - (ii) an institution as defined by [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act; and
+  - (iii) a registered establishment as defined by [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act; and
 - (b) includes any other prescribed place of education
 
 **place of employment** means any premises or place—
@@ -503,8 +503,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **personal injury caused by medical misadventure**: repealed, on 1 July 2005, by [section 3(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **pharmacist**: repealed, on 1 October 2019, by [section 3(2)(p)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **physiotherapist**: repealed, on 1 October 2019, by [section 3(2)(q)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 6(1) **place of education** paragraph (a)(i): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 6(1) **place of education** paragraph (a)(ii): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1) **place of education** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1) **podiatrist**: repealed, on 1 October 2019, by [section 3(2)(r)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **practising certificate**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -618,7 +617,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) any income-tested benefit, veteran's pension, New Zealand superannuation, or schedular payment; or
 - (aa) any parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987; or
 - (ab) any payment paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
-- (b) any student allowance established in accordance with regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (b) any student allowance established in accordance with regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
 - (cb) any benefit arising from a employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold and pay tax in relation to the benefit; or
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
@@ -641,6 +640,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 11(1)(ab): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Section 11(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(cb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 228(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(cb): amended (with effect on 29 September 2018), on 23 March 2020, by [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -7148,7 +7148,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
 - (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
 - (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
-- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (d) an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020.
 
 (2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) for all or any of the following purposes:
 
@@ -7171,6 +7171,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 - Section 281 heading: amended, on 9 April 2008, by [section 5(1)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
 - Section 281(1): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 281(1)(d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 281(2): substituted, on 9 April 2008, by [section 5(2)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
 - Section 281(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 281(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -10080,14 +10081,14 @@ In [clauses 13 to 23](#DLM104594),—
 - (a) means the provision of support or assistance for a claimant to assist him or her to achieve independence in educational participation; and
 - (b) includes resource preparation and planning assessed as necessary for the provision of that support or assistance
 
-**educational participation** means participation within the claimant's school day or period of attendance at an early childhood education service by a claimant who is—
+**educational participation** means participation within the claimant’s school day or period of attendance at an early childhood service by a claimant who is—
 
-- (a) entitled to free enrolment and free education under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and is—
+- (a) entitled to free enrolment and free education under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) and is—
   - (i) enrolled at a registered school within the meaning of that Act; or
-  - (ii) exempted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act from the requirement to be enrolled; or
-  - (iii) exempted under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (but not subsection (1)(b)(iii)) of that Act from attending a school; or
-- (b) attending a licensed early childhood service within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (c) enrolled at a State school, special school, special class, or special clinic, under an agreement to which [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 applies
+  - (ii) exempted under [section 38](../2020/38-education-and-training-act-2020.md#LMS176208) or [41](../2020/38-education-and-training-act-2020.md#LMS176210) of that Act from the requirement to be enrolled; or
+  - (iii) exempted under [section 44](../2020/38-education-and-training-act-2020.md#LMS176213) (but not section 44(1)(c)) of that Act from attending a school; or
+- (b) attending a licensed early childhood service within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act; or
+- (c) enrolled at a State school or specialist school under an agreement to which [section 37](../2020/38-education-and-training-act-2020.md#LMS171368) of that Act applies
 
 **home**—
 
@@ -10145,7 +10146,7 @@ In [clauses 13 to 23](#DLM104594),—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 12 **educational participation** paragraph (b): substituted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Schedule 1 clause 12 **educational participation**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 clause 12 **home** paragraph (a): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 12 **home** paragraph (b): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
@@ -13250,6 +13251,12 @@ see section 2
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 3(2)(a) to (f), (h), (j) to (r), and (t), (5), and (7), and section 52(1) brought into force, on 1 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#LMS235274) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 Commencement Order 2019 (LI 2019/195).
+
+</details>
+
 <a id="LMS485"></a>
 
 ## Part 1 Substantive amendments to principal Act
@@ -13384,6 +13391,12 @@ This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment A
 - (b) section 33(1) and the Schedule, in so far as they relate to the amendments to clause 25 of Schedule 1 of the principal Act.
 
 (4) The rest of this Act comes into force on 1 August 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 4(4) brought into force, on 1 October 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/196-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#LMS235306) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 Commencement Order 2019 (LI 2019/196).
+
+</details>
 
 <a id="LMS495"></a>
 
@@ -13629,17 +13642,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932)
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932)
 
 [Accident Compensation Amendment Act 2019](../2019/10-accident-compensation-amendment-act-2019.md#LMS31080) (2019 No 10)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 365](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137)
-
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
@@ -13718,8 +13729,6 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405280) (2007 No 8)
 
 KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482)
-
-Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347049) (2005 No 45)
 
