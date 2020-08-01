@@ -1,5 +1,5 @@
 ---
-title: "Education (School Trustee Elections) Regulations 2000"
+title: "Education (Board Elections) Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/195"
 number: "SR 2000/195"
 made: "2000-10-02"
@@ -8,11 +8,13 @@ gazetted: "2000-10-05"
 
 <a id="DLM8655"></a>
 
-# Education (School Trustee Elections) Regulations 2000
+# Education (Board Elections) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/195/en/2000-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/195/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2000
+**Version as at:** 1 August 2020
+
+**Former title:** Education (School Trustee Elections) Regulations 2000
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +24,19 @@ At Wellington this 2nd day of October 2000
 
 Present: <br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation name: replaced, on 1 August 2020, by Schedule 1 [clause 5(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS354369) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
+Pursuant to [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -36,7 +44,13 @@ Pursuant to [section 118](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 1 Title
 
-These regulations are the Education (School Trustee Elections) Regulations 2000.
+These regulations are the Education (Board Elections) Regulations 2000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 1 August 2020, by Schedule 1 [clause 5(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS354369) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM8660"></a>
 
@@ -50,7 +64,7 @@ These regulations come into force on 30 October 2000.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **election day** means the day on which the poll for the election closes
 
@@ -62,7 +76,14 @@ These regulations come into force on 30 October 2000.
 
 (2) In these regulations, a reference to an election for a parent representative includes a reference to an election for 1 or more parent representatives.
 
-(3) In these regulations, terms defined in [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings defined in that section.
+(3) In these regulations, unless the context otherwise requires, terms defined in the Act and used, but not defined, in these regulations have the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3(3): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Election timetables
 
@@ -74,10 +95,17 @@ These regulations come into force on 30 October 2000.
 
 (2) The following schools must use the timetable for trustee elections set out in [Schedule 2](#DLM9100) (the **long election timetable**):
 
-- (a) a correspondence school:
+- (a) a distance school:
 - (b) a school whose Board has applied to the Secretary for permission to use the long election timetable and received permission to do so from the Secretary.
 
-(3) A school (other than a correspondence school) that uses the long election timetable may change to using the short election timetable if, on application, the Secretary gives permission.
+(3) A school (other than a distance school) that uses the long election timetable may change to using the short election timetable if, on application, the Secretary gives permission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Returning officers
 
@@ -85,7 +113,7 @@ These regulations come into force on 30 October 2000.
 
 #### 5 Returning officers
 
-(1) The Board of every school must appoint a returning officer for each trustee election held to elect any of the following:
+(1) The Board of every school must appoint a returning officer for each board election held to elect any of the following:
 
 - (a) a parent representative:
 - (b) a staff representative:
@@ -100,6 +128,12 @@ These regulations come into force on 30 October 2000.
 - (a) in accordance with these regulations; and
 - (b) in accordance with the relevant election timetable; and
 - (c) otherwise as he or she thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Rolls and nominations
 
@@ -132,7 +166,7 @@ These regulations come into force on 30 October 2000.
 
 #### 8 People not to participate in 2 elections
 
-(1) This regulation applies to a person who is eligible to stand or vote in both an election for a staff representative and an election for a parent representative, but who (by virtue of [section 101(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) is not entitled to stand or vote in both elections.
+(1) This regulation applies to a person who is eligible to stand or vote in both an election for a staff representative and an election for a parent representative, but who (by virtue of [clause 3(7)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177806) of Schedule 23 of the Act) is not entitled to stand or vote in both elections.
 
 (2) A person to whom this regulation applies must be enrolled only on the staff representative roll unless, before the close of that roll, the person advises the returning officer in writing that he or she wishes to be enrolled on the parent representative roll instead.
 
@@ -148,31 +182,46 @@ These regulations come into force on 30 October 2000.
 
 (5) The returning officer must take reasonable steps, before the close of the staff representative roll, to notify all persons to whom this regulation applies of the effect of this regulation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM8683"></a>
 
 #### 9 Call for nominations
 
-(1) The returning officer for all schools except correspondence schools must call for nominations for the election of a parent representative by—
+(1) The returning officer for all schools except distance schools must call for nominations for the election of a parent representative by—
 
 - (a) posting or personally delivering a notice to each person named on the roll; and
 - (b) publishing a notice in a newspaper circulating in the area of the school.
 
-(2) The returning officer for all schools except correspondence schools must call for nominations for the election of a staff representative or a student representative—
+(2) The returning officer for all schools except distance schools must call for nominations for the election of a staff representative or a student representative—
 
 - (a) by posting or personally delivering a notice to each person named on the roll; or
 - (b) if the returning officer is satisfied that displaying notices will adequately inform electors about the call for nominations, by displaying notices in prominent places around the school.
 
-(3) The returning officer for a correspondence school must call for nominations for the election of any trustee by posting a notice to each person on the relevant roll.
+(3) The returning officer for a distance school must call for nominations for the election of any board member by posting a notice to each person on the relevant roll.
 
 (4) Every notice under this regulation must—
 
 - (a) invite nominations for election; and
-- (b) state how many trustees are to be elected, and for what term (if applicable); and
+- (b) state how many board members are to be elected, and for what term (if applicable); and
 - (c) give the closing date and time for nominations; and
 - (d) state that the roll is open for inspection, and say where it may be inspected; and
 - (e) give the date of the election, and the time on which the poll closes; and
 - (f) in the case of a notice that is posted or delivered, include a nomination paper; and
 - (g) in the case of a notice that is published or displayed, say where nomination papers may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(4)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM8684"></a>
 
@@ -210,11 +259,18 @@ These regulations come into force on 30 October 2000.
 
 #### 13 Election not necessary in certain circumstances
 
-(1) If the number of valid nominations received by the close of nominations does not exceed the number of trustees to be elected, the returning officer must immediately declare the nominee or nominees duly elected, and no election may be held.
+(1) If the number of valid nominations received by the close of nominations does not exceed the number of board members to be elected, the returning officer must immediately declare the nominee or nominees duly elected, and no election may be held.
 
-(2) If at any time between the close of nominations and election day a candidate withdraws and, as a result of that withdrawal, the number of nominations does not exceed the number of trustees to be elected, the returning officer must immediately declare the remaining nominee or nominees duly elected, and no election may be held.
+(2) If at any time between the close of nominations and election day a candidate withdraws and, as a result of that withdrawal, the number of nominations does not exceed the number of board members to be elected, the returning officer must immediately declare the remaining nominee or nominees duly elected, and no election may be held.
 
 (3) If no election is to be held because subclause (1) or subclause (2) applies, the returning officer must take all reasonable steps to ensure that voters are notified of that fact.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 13(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM8689"></a>
 
@@ -241,10 +297,16 @@ These regulations come into force on 30 October 2000.
 (2) A vote is also invalid if—
 
 - (a) the voter votes more than once in the election; or
-- (b) the voter votes for more candidates than there are trustees to be elected; or
+- (b) the voter votes for more candidates than there are board members to be elected; or
 - (c) the voting paper was not contained in the envelope included with the voting papers; or
 - (d) the voting paper does not, in the opinion of the returning officer, clearly indicate the candidate or candidates for whom the voter intended to vote; or
 - (e) the returning officer believes on reasonable grounds that the voting paper was not issued to the voter by the returning officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM8691"></a>
 
@@ -355,66 +417,27 @@ The Education (Trustee Elections) Regulations 1992 (SR 1992/78) are revoked.
 | Close poll | Noon on election day |
 | Accept postal votes | Up to 5 days after election day (if postmarked before noon on election day) |
 | Count votes | On sixth day after election day |
-| Declare results | As soon as result is known |
-|  |  |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM9103"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 30 October 2000, replace the Education (Trustee Elections) Regulations 1992. They provide a single set of rules that apply to the election of parent representatives, staff representatives, and student representatives, to school Boards of Trustees. Most schools must use a “short election timetable”, but correspondence schools and schools that are permitted to by the Secretary may use a “long election timetable”. Both timetables are set out in tabular form in schedules.
-
-The regulations provide for the Secretary to approve, by notice in the *Gazette*, different forms of nomination and voting papers for use by different schools, and in different circumstances. The regulations specifically permit forms of papers that include or are written in te reo Maori or any other language.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 October 2000.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Education (School Trustee Elections) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 6 October 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Board Elections) Regulations 2000 that incorporates all the amendments to that regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713), Schedule 1 [clause 5(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS354369)
