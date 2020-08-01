@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 11 December 2012
 
@@ -863,7 +863,7 @@ The purpose of this Part is to help New Zealand meet its international transpare
 **central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 
 - (a) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, including any departmental agency that, under [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, is part of that department:
-- (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board of trustees and a tertiary education institution):
+- (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
 - (c) the Reserve Bank of New Zealand:
 - (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by an order made under subsection (3)
 
@@ -889,6 +889,7 @@ The purpose of this Part is to help New Zealand meet its international transpare
 <details><summary>Amendment history</summary>
 
 - Section 36C: inserted, on 30 December 2018, by [section 63](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838303) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 36C(2) **central government entity** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -4390,9 +4391,8 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | Customs and Excise Act 2018 | [Clause 20](../2018/4-customs-and-excise-act-2018.md#DLM7040039) of Schedule 3 |
 | Customs and Excise Act 2018 | [Clause 21(1)](../2018/4-customs-and-excise-act-2018.md#DLM7040040) of Schedule 3 |
 | Customs and Excise Act 2018 | [Clause 23(1)](../2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3—restriction: only if the order increases a rate of duty |
-| Education Act 1989 | [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
-| Education Act 1989 | [159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
-| Education Act 1989 | [501(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| Education and Training Act 2020 | [10(2)](../2020/38-education-and-training-act-2020.md#LMS171311) |
+| Education and Training Act 2020 | [382(1)](../2020/38-education-and-training-act-2020.md#LMS253774) |
 | Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |
@@ -4427,6 +4427,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2: amended, on 1 July 2020, by [section 20(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286639) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Schedule 2: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 2: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -4453,6 +4454,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): [section 20](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286639)
 
