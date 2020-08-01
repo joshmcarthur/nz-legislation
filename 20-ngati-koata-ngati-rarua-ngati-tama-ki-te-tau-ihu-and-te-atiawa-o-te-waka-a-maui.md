@@ -9,9 +9,9 @@ assent: "2014-04-22"
 
 # Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/20/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/20/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 22 April 2014
 
@@ -84,7 +84,7 @@ This Act binds the Crown.
 - (f) provides that the settlement of the historical claims is final; and
 - (g) provides for—
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
-  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
   - (iv) the exclusion of the law against perpetuities; and
   - (v) access to the deeds of settlement.
@@ -1088,9 +1088,15 @@ In this Act, unless the context requires another meaning,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5954843"></a>
 
@@ -1891,7 +1897,7 @@ In this Act, unless the context requires another meaning,—
 
 - (a) is enforceable in accordance with its terms, despite [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987; and
 - (b) is to be treated as having been granted in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of that Act; and
-- (c) is registrable under section [17ZA(2)](../1987/65-conservation-act-1987.md#DLM104660) of that Act, as if it were a deed to which that provision applied.
+- (c) is registrable under [section 17ZA(2)](../1987/65-conservation-act-1987.md#DLM104660) of that Act, as if it were a deed to which that provision applied.
 
 <a id="DLM5954952"></a>
 
@@ -3894,7 +3900,13 @@ The RFR landowner may, by notice to the trustees of the 1 or more offer trusts, 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5955190"></a>
 
@@ -4048,9 +4060,15 @@ Housing New Zealand Corporation, or any of its subsidiaries, may dispose of RFR 
 
 (4) The giving of the notice does not, of itself, mean that an obligation has arisen under—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020; or
 - (b) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 or that section as applied by another enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 202(4)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5955205"></a>
 
@@ -4657,5 +4675,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
