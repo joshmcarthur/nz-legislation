@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 10 October 1975
 
@@ -155,7 +155,7 @@ The appointment of a Judge as Chairperson, the deputy of the Chairperson, or as 
 (1) The functions of the Tribunal shall be—
 
 - (a) to inquire into and make recommendations upon, in accordance with this Act, any claim submitted to the Tribunal under [section 6](#DLM435515):
-- (aa) to make recommendations, in accordance with [section 8D](#DLM435564), that land or interests in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (aa) to make recommendations, in accordance with [section 8D](#DLM435564), that land or interests in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020:
 - (ab) to make any recommendation or determination that the Tribunal is required or empowered to make under [Schedule 1](#DLM435834) of the Crown Forest Assets Act 1989:
 - (ac) to make recommendations in accordance with [section 8HE](#DLM435808) that land, or any part of any land, that is subject to a Crown forestry licence under the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768), be no longer liable to be returned to Maori ownership under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of that Act:
 - (ad) to make recommendations in accordance with [section 8D](#DLM435564) (as applied by [section 8HJ](#DLM435827)) that land or any interest in land that, immediately before being vested in a Crown transferee company pursuant to [section 6](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222671) of the New Zealand Railways Corporation Restructuring Act 1990, was land owned by the Crown or an interest owned by the Crown in land, be no longer subject to resumption under [section 39](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223146) of that Act:
@@ -167,6 +167,7 @@ The appointment of a Judge as Chairperson, the deputy of the Chairperson, or as 
 
 - Section 5(1)(a): replaced (with effect on 9 December 1987), on 30 June 1988, by [section 3](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132570) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 5(1)(aa): replaced (with effect on 9 December 1987), on 30 June 1988, by [section 3](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132570) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 5(1)(aa): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(1)(aa): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 5(1)(ab): inserted, on 25 October 1989, by [section 39](../1989/99-crown-forest-assets-act-1989.md#DLM192362) of the Crown Forest Assets Act 1989 (1989 No 99).
 - Section 5(1)(ac): inserted, on 25 October 1989, by [section 39](../1989/99-crown-forest-assets-act-1989.md#DLM192362) of the Crown Forest Assets Act 1989 (1989 No 99).
@@ -429,7 +430,7 @@ arises in proceedings before the Tribunal, the Tribunal may refer that question 
 (1) This section applies in relation to—
 
 - (a) any land or interest in land transferred to a State enterprise under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under [section 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of that Act or by an Order in Council made under [section 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409) of that Act, whether or not the land or interest in land is still vested in a State enterprise:
-- (b) any land or interest in land transferred to an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 under [section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act or vested in such an institution by an Order in Council made under [section 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, whether or not the land or interest in land is still vested in that institution.
+- (b) any land or interest in land transferred to an institution within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 under [section 564](../2020/38-education-and-training-act-2020.md#LMS172542) of that Act or vested in such an institution by an Order in Council made under [section 572](../2020/38-education-and-training-act-2020.md#LMS172550) of that Act, whether or not the land or interest in land is still vested in that institution.
 
 (2) Subject to [section 8B](#DLM435560), where a claim submitted to the Tribunal under [section 6](#DLM435515) relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may,—
 
@@ -443,11 +444,11 @@ arises in proceedings before the Tribunal, the Tribunal may refer that question 
   - (i) that the claim is well-founded; but
   - (ii) that a recommendation for return to Maori ownership is not required, in respect of that land or any part of that land or that interest in land, by paragraph (a)(ii),—
 
-  recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that that land or that part of that land or that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that that land or that part of that land or that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020; or
 
-- (c) if it finds that the claim is not well-founded, recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that that land or that part of that land or that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (c) if it finds that the claim is not well-founded, recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that that land or that part of that land or that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020.
 
-(3) In deciding whether to recommend the return to Maori ownership of any land or interest in land to which this section applies, the Tribunal shall not have regard to any changes that, since immediately before the date of the transfer of the land or interest in land from the Crown to a State enterprise, or an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, have taken place in—
+(3) In deciding whether to recommend the return to Maori ownership of any land or interest in land to which this section applies, the Tribunal shall not have regard to any changes that, since immediately before the date of the transfer of the land or interest in land from the Crown to a State enterprise, or an institution within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020, have taken place in—
 
 - (a) the condition of the land or of the land in which the interest exists and any improvements to it; or
 - (b) its ownership or possession or any other interests in it.
@@ -459,7 +460,7 @@ arises in proceedings before the Tribunal, the Tribunal may refer that question 
 (6) Where any interest in land exists in respect of any land to which this section applies being—
 
 - (a) an interest in land which was in existence immediately before the land was transferred to the State enterprise under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the State-Owned Enterprises Act 1986 or vested in the State enterprise by a notice in the *Gazette* under [section 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of that Act or by an Order in Council made under [section 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409) of that Act but which was not so transferred to or vested in the State enterprise; or
-- (b) an interest in land which was in existence immediately before the land was transferred to an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 under [section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act or vested in such an institution by an Order in Council made under [section 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act but which was not so transferred to or vested in the institution,—
+- (b) an interest in land which was in existence immediately before the land was transferred to an institution within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 under [section 564](../2020/38-education-and-training-act-2020.md#LMS172542) of that Act or vested in such an institution by an Order in Council made under [section 572](../2020/38-education-and-training-act-2020.md#LMS172550) of that Act but which was not so transferred to or vested in the institution,—
 
 as the case may be, no recommendation under this section shall relate to that interest in land.
 
@@ -467,14 +468,19 @@ as the case may be, no recommendation under this section shall relate to that in
 
 - Section 8A: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 4](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132571) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 8A(1): replaced, on 10 April 1992, by [section 12(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261076) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8A(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 8A(2)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8A(2)(b): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8A(2)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8A(2)(b): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8A(2)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8A(2)(c): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8A(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8A(2)(c): amended, on 23 July 1990, pursuant to [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8A(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8A(3): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 8A(6): replaced, on 10 April 1992, by [section 12(2)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261076) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8A(6)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -540,7 +546,7 @@ as the case may be, no recommendation under this section shall relate to that in
 
 #### 8D Special power of Tribunal to recommend that land be no longer liable to resumption
 
-(1) The Tribunal may, in its discretion, on the application of a State enterprise or other owner of any land or interest in land to which [section 8A](#DLM435544) applies, recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that the whole or part of that land or that that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 if—
+(1) The Tribunal may, in its discretion, on the application of a State enterprise or other owner of any land or interest in land to which [section 8A](#DLM435544) applies, recommend to the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 that the whole or part of that land or that that interest in land be no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020 if—
 
 - (a) public notice has been given, in accordance with [section 8G](#DLM435581), of the making of an application under this section in respect of that land or interest in land; and
 - (b) either—
@@ -559,6 +565,7 @@ in relation to any application under this section.
 <details><summary>Amendment history</summary>
 
 - Section 8D: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 4](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132571) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8D(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8D(1): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8D(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8D(1): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -574,14 +581,14 @@ in relation to any application under this section.
 - (a) [section 8A(2)(a)](#DLM435544) or section 8A(2)(b) or section 8A(2)(c); or
 - (b) [section 8D(1)](#DLM435564),—
 
-issue a certificate to the effect that the land or interest in land is no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+issue a certificate to the effect that the land or interest in land is no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020.
 
 (2) Where the land or the land in which the interest in land exists is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged with the Registrar-General of Land.
 
 (3) The Registrar-General of Land shall, without fee,—
 
 - (a) register the certificate against the record of title to the land or interest in land; and
-- (b) take all steps necessary to discharge or cancel any memorials or entries showing that the land or interest in land is subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (b) take all steps necessary to discharge or cancel any memorials or entries showing that the land or interest in land is subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020.
 
 (4) Where—
 
@@ -593,6 +600,7 @@ the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2
 <details><summary>Amendment history</summary>
 
 - Section 8E: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 4](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132571) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8E(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8E(1): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8E(1): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -601,6 +609,7 @@ the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2
 - Section 8E(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8E(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8E(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8E(3)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8E(3)(b): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 8E(4): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(4): amended, on 1 June 2002, pursuant to [section 69(1)](../2002/12-cadastral-survey-act-2002.md#DLM142639) of the Cadastral Survey Act 2002 (2002 No 12).
@@ -654,19 +663,21 @@ giving the reasons for the directions considered appropriate.
 - (b) state that an application has been made under [section 8D](#DLM435564) in respect of the land or interest in land; and
 - (c) indicate that—
   - (i) the land or interest in land has been or was transferred to a State enterprise under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under [section 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of that Act or by an Order in Council made under [section 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409) of that Act; or
-  - (ii) the land or interest in land has been or was transferred to an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 under [section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act or vested in such an institution by an Order in Council made under [section 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act—
+  - (ii) the land or interest in land has been or was transferred to an institution within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 under [section 564](../2020/38-education-and-training-act-2020.md#LMS172542) of that Act or vested in such an institution by an Order in Council made under [section 572](../2020/38-education-and-training-act-2020.md#LMS172550) of that Act—
 
   as the case may be; and
 
 - (d) invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under [section 6](#DLM435515) in relation to the land or interest in land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
 - (e) describe briefly any claims already submitted under [section 6](#DLM435515) in respect of the land or interest in land; and
-- (f) where no claim has been submitted under [section 6](#DLM435515) in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (f) where no claim has been submitted under [section 6](#DLM435515) in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 569](../2020/38-education-and-training-act-2020.md#LMS172547) of the Education and Training Act 2020; and
 - (g) contain such other information as the Tribunal directs.
 
 <details><summary>Amendment history</summary>
 
 - Section 8G: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 4](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132571) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 8G(3)(c): replaced, on 10 April 1992, by [section 12(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261076) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8G(3)(c)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 8G(3)(f): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8G(3)(f): amended, on 23 July 1990, pursuant to [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
@@ -1651,6 +1662,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 16](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129)
 
