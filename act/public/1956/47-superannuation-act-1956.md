@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 August 2020
 
 **Former title:** Superannuation Act 1956
 
@@ -88,9 +88,9 @@ An Act to consolidate and amend the law relating to superannuation
 - (a) a contributor employed in the Public Service, means the chief executive of the department concerned:
 - (b) a contributor employed in the education service, means the employer as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) *\[Repealed\]*
-- (ca) a contributor employed by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, means the chief executive of that Authority:
+- (ca) a contributor employed by the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020, means the chief executive of that Authority:
 - (cb) *\[Repealed\]*
-- (cc) a contributor employed by the Tertiary Education Commission established under [Part 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 means the chief executive of the Commission:
+- (cc) a contributor employed by the Tertiary Education Commission continued by [section 401](../2020/38-education-and-training-act-2020.md#LMS172349) of the Education and Training Act 2020, means the chief executive of the Commission:
 - (d) *\[Repealed\]*
 - (e) a contributor employed in a State enterprise, means the chief executive of that enterprise:
 - (ea) a contributor employed in a subsidiary of a State enterprise, means the chief executive of that subsidiary:
@@ -105,7 +105,7 @@ An Act to consolidate and amend the law relating to superannuation
 
 **department** means any branch of the Government service that is administered separately
 
-**education service** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**education service** has the meaning given to it by [section 10(7)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **endowed college or school** means any educational institution which is not established under the Education Act 1914, but is maintained wholly or partly by grants from public moneys or by the proceeds of public endowments granted by the Crown, and is for the time being approved by the Minister of Education for the purposes of this Act
 
@@ -194,8 +194,10 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **controlling authority** paragraph (b): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **controlling authority** paragraph (c): repealed, on 19 December 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) **controlling authority** paragraph (ca): inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **controlling authority** paragraph (ca): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **controlling authority** paragraph (cb): repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) **controlling authority** paragraph (cc): inserted, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(1) **controlling authority** paragraph (cc): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **controlling authority** paragraph (d): repealed, on 9 June 1995, by [section 2(3)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366231) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) **controlling authority** paragraph (ea): inserted, on 1 August 1990, by [section 2](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214611) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 2(1) **controlling authority** paragraph (eb): inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
@@ -205,6 +207,7 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **custodian**: replaced, on 2 October 2001, by [section 4(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98396) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) **education service**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **education service**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **financial year**: replaced, on 1 July 1992, by [section 2(2)](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268513) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 2(1) **Government service**: amended, on 1 July 2001, by [section 5(1)](../1999/49-tokelau-amendment-act-1999.md#DLM25204) of the Tokelau Amendment Act 1999 (1999 No 49).
 - Section 2(1) **Government service**: amended, on 29 March 1985, by [section 2(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75675) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
@@ -12245,6 +12248,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 19](../2019/56-statutes-amendment-act-2019.md#LMS58981)
 
