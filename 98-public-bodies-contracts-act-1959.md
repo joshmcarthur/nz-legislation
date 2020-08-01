@@ -9,9 +9,9 @@ assent: "1959-10-23"
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 23 October 1959
 
@@ -125,14 +125,14 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | Approved organisations under the Hydatids Act 1959 | Hydatids Act 1959 (1959 No 93) |
 | Area electricity authorities | Electricity Distribution Commission Act 1967 (1967 No 160) |
 | Borough councils | Municipal Corporations Act 1954 (1954 No 76) |
-| Committees of management of secondary schools | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
+| Committees of management of secondary schools | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
 | County councils | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
 | District noxious plants authorities | Noxious Plants Act 1978 (1978 No 15) |
-| Education boards | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) |
+| Education boards | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
 | Fire boards | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
-| Governing bodies of community colleges | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
-| Governing bodies of teachers colleges | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
-| Governing bodies of technical institutes | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
+| Governing bodies of community colleges | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
+| Governing bodies of teachers colleges | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
+| Governing bodies of technical institutes | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
 | Harbour boards | Harbours Act 1950 (1950 No 34) (1957 Reprint, Vol 5, p 813) |
 | Licensing trusts | Licensing Trusts Act 1949 (1949 No 43) |
 | Nassella tussock boards | Noxious Plants Act 1978 (1978 No 15) |
@@ -140,8 +140,8 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | Railway boards | Local Railways Act 1914 (1914 No 32) (1931 Reprint, Vol 7, p 935) |
 | Regional water boards | Water and Soil Conservation Act 1967 (1967 No 135) |
 | Road boards | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
-| Secondary schools councils | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
-| Secondary schools governing bodies | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) and, in case of the secondary schools named in Schedule 9 of that Act, the several Acts constituting those schools |
+| Secondary schools councils | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) |
+| Secondary schools governing bodies | [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) and, in case of the secondary schools named in [Schedule 9](../2020/38-education-and-training-act-2020.md#LMS276109) of that Act, the several Acts constituting those schools |
 | Town councils | Municipal Corporations Act 1954 (1954 No 76) |
 | United councils | Local Government Act 1974 (1974 No 66) |
 | Urban fire authorities | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
@@ -157,14 +157,19 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 1 City councils: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1 Combined school controlling authorities: repealed, on 8 November 1974, by section 2(2)(a) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 - Schedule 1 Part 1 Committees of management of secondary schools: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+- Schedule 1 Part 1 Committees of management of secondary schools: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 District councils: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1 District milk boards: repealed, on 1 September 1968, by section 71(1) of the Milk Act 1967 (1967 No 53).
 - Schedule 1 Part 1 District noxious plants authorities: inserted, on 1 April 1979, by section 120(2)(a) of the Noxious Plants Act 1978 (1978 No 15).
 - Schedule 1 Part 1 Drainage boards: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Schedule 1 Part 1 Education boards: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 Electric power boards: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 1 Governing bodies of community colleges: inserted, on 8 November 1974, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Schedule 1 Part 1 Governing bodies of community colleges: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 Governing bodies of teachers colleges: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+- Schedule 1 Part 1 Governing bodies of teachers colleges: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 Governing bodies of technical institutes: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+- Schedule 1 Part 1 Governing bodies of technical institutes: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 Hospital boards: repealed, on 1 July 1993, by section 33 of the Hospitals Amendment Act 1993 (1993 No 26).
 - Schedule 1 Part 1 Metropolitan milk boards: repealed, on 1 September 1968, by section 71(1) of the Milk Act 1967 (1967 No 53).
 - Schedule 1 Part 1 Nassella tussock boards: amended, on 1 April 1979, by section 120(2)(b) of the Noxious Plants Act 1978 (1978 No 15).
@@ -174,6 +179,8 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 1 Regional water boards: inserted, on 1 April 1968, by section 33(1) of the Water and Soil Conservation Act 1967 (1967 No 135).
 - Schedule 1 Part 1 River boards: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1 Secondary schools councils: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+- Schedule 1 Part 1 Secondary schools councils: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Part 1 Secondary schools governing bodies: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 - Schedule 1 Part 1 Tertiary institutions: repealed, on 30 March 2018, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Schedule 1 Part 1 Underground water authorities: repealed, on 2 October 1973, by section 15(1) of the Water and Soil Conservation Amendment Act 1973 (1973 No 24).
@@ -574,6 +581,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(d)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
