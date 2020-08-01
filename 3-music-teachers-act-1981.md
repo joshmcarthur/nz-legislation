@@ -9,9 +9,9 @@ assent: "1981-07-09"
 
 # Music Teachers Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 August 2020
 
 **Assent:** 9 July 1981
 
@@ -43,15 +43,22 @@ In this Act, unless the context otherwise requires,—
 
 **council** means the Council of the Institute
 
-**Director-General** means the Director-General of Education appointed under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
-
 **federation** means the Federation of Societies of Registered Music Teachers of New Zealand (Incorporated) a society incorporated immediately before the passing of this Act under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
 
 **institute** means the Institute of Registered Music Teachers of New Zealand
 
 **Minister** means the Minister of Education
 
-**registered** means registered under this Act, and **registration** has a corresponding meaning.
+**registered** means registered under this Act, and **registration** has a corresponding meaning
+
+**Secretary** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **Director-General**: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 2(1) **Secretary**: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM43535"></a>
 
@@ -436,7 +443,13 @@ shall, in the absence of proof to the contrary, be sufficient evidence that the 
 
 #### 30 Affairs of institute to be managed temporarily by officers of federation
 
-Until the council is first constituted in accordance with the rules of the institute as first approved after the commencement of this Act by the Director-General, the affairs of the institute shall be managed by the persons who immediately before the commencement of this Act were the officers of the federation and those persons shall, until the constitution of the council, have all the powers of the council.
+Until the council is first constituted in accordance with the rules of the institute as first approved after the commencement of this Act by the Secretary, the affairs of the institute shall be managed by the persons who immediately before the commencement of this Act were the officers of the federation and those persons shall, until the constitution of the council, have all the powers of the council.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM43570"></a>
 
@@ -500,6 +513,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
