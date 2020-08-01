@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 6 April 2001
 
@@ -960,7 +960,7 @@ Crown entities as defined in [section 7](../2004/115-crown-entities-act-2004.md#
 
 Departments of the public service as listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-Educational bodies funded under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) in respect of 1 or more Rural Education Activities Programmes.
+Educational bodies funded under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) in respect of 1 or more Rural Education Activities Programmes.
 
 Energy companies which are public entities under [section 45(1)](../1992/56-energy-companies-act-1992.md#DLM267772) of the Energy Companies Act 1992.
 
@@ -995,6 +995,7 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 - Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Crown entities: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Educational bodies: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Educational bodies: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Electricity trusts: repealed, on 8 August 2001, by [section 22(1)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Schedule 1 Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
@@ -1014,8 +1015,6 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 ## Schedule 2 Specific public entities not falling within any class
 
 [s 5(1)(d)](#DLM88578)
-
-A workforce development council established under [section 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 Armed Forces Canteen Council
 
@@ -1121,9 +1120,11 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
+Workforce development councils established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020
+
 <details><summary>Amendment history</summary>
 
-- Schedule 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by [section 85(c)](../2005/38-registered-architects-act-2005.md#DLM344301) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Arts boards: repealed, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1153,6 +1154,7 @@ Winston Churchill Memorial Trust
 - Schedule 2 Veterans’ Medical Research Trust Fund: inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by [clause 3](../../../secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md#DLM109398) of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
+- Schedule 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1932,6 +1934,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(c)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
