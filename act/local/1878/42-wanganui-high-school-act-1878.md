@@ -2,18 +2,22 @@
 title: "Wanganui High School Act 1878"
 work: "act/local/1878/42"
 number: "1878 No 42"
-assent: "1878-10-29"
+assent: "1878-10-28"
 ---
 
 <a id="DLM14370"></a>
 
 # Wanganui High School Act 1878
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/42-wanganui-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/42-wanganui-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/42-wanganui-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/42-wanganui-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/42-wanganui-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/42-wanganui-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/42/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 29 October 1878
 
-An Act to provide for the Control and Management of a High School in the Education District of Wanganui, and for the Endowment thereof.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+An Act to provide for the control and management of a High School in the Education District of Wanganui, and for the endowment thereof.
 
 <a id="DLM14374"></a>
 
@@ -21,23 +25,27 @@ An Act to provide for the Control and Management of a High School in the Educati
 
 <details><summary>Amendment history</summary>
 
-- The Preamble was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The Preamble was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM14378"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act shall be The Wanganui High School Act 1878.
+The Short Title of this Act shall be the Wanganui High School Act 1878.
 
 <a id="DLM14379"></a>
 
 #### 2 Board of Governors
 
-The members for the time being of the Education Board of the District of Wanganui, incorporated under the provisions of The Education Act 1877, shall be and constitute the Board of Governors, under the name of **The Board of Governors of the High School of Wanganui** (hereinafter called “the said Board”), by which name such body corporate shall have perpetual succession and a common seal, and may acquire and hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
+The members for the time being of the Education Board of the District of Wanganui, incorporated under the provisions of the [Education and Training Act 2020](../../public/2020/38-education-and-training-act-2020.md#LMS170674), shall be and constitute the Board of Governors, under the name of the Board of Governors of the High School of Wanganui (hereinafter called the **said Board**), by which name such body corporate shall have perpetual succession and a common seal, and may acquire and hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: amended, on 1 August 2020, by [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM14380"></a>
 
@@ -51,7 +59,7 @@ It shall be lawful for the said Board to establish and maintain in the town or s
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 4 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -91,9 +99,9 @@ All real and personal property which may be purchased or acquired by, or granted
 
 #### 10 Power to deal with and lease lands
 
-The said Board shall have power with respect to all lands that may become vested in them by virtue of this Act to manage and deal with the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding twenty-one years from the time when such lease shall be made, at such rent and on such terms and conditions as they may see fit:
+The said Board shall have power with respect to all lands that may become vested in them by virtue of this Act to manage and deal with the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding 21 years from the time when such lease shall be made, at such rent and on such terms and conditions as they may see fit:
 
-Provided that every such lease shall be put up to public competition by auction or tender, of which one month's previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
+provided that every such lease shall be put up to public competition by auction or tender, of which 1 month's previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
 
 <a id="DLM14389"></a>
 
@@ -101,7 +109,7 @@ Provided that every such lease shall be put up to public competition by auction 
 
 The rents, profits, and annual income of all real and personal estate which may be vested in the said Board, together with all funds which may from time to time be derived from fees or payments made in respect of scholars or students attending the said High School, shall be applied by them for the maintenance of the said High School, and the payment of all salaries and expenses connected therewith, and for prizes, exhibitions, and scholarships for the students therein:
 
-Provided that the said Board shall have power to set apart, if they shall see fit, out of the rents, profits, and annual income, such part as they shall consider advisable, either as an addition to the capital fund, which shall then be invested in manner hereinafter mentioned, and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
+provided that the said Board shall have power to set apart, if they shall see fit, out of the rents, profits, and annual income, such part as they shall consider advisable, either as an addition to the capital fund, which shall then be invested in manner hereinafter mentioned, and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
 
 <a id="DLM14390"></a>
 
@@ -127,7 +135,7 @@ There shall be vested in the Board the whole control and management of the Wanga
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 15 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -138,3 +146,17 @@ There shall be vested in the Board the whole control and management of the Wanga
 #### 16 Inspection
 
 The said High School shall be subject to inspection by an Inspector appointed by the Minister of Education.
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Wanganui High School Act 1878 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713)
