@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 1 October 1998
 
@@ -232,7 +232,7 @@ The Tribunal found that the expectation of being provided with schools and hospi
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Ngāi Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by the [Ngāi Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+- Section 1(2): Ngāi Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) of the Ngāi Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
 
 </details>
 
@@ -507,7 +507,7 @@ In this Act, unless the context otherwise requires,—
 
 **Māwhera Incorporation** means the Proprietors of Māwhera constituted as a Māori incorporation pursuant to and subject to Part 4 of the Maori Affairs Amendment Act 1967 by [clause 3(1)](../../../secondary-legislation/pco-drafted/1976/127-mawhera-incorporation-order-1976.md#DLM49172) of the Māwhera Incorporation Order 1976 and continued pursuant to [section 357](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293015) of Te Ture Whenua Maori Act 1993
 
-**memorials** means resumptive memorials imposed on land under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630)
+**memorials** means resumptive memorials imposed on land under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674), or the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630)
 
 **Minister**,—
 
@@ -699,6 +699,7 @@ to which any redress is provided, or any property is transferred, pursuant to th
 - Section 8 **Crown body**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **District Land Registrar**: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 8 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 8 **memorials**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 8 **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **Registrar**: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
@@ -1257,7 +1258,7 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 - (c) the land in the Ngāi Tahu claim area in respect of which the registered proprietor, or the person entitled to be the registered proprietor, of an estate in fee simple or of a leasehold estate in respect of a lease the unexpired term of which (including rights of renewal or of extensions, whether in the lease or granted separately) is, or could be, for 50 years or longer, was on 21 November 1997 and, on the commencement of this Act, still is—
   - (i) a Crown health enterprise; or
   - (ii) a Crown research institute; or
-  - (iii) an institution established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  - (iii) an institution established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020; or
   - (iv) Landcorp Farming Limited or a company that is wholly-owned by Landcorp Farming Limited; or
   - (v) the New Zealand Fire Service Commission; or
   - (vi) New Zealand Transport Agency:
@@ -1283,6 +1284,7 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 - Section 48(1) **dispose of relevant land** paragraph (a)(iv): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) **Crown body** paragraph (a): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 48(1) **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 48(1) **relevant land** paragraph (c)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 48(1) **relevant land** paragraph (c)(iv): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) **relevant land** paragraph (c)(vi): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -1304,7 +1306,7 @@ A Crown body (or a body that was a Crown body on 21 November 1997 or, if later, 
 - (a) another Crown body; or
 - (b) Te Rūnanga o Ngāi Tahu or another person to give effect to the deed of settlement; or
 - (c) a person who is entitled to receive an offer made pursuant to:
-  - (i) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  - (i) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020; or
   - (ii) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or [section 24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990; or
   - (iii) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 or that section as applied by any other Act; or
 - (d) the existing tenant of a house on relevant land that is—
@@ -1333,6 +1335,7 @@ A Crown body (or a body that was a Crown body on 21 November 1997 or, if later, 
 
 <details><summary>Amendment history</summary>
 
+- Section 50(c)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 50(j): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -1379,9 +1382,15 @@ A notice given pursuant to [section 52](#DLM429755) must—
 
 The giving of a notice pursuant to [section 52](#DLM429755) does not, of itself, mean that an obligation has arisen pursuant to—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020; or
 - (b) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or [section 24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 or that section as applied by any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM429758"></a>
 
@@ -4530,7 +4539,7 @@ Except as provided in [sections 315 to 318](#DLM430235), nothing in this Act or 
 
 #### 321 Purpose of this Part
 
-The purpose of this Part is to provide for the legislative matters contemplated by [section 13](#DLM430245) (specific sites) of the deed of settlement.
+The purpose of this Part is to provide for the legislative matters contemplated by section 13 (specific sites) of the deed of settlement.
 
 <a id="DLM430247"></a>
 
@@ -4738,7 +4747,7 @@ Notwithstanding [section 334](#DLM430285), the Crown Tītī Islands must continu
 
 #### 338 Purpose of this Part
 
-The purpose of this Part is to provide for the legislative matters contemplated by [section 14](#DLM430289) (ancillary claims) of the deed of settlement.
+The purpose of this Part is to provide for the legislative matters contemplated by section 14 (ancillary claims) of the deed of settlement.
 
 <a id="DLM430291"></a>
 
@@ -4746,7 +4755,7 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 
 In this Part, unless the context otherwise requires,—
 
-**ancillary claims** means the claims for which redress is to be provided pursuant to this Part and [section 14](#DLM430289) of the deed of settlement and, for the purposes of [sections 342 to 347](#DLM430315), includes the claim for which redress is to be provided pursuant to [sections 454 to 456](#DLM430655) and clause 15.11 of the deed of settlement
+**ancillary claims** means the claims for which redress is to be provided pursuant to this Part and section 14 of the deed of settlement and, for the purposes of [sections 342 to 347](#DLM430315), includes the claim for which redress is to be provided pursuant to [sections 454 to 456](#DLM430655) and clause 15.11 of the deed of settlement
 
 **ancillary claims trustees** means the trustees for the time being of the Ngāi Tahu ancillary claims trust
 
@@ -6467,10 +6476,16 @@ Nothing in—
 - (a) [sections 8A to 8H](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975; or
 - (b) the amendments made to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) by [Part 4](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223148) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986; or
-- (d) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (d) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990—
 
 applies in relation to any land within the Ngāi Tahu claim area.
+
+<details><summary>Amendment history</summary>
+
+- Section 463(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM430676"></a>
 
@@ -6984,9 +6999,6 @@ Done at Waitangi this Sixth day of February in the year of Our Lord One thousand
   - (d) [form B](../1981/35-public-works-act-1981.md#DLM48622) of Schedule 3.
 - (2) For the purposes of [section 21](#DLM429667), [section 23(1)(b)](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 has effect as if, for subparagraphs (ii) and (iii), the following subparagraph were substituted:
   > - (ii) a statement that the land is to be acquired under section 21 of the Ngāi Tahu Claims Settlement Act 1998; and
-
-  .
-
 - (3) For the purposes of [section 21](#DLM429667), [section 26](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 has effect as if, for subsection (1), the following subsection were substituted:
 
   > (1) After the expiration of the period of 20 working days specified in the notice served under section 23(1)(c) of this Act, the land intended to be taken must be taken in the following manner:
@@ -13899,6 +13911,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
@@ -13919,7 +13933,7 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
-Resource Management Amendment Act 2003 (2003 No 23): [sections 96](../2003/23-resource-management-amendment-act-2003.md#DLM196399), [105](../2003/23-resource-management-amendment-act-2003.md#DLM197009)
+Resource Management Amendment Act 2003 (2003 No 23): sections 96, [105](../2003/23-resource-management-amendment-act-2003.md#DLM197009)
 
 Cadastral Survey Act 2002 (2002 No 12): [section 69(1)](../2002/12-cadastral-survey-act-2002.md#DLM142639)
 
