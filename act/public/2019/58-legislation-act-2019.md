@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 28 October 2019
 
@@ -1287,11 +1287,17 @@ In this section and [sections 74 to 76](#LMS260122),—
 **relevant central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 
 - (a) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, including any departmental agency that, under [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, is part of that department:
-- (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board of trustees and a tertiary education institution):
+- (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
 - (c) the Reserve Bank of New Zealand:
 - (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by regulations made under this Act (if any).
 
 2012 No 119 [s 36C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77 **relevant central government entity** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Official versions and related matters
 
@@ -3142,9 +3148,8 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 | Customs and Excise Act 2018 | [cl 20](../2018/4-customs-and-excise-act-2018.md#DLM7040039) of Schedule 3 |  |
 | Customs and Excise Act 2018 | [cl 21](../2018/4-customs-and-excise-act-2018.md#DLM7040040) of Schedule 3 |  |
 | Customs and Excise Act 2018 | [cl 23](../2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3 | Only if the order increases a rate of duty |
-| Education Act 1989 | [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
-| Education Act 1989 | [159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
-| Education Act 1989 | [501(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |  |
+| Education and Training Act 2020 | [10(2)](../2020/38-education-and-training-act-2020.md#LMS171311) |  |
+| Education and Training Act 2020 | [382(1)](../2020/38-education-and-training-act-2020.md#LMS253774) |  |
 | Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |  |
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
@@ -3177,7 +3182,9 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 1: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
 
@@ -3209,5 +3216,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
