@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 20 December 1994
 
@@ -792,7 +792,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **status ruling** means a ruling made under [section 91GA](#DLM354159)
 
-**student allowance** means an allowance paid under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**student allowance** means an allowance paid under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **tax**—
 
@@ -1366,6 +1366,7 @@ under the tax law
 - Section 3(1) **START tax type** paragraph (ac): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **status ruling**: inserted, on 20 May 1999 (applying on or after 20 May 1999), by [section 62(1)(g)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **student allowance**: inserted, on 21 December 2004, by [section 88(9)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 3(1) **tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(60)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax** paragraph (a)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **tax** paragraph (a)(iii)(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -6831,8 +6832,8 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
   - (ii) whose annual gross income for the tax year for which they last filed a return of income is more than $2,000,000:
 - (j) a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 - (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 38B(2)](../2007/97-income-tax-act-2007.md#LMS179105), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
-- (kb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
-- (kc) a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (kb) a board that is constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
+- (kc) a tertiary education institution that is established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (kd) a tertiary education subsidiary that derives exempt income under [section CW 55BA](../2007/97-income-tax-act-2007.md#DLM1777033) of the Income Tax Act 2007:
 - (l) a person to whom [section DV 8](../2007/97-income-tax-act-2007.md#DLM1514157) of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
@@ -6859,7 +6860,9 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 32E(2)(k): amended, on 18 March 2019, by [section 30](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55353) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 32E(2)(k): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 29 March 2018, by [section 293(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)(kb): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)(kc): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)(kd): inserted (with effect on 1 July 2008), on 29 March 2018, by [section 293(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(3): amended, on 2 June 2016, by [section 103](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516151) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
@@ -26698,6 +26701,21 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS389235"></a>
+
+#### 34A Department of Internal Affairs: offshore betting charges
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating information to a person who is an employee of the Department of Internal Affairs that—
+
+- (a) the person is authorised by the department to receive; and
+- (b) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to offshore betting charges payable under [subpart 1](../2020/28-racing-industry-act-2020.md#LMS292224) of Part 5 of the Racing Industry Act 2020 and liable for GST.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 34A: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
+
 <a id="LMS185652"></a>
 
 #### 35 NZ Film Commission: government screen production payments
@@ -28270,6 +28288,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 3](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342591)
 
