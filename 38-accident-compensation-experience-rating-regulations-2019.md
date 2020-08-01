@@ -10,9 +10,9 @@ gazetted: "2019-02-28"
 
 # Accident Compensation (Experience Rating) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -1307,7 +1307,7 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 | 801 | Primary and secondary education |  | 84210 |  | Primary education |
 |  |  | 84220 |  | Secondary education |  |
 |  |  |  | 84230 |  | Combined primary and secondary education |
-|  |  |  | 84240 |  | Special-school education |
+|  |  |  | 84240 |  | Specialist school education |
 | 811 | Tertiary education |  | 84310 |  | Higher education (undergraduate and postgraduate courses) |
 |  |  |  | 84320 |  | Technical and vocational education and training |
 | 821 | Community and arts education |  | 84400 |  | Adult, community, and other education (not elsewhere classified) |
@@ -1409,6 +1409,12 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 |  |  |  | 96291 |  | Community-based, multi-functional activities (not elsewhere classified) |
 |  |  |  | 97000 |  | Private households employing staff |
 | 955 | Laundries and dry cleaners |  | 95210 |  | Laundry and dry-cleaning services |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS158441"></a>
 
@@ -1855,7 +1861,7 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 | 801 | Primary and secondary education |  | 84210 |  | Primary education |
 |  |  | 84220 |  | Secondary education |  |
 |  |  |  | 84230 |  | Combined primary and secondary education |
-|  |  |  | 84240 |  | Special-school education |
+|  |  |  | 84240 |  | Specialist school education |
 | 811 | Tertiary education |  | 84310 |  | Higher education (undergraduate and postgraduate courses) |
 |  |  |  | 84320 |  | Technical and vocational education and training |
 | 821 | Community and arts education |  | 84400 |  | Adult, community, and other education (not elsewhere classified) |
@@ -1957,6 +1963,12 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 |  |  |  | 96291 |  | Community-based, multi-functional activities (not elsewhere classified) |
 |  |  |  | 97000 |  | Private households employing staff |
 | 955 | Laundries and dry cleaners |  | 95210 |  | Laundry and dry-cleaning services |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS158443"></a>
 
@@ -2403,7 +2415,7 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 | 801 | Primary and secondary education |  | 84210 |  | Primary education |
 |  |  | 84220 |  | Secondary education |  |
 |  |  |  | 84230 |  | Combined primary and secondary education |
-|  |  |  | 84240 |  | Special-school education |
+|  |  |  | 84240 |  | Specialist school education |
 | 811 | Tertiary education |  | 84310 |  | Higher education (undergraduate and postgraduate courses) |
 |  |  |  | 84320 |  | Technical and vocational education and training |
 | 821 | Community and arts education |  | 84400 |  | Adult, community, and other education (not elsewhere classified) |
@@ -2506,6 +2518,12 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 |  |  |  | 97000 |  | Private households employing staff |
 | 955 | Laundries and dry cleaners |  | 95210 |  | Laundry and dry-cleaning services |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="LMS158445"></a>
 
 ## Schedule 4 Levy risk groups for experience period tax year 1 April 2015 to 31 March 2016
@@ -2539,5 +2557,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Accident Compensation (Experience Rating) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) (LI 2020/24)
