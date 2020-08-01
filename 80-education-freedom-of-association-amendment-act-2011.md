@@ -9,11 +9,25 @@ assent: "2011-09-30"
 
 # Education (Freedom of Association) Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/80/en/2011-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/80/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 30 September 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Freedom of Association) Amendment Act 2011: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,8 +66,6 @@ The purpose of this Act is to uphold students’ rights to freedom of associatio
 [Section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (e) and substituting the following paragraph:
 
 > - (e) at least 1, but not more than 3, persons who must be appointed following an election (conducted in accordance with statutes made by the council) by the students at the institution:
-
-.
 
 <a id="DLM2301310"></a>
 
@@ -150,22 +162,20 @@ The purpose of this Act is to uphold students’ rights to freedom of associatio
 - (a) a student to whom this section applies continues to be a member of the students association until the expiry of his or her current term of enrolment; and
 - (b) the provisions of the constitution of the students association that existed when the student last joined or rejoined the association continue to apply until the expiry of that period.
 
-**Legislative history**
+**Reprints notes**
 
-2009-08-20 Introduction (Bill 75–1)
+### 1 General
 
-2009-09-23 First reading and referral to Education and Science Committee
+This is a reprint of the Education (Freedom of Association) Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-09-24 Reported from Education and Science Committee (Bill 75–2)
+### 2 Legal status
 
-2010-11-10 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-8 December 2010, 16 February, 23 March, 3 August 2011 Committee of the whole House
+### 3 Editorial and format changes
 
-2011-09-07 Reported from committee of the whole House
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2011-09-28 Third reading
+### 4 Amendments incorporated in this reprint
 
-2011-09-30 Royal assent
-
-This Act is administered by the Ministry of Education.
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
