@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -52,7 +52,13 @@ These regulations come into force on 1 March 2006.
 
 #### 3 Purpose of these regulations
 
-The purpose of these regulations is, in accordance with [section 144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to help ensure the safety of students who board at hostels.
+The purpose of these regulations is, in accordance with [section 630](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176265) of the Act, to help ensure the safety of students who board at hostels.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM362032"></a>
 
@@ -60,17 +66,17 @@ The purpose of these regulations is, in accordance with [section 144B](https://g
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **adult** means a person who is at least 18 years old
 
-**authority** means the licensing authority, who is the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [Parts 1 to 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**authority** means the licensing authority, who is the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Act
 
-**Board** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Board** has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **boarder**, in relation to a hostel, means a student accommodated in the hostel
 
-**Chief Review Officer** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, the chief executive of the Education Review Office)
+**Chief Review Officer** has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act (that is, the chief executive of the Education Review Office)
 
 **crime involving dishonesty** has the meaning given to it by [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
@@ -84,7 +90,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether arising or caused within or outside a hostel) that is an actual or potential cause or source of harm; and
 - (b) includes a situation where a person’s behaviour (for example, behaviour resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person’s behaviour) may be an actual or potential cause or source of harm to the person or another person or both
 
-**hostel**, subject to [regulation 5](#DLM362069), has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school (as that term is defined in section 2(1) of the Act))
+**hostel**, subject to [regulation 5](#DLM362069), has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act (that is, a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school (as that term is defined in section 10(1) of the Act))
 
 **licence** means a licence granted or renewed under [regulation 15](#DLM362083)
 
@@ -98,13 +104,24 @@ In these regulations, unless the context otherwise requires,—
 
 **owner**, in relation to a hostel, means the person who is lawfully entitled to occupy, and is operating a hostel at, the hostel’s premises
 
-**parent** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, in relation to any person, a person who is the person’s mother, father, or guardian)
+**parent**, in relation to an individual, means the mother, father, or guardian of the individual
 
 **premises**, in relation to a hostel, means the hostel’s land and buildings
 
 **responsible person**, in relation to a hostel, means a person directly involved in, and primarily responsible for, the boarders’ day-to-day care, comfort, health, and safety
 
 **unlicensed hostel** means a hostel for which no licence has been granted or renewed, or for which every licence granted or renewed has expired or been suspended or cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **authority**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **Board**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **Chief Review Officer**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **hostel**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **parent**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM362069"></a>
 
@@ -817,7 +834,13 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 
 - (a) created and maintained with an appropriate degree of confidentiality; and
 - (b) retained until at least 1 year after the boarder to whom they relate ceases to be accommodated at the hostel or, if the owner is a public office as defined in [section 4](../../../act/public/2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005, until any later time required by that Act; and
-- (c) available at any reasonable time for inspection and copying by persons appointed under [section 144E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act as authorised persons for the purpose of exercising the powers (for example, to enter and inspect hostel premises) in [section 144D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (c) available at any reasonable time for inspection and copying by persons appointed under [section 632](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177709) of the Act as authorised persons for the purpose of exercising the powers (for example, to enter and inspect hostel premises) in [section 631](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177708) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM362438"></a>
 
@@ -1134,6 +1157,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Education (Hostels) Amendment Regulations 2018](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11294) (LI 2018/46)
 
