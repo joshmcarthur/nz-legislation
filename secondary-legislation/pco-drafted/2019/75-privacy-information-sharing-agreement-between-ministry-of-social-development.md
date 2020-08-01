@@ -10,7 +10,9 @@ gazetted: "2019-04-18"
 
 # Privacy (Information Sharing Agreement between Ministry of Social Development and New Zealand Customs Service) Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/75/en/2019-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/75/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 15th day of April 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Social Development.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)—
 
@@ -68,11 +76,17 @@ This order comes into force on 20 May 2019.
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
-**student allowance** means an allowance paid under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**student allowance** means an allowance paid under regulations made under [section 645](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **veteran’s pension** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
 (2) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **student allowance**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS183065"></a>
 
@@ -261,26 +275,24 @@ MSD may use the personal information described in [clause 8](#LMS183073) for 1 o
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS183092"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 20 May 2019, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**) between the Ministry of Social Development (**MSD**) and the New Zealand Customs Service (**NZ Customs**).
-
-Under the agreement, NZ Customs can share with MSD personal information about persons departing from or arriving in New Zealand.
-
-The personal information that can be shared is set out in *[clause 8](#LMS183073)* of the order and includes a person’s full name, date of birth, gender, nationality, and the time, date, and place of the person’s departure from, or arrival in, New Zealand.
-
-MSD will compare the information that it receives from NZ Customs with its own records to identify beneficiaries travelling overseas who, for the whole or part of the period of their travel, are not entitled or eligible to receive a benefit. MSD may then take steps to immediately suspend the payments of benefits to avoid overpayments being made to beneficiaries, which are liable to be repaid on the beneficiaries’ return to New Zealand. However, benefits that are New Zealand superannuation payments, a veteran’s pension, or student allowances may not be suspended without the beneficiary being given at least 10 working days’ prior notice.
-
-The sharing of information between NZ Customs and MSD will enable the accurate and efficient assessment of the entitlement or eligibility of any beneficiary travelling overseas to receive a benefit and the suspension of benefits to reduce the amount of money owed by beneficiaries to the Crown.
-
-The order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 April 2019.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Privacy (Information Sharing Agreement between Ministry of Social Development and New Zealand Customs Service) Order 2019 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
