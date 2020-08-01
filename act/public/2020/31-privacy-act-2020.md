@@ -9,11 +9,19 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-06-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 30 June 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -551,10 +559,13 @@ The information privacy principles are as follows:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
+|  |  |  |  |
 | Information privacy principle 1 |  |  |  |
 | *Purpose of collection of personal information* |  |  |  |
 | (1) | Personal information must not be collected by an agency unless—<br>- (a) the information is collected for a lawful purpose connected with a function or an activity of the agency; and<br>- (b) the collection of the information is necessary for that purpose. |  |  |
 | (2) | If the lawful purpose for which personal information about an individual is collected does not require the collection of an individual’s identifying information, the agency may not require the individual’s identifying information. |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 2 |  |  |  |
 | *Source of personal information* |  |  |  |
@@ -625,8 +636,6 @@ The information privacy principles are as follows:
 | (2) | If an individual concerned is given access to personal information, the individual must be advised that, under IPP 7, the individual may request the correction of that information. |  |  |
 | (3) | This IPP is subject to the provisions of [Part 4](#LMS23421). |  |  |
 |  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
 | Information privacy principle 7 |  |  |  |
 | *Correction of personal information* |  |  |  |
 | (1) | An individual whose personal information is held by an agency is entitled to request the agency to correct the information. |  |  |
@@ -642,10 +651,10 @@ The information privacy principles are as follows:
 | *Accuracy, etc, of personal information to be checked before use or disclosure* |  |  |  |
 | An agency that holds personal information must not use or disclose that information without taking any steps that are, in the circumstances, reasonable to ensure that the information is accurate, up to date, complete, relevant, and not misleading. |  |  |  |
 |  |  |  |  |
+|  |  |  |  |
 | Information privacy principle 9 |  |  |  |
 | *Agency not to keep personal information for longer than necessary* |  |  |  |
 | An agency that holds personal information must not keep that information for longer than is required for the purposes for which the information may lawfully be used. |  |  |  |
-|  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 10 |  |  |  |
 | *Limits on use of personal information* |  |  |  |
@@ -701,8 +710,6 @@ The information privacy principles are as follows:
 | (3) | In this IPP,— |  |  |
 |  | **prescribed binding scheme** means a binding scheme specified in regulations made under [section 213](#LMS151131) |  |  |
 |  | **prescribed country** means a country specified in regulations made under [section 214](#LMS138198). |  |  |
-|  |  |  |  |
-|  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 13 |  |  |  |
 | *Unique identifiers* |  |  |  |
@@ -4561,7 +4568,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572) and [181](../2004/50-corrections-act-2004.md#DLM296574) |
 | [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) | [Sections 306 to 310](../2018/4-customs-and-excise-act-2018.md#DLM7039692) |
-| [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | [Sections 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [235F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [360](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| [Education and Training Act 2020](38-education-and-training-act-2020.md#LMS170674) | [clause 9](38-education-and-training-act-2020.md#LMS171859) of Schedule 3 and [clauses 7](38-education-and-training-act-2020.md#LMS276105), [8](38-education-and-training-act-2020.md#LMS276106), and [9](38-education-and-training-act-2020.md#LMS276108) of Schedule 9 |
 | [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) | [Sections 263A](../1993/87-electoral-act-1993.md#DLM310476) and [263B](../1993/87-electoral-act-1993.md#DLM310479) |
 | [Electronic Identity Verification Act 2012](../2012/123-electronic-identity-verification-act-2012.md#DLM1777800) | [Section 39](../2012/123-electronic-identity-verification-act-2012.md#DLM1798206) |
 | [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
@@ -4570,6 +4577,13 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 |  |  |
 | [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
 | [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) | [Clauses 41](../1994/166-tax-administration-act-1994.md#LMS185669), [42](../1994/166-tax-administration-act-1994.md#LMS185676), [43](../1994/166-tax-administration-act-1994.md#LMS185685), and [45](../1994/166-tax-administration-act-1994.md#LMS185703) of Schedule 7 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Education Act 1989: repealed, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 5 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS23760"></a>
 
@@ -4810,46 +4824,7 @@ After [section 310(5)](../2018/4-customs-and-excise-act-2018.md#DLM7039718), ins
 
 #### Education Act 1989 (1989 No 80)
 
-In [section 226A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), delete “, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993),”.
-
-Replace [section 226A(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
-
-> (9) On or after 1 December 2020, no information may be supplied under this section except under—
->
-> - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
-> - (b) an information matching agreement entered into under subpart 4 of Part 7 of the Privacy Act 2020; or
-> - (c) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
->
-> (10) In respect of any information matching agreement referred to in subsection (9), section 182 of the Privacy Act 2020 applies as if subsection (1) of that section also required the Commissioner, before seeking a report on any of the matters in section 182(2)(a), (d), and (e) from a tertiary institution, to seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 2018.
-
-In [section 235F(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), delete “in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993),”.
-
-Replace [section 235F(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
-
-> (9) On or after 1 December 2020, no information may be supplied under this section except under—
->
-> - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
-> - (b) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
->
-> (10) In respect of any information matching agreement referred to in subsection (9), section 182 of the Privacy Act 2020 applies as if subsection (1) of that section also required the Commissioner, before seeking a report on any of the matters in section 182(2)(a), (d), and (e) from a private training establishment, to seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 2018.
-
-After [section 307D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
-
-> (1A) On or after 1 December 2020, no information may be supplied under this section except under—
->
-> - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
-> - (b) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
-
-In [section 360(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “Privacy Act 1993” with “Privacy Act 2020”.
-
-In [section 360(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “Privacy Act 1993” with “Privacy Act 2020”.
-
-After [section 360(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
-
-> (3A) On or after 1 December 2020, no information may be exchanged under this section except under—
->
-> - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
-> - (b) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+*\[Repealed\]*
 
 <a id="LMS23773"></a>
 
@@ -5014,6 +4989,12 @@ In Schedule 7, after [clause 45(5)](../1994/166-tax-administration-act-1994.md#L
 >
 > - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
 > - (b) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Education Act 1989: repealed, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS23790"></a>
 
@@ -5401,15 +5382,7 @@ In [section 31A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### Education Act 1989 (1989 No 80)
 
-In [section 18AA(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “Privacy Act 1993” with “Privacy Act 2020”.
-
-Replace [section 226A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
-
-> (8) Information supplied by an institution under subsection (7) must be in a form previously agreed between the institution and the chief executive under the Privacy Act 2020 (or, where they are unable to agree, in a form settled by the Privacy Commissioner), and may include coded information.
-
-Replace [section 235F(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
-
-> (8) Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the Privacy Act 2020 (or, where they are unable to agree, in a form settled by the Privacy Commissioner), and may include coded information.
+*\[Repealed\]*
 
 <a id="LMS23834"></a>
 
@@ -6460,6 +6433,12 @@ In [section 25(a)(iii)](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM
 
 In [section 17(4)](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302066), replace “section 66 of the Privacy Act 1993” with “section 69 of the Privacy Act 2020”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="LMS23986"></a>
 
 ### Part 2 Amendments to legislative instruments
@@ -6656,20 +6635,20 @@ In [regulation 281(a)](../../../secondary-legislation/pco-drafted/2018/202-socia
 
 In [regulation 5(2)](../../../secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md#DLM4131824), replace “Privacy Act 1993” with “Privacy Act 2020” in each place.
 
-**Legislative history**
+**Reprints notes**
 
-2018-03-20 Introduction (Bill 34–1)
+### 1 General
 
-2018-04-11 First reading and referral to Justice Committee
+This is a reprint of the Privacy Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-03-13 Reported from Justice Committee (Bill 34–2)
+### 2 Legal status
 
-2019-08-07 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-03 Committee of the whole House (Bill 34–3)
+### 3 Editorial and format changes
 
-2020-06-24 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-06-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Education and Training Act 2020 (2020 No 38): [section 668](38-education-and-training-act-2020.md#LMS367713)
