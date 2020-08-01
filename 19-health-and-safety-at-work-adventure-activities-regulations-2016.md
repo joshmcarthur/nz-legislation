@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Adventure Activities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214) and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214) and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with [section 217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) of that Act.
@@ -145,11 +153,18 @@ These regulations come into force on 4 April 2016.
 
 **passenger ropeway** has the same meaning as in [Schedule 1](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284822) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999
 
-**registered school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**registered school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**tertiary education provider** has the same meaning as in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**tertiary education provider** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 SR 2011/367 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(6) **registered school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4(6) **tertiary education provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Transitional, savings, and related provisions
 
@@ -603,45 +618,24 @@ Snow activities (if done outdoors and outside a patrolled ski area) such as the 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6725777"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, revoke and replace the [Health and Safety in Employment (Adventure Activities) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) (the **2011 regulations**) with regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-The primary effect of these regulations is to make it an offence for an adventure activity operator to provide or offer to provide an adventure activity to a participant unless the operator is registered to provide the activity or holds an exemption granted under the Act from the requirement to be registered (*see [regulation 8](#DLM6725631)*).
-
-*Part 1* (*[regulations 3 to 5](#DLM6725685)*) contains preliminary provisions that define key terms used in the regulations, including the terms adventure activity operator, provide, and adventure activity (including stating what is and is not an adventure activity). *[Schedule 2](#DLM6725616)* lists examples of adventure activities.
-
-*Part 2* (*[regulations 6 to 20](#DLM6725629)*) regulates the provision of adventure activities.
-
-*[Regulations 6](#DLM6725629) and [7](#DLM6725626)* set out the process for becoming registered as an adventure activity operator. The process includes the requirement that the operator obtain and pass a safety audit from a recognised safety auditor. An operator is audited for compliance with the 1 or more safety audit standards that apply to the activities provided by the operator. An audit may allow the operator to be registered for up to 3 years before another audit is required.
-
-*[Regulation 8](#DLM6725631)* makes it an offence for an adventure activity operator to provide or offer to provide an adventure activity to a participant unless the operator is registered to provide the activity or holds an exemption from the requirement to be registered granted by WorkSafe New Zealand (**WorkSafe**) under [section 220](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544175) of the Act.
-
-*[Regulations 9 to 12](#DLM6725612)* set out the requirements for becoming recognised as a safety auditor by WorkSafe. A safety auditor's functions include providing safety audits to adventure activity operators, monitoring compliance with the conditions of safety audit certificates, and providing the Registrar of adventure activities with views on certain matters.
-
-*[Regulations 13 to 18](#DLM6725606)* provide that WorkSafe may recognise a person or an organisation as the Registrar of adventure activities and specify the functions and powers of the Registrar, which include keeping and maintaining a register of adventure activity operators and suspending or cancelling the registration of operators in appropriate situations.
-
-*[Regulation 19](#DLM6725610)* imposes a duty on WorkSafe to develop and publish safety audit standards that specify standards or requirements that an adventure activity operator must comply with when providing adventure activities. Different safety audit standards may apply to different types of activities.
-
-*[Regulation 20](#DLM6725697)* revokes the 2011 regulations.
-
-*[Schedule 1](#DLM6725623)* contains transitional, savings, and related provisions arising from the replacement of the 2011 regulations by these regulations and, among other things, has the effect of continuing the registration of adventure activity operators and the recognition of safety auditors and the Registrar of adventure activities under the 2011 regulations as if they were registered or recognised under these regulations.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 21 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (Adventure Activities) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
