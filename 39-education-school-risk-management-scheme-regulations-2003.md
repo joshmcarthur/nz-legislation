@@ -10,9 +10,9 @@ gazetted: "2003-03-13"
 
 # Education (School Risk Management Scheme) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/39/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/39/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [sections 78D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [78F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 78D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [78F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,23 +52,33 @@ These regulations come into force on the 28th day after the date of their notifi
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **administrator** means the person for the time being appointed by the Crown (acting by and through the Minister) to administer claims made under a scheme
 
 **claim** means a claim for indemnity under the scheme
 
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Act
 
-**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Act
 
-**participating school Board** has the meaning given to it in [section 78D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**participating school Board** has the same meaning as participating board in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **property** means tangible personal property, including money
 
-**scheme** means a school risk management scheme as that term is defined in [section 78D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**scheme** means a school risk management scheme as defined in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **Secretary** means the chief executive of the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **Minister**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **Ministry**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **participating school Board**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **scheme**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Form in which indemnity under scheme must be given
 
@@ -108,12 +118,19 @@ In these regulations, unless the context otherwise requires,—
 
 (3) The Crown (acting by and through the Minister) may also terminate the deed establishing the scheme (or a variation or replacement of it) by a further deed, but only if—
 
-- (a) the Minister, on giving reasonable notice to all participating school boards, exercises his or her power, under [section 78D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to discontinue the scheme and direct the Secretary to wind it up; and
+- (a) the Minister, on giving reasonable notice to all participating school boards, exercises his or her power, under [section 576(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172509) of the Act, to discontinue the scheme and direct the Secretary to wind it up; and
 - (b) the termination occurs at the same time as that discontinuation of the scheme.
 
-(4) For the purposes of subclause (3)(a) and of [section 78D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, 2 months' written notice is reasonable notice.
+(4) For the purposes of subclause (3)(a) and of [section 576(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172509) of the Act, 2 months' written notice is reasonable notice.
 
 (5) Written notice under this regulation must be given to each participating school board.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 5(4): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Scope or purposes and terms and conditions of indemnity under scheme
 
@@ -121,11 +138,19 @@ In these regulations, unless the context otherwise requires,—
 
 #### 6 Authorised purpose and terms and conditions of indemnity under scheme
 
-(1) The scheme must be for the purpose stated in [section 78D(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, that is, for the purpose of indemnifying participating school boards against accidental loss of, or damage to, property of the board that occurs during the period for which the scheme has effect.
+(1) The scheme must be for the purpose stated in [section 576(1)(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172509) of the Act, that is, for the purpose of indemnifying participating school boards against accidental loss of, or damage to, property of the board that occurs during the period for which the scheme has effect.
 
-(2) For the purposes of [section 78D(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, an indemnity under the scheme contains terms and conditions authorised by these regulations if the indemnity contains terms and conditions set out in the [Schedule](#DLM184583).
+(2) For the purposes of [section 576(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172509) of the Act, an indemnity under the scheme contains terms and conditions authorised by these regulations if the indemnity contains terms and conditions set out in the [Schedule](#DLM184583).
 
-(3) As contemplated by [section 78D(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the first scheme established by a deed entered into under [regulation 4](#DLM184573) (and every variation or replacement of a deed of that kind) will replace the scheme established under the deed signed by the Minister on 24 December 1999.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 6(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 6(3): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Procedure for lodging claims and their determination
 
@@ -203,8 +228,6 @@ The Crown may deduct costs from money payable under the scheme to a participatin
 
 **claim** means a claim for indemnity under this Deed
 
-**Commissioner** has the meaning given to it by the Education Act 1989
-
 **costs** means the reasonable costs specified in clause 16
 
 **damage** includes destruction
@@ -217,7 +240,7 @@ The Crown may deduct costs from money payable under the scheme to a participatin
 
 **money** means current coins, bank and currency notes, cheques, postal notes, travellers cheques, money orders, current postage stamps, franking machine credits, tickets, vouchers, unrealised credit card vouchers, and other negotiable instruments
 
-**participating school Board** has the meaning given to it in section 78D(1) of the Education Act 1989
+**participating school Board** has the same meaning as **participating board** in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **property** has the meaning set out in clause 3
 
@@ -229,7 +252,7 @@ The Crown may deduct costs from money payable under the scheme to a participatin
 
 **self-ignition** means the actual burning out of any part or parts of electrical machines, installation, or apparatus caused by the electric current
 
-**state school** has the meaning given to it by the Education Act 1989
+**state school** has the meaning given to it by the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **tangible property** includes—
 
@@ -249,6 +272,14 @@ The Crown may deduct costs from money payable under the scheme to a participatin
 - (1.3.5) a **person** includes any individual, company, corporation, firm, partnership, joint venture, association, organisation, trust, state, or agency of a state, in each case whether or not having a separate legal personality:
 - (1.3.6) expressions referring to **writing** shall be construed as including references to words printed, typewritten, painted, engraved, lithographed, or otherwise visibly represented, copied, or reproduced:
 - (1.3.7) references to any statute or regulation (or any provision of any of them) must be read as if the words “or any statutory modification or re-enactment of it or in substitution for it” were added to the reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1.1 **Commissioner**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule clause 1.1 **participating school Board**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule clause 1.1 **state school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM185325"></a>
 
@@ -589,5 +620,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
