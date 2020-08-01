@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 3 June 2004
 
@@ -2543,10 +2543,16 @@ SR 2000/81 r 107
 
 (2) The Crown is not required to provide a prisoner with any of the education referred to in subsection (1)(c) free of charge unless—
 
-- (a) there is an entitlement to receive that education free of charge (whether under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or under another enactment); or
+- (a) there is an entitlement to receive that education free of charge (whether under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) or under another enactment); or
 - (b) the education is—
   - (i) provided to a prisoner with poor literacy skills; and
   - (ii) designed to improve those skills.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Other duties in relation to prisoners
 
@@ -5328,14 +5334,14 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 - (a) [section 217(1)](../2018/32-social-security-act-2018.md#DLM6783577) of the Social Security Act 2018 (under which a benefit is, in general, not payable in respect of any period during which a beneficiary is imprisoned or detained in, or is an escaper from, a prison, pursuant to a sentence of imprisonment):
 - (b) regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018 (which provide for the recovery, including by way of deductions, of debts due to the Crown):
-- (c) [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (which provides for the recovery of debts in respect of the payment to a person of allowances, student loans, or other money to which he or she was not, or is no longer, entitled):
+- (c) [clause 6](../2020/38-education-and-training-act-2020.md#LMS276104) of Schedule 9 of the Education and Training Act 2020 (which provides for the recovery of debts in respect of the payment to a person of allowances, student loans, or other money to which he or she was not, or is no longer, entitled):
 - (d) [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998 (under which a student imprisoned or detained in a prison, pursuant to a sentence of imprisonment is not entitled to receive any payment under those regulations in respect of any period of any such imprisonment):
 - (e) [section 180C](#DLM1275304).
 
 (2) **Requesting department**, in subsection (1) and [sections 180A](#DLM1275302) and [180C](#DLM1275304), means—
 
 - (a) the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), in relation to information requested for the purposes of the operation of a provision of that Act:
-- (b) the department for the time being responsible for the administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, in relation to information requested for the purposes of the operation of [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, or [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998.
+- (b) the department for the time being responsible for the administration of [Schedule 9](../2020/38-education-and-training-act-2020.md#LMS276109) of the Education and Training Act 2020, in relation to information requested for the purposes of [clause 6](../2020/38-education-and-training-act-2020.md#LMS276104) of Schedule 9 of that Act, or [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998.
 
 1954 No 51 s 36F
 
@@ -5344,7 +5350,9 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 - Section 180: replaced, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 180(1)(a): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 180(1)(b): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 180(1)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 180(2)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 180(2)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -5405,7 +5413,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 **adverse action** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
-**allowance** means an allowance established (whether established for the first time or continued) by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**allowance** means an allowance established (whether established for the first time or continued) by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **benefit** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
@@ -5424,6 +5432,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 180C: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) **allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 180C(2) **benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 180C(2) **student loan**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
@@ -7633,6 +7642,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
