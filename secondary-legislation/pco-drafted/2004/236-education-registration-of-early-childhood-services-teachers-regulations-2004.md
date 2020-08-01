@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Education (Registration of Early Childhood Services Teachers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/236/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/236/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 1 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -50,22 +50,17 @@ These regulations come into force on the 28th day after the date of their notifi
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**declared early childhood service** means an early childhood service (as defined in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) that is declared by [regulation 4(1)](#DLM276752) to be an early childhood education and care service for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
-**teaching position** has, for the purposes of the transition plan set out in these regulations, the meaning given to that term by [regulation 6](#DLM276755).
+**declared early childhood service** means an early childhood service (as defined in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act) that is declared by [regulation 4(1)](#DLM276752) to be an early childhood education and care service for the purposes of the Act
 
-(2) Any term used in these regulations that is defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 has the meaning given by that section, unless otherwise indicated.
+**teaching position** has, for the purposes of the transition plan set out in these regulations, the meaning given in [regulation 6](#DLM276755).
+
+(2) In these regulations, unless the context otherwise requires, terms defined in the Act and used, but not defined, in these regulations have the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **chartered care arranger**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **chartered service**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **co-ordinator**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **declared early childhood service**: amended, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **early childhood centre**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **early childhood education and care service**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(1) **person responsible**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Regulation 3(2): added, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Regulation 3: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -73,7 +68,7 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 4 Early childhood services declared early childhood education and care services
 
-(1) Every early childhood service within the meaning of [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (other than an early childhood service that is specified in subclause (2)) is declared to be an early childhood education and care service for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(1) Every early childhood service within the meaning of the Act (other than an early childhood service that is specified in subclause (2)) is declared to be an early childhood education and care service for the purposes of the Act.
 
 (2) The early childhood services to which the declaration in subclause (1) does not apply are—
 
@@ -83,7 +78,8 @@ These regulations come into force on the 28th day after the date of their notifi
 
 <details><summary>Amendment history</summary>
 
-- Clause (2)(a): substituted, on 17 May 2006, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Regulation 4(1): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4(2)(a): substituted, on 17 May 2006, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -91,20 +87,26 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 5 Transition plan in relation to declared early childhood services
 
-These regulations set out a transition plan for bringing under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 declared early childhood services and persons employed in teaching positions at declared early childhood services.
+These regulations set out a transition plan for bringing under [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act declared early childhood services and persons employed in teaching positions at declared early childhood services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM276755"></a>
 
 #### 6 Meaning of person employed in teaching position
 
-For the purposes of these regulations, **teaching position**, as defined in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, is modified to mean,—
+For the purposes of these regulations, **teaching position**, as defined in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act, is modified to mean,—
 
-- (a) in relation to an early childhood education and care centre, and to a licensed hospital-based education and care service, a person responsible (as defined in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) of the Education (Early Childhood Centres) Regulations 1998); and
-- (b) in relation to a licensed home-based education and care service, a co-ordinator (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) of Part 1 of the Schedule to the Education (Home-Based Care) Order 1992).
+- (a) in relation to an early childhood education and care centre, and to a licensed hospital-based education and care service, a person responsible (as defined in [regulation 3](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412506) of the Education (Early Childhood Services) Regulations 2008); and
+- (b) in relation to a licensed home-based education and care service, a person responsible (as defined in [regulation 3](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412506) of the Education (Early Childhood Services) Regulations 2008).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6: substituted, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Regulation 6: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -114,14 +116,14 @@ For the purposes of these regulations, **teaching position**, as defined in [sec
 
 (1) The transition plan is—
 
-- (a) that there be a transition period at the end of which declared early childhood services and persons employed in teaching positions at declared early childhood services must be brought under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (a) that there be a transition period at the end of which declared early childhood services and persons employed in teaching positions at declared early childhood services must be brought under [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act; and
 - (b) that the setting out of the transition plan in these regulations be the means by which notice of the transition period is given to—
   - (i) declared early childhood services; and
   - (ii) persons who, at the beginning of the transition period, are employed in teaching positions at declared early childhood services; and
   - (iii) persons who, in the transition period, become employed in teaching positions at declared early childhood services; and
   - (iv) persons who wish to be employed after the end of the transition period, or to continue to be employed after the end of the transition period, in teaching positions at declared early childhood services; and
-- (c) that, in relation to persons who, at the beginning of the transition period, are not registered as teachers under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) but are employed in teaching positions at declared early childhood services, the transition period gives to those persons a period of time within which to obtain registration as teachers under the Education Act 1989; and
-- (d) that, throughout the transition period, [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 must continue not to apply to declared early childhood services and persons employed in teaching positions at declared early childhood services; and
+- (c) that, in relation to persons who, at the beginning of the transition period, are not registered as teachers under the Act but are employed in teaching positions at declared early childhood services, the transition period gives to those persons a period of time within which to obtain registration as teachers under the Act; and
+- (d) that, throughout the transition period, [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act must continue not to apply to declared early childhood services and persons employed in teaching positions at declared early childhood services; and
 - (e) that the transition period begins with the date of the coming into force of these regulations; and
 - (f) that, subject to subclause (2), the transition period ends with the close of 31 December 2004.
 
@@ -130,18 +132,33 @@ For the purposes of these regulations, **teaching position**, as defined in [sec
 - (a) in relation to the declared early childhood service, at the time at which [regulation 9](#DLM276759) ceases, under regulation 9(2), to apply to that declared early childhood service; and
 - (b) in relation to the person employed in a teaching position at that declared early childhood service, at the time at which [regulation 9](#DLM276759) ceases, under regulation 9(3), to apply to that person.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 7(1)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 7(1)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM276758"></a>
 
 #### 8 Date of application of teacher registration provisions
 
 In relation to a declared early childhood service (other than a declared early childhood service to which [regulation 9](#DLM276759) applies) and to persons employed in teaching positions at a declared early childhood service (other than persons employed in teaching positions at a declared early childhood service to whom regulation 9 applies), these regulations set 1 January 2005 as both—
 
-- (a) the date on which there is brought under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989—
+- (a) the date on which there is brought under [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act—
   - (i) every such early childhood service; and
   - (ii) persons employed in teaching positions at every such early childhood service; and
-- (b) the date from the commencement of which the provisions of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 apply to both—
+- (b) the date from the commencement of which the provisions of [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act apply to both—
   - (i) every such early childhood service; and
   - (ii) persons employed in teaching positions at every such early childhood service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 8(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM276759"></a>
 
@@ -151,7 +168,7 @@ In relation to a declared early childhood service (other than a declared early c
 
 - (a) was appointed to that position, whether before or after the commencement of these regulations, but not later than 31 December 2004; and
 - (b) held, on 4 December 2000, an early childhood teaching qualification that was recognised by the Ministry of Education or the New Zealand Qualifications Authority as equivalent to a Diploma of Teaching; and
-- (c) does not hold, as at the close of 31 December 2004, a qualification recognised by the Teaching Council of Aotearoa New Zealand for the purposes of registration under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (c) does not hold, as at the close of 31 December 2004, a qualification recognised by the Teaching Council of Aotearoa New Zealand for the purposes of registration under [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act.
 
 (2) The time at which this regulation ceases to apply to a declared early childhood service is the earlier of—
 
@@ -165,6 +182,7 @@ In relation to a declared early childhood service (other than a declared early c
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 9(1)(c): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -175,14 +193,21 @@ In relation to a declared early childhood service (other than a declared early c
 
 (1) In relation to a declared early childhood service to which [regulation 9](#DLM276759) applies, and to persons employed in teaching positions at any such declared early childhood service to whom regulation 9 applies, these regulations set the date specified in subclause (2) as both—
 
-- (a) the date on which there is brought under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989—
+- (a) the date on which there is brought under [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act—
   - (i) that declared early childhood service; and
   - (ii) those persons employed in teaching positions at that declared early childhood service; and
-- (b) the date from the commencement of which the provisions of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 apply to both—
+- (b) the date from the commencement of which the provisions of [Schedule 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261224) of the Act apply to both—
   - (i) that declared early childhood service; and
   - (ii) those persons employed in teaching positions at that declared early childhood service.
 
 (2) The date specified for the purposes of subclause (1), in relation to a declared early childhood service to which [regulation 9](#DLM276759) applies, and to persons employed in teaching positions at any such declared early childhood service to whom regulation 9 applies, is the day immediately following the time at which regulation 9 ceases to apply to that declared early childhood service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 10(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -206,6 +231,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
-Education Amendment Act 2006 (2006 No 19): [sections 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md), [60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
+Education Amendment Act 2006 (2006 No 19): [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
