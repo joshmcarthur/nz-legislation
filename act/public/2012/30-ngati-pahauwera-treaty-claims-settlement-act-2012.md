@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Pāhauwera Treaty Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 5 April 2012
 
@@ -553,9 +553,15 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3562650"></a>
 
@@ -590,7 +596,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 - (a) prescribe or restrict the period during which—
   - (i) the Ngāti Pāhauwera Development Trust and the Ngāti Pāhauwera Tiaki Trust may exist in law; or
   - (ii) the trustees of the Ngāti Pāhauwera Development Trust and the trustees of the Ngāti Pāhauwera Tiaki Trust, in their capacity as trustees, may hold or deal with property (including income derived from property); or
-- (b) apply to a settlement document if the application of that rule or the provisions of that [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+- (b) apply to a settlement document if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
 (2) However, if the Ngāti Pāhauwera Development Trust or the Ngāti Pāhauwera Tiaki Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to either trust must be determined under the general law.
 
@@ -1930,7 +1936,13 @@ The RFR landowner may, by notice to the trustees of the Ngāti Pāhauwera Develo
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3562849"></a>
 
@@ -2163,10 +2175,6 @@ Schedule 4 applies to notices given under this subpart by or to—
 
 (3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove a memorial recorded under [section 118](#DLM3562867) from any computer register identified in the certificate.
 
-<a id="DLM3562870"></a>
-
-### Subpart
-
 ### General provisions
 
 <a id="DLM3562872"></a>
@@ -2380,7 +2388,7 @@ For the purposes of [section 12(1)(a)](#DLM3562637), the hapū of Ngāti Pāhauw
 
 | **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
-| Ngākōauau (Area B) | Hawke's Bay Land District: Wairoa District.<br>300.8000 hectares, more or less, being Section 2 SO 431384. All Computer Freehold Register HBL2/561, Balance Computer Freehold Registers HBL3/257 and HBL1/942 and Part Transfer 313229.3. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve.<br>Subject to an unregistered beehive permit to G L Janson with a concession number ECHB–20754–OTH.<br>Subject to savings and excluding all minerals within the meaning of the [Land Act 1924](../1987/65-conservation-act-1987.md#DLM103609) on or under the land and reserving to Her Majesty the Queen and all persons lawfully entitled to work those minerals a right of ingress, egress, and regress over the land (affects former Lot 1 DP 19152). |
+| Ngākōauau (Area B) | Hawke's Bay Land District: Wairoa District.<br>300.8000 hectares, more or less, being Section 2 SO 431384. All Computer Freehold Register HBL2/561, Balance Computer Freehold Registers HBL3/257 and HBL1/942 and Part Transfer 313229.3. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve.<br>Subject to an unregistered beehive permit to G L Janson with a concession number ECHB–20754–OTH.<br>Subject to savings and excluding all minerals within the meaning of the Land Act 1924 on or under the land and reserving to Her Majesty the Queen and all persons lawfully entitled to work those minerals a right of ingress, egress, and regress over the land (affects former Lot 1 DP 19152). |
 | Mangawhārangi | Hawke's Bay Land District: Wairoa District.<br>60.0600 hectares, more or less, being Section 2 SO 430226. Part GN570972.1. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve. |
 | Tānga Kākāriki | Hawke's Bay Land District: Wairoa District.<br>108.6400 hectares, more or less, being Section 53 Block VII Mohaka Survey District. Part GN392786.1. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve.<br>Subject to a right to convey water created by 525840.7 and contained in register M4/428. |
 | Pūtere | Gisborne Land District: Wairoa District.<br>47.7529 hectares, more or less, being Section 5 Block XXIV Waiau Survey District. All *Gazette* 1927 page 3537. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve. |
@@ -2447,6 +2455,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
