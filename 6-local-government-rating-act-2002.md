@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 30 March 2002
 
@@ -649,7 +649,7 @@ A report complies with this section if—
   - (i) in assessing rates for sewage disposal under [section 9](#DLM132209) in relation to the land referred to in [clause 6(a) or (b)](#DLM1733711) of Part 1 of Schedule 1; and
   - (ii) in remitting those rates; and
 - (c) in preparing the report, the Minister has consulted—
-  - (i) the Minister responsible for the administration of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (i) the Minister responsible for the administration of [Part 6](../2020/38-education-and-training-act-2020.md#LMS172574) of the Education and Training Act 2020; and
   - (ii) New Zealand Local Government Association Incorporated; and
   - (iii) any other organisations that the Minister considers have a particular interest in the review; and
 - (d) the report is presented to Parliament by the Minister.
@@ -657,7 +657,7 @@ A report complies with this section if—
 <details><summary>Amendment history</summary>
 
 - Section 26(b): amended, on 22 October 2003, by [section 4(1)](../2003/83-local-government-rating-amendment-act-2003.md#DLM217666) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
-- Section 26(c)(i): amended, on 22 October 2003, by [section 4(2)](../2003/83-local-government-rating-amendment-act-2003.md#DLM217666) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 26(c)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -3449,22 +3449,19 @@ Land owned or used by, and for the purposes of,—
 
 #### 6
 
-Land owned or used by, and for the purposes of,—
+Land owned or used by, and for the purposes of, any of the following as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
 
-- (a) a special school established under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964:
-- (b) an educational establishment defined as—
-  - (i) a state school under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-  - (ii) an integrated school under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975:
-  - (iii) a special institution under [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-  - (iv) an early childhood education and care centre under [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any early childhood centres that operate for profit:
-  - (v) a school under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any registered schools that operate for profit:
-  - (vi) *\[Repealed\]*
-- (c) an institution under [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (a) a State school:
+- (b) a State integrated school:
+- (c) a specialist school:
+- (d) a special institution:
+- (e) an early childhood education and care centre, except an early childhood education and care centre that operates for profit:
+- (f) a private school, except a registered school that operates for profit:
+- (g) an institution.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 6(b)(iv): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Schedule 1 Part 1 clause 6(b)(vi): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Schedule 1 Part 1 clause 6: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -4788,11 +4785,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49091)
-
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
@@ -4815,8 +4812,6 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 Local Government Act 2002 Amendment Act 2010: [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Local Government (Rating) Amendment Act 2006](../2006/28-local-government-rating-amendment-act-2006.md#DLM373996) (2006 No 28)
-
-Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md#DLM343101)
 
