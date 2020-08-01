@@ -9,9 +9,21 @@ assent: "2007-12-14"
 
 # Education (Tertiary Reforms) Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/106/en/2007-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/106/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 14 December 2007
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Tertiary Reforms) Amendment Act 2007: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,7 +48,7 @@ The purpose of this Act is to—
 - (a) simplify and streamline the processes supporting the operation of the tertiary education system in New Zealand, without affecting the academic freedom and autonomy of institutions preserved and enhanced by the principal Act, by creating a group of instruments that—
   - (i) recognise the differing roles of organisations within the tertiary education sector; and
   - (ii) require organisations to focus on outcomes; and
-- (b) support the purpose described in paragraph [(a)](#DLM1062811) by—
+- (b) support the purpose described in paragraph (a) by—
   - (i) replacing the tertiary education strategy and the statement of tertiary education priorities with a single document called the tertiary education strategy; and
   - (ii) replacing charters and profiles with a single document called a plan; and
 - (c) enable the Tertiary Education Commission to effectively—
@@ -45,7 +57,7 @@ The purpose of this Act is to—
 - (d) enhance the accountability of organisations that receive public funds; and
 - (e) safeguard the Crown's interest in organisations generally; and
 - (f) clarify the role of the New Zealand Qualifications Authority in relation to quality assurance of providers of adult and community education; and
-- (g) make other amendments to the Education Act 1989 that relate to the tertiary education sector.
+- (g) make other amendments to the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) that relate to the tertiary education sector.
 
 <a id="DLM1062812"></a>
 
@@ -55,7 +67,7 @@ The purpose of this Act is to—
 
 #### 4 Principal Act amended
 
-This Part amends the Education Act 1989.
+This Part amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
 2008-01-01
 
@@ -65,15 +77,15 @@ This Part amends the Education Act 1989.
 
 #### 5 Object of provisions relating to tertiary education
 
-Section 159AAA(2) is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
+[Section 159AAA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
 
 <a id="DLM1062815"></a>
 
 #### 6 Interpretation
 
-(1) The definitions of **charter**, **profile**, and **statement of tertiary education priorities** in section 159(1) are repealed.
+(1) The definitions of **charter**, **profile**, and **statement of tertiary education priorities** in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) are repealed.
 
-(2) Section 159(1) is amended by inserting the following definitions in their appropriate alphabetical order:
+(2) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **funding approval** means a decision made by the Commission under section 159YA to fund (in whole or in part) some or all of the tertiary education programmes and activities described in an organisation's proposed plan under section 159P(d)(i) and (ii)
 >
@@ -81,15 +93,13 @@ Section 159AAA(2) is amended by omitting “the service continued by Part 22” 
 >
 > **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
-.
-
-(3) The definition of **tertiary education strategy** in section 159(1) is amended by omitting “approved” and substituting “issued”.
+(3) The definition of **tertiary education strategy** in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “approved” and substituting “issued”.
 
 <a id="DLM1062822"></a>
 
 #### 7 New section 159AA substituted
 
-Section 159AA is repealed and the following section substituted:
+[Section 159AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 159AA Tertiary education strategy
 >
@@ -116,13 +126,13 @@ Section 159AA is repealed and the following section substituted:
 
 #### 8 Importance of tertiary education strategy
 
-Section 159AB is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
+[Section 159AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
 
 <a id="DLM1062825"></a>
 
 #### 9 New section 159AC substituted
 
-Section 159AC is repealed and the following section substituted:
+[Section 159AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 159AC Revocation and replacement or amendment of tertiary education strategy
 >
@@ -141,19 +151,19 @@ Section 159AC is repealed and the following section substituted:
 
 #### 10 Roles within tertiary education sector
 
-Section 159AD(1) is repealed.
+[Section 159AD(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
 <a id="DLM1062828"></a>
 
 #### 11 Ministry may hold and disseminate information
 
-Section 159AE is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
+[Section 159AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the service continued by Part 22” and substituting “Career Services”.
 
 <a id="DLM1062829"></a>
 
 #### 12 New sections 159A and 159ABA substituted
 
-Section 159A is repealed and the following sections are substituted:
+[Section 159A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following sections are substituted:
 
 > #### 159A Purpose of Part
 >
@@ -189,13 +199,13 @@ Section 159A is repealed and the following sections are substituted:
 
 #### 13 Composition of Commission
 
-Section 159D(2) is amended by omitting “(other than a replacement member appointed under clause 11(1) of Schedule 13A)”.
+[Section 159D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “(other than a replacement member appointed under clause 11(1) of Schedule 13A)”.
 
 <a id="DLM1062834"></a>
 
 #### 14 Functions of Commission
 
-(1) Section 159F(1) is amended by repealing paragraph (a) and substituting the following paragraph:
+(1) [Section 159F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) to give effect to the tertiary education strategy by—
 >   - (i) prescribing and publishing guidance on the content of, and processes associated with seeking funding approval for, proposed plans; and
@@ -207,36 +217,28 @@ Section 159D(2) is amended by omitting “(other than a replacement member appoi
 >   - (vii) prescribing what plan summaries must contain for the purposes of public inspection; and
 >   - (viii) building the capability of organisations; and
 
-.
-
-(2) Section 159F(1)(b) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
+(2) [Section 159F(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
 
 > - (i) the tertiary education strategy; and
 > - (ii) the activities and performance of the tertiary education sector generally; and
 
-.
-
-(3) Section 159F(1) is amended by inserting the following paragraphs after paragraph (b):
+(3) [Section 159F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following paragraphs after paragraph (b):
 
 > - (ba) to develop details of how to implement funding mechanisms; and
 > - (bb) to implement funding mechanisms; and.
 
-.
-
-(4) Section 159F(1) is amended by repealing paragraph (d) and substituting the following paragraphs:
+(4) [Section 159F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (d) and substituting the following paragraphs:
 
 > - (d) to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
 > - (da) to undertake any functions that the Minister directs the Commission to undertake under section 159J; and
 
-.
-
-(5) Section 159F(1)(e) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
+(5) [Section 159F(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
 
 <a id="DLM1062835"></a>
 
 #### 15 Delegation of functions or powers of Minister
 
-Section 159I is amended by repealing subsection (1) and substituting the following subsection:
+[Section 159I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (1) and substituting the following subsection:
 
 > (1) The Minister may, either generally or specifically, delegate to the Commission all or any of the Minister's functions and powers under this Act (other than those referred to in section 159L) or any other Act, including functions or powers delegated to the Minister under this Act or any other Act.
 
@@ -244,17 +246,17 @@ Section 159I is amended by repealing subsection (1) and substituting the followi
 
 #### 16 Minister may direct Commission
 
-(1) Section 159J is amended by inserting the following subsection after subsection (3):
+(1) [Section 159J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (3):
 
 > (3A) The Minister may, in accordance with section 112 of the Crown Entities Act 2004, direct the Commission to undertake additional functions that are consistent with the Commission's objectives.
 
-(2) Section 159J(4) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
+(2) [Section 159J(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
 
 <a id="DLM1062837"></a>
 
 #### 17 New section 159KBA inserted
 
-The following section is inserted after section 159KB:
+The following section is inserted after [section 159KB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 159KBA Monitoring and reporting function of chief executive in relation to institutions
 >
@@ -267,19 +269,19 @@ The following section is inserted after section 159KB:
 
 #### 18 Statement of intent
 
-Section 159KE(1)(a)(i) is amended by omitting “statement of tertiary education priorities” and substituting “tertiary education strategy”.
+[Section 159KE(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “statement of tertiary education priorities” and substituting “tertiary education strategy”.
 
 <a id="DLM1062840"></a>
 
 #### 19 Annual report
 
-Section 159KF(1) is amended by omitting “implementing” and substituting “giving effect to”.
+[Section 159KF(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “implementing” and substituting “giving effect to”.
 
 <a id="DLM1062841"></a>
 
 #### 20 New headings and sections 159L to 159YO substituted
 
-Sections 159L to 159Z and the headings above sections 159L and 159W are repealed and the following headings and sections substituted:
+[Sections 159L to 159Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the headings above sections 159L and 159W are repealed and the following headings and sections substituted:
 
 > ### Funding mechanisms
 >
@@ -675,7 +677,7 @@ Sections 159L to 159Z and the headings above sections 159L and 159W are repealed
 
 #### 21 New heading and sections 159ZC to 159ZH substituted
 
-Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the following heading and sections substituted:
+[Sections 159ZA to 159ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the heading above section 159ZA are repealed and the following heading and sections substituted:
 
 > ### Funding under this Part other than via plans
 >
@@ -773,7 +775,7 @@ Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the
 
 #### 22 Functions of councils
 
-(1) Section 180(1) is amended by repealing paragraphs (b) to (e) and substituting the following paragraphs:
+(1) [Section 180(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraphs (b) to (e) and substituting the following paragraphs:
 
 > - (b) to prepare and submit a proposed plan if the institution is seeking funding under a funding mechanism that provides for funding via plans:
 > - (c) if the institution has a plan,—
@@ -782,33 +784,33 @@ Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the
 > - (d) to determine, subject to the State Sector Act 1988, the policies of the institution in relation to the management of its affairs:
 > - (e) to undertake planning relating to the institution's long-term strategic direction.
 
-(2) Section 180 is amended by repealing subsection (2).
+(2) [Section 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (2).
 
 <a id="DLM1062891"></a>
 
 #### 23 Section 191A and heading above section 191A repealed
 
-Section 191A and the heading above section 191A are repealed.
+[Section 191A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the heading above section 191A are repealed.
 
 <a id="DLM1062892"></a>
 
 #### 24 Powers of institutions
 
-Section 192(5)(b) is amended by omitting “5 years” and substituting “15 years”.
+[Section 192(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “5 years” and substituting “15 years”.
 
 <a id="DLM1062893"></a>
 
 #### 25 Institutions to provide information if required
 
-(1) Section 195B(1) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
+(1) [Section 195B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
 
-(2) Section 195B(2) is amended by omitting “Secretary” in each place where it appears and substituting in each case “chief executive of the Commission”.
+(2) [Section 195B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Secretary” in each place where it appears and substituting in each case “chief executive of the Commission”.
 
-(3) Section 195B(3) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
+(3) [Section 195B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
 
-(4) Section 195B(4) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
+(4) [Section 195B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “Secretary” and substituting “chief executive of the Commission”.
 
-(5) Section 195B is amended by adding the following subsection:
+(5) [Section 195B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection:
 
 > (5) In this section, **Commission** means the Tertiary Education Commission established under section 159C.
 
@@ -816,7 +818,7 @@ Section 192(5)(b) is amended by omitting “5 years” and substituting “15 ye
 
 #### 26 New section 195DA inserted
 
-The following section is inserted after section 195D:
+The following section is inserted after [section 195D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 
 > #### 195DA Protection of commissioners
 >
@@ -829,31 +831,29 @@ The following section is inserted after section 195D:
 
 #### 27 Powers and functions of commissioner
 
-Section 195E(1) is amended by omitting “the institution's charter” and substituting “, in the case of an institution that has a plan, that plan”.
+[Section 195E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “the institution's charter” and substituting “, in the case of an institution that has a plan, that plan”.
 
 <a id="DLM1062898"></a>
 
 #### 28 How institutions may use income and capital
 
-Section 201A(1) is amended by repealing paragraph (a) and substituting the following paragraph:
+[Section 201A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) apply its income and capital in doing whatever the council thinks will—
 >   - (i) enable the institution to carry out the functions characteristic of an institution of the class to which the institution belongs; and
 >   - (ii) in the case of an institution that has a plan, enable the institution to achieve the outcomes set out in that plan; and
 
-.
-
 <a id="DLM1062899"></a>
 
 #### 29 Transfer of Crown assets and liabilities to institutions
 
-Section 206(2) is amended by omitting “subsection (1) of this section” and substituting “subsection (1)(a) and (b)”.
+[Section 206(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “subsection (1) of this section” and substituting “subsection (1)(a) and (b)”.
 
 <a id="DLM1062900"></a>
 
 #### 30 Annual report
 
-Section 220(2A)(f) is repealed and the following paragraph substituted:
+[Section 220(2A)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following paragraph substituted:
 
 > - (f) in the case of an institution that has a plan, a statement of service performance for that financial year reporting on the performance of the institution as compared with the proposed outcomes described in that plan.
 
@@ -861,7 +861,7 @@ Section 220(2A)(f) is repealed and the following paragraph substituted:
 
 #### 31 Fees for domestic students
 
-Section 227(1A) is amended by—
+[Section 227(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by—
 
 - (a) omitting “section 159ZC” and substituting “section 159YA or 159ZC”; and
 - (b) omitting “section 159ZD(2)” and substituting “section 159YC or 159ZD(2) (whichever is applicable)”.
@@ -870,13 +870,13 @@ Section 227(1A) is amended by—
 
 #### 32 Fees for foreign students
 
-Section 228(2A) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
+[Section 228(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
 
 <a id="DLM1062903"></a>
 
 #### 33 Fees for domestic students must not exceed maximums set in conditions of funding
 
-Section 236C is amended by—
+[Section 236C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by—
 
 - (a) omitting “section 159ZC” and substituting “section 159YA or 159ZC”; and
 - (b) omitting “section 159ZD(2)” and substituting “section 159YC or 159ZD(2) (whichever is applicable)”.
@@ -885,7 +885,7 @@ Section 236C is amended by—
 
 #### 34 Interpretation
 
-The definition of **provider** in section 238D is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
+The definition of **provider** in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “section 159ZC” and substituting “section 159YA or 159ZC”.
 
 <a id="DLM1062905"></a>
 
@@ -895,8 +895,6 @@ The definition of **provider** in section 238D is amended by omitting “section
 
 > - (ea) to establish policies and criteria relating to the quality assurance of providers of adult and community education:
 
-.
-
 (2) Section 253(2) is amended by omitting “or (e)” and substituting “(e), or (ea)”.
 
 (3) Section 253(2) is amended by inserting the following paragraph after paragraph (a):
@@ -904,8 +902,6 @@ The definition of **provider** in section 238D is amended by omitting “section
 > - (ab) in the case of criteria or policies in respect of bodies that are providing adult and community education, consult—
 >   - (i) those bodies; or
 >   - (ii) a body that represents the interests of those bodies; and
-
-.
 
 (4) Section 253(3) is amended by omitting “and (e)” and substituting “(e), and (ea)”.
 
@@ -921,11 +917,11 @@ Section 255 is amended by inserting the following subsection before subsection (
 
 #### 37 Service continued for purposes of Part 22
 
-(1) Section 279 is amended by omitting the heading and substituting the following heading: “**Career Services is service for purposes of this Part**”.
+(1) [Section 279](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting the heading and substituting the following heading: “**Career Services is service for purposes of this Part**”.
 
-(2) Section 279(1) is amended by omitting “by the name for the time being specified under section 301A” and substituting “as Career Services”.
+(2) [Section 279(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “by the name for the time being specified under section 301A” and substituting “as Career Services”.
 
-(3) Section 279 is amended by repealing subsection (6) and substituting the following subsection:
+(3) [Section 279](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (6) and substituting the following subsection:
 
 > (6) The Service is the same body as the Service that existed under this section immediately before the commencement of section 49 of the Education Amendment Act (No 2) 1998.
 
@@ -933,85 +929,85 @@ Section 255 is amended by inserting the following subsection before subsection (
 
 #### 38 Functions of Service
 
-Section 280(1)(a) is amended by omitting “data base” and substituting “database”.
+[Section 280(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “data base” and substituting “database”.
 
 <a id="DLM1062910"></a>
 
 #### 39 Duties of Board
 
-Section 282(a) is amended by omitting “data base” and substituting “database”.
+[Section 282(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “data base” and substituting “database”.
 
 <a id="DLM1062911"></a>
 
 #### 40 Transitional provision: institutions and organisations with approved charters and approved profiles
 
-(1) Subsection [(2)](#DLM1062911) applies to—
+(1) Subsection (2) applies to—
 
-- (a) an institution that, immediately before this Act comes into force, has an approved charter and approved profile under the Education Act 1989; and
-- (b) an organisation (other than an institution) that, immediately before this Act comes into force, has an approved charter and approved profile under the Education Act 1989.
+- (a) an institution that, immediately before this Act comes into force, has an approved charter and approved profile under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (b) an organisation (other than an institution) that, immediately before this Act comes into force, has an approved charter and approved profile under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) On the coming into force of this Act, an institution or organisation to which this subsection applies is to be treated as an institution or organisation that has a plan that has been given funding approval under the Education Act 1989 (as amended by this Act) that takes effect from the date on which this Act comes into force.
+(2) On the coming into force of this Act, an institution or organisation to which this subsection applies is to be treated as an institution or organisation that has a plan that has been given funding approval under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (as amended by this Act) that takes effect from the date on which this Act comes into force.
 
 <a id="DLM1062912"></a>
 
 #### 41 Transitional provision: organisations with approved charters that are exempt from need to have profile
 
-(1) Subsection [(2)](#DLM1062912) applies to an organisation that, immediately before this Act comes into force,—
+(1) Subsection (2) applies to an organisation that, immediately before this Act comes into force,—
 
-- (a) has an approved charter under the Education Act 1989; but
-- (b) is exempt from the need to have a profile under the Education Act 1989.
+- (a) has an approved charter under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); but
+- (b) is exempt from the need to have a profile under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section [20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
+(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by [section 20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
 
 <a id="DLM1062913"></a>
 
 #### 42 Transitional provision: organisations with approved profile and exempt from need to have charter
 
-(1) Subsection [(2)](#DLM1062913) applies to an organisation that, immediately before this Act comes into force,—
+(1) Subsection (2) applies to an organisation that, immediately before this Act comes into force,—
 
-- (a) has an approved profile under the Education Act 1989; but
-- (b) is exempt from the need to have a charter under the Education Act 1989.
+- (a) has an approved profile under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); but
+- (b) is exempt from the need to have a charter under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section [20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
+(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by [section 20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
 
 <a id="DLM1062914"></a>
 
 #### 43 Transitional provision: organisations exempt from need to have profile and charter
 
-(1) Subsection [(2)](#DLM1062914) applies to an organisation that, immediately before this Act comes into force,—
+(1) Subsection (2) applies to an organisation that, immediately before this Act comes into force,—
 
-- (a) is exempt from the need to have a profile under the Education Act 1989; and
-- (b) is exempt from the need to have a charter under the Education Act 1989.
+- (a) is exempt from the need to have a profile under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (b) is exempt from the need to have a charter under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section [20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
+(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by [section 20](#DLM1062841) of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
 
 <a id="DLM1062915"></a>
 
 #### 44 Transitional provision: organisations funded under section 159ZC(3)
 
-(1) Subsection [(2)](#DLM1062915) applies to an organisation that immediately before this Act comes into force is funded under section 159ZC(3) of the Education Act 1989.
+(1) Subsection (2) applies to an organisation that immediately before this Act comes into force is funded under [section 159ZC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has decided to fund under section 159ZC(1) of the Education Act 1989 (as amended by this Act) for the remainder of the funding period to which the section 159ZC(3) funding relates.
+(2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has decided to fund under [section 159ZC(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as amended by this Act) for the remainder of the funding period to which the section 159ZC(3) funding relates.
 
 <a id="DLM1062916"></a>
 
 #### 45 Transitional provision: tertiary education strategy and statement of tertiary education priorities
 
-(1) Subsection [(2)](#DLM1062916) applies to the tertiary education strategy and the statement of tertiary education priorities in existence immediately before this Act comes into force.
+(1) Subsection (2) applies to the tertiary education strategy and the statement of tertiary education priorities in existence immediately before this Act comes into force.
 
-(2) On the coming into force of this Act, the documents to which this subsection applies must, when read together, be treated as if they are a tertiary education strategy made under section 159AA of the Education Act 1989 (as substituted by section [7](#DLM1062822) of this Act).
+(2) On the coming into force of this Act, the documents to which this subsection applies must, when read together, be treated as if they are a tertiary education strategy made under section 159AA of the Education Act 1989 (as substituted by [section 7](#DLM1062822) of this Act).
 
 <a id="DLM1062917"></a>
 
 #### 46 Transitional provision: funding mechanisms
 
-(1) Subsection [(2)](#DLM1062917) applies to funding mechanisms that fund organisations that have approved profiles that are determined and implemented under the Education Act 1989 immediately before this Act comes into force.
+(1) Subsection (2) applies to funding mechanisms that fund organisations that have approved profiles that are determined and implemented under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) immediately before this Act comes into force.
 
-(2) On the coming into force of this Act, a funding mechanism to which this subsection applies is treated as a funding mechanism that provides for funding via plans determined and implemented under the Education Act 1989 (as amended by this Act).
+(2) On the coming into force of this Act, a funding mechanism to which this subsection applies is treated as a funding mechanism that provides for funding via plans determined and implemented under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (as amended by this Act).
 
-(3) Subsection [(4)](#DLM1062917) applies to funding mechanisms that, immediately before this Act comes into force, fund organisations that do not have profiles.
+(3) Subsection (4) applies to funding mechanisms that, immediately before this Act comes into force, fund organisations that do not have profiles.
 
-(4) On the coming into force of this Act, a funding mechanism to which this subsection applies must be treated as if it is a funding mechanism to fund organisations other than via plans determined and implemented under the Education Act 1989 (as amended by this Act).
+(4) On the coming into force of this Act, a funding mechanism to which this subsection applies must be treated as if it is a funding mechanism to fund organisations other than via plans determined and implemented under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (as amended by this Act).
 
 <a id="DLM1062918"></a>
 
@@ -1025,11 +1021,11 @@ Section 282(a) is amended by omitting “data base” and substituting “databa
 
 **SCF funding determination** means the determination of the Minister, communicated to the chair of the Tertiary Education Commission by a letter dated 23 January 2007, specifying amendments to the design of the funding mechanism for the student component fund.
 
-(2) The SCF funding determination must be treated as being, and having always been, as valid and effectual as it would have been if the Minister had taken the actions described in subsection [(4)](#DLM1062918).
+(2) The SCF funding determination must be treated as being, and having always been, as valid and effectual as it would have been if the Minister had taken the actions described in subsection (4).
 
-(3) The validity or invalidity, and the consequences, of any action (and of any failure or refusal to act) of any person, whether occurring before or after the commencement of this section, must be determined as if the Minister had taken the actions described in subsection [(4)](#DLM1062918).
+(3) The validity or invalidity, and the consequences, of any action (and of any failure or refusal to act) of any person, whether occurring before or after the commencement of this section, must be determined as if the Minister had taken the actions described in subsection (4).
 
-(4) The actions referred to in subsections [(2)](#DLM1062918) and [(3)](#DLM1062918) are—
+(4) The actions referred to in subsections (2) and (3) are—
 
 - (a) more than 2 months before 23 January 2007, publishing in the *Gazette* a notice, complying in all respects with former section 159ZA of the principal Act, relating to all the new or amended conditions setting limits on the fees that organisations may charge domestic students that were in fact specified in the SCF determination (whether directly, or by the modification of the application of existing conditions); and
 - (b) before making the SCF determination, considering all submissions received before the specified date.
@@ -1044,7 +1040,7 @@ Section 282(a) is amended by omitting “data base” and substituting “databa
 
 #### 48 Principal Act amended
 
-Sections [49 to 52](#DLM1062928) amend the Industry Training Act 1992.
+[Sections 49 to 52](#DLM1062928) amend the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md).
 
 2008-01-01
 
@@ -1054,9 +1050,9 @@ Sections [49 to 52](#DLM1062928) amend the Industry Training Act 1992.
 
 #### 49 Interpretation
 
-(1) The definitions of **profile** and **statement of tertiary education priorities** in section 2 are repealed.
+(1) The definitions of **profile** and **statement of tertiary education priorities** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) are repealed.
 
-(2) Section 2 is amended by inserting the following definitions in their appropriate alphabetical order:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **funding approval** means a decision made by the Commission under section 159YA of the Education Act 1989 to fund (in whole or in part) some or all of the activities described in section 10(2) in relation to which funding is sought
 >
@@ -1064,15 +1060,13 @@ Sections [49 to 52](#DLM1062928) amend the Industry Training Act 1992.
 >
 > **proposed plan** means a proposed plan in relation to which an organisation is seeking funding for activities in section 10(2) under section 159YA of the Education Act 1989
 
-.
-
 <a id="DLM1062935"></a>
 
 #### 50 Industry training organisation's profile must identify activities for which it seeks funding
 
-(1) The heading to section 10 is amended by omitting “**profile**” and substituting “**proposed plan**”.
+(1) The heading to [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting “**profile**” and substituting “**proposed plan**”.
 
-(2) Section 10 is amended by repealing subsection (1) and substituting the following subsection:
+(2) [Section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by repealing subsection (1) and substituting the following subsection:
 
 > (1) An industry training organisation that seeks funding under a funding mechanism that provides for funding via plans (as indicated by the Minister under section 159L(2)(b) of the Education Act 1989) must—
 >
@@ -1080,9 +1074,9 @@ Sections [49 to 52](#DLM1062928) amend the Industry Training Act 1992.
 > - (b) specify in the proposed plan the activities set out in subsection (2) in relation to which funding is sought; and
 > - (c) submit the proposed plan for consideration of funding approval under section 159YA of that Act.
 
-(3) Section 10(3) is amended by omitting “profile” in each place where it appears and substituting in each case “proposed plan”.
+(3) [Section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting “profile” in each place where it appears and substituting in each case “proposed plan”.
 
-(4) Section 10 is amended by repealing subsection (4) and substituting the following subsection:
+(4) [Section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by repealing subsection (4) and substituting the following subsection:
 
 > (4) Nothing in this section limits any other requirement as to the content of proposed plans that may be specified by the Commission under Part 13A of the Education Act 1989.
 
@@ -1090,24 +1084,26 @@ Sections [49 to 52](#DLM1062928) amend the Industry Training Act 1992.
 
 #### 51 Power to fund if employer switches industry training organisation
 
-Section 10A is amended by omitting “approve, for funding purposes, the profile of” and substituting “give funding approval to a proposed plan of”.
+[Section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting “approve, for funding purposes, the profile of” and substituting “give funding approval to a proposed plan of”.
 
 <a id="DLM1062937"></a>
 
 #### 52 Matters to which Commission must have regard in determining whether to approve profile for funding purposes
 
-(1) The heading to section 11 is amended by omitting “**approve profile for funding purposes**” and substituting “**give funding approval to proposed plan**”.
+(1) The heading to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting “**approve profile for funding purposes**” and substituting “**give funding approval to proposed plan**”.
 
-(2) Section 11 is amended by omitting “approve an industry training organisation's profile, or a part of its profile, for funding purposes” and substituting “give an industry training organisation's proposed plan funding approval”.
+(2) [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) is amended by omitting “approve an industry training organisation's profile, or a part of its profile, for funding purposes” and substituting “give an industry training organisation's proposed plan funding approval”.
 
-**Legislative history**
+**Reprint notes**
 
-2 May 2007 Introduction (Bill 114-1)
+### 1 General
 
-9 May 2007 First reading and referral to Education and Science Committee
+This is a reprint of the Education (Tertiary Reforms) Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-13 November 2007 Second reading (Bill 114-2)
+### 2 About this reprint
 
-15, 20 November 2007 Committee of the whole House
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-11 December 2007 Third reading
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
