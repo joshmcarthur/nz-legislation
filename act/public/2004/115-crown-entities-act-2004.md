@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 21 December 2004
 
@@ -68,19 +68,25 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 <a id="DLM329639"></a>
 
-#### 5 Application of this Act to school boards of trustees
+#### 5 Application of this Act to school boards
 
-(1) The provisions set out in [Schedule 3](#DLM331127) of this Act and [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 apply to school boards of trustees and their Crown entity subsidiaries.
+(1) [Schedule 3](#DLM331127) applies to school boards and their Crown entity subsidiaries.
 
-(2) Otherwise this Act does not apply to school boards of trustees and their Crown entity subsidiaries.
+(2) Otherwise this Act does not apply to school boards and their Crown entity subsidiaries.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM329640"></a>
 
 #### 6 Application of this Act to tertiary education institutions
 
-(1) The provisions set out in [Part 1](#LMS330949) of Schedule 4 of this Act and Part 1 of Schedule 13A of the Education Act 1989 apply to all tertiary education institutions and their Crown entity subsidiaries.
+(1) The provisions set out in [Part 1](#LMS330949) of Schedule 4 apply to all tertiary education institutions and their Crown entity subsidiaries.
 
-(1A) The provisions set out in [Part 2](#LMS330951) of Schedule 4 of this Act and Part 2 of Schedule 13A of the Education Act 1989 apply to the New Zealand Institute of Skills and Technology and its council in addition to the provisions referred to in subsection (1).
+(1A) The provisions set out in [Part 2](#LMS330951) of Schedule 4 apply to the New Zealand Institute of Skills and Technology and its council in addition to the provisions referred to in subsection (1).
 
 (1B) For the purpose of applying the provisions referred to in subsection (1A), NZIST must be treated as a statutory entity.
 
@@ -88,8 +94,10 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 6(1A): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1A): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1B): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
@@ -120,17 +128,17 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
   | --- | --- |
   | These are companies incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that are controlled by Crown entities | A company that is—<br>- (a) a subsidiary of another Crown entity under [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or<br>- (b) a multi-parent subsidiary of 2 or more Crown entities |
 
-- (d) school boards of trustees:
+- (d) school boards:
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are boards that are bodies corporate constituted under the Education Act 1989 (including correspondence schools) | A body that is a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and includes a board of a school designated as a correspondence school by the Minister of Education under [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 |
+  | These are boards that are bodies corporate constituted under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) (including distance schools) | A body that is a board constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and includes a board of a school designated as a distance school by the Minister of Education under [section 196](../2020/38-education-and-training-act-2020.md#LMS177833) of that Act |
 
 - (e) tertiary education institutions:
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are tertiary institutions (for example, colleges of education, the New Zealand Institute of Skills and Technology, specialist colleges, universities, or wananga) that are bodies corporate established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | An institution established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 |
+  | These are tertiary institutions (for example, universities, New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) | An institution established or continued under [subparts 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020 |
 
 (1A) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -139,7 +147,8 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(c): amended, on 18 July 2013, by [section 4(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 7(1)(e): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 7(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 7(1)(e): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 7(1A): inserted, on 18 July 2013, by [section 4(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -173,12 +182,13 @@ Crown entities A, B, and C each own 20% of the issued shares of Company Limited.
 
 A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Crown entity (**B**) if—
 
-- (a) A is a statutory entity or Crown entity company or school board of trustees or tertiary education institution; and
+- (a) A is a statutory entity or Crown entity company or school board or tertiary education institution; and
 - (b) B is a subsidiary of A, or a multi-parent subsidiary of A and 1 or more other Crown entities, under the definition of Crown entity subsidiaries in the second column of [section 7(1)(c)](#DLM329641).
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 18 July 2013, by [section 6](../2013/51-crown-entities-amendment-act-2013.md#DLM5326915) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 8(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -195,9 +205,15 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 - (e) omit the name of an entity or company and substitute another name in recognition of a change in the entity's or company's name:
 - (f) omit the name of an entity or company in recognition of the entity's dissolution or the company's removal from the register under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(2) An Order in Council cannot be made under this section in relation to a school board of trustees or a tertiary education institution.
+(2) An Order in Council cannot be made under this section in relation to a school board or a tertiary education institution.
 
 (3) An Order in Council cannot be made under this section to add a Crown entity subsidiary to [Schedule 1](#DLM331113) or [Schedule 2](#DLM331125).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM329649"></a>
 
@@ -218,7 +234,7 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 - (b) means, in relation to a statutory entity that does not have a board or other governing body under the entity's Act, persons who constitute the entity and who number not less than the required quorum acting together; and
 - (c) means, in relation to a corporation sole, the person who is the sole member of that entity; and
 - (d) in relation to a Crown entity company and Crown entity subsidiary, has the same meaning as in [section 127](../1993/105-companies-act-1993.md#DLM320639) of the Companies Act 1993; and
-- (e) means, in relation to a school board of trustees, the persons who comprise that board and who number not less than the required quorum acting together; and
+- (e) means, in relation to a school board, the persons who comprise that board and who number not less than the required quorum acting together; and
 - (f) means, in relation to a tertiary education institution, the members of its Council who number not less than the required quorum acting together
 
 **borrow** has the meaning set out in [section 136](#DLM330506)
@@ -253,7 +269,7 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
   - (ii) if relevant, any other Act that expressly provides for the functions, powers, or duties of the entity (other than this Act); and
 - (b) in relation to a Crown entity company, the Act (if any) that specifically provides for the formation or shareholding of the Crown entity company by Ministers or for its governance, operation, or accountability (but does not include a generic Act, like the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or this Act); and
 - (c) in relation to a Crown entity subsidiary, the entity's Act of its parent Crown entity; and
-- (d) in relation to a school board of trustees or a tertiary education institution, the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+- (d) in relation to a school board or a tertiary education institution, the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)
 
 **excluded act or omission**, for the purposes of [sections 120 to 126](#DLM330372), has the meaning set out in [section 126](#DLM330378)
 
@@ -283,7 +299,7 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 - (b) means, in relation to a statutory entity that does not have a board or other governing body under the entity's Act, a person who is one of the persons who constitute that entity; and
 - (c) means, in relation to a corporation sole, the person who is the sole member of that entity; and
 - (d) means, in relation to a Crown entity company and Crown entity subsidiary, a director within the meaning of [section 126(1)(a)](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993; and
-- (e) means, in relation to a school board of trustees, a trustee; and
+- (e) means, in relation to a school board, a member of the board; and
 - (f) means, in relation to a tertiary education institution, a member of its Council; and
 - (g) has, for the purposes of [sections 120 to 125](#DLM330372), the meaning set out in [section 126](#DLM330378); and
 - (h) except to the extent that the entity's Act otherwise provides, includes any person appointed or elected under another Act as an alternate member, a deputy member, a co-opted member, a designate for a member, or an acting member
@@ -313,7 +329,7 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
   - (ii) if subparagraph (i) does not apply, a Minister who is for the time being responsible, under the authority of an Act or a warrant or with the authority of the Prime Minister, for the administration of the Act, or Part of the Act, by or under which the entity is established; and
 - (c) in relation to a Crown entity subsidiary, a responsible Minister of the parent Crown entity of that Crown entity subsidiary
 
-**school board of trustees** has the meaning set out in [section 7(1)(d)](#DLM329641)
+**school board** has the meaning set out in [section 7(1)(d)](#DLM329641)
 
 **shareholding Ministers** means the Ministers who hold shares in a Crown entity company under [section 79](#DLM330317)
 
@@ -330,10 +346,15 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1) **board** paragraph (e): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 10(1) **Crown entity subsidiary**: replaced, on 18 July 2013, by [section 7(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) **entity’s Act** paragraph (d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 10(1) **member** paragraph (e): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 10(1) **monitor**: inserted, on 18 July 2013, by [section 7(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 10(1) **multi-parent subsidiary**: replaced, on 18 July 2013, by [section 7(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 10(1) **parent Crown entity** or **parent**: amended, on 18 July 2013, by [section 7(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) **school board**: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 10(1) **school board of trustees**: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -388,7 +409,7 @@ This Act binds the Crown.
 
 (5) [Schedules 1](#DLM331113) and [2](#DLM331125) list the Crown entities in the various categories.
 
-(6) [Schedules 3](#DLM331127) and [4](#DLM331129) list the provisions that apply to school boards of trustees and tertiary education institutions and their Crown entity subsidiaries.
+(6) [Schedules 3](#DLM331127) and [4](#DLM331129) list the provisions that apply to school boards and tertiary education institutions and their Crown entity subsidiaries.
 
 (7) [Schedule 5](#DLM1992925) sets out the board procedure for statutory entities (other than corporations sole).
 
@@ -397,6 +418,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 12(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(6): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1791,7 +1813,7 @@ A direction may be given requiring that all Crown entities comply with e-governm
 
 (2) The direction may be given only—
 
-- (a) to 1 or more categories of Crown entities (for example, to all statutory entities, all Crown entity companies, or all school boards of trustees); or
+- (a) to 1 or more categories of Crown entities (for example, to all statutory entities, all Crown entity companies, or all school boards); or
 - (b) to 1 or more types of statutory entity (for example, to all Crown agents); or
 - (c) to a group of Crown entities (whether made up of categories or types) if—
   - (i) the group is made up of at least 3 Crown entities; and
@@ -1805,6 +1827,7 @@ A direction may be given requiring that all Crown entities comply with e-governm
 
 - Section 107 heading: replaced, on 18 July 2013, by [section 21(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(1): replaced, on 18 July 2013, by [section 21(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 107(2)(b): amended, on 18 July 2013, by [section 21(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2)(c): inserted, on 18 July 2013, by [section 21(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2A): inserted, on 18 July 2013, by [section 21(5)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -2306,7 +2329,7 @@ The address for service in respect of a statutory entity is the address of the h
 - (a) members, office holders, and employees of the following Crown entities:
   - (i) a statutory entity:
   - (ii) a Crown entity company:
-  - (iii) a school board of trustees:
+  - (iii) a school board:
   - (iv) a Crown entity subsidiary that is wholly owned by 1 or more Crown entities referred to in subparagraphs (i) to (iii):
 - (b) office holders and employees of—
   - (i) a tertiary education institution:
@@ -2325,6 +2348,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 <details><summary>Amendment history</summary>
 
+- Section 135(1)(a)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 135(1A): inserted, on 18 July 2013, by [section 34](../2013/51-crown-entities-amendment-act-2013.md#DLM5326968) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 135(1B): inserted, on 18 July 2013, by [section 34](../2013/51-crown-entities-amendment-act-2013.md#DLM5326968) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
@@ -2375,7 +2399,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 **financial year** means,—
 
-- (a) in relation to a school board of trustees or a tertiary education institution, an academic year as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (a) in relation to a school board or a tertiary education institution, an academic year as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; and
 - (b) in relation to any other Crown entity, the 12 months ending on the close of 30 June or any other date determined for that entity by the Minister of Finance
 
 **forecast financial statements** has the meaning set out in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
@@ -2417,6 +2441,7 @@ The address for service in respect of a statutory entity is the address of the h
 - Section 136(1) **derivative**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) **derivative transaction**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) **financial year** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 136(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) **next Budget day**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **pre-Budget period**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -3402,9 +3427,9 @@ The statement of responsibility must—
 
 <a id="DLM330559"></a>
 
-#### 157 Multi-parent subsidiaries part-owned by school board of trustees
+#### 157 Multi-parent subsidiaries part-owned by school board
 
-(1) This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board of trustees.
+(1) This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board.
 
 (2) The Minister of Finance may, by notice in writing, exempt the multi-parent subsidiary from the requirement to prepare a statement or report (as defined in [section 156A(4)](#DLM6178683)) if the Minister is satisfied that—
 
@@ -3426,7 +3451,9 @@ The statement of responsibility must—
 <details><summary>Amendment history</summary>
 
 - Section 157: replaced, on 1 July 2014, by [section 68](../2013/51-crown-entities-amendment-act-2013.md#DLM5327154) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 157 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 157 heading: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 157(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 157(1): amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
@@ -4363,7 +4390,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM331127"></a>
 
-## Schedule 3 Application of Crown Entities Act 2004 to school boards of trustees
+## Schedule 3 Application of Crown Entities Act 2004 to school boards
 
 [s 5](#DLM329639)
 
@@ -4400,6 +4427,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 3: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 3: amended, on 18 July 2013, by [section 40](../2013/51-crown-entities-amendment-act-2013.md#DLM5326975) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
@@ -4430,14 +4458,14 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 135](#DLM330503) (but only in respect of office holders and employees of tertiary education institutions and Crown entity subsidiaries) | Officials for the purposes of sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) |
 | [Section 136](#DLM330506) | Interpretation for [Part 4](#DLM330504) |
 | [Section 137](#DLM330537) | Application of [subpart 2](#DLM330536) of Part 4 |
-| [Section 154](#DLM330556), as amended by the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [section 220(2)–(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), in [Schedule 6](#DLM1928304) | Financial statements |
-| [Section 155](#DLM330557), as modified by the Education Act 1989, [section 220(2AA)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Statement of responsibility for financial statements |
-| [Section 156](#DLM330558), as modified by the Education Act 1989, [section 220(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Audit report |
-| [Section 156A](#DLM6178683), as modified by the Education Act 1989, [section 220(2AA)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Application of [subpart 2](#DLM330536) of Part 4 to Crown entity groups |
+| [Section 154](#DLM330556), as modified by the Education and Training Act 2020, [section 306(2)–(5)](../2020/38-education-and-training-act-2020.md#LMS202352), in [Schedule 6](#DLM1928304) | Financial statements |
+| [Section 155](#DLM330557), as modified by the Education and Training Act 2020, [section 306(3)(a)](../2020/38-education-and-training-act-2020.md#LMS202352) | Statement of responsibility for financial statements |
+| [Section 156](#DLM330558), as modified by the Education and Training Act 2020, [section 306(5)](../2020/38-education-and-training-act-2020.md#LMS202352) | Audit report |
+| [Section 156A](#DLM6178683), as modified by the Education and Training Act 2020, [section 306(3)(b)](../2020/38-education-and-training-act-2020.md#LMS202352) | Application of [subpart 2](#DLM330536) of Part 4 to Crown entity groups |
 | [Section 156B](#DLM6178691) | Minister of Finance may require additional reporting |
 | [Section 157A](#DLM6178906) | Other multi-parent subsidiaries |
-| [Section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 | Inclusion of financial statements in annual report |
-| [Section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 | Laying before House of Representatives of financial statements |
+| [Section 306](../2020/38-education-and-training-act-2020.md#LMS202352) Education and Training Act 2020 | Inclusion of financial statements in annual report |
+| [Section 306](../2020/38-education-and-training-act-2020.md#LMS202352) Education and Training Act 2020 | Laying before House of Representatives of financial statements |
 | [Section 167](#DLM330573) | Gifts |
 | [Section 168(1) and (2)](#DLM330574) | Accounting records |
 | [Sections 171(1)(b) and (2)](#DLM330578) and [172](#DLM330579) | Offences and penalties |
@@ -4447,6 +4475,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
@@ -5148,6 +5177,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 39](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340995), [40](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340997)
 
