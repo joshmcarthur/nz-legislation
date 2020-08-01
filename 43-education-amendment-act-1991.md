@@ -9,13 +9,23 @@ assent: "1991-06-20"
 
 # Education Amendment Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/43-education-amendment-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/43-education-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/43/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/43-education-amendment-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/43-education-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/43/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 20 June 1991
 
-This Act is administered in the Ministry of Education.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
-An Act to amend the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 1991: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
+An Act to amend the Education Act 1989
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -41,13 +51,13 @@ This Act may be cited as the Education Amendment Act 1991, and shall be read tog
 
 #### 3 New sections substituted
 
-(1) This subsection repealed sections [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and inserted sections [11A to 11K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), of the principal Act.
+(1) This subsection repealed [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and inserted [sections 11A to 11K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), of the principal Act.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 19 December 1998, by section [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
+- Subsection (2) was repealed, as from 19 December 1998, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -61,7 +71,7 @@ This Act may be cited as the Education Amendment Act 1991, and shall be read tog
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 19 December 1998, by section [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 5 was repealed, as from 19 December 1998, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -73,7 +83,7 @@ This Act may be cited as the Education Amendment Act 1991, and shall be read tog
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was repealed, as from 19 December 1998, by section [60(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
+- Subsection (2)(b) was repealed, as from 19 December 1998, by [section 60(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -84,8 +94,8 @@ This Act may be cited as the Education Amendment Act 1991, and shall be read tog
 The following enactments are hereby consequentially repealed:
 
 - (a) *\[Blank\]*
-- (b) Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md):
-- (c) Sections [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md).
+- (b) [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989:
+- (c) [Sections 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990.
 
 <a id="DLM229826"></a>
 
@@ -106,3 +116,19 @@ The following enactments are hereby consequentially repealed:
 <a id="DLM229830"></a>
 
 #### 11
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Education Amendment Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
+
+Education Amendment Act (No 2) 1998 (1998 No 118): [sections 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md), [60(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md)
