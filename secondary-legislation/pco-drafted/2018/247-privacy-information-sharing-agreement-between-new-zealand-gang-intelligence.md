@@ -10,9 +10,9 @@ gazetted: "2018-12-06"
 
 # Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Centre Agencies) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -114,7 +114,7 @@ In this order, unless the context otherwise requires,—
   - (i) [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
   - (ii) [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018; and
 - (c) student loans payable under the student loan scheme as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011; and
-- (d) student allowances payable under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (d) student allowances payable under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674); and
 - (e) child support payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150); and
 - (f) income-related rent subsidies payable under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427); and
 - (g) social housing available under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
@@ -130,6 +130,7 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Clause 3 **subsidies** paragraph (d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Clause 3 **subsidies** paragraph (f): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Clause 3 **subsidies** paragraph (g): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -536,5 +537,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
