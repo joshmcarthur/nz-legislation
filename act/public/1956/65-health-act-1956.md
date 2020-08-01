@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 25 October 1956
 
@@ -67,7 +67,7 @@ An Act to consolidate and amend the law relating to public health
 **educational institution**—
 
 - (a) means any place where people gather for the purpose of education or training; and
-- (b) includes an early childhood education and care centre within the meaning of [section 310(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (b) includes an early childhood education and care centre within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **environmental health officer** means an environmental health officer appointed under [section 28](#DLM306926) or a health protection officer
 
@@ -157,6 +157,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **Director-General**: replaced, on 1 July 1993, by [section 2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **educational institution**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) **educational institution** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **environmental health officer**: replaced, on 1 July 1993, by [section 2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **epidemic notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
@@ -8330,25 +8331,21 @@ The Minister may apply to the High Court for a writ of mandamus to compel a loca
 
 #### 125 Medical examination of children
 
-(1) In this section—
+(1) In this section,—
 
-**early childhood education and care centre** has the same meaning as in [section 310(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**early childhood education and care centre** and **State school** have the meanings given in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**private school** means a school registered under [section 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 and any premises, not being so registered and being neither an early childhood education and care centre nor a public school, which are or purport to be mainly for the care or training of children, whether for reward or not
+**private school** means a school registered under [section 214](../2020/38-education-and-training-act-2020.md#LMS202073) of the Education and Training Act 2020.
 
-**public school** means a school established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964; and includes a kindergarten or other institution providing pre-school education recognised under regulations made pursuant to [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of that Act.
-
-(2) Any medical officer employed in the Ministry or other person authorised by the Minister to exercise the powers conferred by this section on an officer so authorised, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister, may at all reasonable times enter any public school or early childhood education and care centre and examine the children attending the school or centre, and may notify the parent or guardian of any such child, or any other person whom he reasonably believes to be concerned with the welfare of the child, of any condition which in his opinion is affecting the health or normal development of the child or of any disease or defect from which in his opinion the child may be suffering.
+(2) Any medical officer employed in the Ministry or other person authorised by the Minister to exercise the powers conferred by this section on an officer so authorised, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister, may at all reasonable times enter any State school or early childhood education and care centre and examine the children attending the school or centre, and may notify the parent or guardian of any such child, or any other person whom he reasonably believes to be concerned with the welfare of the child, of any condition which in his opinion is affecting the health or normal development of the child or of any disease or defect from which in his opinion the child may be suffering.
 
 (3) The powers conferred by subsection (2) may be exercised in respect of any private school, and in respect of the children attending there, if application in that behalf is made in writing to the medical officer of health by the controlling authority thereof. Any such application may be revoked in like manner at any time.
 
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 23 November 1967, by section 3(1) of the Health Amendment Act 1967 (1967 No 78).
-- Section 125(1) **child care centre**: repealed, on 4 January 2017, by [section 13(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Section 125(1) **early childhood education and care centre**: inserted, on 4 January 2017, by [section 13(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Section 125(1) **partnership school kura hourua**: repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 125(1) **private school**: amended, on 4 January 2017, by [section 13(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 125(1): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 125(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 125(2): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 125(2): amended, on 1 July 1993, by [section 35](../1993/24-health-amendment-act-1993.md#DLM296634) of the Health Amendment Act 1993 (1993 No 24).
 - Section 125(2): amended, on 30 November 1979, by section 8 of the Health Amendment Act 1979 (1979 No 64).
@@ -9729,6 +9726,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Infectious and Notifiable Diseases Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321203) (LI 2020/31)
 
