@@ -9,9 +9,9 @@ assent: "2014-04-22"
 
 # Ngati Toa Rangatira Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 22 April 2014
 
@@ -131,7 +131,7 @@ This Act binds the Crown.
 
 The historical account set out in the deed of settlement is summarised as follows:
 
-(1) By 1840 Ngati Toa Rangatira had established a powerful position in the Cook Strait region with settlements in the lower North Island and upper South Island (Te Tau Ihu). Several Ngati Toa Rangatira chiefs, including Te Rauparaha and Te Rangihaeata, signed the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
+(1) By 1840 Ngati Toa Rangatira had established a powerful position in the Cook Strait region with settlements in the lower North Island and upper South Island (Te Tau Ihu). Several Ngati Toa Rangatira chiefs, including Te Rauparaha and Te Rangihaeata, signed the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 (2) In 1839, Ngati Toa Rangatira signed the Kapiti deed with the New Zealand Company for approximately 20 million acres between Taranaki and north Canterbury. The oral translation of the English deed did not accurately convey its meaning and effect.
 
@@ -159,23 +159,23 @@ The text of the acknowledgements set out in the deed of settlement is as follows
 
 (1) The Crown acknowledges that it has failed to deal with the long-standing grievances of Ngati Toa Rangatira in an appropriate way and that recognition of these grievances is long overdue.
 
-(2) The Crown acknowledges that it failed to adequately protect the interests of Ngati Toa Rangatira during the process by which it acquired their interests in the Port Nicholson Block, and this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(2) The Crown acknowledges that it failed to adequately protect the interests of Ngati Toa Rangatira during the process by which it acquired their interests in the Port Nicholson Block, and this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (3) The Crown acknowledges that the conflict between Ngati Toa Rangatira and European settlers at Tuamarina Stream in June 1843 had a detrimental effect on the relationship between Ngati Toa Rangatira and the Crown and was part of the context of the Crown's Wairau purchase from Ngati Toa Rangatira in 1847.
 
 (4) The Crown acknowledges that—
 
 - (a) Te Rauparaha took no direct part in the fighting between Maori and Crown troops in the Hutt Valley prior to his capture by the Crown in July 1846; and
-- (b) its detention of Te Rauparaha for 18 months without trial in 1846–48 assumed the character of indefinite detention without trial and was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+- (b) its detention of Te Rauparaha for 18 months without trial in 1846–48 assumed the character of indefinite detention without trial and was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
-(5) The Crown acknowledges that in 1846 and 1847 it undermined the power and influence of the key Ngati Toa Rangatira leaders, Te Rauparaha and Te Rangihaeata, by seizing and detaining Te Rauparaha, and pressuring other Ngati Toa Rangatira leaders to agree to the Wairau and Porirua deeds in the absence of Te Rauparaha and Te Rangihaeata. The Crown acknowledges that this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(5) The Crown acknowledges that in 1846 and 1847 it undermined the power and influence of the key Ngati Toa Rangatira leaders, Te Rauparaha and Te Rangihaeata, by seizing and detaining Te Rauparaha, and pressuring other Ngati Toa Rangatira leaders to agree to the Wairau and Porirua deeds in the absence of Te Rauparaha and Te Rangihaeata. The Crown acknowledges that this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
-(6) The Crown acknowledges that it failed to adequately protect the interests of Ngati Toa Rangatira and breached Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles when—
+(6) The Crown acknowledges that it failed to adequately protect the interests of Ngati Toa Rangatira and breached Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles when—
 
 - (a) it failed to ensure sufficient, suitable reserve lands were maintained for the future use and benefit of Ngati Toa Rangatira when the Crown purchased a large amount of land from Ngati Toa Rangatira between 1844 and 1865; and
 - (b) it did not establish timely processes to ensure that Ngati Toa Rangatira obtained an interest in those reserves in the Wellington and Nelson areas that later became known as “tenths” reserves.
 
-(7) The Crown acknowledges that the operation and impact of the native land laws on the remaining lands of Ngati Toa Rangatira, in particular the awarding of land to individual Ngati Toa Rangatira rather than to iwi or hapu, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the further erosion of the traditional tribal structures of Ngati Toa Rangatira. The Crown failed to take adequate steps to protect those structures and this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(7) The Crown acknowledges that the operation and impact of the native land laws on the remaining lands of Ngati Toa Rangatira, in particular the awarding of land to individual Ngati Toa Rangatira rather than to iwi or hapu, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the further erosion of the traditional tribal structures of Ngati Toa Rangatira. The Crown failed to take adequate steps to protect those structures and this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (8) The Crown acknowledges that—
 
@@ -197,7 +197,7 @@ The Crown acknowledges that the loss of ownership of Kapiti Island has remained 
 
 (11) The Crown acknowledges that during the twentieth century it significantly reduced the lands remaining in Ngati Toa Rangatira ownership for their present and future needs by compulsorily acquiring several hundred acres of land at and around their core settlement at Takapuwahia for housing and public works purposes. The Crown further acknowledges that this land has contributed to the development of the wider Porirua region.
 
-(12) The Crown acknowledges that the cumulative effect of successive Crown purchases of Ngati Toa Rangatira land and the Crown’s failure to provide sufficient reserves left Ngati Toa Rangatira virtually landless. The Crown’s failure to ensure that Ngati Toa Rangatira retained sufficient land for their present and future needs was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(12) The Crown acknowledges that the cumulative effect of successive Crown purchases of Ngati Toa Rangatira land and the Crown’s failure to provide sufficient reserves left Ngati Toa Rangatira virtually landless. The Crown’s failure to ensure that Ngati Toa Rangatira retained sufficient land for their present and future needs was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (13) The Crown acknowledges that pollution, reclamation, and public works have had a damaging impact on the shellfish and other kai moana resources in the Porirua Harbour, and that the loss of this formerly abundant resource has adversely affected the cultural and spiritual well-being of Ngati Toa Rangatira.
 
@@ -207,15 +207,15 @@ The Crown acknowledges that the loss of ownership of Kapiti Island has remained 
 
 The text of the apology set out in the deed of settlement is as follows:
 
-(1) The Crown recognises that a number of Ngati Toa Rangatira, including Te Rauparaha and Te Rangihaeata, signed Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) in 1840. The Crown profoundly regrets that it has not always lived up to its obligations to Ngati Toa Rangatira under Te Tiriti o Waitangi/the Treaty of Waitangi. Accordingly, the Crown makes this apology to Ngati Toa Rangatira, to their ancestors, and to their descendants.
+(1) The Crown recognises that a number of Ngati Toa Rangatira, including Te Rauparaha and Te Rangihaeata, signed Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in 1840. The Crown profoundly regrets that it has not always lived up to its obligations to Ngati Toa Rangatira under Te Tiriti o Waitangi/the Treaty of Waitangi. Accordingly, the Crown makes this apology to Ngati Toa Rangatira, to their ancestors, and to their descendants.
 
-(2) The Crown unreservedly apologises for the breaches of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles which have hurt and caused prejudice to Ngati Toa Rangatira. The Crown is deeply sorry for its actions that intentionally undermined the mana and rangatiratanga of leading Ngati Toa Rangatira chiefs. In particular the Crown apologises for its indefinite detention of Te Rauparaha, and deeply regrets that it has failed, until now, to acknowledge this injustice in an appropriate manner.
+(2) The Crown unreservedly apologises for the breaches of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles which have hurt and caused prejudice to Ngati Toa Rangatira. The Crown is deeply sorry for its actions that intentionally undermined the mana and rangatiratanga of leading Ngati Toa Rangatira chiefs. In particular the Crown apologises for its indefinite detention of Te Rauparaha, and deeply regrets that it has failed, until now, to acknowledge this injustice in an appropriate manner.
 
 (3) The Crown profoundly regrets and apologises for its actions that left Ngati Toa Rangatira with few landholdings by 1865, and its ongoing failure to protect their remaining landholdings, which has left Ngati Toa Rangatira virtually landless and unable to access customary resources and significant sites.
 
 (4) The Crown deeply regrets the cumulative effect of its actions and omissions which severely damaged Ngati Toa Rangatira social and traditional tribal structures, their autonomy and ability to exercise customary rights and responsibilities, their capacity for economic and social development, and physical, cultural, and spiritual well-being.
 
-(5) With this apology and settlement the Crown seeks to atone for these wrongs, restore its tarnished honour and begin the process of healing. The Crown hopes that this apology and settlement will mark the beginning of a new, positive, and enduring relationship with Ngati Toa Rangatira founded on mutual trust and co-operation and respect for Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(5) With this apology and settlement the Crown seeks to atone for these wrongs, restore its tarnished honour and begin the process of healing. The Crown hopes that this apology and settlement will mark the beginning of a new, positive, and enduring relationship with Ngati Toa Rangatira founded on mutual trust and co-operation and respect for Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 <a id="DLM5953616"></a>
 
@@ -312,7 +312,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 **deed of settlement**—
 
 - (a) means the deed of settlement for Ngati Toa Rangatira dated 7 December 2012, entered into by the Crown, Ngati Toa Rangatira, and the Toa Rangatira Trust, including any schedules or attachments and including any amendments; but
-- (b) in [section 183](#DLM5954113) and [Schedule 5](#DLM5954244), for a related settlement iwi, means the deed of settlement for that iwi defined by section 18(1) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 or section 21(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+- (b) in [section 183](#DLM5954113) and [Schedule 5](#DLM5954244), for a related settlement iwi, means the deed of settlement for that iwi defined by [section 18(1)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214410) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 or [section 21(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954635) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
 **deferred selection property** means a property—
 
@@ -440,27 +440,27 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 In this Act, unless the context requires another meaning,—
 
-**Ngāti Apa ki te Rā Tō** has the meaning given by section 20(1) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Ngāti Apa ki te Rā Tō** has the meaning given by [section 20(1)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214574) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
-**Ngāti Apa ki te Rā Tō Trust** has the meaning given by section 19 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Ngāti Apa ki te Rā Tō Trust** has the meaning given by [section 19](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214533) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
-**Ngāti Kōata** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Kōata** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Kuia** has the meaning given by section 20(1) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Ngāti Kuia** has the meaning given by [section 20(1)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214574) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
-**Ngāti Rārua** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Rārua** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Rārua Settlement Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Rārua Settlement Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Tama ki Te Tau Ihu** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Tama ki Te Tau Ihu** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Tama ki Te Waipounamu Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Tama ki Te Waipounamu Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
 **Ngati Toa Rangatira** has the meaning given by [section 14(1)](#DLM5953774)
 
-**Rangitāne o Wairau** has the meaning given by section 20(1) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Rangitāne o Wairau** has the meaning given by [section 20(1)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214574) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
-**Rangitāne o Wairau Settlement Trust** has the meaning given by section 19 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Rangitāne o Wairau Settlement Trust** has the meaning given by [section 19](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214533) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
 **related settlement iwi** means each of the following iwi:
 
@@ -482,13 +482,13 @@ In this Act, unless the context requires another meaning,—
 - (f) for Ngāti Tama ki Te Tau Ihu, the Ngāti Tama ki Te Waipounamu Trust:
 - (g) for Te Ātiawa o Te Waka-a-Māui, the Te Ātiawa o Te Waka-a-Māui Trust
 
-**Te Ātiawa o Te Waka-a-Māui** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Ātiawa o Te Waka-a-Māui** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Te Ātiawa o Te Waka-a-Māui Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Ātiawa o Te Waka-a-Māui Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Te Pātaka a Ngāti Kōata** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Pātaka a Ngāti Kōata** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Te Runanga o Ngāti Kuia Trust** has the meaning given by section 19 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+**Te Runanga o Ngāti Kuia Trust** has the meaning given by [section 19](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214533) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
 **Toa Rangatira Trust** means the trust with that name established by a deed of trust dated 4 December 2012.
 
@@ -532,7 +532,7 @@ In this Act, unless the context requires another meaning,—
 (2) The historical claims are every claim that Ngati Toa Rangatira or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is, or is founded on, a right arising—
-  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from fiduciary duty; or
@@ -628,9 +628,15 @@ In this Act, unless the context requires another meaning,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5953791"></a>
 
@@ -714,8 +720,6 @@ If a provision in this Act has the same effect as a provision in 1 or both of th
 (2) In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM296898), definition of **tangata whenua**, replace paragraph (b)(v) with:
 
 > - (v) Te Runanga o Toa Rangatira Incorporated; or
-
-.
 
 2014-04-23
 
@@ -999,7 +1003,7 @@ The only purposes of the statutory acknowledgement are—
 
 **iwi values**, for each nga paihau site, means the values stated by Ngati Toa Rangatira in their statements of iwi values
 
-**New Zealand Conservation Authority** means the authority established by section 6A of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+**New Zealand Conservation Authority** means the authority established by [section 6A](../1987/65-conservation-act-1987.md#DLM104086) of the Conservation Act 1987
 
 **nga paihau site**—
 
@@ -1507,8 +1511,8 @@ The fee simple estate in Titahi Bay Road site A vests in the trustee of the Toa 
 (2) The fee simple estate in Pukatea / Whites Bay then vests as undivided third shares in the specified groups of trustees as tenants in common, as follows:
 
 - (a) a share vests in the trustee of the Toa Rangatira Trust under this paragraph; and
-- (b) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under section 96(2)(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
-- (c) a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 115(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
+- (b) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under [section 96(2)(a)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214738) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
+- (c) a share vests in the trustees of the Ngāti Rārua Settlement Trust under [section 115(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954994) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
 
 (3) Pukatea / Whites Bay is then declared a reserve and classified as a recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.
 
@@ -1527,8 +1531,8 @@ The fee simple estate in Titahi Bay Road site A vests in the trustee of the Toa 
 (2) The fee simple estate in Horahora-kākahu then vests as undivided third shares in the specified groups of trustees as tenants in common, as follows:
 
 - (a) a share vests in the trustee of the Toa Rangatira Trust under this paragraph; and
-- (b) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under section 97(2)(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
-- (c) a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 116(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
+- (b) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under [section 97(2)(a)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214739) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
+- (c) a share vests in the trustees of the Ngāti Rārua Settlement Trust under [section 116(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954995) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
 
 (3) Horahora-kākahu is then declared a reserve and classified as a historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.
 
@@ -1549,7 +1553,7 @@ The fee simple estate in Titahi Bay Road site A vests in the trustee of the Toa 
 (2) The fee simple estate in Tokomaru / Mount Robertson then vests as undivided half shares in the specified groups of trustees as tenants in common, as follows:
 
 - (a) a share vests in the trustee of the Toa Rangatira Trust under this paragraph; and
-- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 117(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
+- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under [section 117(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954996) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
 
 (3) Tokomaru / Mount Robertson is then declared a reserve and classified as a scenic reserve for the purposes specified in [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.
 
@@ -1988,7 +1992,7 @@ Each cultural redress property vested in the trustee of the Toa Rangatira Trust 
 
 #### 95 Subsequent transfer of jointly vested sites
 
-(1) This section applies to all, or only the part, of a jointly vested site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site has vested in any trustees under [subpart 3](#DLM5953867) of this Part, subpart 4 of Part 2 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014, or subpart 4 of Part 2 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (the **reserve land**).
+(1) This section applies to all, or only the part, of a jointly vested site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site has vested in any trustees under [subpart 3](#DLM5953867) of this Part, [subpart 4](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214703) of Part 2 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014, or [subpart 4](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954940) of Part 2 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (the **reserve land**).
 
 (2) The fee simple estate in the reserve land may be transferred only if—
 
@@ -3757,7 +3761,13 @@ The RFR landowner may, by notice to the trustees of the 1 or more offer trusts, 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 191(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5954157"></a>
 
@@ -3933,9 +3943,15 @@ The Capital and Coast District Health Board (established by [section 19(1)](http
 
 (4) The giving of the notice does not, of itself, mean that an obligation has arisen under—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020; or
 - (b) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 or that section as applied by another enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 206(4)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5954174"></a>
 
@@ -4293,5 +4309,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
