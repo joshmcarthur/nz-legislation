@@ -10,7 +10,9 @@ gazetted: "2017-08-24"
 
 # Outer Space and High-altitude Activities (Definition of High-altitude Vehicle) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/251/en/2017-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/251/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 88](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the Outer Space and High-altitude Activities Act 2017—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [section 88](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Economic Development.
@@ -74,11 +82,18 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (2) A balloon is not a high-altitude vehicle for the purpose of the Act if—
 
 - (a) it is launched for educational purposes by or under the supervision of—
-  - (i) a teacher at a school established under [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 or a teacher at a school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act; or
-  - (ii) a member of the teaching staff at an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 that is established under that Act; and
+  - (i) a teacher at a school established under [section 190](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171678) of the Education and Training Act 2020 or a teacher at a school registered under [section 214](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202073) of that Act; or
+  - (ii) a member of the teaching staff at an institution within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 that is established under that Act; and
 - (b) the payload (if any) carried by the balloon is—
   - (i) to be used solely for the purpose of describing or illustrating the progress of the balloon; and
   - (ii) of a type that is readily available to members of the public through retail sale in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a)(i): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 5(2)(a)(ii): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM7416513"></a>
 
@@ -108,33 +123,24 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7416517"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 21 December 2017, prescribe vehicles that are not high-altitude vehicles for the purpose of the [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258). The effect of the regulations is that the prescribed vehicles do not require a licence under that Act.
-
-**Statement of reasons**
-
-The Minister for Economic Development, having consulted persons he considers likely to be substantially affected by the regulations as required by [section 88(3)(a)](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the Outer Space and High-altitude Activities Act 2017 (the **Act**) and having had regard to the purposes of the Act as required by section 88(3)(b) of the Act, considers it appropriate not to treat the vehicles specified in the regulations as high-altitude vehicles because—
-
-- the purposes of the Act are designed to facilitate the development of a space industry and provide for its safe operation while managing the various risks that arise from outer space and high-altitude activities; and
-- the Minister considers that the high-altitude activities that are the subject of these regulations (weather balloons that carry sondes for the sole purpose of measuring atmospheric parameters, balloons launched by teachers for purely educational purposes, and model rockets of the type launched by members of the Rocketry Association) do not pose the risks to public safety, national security, and other national interests that are intended to be managed under the Act; and
-- on that basis, the costs associated with requiring people operating these vehicles to obtain a licence cannot be justified and it is appropriate not to treat them as high-altitude vehicles for the purposes of the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 14 August 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/sectors-industries/space/new-zealand-space-agency/document-image-library/folder-pdf-library/ris-oshaa-2017-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 August 2017.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Outer Space and High-altitude Activities (Definition of High-altitude Vehicle) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
