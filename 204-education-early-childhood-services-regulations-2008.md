@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2020
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -52,11 +52,11 @@ These regulations are the Education (Early Childhood Services) Regulations 2008.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **all-day licence** means a licence to operate a service that allows a child attending the service to attend for more than 4 hours (in total) on each day the service operates
 
-**centre** means an early childhood education and care centre within the meaning of [section 310](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**centre** means an early childhood education and care centre within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **children**, in relation to an early childhood service, means the children attending or participating in the service; and **child** has a corresponding meaning
 
@@ -66,22 +66,20 @@ In these regulations, unless the context otherwise requires,—
 - (b) has authority to act on behalf of the service provider when dealing with the Secretary; and
 - (c) resides locally
 
-**early childhood service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **educator**, in relation to a licensed home-based education and care service, means the person who—
 
 - (a) provides education and care and comfort directly to children in his or her care; and
 - (b) attends to the health and safety of those children
 
-**existing service** means an early childhood service in respect of which a licence is deemed to have been issued under [section 319K(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
-
 **licence** means a licence granted under these regulations
 
-**licensed early childhood service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**licensed early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**licensed home-based education and care service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**licensed home-based education and care service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**licensed hospital-based education and care service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**licensed hospital-based education and care service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **licensed service provider** means the holder of a licence; and, in relation to a licensed early childhood service, means the holder of a licence in relation to that service
 
@@ -117,14 +115,21 @@ In these regulations, unless the context otherwise requires,—
 - (ab) in relation to a licensed service recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) and the requirement under regulation 44(1)(a) and item 2 of [Schedule 1](#DLM1412635) that 50% of required staff must hold a recognised qualification, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
 - (b) in relation to any other licensed service or any other licensed service of a kind specified by the Secretary, a qualification held by an adult providing education and care as part of that service which is recognised by the Secretary as a qualification for this purpose by notice in the *Gazette*
 
-**Secretary** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Secretary** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**service provider** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**service provider** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **sessional licence** means a licence to operate a service that limits the hours during which every child attending the service can attend to no more than 4 hours (in total) on each day the service operates
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **centre**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **existing service**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **licensed early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **licensed home-based education and care service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **licensed hospital-based education and care service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **limited attendance centre**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 3 **limited attendance conditions**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 3 **limited attendance conditions licence**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
@@ -134,6 +139,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **person responsible** paragraph (b)(ii): amended, on 1 July 2011, by [regulation 4(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **recognised qualification** paragraph (a): replaced, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
 - Regulation 3 **recognised qualification** paragraph (ab): inserted, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
+- Regulation 3 **Secretary**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **service provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **supervisor**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -142,10 +149,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Application of these regulations to existing early childhood services
 
-These regulations do not apply in respect of any early childhood service deemed to be licensed under [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act while it is deemed to be licensed under either of those provisions, except—
+<details><summary>Amendment history</summary>
 
-- (a) in respect of an application for a licence to operate such a service that is required to be made under these regulations; and
-- (b) otherwise to the extent provided in the Act.
+- Regulation 4: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1412557"></a>
 
@@ -368,7 +378,13 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 (3) A written notice of reclassification may be given under subclause (1) at any time until the licence being reclassified has expired (including during any period while the licence remains in force after an application for renewing that licence has been made under [regulation 37](#DLM1412600)).
 
-(4) This regulation and [regulations 16](#DLM1412574) and [17](#DLM1412575) do not apply in respect of any transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1412574"></a>
 
@@ -444,11 +460,23 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 ### Transitional licence
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM1412579"></a>
 
 #### 19 Grant of transitional licence
 
-A transitional licence referred to in [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must be in the form set out in these regulations and [regulations 21](#DLM1412582) to [36](#DLM1412599) apply accordingly.
+<details><summary>Amendment history</summary>
+
+- Regulation 19: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
+*\[Revoked\]*
 
 ### General
 
@@ -505,7 +533,7 @@ Every licence must be—
 - (a) a probationary licence granted under [regulation 11](#DLM1412567); or
 - (b) a full licence granted under [regulation 13](#DLM1412570); or
 - (c) a full or probationary licence that has been reclassified as a provisional licence under [regulation 15](#DLM1412573); or
-- (d) a transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (d) *\[Revoked\]*
 - (e) a temporary relocation licence granted under [regulation 18](#DLM1412577).
 
 (2) Every licence for a centre or a hospital-based education and care service must be—
@@ -532,6 +560,7 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 22(1)(d): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 22(2)(d): revoked, on 1 February 2009, by [regulation 11(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(3): amended, on 1 February 2009, by [regulation 11(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(5)(d): added, on 1 July 2011, by [regulation 8](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773538) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
@@ -626,11 +655,12 @@ Every licence must be—
 
 (2) The fee is inclusive of goods and services tax.
 
-(3) Subclause (1) does not apply to the issue of a licence in respect of a service at a time when it has (by virtue of [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) continuously been deemed to be licensed as an early childhood service since immediately before the commencement of these regulations.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: substituted, on 24 September 2009, by [regulation 4(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284426) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
+- Regulation 25(3): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -798,7 +828,13 @@ Every licence must be—
 
 (3) A person who has custody of a licence and becomes aware that it has been cancelled under this regulation must give it to the Secretary.
 
-(4) This regulation and [regulations 30](#DLM1412592) and [31](#DLM1412593) do not apply in respect of any transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1412596"></a>
 
@@ -989,7 +1025,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 (1) The Minister, after consultation with those organisations that appear to the Minister to be substantially affected by these regulations, may prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by [regulations 43 to 47](#DLM1412610), or any of those standards.
 
-(2) The Minister may, in the document prescribing the criteria, and in relation to the minimum standard imposed by [regulation 45](#DLM1412618) (premises and facilities standard), provide that during any specified period 1 or more of the prescribed criteria that relate to that standard do not apply to an existing service.
+(2) *\[Revoked\]*
 
 (3) If the Minister prescribes criteria under subclause (1), the Secretary must publish a notice in the *Gazette*—
 
@@ -1003,6 +1039,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 <details><summary>Amendment history</summary>
 
 - Regulation 41(1): amended, on 1 February 2009, by [regulation 19(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 41(2): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 41(4): amended, on 1 February 2009, by [regulation 19(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1163,7 +1200,7 @@ This subpart applies to each licensed service provider.
   - (i) developed, maintained, and regularly reviewed; and
   - (ii) made available where appropriate—
     - (A) at any reasonable time on request by a parent of a child enrolled in the service; and
-    - (B) at any time on request by any person exercising powers or carrying out functions under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
+    - (B) at any time on request by any person exercising powers or carrying out functions under [Part 2](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171362) of the Act; and
 - (d) adequate information is made available to parents of enrolled children and, where appropriate, to the families or whānau of those children about the operation of the service; and
 - (e) all reasonable steps are taken to provide staff employed or engaged in the service with adequate professional support, professional development opportunities, and resources.
 
@@ -1172,6 +1209,7 @@ This subpart applies to each licensed service provider.
 <details><summary>Amendment history</summary>
 
 - Regulation 47(1)(aa): inserted, on 19 May 2017, by [section 160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Regulation 47(1)(c)(ii)(B): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1587,6 +1625,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Education (Early Childhood Services) Amendment Regulations 2020](../2020/66-education-early-childhood-services-amendment-regulations-2020.md#LMS337026) (LI 2020/66)
 
