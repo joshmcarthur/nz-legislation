@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -484,7 +484,7 @@ These regulations are the Health and Safety at Work (Hazardous Substances) Regul
 
 - (a) buildings of 4 storeys or more, of curtain wall construction with panels more than 1 500 mm square:
 - (b) buildings of 4 storeys or more with more than 50% of the wall area glazed:
-- (c) a hospital care institution, residential disability care institution, or rest home (as defined in [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001), early childhood education and care centre (as defined in section 310 of the Education Act 1989), or school (as established under [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (c) a hospital care institution, residential disability care institution, or rest home (as defined in [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001), early childhood education and care centre (as defined in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020), or school (as established under [section 190](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171678) of that Act):
 - (d) public buildings or structures of historic value:
 - (e) major transport and traffic terminals such as railway stations and airports handling more than 1 800 people in 24 hours:
 - (f) major public utilities whose service could be disrupted by a blast of 5 kPa:
@@ -503,6 +503,7 @@ SR 2001/116 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 3(1) **handle** paragraph (b): amended, on 1 December 2017, by [regulation 5(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 3(1) **portable tank**: inserted, on 1 December 2017, by [regulation 5(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 3(1) **transportable container** paragraph (a): amended, on 1 December 2017, by [regulation 5(3)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 3(1) **vulnerable facility** paragraph (c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -19108,6 +19109,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
