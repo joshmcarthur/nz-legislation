@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2018-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2018
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -229,13 +229,13 @@ For the purposes of [section 18A](../../../act/public/2011/4-legal-services-act-
 
 **psychiatric hospital** means a hospital within the meaning of [section 2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-**residential special school** means a special school established under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 that has a boarding facility for students attending the school
+**residential special school** means a special school established under [section 197](../../../act/public/2020/38-education-and-training-act-2020.md#LMS180401) of the Education and Training Act 2020 that has a boarding facility for students attending the school
 
 **specified agency** means—
 
 - (a) the Ministry of Education and the Ministry of Social Development; and
 - (b) any former government department that exercised substantially the same functions as a Ministry specified in paragraph (a) but operated under a different name; and
-- (c) a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (c) a board constituted under [subpart 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020; and
 - (d) any of the following whose liabilities have since been transferred to the Crown under [section 28(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012:
   - (i) a hospital board:
   - (ii) an area health board:
@@ -245,6 +245,8 @@ For the purposes of [section 18A](../../../act/public/2011/4-legal-services-act-
 
 - Regulation 9B: inserted, on 1 November 2015, by [regulation 4](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590675) of the Legal Services Amendment Regulations 2015 (LI 2015/224).
 - Regulation 9B(3) **care of the Crown** paragraph (d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 9B(3) **residential special school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9B(3) **specified agency** paragraph (c): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -503,6 +505,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Legal Services Amendment Regulations 2018](../2018/204-legal-services-amendment-regulations-2018.md#LMS104208) (LI 2018/204)
 
