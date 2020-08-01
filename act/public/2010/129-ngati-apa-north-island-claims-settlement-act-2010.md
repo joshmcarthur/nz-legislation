@@ -9,9 +9,9 @@ assent: "2010-12-15"
 
 # Ngāti Apa (North Island) Claims Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/129/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/129/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 15 December 2010
 
@@ -579,7 +579,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
 
@@ -587,6 +587,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the trustees do not elect to acquire the property under clause 7.28.2 of the deed of settlement; or
 - (b) the agreement constituted by clause 7.30 of the deed of settlement is cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM2274877"></a>
 
@@ -1341,7 +1347,7 @@ Each cultural redress property vests under [subpart 4](#DLM2274993) of this Part
 
 (1) Subject to [sections 55(5)](#DLM2274949) and [56(5)](#DLM2274950), the trustees are the administering body of a reserve site for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(2) Despite [sections 48A(6)](../1977/66-reserves-act-1977.md#DLM444702), [114(5)](../1977/66-reserves-act-1977.md#DLM445052), and [115(6)](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977, [sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of that Act apply to a reserve site.
+(2) Despite [sections 48A(6)](../1977/66-reserves-act-1977.md#DLM444702), [114(5)](../1977/66-reserves-act-1977.md#DLM445052), and [115(6)](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977, sections 48A, 114, and 115 of that Act apply to a reserve site.
 
 (3) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve site.
 
@@ -1646,7 +1652,7 @@ Despite [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reser
 
 (3) However, this section does not apply if, in relation to the unlicensed Crown forest land, the agreement referred to in clause 7.30 of the deed of settlement is cancelled in accordance with paragraph 11 of Part 22 of the Schedule of the deed of settlement.
 
-(4) In this section, **Crown forestry assets** has the same meaning as in [section 2(1)](../1989/99-crown-forest-assets-act-1989.md#DLM192392) of the Crown Forest Assets Act 1989.
+(4) In this section, **Crown forestry assets** has the same meaning as in [section 2(1)](../1989/99-crown-forest-assets-act-1989.md#DLM191774) of the Crown Forest Assets Act 1989.
 
 <a id="DLM2274993"></a>
 
@@ -1758,7 +1764,7 @@ All cultural redress properties are in the Wellington Land District.
 
 | **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
-| AgResearch lands | 9.2800 hectares, more or less, being Section 2 SO 37105. All Transfer 8540741.1. | Subject to a right to convey water, electricity, and telecommunications and computer media created by Easement Instrument 8505007.1.<br>Subject to an unregistered right of way easement dated 9 July 2010 in favour of section 1 SO 37105 under section 60 of the Land Act 1948 and an appurtenant unregistered licence to take and convey water dated 9 July 2010. |
+| AgResearch lands | 9.2800 hectares, more or less, being Section 2 SO 37105. All Transfer 8540741.1. | Subject to a right to convey water, electricity, and telecommunications and computer media created by Easement Instrument 8505007.1.<br>Subject to an unregistered right of way easement dated 9 July 2010 in favour of section 1 SO 37105 under [section 60](../1948/64-land-act-1948.md#DLM251729) of the Land Act 1948 and an appurtenant unregistered licence to take and convey water dated 9 July 2010. |
 | Parewanui School | 0.9129 hectares, more or less, being Section 1 SO 419812. All Computer Freehold Register 111346 (limited as to parcels). | Subject to unregistered Deed of Lease between the Crown and Te Runanga o Ngāti Apa Society Incorporated.<br>Subject to a Licence to Occupy dated 1 May 2005 between the Crown and Parewanui Playgroup. |
 | Part of the Santoft Forest | 10.0100 hectares, more or less, being Lot 1 DP 420343. Part Computer Freehold Register WN 21B/822 and Part GN 893837.1. | Subject to Protective Covenant Certificate Computer Interest Register WN 1300/13. |
 | Part of the Lismore Sand Forest | 10.0090 hectares, more or less, being Lot 1 DP 420342. Part Computer Freehold Register WN 21C/293. | Subject to Protective Covenant Certificate Computer Interest Register WN 1300/12. |
@@ -1770,18 +1776,18 @@ All cultural redress properties are in the Wellington Land District.
 
 | **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
-| Pukepuke Lagoon House site | 0.3036 hectares, more or less, being Section 1 SO 428401. Part B 212575.1. | Together with a right of way easement in gross over C on DP 70917. Created by B 212575.3 (to be varied).<br>Together with the right of way easement referred to in section 45(3).<br>Together with the right of way easement in gross referred to in section 45(5). |
-| Waimahora Stream site | 19.2142 hectares, more or less, being Section 1 SO 419788. Part GN 893837.1. | Subject to the conservation covenant referred to in section 46(3). |
-| Lake Koitiata site | 41.4650 hectares, more or less, being Section 492 Rangitikei District. All GN 6143991.1. | Subject to section 19(1)(a) of the Reserves Act 1977 for the purposes of a scenic reserve. |
-| Marton Golf Course | 50.8260 hectares, more or less, being Section 356 Rangitikei District. All Computer Freehold Register WN 9D/277. | Subject to section 17 of the Reserves Act 1977 for the purposes of a recreation reserve.<br>Subject to the existing lease (B. 193460.1) dated 10 September 1991 between the Marton Golf Club Incorporated and Her Majesty the Queen.<br>Subject to unregistered variation of lease B. 193460.1 dated 11 September 2003. |
-| Lake Hickson site | 5.3218 hectares, more or less, being Lot 1 DP 403965. Part transfer 7870340.1. | Subject to open space covenant 7557271.1.<br>Subject to right to drain sewage created by Transfer B. 287722.1.<br>Appurtenant right to convey water and a right of way created by Transfer B. 287722.2.<br>Appurtenant pedestrian right of way created by Easement Instrument 7860242.3.<br>The easements created by Easement Instrument 7860242.3 are subject to section 243(a) of the Resource Management Act 1991.<br>Subject to consent notice pursuant to section 221 of the Resource Management Act 1991–7860242.2. |
-| Lake William site | 5.2511 hectares, more or less, being Lot 2 DP 403965. Part Transfer 7870340.1.<br>4.8300 hectares, more or less, being Section 1 SO 421378. Part Transfer 320033. | The following encumbrances apply only in relation to Lot 2 DP 403965:<br>Subject to open space covenant 7522341.1.<br>Subject to right to convey water and right to convey electricity created by Easement Instrument 7860242.5.<br>Appurtenant right to convey water created by Transfer B. 287722.2.<br>Appurtenant pedestrian right of way created by Easement Instrument 7860242.4.<br>The easements created by Easement Instruments 7860242.4 and 7860242.5 are subject to section 243(a) of the Resource Management Act 1991.<br>Subject to consent notice pursuant to section 221 of the Resource Management Act 1991–7860242.2.<br>Subject to an unregistered licence to occupy to the Manawatu Water Ski Club. |
+| Pukepuke Lagoon House site | 0.3036 hectares, more or less, being Section 1 SO 428401. Part B 212575.1. | Together with a right of way easement in gross over C on DP 70917. Created by B 212575.3 (to be varied).<br>Together with the right of way easement referred to in [section 45(3)](#DLM2274934).<br>Together with the right of way easement in gross referred to in [section 45(5)](#DLM2274934). |
+| Waimahora Stream site | 19.2142 hectares, more or less, being Section 1 SO 419788. Part GN 893837.1. | Subject to the conservation covenant referred to in [section 46(3)](#DLM2274935). |
+| Lake Koitiata site | 41.4650 hectares, more or less, being Section 492 Rangitikei District. All GN 6143991.1. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve. |
+| Marton Golf Course | 50.8260 hectares, more or less, being Section 356 Rangitikei District. All Computer Freehold Register WN 9D/277. | Subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977 for the purposes of a recreation reserve.<br>Subject to the existing lease (B. 193460.1) dated 10 September 1991 between the Marton Golf Club Incorporated and Her Majesty the Queen.<br>Subject to unregistered variation of lease B. 193460.1 dated 11 September 2003. |
+| Lake Hickson site | 5.3218 hectares, more or less, being Lot 1 DP 403965. Part transfer 7870340.1. | Subject to open space covenant 7557271.1.<br>Subject to right to drain sewage created by Transfer B. 287722.1.<br>Appurtenant right to convey water and a right of way created by Transfer B. 287722.2.<br>Appurtenant pedestrian right of way created by Easement Instrument 7860242.3.<br>The easements created by Easement Instrument 7860242.3 are subject to [section 243(a)](../1991/69-resource-management-act-1991.md#DLM237620) of the Resource Management Act 1991.<br>Subject to consent notice pursuant to section 221 of the Resource Management Act 1991–7860242.2. |
+| Lake William site | 5.2511 hectares, more or less, being Lot 2 DP 403965. Part Transfer 7870340.1.<br>4.8300 hectares, more or less, being Section 1 SO 421378. Part Transfer 320033. | The following encumbrances apply only in relation to Lot 2 DP 403965:<br>Subject to open space covenant 7522341.1.<br>Subject to right to convey water and right to convey electricity created by Easement Instrument 7860242.5.<br>Appurtenant right to convey water created by Transfer B. 287722.2.<br>Appurtenant pedestrian right of way created by Easement Instrument 7860242.4.<br>The easements created by Easement Instruments 7860242.4 and 7860242.5 are subject to [section 243(a)](../1991/69-resource-management-act-1991.md#DLM237620) of the Resource Management Act 1991.<br>Subject to consent notice pursuant to [section 221](../1991/69-resource-management-act-1991.md#DLM237203) of the Resource Management Act 1991–7860242.2.<br>Subject to an unregistered licence to occupy to the Manawatu Water Ski Club. |
 | Mōtū Karaka | 28.7000 hectares, more or less, being Section 1 SO 421260. Part *Gazette* Notice 875442.1. | Subject to section 19(1)(a) of the Reserves Act 1977 for the purposes of a scenic reserve. |
-| Ruatangata site | 8.4354 hectares, more or less, being Section 5 SO 417422. All computer freehold register 490036. | Subject to the unregistered lease dated 23 February 1972 between Her Majesty the Queen and John Donald Wilkie.<br>Subject to the easements referred to in section 49(2)(a) and (b).<br>Together with a right of way easement over A on SO 417422 created by Easement Instrument 8468780.1. |
-| Pākiki | 19.8480 hectares, more or less, being Lots 1, 2, and 3 DP 47116 and Section 10 Block XI Mangawhero Survey District. All Transfer 416726.4 and all GN 506931.1. | Subject to section 19(1)(a) of the Reserves Act 1977 for the purposes of a scenic reserve. |
-| Lake Ngaruru site | 1.5456 hectares, more or less, being Sections 1 and 2 SO 420609. Part *Gazette* 1874 p 692. | Subject to the covenant referred to in section 50(3). |
-| Pakapakatea | 14.9526 hectares, more or less, being Section 1 SO 420870. Part *Gazette* 1879 p 469 and all GN 335904.1. | Subject to section 23 of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
-| Waitapu | 11.0474 hectares, more or less, being Section 1 SO 420489. All *Gazette* 1974 p 754. | Subject to section 23 of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
+| Ruatangata site | 8.4354 hectares, more or less, being Section 5 SO 417422. All computer freehold register 490036. | Subject to the unregistered lease dated 23 February 1972 between Her Majesty the Queen and John Donald Wilkie.<br>Subject to the easements referred to in [section 49(2)(a) and (b)](#DLM2274939).<br>Together with a right of way easement over A on SO 417422 created by Easement Instrument 8468780.1. |
+| Pākiki | 19.8480 hectares, more or less, being Lots 1, 2, and 3 DP 47116 and Section 10 Block XI Mangawhero Survey District. All Transfer 416726.4 and all GN 506931.1. | Subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 for the purposes of a scenic reserve. |
+| Lake Ngaruru site | 1.5456 hectares, more or less, being Sections 1 and 2 SO 420609. Part *Gazette* 1874 p 692. | Subject to the covenant referred to in [section 50(3)](#DLM2274940). |
+| Pakapakatea | 14.9526 hectares, more or less, being Section 1 SO 420870. Part *Gazette* 1879 p 469 and all GN 335904.1. | Subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
+| Waitapu | 11.0474 hectares, more or less, being Section 1 SO 420489. All *Gazette* 1974 p 754. | Subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
 
 **Reprints notes**
 
@@ -1798,6 +1804,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
