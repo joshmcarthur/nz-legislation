@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 1 August 2020
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -174,7 +174,7 @@ Title
 
 **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, table row 1 of the Tax Administration Act 1994
 
-**study grant** means a basic grant or independent circumstances grant under regulations under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
+**study grant** means a basic grant or independent circumstances grant under regulations under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
 
 **tailored agreement** means an agreement under [section 137A](#DLM6491326)
 
@@ -248,6 +248,7 @@ Title
 - Section 2(1) **State housing liabilities**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **statement of corporate intent**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **study grant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **study grant**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **subsidiary**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **tailored agreement**: inserted, on 28 May 2015, by [section 4](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481222) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) **tenant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -1519,7 +1520,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
 - (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
 - (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
-- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (d) an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
@@ -1532,6 +1533,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 66: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 66 **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 66 **benefit** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 66 **Corporation**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 66 **Corporation housing**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 66 **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -5755,6 +5757,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64): [Part 1](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86366)
 
