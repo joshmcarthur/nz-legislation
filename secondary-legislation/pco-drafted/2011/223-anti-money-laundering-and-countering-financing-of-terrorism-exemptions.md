@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2020-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2020
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -132,13 +132,13 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 <a id="LMS237454"></a>
 
-#### 6AB Exemption of Racing Industry Transition Agency from some duties under section 31 of Act
+#### 6AB Exemption of TAB NZ from some duties under section 31 of Act
 
-The Racing Industry Transition Agency (the **Agency**), in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and the NZRB involving less than $10,000.
+TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and TAB NZ involving less than $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6AB: inserted, on 1 August 2019, by [regulation 4](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95108) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 6AB: replaced, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -166,9 +166,9 @@ The Racing Industry Transition Agency (the **Agency**), in carrying out its duti
 
 <a id="LMS237457"></a>
 
-#### 7A Certain transactions with Racing Industry Transition Agency exempt from section 49(2) of Act
+#### 7A Certain transactions with TAB NZ exempt from section 49(2) of Act
 
-(1) This regulation applies to 1 or more of the following transactions that take place between a person and the Racing Industry Transition Agency (the **Agency**):
+(1) This regulation applies to 1 or more of the following transactions that take place between a person and TAB NZ:
 
 - (a) the purchase of vouchers below $10,000:
 - (b) the redemption of vouchers below $10,000:
@@ -184,6 +184,8 @@ The Racing Industry Transition Agency (the **Agency**), in carrying out its duti
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 August 2019, by [regulation 5](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95111) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 7A heading: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 7A(1): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -366,7 +368,7 @@ The Racing Industry Transition Agency (the **Agency**), in carrying out its duti
 - (a) has a maximum possible value at any one time of less than,—
   - (i) if the stored value instrument is redeemable for cash, $1,000:
   - (ii) if the stored value instrument is not redeemable for cash, $5,000:
-  - (iii) if the stored value instrument is a voucher issued by the Racing Industry Transition Agency (the **Agency**), $10,000; and
+  - (iii) if the stored value instrument is a voucher issued by TAB NZ, $10,000; and
 - (b) is not capable of being reloaded with $10,000 or more in any consecutive 12-month period; and
 - (c) is not capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
@@ -388,7 +390,7 @@ The Racing Industry Transition Agency (the **Agency**), in carrying out its duti
   - (ii) any account or other arrangement associated with the value stored on the device; but
 - (c) does not include a credit card or a debit card
 
-**voucher** includes any document or other instrument issued by the Agency to a person that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
+**voucher** includes any document or other instrument issued by TAB NZ to a person that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
 
 - (a) it can be redeemed for cash:
 - (b) it can be split or consolidated for use in 2 or more transactions.
@@ -397,8 +399,10 @@ The Racing Industry Transition Agency (the **Agency**), in carrying out its duti
 
 - Regulation 15: replaced, on 30 June 2013, by [regulation 8](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211141) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
 - Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 6(1)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(1)(a)(iii): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Regulation 15(3) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 6(2)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
 - Regulation 15(3) **voucher**: inserted, on 1 August 2019, by [regulation 6(3)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(3) **voucher**: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -654,11 +658,12 @@ A relevant service provided in respect of a special bank account within the mean
 - (l) issuing, or undertaking liability under, life insurance policies as an insurer:
 - (m) money or currency changing.
 
-(3) Anything done by a casino or the New Zealand Racing Board is not an occasional activity for the purposes of the Act.
+(3) Anything done by a casino or TAB NZ is not an occasional activity for the purposes of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: inserted, on 18 January 2018, by [regulation 12](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498612) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+- Regulation 24A(3): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -698,6 +703,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2020](../2020/91-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS343315) (LI 2020/91)
 
