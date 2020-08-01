@@ -9,9 +9,9 @@ assent: "2012-11-19"
 
 # Ngāti Manuhiri Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/90/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/90/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 August 2020
 
 **Assent:** 19 November 2012
 
@@ -127,7 +127,7 @@ This Act binds the Crown.
 
 (1) Ka whakaaetia e te Karauna i hē te whakatutuki i ngā aureretanga o Ngāti Manuhiri nō mai rā anō i runga i te tika me te pono ā, kua roa rawa te whakaaetanga me te whakatutukitanga o ēnei nawe.
 
-(2) Ka whakaaetia e te Karauna, nā te hokonga o te rohe whānui rawa e kīia ana “ko Mahurangi me Ōmaha” i te tau 1841, i takahi ai te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono:
+(2) Ka whakaaetia e te Karauna, nā te hokonga o te rohe whānui rawa e kīia ana “ko Mahurangi me Ōmaha” i te tau 1841, i takahi ai te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono:
 
 - (a) nā te kore whakahaere uiuitanga i ngā mana tuku iho i te wā i hokona ai ēnei whenua;
 - (b) nā te hokonga o ēnei whenua me te kore aronga atu me te whakaaetanga kore o Ngāti Manuhiri; ā
@@ -143,9 +143,9 @@ This Act binds the Crown.
 
 (4) Ka whakaetia e te Karauna te whakaritenga i roto i te tohuōkawa o Mangawhai i te tau 1854 kia “whakapauhia te 10 ōrau o ngā moni mai i te hokonga o tēnei poraka ….hei oranga mō ngā Māori” ā, ka tukuna he utu moni ki ngā kaihoko i te tau 1874. Nō te Karauna anō te hapa mō tana kūaretanga ki te pupuri kōrero hāngai i muri i te tau 1874 ā, kāhore ngā kaihoko i whiwhi painga tūturu e ai ki te whakaritenga “10 ōrau” atu i tēnei tau.
 
-(5) Ka whakaaetia e te Karauna nāna i whiu tētahi rangatira nō Ngāti Manuhiri mō tana muru i ngā kainoho whenua i Matakana nā te akiaki i a ia ki te tuku i ōna pānga ki ētahi whenua ki wāhi kē, ahakoa tōna hiahia kia puritia tonutia e ia ā, he takahi tēnei i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+(5) Ka whakaaetia e te Karauna nāna i whiu tētahi rangatira nō Ngāti Manuhiri mō tana muru i ngā kainoho whenua i Matakana nā te akiaki i a ia ki te tuku i ōna pānga ki ētahi whenua ki wāhi kē, ahakoa tōna hiahia kia puritia tonutia e ia ā, he takahi tēnei i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono.
 
-(6) Ka whakaaetia e te Karauna, nā te whakahaere me te papānga o ngā ture whenua Māori, tae atu ki te tuku taitara ki ngā tāngata takitahi nō Ngāti Manuhiri, tēnā ki te iwi, ki te hapū rānei, i mōrearea ai te tapahi, te whakawehewehe me te rironga atu o ēnei whenua ā, taro rawa ake ka kino anō te papānga ki a Ngāti Manuhiri. Nā tēnei mahi āna, ka waimehatia anōtia ngā tikanga ā-iwi tuku iho o Ngāti Manuhiri. Nō te Karauna anō te hapa mō te kore whakarato ōna i ngā kaupapa e noho haumaru ai ēnei tikanga ā, he takahi anō tērā i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+(6) Ka whakaaetia e te Karauna, nā te whakahaere me te papānga o ngā ture whenua Māori, tae atu ki te tuku taitara ki ngā tāngata takitahi nō Ngāti Manuhiri, tēnā ki te iwi, ki te hapū rānei, i mōrearea ai te tapahi, te whakawehewehe me te rironga atu o ēnei whenua ā, taro rawa ake ka kino anō te papānga ki a Ngāti Manuhiri. Nā tēnei mahi āna, ka waimehatia anōtia ngā tikanga ā-iwi tuku iho o Ngāti Manuhiri. Nō te Karauna anō te hapa mō te kore whakarato ōna i ngā kaupapa e noho haumaru ai ēnei tikanga ā, he takahi anō tērā i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono.
 
 (7) Ka whakaaetia anōtia e te Karauna ngā utu teitei o roto i te tikanga tautuhi taitara a te Kōti Whenua Māori, tae atu ki ngā utu ā-rūri, ā-whakawā hoki, i riro whenua atu anō ai nō Ngāti Manuhiri.
 
@@ -158,7 +158,7 @@ This Act binds the Crown.
 - (c) Ka whakatairangatia he hanganga ā-ture, te Little Barrier Island Purchase Act 1894 ā, ka whakamahia e ia kia hokona heretia ngā hea o aua tāngata takitahi i whakahē ai ki te hoko; ā
 - (d) Ka tūkinotia te mana o ngā uri nō Ngāti Manuhiri i te motu e noho ana, tae atu ki ngā tāngata i whakahē atu ki te kamupeniheihana mō ō rātou hea i tangohia ai i raro i te Ture me tō rātou peitanga atu i te tau 1869.
 
-Ka whakaaetia e te Karauna, kāhore i tika ngā āhuatanga i riro atu ai ki a ia te mana whakahaere o Hauturu ā, nā konā i takahi ai te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+Ka whakaaetia e te Karauna, kāhore i tika ngā āhuatanga i riro atu ai ki a ia te mana whakahaere o Hauturu ā, nā konā i takahi ai te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono.
 
 (10) Ka whakaetia anōtia e te Karauna:
 
@@ -169,7 +169,7 @@ Ka whakaaetia e te Karauna, kāhore i tika ngā āhuatanga i riro atu ai ki a ia
 
 (12) Ka whakaaetia e te Karauna i haere tonu tōna hokonga o ngā whenua i whakawākia i te Kōti Whenua Māori, ko ērā i pupuri pānga ai a Ngāti Manuhiri tae atu ki ngā hokonga mai i te tamariki. Ka whakaaetia anōtia e te Karauna tōna hapa ki te aroturuki i te papānga o ōna hokonga ki runga i ngā pānga whenua o Ngāti Manuhiri ā, hāunga anō ngā whakaritenga mārama o ngā whakakitenga o te Kōmihana Stout-Ngata i te tau 1907, ka haere tonu tōna hokohoko whenua tae atu ki te poraka whakamutunga e toe ana ki a rātou, arā, ko Pākiri Nama 1 tērā.
 
-(13) Ka whakaaetia e te Karauna, neke atu i te 1900 ngā uri o Ngāti Manuhiri i mahue mai hei tangata whenua kore ā, nō te Karauna anō te hē ki te whakaū whenua e tika ana ki a Ngāti Manuhiri mō ō rātou hiahia o nāianei, ā ngā tau e heke mai ana ā, he takahi tērā i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono. Nā konā i raru ai te whakawhanaketanga ā-hapori, ā-ōhanga, ā-tikanga anō hoki o Ngāti Manuhiri hei iwi, i waimeha ai te āheinga o Ngāti Manuhiri ki te whakamarumaru, ki te whakahaere hoki i ō rātou taonga tae atu ki te reo Māori, ki ō rātou wāhi tapu, ki te mau tonu i a rātou ō rātou hononga ki ō rātou whenua tuku iho. I tua atu, ka whakaaetia e te Karauna nā ēnei mahi āna ka kino rawa te papānga ki te oranga tonutanga o Ngāti Manuhiri i tēnei wā.
+(13) Ka whakaaetia e te Karauna, neke atu i te 1900 ngā uri o Ngāti Manuhiri i mahue mai hei tangata whenua kore ā, nō te Karauna anō te hē ki te whakaū whenua e tika ana ki a Ngāti Manuhiri mō ō rātou hiahia o nāianei, ā ngā tau e heke mai ana ā, he takahi tērā i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono. Nā konā i raru ai te whakawhanaketanga ā-hapori, ā-ōhanga, ā-tikanga anō hoki o Ngāti Manuhiri hei iwi, i waimeha ai te āheinga o Ngāti Manuhiri ki te whakamarumaru, ki te whakahaere hoki i ō rātou taonga tae atu ki te reo Māori, ki ō rātou wāhi tapu, ki te mau tonu i a rātou ō rātou hononga ki ō rātou whenua tuku iho. I tua atu, ka whakaaetia e te Karauna nā ēnei mahi āna ka kino rawa te papānga ki te oranga tonutanga o Ngāti Manuhiri i tēnei wā.
 
 (14) Ka whakaaetia e te Karauna, nā runga i ngā kaupapa whakawhanake whenua, i ngaro atu ai ngā huarahi e taea ai te noho ki runga me te whakamahi i ō rātou whenua ā, nā te whakawehewehenga o aua whenua ka puta he āhuatanga ōhanga kore ā, ka tautokona anōtia te rironga whenua atu anō.
 
@@ -235,9 +235,9 @@ The Crown acknowledges that it acted in an unreasonable and unfair manner to sec
 
 (1) Ka whakaaetia e te Karauna te kaha me ngā pakanga o ngā tūpuna o Ngāti Manuhiri ki te whai i ō rātou kerēme mō te whakatikatika me te whakatau pono ā, ka tuku tēnei whakapāhatanga atu ki a Ngāti Manuhiri, ki ō rātou tūpuna me ō rātou uri.
 
-(2) Ka nui te pōuritanga o te Karauna mō ōna takahitanga i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono i ruarua ai ngā whenua o Ngāti Manuhiri tae rawa ake ki te tau 1865. Ka pōuri anō te Karauna mō tana whakamarumaru kore i ngā whenua e toe tonu ana ki a Ngāti Manuhiri, mō taua ngaronga i kino rawa ai ngā papānga mō te oranga tonutanga ā-tikanga, ā-ōhanga, ā-tinana o Ngāti Manuhiri e pā kaha ana i ēnei wā tonu.
+(2) Ka nui te pōuritanga o te Karauna mō ōna takahitanga i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono i ruarua ai ngā whenua o Ngāti Manuhiri tae rawa ake ki te tau 1865. Ka pōuri anō te Karauna mō tana whakamarumaru kore i ngā whenua e toe tonu ana ki a Ngāti Manuhiri, mō taua ngaronga i kino rawa ai ngā papānga mō te oranga tonutanga ā-tikanga, ā-ōhanga, ā-tinana o Ngāti Manuhiri e pā kaha ana i ēnei wā tonu.
 
-(3) He herenga kore te whakapāhatanga a te Karauna mō tōna kore aronga ki ōna herenga ki a Ngāti Manuhiri i raro i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367). Mā tēnei whakataunga e hiahia ana te Karauna kia rīpenetā mō ōna hapa, kia tīmatahia hoki tētahi tikanga whakatikatika. Ko te kōingo o te Karauna, ki te hanga hononga hou ki a Ngāti Manuhiri e ai ki te Tiriti o Waitangi me ōna mātāpono, kia mahitahi ai a Ngāti Manuhiri me te Karauna, ko te otinga iho, ko te whakaoranga anō o Ngāti Manuhiri.
+(3) He herenga kore te whakapāhatanga a te Karauna mō tōna kore aronga ki ōna herenga ki a Ngāti Manuhiri i raro i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). Mā tēnei whakataunga e hiahia ana te Karauna kia rīpenetā mō ōna hapa, kia tīmatahia hoki tētahi tikanga whakatikatika. Ko te kōingo o te Karauna, ki te hanga hononga hou ki a Ngāti Manuhiri e ai ki te Tiriti o Waitangi me ōna mātāpono, kia mahitahi ai a Ngāti Manuhiri me te Karauna, ko te otinga iho, ko te whakaoranga anō o Ngāti Manuhiri.
 
 **Apology**
 
@@ -577,9 +577,15 @@ In this Act, unless the context requires another meaning,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4326772"></a>
 
@@ -1956,11 +1962,11 @@ The Crown (acting by and through the chief executive of the land holding agency)
 - (a) the trustees are entitled to the rental proceeds paid for the licensed land to the trustees of the Crown forestry rental trust under the Crown forestry licence since the commencement of the licence; and
 - (b) all the provisions of the Crown forestry rental trust deed apply on the basis that the trustees are the confirmed beneficiaries in relation to the licensed land.
 
-(3) The Crown must give notice under [section 17(4)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192331) of the Crown Forest Assets Act 1989 in respect of the Crown forestry licence, even though the Waitangi Tribunal has not made a recommendation under section 8HB(1)(a) of the Treaty of Waitangi Act 1975 for the return of the licensed land.
+(3) The Crown must give notice under [section 17(4)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192331) of the Crown Forest Assets Act 1989 in respect of the Crown forestry licence, even though the Waitangi Tribunal has not made a recommendation under [section 8HB(1)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 for the return of the licensed land.
 
 (4) Notice given by the Crown under subsection (3) has effect as if—
 
-- (a) the Waitangi Tribunal had made a recommendation under section 8HB(1)(a) of the Treaty of Waitangi Act 1975 for the return of the licensed land; and
+- (a) the Waitangi Tribunal had made a recommendation under [section 8HB(1)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 for the return of the licensed land; and
 - (b) the recommendation had become final on the settlement date.
 
 (5) The trustees are the licensors under the Crown forestry licence as if the licensed land had been returned to Māori ownership—
@@ -2206,7 +2212,13 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 120(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4326976"></a>
 
@@ -2594,6 +2606,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Ngāti Manuhiri Claims Settlement Amendment Act 2015](../2015/28-ngati-manuhiri-claims-settlement-amendment-act-2015.md#DLM6404300) (2015 No 28)
 
