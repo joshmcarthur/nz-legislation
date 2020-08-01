@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 402(1)(k) and (t)(i)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Construction, makes the following regulations.
+Pursuant to [section 402(1)(k) and (t)(i)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Construction, makes the following regulations.
 
 **Regulations**
 
@@ -97,7 +97,7 @@ In these regulations, unless the context requires otherwise,—
 - (m) Bachelor of Construction:
 - (n) Bachelor of Engineering:
 - (o) a qualification in the field of building design or construction—
-  - (i) at or above level 6 in the New Zealand Qualifications Framework administered by the New Zealand Qualifications Authority (established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+  - (i) at or above level 6 in the New Zealand Qualifications Framework administered by the New Zealand Qualifications Authority (continued by [section 430](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020); or
   - (ii) equivalent to a qualification in subparagraph (i).
 
 <details><summary>Amendment history</summary>
@@ -107,6 +107,7 @@ In these regulations, unless the context requires otherwise,—
 - Regulation 3 **building control function** paragraph (r): replaced, on 1 July 2017, by [regulation 4(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 3 **building control function** paragraph (ra): inserted, on 1 July 2017, by [regulation 4(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 3 **specified New Zealand qualification**: inserted, on 1 July 2017, by [regulation 4(1)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 3 **specified New Zealand qualification** paragraph (o)(i): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -668,6 +669,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049164) (LI 2017/14)
 
