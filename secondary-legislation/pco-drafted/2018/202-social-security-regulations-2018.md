@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2020
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -465,16 +465,16 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **approved early childhood education programme** means a programme of early childhood education that—
 
-- (a) is provided by any of the following (within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (a) is provided by any of the following (within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
   - (i) a licensed early childhood service:
-  - (ii) a playgroup that is a certificated playgroup under the [Education (Playgroups) Regulations 2008](../2008/205-education-playgroups-regulations-2008.md#DLM1396400); and
+  - (ii) a playgroup that is a certified playgroup under the [Education (Playgroups) Regulations 2008](../2008/205-education-playgroups-regulations-2008.md#DLM1396400); and
 - (b) charges a uniform monetary fee for the participation of children in the programme
 
 **childcare assistance** means a childcare subsidy or an OSCAR subsidy
 
 **childcare subsidy** means the subsidy of the kind provided for in [regulations 30 to 37](#LMS96309)
 
-**cohort entry policy**, in relation to a school, means a cohort entry policy adopted by the school under [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**cohort entry policy**, in relation to a school, means a cohort entry policy adopted by the school under [section 63](../../../act/public/2020/38-education-and-training-act-2020.md#LMS204303) of the Education and Training Act 2020
 
 **eligible child**—
 
@@ -505,7 +505,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
   - (ii) is likely to continue for more than 6 months; but
 - (b) in relation to deciding whether childcare assistance granted to a person because the person, or some other person, has a serious disability or illness should continue to be paid, means a physical, medical, psychological, or psychiatric condition that reduces the person’s or the other person’s (as the case may be) independent function
 
-**tertiary educational institution** means an institution within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**tertiary educational institution** means an institution within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **total income**, in relation to a child’s caregiver, means the sum of—
 
@@ -518,6 +518,15 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 (2) For the purposes of the definition of approved early childhood education programme, the provider of the programme charges a uniform monetary fee for children to participate in the programme even if, in the case of families with 2 or more children, it charges for a second or further child a uniform fee that is less than the uniform fee charged for a first or an only child.
 
 SR 2004/268 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1) **approved early childhood education programme** paragraph (a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **approved early childhood education programme** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **cohort entry policy**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **tertiary educational institution**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96299"></a>
 
@@ -634,7 +643,7 @@ SR 2004/268 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A childcare subsidy may be paid for a child only if the child is a dependent child—
 
 - (a) who is no older than 5 years and 28 days, and is not yet attending school; or
-- (b) who is 5 years old, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) may be enrolled in that school not earlier than the child’s fifth birthday on a date that is a term start date or a mid-term start date; or
+- (b) who is 5 years old, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 64(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS204304) of the Education and Training Act 2020) may be enrolled in that school not earlier than the child’s fifth birthday on a date that is a term start date or a mid-term start date; or
 - (c) who is under 6 years old, and for whom a child disability allowance is payable.
 
 (2) Eligibility under subclause (1)(b) ends on the first term start date or mid-term start date to occur on or after the child’s fifth birthday.
@@ -645,6 +654,7 @@ SR 2004/268 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 30(1)(b): amended, on 1 January 2020, by [regulation 4(1)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
 - Regulation 30(2): replaced, on 1 January 2020, by [regulation 4(2)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
 - Regulation 30(3): inserted, on 1 January 2020, by [regulation 4(2)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
@@ -700,9 +710,15 @@ A childcare subsidy for a child is available under [regulation 32](#LMS96311) on
 - (c) any activity specified in [section 146(1)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783387) of the Act that the caregiver is required to undertake under that section or is undertaking under [section 324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act:
 - (d) an employment-related training course offered by a course-provider accredited by the New Zealand Qualifications Authority:
 - (e) any other employment-related training course approved by MSD:
-- (f) a course of study at a secondary school (within the meaning of [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary educational institution.
+- (f) a course of study at a secondary school (within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) or a tertiary educational institution.
 
 SR 2004/268 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(f): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96313"></a>
 
@@ -800,9 +816,15 @@ An OSCAR subsidy for a child is available under [regulation 41](#LMS96321) only 
 - (a) employment (whether full-time or part-time, and whether permanent, temporary, or casual):
 - (b) any activity specified in [section 146(1)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783387) of the Act that the caregiver is required to undertake under that section or is undertaking under [section 324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act:
 - (c) an employment-related training course offered by a course-provider accredited by the New Zealand Qualifications Authority:
-- (d) a course of study at a secondary school (within the meaning of [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary educational institution.
+- (d) a course of study at a secondary school (within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) or a tertiary educational institution.
 
 SR 2004/268 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96321"></a>
 
@@ -2010,7 +2032,7 @@ For the purposes of [sections 131 to 134](../../../act/public/2018/32-social-sec
 - (b) an early childhood education programme approved by MSD having regard to all relevant approval criteria (if any) prescribed for the purposes of this paragraph by the Minister by a written notice—
   - (i) of the kind referred to in [section 430(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784001) of the Act; and
   - (ii) published and notified as required by [section 430(3) and (4)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784001) of the Act; or
-- (c) a programme of early childhood education provided by a school that is currently designated under [section 152(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 as a correspondence school.
+- (c) a programme of early childhood education provided by a school that is currently designated under [section 196(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177833) of the Education and Training Act 2020 as a distance school.
 
 **core check**, for a child and a programme to which [section 134(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783370) of the Act applies, means a check—
 
@@ -2018,9 +2040,16 @@ For the purposes of [sections 131 to 134](../../../act/public/2018/32-social-sec
 - (b) done under, and identified in contract or funding arrangements as an essential part of, the programme; and
 - (c) funded, directly or indirectly, through Vote Health
 
-**registered school** has the meaning given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**registered school** has the meaning given by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 1964 No 136 [ss 60RA(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90 **approved early childhood education programme** paragraph (c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 90 **registered school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96483"></a>
 
@@ -2210,7 +2239,7 @@ SR 1998/270 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) the person is caring on a full-time basis for a person with a health condition, an injury, or a disability of a kind that requires that person to be cared for full-time; or
 - (c) the person is engaged in full-time study of a kind approved by MSD; or
 - (d) both the following apply:
-  - (i) the person is actively engaged in teaching the person’s dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (i) the person is actively engaged in teaching the person’s dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 38](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176208) or [39](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176209) of the Education and Training Act 2020; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family’s circumstances; or
 - (e) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
   - (i) is aged less than 3 years; and
@@ -2227,6 +2256,12 @@ SR 1998/270 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1998/270 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 102(2)(d)(i): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="LMS96500"></a>
 
 #### 103 Exemption from work-test obligations: work-tested sole parents receiving jobseeker support
@@ -2242,7 +2277,7 @@ SR 1998/270 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) whose welfare would be unduly harmed if the person attended employment or training; and
   - (ii) for whom satisfactory alternative care arrangements are not available to, or unable to be made by, the caregiver; or
 - (b) both of the following apply:
-  - (i) the person is actively engaged in teaching the person’s dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (i) the person is actively engaged in teaching the person’s dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 38](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176208) or [39](../../../act/public/2020/38-education-and-training-act-2020.md#LMS176209) of the Education and Training Act 2020; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family’s circumstances; or
 - (c) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
   - (i) is aged less than 3 years; and
@@ -2254,6 +2289,12 @@ SR 1998/270 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) there are other mitigating circumstances involved (for example, home schooling is a reasonable option because the nearest school is a significant distance away).
 
 SR 1998/270 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103(2)(b)(i): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96501"></a>
 
@@ -2268,7 +2309,7 @@ SR 1998/270 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) at least 27 weeks pregnant; or
   - (ii) less than 27 weeks pregnant, if MSD is satisfied that the person is suffering from complications arising from the pregnancy; or
 - (c) the person meets the criteria for jobseeker support on the health condition, injury, or disability ground in [section 21(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783146) or [22(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783149) of the Act; or
-- (d) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (d) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 452(1)(c)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; or
 - (e) the person is engaged in study of a kind approved by MSD, and was so engaged when the person became subject to the work test; or
 - (f) the person is engaged in full-time study of a kind approved by MSD; or
 - (g) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
@@ -2276,6 +2317,12 @@ SR 1998/270 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) is not a dependent child of that person.
 
 SR 1998/270 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 104(2)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96506"></a>
 
@@ -5685,13 +5732,19 @@ SR 2012/210 r 5F
 
 **primary health organisation** means an organisation funded under the National Primary Health Organisation Service Agreement to provide primary health services to people enrolled with that organisation
 
-**registered school** has the meaning given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**registered school** has the meaning given by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **social worker** means a person employed in the speciality of social work by an agency other than the department for the time being responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **youth worker** means a person with a qualification or training in youth work who is employed in that speciality.
 
 SR 2012/209 rr 3, 4
+
+<details><summary>Amendment history</summary>
+
+- Regulation 273(3) **registered school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS96936"></a>
 
@@ -6416,15 +6469,23 @@ Every health practitioner who provides health services to young persons and who 
 
 Every health practitioner who provides health services to young persons under an Integrated Family Health Centre framework
 
-Every organisation (within the meaning of [section 159B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989)
+Every tertiary education organisation within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 Every primary health organisation
 
-Every private training establishment (within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989)
+Every private training establishment (within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020)
 
 Every registered school
 
-Every service provider (within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) that operates a licensed early childhood service.
+Every service provider (within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) that operates a licensed early childhood service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 every organisation: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 7 every private training establishment: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 7 every service provider: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS97187"></a>
 
@@ -6927,9 +6988,16 @@ In this Part, unless the context otherwise requires,—
 
 **educator** has the meaning given to it by [regulation 3](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412506) of the Education (Early Childhood Services) Regulations 2008
 
-**home-based education and care service** has the meaning given to it by [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**home-based education and care service** has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**service provider** has the meaning given to it by [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**service provider** has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 17 **home-based education and care service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 8 clause 17 **service provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS97065"></a>
 
@@ -7572,6 +7640,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353491) (LI 2020/111)
 
