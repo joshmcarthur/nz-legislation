@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Gambling (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -62,7 +62,7 @@ These regulations come into force on 1 February 2016.
 - (a) a club that the Secretary is satisfied intends to operate gambling equipment at a non-commercial class 4 venue that—
   - (i) it owns or leases; and
   - (ii) is mainly for the use of club members:
-- (b) the Racing Industry Transition Agency:
+- (b) TAB NZ:
 - (c) a racing club
 
 **category B application** means, in relation to an application for a class 4 operator's licence or a class 4 venue licence, an application that is not a category A application
@@ -88,7 +88,7 @@ These regulations come into force on 1 February 2016.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **category A application** paragraph (b): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 3(1) **category A application** paragraph (b): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Regulation 3(1A): inserted, on 8 September 2017, by [regulation 4](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427132) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
 
 </details>
@@ -804,8 +804,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Gambling (Fees) Amendment Regulations 2020](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360243) (LI 2020/137)
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
+[Gambling (Fees) Amendment Regulations 2020](../2020/137-gambling-fees-amendment-regulations-2020.md#LMS360243) (LI 2020/137)
 
 [Gambling (Fees) Amendment Regulations 2017](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427124) (LI 2017/264)
