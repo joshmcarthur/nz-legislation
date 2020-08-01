@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 28 March 2017
 
@@ -2384,13 +2384,14 @@ The purpose of this subpart is to enable an intelligence and security agency to 
 In this subpart, **restricted information** means—
 
 - (a) information that a revenue officer must keep confidential under [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994:
-- (b) information relating to national student numbers assigned by the Secretary of Education under [section 343](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 to students enrolled with a tertiary education provider:
+- (b) information relating to national student numbers assigned by the Secretary of Education under [clause 3](../2020/38-education-and-training-act-2020.md#LMS267885) of Schedule 24 of the Education and Training Act 2020 to students enrolled with a tertiary education provider:
 - (c) information relating to an adoption held by the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
 - (d) photographic images used for driver licences that are stored under [section 28(5)](../1998/110-land-transport-act-1998.md#DLM434559) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
 
 - Section 135(a): replaced, on 18 March 2019, by [section 366](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55705) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 135(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -6561,6 +6562,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 22](../2019/56-statutes-amendment-act-2019.md#LMS58994)
 
