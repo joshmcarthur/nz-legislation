@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 29 August 2011
 
@@ -427,9 +427,15 @@ where—
 
 (2) Despite any enactment or rule of law, if a provision in an agreement for a bonded scholarship conflicts with this section, this section prevails.
 
-(3) In this section, **bonded scholarship** means an allowance or agreement that is declared under [section 307AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 to be a bonded scholarship.
+(3) In this section, **bonded scholarship** means an allowance or agreement that is declared under [clause 11](../2020/38-education-and-training-act-2020.md#LMS289523) of Schedule 9 of the Education and Training Act 2020 to be a bonded scholarship.
 
 1992 No 141 [s 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3180070"></a>
 
@@ -1583,8 +1589,15 @@ In [sections 54 to 60](#DLM3885532),—
 
 **programme of study** means a programme of study that—
 
-- (a) is 32 weeks or longer in duration in any 52-week period and at least 0.8 of equivalent full-time student units, as determined in accordance with the formula used for the purposes of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (b) is 12 weeks or longer in duration in any 52-week period and at least 0.3 of equivalent full-time student units, as determined in accordance with the formula used for the purposes of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 or the equivalent on a pro-rata basis (as set out in the loan entry threshold table that is used for student loan entitlement purposes).
+- (a) is 32 weeks or longer in duration in any 52-week period and at least 0.8 of equivalent full-time student units, as determined in accordance with the formula used for the purposes of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
+- (b) is 12 weeks or longer in duration in any 52-week period and at least 0.3 of equivalent full-time student units, as determined in accordance with the formula used for the purposes of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 or the equivalent on a pro-rata basis (as set out in the loan entry threshold table that is used for student loan entitlement purposes).
+
+<details><summary>Amendment history</summary>
+
+- Section 53 **programme of study** paragraph (a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 53 **programme of study** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3885532"></a>
 
@@ -5291,11 +5304,11 @@ In this schedule,—
 
 **Crown agent** means a statutory entity named in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1 of the Crown Entities Act 2004
 
-**ENZ** means Education New Zealand established under [Part 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**ENZ** means Education New Zealand continued by [section 510](../2020/38-education-and-training-act-2020.md#LMS172416) of the Education and Training Act 2020
 
 **government department** means a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
-**NZQA** means the New Zealand Qualifications Authority continued under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**NZQA** means the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020
 
 **qualifying government-funded scholarship** means a scholarship, in respect of study or an internship,—
 
@@ -5305,6 +5318,8 @@ In this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: replaced, on 21 February 2017, by [section 133(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Schedule 1 clause 1 **ENZ**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 clause 1 **NZQA**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -5415,9 +5430,15 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
   - (i) evidence from the NZQA verifying that the borrower's course is study at postgraduate or undergraduate level; and
   - (ii) evidence from the borrower's overseas education provider verifying that the borrower is enrolled full-time in the course verified by the NZQA.
 
-(2) In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020.
 
 1992 No 141 [s 38AJ(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3180461"></a>
 
@@ -5428,7 +5449,7 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 - (a) be undertaking study that—
   - (i) the borrower is enrolled in with a New Zealand tertiary education provider; and
   - (ii) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
-  - (iii) is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (iii) is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
   - (iv) is full-time and undertaken overseas as part of either—
     - (A) a formal exchange programme approved by the New Zealand Government; or
     - (B) a formal agreement between a New Zealand tertiary education provider and an overseas tertiary provider; and
@@ -5442,6 +5463,12 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 
 1992 No 141 [s 38AJA(2), (4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(1)(a)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM3180463"></a>
 
 #### 9 Condition to full-time overseas study application
@@ -5451,12 +5478,18 @@ A borrower who makes an application under [section 25(1)(i)](#DLM3180088) must�
 - (a) be undertaking study that—
   - (i) the borrower is enrolled in with a New Zealand tertiary education provider; and
   - (ii) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
-  - (iii) is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+  - (iii) is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
   - (iv) is full-time and undertaken overseas; and
   - (v) cannot be completed in New Zealand; and
 - (b) provide the Commissioner with evidence from the borrower's New Zealand tertiary education provider verifying that the borrower's study meets the requirements of paragraph (a).
 
 1992 No 141 [s 38AJA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9(a)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM7126810"></a>
 
@@ -7038,6 +7071,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 2](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217791)
 
