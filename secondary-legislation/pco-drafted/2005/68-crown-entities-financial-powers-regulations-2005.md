@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Crown Entities (Financial Powers) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/68/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/68/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Treasury.
 
-Pursuant to [section 173](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330580) of the Crown Entities Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 173](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330580) of the [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329630), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -189,11 +189,19 @@ For the purposes of these regulations and [section 162](../../../act/public/2004
 
 <a id="DLM319728"></a>
 
-#### 12 Authority for school board of trustees to borrow
+#### 12 Authority for school board to borrow
 
-(1) A school board of trustees may, in any calendar year, borrow any amount of money it thinks fit from any sources it thinks fit provided that the total annual cost to the board of trustees in repaying all outstanding borrowings (including both principal and interest repayments) is equal to or less than one-tenth of the value of the grants determined by the Minister of Education to be paid to the board for operational activities for that year.
+(1) A school board may, in any calendar year, borrow any amount of money it thinks fit from any sources it thinks fit provided that the total annual cost to the board in repaying all outstanding borrowings (including both principal and interest repayments) is equal to or less than one-tenth of the value of the grants determined by the Minister of Education to be paid to the board for operational activities for that year.
 
-(2) A school board of trustees may borrow in accordance with subclause (1) without the consent of either the Minister of Finance or the Minister of Education.
+(2) A school board may borrow in accordance with subclause (1) without the consent of either the Minister of Finance or the Minister of Education.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 heading: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 12(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 12(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM319729"></a>
 
@@ -314,6 +322,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Crown Entities (Financial Powers) Amendment Regulations 2014](../2014/322-crown-entities-financial-powers-amendment-regulations-2014.md#DLM6286608) (LI 2014/322)
 
