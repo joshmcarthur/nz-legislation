@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Playgroups) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/205/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/205/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [section 319](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 319](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,11 +52,11 @@ These regulations are the Education (Playgroups) Regulations 2008.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **certificate** means a certificate issued under these regulations
 
-**certificated playgroup** means a playgroup for which a current certificate is held
+**certified playgroup** means a playgroup for which a current certificate is held
 
 **children**, in relation to a playgroup, means children attending the playgroup
 
@@ -64,11 +64,22 @@ In these regulations, unless the context otherwise requires,—
 
 **interim certificate** means a certificate issued under [regulation 7](#DLM1396430)
 
-**playgroup** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**playgroup** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**Secretary** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Secretary** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**service provider** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+**service provider** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **certificated playgroup**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **certified playgroup**: inserted, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **playgroup**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **Secretary**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **service provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396425"></a>
 
@@ -162,7 +173,7 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 #### 11 Power to issue directions and require action plan
 
-(1) The Secretary may issue a direction requiring a certificated playgroup holding an interim certificate or a full certificate to implement an action plan prepared by the Secretary if any aspect of the operation of the playgroup does not comply with—
+(1) The Secretary may issue a direction requiring a certified playgroup holding an interim certificate or a full certificate to implement an action plan prepared by the Secretary if any aspect of the operation of the playgroup does not comply with—
 
 - (a) these regulations; or
 - (b) the relevant standards set out in [Part 2](#DLM1396441).
@@ -186,6 +197,12 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 - (a) comply with any direction issued by the Secretary under this regulation; and
 - (b) ensure that the non-compliance referred to in the direction is remedied within the period specified by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396437"></a>
 
@@ -213,7 +230,7 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 #### 13 Amendment of certificates
 
-(1) The service provider for a certificated playgroup must apply to the Secretary for an amendment to the certificate if—
+(1) The service provider for a certified playgroup must apply to the Secretary for an amendment to the certificate if—
 
 - (a) the service provider wants to make any alterations to the operation of the playgroup that would have affected the decision to issue the certificate; or
 - (b) the service provider wants to make any changes to the operation of the playgroup that would make any matter specified in the certificate incorrect.
@@ -223,6 +240,12 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 - (a) confirm it; or
 - (b) amend any of the particulars specified in it; or
 - (c) if [regulation 11](#DLM1396436) or [12](#DLM1396437) applies, exercise any power referred to in whichever of these regulations is applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396439"></a>
 
@@ -236,9 +259,15 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 
 (1) A holder of a full certificate may, not later than 30 working days before the expiry of that certificate, apply in the manner provided for in [regulations 4](#DLM1396426) to 6 for the renewal of that certificate, and [regulations 8 to 10](#DLM1396432) apply with any necessary modications.
 
-(2) If an application for renewal of a full certificate is made in accordance with subclause (1), the playgroup is deemed to continue to be a certificated playgroup until the application for renewal is determined.
+(2) If an application for renewal of a full certificate is made in accordance with subclause (1), the playgroup is deemed to continue to be a certified playgroup until the application for renewal is determined.
 
 (3) If an application for renewal of a full certificate is granted, the new certificate comes into effect on the expiry of the previous certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396441"></a>
 
@@ -248,7 +277,7 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 
 #### 16 Outline and purpose of Part
 
-(1) This Part requires the service provider for every certificated playgroup to comply with each of the following minimum standards:
+(1) This Part requires the service provider for every certified playgroup to comply with each of the following minimum standards:
 
 - (a) the curriculum standard (*see* [regulation 18](#DLM1396444)):
 - (b) the ratios standard (*see* [regulation 19](#DLM1396445)):
@@ -256,7 +285,14 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 - (d) the health and safety practices standard (*see* [regulation 21](#DLM1396447)):
 - (e) the management and administration standard (*see* [regulation 22](#DLM1396448)).
 
-(2) The purpose of the minimum standards is to ensure the health, comfort, care, education, and safety of children attending certificated playgroups.
+(2) The purpose of the minimum standards is to ensure the health, comfort, care, education, and safety of children attending certified playgroups.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 16(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396443"></a>
 
@@ -275,16 +311,23 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 
 #### 18 Curriculum standard
 
-The curriculum standard requires the service provider for every certificated playgroup to—
+The curriculum standard requires the service provider for every certified playgroup to—
 
-- (a) plan for, provide, and review an education programme that is consistent with any curriculum framework prescribed by the Minister that applies to certificated playgroups; and
+- (a) plan for, provide, and review an education programme that is consistent with any curriculum framework prescribed by the Minister that applies to certified playgroups; and
 - (b) provide positive guidance to children attending the playgroup in order to support children’s learning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 18(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1396445"></a>
 
 #### 19 Ratios standard
 
-The ratios standard requires the service provider for every certificated playgroup to ensure that—
+The ratios standard requires the service provider for every certified playgroup to ensure that—
 
 - (a) more than half of the children attending on any occasion have a parent or caregiver present in the same play area at the same time; and
 - (b) the total number of children attending on any occasion is not greater than 4 times the number of parents and caregivers present in the same play area at the same time.
@@ -292,6 +335,7 @@ The ratios standard requires the service provider for every certificated playgro
 <details><summary>Amendment history</summary>
 
 - Regulation 19: substituted, on 24 September 2009, by [regulation 4](../2009/233-education-playgroups-amendment-regulations-2009.md#DLM2228412) of the Education (Playgroups) Amendment Regulations 2009 (SR 2009/233).
+- Regulation 19: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -299,7 +343,7 @@ The ratios standard requires the service provider for every certificated playgro
 
 #### 20 Premises and facilities standard
 
-(1) The premises and facilities standard requires the service provider for every certificated playgroup to operate from premises that are—
+(1) The premises and facilities standard requires the service provider for every certified playgroup to operate from premises that are—
 
 - (a) safe and that provide sufficient space, facilities, and equipment to support the learning of children attending the playgroup and maintain their health and well-being; and
 - (b) available for use by other groups in the community; but
@@ -307,11 +351,17 @@ The ratios standard requires the service provider for every certificated playgro
 
 (2) Subclause (1)(b) does not prevent a playgroup from operating from a part of any premises set aside for the exclusive use of the playgroup, (for example, a particular room in a building) if another part or parts of the same premises are open to use by other groups in the community.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM1396447"></a>
 
 #### 21 Health and safety practices standard
 
-The health and safety practices standard requires the service provider for every certificated playgroup to take reasonable steps to—
+The health and safety practices standard requires the service provider for every certified playgroup to take reasonable steps to—
 
 - (a) maintain good health and safety practices at the playgroup; and
 - (b) ensure, so far as is reasonably practicable, the health and safety of children attending the playgroup; and
@@ -319,6 +369,7 @@ The health and safety practices standard requires the service provider for every
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 21(b): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
@@ -327,7 +378,7 @@ The health and safety practices standard requires the service provider for every
 
 #### 22 Management and administration standard
 
-(1) The management and administration standard requires the service provider for every certificated playgroup to ensure that—
+(1) The management and administration standard requires the service provider for every certified playgroup to ensure that—
 
 - (a) the playgroup is effectively managed in accordance with good management practices; and
 - (b) the playgroup is managed in a collaborative way with the parents and caregivers involved; and
@@ -336,9 +387,16 @@ The health and safety practices standard requires the service provider for every
 (2) All written procedures and records required by subclause (1)(c) must be made available by the service provider for inspection—
 
 - (a) at any reasonable time on request by a parent or member of the family or caregiver of a child attending the playgroup:
-- (b) at any time on request by any person exercising powers or carrying out functions under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (b) at any time on request by any person exercising powers or carrying out functions under [Part 2](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171362) of the Act.
 
 (3) Subclause (2) does not limit any rights of access conferred by law to any document referred to in subclause (1)(c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 22(2)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -361,6 +419,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
