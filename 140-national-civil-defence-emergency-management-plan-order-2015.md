@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -1807,7 +1807,7 @@ The principles applying to the delivery of welfare services are to—
   - (ii) to co-ordinate the provision of shelter and emergency accommodation within their CDEM Group area for displaced people, including displaced people from another region; and
   - (iii) to provide the Ministry of Business, Innovation, and Employment with advice, information, and access to council-controlled temporary accommodation facility options; and
 - (b) Housing New Zealand Corporation, to provide the Ministry of Business, Innovation, and Employment with advice, information, and access to Housing New Zealand Corporation temporary accommodation options (buildings and landholdings); and
-- (c) the Ministry of Education, to link CDEM Groups with appropriate school boards of trustees for advice, information, and access to shelter or emergency accommodation options (buildings and landholdings); and
+- (c) the Ministry of Education, to link CDEM Groups with appropriate school boards for advice, information, and access to shelter or emergency accommodation options (buildings and landholdings); and
 - (d) the Ministry of Health, to link CDEM Groups or the Ministry of Business, Innovation, and Employment, or both, with DHBs for advice and information about managing any environmental health or communicable disease risks to public health associated with shelter, emergency accommodation, and temporary accommodation facilities; and
 - (e) the Ministry of Social Development, to determine eligibility for temporary accommodation for displaced persons; and
 - (f) the New Zealand Defence Force, to provide the NEMA, CDEM Groups, and the Ministry of Business, Innovation, and Employment with advice, information, and access to shelter, emergency accommodation, and temporary accommodation options (buildings and landholdings) in accordance with [section 9](../../../act/public/1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990; and
@@ -1821,6 +1821,7 @@ The principles applying to the delivery of welfare services are to—
 <details><summary>Amendment history</summary>
 
 - Schedule clause 73(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 73(5)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule clause 73(5)(f): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 
 </details>
@@ -3539,6 +3540,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
