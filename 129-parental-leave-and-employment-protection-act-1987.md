@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 10 July 1987
 
@@ -328,17 +328,15 @@ An employee's entitlement to rights and benefits in respect of parental leave mu
 
 #### 2AC Multiple employments of teachers
 
-(1) For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 board of trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
+(1) For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 board to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
 
 (2) In subsection (1),—
 
-**board of trustees** means a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**board** means a board constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020
 
-**integrated school** has the same meaning as in [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**integrated school** has the same meaning as State integrated school in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**State school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
-**teacher** has the same meaning as in [section 91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**State school** and **teacher** have the same meanings as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 (3) This section overrides [section 2A](#DLM120409).
 
@@ -346,7 +344,9 @@ An employee's entitlement to rights and benefits in respect of parental leave mu
 
 - Section 2AC: inserted, on 9 November 2004, by [section 8](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316671) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 2AC heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2AC(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2AC(1): amended, on 1 April 2016, by [section 9](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553760) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 2AC(2): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -4430,6 +4430,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
