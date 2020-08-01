@@ -9,9 +9,9 @@ assent: "2014-12-15"
 
 # Ngāti Koroki Kahukura Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/74/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/74/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 **Assent:** 15 December 2014
 
@@ -91,7 +91,7 @@ This Act binds the Crown.
   - (iv) the exclusion of the law against perpetuities; and
   - (v) access to the deed of settlement.
 
-(3) Part [2](#DLM5541033) provides for cultural redress, including—
+(3) [Part 2](#DLM5541033) provides for cultural redress, including—
 
 - (a) cultural redress requiring vesting in the trustees of the fee simple estate in certain cultural redress properties; and
 - (b) cultural redress that does not involve the vesting of land, namely,—
@@ -99,14 +99,14 @@ This Act binds the Crown.
   - (ii) the registration of Te Hapori o Maungatautari as the proprietor of Maungatautari Mountain Scenic Reserve; and
   - (iii) provision for various enactments, regulations, bylaws, and components of integrated river management plans to apply to, or in relation to, the Karapiro to Lake Arapuni sub-catchment.
 
-(4) Part [3](#DLM5541153) provides for commercial redress, including authority to transfer commercial redress properties, and a right of first refusal over RFR land.
+(4) [Part 3](#DLM5541153) provides for commercial redress, including authority to transfer commercial redress properties, and a right of first refusal over RFR land.
 
 (5) There are 4 schedules, as follows:
 
-- (a) Schedule [1](#DLM5541266) describes the statutory areas to which the statutory acknowledgement relates and, in some cases, for which deeds of recognition are issued:
-- (b) Schedule [2](#DLM5541271) describes the cultural redress properties:
-- (c) Schedule [3](#DLM5565200) describes Maungatautari Mountain Scenic Reserve:
-- (d) Schedule [4](#DLM5541278) sets out provisions that apply to notices given in relation to RFR land.
+- (a) [Schedule 1](#DLM5541266) describes the statutory areas to which the statutory acknowledgement relates and, in some cases, for which deeds of recognition are issued:
+- (b) [Schedule 2](#DLM5541271) describes the cultural redress properties:
+- (c) [Schedule 3](#DLM5565200) describes Maungatautari Mountain Scenic Reserve:
+- (d) [Schedule 4](#DLM5541278) sets out provisions that apply to notices given in relation to RFR land.
 
 ### Summary of historical account, acknowledgements, and apology of the Crown
 
@@ -114,9 +114,9 @@ This Act binds the Crown.
 
 #### 7 Summary of historical account, acknowledgements, and apology
 
-(1) Section [8](#DLM5540915) summarises the historical account in the deed of settlement, setting out the basis for the acknowledgements and apology.
+(1) [Section 8](#DLM5540915) summarises the historical account in the deed of settlement, setting out the basis for the acknowledgements and apology.
 
-(2) Sections [9](#DLM5540916) and [10](#DLM5540917) record the text of the acknowledgements and apology given by the Crown to Ngāti Koroki Kahukura in the deed of settlement.
+(2) [Sections 9](#DLM5540916) and [10](#DLM5540917) record the text of the acknowledgements and apology given by the Crown to Ngāti Koroki Kahukura in the deed of settlement.
 
 (3) The acknowledgements and apology are to be read together with the historical account recorded in part 2 of the deed of settlement.
 
@@ -213,7 +213,7 @@ In this Act, unless the context otherwise requires,—
 
 **attachments** means the attachments to the deed of settlement
 
-**commercial redress property** has the meaning given in section [99](#DLM5541154)
+**commercial redress property** has the meaning given in [section 99](#DLM5541154)
 
 **Commissioner of Crown Lands** means the Commissioner of Crown Lands appointed under [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948
 
@@ -226,14 +226,14 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**cultural redress property** has the meaning given in section [35](#DLM5541069)
+**cultural redress property** has the meaning given in [section 35](#DLM5541069)
 
 **deed of recognition**—
 
-- (a) means a deed of recognition issued under section [30](#DLM5541057) by—
+- (a) means a deed of recognition issued under [section 30](#DLM5541057) by—
   - (i) the Minister of Conservation and the Director-General; or
   - (ii) the Commissioner of Crown Lands; and
-- (b) includes any amendments made under section [30](#DLM5541057)(4)
+- (b) includes any amendments made under [section 30(4)](#DLM5541057)
 
 **deed of settlement**—
 
@@ -253,7 +253,7 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-**historical claims** has the meaning given in section [14](#DLM5541021)
+**historical claims** has the meaning given in [section 14](#DLM5541021)
 
 **interest** means a covenant, easement, lease, licence, licence to occupy, tenancy, or other right or obligation affecting a property
 
@@ -261,7 +261,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**member of Ngāti Koroki Kahukura** means an individual referred to in section [13](#DLM5541011)(1)(a)
+**member of Ngāti Koroki Kahukura** means an individual referred to in [section 13(1)(a)](#DLM5541011)
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
@@ -271,25 +271,25 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the trustees; and
 - (b) any person (including any trustee) acting for or on behalf of—
-  - (i) the collective group referred to in section [13](#DLM5541011)(1)(a); or
+  - (i) the collective group referred to in [section 13(1)(a)](#DLM5541011); or
   - (ii) 1 or more members of Ngāti Koroki Kahukura; or
-  - (iii) 1 or more of the whānau, hapū, or groups referred to in section [13](#DLM5541011)(1)(c)
+  - (iii) 1 or more of the whānau, hapū, or groups referred to in [section 13(1)(c)](#DLM5541011)
 
 **reserve** has the meaning given in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
-**reserve property** has the meaning given in section [35](#DLM5541069)
+**reserve property** has the meaning given in [section 35](#DLM5541069)
 
 **resource consent** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**RFR** means the right of first refusal provided for by subpart [2](#DLM5541167) of Part [3](#DLM5541153)
+**RFR** means the right of first refusal provided for by [subpart 2](#DLM5541167) of Part 3
 
-**RFR area** has the meaning given in section [105](#DLM5541169)
+**RFR area** has the meaning given in [section 105](#DLM5541169)
 
-**RFR land** has the meaning given in section [106](#DLM5541190)
+**RFR land** has the meaning given in [section 106](#DLM5541190)
 
 **settlement date** means the date that is 20 working days after the date on which this Act comes into force
 
-**statutory acknowledgement** has the meaning given in section [21](#DLM5541035)
+**statutory acknowledgement** has the meaning given in [section 21](#DLM5541035)
 
 **Taumatawiwi Trust** means the trust of that name established by a trust deed dated 22 April 2010
 
@@ -318,7 +318,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) Ngāti Ueroa:
   - (iv) Ngāti Hourua.
 
-(2) In this section and section [14](#DLM5541021),—
+(2) In this section and [section 14](#DLM5541021),—
 
 **area of interest** means the area shown as the Ngāti Koroki Kahukura area of interest in part 1 of the attachments
 
@@ -369,8 +369,8 @@ In this Act, unless the context otherwise requires,—
 
 (4) However, the historical claims do not include—
 
-- (a) a claim that a member of Ngāti Koroki Kahukura, or a whānau, hapū, or group referred to in section [13](#DLM5541011)(1)(c), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not a Ngāti Koroki Kahukura tupuna; or
-- (b) a claim that a member of Ngāti Koroki Kahukura, or a whānau, hapū, or group referred to in section [13](#DLM5541011)(1)(c), had or may have in relation to Wai 1294, Ngāti Koroki Kahukura (Transpower claim) dated 14 July 2005; or
+- (a) a claim that a member of Ngāti Koroki Kahukura, or a whānau, hapū, or group referred to in [section 13(1)(c)](#DLM5541011), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not a Ngāti Koroki Kahukura tupuna; or
+- (b) a claim that a member of Ngāti Koroki Kahukura, or a whānau, hapū, or group referred to in [section 13(1)(c)](#DLM5541011), had or may have in relation to Wai 1294, Ngāti Koroki Kahukura (Transpower claim) dated 14 July 2005; or
 - (c) a claim that a representative entity had or may have that is based on a claim referred to in paragraph (a) or (b).
 
 (5) A claim may be a historical claim whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date.
@@ -434,10 +434,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5541029"></a>
 
@@ -450,7 +456,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) a commercial redress property:
   - (iii) an early transfer property:
   - (iv) the RFR land; and
-- (b) is subject to a resumptive memorial recorded under any enactment listed in section [17](#DLM5541028)(2).
+- (b) is subject to a resumptive memorial recorded under any enactment listed in [section 17(2)](#DLM5541028).
 
 (2) The chief executive of LINZ must issue a certificate as soon as is reasonably practicable after the settlement date for the following:
 
@@ -464,7 +470,7 @@ In this Act, unless the context otherwise requires,—
 (4) As soon as is reasonably practicable after receiving a certificate, the Registrar-General must—
 
 - (a) register the certificate against each computer register identified in the certificate; and
-- (b) cancel each memorial recorded under an enactment listed in section [17](#DLM5541028)(2) on a computer register identified in the certificate, but only in respect of each allotment described in the certificate.
+- (b) cancel each memorial recorded under an enactment listed in [section 17(2)](#DLM5541028) on a computer register identified in the certificate, but only in respect of each allotment described in the certificate.
 
 ### Miscellaneous matters
 
@@ -511,9 +517,9 @@ In this subpart,—
 - (a) made by Ngāti Koroki Kahukura of their particular cultural, historical, spiritual, and traditional association with the statutory area; and
 - (b) set out in part 1 of the documents schedule
 
-**statutory acknowledgement** means the acknowledgement made by the Crown in section [22](#DLM5541047) in respect of the statutory areas, on the terms set out in this subpart
+**statutory acknowledgement** means the acknowledgement made by the Crown in [section 22](#DLM5541047) in respect of the statutory areas, on the terms set out in this subpart
 
-**statutory area** means an area described in Schedule [1](#DLM5541266), the general location of which is indicated on the deed plan for that area
+**statutory area** means an area described in [Schedule 1](#DLM5541266), the general location of which is indicated on the deed plan for that area
 
 **statutory plan**—
 
@@ -534,9 +540,9 @@ The Crown acknowledges the statements of association for the statutory areas.
 
 The only purposes of the statutory acknowledgement are—
 
-- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, in accordance with sections [24](#DLM5541049) to 26; and
-- (b) to require relevant consent authorities to record the statutory acknowledgement on statutory plans that relate to the statutory areas and to provide summaries of resource consent applications or copies of notices of applications to the trustees, in accordance with sections [27](#DLM5541053) and [28](#DLM5541054); and
-- (c) to enable the trustees and any member of Ngāti Koroki Kahukura to cite the statutory acknowledgement as evidence of the association of Ngāti Koroki Kahukura with a statutory area, in accordance with section [29](#DLM5541055).
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, in accordance with [sections 24 to 26](#DLM5541049); and
+- (b) to require relevant consent authorities to record the statutory acknowledgement on statutory plans that relate to the statutory areas and to provide summaries of resource consent applications or copies of notices of applications to the trustees, in accordance with [sections 27](#DLM5541053) and [28](#DLM5541054); and
+- (c) to enable the trustees and any member of Ngāti Koroki Kahukura to cite the statutory acknowledgement as evidence of the association of Ngāti Koroki Kahukura with a statutory area, in accordance with [section 29](#DLM5541055).
 
 <a id="DLM5541049"></a>
 
@@ -556,7 +562,7 @@ The only purposes of the statutory acknowledgement are—
 
 (2) On and from the effective date, the Environment Court must have regard to the statutory acknowledgement relating to the statutory area in deciding, under [section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act 1991, whether the trustees are persons with an interest in the proceedings greater than that of the general public.
 
-(3) Subsection (2) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM237755).
+(3) Subsection (2) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM6309900"></a>
 
@@ -581,7 +587,7 @@ The only purposes of the statutory acknowledgement are—
 
 (2) The information attached to a statutory plan must include—
 
-- (a) a copy of sections [22](#DLM5541047) to 26, [28](#DLM5541054), and [29](#DLM5541055); and
+- (a) a copy of [sections 22 to 26](#DLM5541047), [28](#DLM5541054), and [29](#DLM5541055); and
 - (b) descriptions of the statutory areas wholly or partly covered by the plan; and
 - (c) the statement of association for each statutory area.
 
@@ -648,7 +654,7 @@ The only purposes of the statutory acknowledgement are—
 
 #### 30 Issuing and amending deeds of recognition
 
-(1) This section applies in respect of the statutory areas listed in [Part 2](#DLM5541269) of Schedule [1](#DLM5541266).
+(1) This section applies in respect of the statutory areas listed in [Part 2](#DLM5541269) of Schedule 1.
 
 (2) The Minister of Conservation and the Director-General must issue a deed of recognition in the form set out in part 2 of the documents schedule for the statutory areas administered by the Department of Conservation.
 
@@ -746,7 +752,7 @@ The only purposes of the statutory acknowledgement are—
 
 In this subpart,—
 
-**cultural redress property** means each of the following properties, and each property means the land of that name described in Schedule [2](#DLM5541271):
+**cultural redress property** means each of the following properties, and each property means the land of that name described in [Schedule 2](#DLM5541271):
 
 **Properties vested in fee simple**
 
@@ -827,7 +833,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (4) The reserve is named Koroki Kahukura ki Hinuera Scenic Reserve.
 
-(5) The joint management body established by section [62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(5) The joint management body established by [section 62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 <a id="DLM5541085"></a>
 
@@ -839,9 +845,9 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (3) The reserve is named Taumatawiwi Recreation Reserve.
 
-(4) The joint management body established by section [62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(4) The joint management body established by [section 62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
-(5) This section is subject to section [51](#DLM5570006)(2).
+(5) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541086"></a>
 
@@ -855,7 +861,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (4) The reserve is named Te Reti Scenic Reserve.
 
-(5) The joint management body established by section [62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(5) The joint management body established by [section 62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 <a id="DLM5541087"></a>
 
@@ -867,9 +873,9 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (3) The reserve is named Waikaukau Recreation Reserve.
 
-(4) The joint management body established by section [62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 197](../1977/66-reserves-act-1977.md#DLM444304)7 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(4) The joint management body established by [section 62](#DLM5541112) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
-(5) This section is subject to section [51](#DLM5570006)(1).
+(5) This section is subject to [section 51(1)](#DLM5570006).
 
 ### Properties vested in fee simple to be administered as Māori reservations
 
@@ -879,7 +885,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Ara Hinerua vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541090"></a>
 
@@ -887,7 +893,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Horahora Island vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541091"></a>
 
@@ -895,7 +901,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Kohi Wheua vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541092"></a>
 
@@ -903,7 +909,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Koroki Kahukura ki Piarere vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541093"></a>
 
@@ -911,7 +917,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Motu Aratau vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(1).
+(2) This section is subject to [section 51(1)](#DLM5570006).
 
 <a id="DLM5541094"></a>
 
@@ -919,7 +925,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Te Kiwa and Te Uira vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 <a id="DLM5541095"></a>
 
@@ -927,7 +933,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Waitoa vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(1).
+(2) This section is subject to [section 51(1)](#DLM5570006).
 
 <a id="DLM5541096"></a>
 
@@ -935,7 +941,7 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 (1) The fee simple estate in Whanatangi and Ihaia vests in the trustees.
 
-(2) This section is subject to section [51](#DLM5570006)(2).
+(2) This section is subject to [section 51(2)](#DLM5570006).
 
 ### General provisions applying to vesting of cultural redress properties
 
@@ -943,15 +949,15 @@ The fee simple estate in Tunakawa vests in the trustees.
 
 #### 51 Vesting, etc, of certain cultural redress properties not to take effect until deeds of covenant executed
 
-(1) Sections [42](#DLM5541087), [47](#DLM5541093), and [49](#DLM5541095) do not take effect until the trustees have signed and provided to the Crown the deed of covenant required under clause 20.2(b) of the deed of easement 8672073.1 (computer interest register 544097) in the form set out in part 4 of the documents schedule.
+(1) [Sections 42](#DLM5541087), [47](#DLM5541093), and [49](#DLM5541095) do not take effect until the trustees have signed and provided to the Crown the deed of covenant required under clause 20.2(b) of the deed of easement 8672073.1 (computer interest register 544097) in the form set out in part 4 of the documents schedule.
 
-(2) Sections [40](#DLM5541085), [43](#DLM5541089), [44](#DLM5541090), [45](#DLM5541091), [46](#DLM5541092), [48](#DLM5541094), and [50](#DLM5541096) do not take effect until the trustees have signed and provided to the Crown the deed of covenant required under clause 20.2(b) of the deed of easement 8672093.1 (computer interest register 544104) in the form set out in part 4 of the documents schedule.
+(2) [Sections 40](#DLM5541085), [43](#DLM5541089), [44](#DLM5541090), [45](#DLM5541091), [46](#DLM5541092), [48](#DLM5541094), and [50](#DLM5541096) do not take effect until the trustees have signed and provided to the Crown the deed of covenant required under clause 20.2(b) of the deed of easement 8672093.1 (computer interest register 544104) in the form set out in part 4 of the documents schedule.
 
 <a id="DLM5541098"></a>
 
 #### 52 Properties vest subject to or together with interests
 
-Each cultural redress property vested under this subpart is subject to, or has the benefit of, any interests listed for the property in the third column of the table in Schedule [2](#DLM5541271).
+Each cultural redress property vested under this subpart is subject to, or has the benefit of, any interests listed for the property in the third column of the table in [Schedule 2](#DLM5541271).
 
 <a id="DLM5541099"></a>
 
@@ -961,11 +967,11 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (2) This section applies to all or the part of the reserve property that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (the **reserve land**).
 
-(3) If the reserve property is affected by an interest in land listed for the property in Schedule [2](#DLM5541271), the interest applies as if the administering body were the grantor, or the grantee, as the case may be, of the interest in respect of the reserve land.
+(3) If the reserve property is affected by an interest in land listed for the property in [Schedule 2](#DLM5541271), the interest applies as if the administering body were the grantor, or the grantee, as the case may be, of the interest in respect of the reserve land.
 
 (4) Any interest in land that affects the reserve land must be dealt with for the purposes of registration as if the administering body were the registered proprietor of the reserve land.
 
-(5) Subsections (3) and (4) continue to apply despite any subsequent transfer of the reserve land under section [63](#DLM5541113).
+(5) Subsections (3) and (4) continue to apply despite any subsequent transfer of the reserve land under [section 63](#DLM5541113).
 
 <a id="DLM5541102"></a>
 
@@ -986,7 +992,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 - (a) create a computer freehold register for the fee simple estate in the property in the name of the trustees; and
 - (b) record on the computer freehold register any interests that are registered, notified, or notifiable and that are described in the application; and
-- (c) in the case of a Māori reservation property, record on the computer freehold register that the property is a Māori reservation to which section [68](#DLM5541126) of this Act applies.
+- (c) in the case of a Māori reservation property, record on the computer freehold register that the property is a Māori reservation to which [section 68](#DLM5541126) of this Act applies.
 
 (6) Subsection (5) is subject to the completion of any survey necessary to create a computer freehold register.
 
@@ -1046,31 +1052,31 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (1) The Registrar-General must record on the computer freehold register,—
 
-- (a) for a reserve property to which section [55](#DLM5541104) applies,—
+- (a) for a reserve property to which [section 55](#DLM5541104) applies,—
   - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
-  - (ii) that the land is subject to sections [55](#DLM5541104)(3) and [63](#DLM5541113); and
+  - (ii) that the land is subject to [sections 55(3)](#DLM5541104) and [63](#DLM5541113); and
 - (b) for a Māori reservation property,—
   - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
-  - (ii) that the land is subject to section [55](#DLM5541104)(4); and
+  - (ii) that the land is subject to [section 55(4)](#DLM5541104); and
 - (c) for any other cultural redress property (except Taumatawiwi and Waikaukau), that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
 
 (2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
-(3) For a reserve property to which section [55](#DLM5541104) applies, if the reservation of the property under this subpart is revoked for—
+(3) For a reserve property to which [section 55](#DLM5541104) applies, if the reservation of the property under this subpart is revoked for—
 
 - (a) all of the property, the Director-General must apply in writing to the Registrar-General to remove from the computer freehold register for the property the notifications that—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the property; and
-  - (ii) the property is subject to sections [55](#DLM5541104)(3) and [63](#DLM5541113); or
+  - (ii) the property is subject to [sections 55(3)](#DLM5541104) and [63](#DLM5541113); or
 - (b) part of the property, the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on the computer freehold register for the part of the property that remains a reserve.
 
 (4) For a Māori reservation property, if the operating easement is surrendered for all or part of the property, the registered proprietors of the property must apply in writing to the Registrar-General to,—
 
 - (a) if none of the property remains subject to the operating easement, remove from the computer freehold register for the property the notifications that—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the property; and
-  - (ii) the property is subject to section [55](#DLM5541104)(4); or
+  - (ii) the property is subject to [section 55(4)](#DLM5541104); or
 - (b) if part of the property remains subject to the operating easement (the **subject part**), amend the notifications on the computer freehold register for the property to record that, for the subject part only,—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to that part; and
-  - (ii) that part is subject to section [55](#DLM5541104)(4).
+  - (ii) that part is subject to [section 55(4)](#DLM5541104).
 
 (5) The Registrar-General must comply with an application received in accordance with subsection (3) or (4), as relevant.
 
@@ -1081,7 +1087,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 (1) The Registrar-General must record on the computer freehold register for Taumatawiwi and Waikaukau—
 
 - (a) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
-- (b) that the land is subject to sections [56](#DLM5541105)(3) and [63](#DLM5541113).
+- (b) that the land is subject to [sections 56(3)](#DLM5541105) and [63](#DLM5541113).
 
 (2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
@@ -1089,21 +1095,21 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 - (a) all of the property, and the operating easement has been surrendered, the Director-General must apply in writing to the Registrar-General to remove from the computer freehold register for the property the notifications that—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the property; and
-  - (ii) the property is subject to sections [56](#DLM5541105)(3) and [63](#DLM5541113); or
+  - (ii) the property is subject to [sections 56(3)](#DLM5541105) and [63](#DLM5541113); or
 - (b) part of the property, and the operating easement has been surrendered for that part of the property, the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on the computer freehold register for the part of the property that remains a reserve; or
-- (c) all of the property, but the operating easement has not been surrendered, the Director-General must apply in writing to the Registrar-General to remove the notification that the property is subject to section [63](#DLM5541113) from the computer freehold register for the property; or
+- (c) all of the property, but the operating easement has not been surrendered, the Director-General must apply in writing to the Registrar-General to remove the notification that the property is subject to [section 63](#DLM5541113) from the computer freehold register for the property; or
 - (d) part of the property (the **revoked part**), but the operating easement has not been surrendered for the revoked part, the Registrar-General must—
-  - (i) ensure that the notifications referred to in paragraph (a) (but not the notification that the land is subject to section [63](#DLM5541113)) are recorded on the computer freehold register for the revoked part; and
+  - (i) ensure that the notifications referred to in paragraph (a) (but not the notification that the land is subject to [section 63](#DLM5541113)) are recorded on the computer freehold register for the revoked part; and
   - (ii) ensure that the notifications referred to in paragraph (a) remain on the computer freehold register for the part of the property that remains a reserve.
 
 (4) If the operating easement is surrendered for all or part of the property (and the reservation has been revoked), the registered proprietors of the property must apply in writing to the Registrar-General,—
 
 - (a) if none of the property remains subject to the operating easement, to remove from the computer freehold register the notifications that—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the property; and
-  - (ii) the property is subject to section [56](#DLM5541105)(3); or
+  - (ii) the property is subject to [section 56(3)](#DLM5541105); or
 - (b) if part of the property remains subject to the operating easement (the **subject part**), to amend the notifications on the computer freehold register for the property to record that, for the subject part only,—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to that part; and
-  - (ii) that part is subject to section [56](#DLM5541105)(3).
+  - (ii) that part is subject to [section 56(3)](#DLM5541105).
 
 (5) The Registrar-General must comply with an application received in accordance with subsection (3) or (4), as relevant.
 
@@ -1136,7 +1142,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 - (c) Te Reti:
 - (d) Waikaukau.
 
-(6) Except as provided in section [68](#DLM5541126), nothing in [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) applies to a cultural redress property.
+(6) Except as provided in [section 68](#DLM5541126), nothing in [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) applies to a cultural redress property.
 
 <a id="DLM5541120"></a>
 
@@ -1199,9 +1205,9 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (1) This section applies to all or the part of a reserve property that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the property has vested in the trustees under this subpart.
 
-(2) The fee simple estate in the reserve land may only be transferred in accordance with section [64](#DLM5541115) or [65](#DLM5541117).
+(2) The fee simple estate in the reserve land may only be transferred in accordance with [section 64](#DLM5541115) or [65](#DLM5541117).
 
-(3) In this section and sections [64](#DLM5541115) to [66](#DLM5541118), **reserve land** means the land that remains a reserve as described in subsection (1).
+(3) In this section and [sections 64 to 66](#DLM5541115), **reserve land** means the land that remains a reserve as described in subsection (1).
 
 <a id="DLM5541115"></a>
 
@@ -1235,7 +1241,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 - (a) is the entity stated to be the administering body in the consent given under subsection (4) by the Waipa District Council; and
 - (b) holds the reserve land for the same reserve purposes as those for which it was held by the administering body immediately before the transfer.
 
-(8) If a new joint management body becomes the administering body, then section [62](#DLM5541112) (except for section [62](#DLM5541112)(8)(a)) applies as if the reference in that section to the trustees is a reference to the new owners.
+(8) If a new joint management body becomes the administering body, then [section 62](#DLM5541112) (except for section 62(8)(a)) applies as if the reference in that section to the trustees is a reference to the new owners.
 
 (9) If the Waipa District Council becomes the administering body, the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve land as if the reserve land were vested in the council under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
@@ -1292,7 +1298,7 @@ The owners of reserve land must not mortgage, or give a security interest in, th
 
 (6) [Sections 18(1)(c)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), [18(1)(d)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), [19(1)(a)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290549), [20](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290551), [24](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290557), [26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564), [194](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291832), and [342](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898) of Te Ture Whenua Maori Act 1993 apply to the Māori reservation properties as if the properties were Maori freehold land.
 
-(7) [Section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 applies to the Māori reservation properties as if those properties were Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898).
+(7) [Section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 applies to the Māori reservation properties as if those properties were Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
 
 (8) Nothing in this section affects the rights and obligations of the grantee of the operating easement.
 
@@ -1356,19 +1362,19 @@ The Crown acknowledges—
 
 #### 71 Interpretation
 
-(1) In sections [70](#DLM5579643) to [85](#DLM5579640),—
+(1) In [sections 70 to 85](#DLM5579643),—
 
 **archaeological site** has the meaning given in [section 6](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**authorised representatives** means the authorised representatives of Te Hapori o Maungatautari specified in section [82](#DLM5579637)(3)
+**authorised representatives** means the authorised representatives of Te Hapori o Maungatautari specified in [section 82(3)](#DLM5579637)
 
 **iwi with customary interests in Maungatautari** includes Ngāti Koroki Kahukura, Ngāti Hauā, Raukawa, and Waikato-Tainui
 
 **Maungatautari Mountain Scenic Reserve**,—
 
-- (a) on the settlement date, means the land described in Schedule [3](#DLM5565200); and
-- (b) from the date of an addition of land to the reserve, includes any land added to the reserve under section [78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666); but
-- (c) from the date of the removal of land from the reserve, excludes any land removed from the reserve under section [78](#DLM5579635)
+- (a) on the settlement date, means the land described in [Schedule 3](#DLM5565200); and
+- (b) from the date of an addition of land to the reserve, includes any land added to the reserve under [section 78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666); but
+- (c) from the date of the removal of land from the reserve, excludes any land removed from the reserve under [section 78](#DLM5579635)
 
 **members of the wider community connected with Maungatautari** means those persons who, through proximity or sustained and positive involvement and association, consider themselves to be members of the Maungatautari community
 
@@ -1392,7 +1398,7 @@ The Crown acknowledges—
 
 **Waikato-Tainui** has the meaning given to Waikato in [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995.
 
-(2) For the purposes of sections [72](#DLM5579631)(3), [78](#DLM5579635)(6), 79(3) and (5), and 80(3), the Registrar-General must, when creating or registering a computer freehold register in the name of Te Hapori o Maungatautari, create or register the computer freehold register in the name of Te Hapori o Maungatautari by citing the full definition of that term from subsection (1).
+(2) For the purposes of [sections 72(3)](#DLM5579631), [78(6)](#DLM5579635), [79(3) and (5)](#DLM5579636), and [80(3)](#DLM5579666), the Registrar-General must, when creating or registering a computer freehold register in the name of Te Hapori o Maungatautari, create or register the computer freehold register in the name of Te Hapori o Maungatautari by citing the full definition of that term from subsection (1).
 
 <a id="DLM5579631"></a>
 
@@ -1404,7 +1410,7 @@ The Crown acknowledges—
 
 (3) The Registrar-General must, on written application by the Director-General,—
 
-- (a) create, in the name of Te Hapori o Maungatautari, 1 computer freehold register for the fee simple estate in Maungatautari Mountain Scenic Reserve (within the meaning of paragraph (a) of that term as defined in section [71](#DLM5579622)(1)); and
+- (a) create, in the name of Te Hapori o Maungatautari, 1 computer freehold register for the fee simple estate in Maungatautari Mountain Scenic Reserve (within the meaning of paragraph (a) of that term as defined in [section 71(1)](#DLM5579622)); and
 - (b) record on the computer freehold register—
   - (i) any interests that are registered, notified, or notifiable and that are described in the application; and
   - (ii) that the land is subject to this subpart; and
@@ -1433,7 +1439,7 @@ The Crown acknowledges—
 
 (3) The Crown continues to have, in relation to Maungatautari Mountain Scenic Reserve, the rights and obligations of the holder of the fee simple estate.
 
-(4) The treatment and registration of Te Hapori o Maungatautari as proprietor of Maungatautari Mountain Scenic Reserve under section [72](#DLM5579631) does not limit subsection (3).
+(4) The treatment and registration of Te Hapori o Maungatautari as proprietor of Maungatautari Mountain Scenic Reserve under [section 72](#DLM5579631) does not limit subsection (3).
 
 <a id="DLM5579633"></a>
 
@@ -1449,9 +1455,9 @@ The Crown acknowledges—
 
 - (a) consider and give significant weight to—
   - (i) the interests referred to in subsection (1); and
-  - (ii) the statement of significance set out in section [69](#DLM5579642); and
+  - (ii) the statement of significance set out in [section 69](#DLM5579642); and
   - (iii) other statements related to the significance of Maungatautari Mountain Scenic Reserve that are contained in deeds of settlement entered into between the Crown and Ngāti Hauā, Raukawa, and Waikato-Tainui or in any enactment giving effect to those deeds; and
-  - (iv) the Crown acknowledgements set out in section [70](#DLM5579643); and
+  - (iv) the Crown acknowledgements set out in [section 70](#DLM5579643); and
 - (b) exercise the power or carry out the function in a manner that—
   - (i) is not inconsistent with the matters specified in paragraph (a)(i) to (iv); and
   - (ii) does not compromise a known archaeological site, wāhi tapu, or wāhi tupuna or cause it to be destroyed, damaged, or modified.
@@ -1464,7 +1470,7 @@ The Crown acknowledges—
 
 (1) Maungatautari Mountain Scenic Reserve is a scenic reserve for the purposes of [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.
 
-(2) Subject to section [78](#DLM5579635)(5), the reservation of Maungatautari Mountain Scenic Reserve as a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) must not be revoked.
+(2) Subject to [section 78(5)](#DLM5579635), the reservation of Maungatautari Mountain Scenic Reserve as a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) must not be revoked.
 
 (3) Despite subsection (1), the reserve classification of Maungatautari Mountain Scenic Reserve may be reclassified in accordance with [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977.
 
@@ -1491,7 +1497,7 @@ The Crown acknowledges—
 - (b) revoke the reservation of the land as a reserve under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of that Act; or
 - (c) vest the reserve in other persons under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
-(3) Despite subsection (2)(a), the Minister may authorise an exchange of land comprising part of the reserve in accordance with section [78](#DLM5579635).
+(3) Despite subsection (2)(a), the Minister may authorise an exchange of land comprising part of the reserve in accordance with [section 78](#DLM5579635).
 
 <a id="DLM5579634"></a>
 
@@ -1505,17 +1511,17 @@ The Crown acknowledges—
 (2) The instrument must be—
 
 - (a) executed by or on behalf of the Crown—
-  - (i) pursuant to a power or function under section [73](#DLM5579632)(3) or [76](#DLM5579661)(1); or
-  - (ii) to give effect to an exchange of land under section [78](#DLM5579635); or
-  - (iii) to give effect to an addition of land in accordance with section [79](#DLM5579636) or [80](#DLM5579666); or
+  - (i) pursuant to a power or function under [section 73(3)](#DLM5579632) or [76(1)](#DLM5579661); or
+  - (ii) to give effect to an exchange of land under [section 78](#DLM5579635); or
+  - (iii) to give effect to an addition of land in accordance with [section 79](#DLM5579636) or [80](#DLM5579666); or
 - (b) executed by the administering body of the reserve pursuant to a power or function under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or pursuant to a power or function delegated to the administering body under [section 10](../1977/66-reserves-act-1977.md#DLM444472) of that Act; or
-- (c) in any situation not described in paragraph (a) or (b), executed by the authorised representatives in accordance with section [82](#DLM5579637).
+- (c) in any situation not described in paragraph (a) or (b), executed by the authorised representatives in accordance with [section 82](#DLM5579637).
 
 (3) The instrument must be accompanied by a certificate given by a solicitor that—
 
 - (a) identifies the provision in subsection (2) that applies to the instrument; and
 - (b) verifies that the instrument has been executed in accordance with this Act or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
-- (c) in the case of an instrument to give effect to an exchange of land, confirms that the Minister has complied with section [78](#DLM5579635)(2).
+- (c) in the case of an instrument to give effect to an exchange of land, confirms that the Minister has complied with [section 78(2)](#DLM5579635).
 
 <a id="DLM5579635"></a>
 
@@ -1535,7 +1541,7 @@ The Crown acknowledges—
 
 (5) On the registration of the transfer of the removed land, the removed land—
 
-- (a) ceases to be subject to this subpart and to the [Reserves Act 197](../1977/66-reserves-act-1977.md#DLM444304)7; and
+- (a) ceases to be subject to this subpart and to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) is subject to—
   - (i) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (and is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of that Act); and
   - (ii) [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
@@ -1544,7 +1550,7 @@ The Crown acknowledges—
 
 - (a) register the transfer of the fee simple estate in the added land to the Crown; and
 - (b) immediately register Te Hapori o Maungatautari as the proprietor of the fee simple estate in the added land; and
-- (c) record on the computer freehold register the matters specified in section [81](#DLM5579667).
+- (c) record on the computer freehold register the matters specified in [section 81](#DLM5579667).
 
 <a id="DLM5579636"></a>
 
@@ -1557,14 +1563,14 @@ The Crown acknowledges—
 (3) The Registrar-General must, in accordance with a written application by the Director-General,—
 
 - (a) register Te Hapori o Maungatautari as the proprietor of the fee simple estate in the land; and
-- (b) record on the computer freehold register the matters specified in section [81](#DLM5579667).
+- (b) record on the computer freehold register the matters specified in [section 81](#DLM5579667).
 
 (4) Subsection (5) applies to Crown-owned land that is to be added to the reserve, but only to the extent that subsection (3) does not apply to the land.
 
 (5) The Registrar-General must, in accordance with a written application by the Director-General,—
 
 - (a) create a computer freehold register for the fee simple estate in the land in the name of Te Hapori o Maungatautari; and
-- (b) record on the computer freehold register the matters specified in section [81](#DLM5579667).
+- (b) record on the computer freehold register the matters specified in [section 81](#DLM5579667).
 
 <a id="DLM5579666"></a>
 
@@ -1578,20 +1584,20 @@ The Crown acknowledges—
 
 - (a) register the transfer of the fee simple estate in the land to the Crown; and
 - (b) immediately register Te Hapori o Maungatautari as the proprietor of the fee simple estate in the land; and
-- (c) record on the computer freehold register the matters specified in section [81](#DLM5579667).
+- (c) record on the computer freehold register the matters specified in [section 81](#DLM5579667).
 
 <a id="DLM5579667"></a>
 
 #### 81 Matters to be recorded on computer freehold register
 
-(1) The Registrar-General must record on the computer freehold register for land added to Maungatautari Mountain Scenic Reserve in accordance with section [78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666) that—
+(1) The Registrar-General must record on the computer freehold register for land added to Maungatautari Mountain Scenic Reserve in accordance with [section 78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666) that—
 
 - (a) the land is held as part of Maungatautari Mountain Scenic Reserve and is subject to this subpart; and
 - (b) the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987; and
 - (c) despite paragraph (b), the land is not subject to [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act; and
 - (d) the land is subject to [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
-(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104699) of that Act.
+(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
 (3) The Registrar-General must record any entry on the computer freehold register and do anything else necessary to give effect to the addition of land to the reserve.
 
@@ -1629,13 +1635,13 @@ The Crown acknowledges—
 
 #### 83 Maungatautari Mountain Scenic Reserve held subject to or together with interests
 
-(1) Maungatautari Mountain Scenic Reserve is held subject to, or with the benefit of, the interests affecting the reserve from time to time, including, on the settlement date, the interests listed in the second column of the table in Schedule [3](#DLM5565200).
+(1) Maungatautari Mountain Scenic Reserve is held subject to, or with the benefit of, the interests affecting the reserve from time to time, including, on the settlement date, the interests listed in the second column of the table in [Schedule 3](#DLM5565200).
 
 (2) Any arrangement relating to the management of the Maungatautari Mountain Scenic Reserve (including any arrangement relating to infrastructure for activities on the reserve) entered into before the settlement date between the administering body and a third party remains unaffected.
 
 (3) Subsection (4) applies to any interest—
 
-- (a) under a lease, licence, permit, easement, or statutory authorisation (including any right to a renewal or extension of that interest) granted in respect of Maungatautari Mountain Scenic Reserve (within the meaning of paragraph (a) of that term as defined in section [71](#DLM5579622)); and
+- (a) under a lease, licence, permit, easement, or statutory authorisation (including any right to a renewal or extension of that interest) granted in respect of Maungatautari Mountain Scenic Reserve (within the meaning of paragraph (a) of that term as defined in [section 71](#DLM5579622)); and
 - (b) that was in effect immediately before the settlement date.
 
 (4) An interest to which this subsection applies continues to have effect, so far as it is lawful, according to its tenor and as if the grantor of any such interest immediately before the settlement date continues to be the grantor.
@@ -1646,15 +1652,15 @@ The Crown acknowledges—
 
 (7) If, immediately before the settlement date, a person had an interest in a structure to which this subsection applies, that person continues to have that interest in the structure as personal property until the person's interest is changed by a disposition or by operation of law.
 
-(8) In relation to any land that is added to the reserve under section [78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666), the Crown remains the grantee or grantor (as the case may be) of any interest relating to the land immediately before the land is added to the reserve.
+(8) In relation to any land that is added to the reserve under [section 78](#DLM5579635), [79](#DLM5579636), or [80](#DLM5579666), the Crown remains the grantee or grantor (as the case may be) of any interest relating to the land immediately before the land is added to the reserve.
 
 <a id="DLM5579639"></a>
 
 #### 84 Saving of bylaws, etc, in relation to Maungatautari Mountain Scenic Reserve
 
-(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM104697) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to Maungatautari Mountain Scenic Reserve and that was in force immediately before the settlement date.
+(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to Maungatautari Mountain Scenic Reserve and that was in force immediately before the settlement date.
 
-(2) Despite section [72](#DLM5579631), the bylaw, prohibition, or restriction remains in force until it expires or is revoked under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM104697) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+(2) Despite [section 72](#DLM5579631), the bylaw, prohibition, or restriction remains in force until it expires or is revoked under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM5579640"></a>
 
@@ -1670,11 +1676,11 @@ The Crown acknowledges—
 
 (3) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
 
-- (a) the registration of Te Hapori o Maungatautari as the proprietor of the fee simple estate in Maungatautari Mountain Scenic Reserve under section [72](#DLM5579631); or
-- (b) the creation of a computer freehold register for the purposes of an exchange of land under section [78](#DLM5579635) or an addition of land to the reserve under section [79](#DLM5579636) or [80](#DLM5579666); or
+- (a) the registration of Te Hapori o Maungatautari as the proprietor of the fee simple estate in Maungatautari Mountain Scenic Reserve under [section 72](#DLM5579631); or
+- (b) the creation of a computer freehold register for the purposes of an exchange of land under section [78](#DLM5579635) or an addition of land to the reserve under [section 79](#DLM5579636) or [80](#DLM5579666); or
 - (c) any matter incidental to, or required for the purpose of, the matters described in paragraphs (a) and (b).
 
-(4) The registration of Te Hapori o Maungatautari as the proprietor of Maungatautari Mountain Scenic Reserve under section [72](#DLM5579631) (including the treatment of Te Hapori o Maungatautari as the registered proprietor under section [72](#DLM5579631)(1))—
+(4) The registration of Te Hapori o Maungatautari as the proprietor of Maungatautari Mountain Scenic Reserve under [section 72](#DLM5579631) (including the treatment of Te Hapori o Maungatautari as the registered proprietor under section 72(1))—
 
 - (a) does not limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; and
 - (b) is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
@@ -1784,12 +1790,12 @@ In this section and [sections 87 to 96](#DLM5580265), unless the context otherwi
 (1) This section applies where—
 
 - (a) regulations have been made in accordance with [section 93(4)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630170) of the Waikato-Tainui Act and in accordance with [section 58(3)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922965) of the 2010 Act; and
-- (b) under those regulations, as amplified by section [92](#DLM5580272), the Waikato Raupatu River Trust and the trustees of each Trust referred to in [section 6(1)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921828) of the 2010 Act (the **contributing parties**) may recommend the making of bylaws in respect of the Waikato River to the extent that it is within the sub-catchment.
+- (b) under those regulations, as amplified by [section 92](#DLM5580272), the Waikato Raupatu River Trust and the trustees of each Trust referred to in [section 6(1)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921828) of the 2010 Act (the **contributing parties**) may recommend the making of bylaws in respect of the Waikato River to the extent that it is within the sub-catchment.
 
 (2) In exercising their powers to recommend a bylaw in respect of the sub-catchment, the contributing parties—
 
 - (a) must, after co-operation between them, recommend a joint bylaw in written form; and
-- (b) must recommend only a bylaw that is consistent with the overarching purpose of each of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) and the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (b) must recommend only a bylaw that is consistent with the overarching purpose of each of the Waikato-Tainui Act and the 2010 Act.
 
 (3) The Minister for Primary Industries must make any bylaw recommended under subsection (2), unless the Minister is satisfied that the proposed bylaw would have an undue adverse effect on fishing.
 
@@ -1814,7 +1820,7 @@ In this section and [sections 87 to 96](#DLM5580265), unless the context otherwi
 
 #### 95 Process for preparation of provisions that apply to Waikato River under section 94
 
-Provisions of components that, under section [94](#DLM5580277), apply to the Waikato River within the sub-catchment must be prepared in accordance with [Schedule 7](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833985) of the Waikato-Tainui Act with any necessary modifications, including the modifications set out in section [96](#DLM5580279).
+Provisions of components that, under [section 94](#DLM5580277), apply to the Waikato River within the sub-catchment must be prepared in accordance with [Schedule 7](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833985) of the Waikato-Tainui Act with any necessary modifications, including the modifications set out in [section 96](#DLM5580279).
 
 <a id="DLM5580279"></a>
 
@@ -1822,7 +1828,7 @@ Provisions of components that, under section [94](#DLM5580277), apply to the Wai
 
 (1) This section applies to the preparation of—
 
-- (a) provisions of components of the integrated river management plan to the extent that those provisions apply to the Waikato River within the sub-catchment under section [94](#DLM5580277):
+- (a) provisions of components of the integrated river management plan to the extent that those provisions apply to the Waikato River within the sub-catchment under [section 94](#DLM5580277):
 - (b) provisions of components of the Upper Waikato River integrated management plan to the extent that those provisions apply to the Waikato River within the sub-catchment in accordance with [Part 2](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922901) of the 2010 Act.
 
 (2) The processes in [Schedule 7](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833985) of the Waikato-Tainui Act and [Schedule 5](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923012) of the 2010 Act must be carried out simultaneously as a single co-operative process involving the following parties (the **contributing parties**):
@@ -1836,17 +1842,17 @@ Provisions of components that, under section [94](#DLM5580277), apply to the Wai
 - (a) the integrated river management plan and the plan are to be read as references to a provision referred to in subsection (1); and
 - (b) the draft plan are to be read as references to a draft provision.
 
-(4) In preparing a provision referred to in subsection (1), the contributing parties, after co-operation among them, must agree joint provisions that are consistent with both the overarching purpose and provisions of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) relating to the integrated river management plan and the overarching purpose and provisions of the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) relating to the Upper Waikato River integrated management plan.
+(4) In preparing a provision referred to in subsection (1), the contributing parties, after co-operation among them, must agree joint provisions that are consistent with both the overarching purpose and provisions of the Waikato-Tainui Act relating to the integrated river management plan and the overarching purpose and provisions of the 2010 Act relating to the Upper Waikato River integrated management plan.
 
-(5) Once the joint provisions are agreed in accordance with this section and section [95](#DLM5580278), those provisions must be taken—
+(5) Once the joint provisions are agreed in accordance with this section and [section 95](#DLM5580278), those provisions must be taken—
 
-- (a) to be part of the relevant component of the integrated river management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000); and
-- (b) to be part of the relevant component of the Upper Waikato River integrated management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (a) to be part of the relevant component of the integrated river management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the Waikato-Tainui Act; and
+- (b) to be part of the relevant component of the Upper Waikato River integrated management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the 2010 Act.
 
-(6) This section and sections [94](#DLM5580277) and [95](#DLM5580278) do not affect the preparation of and approval of—
+(6) This section and [sections 94](#DLM5580277) and [95](#DLM5580278) do not affect the preparation of and approval of—
 
-- (a) components of the integrated river management plan that apply to the Waikato River in accordance with the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000); or
-- (b) components of the Upper Waikato River integrated management plan that apply to the Waikato River outside the sub-catchment in accordance with the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (a) components of the integrated river management plan that apply to the Waikato River in accordance with the Waikato-Tainui Act; or
+- (b) components of the Upper Waikato River integrated management plan that apply to the Waikato River outside the sub-catchment in accordance with the 2010 Act.
 
 ### Iwi objectives for review
 
@@ -1878,15 +1884,15 @@ Provisions of components that, under section [94](#DLM5580277), apply to the Wai
 
 #### 98 Non-derogation
 
-(1) To the extent that instruments under the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) apply to the sub-catchment in accordance with this subpart, they do not derogate from—
+(1) To the extent that instruments under the Waikato-Tainui Act apply to the sub-catchment in accordance with this subpart, they do not derogate from—
 
 - (a) the interests referred to in clause 13.11.1 of the Raukawa co-management deed; or
 - (b) the statement of significance set out in clause 2.3 of the Raukawa co-management deed.
 
-(2) To the extent that instruments under the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) apply to the sub-catchment in accordance with this subpart, they do not derogate from—
+(2) To the extent that instruments under the 2010 Act apply to the sub-catchment in accordance with this subpart, they do not derogate from—
 
-- (a) the interests referred to in the Crown acknowledgements set out in section [70](#DLM5579643); or
-- (b) the statement of significance set out in section [69](#DLM5579642).
+- (a) the interests referred to in the Crown acknowledgements set out in [section 70](#DLM5579643); or
+- (b) the statement of significance set out in [section 69](#DLM5579642).
 
 <a id="DLM5541153"></a>
 
@@ -1896,7 +1902,7 @@ Provisions of components that, under section [94](#DLM5580277), apply to the Wai
 
 #### 99 Interpretation
 
-In subparts 1 and 2,—
+In [subparts 1](#DLM5541161) and [2](#DLM5541167),—
 
 **commercial redress property** means a property described in part 3 of the property redress schedule
 
@@ -1919,7 +1925,7 @@ To give effect to part 8 of the deed of settlement, the Crown (acting by and thr
 
 #### 101 Computer freehold registers for commercial redress properties
 
-(1) This section applies to each commercial redress property that is to be transferred to the trustees under section [100](#DLM5541162).
+(1) This section applies to each commercial redress property that is to be transferred to the trustees under [section 100](#DLM5541162).
 
 (2) However, this section applies only to the extent that—
 
@@ -1934,13 +1940,13 @@ To give effect to part 8 of the deed of settlement, the Crown (acting by and thr
 
 (4) Subsection (3) is subject to the completion of any survey necessary to create a computer freehold register.
 
-(5) In this section and section [102](#DLM5541165), **authorised person** means a person authorised by the chief executive of the land holding agency for the relevant property.
+(5) In this section and [section 102](#DLM5541165), **authorised person** means a person authorised by the chief executive of the land holding agency for the relevant property.
 
 <a id="DLM5541165"></a>
 
 #### 102 Authorised person may grant covenant for later creation of computer freehold register
 
-(1) For the purposes of section [101](#DLM5541163), the authorised person may grant a covenant for the later creation of a computer freehold register for a commercial redress property.
+(1) For the purposes of [section 101](#DLM5541163), the authorised person may grant a covenant for the later creation of a computer freehold register for a commercial redress property.
 
 (2) Despite the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
@@ -1964,7 +1970,7 @@ To give effect to part 8 of the deed of settlement, the Crown (acting by and thr
 
 (5) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to the transfer or to any matter incidental to, or required for the purpose of, the transfer.
 
-(6) In exercising the powers conferred by section [100](#DLM5541162), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
+(6) In exercising the powers conferred by [section 100](#DLM5541162), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
 
 (7) Subsection (6) is subject to subsections (2) and (3).
 
@@ -1974,7 +1980,7 @@ To give effect to part 8 of the deed of settlement, the Crown (acting by and thr
 
 (1) This section applies to the commercial redress property described as the balance Puahue quarry property in part 3 of the property redress schedule.
 
-(2) Immediately before the transfer under section [100](#DLM5541162), the property's reservation as a local purpose reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
+(2) Immediately before the transfer under [section 100](#DLM5541162), the property's reservation as a local purpose reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (3) [Sections 24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the Reserves Act 1977 do not apply to the revocation of the reserve status under subsection (2).
 
@@ -1988,7 +1994,7 @@ To give effect to part 8 of the deed of settlement, the Crown (acting by and thr
 
 #### 105 Interpretation
 
-In this subpart and Schedule [4](#DLM5541278),—
+In this subpart and [Schedule 4](#DLM5541278),—
 
 **control**, for the purposes of paragraph (d) of the definition of Crown body, means,—
 
@@ -1997,7 +2003,7 @@ In this subpart and Schedule [4](#DLM5541278),—
 
 **Crown body** means—
 
-- (a) a Crown entity, as defined in section 7(1) of the Crown Entities Act 2004; and
+- (a) a Crown entity, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
 - (b) a State enterprise, as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986; and
 - (c) the New Zealand Railways Corporation; and
 - (d) a company or body that is wholly owned or controlled by 1 or more of the following:
@@ -2018,11 +2024,11 @@ In this subpart and Schedule [4](#DLM5541278),—
   - (iii) consent to an assignment of a lease, or to a sublease, of the land; or
   - (iv) remove an improvement, a fixture, or a fitting from the land
 
-**expiry date**, in relation to an offer, means its expiry date under sections [108](#DLM5541195)(2)(a) and [109](#DLM5541196)
+**expiry date**, in relation to an offer, means its expiry date under [sections 108(2)(a)](#DLM5541195) and [109](#DLM5541196)
 
 **notice** means a notice given under this subpart
 
-**offer** means an offer by an RFR landowner, made in accordance with section [108](#DLM5541195), to dispose of RFR land to the trustees
+**offer** means an offer by an RFR landowner, made in accordance with [section 108](#DLM5541195), to dispose of RFR land to the trustees
 
 **public work** has the meaning given in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981
 
@@ -2034,10 +2040,10 @@ In this subpart and Schedule [4](#DLM5541278),—
 
 - (a) means the Crown, if the land is vested in the Crown or the Crown holds the fee simple estate in the land; and
 - (b) means a Crown body, if the body holds the fee simple estate in the land; and
-- (c) includes a local authority to which RFR land has been disposed of under section [114](#DLM5541203)(1); but
+- (c) includes a local authority to which RFR land has been disposed of under [section 114(1)](#DLM5541203); but
 - (d) to avoid doubt, does not include an administering body in which RFR land is vested—
   - (i) on the settlement date; or
-  - (ii) after the settlement date, under section [115](#DLM5541204)(1)
+  - (ii) after the settlement date, under [section 115(1)](#DLM5541204)
 
 **RFR period** means the period of 173 years on and from the settlement date
 
@@ -2053,7 +2059,7 @@ In this subpart and Schedule [4](#DLM5541278),—
   - (i) vested in the Crown; or
   - (ii) held in fee simple by the Crown; or
   - (iii) a reserve vested in an administering body that derived title to the reserve from the Crown and that would, on the application of [section 25](../1977/66-reserves-act-1977.md#DLM444648) or [27](../1977/66-reserves-act-1977.md#DLM444654) of the Reserves Act 1977, revest in the Crown; and
-- (b) any land obtained in exchange for a disposal of RFR land under section [119](#DLM5541209)(1)(c) or [120](#DLM5541210).
+- (b) any land obtained in exchange for a disposal of RFR land under [section 119(1)(c)](#DLM5541209) or [120](#DLM5541210).
 
 (2) RFR land does not include a commercial redress property.
 
@@ -2061,10 +2067,10 @@ In this subpart and Schedule [4](#DLM5541278),—
 
 - (a) the fee simple estate in the land transfers from the RFR landowner to—
   - (i) the trustees or their nominee; or
-  - (ii) any other person (including the Crown or a Crown body) under section [107](#DLM5541193)(d); or
+  - (ii) any other person (including the Crown or a Crown body) under [section 107(d)](#DLM5541193); or
 - (b) the fee simple estate in the land transfers or vests from the RFR landowner to or in a person other than the Crown or a Crown body—
-  - (i) under any of sections [116](#DLM5541206) to [122](#DLM5541212) (which relate to permitted disposals of RFR land); or
-  - (ii) under any matter referred to in section [123](#DLM5541214)(1) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
+  - (i) under any of [sections 116 to 122](#DLM5541206) (which relate to permitted disposals of RFR land); or
+  - (ii) under any matter referred to in [section 123(1)](#DLM5541214) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
 - (c) the fee simple estate in the land transfers or vests from the RFR landowner in accordance with a waiver or variation given under [section 131](#DLM5541225); or
 - (d) the RFR period for the land ends.
 
@@ -2076,14 +2082,14 @@ In this subpart and Schedule [4](#DLM5541278),—
 
 An RFR landowner must not dispose of RFR land to a person other than the trustees or their nominee unless the land is disposed of—
 
-- (a) under any of sections [113](#DLM5541202) to [122](#DLM5541212); or
-- (b) under any matter referred to in section [123](#DLM5541214)(1); or
+- (a) under any of [sections 113 to 122](#DLM5541202); or
+- (b) under any matter referred to in [section 123(1)](#DLM5541214); or
 - (c) in accordance with a waiver or variation given under [section 131](#DLM5541225); or
 - (d) within 2 years after the expiry date of an offer by the RFR landowner to dispose of the land to the trustees if the offer to the trustees was—
-  - (i) made in accordance with section [108](#DLM5541195); and
+  - (i) made in accordance with [section 108](#DLM5541195); and
   - (ii) made on terms that were the same as, or more favourable to the trustees than, the terms of the disposal to the person; and
-  - (iii) not withdrawn under section [110](#DLM5541197); and
-  - (iv) not accepted under section [111](#DLM5541198).
+  - (iii) not withdrawn under [section 110](#DLM5541197); and
+  - (iv) not accepted under [section 111](#DLM5541198).
 
 ### Trustees’ right of first refusal
 
@@ -2162,7 +2168,13 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5541203"></a>
 
@@ -2306,8 +2318,8 @@ The Crown may dispose of RFR land—
 - (b) the reference for any computer register for the land; and
 - (c) the street address for the land (if applicable); and
 - (d) the name of the person to whom the land is being disposed of; and
-- (e) an explanation of how the disposal complies with section [107](#DLM5541193); and
-- (f) if the disposal is to be made under section [107](#DLM5541193)(d), a copy of any written contract for the disposal.
+- (e) an explanation of how the disposal complies with [section 107](#DLM5541193); and
+- (f) if the disposal is to be made under [section 107(d)](#DLM5541193), a copy of any written contract for the disposal.
 
 <a id="DLM5541218"></a>
 
@@ -2316,12 +2328,12 @@ The Crown may dispose of RFR land—
 (1) This section applies if land contained in a computer register is to cease being RFR land because—
 
 - (a) the fee simple estate in the land is to transfer from the RFR landowner to—
-  - (i) the trustees or their nominee (for example, under a contract formed under section [112](#DLM5541199)); or
-  - (ii) any other person (including the Crown or a Crown body) under section [107](#DLM5541193)(d); or
+  - (i) the trustees or their nominee (for example, under a contract formed under [section 112](#DLM5541199)); or
+  - (ii) any other person (including the Crown or a Crown body) under [section 107(d)](#DLM5541193); or
 - (b) the fee simple estate in the land is to transfer or vest from the RFR landowner to or in a person other than the Crown or a Crown body—
-  - (i) under any of sections [116](#DLM5541206) to [122](#DLM5541212); or
-  - (ii) under any matter referred to in section [123](#DLM5541214)(1); or
-- (c) the fee simple estate in the land is to transfer or vest from the RFR landowner in accordance with a waiver or variation given under section 131.
+  - (i) under any of [sections 116 to 122](#DLM5541206); or
+  - (ii) under any matter referred to in [section 123(1)](#DLM5541214); or
+- (c) the fee simple estate in the land is to transfer or vest from the RFR landowner in accordance with a waiver or variation given under [section 131](#DLM5541225).
 
 (2) The RFR landowner must, as early as practicable before the transfer or vesting, give the chief executive of LINZ notice that the land is to cease being RFR land.
 
@@ -2335,7 +2347,7 @@ The Crown may dispose of RFR land—
 
 #### 127 Notice requirements
 
-Schedule [4](#DLM5541278) applies to notices given under this subpart by or to—
+[Schedule 4](#DLM5541278) applies to notices given under this subpart by or to—
 
 - (a) an RFR landowner; or
 - (b) the trustees.
@@ -2355,7 +2367,7 @@ Schedule [4](#DLM5541278) applies to notices given under this subpart by or to�
 (2) The chief executive must issue a certificate as soon as is reasonably practicable—
 
 - (a) after the settlement date, for RFR land for which there is a computer register on the settlement date; or
-- (b) after receiving a notice under section [124](#DLM5541216) that a computer register has been created for the RFR land or that the land has become RFR land, for any other land.
+- (b) after receiving a notice under [section 124](#DLM5541216) that a computer register has been created for the RFR land or that the land has become RFR land, for any other land.
 
 (3) Each certificate must state that it is issued under this section.
 
@@ -2363,14 +2375,14 @@ Schedule [4](#DLM5541278) applies to notices given under this subpart by or to�
 
 (5) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, record on each computer register for the RFR land identified in the certificate that the land is—
 
-- (a) RFR land, as defined in section [106](#DLM5541190); and
+- (a) RFR land, as defined in [section 106](#DLM5541190); and
 - (b) subject to this subpart (which restricts disposal, including leasing, of the land).
 
 <a id="DLM5541222"></a>
 
 #### 129 Removal of notifications when land to be transferred or vested
 
-(1) The chief executive of LINZ must, before registration of the transfer or vesting of land described in a notice received under section [126](#DLM5541218), issue to the Registrar-General a certificate that includes—
+(1) The chief executive of LINZ must, before registration of the transfer or vesting of land described in a notice received under [section 126](#DLM5541218), issue to the Registrar-General a certificate that includes—
 
 - (a) the legal description of the land; and
 - (b) the reference for the computer register for the land; and
@@ -2379,7 +2391,7 @@ Schedule [4](#DLM5541278) applies to notices given under this subpart by or to�
 
 (2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
 
-(3) If the Registrar-General receives a certificate issued under this section, he or she must, immediately before registering the transfer or vesting described in the certificate, remove from the computer register identified in the certificate any notification recorded under section [128](#DLM5541221) for the land described in the certificate.
+(3) If the Registrar-General receives a certificate issued under this section, he or she must, immediately before registering the transfer or vesting described in the certificate, remove from the computer register identified in the certificate any notification recorded under [section 128](#DLM5541221) for the land described in the certificate.
 
 <a id="DLM5541223"></a>
 
@@ -2387,12 +2399,12 @@ Schedule [4](#DLM5541278) applies to notices given under this subpart by or to�
 
 (1) The chief executive of LINZ must, as soon as is reasonably practicable after the RFR period ends in respect of any RFR land, issue to the Registrar-General a certificate that includes—
 
-- (a) the reference for each computer register for that RFR land that still has a notification recorded under section [128](#DLM5541221); and
+- (a) the reference for each computer register for that RFR land that still has a notification recorded under [section 128](#DLM5541221); and
 - (b) a statement that the certificate is issued under this section.
 
 (2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
 
-(3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove any notification recorded under section [128](#DLM5541221) from any computer register identified in the certificate.
+(3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove any notification recorded under [section 128](#DLM5541221) from any computer register identified in the certificate.
 
 ### General provisions applying to right of first refusal
 
@@ -2428,7 +2440,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specifying the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specifying the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule [4](#DLM5541278) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 4](#DLM5541278) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2443,7 +2455,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 ## Schedule 1 Statutory areas
 
-ss [21](#DLM5541035), [30](#DLM5541057)
+[ss 21](#DLM5541035), [30](#DLM5541057)
 
 <a id="DLM5541267"></a>
 
@@ -2469,7 +2481,7 @@ ss [21](#DLM5541035), [30](#DLM5541057)
 
 ## Schedule 2 Cultural redress properties
 
-ss [35](#DLM5541069), [52](#DLM5541098), [53](#DLM5541099)
+[ss 35](#DLM5541069), [52](#DLM5541098), [53](#DLM5541099)
 
 <a id="DLM5541272"></a>
 
@@ -2487,10 +2499,10 @@ ss [35](#DLM5541069), [52](#DLM5541098), [53](#DLM5541099)
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Koroki Kahukura ki Hinuera | *South Auckland Land District–Waipa District*<br>32.0982 hectares, more or less, being Sections 152 and 157 Block XVI Cambridge Survey District. All *Gazette* 1987, p 23. | Subject to being a reserve, as referred to in section [39](#DLM5541084)(3).<br>Subject to a water easement created by document S123406.<br>Subject to a right of way easement created by document S134688.<br>Subject to GN H080406 declaring adjoining State Highway 1 to be limited access road. |
-| Taumatawiwi | *South Auckland Land District–Waipa District*<br>4.3869 hectares, more or less, being Section 1 SO 462033. Part *Gazette* 1996, p 1838. | Subject to being a recreation reserve, as referred to in section [40](#DLM5541085)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104.<br>Subject to an unregistered lease in favour of Brooklyn Water Ski Club (Incorporated), dated 2 December 1994. |
-| Te Reti | *South Auckland Land District–Waipa District*<br>27.9380 hectares, more or less, being Section 12 Block X Maungatautari Survey District. All *Gazette* notice H476156.<br>2.6610 hectares, more or less, being Lot 1 DPS 31406. All Transfer H432476.6. | Subject to being a scenic reserve, as referred to in section [41](#DLM5541086)(3). |
-| Waikaukau | *South Auckland Land District–Waipa District*<br>0.8986 hectares, more or less, being Section 2 SO 465103. Part *Gazette* notice 5724545.2. | Subject to being a recreation reserve, as referred to in section [42](#DLM5541087)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
+| Koroki Kahukura ki Hinuera | *South Auckland Land District–Waipa District*<br>32.0982 hectares, more or less, being Sections 152 and 157 Block XVI Cambridge Survey District. All *Gazette* 1987, p 23. | Subject to being a reserve, as referred to in [section 39(3)](#DLM5541084).<br>Subject to a water easement created by document S123406.<br>Subject to a right of way easement created by document S134688.<br>Subject to GN H080406 declaring adjoining State Highway 1 to be limited access road. |
+| Taumatawiwi | *South Auckland Land District–Waipa District*<br>4.3869 hectares, more or less, being Section 1 SO 462033. Part *Gazette* 1996, p 1838. | Subject to being a recreation reserve, as referred to in [section 40(2)](#DLM5541085).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104.<br>Subject to an unregistered lease in favour of Brooklyn Water Ski Club (Incorporated), dated 2 December 1994. |
+| Te Reti | *South Auckland Land District–Waipa District*<br>27.9380 hectares, more or less, being Section 12 Block X Maungatautari Survey District. All *Gazette* notice H476156.<br>2.6610 hectares, more or less, being Lot 1 DPS 31406. All Transfer H432476.6. | Subject to being a scenic reserve, as referred to in [section 41(3)](#DLM5541086). |
+| Waikaukau | *South Auckland Land District–Waipa District*<br>0.8986 hectares, more or less, being Section 2 SO 465103. Part *Gazette* notice 5724545.2. | Subject to being a recreation reserve, as referred to in [section 42(2)](#DLM5541087).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
 
 <a id="DLM5541276"></a>
 
@@ -2498,25 +2510,25 @@ ss [35](#DLM5541069), [52](#DLM5541098), [53](#DLM5541099)
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Ara Hinerua | *South Auckland Land District–Waipa District*<br>0.0365 hectares, more or less, being Section 3 SO 306282. Part *Gazette* notice 5266206.2. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
-| Horahora Island | *South Auckland Land District–South Waikato District*<br>1.2327 hectares, more or less, being Section 3 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
-| Kohi Wheua | *South Auckland Land District–Waipa District*<br>0.0600 hectares, more or less, being Section 2 SO 306282. Part *Gazette* notice 5266206.2. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
-| Koroki Kahukura ki Piarere | *South Auckland Land District–South Waikato and Matamata-Piako Districts*<br>4.7089 hectares, more or less, being Section 6 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
-| Motu Aratau | *South Auckland Land District–Waipa District*<br>11.1005 hectares, more or less, being Section 1 SO 462109. Part *Gazette* 1996, p 55. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1 and held in computer interest register 544097. |
-| Te Kiwa and Te Uira | *South Auckland Land District–Waipa District*<br>0.0435 hectares, more or less, being Sections 1 and 2 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
-| Waitoa | *South Auckland Land District–Waipa District*<br>12.4532 hectares, more or less, being Section 2 SO 462109. All *Gazette* 2003, p 2295. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
-| Whanatangi and Ihaia | *South Auckland Land District–Waipa District*<br>1.5337 hectares, more or less, being Sections 4 and 5 SO 461172. Part *Gazette* notice 5729973.1. | Subject to being a Maori reservation, as referred to in section [68](#DLM5541126)(2).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Ara Hinerua | *South Auckland Land District–Waipa District*<br>0.0365 hectares, more or less, being Section 3 SO 306282. Part *Gazette* notice 5266206.2. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Horahora Island | *South Auckland Land District–South Waikato District*<br>1.2327 hectares, more or less, being Section 3 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Kohi Wheua | *South Auckland Land District–Waipa District*<br>0.0600 hectares, more or less, being Section 2 SO 306282. Part *Gazette* notice 5266206.2. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Koroki Kahukura ki Piarere | *South Auckland Land District–South Waikato and Matamata-Piako Districts*<br>4.7089 hectares, more or less, being Section 6 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Motu Aratau | *South Auckland Land District–Waipa District*<br>11.1005 hectares, more or less, being Section 1 SO 462109. Part *Gazette* 1996, p 55. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1 and held in computer interest register 544097. |
+| Te Kiwa and Te Uira | *South Auckland Land District–Waipa District*<br>0.0435 hectares, more or less, being Sections 1 and 2 SO 461172. Part *Gazette* notice 5567426.1. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Waitoa | *South Auckland Land District–Waipa District*<br>12.4532 hectares, more or less, being Section 2 SO 462109. All *Gazette* 2003, p 2295. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
+| Whanatangi and Ihaia | *South Auckland Land District–Waipa District*<br>1.5337 hectares, more or less, being Sections 4 and 5 SO 461172. Part *Gazette* notice 5729973.1. | Subject to being a Maori reservation, as referred to in [section 68(2)](#DLM5541126).<br>Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
 
 <a id="DLM5565200"></a>
 
 ## Schedule 3 Maungatautari Mountain Scenic Reserve
 
-ss [71](#DLM5579622), [83](#DLM5579638)
+[ss 71](#DLM5579622), [83](#DLM5579638)
 
 | **Description** | **Interests** |
 | --- | --- |
 | *South Auckland Land District–Waipa District* |  |
-| 1513.9714 hectares, more or less, being Section 1 SO 460456 and Maungatautari 3A5A3 and 3A5A6. Balance Proclamation H547522.1. | Subject to being a scenic reserve, as referred to in section [75](#DLM5579660)(1). |
+| 1513.9714 hectares, more or less, being Section 1 SO 460456 and Maungatautari 3A5A3 and 3A5A6. Balance Proclamation H547522.1. | Subject to being a scenic reserve, as referred to in [section 75(1)](#DLM5579660). |
 | 361.3109 hectares, more or less, being Sections 31 and 32 Tautari Settlement and Maungatautari 3A6A and 3A7A. All *Gazette* 1953, p 1341. |  |
 | 180.9704 hectares, more or less, being Maungatautari 4G2B. All *Gazette* notice S268111. |  |
 | 81.6732 hectares, more or less, being Lot 2 DP 27762. All Computer Freehold Register SA989/172. | Subject to a right of way easement created by Transfer 319602 (affects Lot 2 DP 27762). |
@@ -2533,21 +2545,21 @@ ss [71](#DLM5579622), [83](#DLM5579638)
 
 ## Schedule 4 Notices in relation to RFR land
 
-ss [105](#DLM5541169), [127](#DLM5541219), [133](#DLM5541227)(3)
+[ss 105](#DLM5541169), [127](#DLM5541219), [133(3)](#DLM5541227)
 
 <a id="DLM5541279"></a>
 
 #### 1 Requirements for giving notice
 
-A notice by or to an RFR landowner or the trustees under subpart 2 of Part 3 must be—
+A notice by or to an RFR landowner or the trustees under [subpart 2](#DLM5541167) of Part 3 must be—
 
 - (a) in writing and signed by—
   - (i) the person giving it; or
   - (ii) at least 2 of the trustees, for a notice given by the trustees; and
 - (b) addressed to the recipient at the street address, postal address, fax number, or electronic address,—
   - (i) for a notice to the trustees, specified for the trustees in accordance with the deed of settlement, or in a later notice given by the trustees to the RFR landowner, or identified by the RFR landowner as the current address, fax number, or electronic address of the trustees; or
-  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under section [108](#DLM5541195), or in a later notice given to the trustees, or identified by the trustees as the current address, fax number, or electronic address of the RFR landowner; or
-- (c) for a notice given under section [124](#DLM5541216) or [126](#DLM5541218), sent to the chief executive of LINZ at the Wellington office of LINZ; and
+  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under [section 108](#DLM5541195), or in a later notice given to the trustees, or identified by the trustees as the current address, fax number, or electronic address of the RFR landowner; or
+- (c) for a notice given under [section 124](#DLM5541216) or [126](#DLM5541218), sent to the chief executive of LINZ at the Wellington office of LINZ; and
 - (d) given by—
   - (i) delivering it by hand to the recipient’s street address; or
   - (ii) posting it to the recipient’s postal address; or
@@ -2596,5 +2608,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
