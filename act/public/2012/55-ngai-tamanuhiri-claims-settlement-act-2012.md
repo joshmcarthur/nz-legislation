@@ -9,9 +9,9 @@ assent: "2012-07-31"
 
 # Ngai Tāmanuhiri Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/55/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/55/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 31 July 2012
 
@@ -301,7 +301,7 @@ In this Act, unless the context requires another meaning,—
 
 **deed of settlement**—
 
-- (a) means the deed of settlement referred to in [section 3](#DLM3947271); and
+- (a) means the deed of settlement referred to in [section 3](#DLM3947026); and
 - (b) includes—
   - (i) the schedules and attachments to the deed; and
   - (ii) any amendments to the deed or to its schedules or attachments
@@ -552,7 +552,7 @@ In this Act, unless the context requires another meaning,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
@@ -561,6 +561,12 @@ In this Act, unless the context requires another meaning,—
 
 - (a) the trustees do not elect to acquire the property under the property redress schedule; or
 - (b) the agreement in Part 5 of the property redress schedule is cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3947201"></a>
 
@@ -1150,7 +1156,7 @@ A member of the LLB is not precluded by the [Local Authorities (Members' Interes
 
 (3) [Clauses 23(3)(b)](../2002/84-local-government-act-2002.md#DLM175683), [26(1), (3), and (4)](../2002/84-local-government-act-2002.md#DLM175691), [27](../2002/84-local-government-act-2002.md#DLM175695), [30(5) and (9)(b)](../2002/84-local-government-act-2002.md#DLM175699), and [31(3), (4), and (6)](../2002/84-local-government-act-2002.md#DLM176002) of Schedule 7 of the Local Government Act 2002 do not apply to the LLB.
 
-(4) To the extent that the rest of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175654) of the Local Government Act 2002 is applicable, it applies to the LLB subject to all references to—
+(4) To the extent that the rest of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 is applicable, it applies to the LLB subject to all references to—
 
 - (a) a local authority being read as references to the LLB; and
 - (b) a member of a committee of a local authority being read as references to the persons appointed by the specified appointers in accordance with [section 44(1)](#DLM3947257).
@@ -1387,7 +1393,7 @@ The vesting in the trustees of the fee simple estate in Mangapoike under this su
   - (ii) affect other rights to subsurface minerals; or
   - (iii) require the permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 for laying out, forming, granting, or reserving a private road, private way, or right of way that may otherwise be required to fulfil the terms of Parts 5 and 6 of the property redress schedule.
 
-(3) [Section 11](../1991/69-resource-management-act-1991.md#DLM242504) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
+(3) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
 
 - (a) the transfer of a relevant property; or
 - (b) any matter incidental to, or required for the purpose of, that transfer.
@@ -1858,7 +1864,13 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3947392"></a>
 
@@ -2330,6 +2342,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
