@@ -9,9 +9,9 @@ assent: "2000-12-12"
 
 # Pouakani Claims Settlement Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 12 December 2000
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM79576"></a>
 
@@ -117,7 +117,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Pouakani Claims Settlement Act 2000 brought into force, on 1 March 2001, by the [Pouakani Claims Settlement Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21605) (SR 2001/19).
+- Section 2: Pouakani Claims Settlement Act 2000 brought into force, on 1 March 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21610) of the Pouakani Claims Settlement Act Commencement Order 2001 (SR 2001/19).
 
 </details>
 
@@ -353,12 +353,18 @@ In this Act, **Pouakani boundary claims** means all claims (whether or not resea
 - (a) [sections 8A to 8HA](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) the amendments made to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) by [Part 4](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223148) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (c) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (d) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (d) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
 
 (3) Subsection (1) does not apply to the land described in ML Plan 14984.
 
 1998 No 97 [s 463](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430675); 1999 No 118 [s 11](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44477)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM79843"></a>
 
@@ -1155,6 +1161,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
