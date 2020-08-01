@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 **Assent:** 25 September 2004
 
@@ -357,11 +357,12 @@ In this Act, unless the context otherwise requires,—
 
 **voting share** means a voting share in Aotearoa Fisheries Limited
 
-**wananga** has the meaning given to it in [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**wānanga** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 5 **settlement assets**: substituted, on 8 December 2009, by [section 87(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5 **wānanga**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -2014,15 +2015,23 @@ In achieving the purpose of Te Putea Whakatupu Trust, Te Putea Whakatupu Trustee
   - (i) promoting educational and training programmes, courses, and schemes within New Zealand for Maori, with a view to providing educational and training opportunities, including those that have application to the fishing industry:
   - (ii) funding the development of the skills of Maori, including those relevant to the fishing industry:
   - (iii) promoting the advancement of Maori by—
-    - (A) offering or funding scholarships and grants to enable Maori students to meet the entry requirements of wananga, universities, or other tertiary institutions in New Zealand or overseas; and
-    - (B) establishing scholarships and grants, or funding wananga, universities, or other tertiary institutions in New Zealand to offer scholarships and grants, with a view to encouraging Maori to develop their education and skills:
-  - (iv) promoting research and development by wananga, universities, or other tertiary institutions in New Zealand or overseas into (but not limited to)—
+    - (A) offering or funding scholarships and grants to enable Maori students to meet the entry requirements of wānanga, universities, or other tertiary institutions in New Zealand or overseas; and
+    - (B) establishing scholarships and grants, or funding wānanga, universities, or other tertiary institutions in New Zealand to offer scholarships and grants, with a view to encouraging Maori to develop their education and skills:
+  - (iv) promoting research and development by wānanga, universities, or other tertiary institutions in New Zealand or overseas into (but not limited to)—
     - (A) the involvement of Maori in fishing and fisheries-related activities; and
     - (B) matters affecting Maori fishing:
   - (v) facilitating access of Maori working in, or wishing to work in industry (including the fishing industry), to—
     - (A) education and training courses:
     - (B) conferences, presentations, and other learning experiences:
   - (vi) other activities that are necessary to foster or promote the activities set out in subparagraphs (i) to (v).
+
+<details><summary>Amendment history</summary>
+
+- Section 83(b)(iii)(A): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 83(b)(iii)(B): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 83(b)(iv): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Requirements for trust deed
 
@@ -6179,6 +6188,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
