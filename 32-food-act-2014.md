@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 6 June 2014
 
@@ -7481,7 +7481,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (d) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
 - (e) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
 - (f) the [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371); or
-- (g) the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); or
+- (g) the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674); or
 - (h) the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673); or
 - (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (j) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
@@ -7518,6 +7518,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 <details><summary>Amendment history</summary>
 
+- Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -12032,6 +12033,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
