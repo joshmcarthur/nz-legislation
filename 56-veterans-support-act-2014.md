@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 7 August 2014
 
@@ -1458,7 +1458,7 @@ Schedule [1](#DLM5546582) contains transitional provisions relating to dependant
 (1) Every child described in subsection (2) is entitled to a children's bursary if they are undertaking—
 
 - (a) full-time study at a secondary school; or
-- (b) full-time or part-time study at a tertiary institution.
+- (b) full-time or part-time study at a tertiary education organisation.
 
 (2) The children are—
 
@@ -1469,7 +1469,14 @@ Schedule [1](#DLM5546582) contains transitional provisions relating to dependant
 
 (4) The rate of the children's bursary is to be prescribed in regulations made under section [265](#DLM5551225), and more than 1 rate may be specified for different circumstances.
 
-(5) In this section, **secondary school** and **tertiary institution** have the same meaning as in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(5) In this section, **secondary school** and **tertiary education organisation** have the same meanings as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 81(5): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5998608"></a>
 
@@ -7391,6 +7398,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 46](../2019/56-statutes-amendment-act-2019.md#LMS59155)
 
