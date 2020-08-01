@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 16 November 2009
 
@@ -173,7 +173,7 @@ In this Act, unless the context otherwise requires,—
 
 **compulsory education** means education that is—
 
-- (a) provided at any primary, intermediate, composite, secondary, or special school (within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)), whether state, private, or integrated (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act); and
+- (a) provided at any primary school, intermediate school, composite school, secondary school, or specialist school (within the meaning of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)), whether at a State school, a private school, or an integrated school (within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act); and
 - (b) provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
@@ -189,7 +189,7 @@ In this Act, unless the context otherwise requires,—
 **course of study**—
 
 - (a) means—
-  - (i) any course of tuition or instruction for people entitled to free enrolment and education under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, conducted by any primary, intermediate, composite, secondary, or special school, whether state, private, or integrated (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act); and
+  - (i) any course of tuition or instruction for people entitled to free enrolment and education under [section 33](../2020/38-education-and-training-act-2020.md#LMS171365) of the Education and Training Act 2020, conducted by any primary school, intermediate school, composite school, secondary school, or specialist school, whether at a State school, a private school, or an integrated school (within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act); and
   - (ii) any other course of tuition or instruction conducted by any school, college, institute, university, or other body or person, and leading to any educational or vocational qualification the attainment of which by any person would be likely to enhance the employment prospects of that person, either generally or in respect of any particular profession or occupation; and
   - (iii) in relation to any particular person, any other course of tuition or instruction if the undertaking of that course is the principal reason why that person wishes to be or is in New Zealand; but
 - (b) does not include any course of tuition or instruction excluded, or excluded for a particular purpose, from this definition by immigration instructions
@@ -225,8 +225,8 @@ In this Act, unless the context otherwise requires,—
 
 **education provider** means a provider of a course of study, and—
 
-- (a) in relation to any institution controlled by a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, means that board:
-- (b) in relation to any institution controlled by the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), means that chief executive:
+- (a) in relation to any institution controlled by a board constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020, means that board:
+- (b) in relation to any institution controlled by the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674), means that chief executive:
 - (c) in relation to any university, means the appropriate university council:
 - (d) in any other case, means the institution, body, or person that or who is entitled to the fees payable by or on behalf of the persons undertaking the course, or that or who would be so entitled if any such fees were payable
 
@@ -469,16 +469,16 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **arrival hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **biometric information**: replaced, on 22 August 2017, by [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 4 **compulsory education** paragraph (a): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 4 **compulsory education** paragraph (a): amended, on 13 June 2013, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **compulsory education** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **conservation**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 4 **course of study** paragraph (a)(i): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 4 **course of study** paragraph (a)(i): amended, on 13 June 2013, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **course of study** paragraph (a)(i): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **departure hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **deportation order**: replaced, on 24 October 2019, by [section 65](../2019/56-statutes-amendment-act-2019.md#LMS58987) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4 **education provider** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 4 **education provider** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
@@ -912,7 +912,13 @@ No person who is unlawfully in New Zealand may apply for a visa and, where any s
 A person who is unlawfully in New Zealand may not—
 
 - (a) work in New Zealand or in the exclusive economic zone of New Zealand; or
-- (b) study in New Zealand, except in compulsory education (but subject to the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)).
+- (b) study in New Zealand, except in compulsory education (but subject to the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Immigration instructions
 
@@ -14577,6 +14583,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) (2020 No 15)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 20](../2019/56-statutes-amendment-act-2019.md#LMS58990)
@@ -14586,8 +14594,6 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/
 [Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206945) (2019 No 24)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 8](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374307)
-
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
@@ -14608,8 +14614,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-a
 [Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000) (2015 No 48)
 
 [Immigration Amendment Act 2013](../2013/39-immigration-amendment-act-2013.md#DLM4439205) (2013 No 39)
-
-Education Amendment Act 2013 (2013 No 34): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
