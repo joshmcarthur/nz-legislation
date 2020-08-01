@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 1 August 2020
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -139,7 +139,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 **children’s agencies** means those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
 
 - (a) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
-- (b) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (b) [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
 - (c) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
 - (d) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
@@ -192,6 +192,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+- Section 5(1) **children’s agencies** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -659,9 +660,8 @@ The purpose of this Part is to require child protection policies (that must cont
 
 **school board** means a board or body that is, or 1 or more managers who are,—
 
-- (a) a board as defined in [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and for the purposes of [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (control and management of State schools), of the Education Act 1989; or
-- (b) *\[Repealed\]*
-- (c) the manager or managers of a private school that is registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act.
+- (a) a board as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
+- (b) the manager or managers of a private school that is registered under [section 214](../2020/38-education-and-training-act-2020.md#LMS202073) of that Act.
 
 (2) The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 
@@ -678,7 +678,7 @@ The purpose of this Part is to require child protection policies (that must cont
 <details><summary>Amendment history</summary>
 
 - Section 15(1) **child**: replaced, on 14 July 2017, by [section 7](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329317) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
-- Section 15(1) **school board** paragraph (b): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 15(1) **school board**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1257,14 +1257,14 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 **Education services**
 
-- (25) services provided at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
-- (26) services provided at an early childhood service (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (25) services provided at a registered school (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
+- (26) services provided at an early childhood service (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
 - (27) services provided by a trades academy, a service academy, or an alternative education provider for or on behalf of a school:
 - (28) services provided at any off-site location for or on behalf of a registered school or early childhood service, including teen parent units, school camps, and learning centres:
-- (29) services provided to ensure enrolment and attendance at school in accordance with [sections 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (30) services provided at a playgroup (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (29) services provided to ensure enrolment and attendance at school in accordance with [sections 35](../2020/38-education-and-training-act-2020.md#LMS204312) and [36](../2020/38-education-and-training-act-2020.md#LMS171382) of the Education and Training Act 2020:
+- (30) services provided at a playgroup (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
 - (31) services provided at any location on behalf of a limited child care centre (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992):
-- (31A) services provided at a hostel (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (31A) services provided at a hostel (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
 
 **Transport services**
 
@@ -1293,11 +1293,16 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 - Schedule 1 item 8: amended, on 14 July 2017, by [section 9](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329323) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 - Schedule 1 item 8: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 item 14: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 25: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 item 25: amended, on 1 May 2018, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 26: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 item 26: amended, on 1 May 2018, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 - Schedule 1 item 27: amended, on 1 May 2018, by [regulation 4(3)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 - Schedule 1 item 28: amended, on 1 May 2018, by [regulation 4(5)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 29: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 item 30: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 item 31A: inserted, on 1 May 2018, by [regulation 4(6)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 31A: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 item 34: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 35: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 36: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
@@ -1387,7 +1392,7 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 ### 1 General
 
-This is a reprint of the Vulnerable Children Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Children’s Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -1399,9 +1404,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Children's Amendment Act 2018](../2018/58-childrens-amendment-act-2018.md#LMS131561) (2018 No 58)
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+[Children's Amendment Act 2018](../2018/58-childrens-amendment-act-2018.md#LMS131561) (2018 No 58)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
