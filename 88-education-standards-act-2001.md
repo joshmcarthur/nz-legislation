@@ -9,17 +9,23 @@ assent: "2001-10-24"
 
 # Education Standards Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/88-education-standards-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/88-education-standards-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/88/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/88-education-standards-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/88-education-standards-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/88/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 August 2020
 
 **Assent:** 24 October 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Standards Act 2001: repealed, on 1 August 2020, by [section 669(3)(e)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1858,7 +1864,7 @@ The principal Act is amended by inserting, after [section 264](https://github.co
 
 #### 57 Offences
 
-(1) The principal Act is amended by repealing paragraph (a) of section 292(4), and substituting the following paragraph:
+(1) The principal Act is amended by repealing paragraph (a) of [section 292(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following paragraph:
 
 > - (a) except with the consent of the Minister, use of any of the following terms to describe an educational establishment or facility other than an institution:
 >   - (i) university:
@@ -2058,9 +2064,9 @@ The principal Act is amended by inserting in Part 28, after [section 328D](https
 
 (1) In this section,—
 
-**new section 87** means [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as amended by [section 23](#DLM118350)
+**new section 87** means section 87 of the principal Act as amended by [section 23](#DLM118350)
 
-**old section 87** means [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as it read immediately before the commencement of [section 23](#DLM118350).
+**old section 87** means section 87 of the principal Act as it read immediately before the commencement of [section 23](#DLM118350).
 
 (2) A Board must make its first annual report under new [section 87](#DLM118899) in relation to the 2003 school year.
 
@@ -2079,7 +2085,7 @@ The principal Act is amended by inserting in Part 28, after [section 328D](https
 - (a) that the person has and may exercise all the functions, powers, and duties of the Board that are necessary to enable him or her to manage the Board's financial management system; and
 - (b) that no cheque drawn on the Board's accounts is valid unless signed by the person.
 
-(3) The conditions in a notice under subsection (2) may be amended under [section 78M(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as if they were contained in a notice issued under section [78M(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(3) The conditions in a notice under subsection (2) may be amended under [section 78M(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as if they were contained in a notice issued under section 78M(1).
 
 <a id="DLM118846"></a>
 
@@ -2756,16 +2762,18 @@ Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#
 
 Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-**Eprint notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Education Standards Act 2001 that incorporates all the amendments to that Act at the date of the last amendment to it.
+This is a reprint of the Education Standards Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(e)](../2020/38-education-and-training-act-2020.md#LMS172572)
 
 Education Amendment Act 2015 (2015 No 1): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
