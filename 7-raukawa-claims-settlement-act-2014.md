@@ -9,9 +9,9 @@ assent: "2014-03-19"
 
 # Raukawa Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/7/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/7/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 19 March 2014
 
@@ -269,7 +269,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means a deed of recognition issued under [section 37](#DLM5323577) by—
   - (i) the Minister of Conservation and the Director-General; or
   - (ii) the Commissioner of Crown Lands; and
-- (b) includes any amendments made under s[ection 37(4)](#DLM5323577)
+- (b) includes any amendments made under [section 37(4)](#DLM5323577)
 
 **deed of settlement**—
 
@@ -495,10 +495,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5323530"></a>
 
@@ -1763,7 +1769,7 @@ In [subparts 1 to 4](#DLM5323702),—
 
 (1) For the purposes of [sections 90](#DLM5323706) and [91](#DLM5323708), the authorised person may grant a covenant for the later creation of a computer freehold register for the commercial property or any deferred selection property.
 
-(2) Despite the [Land Transfer Act 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)2,—
+(2) Despite the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
 - (a) the authorised person may request the Registrar-General to register the covenant under that Act by creating a computer interest register; and
 - (b) the Registrar-General must comply with the request.
@@ -2151,7 +2157,13 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5323766"></a>
 
@@ -2522,21 +2534,17 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 #### 138 Amendments to Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-(1) This section amends the [2010 Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+(1) This section amends the 2010 Act.
 
 (2) In [section 7(2)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921831), insert in its appropriate alphabetical order:
 
 > **Te Arawa Lakes** has the meaning given to it by the Te Arawa Lakes Settlement Act 2006
-
-.
 
 (3) In [section 7(2)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921831), definition of **Waikato River**, after paragraph (a)(ii) insert:
 
 > - (iii) includes all tributaries, streams, and watercourses flowing into the rivers described in subparagraphs (i) and (ii), to the extent to which they are within the areas marked “A” and “B” on SO plan 409144:
 > - (iv) includes lakes and wetlands within the areas marked “A” and “B” on SO plan 409144:
 > - (v) includes the beds and banks of the water bodies described in subparagraphs (i) to (iv):
-
-.
 
 (4) In [section 7(2)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921831), definition of **Waikato River**, replace paragraphs (b) and (c) with:
 
@@ -2552,8 +2560,6 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 >   - (ii) includes all tributaries, streams, and watercourses flowing into the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked “C” on SO plan 409144:
 >   - (iii) includes lakes and wetlands associated with the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked “C” on SO plan 409144:
 >   - (iv) includes the beds and banks of the water bodies described in subparagraphs (i) to (iii)
-
-.
 
 2014-03-20
 
@@ -2839,5 +2845,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
