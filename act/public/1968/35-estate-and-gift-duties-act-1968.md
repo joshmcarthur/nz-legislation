@@ -9,9 +9,9 @@ assent: "1968-11-24"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 August 2020
 
 **Assent:** 25 November 1968
 
@@ -1477,8 +1477,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - (h) any gift to the New Zealand Council for Educational Research for the purposes of the [New Zealand Council for Educational Research Act 1972](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019):
 - (i) *\[Repealed\]*
 - (j) any gift to the Queen Elizabeth the Second National Trust for the purposes of the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
-- (jb) any gift to a board of trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
-- (jc) any gift to a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (jb) any gift to a board that is constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
+- (jc) any gift to a tertiary education institution that is established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (jd) any gift to an organisation that is—
   - (i) part of the State Services as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
   - (ii) not an educational institution; and
@@ -1516,7 +1516,9 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Section 73(2)(i): repealed, on 1 April 1987, by [section 40(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 - Section 73(2)(j): inserted, on 21 December 1977, by [section 30(4)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9027) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
 - Section 73(2)(jb): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)(jb): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 73(2)(jc): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)(jc): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 73(2)(jd): inserted, on 7 September 2010, by [section 195(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 73(2)(k): inserted, on 10 April 1995 (applying with respect to gifts made on or after that date), by section 2(1) of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Section 73(2)(ka): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -2964,6 +2966,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
