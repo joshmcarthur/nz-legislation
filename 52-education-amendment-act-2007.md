@@ -9,11 +9,21 @@ assent: "2007-09-19"
 
 # Education Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/52-education-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/52-education-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/52/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/52-education-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/52-education-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 19 September 2007
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
 This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2007: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,7 +43,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Principal Act amended
 
-This Act amends the Education Act 1989.
+This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
 2007-09-20
 
@@ -43,22 +53,22 @@ This Act amends the Education Act 1989.
 
 #### 4 Bonds for trainee teachers
 
-Section 139E(4) is repealed.
+[Section 139E(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
 <a id="DLM968211"></a>
 
 #### 5 Cancellation of registration
 
-(1) Section 237(2) is amended by inserting “under subsection (1)” after “registration” in the first place where it appears.
+(1) [Section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “under subsection (1)” after “registration” in the first place where it appears.
 
-(2) Section 237 is amended by inserting the following subsection after subsection (2):
+(2) [Section 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (2):
 
 > (2A) The Authority may also cancel the registration of a registered establishment if—
 >
 > - (a) the Authority receives a written request to do so from the governing body of the registered establishment; and
 > - (b) that request is not withdrawn by the governing body of the registered establishment after being advised by the Authority of its intention to cancel the registration of the establishment.
 
-(3) Section 237 is amended by adding the following subsections:
+(3) [Section 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsections:
 
 > (5) Cancellation under this section takes effect on the date specified by the Authority in the notice given under subsection (3) (**the date of cancellation**).
 >
@@ -71,7 +81,7 @@ Section 139E(4) is repealed.
 
 #### 6 New section 307AB substituted
 
-Section 307AB is repealed and the following section substituted:
+[Section 307AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed and the following section substituted:
 
 > #### 307AB Allowances identified by *Gazette* notice
 >
@@ -86,14 +96,22 @@ Section 307AB is repealed and the following section substituted:
 
 #### 7 Bonded scholarships
 
-(1) Section 307AC is amended by repealing subsection (1) and substituting the following subsection:
+(1) [Section 307AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsection (1) and substituting the following subsection:
 
 > (1) The Minister may, by notice in the *Gazette*, declare that any allowance to which section 307AB applies is a bonded scholarship.
 
-(2) Section 307AC(2) is amended by omitting “or agreement”.
+(2) [Section 307AC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “or agreement”.
 
-**Legislative history**
+**Reprint notes**
 
-11 September 2007 Divided from Statutes Amendment Bill (Bill 107-2) by committee of the whole House
+### 1 General
 
-11 September 2007 Third reading
+This is a reprint of the Education Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
