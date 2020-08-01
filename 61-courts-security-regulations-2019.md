@@ -10,9 +10,9 @@ gazetted: "2019-03-28"
 
 # Courts Security Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/61/en/2019-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/61-courts-security-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/61/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 June 2019
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -127,7 +127,7 @@ Deputy Licensing Authorities appointed or deemed to be appointed under the [Seco
 
 Social Security Appeal Authority
 
-Student Allowance Appeal Authorities appointed or deemed to be appointed under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+Student Allowance Appeal Authorities appointed or deemed to be appointed under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 Taxation Review Authorities
 
@@ -140,6 +140,7 @@ Weathertight Homes Tribunal
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Canterbury Earthquakes Insurance Tribunal: inserted, on 10 June 2019, by [section 69](../../../act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
+- Schedule 2 Student Allowance Appeal Authorities: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -164,5 +165,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): [section 69](../../../act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775)
