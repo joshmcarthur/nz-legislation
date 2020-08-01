@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 August 2020
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -28,7 +28,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by Oranga Tamariki—Ministry for Children..
+These regulations are administered by Oranga Tamariki—Ministry for Children.
 
 Pursuant to [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -107,7 +107,7 @@ In these regulations, unless the context otherwise requires,—
 
 **responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Act
 
-**school age**, in relation to a child or young person, means an age at which the child or young person is required to be enrolled in a school under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**school age**, in relation to a child or young person, means an age at which the child or young person is required to be enrolled in a school under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **secure care**, in relation to a child or young person in a residence, means containment in that residence within a locked room or enclosure with visible physical barriers
 
@@ -138,6 +138,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **psychologist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **responsible department**: inserted, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **scanner search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 2 **school age**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2 **social worker**: amended, on 1 October 1999, pursuant to [section 11(6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **strip search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **unauthorised item**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
@@ -1596,6 +1597,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Oranga Tamariki (Residential Care) Amendment Regulations 2018](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57197) (LI 2018/112)
 
